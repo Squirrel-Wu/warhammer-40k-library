@@ -1,0 +1,43 @@
+来源URL: (多个，见下)
+抓取日期: 2026-12-14
+抓取方式: 失败途径记录（无原文抓取，仅记录报错）
+
+以下途径尝试失败，均未能取得 Legion of the Damned 规则原文：
+
+1. Reddit (r/killteam JSON 接口)
+   - https://www.reddit.com/r/killteam/search.json?q=%22Legion+of+the+Damned%22&restrict_sr=1&sort=new
+   - https://old.reddit.com/r/killteam/comments/1ya5joh/.json
+   - https://old.reddit.com/r/killteam/comments/1ya3x78/.json
+   - https://old.reddit.com/r/killteam/comments/1yi9kjq/.json
+   - 结果: HTTP=000 (curl connection failure/timeout, 可能被站点封锁无浏览器环境)
+   - 已知相关帖（未取得正文，仅标题来自搜索引擎索引）:
+     * "Legion of the Damned in Kill Team: two models at the start, eight angry..." (1ya5joh)
+     * "Legion of the Damned rules in Kill Team" (1ya3x78)
+     * "Legion of the Damned letdown?" (1yi9kjq)
+
+2. warhammerguild.com 规则指南
+   - https://warhammerguild.com/guides/legion-of-the-damned-kill-team-guide
+   - 结果: HTTP=403 Forbidden (curl 与 WebFetch 均被拒)
+
+3. 1d6chan.miraheze.org
+   - https://1d6chan.miraheze.org/wiki/Kill_Team/Tactics/Legion_of_the_Damned
+   - 结果: HTTP=403 Forbidden (疑似 Cloudflare/防爬)
+
+4. ktdash.app 数据接口
+   - https://ktdash.app/api/killteams.php => 404
+   - https://ktdash.app/killteam/lotd => 404
+   - https://ktdash.app/assets/data/killteams.json => 404
+   - https://api.ktdash.app/v1/killteams => 000
+   - 结论: 未找到公开 roster 数据接口
+
+5. canyourollacrit.com
+   - 首页 HTTP=403
+   - YouTube 评测视频（Can You Roll a Crit / XvAVZpwIySw 等）未抓取（视频内容无法逐字提取）
+
+6. Wahapedia 顶部列表页
+   - https://wahapedia.ru/kill-team3/kill-teams/ => HTTP=403 (区段首页拒绝；但深层页 /kill-teams/legion-of-the-damned/ 正常 200)
+   - 其他 slug 试探: /the-damned/ 404, /damned-legion/ 404, /legion-of-the-damned-kill-team/ 404
+
+7. warhammer-community.com downloads 页
+   - https://www.warhammer-community.com/en-gb/downloads/kill-team => 页面为 JS 动态加载, HTML 中无下载条目
+   - 改用其公开 API https://www.warhammer-community.com/api/search/downloads/ 成功 (见 04_warcom_kill_team_downloads_index.txt)
