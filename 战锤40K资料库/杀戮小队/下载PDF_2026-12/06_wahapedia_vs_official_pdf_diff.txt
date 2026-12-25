@@ -1,0 +1,35 @@
+官方PDF句数: 116 / Wahapedia句数: 83
+
+== 官方PDF有而Wahapedia缺失的句子 ==
+- 'EVEN IN THE BRIEF LULLS BETWEEN BATTLES,
+- THIS PLANET SEEKS TO KILL.
+- CHEM-STORMS AND HIDDEN MINES:
+- LURKS EVERYWHERE.'
+- - Colonel Rogdar, 156th Armageddon Regiment
+- • D The gaps in the fans and sealed windows are
+- • All other parts of it are Heavy terrain.
+- LIGHT DEBRIS
+- • B The open areas of the windows are
+- • All other parts of it are Heavy terrain.
+- GARRISONING A BUNKER
+- ENTERING AND EXITING
+- OPERATIVES INSIDE
+- BUNKER FIGHT 1AP 
+
+== Wahapedia有而官方PDF没有的句子 ==
+- The gaps in the fans and sealed windows are Blocking terrain.
+- - >All other parts of it are Heavy terrain.
+- Light Debris
+- The open areas of the windows are Blocking terrain.
+- - >All other parts of it are Heavy terrain.
+- Entering and Exiting
+- Operatives Inside
+- Bunker Fight1AP
+
+== 人工核验结论 ==
+上述"缺失/多余"逐条核验后全部为格式伪差，无规则实质差异：
+1. 'EVEN IN THE BRIEF LULLS...' 四句 + Colonel Rogdar 署名 = 官方PDF的装饰性引文（flavor text），Wahapedia 惯例不转录引文，非规则内容。
+2. "• D The gaps in the fans and sealed windows are" / "• B The open areas of the windows are" / "• All other parts of it are Heavy terrain." 等 = 换行断裂碎片，完整句在两边均逐字一致（见上方 Wahapedia 侧对应完整句）。
+3. LIGHT DEBRIS / GARRISONING A BUNKER / ENTERING AND EXITING / OPERATIVES INSIDE / BUNKER FIGHT 1AP = 标题，Wahapedia 以标题标签（@@H2/H3@@）渲染且首字母大写不同；"- >A" 等为 Wahapedia 对 PDF 中 "• A" 标注点的转写记号。
+4. 规则正文（地形分类、Barred/Blocking/Vantage/Ceiling/Insignificant 标注、Searchlight、Garrisoning a Bunker 全部段落、Bunker Fight 动作全文）两边逐字一致。
+核对基准：官方 PDF（本地 2026-12-14 抓取 04b_gw_killzone_armageddon.pdf，与 2026-12-25 线上 Content-Length=8512199 一致，未变）。

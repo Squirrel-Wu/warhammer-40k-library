@@ -1,0 +1,1335 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="wah-report" content="1">
+<meta name="description" content="Wahapedia: Kill Team 3rd edition, Universal Equipment" />
+<meta name="keywords" content="Wahapedia, Kill Team 3rd edition, Universal Equipment" />
+<style type="text/css">
+|#siteNav {min-height:96px;}
+</style>
+
+<script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+<script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+<script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+<script>
+	window.ezstandalone = window.ezstandalone || {};
+	ezstandalone.cmd = ezstandalone.cmd || [];
+</script>
+<script src="//ezoicanalytics.com/analytics.js"></script>
+<link rel="stylesheet" type="text/css" href="/kill-team3/css/fonts1.css">
+<link name="magnus_did_what" rel="stylesheet" href="/kill-team3/css/magnus_did_not1.css">
+<link rel="stylesheet" href="/kill-team3/css/main1.css">
+<link rel="stylesheet" href="/kill-team3/css/header1.css">
+<link rel="stylesheet" href="/kill-team3/css/profile1.css">
+<link rel="stylesheet" href="/kill-team3/css/noprint1.css">
+<link rel="icon" type="image/png" href="/kill-team3/img/favicon.png" />
+<link rel="stylesheet" type="text/css" href="/tooltipster/dist/css/tooltipster.bundle.min.css" />
+<link rel="manifest" href="/manifest_KT.json">
+<link rel="apple-touch-icon" sizes="57x57" href="/img/web-app/wahapedia-icon-57.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/img/web-app/wahapedia-icon-76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/img/web-app/wahapedia-icon-114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/img/web-app/wahapedia-icon-120.png">
+<link rel="apple-touch-icon" sizes="128x128" href="/img/web-app/wahapedia-icon-128.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/img/web-app/wahapedia-icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/img/web-app/wahapedia-icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/web-app/wahapedia-icon-180.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/img/web-app/wahapedia-icon-192.png">
+<script type="text/javascript" src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script type="text/javascript" src="/tooltipster/dist/js/tooltipster.bundle.min.js"></script>
+<script type="text/javascript" src="/tooltipster-scrollableTip/tooltipster-scrollableTip.min.js"></script>
+<script type="text/javascript" src="https://wahapedia.ru/scripts/jquery.cookie.js"></script><script>window.yaContextCb=window.yaContextCb||[]</script>
+<script src="https://yandex.ru/ads/system/context.js" async></script>
+
+<link rel="stylesheet" type="text/css" href="/tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-noir.min.css" />
+<link rel="stylesheet" href="/kill-team3/css/tooltipster-noir1.css">
+<link href="/kill-team3/pagefind/pagefind-ui.css" rel="stylesheet">
+<script src="/kill-team3/pagefind-boot.js"></script>
+<script src="/kill-team3/pagefind/pagefind-ui.js"></script>
+<title>Universal Equipment [Kill Team 3rd edition]</title>
+<link rel="preload" href="/kill-team3/nav.html" as="fetch" crossorigin="anonymous">
+
+<script type="text/javascript">
+window._wahapediaNavHtml = null;
+window._wahapediaNavPromise = jQuery.get('/kill-team3/nav.html').done(function(html) {
+	window._wahapediaNavHtml = html;
+});
+</script>
+<script src="https://www.google.com/recaptcha/api.js?render=6LfARRUkAAAAAD0Li_kOGLUDH_77uo1aMO8YZsA4"></script>
+<script>   
+function closeLoginTooltip() {
+	$('.tooltipLogin.tooltipstered').each(function(){
+		try { $(this).tooltipster('close'); } catch (e) {}
+	});
+}
+function submitCaptcha(e) {
+	e.preventDefault();
+	var $form = $(e.currentTarget).closest('form');
+	if (!$form.length) {
+		$form = $(e.currentTarget).closest('.tooltipster-base').find('#disable-ads');
+	}
+	grecaptcha.ready(function() {
+		grecaptcha.execute('6LfARRUkAAAAAD0Li_kOGLUDH_77uo1aMO8YZsA4', {action: 'submit'}).then(function(token) {    
+			$form.find("#captcha-box").val(token);
+			if ($form.length) { $form[0].submit(); }
+		});
+	});
+}
+function loadErrors() {
+  if($(location).attr('hash') != ""){ return; }
+  let searchParams = new URLSearchParams(window.location.search);
+     if(searchParams.has('error')){
+         var $err = $('#error-login');
+         if ($err.length && !$err.text()) {
+             $err.append(document.createTextNode(searchParams.get('error')));
+             $err.show();
+         }
+     }
+     if(searchParams.has('message')){
+         var $msg = $('#email-sent');
+         if ($msg.length && !$msg.text()) {
+             $msg.append(document.createTextNode(searchParams.get('message')));
+             $msg.show();
+         }
+     }
+}
+
+$(document).on( 'click', '#btnCloseLogin', function(e) {
+  e.preventDefault();
+  e.stopPropagation();
+  closeLoginTooltip();
+});
+
+$(document).on( 'click', '#btnGetPin', function(e) {
+  $(".tooltipster-box #password-text-field").val("");
+  submitCaptcha(e);
+});
+
+$(document).on( 'click', '#btnDisableAds', function(e) {
+  submitCaptcha(e);
+});
+</script>
+<script type="text/javascript">
+function switchColorTheme(){
+		var userTheme = localStorage.ColorTheme;
+		if (userTheme == undefined) {userTheme = 'default'; localStorage.ColorTheme = userTheme};
+		if ((userTheme == 'dark') || (userTheme == 'light')) {
+			document.documentElement.setAttribute('data-theme', userTheme);}
+		else if (!window.matchMedia) {
+			document.documentElement.setAttribute('data-theme', 'light');}
+		else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+				document.documentElement.setAttribute('data-theme', 'dark');}
+			else {
+				document.documentElement.setAttribute('data-theme', 'light');}
+   };
+	switchColorTheme();
+$(document).ready(function(){
+touchHover(); loadErrors(); $.get('https://wahapedia.ru/relog.php');
+window.syncUserSiteSettings = function() {
+	var data = localStorage.ShowFluff;
+	if (data == undefined) {data = 'true'; localStorage.ShowFluff = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowFluff').prop('checked', StrData);
+	ChangeShowFluff();
+
+	$(document).off('change.wahUsr', '.ShowFluff').on('change.wahUsr', '.ShowFluff', function () {
+      localStorage.ShowFluff = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowFluff();
+   });
+
+	function ChangeShowFluff() {
+	if (localStorage.ShowFluff == 'true')
+		{$('.ShowFluff').css('display', '');}
+	else
+		{$('.ShowFluff').css('display', 'none');}
+	}
+	window.ChangeShowFAQErrata = function() {
+	if (localStorage.ShowFAQErrata == 'true')
+		{$('.faqErrataSpoiler, .faqErrataStrat').css('display', '');}
+	else
+		{$('.faqErrataSpoiler, .faqErrataStrat').css('display', 'none');}
+	};
+	var data = localStorage.ShowFAQErrata;
+	if (data == undefined) {data = 'true'; localStorage.ShowFAQErrata = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowFAQErrata').prop('checked', StrData);
+	window.ChangeShowFAQErrata();
+
+	$(document).off('change.wahUsr', '.ShowFAQErrata').on('change.wahUsr', '.ShowFAQErrata', function () {
+      localStorage.ShowFAQErrata = $(this).prop('checked') ? 'true' : 'false';
+	   window.ChangeShowFAQErrata();
+   });
+
+    var showNonClassified = localStorage.KTShowNonClassified;
+    if (showNonClassified !== 'true' && showNonClassified !== 'false') {
+        localStorage.KTShowNonClassified = 'true';
+    }
+    window.applyKTClassificationFilter = function() {
+        var show = localStorage.KTShowNonClassified !== 'false';
+        $('#KTShowNonClassified').prop('checked', show);
+        $('a[data-kt-classified]').each(function() {
+            var classified = this.getAttribute('data-kt-classified') === '1';
+            this.classList.toggle('ktClassificationHidden', !show && !classified);
+        });
+        function teamIsShown(link) {
+            return link.style.display !== 'none' && !link.classList.contains('ktClassificationHidden');
+        }
+        $('.ktTeamNavGroup').each(function() {
+            var group = this;
+            var links = group.querySelectorAll('a[data-kt-classified]');
+            var anyShown = Array.prototype.some.call(links, teamIsShown);
+            group.classList.toggle('ktClassificationHidden', !anyShown);
+            $(group).find('.factionGroup_KT').each(function() {
+                var next = this.nextElementSibling;
+                var subgroupShown = false;
+                while (next && !next.classList.contains('factionGroup_KT')) {
+                    if (next.matches('a[data-kt-classified]') && teamIsShown(next)) {
+                        subgroupShown = true;
+                        break;
+                    }
+                    next = next.nextElementSibling;
+                }
+                this.classList.toggle('ktClassificationHidden', !subgroupShown);
+            });
+        });
+    };
+    $(document).off('change.wahKTClassification', '#KTShowNonClassified')
+        .on('change.wahKTClassification', '#KTShowNonClassified', function() {
+            localStorage.KTShowNonClassified = this.checked ? 'true' : 'false';
+            window.applyKTClassificationFilter();
+        });
+    window.applyKTClassificationFilter();
+
+	var data = localStorage.ShowBaseSize;
+	if (data == undefined) {data = 'true'; localStorage.ShowBaseSize = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowBaseSize').prop('checked', StrData);
+	ChangeShowBaseSize();
+
+	$(document).off('change.wahUsr', '.ShowBaseSize').on('change.wahUsr', '.ShowBaseSize', function () {
+      localStorage.ShowBaseSize = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowBaseSize();
+   });
+
+	function ChangeShowBaseSize() {
+	if (localStorage.ShowBaseSize == 'true')
+		{$('.ShowBaseSize').css('display', '');}
+	else
+		{$('.ShowBaseSize').css('display', 'none');}
+	}
+	$('.ColorTheme').prop('value', localStorage.ColorTheme);
+	$(document).off('change.wahUsr', '.ColorTheme').on('change.wahUsr', '.ColorTheme', function () {
+		localStorage.ColorTheme = $(this).prop('value');
+		switchColorTheme();
+	});
+};
+window.syncUserSiteSettings();
+
+	window.wahInitPagefind = function(){
+		var boot = window.wahPagefindBoot;
+		if (typeof PagefindUI === 'undefined') {
+			if (boot) {
+				boot.showWaiting();
+				boot.watch('/kill-team3/pagefind/', function(){ window.wahInitPagefind(); });
+			}
+			return;
+		}
+		if (boot) { boot.hideWaiting(); boot.stopWatch(); }
+		var desk = document.querySelector('#pagefind-search-desktop');
+		if (desk && !desk.getAttribute('data-wah-pf')) {
+			new PagefindUI({
+				element: '#pagefind-search-desktop',
+				bundlePath: '/kill-team3/pagefind/',
+				baseUrl: '/kill-team3/',
+				showImages: false,
+				showSubResults: true,
+				translations: { placeholder: 'Search this site...' },
+				processResult: function(result){
+				if (!result) { return result; }
+				var fixPath = function(u){
+					if (!u) { return u; }
+					var s = String(u), hash = '', i = s.indexOf('#');
+					if (i >= 0) { hash = s.slice(i); s = s.slice(0, i); }
+					s = s.replace(/\.html?$/i, '');
+					if (s && s.charAt(s.length - 1) !== '/') { s += '/'; }
+					return s + hash;
+				};
+				var leafTitle = function(url){
+					var path = String(url || '').split('#')[0].replace(/\/+$/, '');
+					var seg = path.split('/').pop() || '';
+					if (!seg) { return ''; }
+					return seg.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, function(c){ return c.toUpperCase(); });
+				};
+				var pageUrl = fixPath((result.meta && result.meta.url) || result.url || '');
+				if (pageUrl) {
+					result.url = pageUrl;
+					if (!result.meta) { result.meta = {}; }
+					result.meta.url = pageUrl;
+				}
+				if (result.meta) {
+					var cur = String(result.meta.title || '').trim();
+					var derived = leafTitle(pageUrl);
+					if (derived) {
+						if (!cur) { result.meta.title = derived; }
+						else if (cur.toLowerCase() !== derived.toLowerCase()) {
+							var parentSlug = cur.toLowerCase().replace(/\s+/g, '-');
+							var path = String(pageUrl || '').toLowerCase();
+							if (parentSlug && path.indexOf('/' + parentSlug + '/') >= 0 && !path.endsWith('/' + parentSlug + '/')) {
+								result.meta.title = derived;
+							}
+						}
+					}
+					if (result.meta.title) {
+						result.meta.title = String(result.meta.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+					}
+				}
+				if (result.sub_results && result.sub_results.length) {
+					for (var i = 0; i < result.sub_results.length; i++) {
+						var sr = result.sub_results[i];
+						if (!sr) { continue; }
+						if (sr.title) {
+							sr.title = String(sr.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+						}
+						if (!sr.url) { continue; }
+						var fixed = fixPath(sr.url);
+						var hashAt = fixed.indexOf('#');
+						if (hashAt < 0) { sr.url = pageUrl || fixed; }
+						else if (pageUrl) { sr.url = pageUrl + fixed.slice(hashAt); }
+						else { sr.url = fixed; }
+					}
+				}
+				return result;
+			}
+			});
+			desk.setAttribute('data-wah-pf', '1');
+		}
+		var mob = document.querySelector('#pagefind-search-mobile');
+		if (mob && !mob.getAttribute('data-wah-pf')) {
+			new PagefindUI({
+				element: '#pagefind-search-mobile',
+				bundlePath: '/kill-team3/pagefind/',
+				baseUrl: '/kill-team3/',
+				showImages: false,
+				showSubResults: true,
+				translations: { placeholder: 'Search this site...' },
+				processResult: function(result){
+				if (!result) { return result; }
+				var fixPath = function(u){
+					if (!u) { return u; }
+					var s = String(u), hash = '', i = s.indexOf('#');
+					if (i >= 0) { hash = s.slice(i); s = s.slice(0, i); }
+					s = s.replace(/\.html?$/i, '');
+					if (s && s.charAt(s.length - 1) !== '/') { s += '/'; }
+					return s + hash;
+				};
+				var leafTitle = function(url){
+					var path = String(url || '').split('#')[0].replace(/\/+$/, '');
+					var seg = path.split('/').pop() || '';
+					if (!seg) { return ''; }
+					return seg.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, function(c){ return c.toUpperCase(); });
+				};
+				var pageUrl = fixPath((result.meta && result.meta.url) || result.url || '');
+				if (pageUrl) {
+					result.url = pageUrl;
+					if (!result.meta) { result.meta = {}; }
+					result.meta.url = pageUrl;
+				}
+				if (result.meta) {
+					var cur = String(result.meta.title || '').trim();
+					var derived = leafTitle(pageUrl);
+					if (derived) {
+						if (!cur) { result.meta.title = derived; }
+						else if (cur.toLowerCase() !== derived.toLowerCase()) {
+							var parentSlug = cur.toLowerCase().replace(/\s+/g, '-');
+							var path = String(pageUrl || '').toLowerCase();
+							if (parentSlug && path.indexOf('/' + parentSlug + '/') >= 0 && !path.endsWith('/' + parentSlug + '/')) {
+								result.meta.title = derived;
+							}
+						}
+					}
+					if (result.meta.title) {
+						result.meta.title = String(result.meta.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+					}
+				}
+				if (result.sub_results && result.sub_results.length) {
+					for (var i = 0; i < result.sub_results.length; i++) {
+						var sr = result.sub_results[i];
+						if (!sr) { continue; }
+						if (sr.title) {
+							sr.title = String(sr.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+						}
+						if (!sr.url) { continue; }
+						var fixed = fixPath(sr.url);
+						var hashAt = fixed.indexOf('#');
+						if (hashAt < 0) { sr.url = pageUrl || fixed; }
+						else if (pageUrl) { sr.url = pageUrl + fixed.slice(hashAt); }
+						else { sr.url = fixed; }
+					}
+				}
+				return result;
+			}
+			});
+			mob.setAttribute('data-wah-pf', '1');
+		}
+	};
+	wahInitPagefind();
+
+
+
+window.wahUnlockFiltersPaint=function(){if(window._wahFiltersPainted)return;window._wahFiltersPainted=true;$('.DetFilterBlock').addClass('DetFilterReady');document.documentElement.classList.remove('wah-boot');};
+function FilterApply(IsInit) {
+var clFlags = '';
+var comma = '';
+var clAllFlags = '.sLegendary';
+if (localStorage.ShowLegendaryDatasheets == 'false') {clFlags = clFlags + comma + '.sLegendary'; comma = ', ';};
+
+	$(clAllFlags).show();
+	$(clFlags).hide();
+if (typeof window.wahUnlockFiltersPaint === 'function') {window.wahUnlockFiltersPaint();}
+
+
+UpdateTooltipster(IsInit);
+	if (typeof window.syncTooltipContent === 'function') {
+		window.syncTooltipContent();
+	}
+};
+if (!($('#siteNav').attr('data-armylist-file'))) {
+	FilterApply(true);
+}
+
+function UpdateTooltipster(IsInit) {
+	if (IsInit) { return; }
+	if (typeof window.syncTooltipContent === 'function') {
+		window.syncTooltipContent();
+	}
+};
+(function(){
+	window.wahTryInjectTooltips = function() {
+		if (window._wahTooltipsInjected) { return; }
+		if (!window._wahFiltersPainted && typeof FilterApply === 'function') { return; }
+		var html = window._wahapediaTooltipsHtml;
+		if (html == null) { return; }
+		window._wahTooltipsInjected = true;
+		var host = $('#wahTooltipsHost');
+		if (!host.length) {
+			$('body').append('<div id="wahTooltipsHost"></div>');
+			host = $('#wahTooltipsHost');
+		}
+		setTimeout(function() {
+			host.html(html);
+			if (typeof FilterApply === 'function') {
+				window._wahFilterScope = '#wahTooltipsHost';
+				FilterApply(false);
+			} else {
+				if (typeof UpdateTooltipster === 'function') { UpdateTooltipster(false); }
+				if (typeof window.syncTooltipContent === 'function') { window.syncTooltipContent(); }
+			}
+		}, 0);
+	};
+	var _unlock = window.wahUnlockFiltersPaint;
+	window.wahUnlockFiltersPaint = function() {
+		if (typeof _unlock === 'function') { _unlock(); }
+		window.wahTryInjectTooltips();
+	};
+	document.addEventListener('click', function(e) {
+		var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+		if (!a) { return; }
+		var href = a.getAttribute('href') || '';
+		var hash = '';
+		if (href.charAt(0) === '#') { hash = href.slice(1); }
+		else {
+			var hi = href.indexOf('#');
+			if (hi < 0) { return; }
+			var path = href.slice(0, hi);
+			if (path && path !== location.pathname && href.indexOf(location.pathname) < 0) { return; }
+			hash = href.slice(hi + 1);
+		}
+		if (!hash) { return; }
+		try { hash = decodeURIComponent(hash); } catch (err) {}
+		var t = document.getElementById(hash) || document.getElementsByName(hash)[0];
+		if (!t) { return; }
+		t.style.contentVisibility = 'visible';
+		t.scrollIntoView();
+	}, true);
+})();
+function applyArmyListHtml(html) {
+	var siteNav = $('#siteNav');
+	var showDatasheetsTab = siteNav.attr('data-armylist-nav') !== '0';
+	var navAl = $('#navArmyList');
+	if (navAl.length && showDatasheetsTab) { navAl.html(html); }
+	var host = $('#tooltip_contentArmyList');
+	if (!host.length) {
+		$('body').append('<div class="tooltip_templates"><span id="tooltip_contentArmyList"></span></div>');
+		host = $('#tooltip_contentArmyList');
+	}
+	host.html(html);
+	var btn = $('#btnArmyList');
+	if (btn.length) {
+		btn.attr('data-tooltip-content', '#tooltip_contentArmyList');
+	}
+	if (showDatasheetsTab) {
+		$('.NavWrapper_P').show();
+	} else {
+		$('.NavWrapper_P').hide();
+	}
+}
+window.wahRefreshTooltipFromHost = function(instance, origin) {
+	var o = origin ? $(origin) : $();
+	if (!o.length) { return; }
+	var sel = o.attr('data-tooltip-content');
+	if (!sel) { return; }
+	var host = $(sel);
+	if (!host.length) { return; }
+	try { instance.content(host); } catch (e) {}
+};
+function syncTooltipContent() {
+	$('.tooltipstered[data-tooltip-content]').each(function() {
+		var el = $(this);
+		var sel = el.attr('data-tooltip-content');
+		if (!sel) { return; }
+		var host = $(sel);
+		if (!host.length) { return; }
+		try { el.tooltipster('content', host); } catch (e) {}
+	});
+}
+window.syncTooltipContent = syncTooltipContent;
+function syncArmyListTooltipContent() {
+	syncTooltipContent();
+}
+window.syncArmyListTooltipContent = syncArmyListTooltipContent;
+function wahInjectDwArmyRows(html) {
+	var $src = $('<div>').html(html);
+	$('#navArmyList, #tooltip_contentArmyList').each(function() {
+		var $host = $(this);
+		if (!$host.length) { return; }
+		var have = {};
+		$host.find('a.cnClr[href]').each(function() { have[this.getAttribute('href')] = true; });
+		$src.find('div.i15').each(function() {
+			var a = this.querySelector('a.cnClr[href]');
+			if (!a) { return; }
+			var href = a.getAttribute('href');
+			if (!href || have[href]) { return; }
+			have[href] = true;
+			var role = '';
+			var roleEl = $(this).closest('.kwVisChk').find('.BatRole').get(0);
+			if (roleEl) { role = roleEl.textContent || ''; }
+			var $clone = $(this).clone().addClass('dsArmyExtra');
+			var placed = false;
+			if (role) {
+				$host.find('.BatRole').each(function() {
+					if (placed || (this.textContent || '') !== role) { return; }
+					$(this).closest('.kwVisChk').append($clone);
+					placed = true;
+				});
+			}
+			if (!placed) {
+				var $cols = $host.find('.NavColumns3').first();
+				if ($cols.length) { $cols.append($clone); } else { $host.append($clone); }
+			}
+		});
+	});
+}
+window.wahEnsureDwArmyList = function(done) {
+	$('#navArmyList .dsArmyExtra, #tooltip_contentArmyList .dsArmyExtra').remove();
+	var raw = localStorage.SM_AAm || '';
+	var hasDS = raw && raw !== '-' && (','+raw+',').indexOf(',DS,') !== -1;
+	var ch = localStorage.SM_CH || '';
+	if (!hasDS || ch === 'DW') { return false; }
+	var map = window._wahapediaArmyListMap || {};
+	var url = map.DW || map['DW'];
+	if (!url || window._wahDwArmyFailed) { return false; }
+	if (window._wahDwArmyHtml) { wahInjectDwArmyRows(window._wahDwArmyHtml); return false; }
+	jQuery.get(url).done(function(html) {
+		window._wahDwArmyHtml = html;
+		wahInjectDwArmyRows(html);
+		if (typeof done === 'function') { done(); }
+	}).fail(function() {
+		window._wahDwArmyFailed = true;
+		if (typeof done === 'function') { done(); }
+	});
+	return true;
+};
+function loadArmyList(url, thenFn) {
+	if (!url) {
+		$('.NavWrapper_P').hide();
+		if (typeof thenFn === 'function') { thenFn(); }
+		return;
+	}
+	jQuery.get(url).done(function(html) {
+		applyArmyListHtml(html);
+		if (typeof thenFn === 'function') { thenFn(); }
+	}).fail(function() {
+		$('.NavWrapper_P').hide();
+		if (typeof thenFn === 'function') { thenFn(); }
+	});
+}
+window.loadArmyList = loadArmyList;
+function finishAfterArmyList() {
+	if (typeof window.syncUserSiteSettings === 'function') {
+		window.syncUserSiteSettings();
+	}
+	var afterFilter = function() {
+		if (!window._wahapediaTooltipsReady) {
+			window._wahapediaTooltipsReady = true;
+if ($(window).width() >= 800) {
+	$('.no_tooltip').addClass('tooltip').removeClass('no_tooltip');
+	sidesArr = ['top', 'bottom', 'left', 'right'];
+	}
+else {
+	sidesArr = ['top', 'bottom'];
+	}
+;
+sidesArrButt = ['left'];
+$('.tooltip_').addClass('tooltip').removeClass('tooltip_');
+$('.wTable:visible').each(function (index1, element1) {
+	var trg = true;
+	$(element1).children('.bkg:visible').each(function (index2, element2) {
+		if (trg) {$(element2).addClass('bkg0').removeClass('bkg1')}
+		else {$(element2).addClass('bkg1').removeClass('bkg0')};
+		trg = !trg;
+		if ($(element2).hasClass('bkg_reset')) {trg = true};
+	});
+});
+
+if (!window._wahTooltipLazyBound) {
+	window._wahTooltipLazyBound = true;
+	window._wahTsOpts = {
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'current',
+		maxWidth: 600,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { mouseenter: true, tap: true },
+		triggerClose: { click: true, mouseleave: true, tap: true }
+	};
+	window._wahTsOptsK = {
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'current',
+		maxWidth: 600,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { click: true, tap: true },
+		triggerClose: { click: true, tap: true }
+	};
+	$(document).on('mouseover.wahTTLazy', '.tooltip:not(.tooltipstered)', function(){
+		var el = $(this);
+		if (el.hasClass('tooltipstered') || el.hasClass('tooltipk') || el.hasClass('tooltipLogin')
+			|| el.is('#btnContents, #btnArmyList, .tooltipContents, .tooltipArmyList')) { return; }
+		el.tooltipster(window._wahTsOpts);
+		el.tooltipster('open');
+	});
+	$(document).on('click.wahTTLazyK', '.tooltipk:not(.tooltipstered)', function(){
+		var el = $(this);
+		if (el.hasClass('tooltipstered')) { return; }
+		el.tooltipster(window._wahTsOptsK);
+		el.tooltipster('open');
+	});
+	$(document).on('mouseenter.wahModelName', '.dsModelNameClip', function(){
+		var el = $(this);
+		if (!this || this.scrollWidth <= this.clientWidth + 1) { return; }
+		if (!el.hasClass('tooltipstered')) {
+			var opts = $.extend(true, {}, window._wahTsOpts);
+			opts.triggerOpen = {};
+			el.tooltipster(opts);
+		}
+		try { el.tooltipster('open'); } catch (e) {}
+	});
+}
+if (!$('#btnContents').hasClass('tooltipstered'))
+$('#btnContents').tooltipster({
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+position: 'left',
+restoration: 'current',
+viewportAware: true,
+arrow: false,
+positionTracker: true,
+contentCloning: true,
+repositionOnScroll: false,
+maxWidth: 1100,
+trigger: 'custom',
+triggerOpen: {
+    mouseenter: true,
+    tap: true
+},
+triggerClose: {
+    click: true,
+	 mouseleave: true,
+    tap: true
+}
+});
+if (!$('#btnArmyList').hasClass('tooltipstered'))
+$('#btnArmyList').tooltipster({
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+position: 'left',
+restoration: 'current',
+viewportAware: true,
+arrow: false,
+positionTracker: true,
+contentCloning: true,
+repositionOnScroll: false,
+maxWidth: 1100,
+trigger: 'custom',
+triggerOpen: {
+    mouseenter: true,
+    tap: true
+},
+triggerClose: {
+    click: true,
+	 mouseleave: true,
+    tap: true
+}
+});
+$('.tooltipLogin').not('.tooltipstered').tooltipster({
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+contentCloning: true,
+position: sidesArr,
+restoration: 'current',
+maxWidth: 600,
+viewportAware: true,
+repositionOnScroll: false,
+trigger: 'custom',
+triggerOpen: {
+    click: true,
+    tap: true
+},
+triggerClose: {
+}
+});
+if (typeof window.wahInitCardTips === 'function') { window.wahInitCardTips(); }
+var arrTT = [{tCl:"00001"},{tCl:"00002"},{tCl:"00003"},{tCl:"00004"},{tCl:"00005"},{tCl:"00006"},{tCl:"00007"},{tCl:"00008"},{tCl:"00009"},{tCl:"00010"},{tCl:"00011"},{tCl:"00012"},{tCl:"00013"},{tCl:"00014"},{tCl:"00015"},{tCl:"00016"},{tCl:"00017"},{tCl:"00018"},{tCl:"00019"},{tCl:"00020"},{tCl:"00021"},{tCl:"00022"}];arrTT.forEach(function(item, i, arr) {
+$(document).off('mouseover.wahTT', '.tooltip'+item.tCl).on('mouseover.wahTT', '.tooltip'+item.tCl, function(){
+	var tooltipInstance;
+	if (!$(this).hasClass('tooltipstered')) 
+		{tooltipInstance = $(this).tooltipster({functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},plugins:['sideTip','scrollableTip'],contentCloning:true,position:sidesArr,restoration:'current',maxWidth:600,viewportAware:true,repositionOnScroll:false,trigger:'custom',triggerOpen:{mouseenter:true,tap:true},triggerClose:{click:true,mouseleave:true,tap:true}}); tooltipInstance.tooltipster('open')}
+	});
+$(document).off('click.wahTT', '.tooltipk'+item.tCl).on('click.wahTT', '.tooltipk'+item.tCl, function(){
+	var tooltipInstance;
+	if (!$(this).hasClass('tooltipstered')) 
+		{tooltipInstance = $(this).tooltipster({functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},plugins:['sideTip','scrollableTip'],contentCloning:true,position:sidesArr,restoration:'current',maxWidth:600,viewportAware:true,repositionOnScroll:false,trigger:'custom',triggerOpen:{click:true,tap:true},triggerClose:{click:true,tap:true}}); tooltipInstance.tooltipster('open')}
+	});
+});
+		} else if (typeof window.syncTooltipContent === 'function') {
+			window.syncTooltipContent();
+		}
+
+		if (typeof window.wahTryInjectTooltips === 'function') { window.wahTryInjectTooltips(); }
+	};
+	if (typeof FilterApply === 'function') {
+		FilterApply(true);
+		setTimeout(afterFilter, 0);
+	} else {
+		window._wahFiltersPainted = true;
+		if (typeof UpdateTooltipster === 'function') {
+			UpdateTooltipster(true);
+		}
+		afterFilter();
+	}
+}
+function initAfterNav() {
+	var siteNav = $('#siteNav');
+	var alFile = siteNav.attr('data-armylist-file') || '';
+	var alMapRaw = siteNav.attr('data-armylist-map') || '';
+	window._wahapediaArmyListMap = {};
+	if (alMapRaw) {
+		try { window._wahapediaArmyListMap = JSON.parse(alMapRaw); } catch (e) { window._wahapediaArmyListMap = {}; }
+	}
+	var filterKey = siteNav.attr('data-armylist-filter-key') || '';
+	if (filterKey && window._wahapediaArmyListMap) {
+		var cur = localStorage[filterKey];
+		if (cur && window._wahapediaArmyListMap[cur]) {
+			alFile = window._wahapediaArmyListMap[cur];
+		} else if (window._wahapediaArmyListMap['']) {
+			alFile = window._wahapediaArmyListMap[''];
+		}
+	}
+	if (alFile) {
+		loadArmyList(alFile, finishAfterArmyList);
+	} else {
+		$('.NavWrapper_P').hide();
+		finishAfterArmyList();
+	}
+}
+function applyNavAndInit() {
+	var siteNav = $('#siteNav');
+	if (window._wahapediaNavHtml) {
+		siteNav.html(window._wahapediaNavHtml);
+	}
+	if (typeof wahInitPagefind === 'function') { wahInitPagefind(); }
+	initAfterNav();
+	if (typeof loadErrors === 'function') { loadErrors(); }
+}
+var siteNav = $('#siteNav');
+var navSrc = siteNav.attr('data-nav-src');
+if (navSrc) {
+	if (window._wahapediaNavPromise) {
+		window._wahapediaNavPromise.always(applyNavAndInit);
+	} else {
+		jQuery.get(navSrc).done(function(html) {
+			siteNav.html(html);
+			applyNavAndInit();
+		}).fail(applyNavAndInit);
+	}
+} else {
+	if (typeof wahInitPagefind === 'function') { wahInitPagefind(); }
+	initAfterNav();
+}
+function faqErrataKeepTip(el) {
+	var tipEl = el && el.closest ? el.closest('.tooltipster-base') : null;
+	if (!tipEl || !$.tooltipster || !$.tooltipster.instances) { return; }
+	window._faqErrataTipGuard = Date.now();
+	$.each($.tooltipster.instances(), function(i, inst) {
+		var t = inst.elementTooltip && inst.elementTooltip();
+		if (t && (t === tipEl || $.contains(t, el))) {
+			try { inst.reposition(); } catch (err) {}
+		}
+	});
+	$(tipEl).trigger('mouseenter');
+}
+function faqErrataDoToggle(btn) {
+	var $btn = $(btn);
+	var $sp = $btn.closest('.faqErrataSpoiler');
+	$sp.toggleClass('faqErrataCollapsed');
+	var collapsed = $sp.hasClass('faqErrataCollapsed');
+	$btn.find('.FaqErrataToggleText').text(collapsed ? ($sp.attr('data-show') || 'Show') : ($sp.attr('data-hide') || 'Hide'));
+	faqErrataKeepTip(btn);
+}
+function faqErrataFromEvent(e) {
+	var t = e.target;
+	if (!t || !t.closest) { return null; }
+	return t.closest('.btnFaqErrataToggle') || t.closest('.faqErrataSpoiler');
+}
+function faqErrataStopTipClose(e) {
+	var el = faqErrataFromEvent(e);
+	if (el && el.closest('.tooltipster-base')) { e.stopPropagation(); }
+}
+document.addEventListener('mousedown', faqErrataStopTipClose, true);
+document.addEventListener('touchend', faqErrataStopTipClose, true);
+document.addEventListener('click', function(e) {
+	var t = e.target;
+	var btn = t && t.closest ? t.closest('.btnFaqErrataToggle') : null;
+	if (btn) {
+		e.preventDefault();
+		e.stopPropagation();
+		faqErrataDoToggle(btn);
+		return;
+	}
+	faqErrataStopTipClose(e);
+}, true);
+});
+window.wahTipNode = function(el) {
+	if (!el) { return null; }
+	return el.nodeType ? el : (el[0] || null);
+};
+window.wahTipBox = function(inst) {
+	try { return inst.elementTooltip && inst.elementTooltip(); } catch (e) { return null; }
+};
+window.wahTipOrigin = function(inst) {
+	try { return inst.elementOrigin && inst.elementOrigin(); } catch (e) { return null; }
+};
+window.wahTipIsOpen = function(inst) {
+	try {
+		var s = inst.status();
+		return !!(s && (s.open || s.state === 'appearing' || s.state === 'stable'));
+	} catch (e) { return false; }
+};
+window.wahTipIsAncestorOf = function(inst, node) {
+	var tip = window.wahTipBox(inst);
+	node = window.wahTipNode(node);
+	return !!(tip && node && (tip === node || $.contains(tip, node)));
+};
+if (!window._wahTipMouseBound) {
+	window._wahTipMouseBound = true;
+	document.addEventListener('mousemove', function(e) { window._wahTipLastEl = e.target; }, true);
+}
+window.wahTipPointerOver = function(el) {
+	if (!el) { return false; }
+	var t = window._wahTipLastEl;
+	if (t && (el === t || (el.contains && el.contains(t)))) { return true; }
+	try { return $(el).is(':hover'); } catch (e) { return false; }
+};
+window.wahCloseOtherTooltips = function(opening, origin) {
+	if (!$.tooltipster || !$.tooltipster.instances) { return; }
+	origin = window.wahTipNode(origin);
+	$.each($.tooltipster.instances(), function(i, inst) {
+		if (inst === opening) { return; }
+		if (origin && window.wahTipIsAncestorOf(inst, origin)) { return; }
+		try { inst.close(); } catch (e) {}
+	});
+};
+window.wahTipHasNestedKeep = function(inst) {
+	if (!$.tooltipster || !$.tooltipster.instances) { return false; }
+	var keep = false;
+	$.each($.tooltipster.instances(), function(i, other) {
+		if (other === inst || !window.wahTipIsOpen(other)) { return; }
+		if (window.wahTipIsAncestorOf(inst, window.wahTipOrigin(other))) {
+			keep = true;
+			return false;
+		}
+	});
+	return keep;
+};
+window.wahTipChainHovered = function(inst, seen) {
+	seen = seen || [];
+	if ($.inArray(inst, seen) !== -1) { return false; }
+	seen.push(inst);
+	if (window.wahTipPointerOver(window.wahTipOrigin(inst)) || window.wahTipPointerOver(window.wahTipBox(inst))) {
+		return true;
+	}
+	var nested = false;
+	$.each($.tooltipster.instances(), function(i, other) {
+		if (other === inst || !window.wahTipIsOpen(other)) { return; }
+		if (!window.wahTipIsAncestorOf(inst, window.wahTipOrigin(other))) { return; }
+		if (window.wahTipChainHovered(other, seen)) { nested = true; return false; }
+	});
+	return nested;
+};
+window.wahSweepOrphanTooltips = function() {
+	if (window._wahSweepTipsLock) { return; }
+	if (!$.tooltipster || !$.tooltipster.instances) { return; }
+	window._wahSweepTipsLock = true;
+	try {
+		var doomed = [];
+		$.each($.tooltipster.instances(), function(i, inst) {
+			if (!window.wahTipIsOpen(inst)) { return; }
+			if (window.wahTipChainHovered(inst)) { return; }
+			doomed.push(inst);
+		});
+		$.each(doomed, function(i, inst) { try { inst.close(); } catch (e) {} });
+	} finally {
+		window._wahSweepTipsLock = false;
+	}
+};
+window.wahTipRaiseNested = function(instance, origin) {
+	var node = window.wahTipNode(origin);
+	var z = 9999999;
+	if ($.tooltipster && $.tooltipster.instances) {
+		$.each($.tooltipster.instances(), function(i, inst) {
+			if (inst === instance) { return; }
+			if (!window.wahTipIsAncestorOf(inst, node)) { return; }
+			var box = window.wahTipBox(inst);
+			if (!box) { return; }
+			var pz = parseInt($(box).css('z-index'), 10);
+			if (!isNaN(pz) && pz >= z) { z = pz + 2; }
+		});
+	}
+	var myBox = window.wahTipBox(instance);
+	if (myBox) { $(myBox).css('z-index', z); }
+};
+
+window.wahWrapCgCard = function(html) {
+	if (typeof DOM_Wrap === 'function') { return DOM_Wrap(html || ''); }
+	if (typeof CA7_Wrap === 'function') { return CA7_Wrap(html || ''); }
+	if (typeof WEC_Wrap === 'function') { return WEC_Wrap(html || ''); }
+	if (typeof WBD_Wrap === 'function') { return WBD_Wrap(html || ''); }
+	if (typeof WTM_Wrap === 'function') { return WTM_Wrap(html || ''); }
+	return '<div class="cgCardCA7">' + (html || '') + '</div>';
+};
+window.wahFdCardHtml = function(key) {
+	if (!key || typeof ContentFD === 'undefined' || !ContentFD) { return ''; }
+	var keys = (typeof wahFDKey !== 'undefined' && wahFDKey) ? wahFDKey : [];
+	for (var i = 0; i < keys.length; i++) { if (keys[i] === key) { return ContentFD[i] || ''; } }
+	return '';
+};
+window.wahCardTipOpts = function(initFn) {
+	if (typeof sidesArr === 'undefined') { sidesArr = ['top', 'bottom', 'left', 'right']; }
+	return {
+		functionBefore: function(instance, helper) {
+			if (typeof window.wahRefreshTooltipFromHost === 'function') { window.wahRefreshTooltipFromHost(instance, helper.origin); }
+			if (typeof window.wahCloseOtherTooltips === 'function') { window.wahCloseOtherTooltips(instance, helper.origin); }
+			else { $.each($.tooltipster.instances(), function(i, inst) { if (inst !== instance) { inst.close(); } }); }
+		},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'none',
+		maxWidth: 540,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { mouseenter: true, tap: true },
+		triggerClose: { click: true, mouseleave: true, tap: true },
+		functionInit: initFn
+	};
+};
+window.wahInitCardTips = function() {
+	if (!$.fn || !$.fn.tooltipster) { return; }
+	try { $('.ca7FdPickBtn.tooltipstered, .ca7FdTip.tooltipstered, .DOM_StashTip.tooltipstered').tooltipster('destroy'); } catch (e) {}
+	if (typeof ContentFD !== 'undefined' && ContentFD && ContentFD.length) {
+		$('.ca7FdPickBtn, .ca7FdTip').not('.tooltipstered').tooltipster(window.wahCardTipOpts(function(instance, helper) {
+			var key = $(helper.origin).attr('data-fd');
+			instance.content($('<div class="DOM_StashTipCard"></div>').html(window.wahWrapCgCard(window.wahFdCardHtml(key))));
+		}));
+	}
+	if ($('.DOM_StashTip').length) {
+		$('.DOM_StashTip').not('.tooltipstered').tooltipster(window.wahCardTipOpts(function(instance, helper) {
+			var el = $(helper.origin);
+			var k = el.attr('data-k');
+			var i = parseInt(el.attr('data-i'), 10);
+			var arr = (k === 'bh') ? (typeof ContentBH !== 'undefined' ? ContentBH : [])
+				: (k === 'bs') ? (typeof ContentBS !== 'undefined' ? ContentBS : [])
+				: (typeof ContentRL !== 'undefined' ? ContentRL : []);
+			instance.content($('<div class="DOM_StashTipCard"></div>').html(window.wahWrapCgCard(arr[i] || '')));
+		}));
+	}
+};
+function wahFitCardTooltip(instance) {
+	var tip = instance && instance.elementTooltip && instance.elementTooltip();
+	if (!tip) return;
+	var $tip = $(tip);
+	if (!$tip.find('.cgCardCA7, .cgCardLCA, .DOM_StashTipCard').length) return;
+	var cap = $tip.height();
+	if (!(cap > 0)) return;
+	$tip.css('min-height', 0);
+	$tip.children('.tooltipster-box').css({minHeight: 0, flex: '1 1 0%', overflow: 'hidden', maxHeight: cap + 'px'});
+	$tip.find('.tooltipster-content').css({
+		minHeight: 0,
+		maxHeight: cap + 'px',
+		overflowY: 'auto',
+		overflowX: 'hidden',
+		boxSizing: 'border-box',
+		webkitOverflowScrolling: 'touch'
+	});
+}
+$.tooltipster.setDefaults({
+arrow: true,
+delay: [200, 200],
+interactive: true,
+functionReady: function(instance, helper) {
+	if (typeof window.ChangeShowFAQErrata === 'function') { window.ChangeShowFAQErrata(); }
+	if (typeof window.wahTipRaiseNested === 'function') { window.wahTipRaiseNested(instance, helper.origin); }
+	if (!instance._wahCloseBound) {
+		instance._wahCloseBound = true;
+		instance.on('close', function(event) {
+			if (Date.now() - (window._faqErrataTipGuard || 0) < 500) { event.stop(); return; }
+			if (event.event && event.event.target && $(event.event.target).closest('.faqErrataSpoiler, .btnFaqErrataToggle').length) { event.stop(); return; }
+			if (typeof window.wahTipHasNestedKeep === 'function' && window.wahTipHasNestedKeep(instance)) { event.stop(); }
+		});
+	}
+	if (typeof wahFitCardTooltip === 'function') {
+		if (!instance._wahCardFitBound) {
+			instance._wahCardFitBound = true;
+			instance.on('repositioned', function(){ wahFitCardTooltip(instance); });
+		}
+		wahFitCardTooltip(instance);
+		requestAnimationFrame(function(){ wahFitCardTooltip(instance); });
+	}
+},
+functionAfter: function() {
+	if (typeof window.wahSweepOrphanTooltips === 'function') { window.wahSweepOrphanTooltips(); }
+},
+theme: ['tooltipster-noir', 'tooltipster-noir-customized']
+});
+</script>
+<script type="text/javascript">
+var touchHover = function() {
+    $('.tooltip, .tooltipLogin').on('touchstart', function(e) {
+          e.preventDefault();
+          return false;
+    });
+};
+$(document).ready(function() { touchHover(); });
+</script>
+</head>
+
+<body>
+<!--noindex-->
+
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-3",
+		"renderTo": "yandex_rtb_R-A-3376916-3",
+		"type": "feed"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-2",
+		"type": "fullscreen",
+		"platform": "desktop"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-1",
+		"type": "fullscreen",
+		"platform": "touch"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-5",
+		"type": "floorAd",
+		"platform": "touch"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-6",
+		"type": "floorAd",
+		"platform": "desktop"
+	})
+})
+}});</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')=='turn_it_off') {
+	var oldlink = document.getElementsByTagName("link").namedItem('magnus_did_what');
+	oldlink.href = "/kill-team3/css/magnus_did1.css";
+}
+});
+</script>
+<div id="wrapper2">
+<div id="wrapper">
+<div class="noprint">
+<div id="siteNav" data-nav-src="/kill-team3/nav.html"></div>
+</div>
+<h1 class="page_header"><span class="page_header_span">Universal Equipment</span></h1>
+<div class="noprint">
+
+</div>
+<!--/noindex-->
+<div id="wahMainContent">
+<p><b>The following equipment options are available to all kill teams, alongside their faction equipment. You cannot select each option more than once per battle.</b></p>
+<div class="BreakInsideAvoid frameStackGap frameDark Corner11" style="padding:2px; background:#c54c21;max-width:390px;display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden"><div style="padding:14px;min-width:0;max-width:100%;width:100%;box-sizing:border-box;background:linear-gradient(225deg, transparent 13px, #191b1c 0)"><div class="contentsBody contentsFont"><div class="contents_header">Contents</div><div class="mw3 i10 ATln"><a href="#Books" class="cnClrInv"><span class="topLevel">Books</span></a></div><div class="mw3 i10 ATln"><a href="#Universal-Equipment" class="cnClrInv"><span class="topLevel">Universal Equipment</span></a></div></div></div></div>
+<div><br></div>
+<a name="Books"></a>
+<h2 id="Books">Books</h2>
+<table bordercolor="#888" cellspacing="0" style="margin-top:4px;border-collapse:collapse;border-color:rgb(136,136,136);border-width:0px"><tbody><tr><td style="border:0" onclick="toggleShowHistory()" colspan="5">
+<div id="btnShowHistory"><div class="img-inv showHistory_img"></div><div id="btnShowHistoryText">Show History</div></div>
+</td></tr><tr style="border-bottom:1px solid #888"><td style="text-align:left" class="WD_name_width"><b>Book</b></td><td style="text-align:center;width:160px"><b>Kind</b></td><td style="text-align:center;width:60px"><b>Edition</b></td><td style="text-align:center;width:95px"><b>Version</b></td><td style="text-align:right; width:130px"><b>Last update</b></td></tr>
+<tr class="book_tight"><td colspan="5">&nbsp;<img src="/kill-team3/img/expansions/UniversalEquipment.png"class="book_img"> Universal Equipment</td></tr>
+<tr class=""><td style="text-align:left;max-width:320px"><span class="book_wide">&nbsp;<img src="/kill-team3/img/expansions/UniversalEquipment.png"class="book_img"> Universal Equipment</span></td><td style="vertical-align:middle;text-align:center;width:160px">Supplement</td><td style="vertical-align:middle;text-align:center;width:60px">3</td><td style="vertical-align:middle;text-align:center;width:95px">November ’26</td><td style="vertical-align:middle;text-align:right;width:130px"><a target="_blank" href="https://assets.warhammer-community.com/eng_02-12_kt_key_downloads_universal_equipment-nyrjml8iwn-h7nplz9nod.pdf" class="book_last_update">December 2026</a></td></tr><tr style="display:none" class="elShowHistory "><td colspan="2"></td><td style="vertical-align:middle;text-align:center;width:60px">3</td><td style="vertical-align:middle;text-align:center;width:95px">January ’26</td><td style="vertical-align:middle;text-align:right;width:130px"><a target="_blank" href="https://assets.warhammer-community.com/eng_28-01_kt_universal_equipment-bpc0wzzhk6-vilyhiv7kk.pdf" class="book_last_update">January 2026</a></td></tr><tr style="display:none" class="elShowHistory "><td colspan="2"></td><td style="vertical-align:middle;text-align:center;width:60px">3</td><td style="vertical-align:middle;text-align:center;width:95px">January ’26</td><td style="vertical-align:middle;text-align:right;width:130px"><a target="_blank" href="https://assets.warhammer-community.com/eng_17-06_kill_team_key_downloads_universal_equipment-prsd0j8pih-ikfmigl0za.pdf" class="book_last_update">June 2026</a></td></tr><tr style="display:none" class="elShowHistory "><td colspan="2"></td><td style="vertical-align:middle;text-align:center;width:60px">3</td><td style="vertical-align:middle;text-align:center;width:95px">October ’26</td><td style="vertical-align:middle;text-align:right;width:130px"><a target="_blank" href="https://assets.warhammer-community.com/eng_28-10_kill_team_key_downloads_universal_equipment-oz2irjwu3t-dj0aczxjeo.pdf" class="book_last_update">October 2026</a></td></tr>
+</tbody></table>
+<script>
+function toggleShowHistory() {
+  const elements = document.getElementsByClassName("elShowHistory");
+  const btn = document.getElementById("btnShowHistoryText");
+  const wrap = document.getElementById("btnShowHistory");
+  const isHidden = elements[0].style.display === "none";
+  for (let i = 0; i < elements.length; i++) {
+    if (isHidden) {
+      elements[i].style.display = "table-row";
+    } else {
+      elements[i].style.display = "none";
+    }
+  }
+  btn.textContent = isHidden ? "Hide History" : "Show History";
+  if (wrap) {
+    if (isHidden) {wrap.classList.add("btnShowHistoryHide");}
+    else {wrap.classList.remove("btnShowHistoryHide");}
+  }
+}
+</script>
+
+<div><br></div>
+<div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>Does an operative need to be inside a <span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">portable</span> <span class="tt kwbu">barricade</span></span> to be connected to it and gain cover?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">Yes.</div></td></tr></tbody></table></div>
+<div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>When an operative is being shot with a weapon that has the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">2</span></span> weapon rule, can I use the effects of a <span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">smoke</span> <span class="tt kwbu">grenade</span></span>from universal equipment to reduce it to <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span>, then another rule that worsens the Piercing weapon rule by 1 (e.g. <a class="kwbOne" href="/kill-team3/kill-teams/deathwatch/#Deathwatch-Aegis-Veteran"><span class="kwb kwbo">AEGIS</span></a> Storm Shield) to ignore the Piercing weapon rule entirely?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">Yes.</div></td></tr></tbody></table></div>
+<div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>Can I place a <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">ladder</span></span> wholly within my territory against terrain that’s on the centreline?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">Yes.</div></td></tr></tbody></table></div>
+<div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>Can I <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climb</span></span> a <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">ladder</span></span> if there are no other climbable parts of terrain within 1" of my operative to a vantage that’s over 3" above that operative?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">Yes.</div></td></tr></tbody></table></div>
+<div class="faq BreakInsideAvoid"><table width="100%" border="0" bordercolor="#888" cellspacing="0" cellpadding="4"><tr class="faq_Q_line"><td align="center" class="faq_Q">Q:</td><td><i>Can an operative continue the same <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climb</span></span> after a <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">ladder</span></span> is no longer within its <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> and still reduce the vertical distance it climbed with the <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">ladder</span></span> (e.g. to reach the highest level of the <a href="/kill-team3/the-rules/killzones/#KILLZONE:-VOLKUS">Killzone: Volkus</a> large stronghold from the outside)?</i></td></tr><tr><td align="center" class="faq_A">A:</td><td><div style="margin-top:1px">No.</div></td></tr></tbody></table></div>
+
+<div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-105"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(105)});</script><div id="yandex_rtb_R-A-3376916-7"></div>
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-7",
+		"renderTo": "yandex_rtb_R-A-3376916-7"
+	})
+})
+}});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div>
+<a name="Universal-Equipment"></a><h3 id="Universal-Equipment" class="outline_header">Universal Equipment</h3><div class="Columns2"><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X AMMO CACHE</span></div><p class="ShowFluff stratLegend2">Whether stockpiles deliberately set out for warriors to access quickly, or the abandoned munitions of the slain, these caches can prove vital for a swift reload in the heat of battle.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueAmmoCache.png" style="padding:0 8px 8px 0"></div></div>Before the battle, you can set up one of your Ammo Cache <a href="/kill-team3/the-rules/core-rules/#Markers">markers</a> wholly within your territory. Friendly operatives can perform the following <a href="/kill-team3/the-rules/core-rules/#Actions">mission action</a> during the battle.<div style="clear:both"></div><br><div class="stratWrapper BreakInsideAvoid"><div class="BreakInsideAvoid  Corner24" style="max-width:100%;width:100%;box-sizing:border-box;min-width:0;"><div class="Corner24_in"><h3 class="h_actions">AMMO RESUPPLY<span>0AP</span></h3><div><div class="actionEffect">One of your Ammo Cache markers the active operative controls is used during this turning point.</div><br><div class="actionEffect">Until the start of the next turning point, whenever this operative is shooting with a weapon from its datacard, you can re-roll one of your attack dice.</div><br><div class="actionConditions">An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, if that marker isn’t yours, or if that marker has been used this turning point.</div></div></div></div></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X RAZOR WIRE</span></div><p class="ShowFluff stratLegend2">Spooled rapidly out and affixed to jutting posts, razor wire acts as an easily deployed barrier and a painful deterrent to enemy operatives seeking to attack along particular routes.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueRazorWire.png" style="padding:0 8px 8px 0"></div></div>Razor wire is <a href="/kill-team3/the-rules/killzones/#Exposed">Exposed</a> and Obstructing terrain. Before the battle, you can set it up wholly within your territory, on the killzone floor and more than 2" from other equipment terrain features, access points and <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain.<br><br><b>Obstructing:</b> Whenever an operative would cross over this terrain feature within 1" of it, treat the distance as an additional 1".<div style="clear:both"></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X COMMS DEVICE</span></div><p class="ShowFluff stratLegend2">Communications devices can be swiftly hijacked and employed to coordinate operations or call in support during a firefight.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueCommsDevice.png" style="padding:0 8px 8px 0"></div></div>Before the battle, you can set up one of your Comms Device <a href="/kill-team3/the-rules/core-rules/#Markers">markers</a> wholly within your territory. While a friendly operative controls this marker, add 3" to the distance requirements of its <b>SUPPORT</b> rules that refer to friendly operatives (e.g. ‘select one friendly operative within 6"’ would be 9" instead). Note that you cannot benefit from your opponent’s Comms Device markers.<div style="clear:both"></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X MINES</span></div><p class="ShowFluff stratLegend2">The battlefields of the 41st Millennium are plagued by myriad types of mine, from simple frag charges to monofilament web-snares and microplasma charges. Ultimately, all serve a similar, horrible purpose.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueMines.png" style="padding:0 8px 8px 0"></div></div>Before the battle, you can set up one of your Mines <a href="/kill-team3/the-rules/core-rules/#Markers">markers</a> wholly within your territory and more than 2" from other markers, access points and <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain. The first time that marker is within an operative’s <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span>, remove that marker and inflict D3+3 damage on that operative.<div style="clear:both"></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>2X LIGHT BARRICADES</span></div><p class="ShowFluff stratLegend2">Designed to be lugged into place and then deployed by operatives and combat engineers, these barriers are proof against small arms fire.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueLightBarricades.png" style="padding:0 8px 8px 0"></div></div>Light barricades are <a href="/kill-team3/the-rules/killzones/#Light">Light</a> terrain, except the feet, which are <a href="/kill-team3/the-rules/killzones/#Insignificant">Insignificant</a> and <a href="/kill-team3/the-rules/killzones/#Exposed">Exposed</a>. Before the battle, you can set up any of them wholly within your territory, on the <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">killzone</span> <span class="tt kwbu">floor</span></span> and more than 2" from other equipment terrain features, access points and <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain.<div style="clear:both"></div><div class=" img-opa"><img border="0" src="/kill-team3/img/Example_Barricade.png" style="margin:0px"></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X HEAVY BARRICADE</span></div><p class="ShowFluff stratLegend2">A redoubtable slab of plasteel and adamantine, this layered protective barrier provides shelter amidst the fiercest firefights.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueHeavyBarricade.png" style="padding:0 8px 8px 0"></div></div>A heavy barricade is <a href="/kill-team3/the-rules/killzones/#Heavy">Heavy</a> terrain. Before the battle, you can set it up wholly within 4" of your drop zone, on the <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">killzone</span> <span class="tt kwbu">floor</span></span> and more than 2" from other equipment terrain features, access points and <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain.<div style="clear:both"></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>2X LADDERS</span></div><p class="ShowFluff stratLegend2">Carried into battle in their compacted forms, these ladders provide a rapid route of ingress to strongholds, or access to vital vantage points.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueLadder.png" style="padding:0 8px 8px 0"></div></div>Ladders are <a href="/kill-team3/the-rules/killzones/#Insignificant">Insignificant</a> and <a href="/kill-team3/the-rules/killzones/#Exposed">Exposed</a> terrain. Before the battle, you can set up any of them as follows:<br><div style="padding-left:100px;"><ul><li>Wholly within your territory.</li><li>Upright against terrain that’s at least 2" tall.</li><li>More than 2" from other equipment terrain features.</li><li>More than 1" from doors and access points.</li></ul></div><br>In addition, an operative can either move through ladders as if they aren’t there (but cannot finish on them), or <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climb</span></span> them. Once per action, whenever an operative is <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climbing</span></span> the terrain feature a ladder is placed against, treat the vertical distance as 1" if the ladder is within that operative’s <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> during that entire climb. Note that if an operative then continues climbing another terrain feature during that action (including another ladder), that distance is determined as normal.<div style="clear:both"></div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueLadder2.png" style="margin:0px"></div></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X PORTABLE BARRICADE</span></div><p class="ShowFluff stratLegend2">A suppression shield with armoured feet that provides mobile cover.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/uePortableBarricade.png" style="padding:0 8px 8px 0"></div></div>A portable barricade is <a href="/kill-team3/the-rules/killzones/#Light">Light</a>, Protective and Portable terrain, except the feet which are <a href="/kill-team3/the-rules/killzones/#Insignificant">Insignificant</a> and <a href="/kill-team3/the-rules/killzones/#Exposed">Exposed</a>. Before the battle, you can set it up wholly within your territory, on the <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">killzone</span> <span class="tt kwbu">floor</span></span> and more than 2" from other equipment terrain features, access points and <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain.<br><br><b>Protective:</b> While an operative is in <a href="/kill-team3/the-rules/core-rules/#Cover">cover</a> from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).<br><br><b>Portable:</b> This terrain feature only provides cover while an operative is connected to it and if the shield is <a href="/kill-team3/the-rules/core-rules/#Intervening">intervening</a> (ignore its feet). Operatives connected to the inside of it can perform the following unique <a href="/kill-team3/the-rules/core-rules/#Actions">action</a> during the battle.<div style="clear:both"></div><br><div class="stratWrapper BreakInsideAvoid"><div class="BreakInsideAvoid  Corner24" style="max-width:100%;width:100%;box-sizing:border-box;min-width:0;"><div class="Corner24_in"><h3 class="h_actions">MOVE WITH BARRICADE <span>1AP</span></h3><div><div class="actionEffect">The same as the <b><span class="tooltip00002" data-tooltip-content="#tooltip_content00002"><span class="tt kwbu">Reposition</span></span></b> action, except the active operative can move no more than its Move stat minus 2" and cannot <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climb</span></span>, <span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">drop</span></span>, <span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">jump</span></span> or use any kill team’s rules that remove it and set it back up again (e.g. <span class="fkwb">HEARTHKYN SALVAGER<span class="fskull"></span></span> <span class="kwb">FLY</span>, <span class="fkwb">MANDRAKE<span class="fskull"></span></span> <span class="kwb">SHADOW PASSAGE</span>).</div><br><div class="actionEffect">Before this operative moves, remove the portable barricade it’s connected to. After it moves, set up the portable barricade so it’s connected again, but the portable barricade cannot be set up within 2" of other equipment terrain features, access points or <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain. If this is not possible, the portable barricade is not set up again.</div><br><div class="actionConditions">This action is treated as a Reposition action. An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, or during the same <a href="/kill-team3/the-rules/core-rules/#Firefight-Phase">activation</a> in which it performed the <b><span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">Fall</span> <span class="tt kwbu">Back</span></span></b> or <b><span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">Charge</span></span></b> action.</div></div></div></div></div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/uePortableBarricade2.png" style="margin:0px"></div></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>UTILITY GRENADES</span></div><p class="ShowFluff stratLegend2">From neuro-suppressant psybombs to smoke-belching chemical charges, grenades of this sort can suppress the enemy and be the difference between life and death.</p><div>When you select this equipment, select two utility grenades (2 smoke, 2 stun, or 1 smoke and 1 stun). Each selection is a unique <a href="/kill-team3/the-rules/core-rules/#Actions">action</a> your operatives can perform, but your kill team can only perform that action a total number of times during the battle equal to your selection.<br><br><div class="stratWrapper BreakInsideAvoid"><div class="BreakInsideAvoid  Corner24" style="max-width:100%;width:100%;box-sizing:border-box;min-width:0;"><div class="Corner24_in"><h3 class="h_actions">SMOKE GRENADE <span>1AP</span></h3><div><div class="actionEffect">Place one of your Smoke Grenade <a href="/kill-team3/the-rules/core-rules/#Markers">markers</a> within 6" of this operative. It must be <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to this operative, or on <a href="/kill-team3/the-rules/killzones/#Vantage">Vantage</a> terrain of a terrain feature that’s visible to this operative. The marker creates an area of smoke 1" horizontally and unlimited height vertically from (but not below) it.</div><br><div class="actionEffect">While an operative is wholly within an area of smoke, it’s <a href="/kill-team3/the-rules/core-rules/#Obscured">obscured</a> to operatives more than 2" from it, and vice versa. In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">2</span></span> or <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">Crits</span> <span class="tt kwbu">2</span></span> weapon rule have the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span> or <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">Crits</span> <span class="tt kwbu">1</span></span> weapon rule (respectively) instead, unless they’re within 2" of each other</div><br><div class="actionEffect">In the <a href="/kill-team3/the-rules/core-rules/#2.-Ready">Ready step</a> of the next <a href="/kill-team3/the-rules/core-rules/#Strategy-Phase">Strategy phase</a>, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).</div><br><div class="actionConditions">An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, or if you have reached the total number of times your kill team can perform it.</div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueSmokeGrenade.png" style="margin:0px"></div></div></div></div></div></div><div class="stratWrapper BreakInsideAvoid"><div class="BreakInsideAvoid  Corner24" style="max-width:100%;width:100%;box-sizing:border-box;min-width:0;"><div class="Corner24_in"><h3 class="h_actions">STUN GRENADE <span>1AP</span></h3><div><div class="actionEffect">Select one enemy operative <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to and within 6" of this operative. That operative and each other operative within 1" of it takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, or a 2+ if it’s a <span class="tooltip00015" data-tooltip-content="#tooltip_content00015"><span class="tt kwbu">valid</span> <span class="tt kwbu">target</span></span> to this operative, subtract 1 from its APL stat until the end of its next <a href="/kill-team3/the-rules/core-rules/#Firefight-Phase">activation</a>.</div><br><div class="actionConditions">An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, or if you have reached the total number of times your kill team can perform it.</div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueStunGrenade.png" style="margin:0px"></div></div></div></div></div></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>EXPLOSIVE GRENADES</span></div><p class="ShowFluff stratLegend2">A variety of offensive grenades are employed by the forces of the 41st Millennium. These range from simple fragmentation grenades to plasma and gravitic concussion grenades, while even more exotic devices are used to crack open enemy armour.</p><div>When you select this equipment, select two explosive grenades (2 frag, 2 krak, or 1 frag and 1 krak). Each selection is a ranged weapon your operatives can use, but your kill team can only use that weapon a total number of times during the battle equal to your selection.<br><br><div style="height:8px"></div><div><table class="wTable_relic" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td style="width: 300px;"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td></tr><tbody class=" bkg"><tr class=""><td class="wsDataRanged"></td><td class="pad2626"><span>Frag grenade</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">4+</div></td><td><div class="ct pad2626">2/4</div></td></tr><tr><td colspan="5"><br><div class="wTable1">WR</div></td></tr><tr><td colspan="2" style="vertical-align:middle;"><div class="pad2626"><span class="tooltip00018" data-tooltip-content="#tooltip_content00018"><span class="tt kwbu">Range</span> <span class="tt kwbu">6"</span></span>, <span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Blast</span> <span class="tt kwbu">2"</span></span>, <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Saturate</span></span></div></td></tr></tbody></tbody></table></div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueFragGrenade.png" style="margin:0px"></div></div><br><div style="height:8px"></div><div><table class="wTable_relic" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td style="width: 300px;"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td></tr><tbody class=" bkg"><tr class=""><td class="wsDataRanged"></td><td class="pad2626"><span>Krak grenade</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">4+</div></td><td><div class="ct pad2626">4/5</div></td></tr><tr><td colspan="5"><br><div class="wTable1">WR</div></td></tr><tr><td colspan="2" style="vertical-align:middle;"><div class="pad2626"><span class="tooltip00018" data-tooltip-content="#tooltip_content00018"><span class="tt kwbu">Range</span> <span class="tt kwbu">6"</span></span>, <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span>, <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Saturate</span></span></div></td></tr></tbody></tbody></table></div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueKrakGrenade.png" style="margin:0px"></div></div></div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>BREACHING CHARGE</span></div><p class="ShowFluff stratLegend2">This explosive device can blast a tactical insertion point through even the most formidable bulkhead or bunker wall.</p><div>Once per battle, when a friendly operative performs the <span class="tooltip00022" data-tooltip-content="#tooltip_content00022"><span class="tt kwbu">Breach</span></span> action, you can use this rule. If you do, that operative can perform that action for 1 less AP (to a minimum of 1AP) as though it had the word ‘breach marker’ on its datacard. </div></div></div>
+<!--noindex--><div class="tooltip_templates"><span id="tooltip_contentLoginForm"><form action="/login.php" method="POST" id="disable-ads">
+<div class="lfWrapper">
+<button type="button" class="lfClose" id="btnCloseLogin" aria-label="Close"></button>
+<h4 style="padding-bottom:6px">Disable Ads</h4>
+<label class="lfLabel" for="email" id="email">E-mail:</label> <input id="user-text-field" type="email" class="lfInput_w lfInput" autocomplete="username" name="email" id="email" value="" />
+<br><div><label class="lfLabel" for="passcode" type="password">Pin code:</label> <input id="password-text-field" type="password" autocomplete="current-password" style="width:68px" class="lfInput" name="passcode" value="" /> <button class="lfButton" id="btnDisableAds">Disable Ads</button></div>
+<input type="text" style="display:none"  name="g-recaptcha-response" id="captcha-box"></input>
+<button class="lfDisableAds" id="btnGetPin">Get new pin code</button>
+<br><a href="https://boosty.to/wahapedia">Boosty</a> subscribers may disable ads:
+<br>1. Enter e-mail you have used to login on Boosty.
+<br>2. Press <b>Get new pin code</b> button (if you don’t have it already)
+<br>3. Enter pin code.
+<br>
+<br><i>Note that login database updated once a day. So, if you are a new booster - try tomorrow. And thank you!</i>
+</div>
+</form></span></div><div class="tooltip_templates"><span id="tooltip_content00001"><div class="tooltip_header">Killzone Floor</div><a href="/kill-team3/the-rules/core-rules/#Killzone-Floor"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+The killzone floor is the lowest level of the <a href="/kill-team3/the-rules/killzones/#KILLZONES">killzone</a> (i.e. the game board). Anything that’s on a <a href="/kill-team3/the-rules/core-rules/#Markers">marker</a> that’s on the killzone floor is also on the killzone floor.
+</span></div><div class="tooltip_templates"><span id="tooltip_content00002"><h2 class="h_actions_ds"><span>Reposition<a href="/kill-team3/the-rules/core-rules/#Reposition"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">Move the active operative up to its Move stat to a location it can be placed. This must be done in one or more straight-line increments, and increments are always rounded up to the nearest inch.</div><br><div class="actionEffect">It cannot move within <a href="/kill-team3/the-rules/core-rules/#Control-Range">control range</a> of an enemy operative, unless one or more other friendly operatives are already within control range of that enemy operative, in which case it can move within control range of that enemy operative but cannot finish the move there.</div><br><div class="actionConditions">An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the <b>Fall Back</b> or <b>Charge</b> action.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00003"><div class="tooltip_header">Climbing</div><a href="/kill-team3/the-rules/killzones/#Climbing"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+An operative must be within 1" horizontally and 3" vertically of terrain that’s <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to them to climb it. Each climb is treated as a minimum of 2" vertically (e.g. a 1" distance is treated as 2").
+</span></div><div class="tooltip_templates"><span id="tooltip_content00004"><div class="tooltip_header">Dropping</div><a href="/kill-team3/the-rules/killzones/#Dropping"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Operatives drop down when they move off terrain or after they’ve jumped. Ignore 2" of vertical distance that they drop during each action. This means a vertical drop of 2" or less is ignored. If they drop multiple times during an action, only 2" total is ignored, not 2" from each drop.
+</span></div><div class="tooltip_templates"><span id="tooltip_content00005"><div class="tooltip_header">Jumping</div><a href="/kill-team3/the-rules/killzones/#Jumping"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Operatives can jump from <a href="/kill-team3/the-rules/killzones/#Vantage">Vantage</a> terrain higher than 2" from the <a href="/kill-team3/the-rules/core-rules/#Killzone-Floor">killzone floor</a> when they move off it. You can move them up to 4" horizontally from the edge when they jump, done like any other move except in one straight-line increment. The operative must then <a href="/kill-team3/the-rules/killzones/#Dropping">drop</a> or <a href="/kill-team3/the-rules/killzones/#Climbing">climb</a> from there.<br>When jumping from Vantage terrain, if there is a terrain part such as a rampart at the edge the operative would jump from, the operative must climb it first then jump from the highest point it must climb over. When jumping to a terrain feature, you can ignore its height difference of 1" or less, including its rampart (if any). However, when jumping from a terrain feature, if it has a rampart, you must <a href="/kill-team3/the-rules/killzones/#Climbing">climb</a> it first.
+</span></div><div class="tooltip_templates"><span id="tooltip_content00006"><div class="tooltip_header">Control Range</div><a href="/kill-team3/the-rules/core-rules/#Control-Range"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Many rules relate to control range such as moving, fighting and using <a href="/kill-team3/the-rules/core-rules/#Cover">cover</a>. Something is within an operative’s control range if it’s <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to and within 1" of that operative.<br><br>Control range between operatives is mutual, therefore operatives are within each other’s control range if one of them is visible to and within 1" of the other.<br><br><div style="display:flex; justify-content:center; align-items:center;"><div class=" img-opa" style="clear:both;display:flex;justify-content:center;align-items:center;"><img border="0" src="/kill-team3/img/ControlRange.png" style="margin:0px"></div></div><i>Operatives A and B are within each other’s control range.<br><br>The terrain is within both operative B and C’s control range.<br><br>Because of the terrain, operative B is not visible to operative C, and vice versa, therefore they are not within each other’s control range.</i><br><br><div class="BreakInsideAvoid  Corner23">Imagine control range as an area of interaction the operative has with things close to it.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00007"><h2 class="h_actions_ds"><span>Fall Back<a href="/kill-team3/the-rules/core-rules/#Fall-Back"><div class="tooltip_link_white"></div></a></span><span>2AP</span></h2>
+<div class="actionEffect">The same as the <b>Reposition</b> action, except the active operative can move within <a href="/kill-team3/the-rules/core-rules/#Control-Range">control range</a> of an enemy operative, but cannot finish the move there.</div><br><div class="actionConditions">An operative cannot perform this action unless an enemy operative is within its control range. It cannot perform this action during the same activation in which it performed the <b>Reposition</b> or <b>Charge</b> action.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00008"><h2 class="h_actions_ds"><span>Charge<a href="/kill-team3/the-rules/core-rules/#Charge"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">The same as the <b>Reposition</b> action, except the active operative can move an additional 2".</div><br><div class="actionEffect">It can move, and must finish the move, within <a href="/kill-team3/the-rules/core-rules/#Control-Range">control range</a> of an enemy operative. If it moves within control range of an enemy operative that no other friendly operatives are within control range of, it cannot leave that operative’s control range.</div><br><div class="actionConditions">An operative cannot perform this action while it has a <a href="/kill-team3/the-rules/core-rules/#Conceal">Conceal</a> order, if it’s already within control range of an enemy operative, or during the same activation in which it performed the <b>Reposition</b>, <b>Dash</b> or <b>Fall Back</b> action.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00009"><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>1X PORTABLE BARRICADE</span></div><p class="ShowFluff stratLegend2">A suppression shield with armoured feet that provides mobile cover.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/uePortableBarricade.png" style="padding:0 8px 8px 0"></div></div>A portable barricade is <a href="/kill-team3/the-rules/killzones/#Light">Light</a>, Protective and Portable terrain, except the feet which are <a href="/kill-team3/the-rules/killzones/#Insignificant">Insignificant</a> and <a href="/kill-team3/the-rules/killzones/#Exposed">Exposed</a>. Before the battle, you can set it up wholly within your territory, on the <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">killzone</span> <span class="tt kwbu">floor</span></span> and more than 2" from other equipment terrain features, access points and <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain.<br><br><b>Protective:</b> While an operative is in <a href="/kill-team3/the-rules/core-rules/#Cover">cover</a> from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).<br><br><b>Portable:</b> This terrain feature only provides cover while an operative is connected to it and if the shield is <a href="/kill-team3/the-rules/core-rules/#Intervening">intervening</a> (ignore its feet). Operatives connected to the inside of it can perform the following unique <a href="/kill-team3/the-rules/core-rules/#Actions">action</a> during the battle.<div style="clear:both"></div><br><div class="stratWrapper BreakInsideAvoid"><div class="BreakInsideAvoid  Corner24" style="max-width:100%;width:100%;box-sizing:border-box;min-width:0;"><div class="Corner24_in"><h3 class="h_actions">MOVE WITH BARRICADE <span>1AP</span></h3><div><div class="actionEffect">The same as the <b><span class="tooltip00002" data-tooltip-content="#tooltip_content00002"><span class="tt kwbu">Reposition</span></span></b> action, except the active operative can move no more than its Move stat minus 2" and cannot <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climb</span></span>, <span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">drop</span></span>, <span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">jump</span></span> or use any kill team’s rules that remove it and set it back up again (e.g. <span class="fkwb">HEARTHKYN SALVAGER<span class="fskull"></span></span> <span class="kwb">FLY</span>, <span class="fkwb">MANDRAKE<span class="fskull"></span></span> <span class="kwb">SHADOW PASSAGE</span>).</div><br><div class="actionEffect">Before this operative moves, remove the portable barricade it’s connected to. After it moves, set up the portable barricade so it’s connected again, but the portable barricade cannot be set up within 2" of other equipment terrain features, access points or <a href="/kill-team3/the-rules/killzones/#Accessible">Accessible</a> terrain. If this is not possible, the portable barricade is not set up again.</div><br><div class="actionConditions">This action is treated as a Reposition action. An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, or during the same <a href="/kill-team3/the-rules/core-rules/#Firefight-Phase">activation</a> in which it performed the <b><span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">Fall</span> <span class="tt kwbu">Back</span></span></b> or <b><span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">Charge</span></span></b> action.</div></div></div></div></div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/uePortableBarricade2.png" style="margin:0px"></div></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_content00010"><div class="tooltip_header">Piercing x</div><div style="clear:both"></div>The defender collects x less defence dice, e.g. Piercing 1. If the rule is Piercing Crits x, this only comes into effect if you retain any critical successes.</span></div><div class="tooltip_templates"><span id="tooltip_content00011"><div class="BreakInsideAvoid"  style="""><table border="0" bordercolor="#888" cellpadding="4" cellspacing="0" style="border-collapse:collapse;border-width:0px"><tbody><tr><td><table class=" customTable" border="1" bordercolor="#888" cellpadding="4" style="border-collapse:collapse;border-color:#888888;border-width:0px"><tbody><tr><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:bottom;width:160px;height:0px;"><div class=" img-opa"><img border="0" src="/kill-team3/img/EngageToken.png" style="margin:0px"></div></td><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:top;width:640px;height:0px;"><b>Engage:</b> The operative can perform <a href="/kill-team3/the-rules/core-rules/#Actions">actions</a> as normal and can counteract.</td></tr></tbody></table></td></tr></tbody></table></div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00012"><h2 class="h_actions_ds"><span>Shoot<a href="/kill-team3/the-rules/core-rules/#Shoot"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">Shoot with the active operative by following the <a href="/kill-team3/the-rules/core-rules/#1.-Select-Weapon">sequence below</a>. The active operative’s player is the attacker. The selected enemy operative’s player is the defender.</div><br><div class="actionConditions">An operative cannot perform this action while it has a <a href="/kill-team3/the-rules/core-rules/#Conceal">Conceal</a> order, or while within <a href="/kill-team3/the-rules/core-rules/#Control-Range">control range</a> of an enemy operative.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00013"><div class="tooltip_header">Counteract</div><a href="/kill-team3/the-rules/core-rules/#Counteract"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+When you would activate a <a href="/kill-team3/the-rules/core-rules/#2.-Ready">ready friendly operative</a>, if all your operatives are expended but your opponent still has ready operatives, you can select an expended friendly operative with an <a href="/kill-team3/the-rules/core-rules/#Engage">Engage</a> order to perform a 1AP <a href="/kill-team3/the-rules/core-rules/#Actions">action</a> (excluding <b><a href="/kill-team3/the-rules/killzones/#Guard">Guard</a></b>) for free.  Each operative can only counteract once per turning point. That operative cannot move more than or be removed and set up more than 2" away while counteracting (this is not a change to its Move stat, and takes <a href="/kill-team3/the-rules/core-rules/#Precedence">precedence</a> over all other rules). Counteracting is optional, so you can choose not to. In either case, activation alternates back to your opponent afterwards.<br><br><div class="BreakInsideAvoid  Corner23">Counteracting isn’t an activation, it’s instead of activating. This difference is important; for instance, it means action restrictions won't apply.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00014"><div class="BreakInsideAvoid"  style="""><table border="0" bordercolor="#888" cellpadding="4" cellspacing="0" style="border-collapse:collapse;border-width:0px"><tbody><tr><td><table class=" customTable" border="1" bordercolor="#888" cellpadding="4" style="border-collapse:collapse;border-color:#888888;border-width:0px"><tbody><tr><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:bottom;width:160px;height:0px;"><div class=" img-opa"><img border="0" src="/kill-team3/img/ConcealToken.png" style="margin:0px"></div></td><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:top;width:640px;height:0px;"><b>Conceal:</b> The operative cannot perform <b><span class="tooltip00012" data-tooltip-content="#tooltip_content00012"><span class="tt kwbu">Shoot</span></span></b> and <b><span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">Charge</span></span></b> actions, and it cannot <span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">counteract</span></span>. However, it’s not a valid target while in <a href="/kill-team3/the-rules/core-rules/#Cover">cover</a>.</td></tr></tbody></table></td></tr></tbody></table></div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00015"><div class="tooltip_header">Valid Target</div><a href="/kill-team3/the-rules/core-rules/#Valid-Target"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Some rules require you to select a valid target for an operative. This is most common when an operative is shooting, but some rare rules require it too.<br><br><div class="BreakInsideAvoid"  style="""><table border="0" bordercolor="#888" cellpadding="4" cellspacing="0" style="border-collapse:collapse;border-width:0px"><tbody><tr><td><table class=" customTable" border="1" bordercolor="#888" cellpadding="4" style="border-collapse:collapse;border-color:#888888;border-width:0px"><tbody><tr><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:bottom;width:160px;height:0px;"><div class=" img-opa"><img border="0" src="/kill-team3/img/TokenExample3.png" style="margin:0px"></div></td><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:top;width:640px;height:0px;">If the intended target has an <span class="tooltip00011" data-tooltip-content="#tooltip_content00011"><span class="tt kwbu">Engage</span></span> order, it’s a valid target if it’s visible to the active operative.</td></tr><tr><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:bottom;width:160px;height:0px;"><div class=" img-opa"><img border="0" src="/kill-team3/img/TokenExample4.png" style="margin:0px"></div></td><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:top;width:640px;height:0px;">If the intended target has a <span class="tooltip00014" data-tooltip-content="#tooltip_content00014"><span class="tt kwbu">Conceal</span></span> order, it’s a valid target if it’s visible to the active operative and not in cover.</td></tr></tbody></table></td></tr></tbody></table></div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00016"><div class="stratWrapper BreakInsideAvoid"><h3 class="h_actions_ds">SMOKE GRENADE <span>1AP</span></h3><div><div class="actionEffect">Place one of your Smoke Grenade <a href="/kill-team3/the-rules/core-rules/#Markers">markers</a> within 6" of this operative. It must be <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to this operative, or on <a href="/kill-team3/the-rules/killzones/#Vantage">Vantage</a> terrain of a terrain feature that’s visible to this operative. The marker creates an area of smoke 1" horizontally and unlimited height vertically from (but not below) it.</div><br><div class="actionEffect">While an operative is wholly within an area of smoke, it’s <a href="/kill-team3/the-rules/core-rules/#Obscured">obscured</a> to operatives more than 2" from it, and vice versa. In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">2</span></span> or <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">Crits</span> <span class="tt kwbu">2</span></span> weapon rule have the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span> or <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">Crits</span> <span class="tt kwbu">1</span></span> weapon rule (respectively) instead, unless they’re within 2" of each other</div><br><div class="actionEffect">In the <a href="/kill-team3/the-rules/core-rules/#2.-Ready">Ready step</a> of the next <a href="/kill-team3/the-rules/core-rules/#Strategy-Phase">Strategy phase</a>, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).</div><br><div class="actionConditions">An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, or if you have reached the total number of times your kill team can perform it.</div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueSmokeGrenade.png" style="margin:0px"></div></div></div></div><div class="stratWrapper BreakInsideAvoid"><h3 class="h_actions_ds">STUN GRENADE <span>1AP</span></h3><div><div class="actionEffect">Select one enemy operative <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to and within 6" of this operative. That operative and each other operative within 1" of it takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, or a 2+ if it’s a <span class="tooltip00015" data-tooltip-content="#tooltip_content00015"><span class="tt kwbu">valid</span> <span class="tt kwbu">target</span></span> to this operative, subtract 1 from its APL stat until the end of its next <a href="/kill-team3/the-rules/core-rules/#Firefight-Phase">activation</a>.</div><br><div class="actionConditions">An operative cannot perform this action while within <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, or if you have reached the total number of times your kill team can perform it.</div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueStunGrenade.png" style="margin:0px"></div></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_content00017"><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>2X LADDERS</span></div><p class="ShowFluff stratLegend2">Carried into battle in their compacted forms, these ladders provide a rapid route of ingress to strongholds, or access to vital vantage points.</p><div><div style="float:left"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueLadder.png" style="padding:0 8px 8px 0"></div></div>Ladders are <a href="/kill-team3/the-rules/killzones/#Insignificant">Insignificant</a> and <a href="/kill-team3/the-rules/killzones/#Exposed">Exposed</a> terrain. Before the battle, you can set up any of them as follows:<br><div style="padding-left:100px;"><ul><li>Wholly within your territory.</li><li>Upright against terrain that’s at least 2" tall.</li><li>More than 2" from other equipment terrain features.</li><li>More than 1" from doors and access points.</li></ul></div><br>In addition, an operative can either move through ladders as if they aren’t there (but cannot finish on them), or <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climb</span></span> them. Once per action, whenever an operative is <span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">climbing</span></span> the terrain feature a ladder is placed against, treat the vertical distance as 1" if the ladder is within that operative’s <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> during that entire climb. Note that if an operative then continues climbing another terrain feature during that action (including another ladder), that distance is determined as normal.<div style="clear:both"></div><br><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/ueLadder2.png" style="margin:0px"></div></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_content00018"><div class="tooltip_header">Range x</div><div style="clear:both"></div>Only operatives within x of the active operative can be <a href="/kill-team3/the-rules/core-rules/#Valid-Target">valid targets</a>, e.g. Range 9".</span></div><div class="tooltip_templates"><span id="tooltip_content00019"><div class="tooltip_header">Blast x</div><div style="clear:both"></div>The target you select is the primary target. After shooting the primary target, shoot with this weapon against each secondary target in an order of your choice (roll each sequence separately). Secondary targets are other operatives <a href="/kill-team3/the-rules/core-rules/#Visible">visible</a> to and within x of the primary target, e.g. Blast 2" (they are all <a href="/kill-team3/the-rules/core-rules/#Valid-Target">valid targets</a>, regardless of a <a href="/kill-team3/the-rules/core-rules/#Conceal">Conceal</a> order). Secondary targets are in <a href="/kill-team3/the-rules/core-rules/#Cover">cover</a> and <a href="/kill-team3/the-rules/core-rules/#Obscured">obscured</a> if the primary target was.</span></div><div class="tooltip_templates"><span id="tooltip_content00020"><div class="tooltip_header">Saturate</div><div style="clear:both"></div>The defender cannot retain <a href="/kill-team3/the-rules/core-rules/#4.-Roll-Defence-Dice">cover saves</a>.</span></div><div class="tooltip_templates"><span id="tooltip_content00021"><div class="tooltip_header">Torrent x</div><div style="clear:both"></div>Select a <a href="/kill-team3/the-rules/core-rules/#Valid-Target">valid target</a> as normal as the primary target, then select any number of other valid targets within x of the first valid target, but not within <a href="/kill-team3/the-rules/core-rules/#Control-Range">control range</a> of friendly operatives, as secondary targets, e.g. Torrent 2". Shoot with this weapon against all of them in an order of your choice (roll each sequence separately).</span></div><div class="tooltip_templates"><span id="tooltip_content00022"><div class="stratWrapper BreakInsideAvoid"><h3 class="h_actions_ds">BREACH<span>2AP</span></h3><div><div class="actionEffect">Open a closed breach point thats access point is within the operative’s <span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span>.</div><br><div class="actionEffect">An operative that has the word(s) ‘breach marker’, ‘grenadier’ or ‘mine’ on its datacard, or has a weapon with the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">2</span></span> or <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">Crits</span> <span class="tt kwbu">2</span></span> weapon rule (excluding weapons that have the <span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Blast</span></span> or <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span></span> weapon rule) can perform this action for 1 less AP (to a minimum of 1AP)</div><br><div class="actionEffect">Roll one D6 separately for each operative that’s on the other side of the access point and has that access point within its control range: on a 4+, subtract 1 from that operative’s APL stat until the end of its next <a href="/kill-team3/the-rules/core-rules/#Firefight-Phase">activation</a> and inflict damage on it equal to the dice result halved (rounding up).</div><br><div class="actionConditions">An operative cannot perform this action while within control range of an enemy operative, or if that breach point is open. It cannot perform this action for less than 2AP during an activation/<span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">counteraction</span></span> in which it performed the <b><span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">Charge</span></span></b> or <b><span class="tooltip00012" data-tooltip-content="#tooltip_content00012"><span class="tt kwbu">Shoot</span></span></b> action (or vice versa).</div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentTooltipContents"><div class="contentsWrap"><div class="BreakInsideAvoid frameStackGap frameDark Corner11" style="padding:2px; background:#c54c21;width:fit-content;max-width:100%;box-sizing:border-box;min-width:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,max-content);overflow:hidden"><div style="padding:14px;min-width:0;max-width:100%;width:auto;box-sizing:border-box;background:linear-gradient(225deg, transparent 13px, #191b1c 0)"><div class="contentsBody contentsFont"><div class="contents_header">Contents</div><div class="mw3 i10 ATln"><a href="#Books" class="cnClrInv"><span class="topLevel">Books</span></a></div><div class="mw3 i10 ATln"><a href="#Universal-Equipment" class="cnClrInv"><span class="topLevel">Universal Equipment</span></a></div></div></div></div></div></span></div><!--/noindex-->
+<div id="wahTooltipsHost"></div>
+<div style="clear:both"></div>
+<!--noindex-->
+
+</div>
+</div>
+<div class="noprint"><div id="btnBackToTop"></div></div>
+<div class="tooltipContents btnContents_NoAL" data-tooltip-content="#tooltip_contentTooltipContents" id="btnContents"></div>
+
+<script type='text/javascript'>
+$(window).scroll(function() {
+if ($(this).scrollTop() >= 200) {
+$('#btnBackToTop').fadeIn(300); 
+} else {
+$('#btnBackToTop').fadeOut(300); 
+}
+});
+
+$('#btnBackToTop').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ToTop_Hover.png); background-image: var(--button-to-top-hover)');
+	$(this).fadeIn(300);
+	return true;
+});
+
+$('#btnBackToTop').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ToTop.png); background-image: var(--button-to-top)');
+		$(this).fadeOut(300);
+   document.body.scrollTop = 0;
+	document.documentElement.scrollTop = 0;
+	return true;
+});
+
+$('#btnBackToTop').on('click', function () { 
+	'use strict';
+   document.body.scrollTop = 0;
+   document.documentElement.scrollTop = 0;
+	return true;
+});
+
+$('#btnArmyList').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ArmyList_Hover.png); background-image: var(--button-army-list-hover)');
+	return true;
+});
+$('#btnArmyList').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ArmyList.png); background-image: var(--button-army-list)');
+	return true;
+});
+
+$('#btnContents').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_Contents_Hover.png); background-image: var(--button-contents-hover)');
+	return true;
+});
+$('#btnContents').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_Contents.png); background-image: var(--button-contents)');
+	return true;
+});
+</script>
+<div class="noprint">
+	<div align="center"><div class="author">© Vyacheslav Maltsev 2013-2026</div></div>
+	<div style="display:flex;justify-content:center;align-items:center;">
+		<div class="social_buttons">
+			<a target="_blank" href="https://boosty.to/wahapedia"><div class="boosty_logo no_tooltip" title="Support on Boosty"></div></a>
+			<a target="_blank" href="https://vk.com/wahapedia"><div class="social_vk no_tooltip" title="Follow on VKontakte"></div></a>
+			<a target="_blank" href="https://discord.gg/VAXG2jRjXY"><div class="social_dd no_tooltip" title="Join Discord server"></div></a>
+			<a target="_blank" href="mailto:info@wahapedia.ru"><div class="social_email no_tooltip" title="Send e-mail"></div></a>
+		</div>		
+	</div>
+	<div id="ezoic-pub-ad-placeholder-103"></div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(103)});</script><div id="yandex_rtb_R-A-3376916-3"></div>
+</div>
+</div>
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-57173050-3', 'auto');
+ga('send', 'pageview');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YCMHCMW8RQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YCMHCMW8RQ');
+</script>
+<!--/noindex-->
+<script src="/bugreport/wah-report.js?v=18" defer></script>
+</body>
+</html>

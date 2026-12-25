@@ -1,0 +1,1489 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="wah-report" content="1">
+<meta name="description" content="Wahapedia: Kill Team 3rd edition, Legion of the Damned kill team operatives, strategic ploys, tactical ploys, tac ops, spec ops rules and equipment." />
+<meta name="keywords" content="Wahapedia, Kill Team 3rd edition, LEGION OF THE DAMNED, IMPERIUM, ADEPTUS ASTARTES, LEADER, SERGEANT, GUNNER, ANCIENT, INCINERATOR, SPECTRAL, Grasp of Reality, Iron Halo, Vexilla Mortis, Icon Bearer, Burning Vanguard, Flaming Vengeance, *Torrent 0"" />
+<style type="text/css">
+|#siteNav {min-height:96px;}
+</style>
+
+<script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+<script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+<script async src="//www.ezojs.com/ezoic/sa.min.js"></script>
+<script>
+	window.ezstandalone = window.ezstandalone || {};
+	ezstandalone.cmd = ezstandalone.cmd || [];
+</script>
+<script src="//ezoicanalytics.com/analytics.js"></script>
+<link rel="stylesheet" type="text/css" href="/kill-team3/css/fonts1.css">
+<link name="magnus_did_what" rel="stylesheet" href="/kill-team3/css/magnus_did_not1.css">
+<link rel="stylesheet" href="/kill-team3/css/main1.css">
+<link rel="stylesheet" href="/kill-team3/css/header1.css">
+<link rel="stylesheet" href="/kill-team3/css/profile1.css">
+<link rel="stylesheet" href="/kill-team3/css/noprint1.css">
+<link rel="icon" type="image/png" href="/kill-team3/img/favicon.png" />
+<link rel="stylesheet" type="text/css" href="/tooltipster/dist/css/tooltipster.bundle.min.css" />
+<link rel="manifest" href="/manifest_KT.json">
+<link rel="apple-touch-icon" sizes="57x57" href="/img/web-app/wahapedia-icon-57.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/img/web-app/wahapedia-icon-76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/img/web-app/wahapedia-icon-114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/img/web-app/wahapedia-icon-120.png">
+<link rel="apple-touch-icon" sizes="128x128" href="/img/web-app/wahapedia-icon-128.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/img/web-app/wahapedia-icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/img/web-app/wahapedia-icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/web-app/wahapedia-icon-180.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/img/web-app/wahapedia-icon-192.png">
+<script type="text/javascript" src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script type="text/javascript" src="/tooltipster/dist/js/tooltipster.bundle.min.js"></script>
+<script type="text/javascript" src="/tooltipster-scrollableTip/tooltipster-scrollableTip.min.js"></script>
+<script type="text/javascript" src="https://wahapedia.ru/scripts/jquery.cookie.js"></script><script>window.yaContextCb=window.yaContextCb||[]</script>
+<script src="https://yandex.ru/ads/system/context.js" async></script>
+
+<link rel="stylesheet" type="text/css" href="/tooltipster/dist/css/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-noir.min.css" />
+<link rel="stylesheet" href="/kill-team3/css/tooltipster-noir1.css">
+<link href="/kill-team3/pagefind/pagefind-ui.css" rel="stylesheet">
+<script src="/kill-team3/pagefind-boot.js"></script>
+<script src="/kill-team3/pagefind/pagefind-ui.js"></script>
+<title>Legion of the Damned [Kill Team 3rd edition]</title>
+<link rel="preload" href="/kill-team3/nav.html" as="fetch" crossorigin="anonymous">
+
+<script type="text/javascript">
+window._wahapediaNavHtml = null;
+window._wahapediaNavPromise = jQuery.get('/kill-team3/nav.html').done(function(html) {
+	window._wahapediaNavHtml = html;
+});
+</script>
+<script src="https://www.google.com/recaptcha/api.js?render=6LfARRUkAAAAAD0Li_kOGLUDH_77uo1aMO8YZsA4"></script>
+<script>   
+function closeLoginTooltip() {
+	$('.tooltipLogin.tooltipstered').each(function(){
+		try { $(this).tooltipster('close'); } catch (e) {}
+	});
+}
+function submitCaptcha(e) {
+	e.preventDefault();
+	var $form = $(e.currentTarget).closest('form');
+	if (!$form.length) {
+		$form = $(e.currentTarget).closest('.tooltipster-base').find('#disable-ads');
+	}
+	grecaptcha.ready(function() {
+		grecaptcha.execute('6LfARRUkAAAAAD0Li_kOGLUDH_77uo1aMO8YZsA4', {action: 'submit'}).then(function(token) {    
+			$form.find("#captcha-box").val(token);
+			if ($form.length) { $form[0].submit(); }
+		});
+	});
+}
+function loadErrors() {
+  if($(location).attr('hash') != ""){ return; }
+  let searchParams = new URLSearchParams(window.location.search);
+     if(searchParams.has('error')){
+         var $err = $('#error-login');
+         if ($err.length && !$err.text()) {
+             $err.append(document.createTextNode(searchParams.get('error')));
+             $err.show();
+         }
+     }
+     if(searchParams.has('message')){
+         var $msg = $('#email-sent');
+         if ($msg.length && !$msg.text()) {
+             $msg.append(document.createTextNode(searchParams.get('message')));
+             $msg.show();
+         }
+     }
+}
+
+$(document).on( 'click', '#btnCloseLogin', function(e) {
+  e.preventDefault();
+  e.stopPropagation();
+  closeLoginTooltip();
+});
+
+$(document).on( 'click', '#btnGetPin', function(e) {
+  $(".tooltipster-box #password-text-field").val("");
+  submitCaptcha(e);
+});
+
+$(document).on( 'click', '#btnDisableAds', function(e) {
+  submitCaptcha(e);
+});
+</script>
+<script type="text/javascript">
+function switchColorTheme(){
+		var userTheme = localStorage.ColorTheme;
+		if (userTheme == undefined) {userTheme = 'default'; localStorage.ColorTheme = userTheme};
+		if ((userTheme == 'dark') || (userTheme == 'light')) {
+			document.documentElement.setAttribute('data-theme', userTheme);}
+		else if (!window.matchMedia) {
+			document.documentElement.setAttribute('data-theme', 'light');}
+		else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+				document.documentElement.setAttribute('data-theme', 'dark');}
+			else {
+				document.documentElement.setAttribute('data-theme', 'light');}
+   };
+	switchColorTheme();
+$(document).ready(function(){
+touchHover(); loadErrors(); $.get('https://wahapedia.ru/relog.php');
+window.syncUserSiteSettings = function() {
+	var data = localStorage.ShowFluff;
+	if (data == undefined) {data = 'true'; localStorage.ShowFluff = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowFluff').prop('checked', StrData);
+	ChangeShowFluff();
+
+	$(document).off('change.wahUsr', '.ShowFluff').on('change.wahUsr', '.ShowFluff', function () {
+      localStorage.ShowFluff = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowFluff();
+   });
+
+	function ChangeShowFluff() {
+	if (localStorage.ShowFluff == 'true')
+		{$('.ShowFluff').css('display', '');}
+	else
+		{$('.ShowFluff').css('display', 'none');}
+	}
+	window.ChangeShowFAQErrata = function() {
+	if (localStorage.ShowFAQErrata == 'true')
+		{$('.faqErrataSpoiler, .faqErrataStrat').css('display', '');}
+	else
+		{$('.faqErrataSpoiler, .faqErrataStrat').css('display', 'none');}
+	};
+	var data = localStorage.ShowFAQErrata;
+	if (data == undefined) {data = 'true'; localStorage.ShowFAQErrata = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowFAQErrata').prop('checked', StrData);
+	window.ChangeShowFAQErrata();
+
+	$(document).off('change.wahUsr', '.ShowFAQErrata').on('change.wahUsr', '.ShowFAQErrata', function () {
+      localStorage.ShowFAQErrata = $(this).prop('checked') ? 'true' : 'false';
+	   window.ChangeShowFAQErrata();
+   });
+
+    var showNonClassified = localStorage.KTShowNonClassified;
+    if (showNonClassified !== 'true' && showNonClassified !== 'false') {
+        localStorage.KTShowNonClassified = 'true';
+    }
+    window.applyKTClassificationFilter = function() {
+        var show = localStorage.KTShowNonClassified !== 'false';
+        $('#KTShowNonClassified').prop('checked', show);
+        $('a[data-kt-classified]').each(function() {
+            var classified = this.getAttribute('data-kt-classified') === '1';
+            this.classList.toggle('ktClassificationHidden', !show && !classified);
+        });
+        function teamIsShown(link) {
+            return link.style.display !== 'none' && !link.classList.contains('ktClassificationHidden');
+        }
+        $('.ktTeamNavGroup').each(function() {
+            var group = this;
+            var links = group.querySelectorAll('a[data-kt-classified]');
+            var anyShown = Array.prototype.some.call(links, teamIsShown);
+            group.classList.toggle('ktClassificationHidden', !anyShown);
+            $(group).find('.factionGroup_KT').each(function() {
+                var next = this.nextElementSibling;
+                var subgroupShown = false;
+                while (next && !next.classList.contains('factionGroup_KT')) {
+                    if (next.matches('a[data-kt-classified]') && teamIsShown(next)) {
+                        subgroupShown = true;
+                        break;
+                    }
+                    next = next.nextElementSibling;
+                }
+                this.classList.toggle('ktClassificationHidden', !subgroupShown);
+            });
+        });
+    };
+    $(document).off('change.wahKTClassification', '#KTShowNonClassified')
+        .on('change.wahKTClassification', '#KTShowNonClassified', function() {
+            localStorage.KTShowNonClassified = this.checked ? 'true' : 'false';
+            window.applyKTClassificationFilter();
+        });
+    window.applyKTClassificationFilter();
+
+	var data = localStorage.ShowBaseSize;
+	if (data == undefined) {data = 'true'; localStorage.ShowBaseSize = data};
+
+	var StrData; if (data == 'true') {StrData = true} else {StrData = false};
+	$('.ShowBaseSize').prop('checked', StrData);
+	ChangeShowBaseSize();
+
+	$(document).off('change.wahUsr', '.ShowBaseSize').on('change.wahUsr', '.ShowBaseSize', function () {
+      localStorage.ShowBaseSize = $(this).prop('checked') ? 'true' : 'false';
+	   ChangeShowBaseSize();
+   });
+
+	function ChangeShowBaseSize() {
+	if (localStorage.ShowBaseSize == 'true')
+		{$('.ShowBaseSize').css('display', '');}
+	else
+		{$('.ShowBaseSize').css('display', 'none');}
+	}
+	$('.ColorTheme').prop('value', localStorage.ColorTheme);
+	$(document).off('change.wahUsr', '.ColorTheme').on('change.wahUsr', '.ColorTheme', function () {
+		localStorage.ColorTheme = $(this).prop('value');
+		switchColorTheme();
+	});
+};
+window.syncUserSiteSettings();
+
+	window.wahInitPagefind = function(){
+		var boot = window.wahPagefindBoot;
+		if (typeof PagefindUI === 'undefined') {
+			if (boot) {
+				boot.showWaiting();
+				boot.watch('/kill-team3/pagefind/', function(){ window.wahInitPagefind(); });
+			}
+			return;
+		}
+		if (boot) { boot.hideWaiting(); boot.stopWatch(); }
+		var desk = document.querySelector('#pagefind-search-desktop');
+		if (desk && !desk.getAttribute('data-wah-pf')) {
+			new PagefindUI({
+				element: '#pagefind-search-desktop',
+				bundlePath: '/kill-team3/pagefind/',
+				baseUrl: '/kill-team3/',
+				showImages: false,
+				showSubResults: true,
+				translations: { placeholder: 'Search this site...' },
+				processResult: function(result){
+				if (!result) { return result; }
+				var fixPath = function(u){
+					if (!u) { return u; }
+					var s = String(u), hash = '', i = s.indexOf('#');
+					if (i >= 0) { hash = s.slice(i); s = s.slice(0, i); }
+					s = s.replace(/\.html?$/i, '');
+					if (s && s.charAt(s.length - 1) !== '/') { s += '/'; }
+					return s + hash;
+				};
+				var leafTitle = function(url){
+					var path = String(url || '').split('#')[0].replace(/\/+$/, '');
+					var seg = path.split('/').pop() || '';
+					if (!seg) { return ''; }
+					return seg.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, function(c){ return c.toUpperCase(); });
+				};
+				var pageUrl = fixPath((result.meta && result.meta.url) || result.url || '');
+				if (pageUrl) {
+					result.url = pageUrl;
+					if (!result.meta) { result.meta = {}; }
+					result.meta.url = pageUrl;
+				}
+				if (result.meta) {
+					var cur = String(result.meta.title || '').trim();
+					var derived = leafTitle(pageUrl);
+					if (derived) {
+						if (!cur) { result.meta.title = derived; }
+						else if (cur.toLowerCase() !== derived.toLowerCase()) {
+							var parentSlug = cur.toLowerCase().replace(/\s+/g, '-');
+							var path = String(pageUrl || '').toLowerCase();
+							if (parentSlug && path.indexOf('/' + parentSlug + '/') >= 0 && !path.endsWith('/' + parentSlug + '/')) {
+								result.meta.title = derived;
+							}
+						}
+					}
+					if (result.meta.title) {
+						result.meta.title = String(result.meta.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+					}
+				}
+				if (result.sub_results && result.sub_results.length) {
+					for (var i = 0; i < result.sub_results.length; i++) {
+						var sr = result.sub_results[i];
+						if (!sr) { continue; }
+						if (sr.title) {
+							sr.title = String(sr.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+						}
+						if (!sr.url) { continue; }
+						var fixed = fixPath(sr.url);
+						var hashAt = fixed.indexOf('#');
+						if (hashAt < 0) { sr.url = pageUrl || fixed; }
+						else if (pageUrl) { sr.url = pageUrl + fixed.slice(hashAt); }
+						else { sr.url = fixed; }
+					}
+				}
+				return result;
+			}
+			});
+			desk.setAttribute('data-wah-pf', '1');
+		}
+		var mob = document.querySelector('#pagefind-search-mobile');
+		if (mob && !mob.getAttribute('data-wah-pf')) {
+			new PagefindUI({
+				element: '#pagefind-search-mobile',
+				bundlePath: '/kill-team3/pagefind/',
+				baseUrl: '/kill-team3/',
+				showImages: false,
+				showSubResults: true,
+				translations: { placeholder: 'Search this site...' },
+				processResult: function(result){
+				if (!result) { return result; }
+				var fixPath = function(u){
+					if (!u) { return u; }
+					var s = String(u), hash = '', i = s.indexOf('#');
+					if (i >= 0) { hash = s.slice(i); s = s.slice(0, i); }
+					s = s.replace(/\.html?$/i, '');
+					if (s && s.charAt(s.length - 1) !== '/') { s += '/'; }
+					return s + hash;
+				};
+				var leafTitle = function(url){
+					var path = String(url || '').split('#')[0].replace(/\/+$/, '');
+					var seg = path.split('/').pop() || '';
+					if (!seg) { return ''; }
+					return seg.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, function(c){ return c.toUpperCase(); });
+				};
+				var pageUrl = fixPath((result.meta && result.meta.url) || result.url || '');
+				if (pageUrl) {
+					result.url = pageUrl;
+					if (!result.meta) { result.meta = {}; }
+					result.meta.url = pageUrl;
+				}
+				if (result.meta) {
+					var cur = String(result.meta.title || '').trim();
+					var derived = leafTitle(pageUrl);
+					if (derived) {
+						if (!cur) { result.meta.title = derived; }
+						else if (cur.toLowerCase() !== derived.toLowerCase()) {
+							var parentSlug = cur.toLowerCase().replace(/\s+/g, '-');
+							var path = String(pageUrl || '').toLowerCase();
+							if (parentSlug && path.indexOf('/' + parentSlug + '/') >= 0 && !path.endsWith('/' + parentSlug + '/')) {
+								result.meta.title = derived;
+							}
+						}
+					}
+					if (result.meta.title) {
+						result.meta.title = String(result.meta.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+					}
+				}
+				if (result.sub_results && result.sub_results.length) {
+					for (var i = 0; i < result.sub_results.length; i++) {
+						var sr = result.sub_results[i];
+						if (!sr) { continue; }
+						if (sr.title) {
+							sr.title = String(sr.title).replace(/\s*\d+\s*DP\b/gi, '').replace(/\s+/g, ' ').trim();
+						}
+						if (!sr.url) { continue; }
+						var fixed = fixPath(sr.url);
+						var hashAt = fixed.indexOf('#');
+						if (hashAt < 0) { sr.url = pageUrl || fixed; }
+						else if (pageUrl) { sr.url = pageUrl + fixed.slice(hashAt); }
+						else { sr.url = fixed; }
+					}
+				}
+				return result;
+			}
+			});
+			mob.setAttribute('data-wah-pf', '1');
+		}
+	};
+	wahInitPagefind();
+
+
+
+window.wahUnlockFiltersPaint=function(){if(window._wahFiltersPainted)return;window._wahFiltersPainted=true;$('.DetFilterBlock').addClass('DetFilterReady');document.documentElement.classList.remove('wah-boot');};
+function FilterApply(IsInit) {
+var clFlags = '';
+var comma = '';
+var clAllFlags = '.sLegendary';
+if (localStorage.ShowLegendaryDatasheets == 'false') {clFlags = clFlags + comma + '.sLegendary'; comma = ', ';};
+
+	$(clAllFlags).show();
+	$(clFlags).hide();
+if (typeof window.wahUnlockFiltersPaint === 'function') {window.wahUnlockFiltersPaint();}
+
+
+UpdateTooltipster(IsInit);
+	if (typeof window.syncTooltipContent === 'function') {
+		window.syncTooltipContent();
+	}
+};
+if (!($('#siteNav').attr('data-armylist-file'))) {
+	FilterApply(true);
+}
+
+function UpdateTooltipster(IsInit) {
+	if (IsInit) { return; }
+	if (typeof window.syncTooltipContent === 'function') {
+		window.syncTooltipContent();
+	}
+};
+(function(){
+	window.wahTryInjectTooltips = function() {
+		if (window._wahTooltipsInjected) { return; }
+		if (!window._wahFiltersPainted && typeof FilterApply === 'function') { return; }
+		var html = window._wahapediaTooltipsHtml;
+		if (html == null) { return; }
+		window._wahTooltipsInjected = true;
+		var host = $('#wahTooltipsHost');
+		if (!host.length) {
+			$('body').append('<div id="wahTooltipsHost"></div>');
+			host = $('#wahTooltipsHost');
+		}
+		setTimeout(function() {
+			host.html(html);
+			if (typeof FilterApply === 'function') {
+				window._wahFilterScope = '#wahTooltipsHost';
+				FilterApply(false);
+			} else {
+				if (typeof UpdateTooltipster === 'function') { UpdateTooltipster(false); }
+				if (typeof window.syncTooltipContent === 'function') { window.syncTooltipContent(); }
+			}
+		}, 0);
+	};
+	var _unlock = window.wahUnlockFiltersPaint;
+	window.wahUnlockFiltersPaint = function() {
+		if (typeof _unlock === 'function') { _unlock(); }
+		window.wahTryInjectTooltips();
+	};
+	document.addEventListener('click', function(e) {
+		var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+		if (!a) { return; }
+		var href = a.getAttribute('href') || '';
+		var hash = '';
+		if (href.charAt(0) === '#') { hash = href.slice(1); }
+		else {
+			var hi = href.indexOf('#');
+			if (hi < 0) { return; }
+			var path = href.slice(0, hi);
+			if (path && path !== location.pathname && href.indexOf(location.pathname) < 0) { return; }
+			hash = href.slice(hi + 1);
+		}
+		if (!hash) { return; }
+		try { hash = decodeURIComponent(hash); } catch (err) {}
+		var t = document.getElementById(hash) || document.getElementsByName(hash)[0];
+		if (!t) { return; }
+		t.style.contentVisibility = 'visible';
+		t.scrollIntoView();
+	}, true);
+})();
+function applyArmyListHtml(html) {
+	var siteNav = $('#siteNav');
+	var showDatasheetsTab = siteNav.attr('data-armylist-nav') !== '0';
+	var navAl = $('#navArmyList');
+	if (navAl.length && showDatasheetsTab) { navAl.html(html); }
+	var host = $('#tooltip_contentArmyList');
+	if (!host.length) {
+		$('body').append('<div class="tooltip_templates"><span id="tooltip_contentArmyList"></span></div>');
+		host = $('#tooltip_contentArmyList');
+	}
+	host.html(html);
+	var btn = $('#btnArmyList');
+	if (btn.length) {
+		btn.attr('data-tooltip-content', '#tooltip_contentArmyList');
+	}
+	if (showDatasheetsTab) {
+		$('.NavWrapper_P').show();
+	} else {
+		$('.NavWrapper_P').hide();
+	}
+}
+window.wahRefreshTooltipFromHost = function(instance, origin) {
+	var o = origin ? $(origin) : $();
+	if (!o.length) { return; }
+	var sel = o.attr('data-tooltip-content');
+	if (!sel) { return; }
+	var host = $(sel);
+	if (!host.length) { return; }
+	try { instance.content(host); } catch (e) {}
+};
+function syncTooltipContent() {
+	$('.tooltipstered[data-tooltip-content]').each(function() {
+		var el = $(this);
+		var sel = el.attr('data-tooltip-content');
+		if (!sel) { return; }
+		var host = $(sel);
+		if (!host.length) { return; }
+		try { el.tooltipster('content', host); } catch (e) {}
+	});
+}
+window.syncTooltipContent = syncTooltipContent;
+function syncArmyListTooltipContent() {
+	syncTooltipContent();
+}
+window.syncArmyListTooltipContent = syncArmyListTooltipContent;
+function wahInjectDwArmyRows(html) {
+	var $src = $('<div>').html(html);
+	$('#navArmyList, #tooltip_contentArmyList').each(function() {
+		var $host = $(this);
+		if (!$host.length) { return; }
+		var have = {};
+		$host.find('a.cnClr[href]').each(function() { have[this.getAttribute('href')] = true; });
+		$src.find('div.i15').each(function() {
+			var a = this.querySelector('a.cnClr[href]');
+			if (!a) { return; }
+			var href = a.getAttribute('href');
+			if (!href || have[href]) { return; }
+			have[href] = true;
+			var role = '';
+			var roleEl = $(this).closest('.kwVisChk').find('.BatRole').get(0);
+			if (roleEl) { role = roleEl.textContent || ''; }
+			var $clone = $(this).clone().addClass('dsArmyExtra');
+			var placed = false;
+			if (role) {
+				$host.find('.BatRole').each(function() {
+					if (placed || (this.textContent || '') !== role) { return; }
+					$(this).closest('.kwVisChk').append($clone);
+					placed = true;
+				});
+			}
+			if (!placed) {
+				var $cols = $host.find('.NavColumns3').first();
+				if ($cols.length) { $cols.append($clone); } else { $host.append($clone); }
+			}
+		});
+	});
+}
+window.wahEnsureDwArmyList = function(done) {
+	$('#navArmyList .dsArmyExtra, #tooltip_contentArmyList .dsArmyExtra').remove();
+	var raw = localStorage.SM_AAm || '';
+	var hasDS = raw && raw !== '-' && (','+raw+',').indexOf(',DS,') !== -1;
+	var ch = localStorage.SM_CH || '';
+	if (!hasDS || ch === 'DW') { return false; }
+	var map = window._wahapediaArmyListMap || {};
+	var url = map.DW || map['DW'];
+	if (!url || window._wahDwArmyFailed) { return false; }
+	if (window._wahDwArmyHtml) { wahInjectDwArmyRows(window._wahDwArmyHtml); return false; }
+	jQuery.get(url).done(function(html) {
+		window._wahDwArmyHtml = html;
+		wahInjectDwArmyRows(html);
+		if (typeof done === 'function') { done(); }
+	}).fail(function() {
+		window._wahDwArmyFailed = true;
+		if (typeof done === 'function') { done(); }
+	});
+	return true;
+};
+function loadArmyList(url, thenFn) {
+	if (!url) {
+		$('.NavWrapper_P').hide();
+		if (typeof thenFn === 'function') { thenFn(); }
+		return;
+	}
+	jQuery.get(url).done(function(html) {
+		applyArmyListHtml(html);
+		if (typeof thenFn === 'function') { thenFn(); }
+	}).fail(function() {
+		$('.NavWrapper_P').hide();
+		if (typeof thenFn === 'function') { thenFn(); }
+	});
+}
+window.loadArmyList = loadArmyList;
+function finishAfterArmyList() {
+	if (typeof window.syncUserSiteSettings === 'function') {
+		window.syncUserSiteSettings();
+	}
+	var afterFilter = function() {
+		if (!window._wahapediaTooltipsReady) {
+			window._wahapediaTooltipsReady = true;
+if ($(window).width() >= 800) {
+	$('.no_tooltip').addClass('tooltip').removeClass('no_tooltip');
+	sidesArr = ['top', 'bottom', 'left', 'right'];
+	}
+else {
+	sidesArr = ['top', 'bottom'];
+	}
+;
+sidesArrButt = ['left'];
+$('.tooltip_').addClass('tooltip').removeClass('tooltip_');
+$('.wTable:visible').each(function (index1, element1) {
+	var trg = true;
+	$(element1).children('.bkg:visible').each(function (index2, element2) {
+		if (trg) {$(element2).addClass('bkg0').removeClass('bkg1')}
+		else {$(element2).addClass('bkg1').removeClass('bkg0')};
+		trg = !trg;
+		if ($(element2).hasClass('bkg_reset')) {trg = true};
+	});
+});
+
+if (!window._wahTooltipLazyBound) {
+	window._wahTooltipLazyBound = true;
+	window._wahTsOpts = {
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'current',
+		maxWidth: 600,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { mouseenter: true, tap: true },
+		triggerClose: { click: true, mouseleave: true, tap: true }
+	};
+	window._wahTsOptsK = {
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'current',
+		maxWidth: 600,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { click: true, tap: true },
+		triggerClose: { click: true, tap: true }
+	};
+	$(document).on('mouseover.wahTTLazy', '.tooltip:not(.tooltipstered)', function(){
+		var el = $(this);
+		if (el.hasClass('tooltipstered') || el.hasClass('tooltipk') || el.hasClass('tooltipLogin')
+			|| el.is('#btnContents, #btnArmyList, .tooltipContents, .tooltipArmyList')) { return; }
+		el.tooltipster(window._wahTsOpts);
+		el.tooltipster('open');
+	});
+	$(document).on('click.wahTTLazyK', '.tooltipk:not(.tooltipstered)', function(){
+		var el = $(this);
+		if (el.hasClass('tooltipstered')) { return; }
+		el.tooltipster(window._wahTsOptsK);
+		el.tooltipster('open');
+	});
+	$(document).on('mouseenter.wahModelName', '.dsModelNameClip', function(){
+		var el = $(this);
+		if (!this || this.scrollWidth <= this.clientWidth + 1) { return; }
+		if (!el.hasClass('tooltipstered')) {
+			var opts = $.extend(true, {}, window._wahTsOpts);
+			opts.triggerOpen = {};
+			el.tooltipster(opts);
+		}
+		try { el.tooltipster('open'); } catch (e) {}
+	});
+}
+if (!$('#btnContents').hasClass('tooltipstered'))
+$('#btnContents').tooltipster({
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+position: 'left',
+restoration: 'current',
+viewportAware: true,
+arrow: false,
+positionTracker: true,
+contentCloning: true,
+repositionOnScroll: false,
+maxWidth: 1100,
+trigger: 'custom',
+triggerOpen: {
+    mouseenter: true,
+    tap: true
+},
+triggerClose: {
+    click: true,
+	 mouseleave: true,
+    tap: true
+}
+});
+if (!$('#btnArmyList').hasClass('tooltipstered'))
+$('#btnArmyList').tooltipster({
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+position: 'left',
+restoration: 'current',
+viewportAware: true,
+arrow: false,
+positionTracker: true,
+contentCloning: true,
+repositionOnScroll: false,
+maxWidth: 1100,
+trigger: 'custom',
+triggerOpen: {
+    mouseenter: true,
+    tap: true
+},
+triggerClose: {
+    click: true,
+	 mouseleave: true,
+    tap: true
+}
+});
+$('.tooltipLogin').not('.tooltipstered').tooltipster({
+functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},
+plugins: ['sideTip', 'scrollableTip'],
+contentCloning: true,
+position: sidesArr,
+restoration: 'current',
+maxWidth: 600,
+viewportAware: true,
+repositionOnScroll: false,
+trigger: 'custom',
+triggerOpen: {
+    click: true,
+    tap: true
+},
+triggerClose: {
+}
+});
+if (typeof window.wahInitCardTips === 'function') { window.wahInitCardTips(); }
+var arrTT = [{tCl:"00001"},{tCl:"00002"},{tCl:"00003"},{tCl:"00004"},{tCl:"00005"},{tCl:"00006"},{tCl:"00007"},{tCl:"00008"},{tCl:"00009"},{tCl:"00010"},{tCl:"00011"},{tCl:"00012"},{tCl:"00013"},{tCl:"00014"},{tCl:"00015"},{tCl:"00016"},{tCl:"00017"},{tCl:"00018"},{tCl:"LEGIONOFTHEDAMNED"},{tCl:"IMPERIUM"},{tCl:"ADEPTUSASTARTES"},{tCl:"00019"},{tCl:"00020"},{tCl:"00021"},{tCl:"00022"},{tCl:"00023"},{tCl:"00024"}];arrTT.forEach(function(item, i, arr) {
+$(document).off('mouseover.wahTT', '.tooltip'+item.tCl).on('mouseover.wahTT', '.tooltip'+item.tCl, function(){
+	var tooltipInstance;
+	if (!$(this).hasClass('tooltipstered')) 
+		{tooltipInstance = $(this).tooltipster({functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},plugins:['sideTip','scrollableTip'],contentCloning:true,position:sidesArr,restoration:'current',maxWidth:600,viewportAware:true,repositionOnScroll:false,trigger:'custom',triggerOpen:{mouseenter:true,tap:true},triggerClose:{click:true,mouseleave:true,tap:true}}); tooltipInstance.tooltipster('open')}
+	});
+$(document).off('click.wahTT', '.tooltipk'+item.tCl).on('click.wahTT', '.tooltipk'+item.tCl, function(){
+	var tooltipInstance;
+	if (!$(this).hasClass('tooltipstered')) 
+		{tooltipInstance = $(this).tooltipster({functionBefore: function(instance, helper){
+if (typeof window.wahRefreshTooltipFromHost === 'function') {window.wahRefreshTooltipFromHost(instance, helper.origin);}
+if (typeof window.wahCloseOtherTooltips === 'function') {window.wahCloseOtherTooltips(instance, helper.origin);}
+else {$.each($.tooltipster.instances(), function(i, inst){if (inst !== instance) {inst.close();}});}
+},plugins:['sideTip','scrollableTip'],contentCloning:true,position:sidesArr,restoration:'current',maxWidth:600,viewportAware:true,repositionOnScroll:false,trigger:'custom',triggerOpen:{click:true,tap:true},triggerClose:{click:true,tap:true}}); tooltipInstance.tooltipster('open')}
+	});
+});
+		} else if (typeof window.syncTooltipContent === 'function') {
+			window.syncTooltipContent();
+		}
+
+		if (typeof window.wahTryInjectTooltips === 'function') { window.wahTryInjectTooltips(); }
+	};
+	if (typeof FilterApply === 'function') {
+		FilterApply(true);
+		setTimeout(afterFilter, 0);
+	} else {
+		window._wahFiltersPainted = true;
+		if (typeof UpdateTooltipster === 'function') {
+			UpdateTooltipster(true);
+		}
+		afterFilter();
+	}
+}
+function initAfterNav() {
+	var siteNav = $('#siteNav');
+	var alFile = siteNav.attr('data-armylist-file') || '';
+	var alMapRaw = siteNav.attr('data-armylist-map') || '';
+	window._wahapediaArmyListMap = {};
+	if (alMapRaw) {
+		try { window._wahapediaArmyListMap = JSON.parse(alMapRaw); } catch (e) { window._wahapediaArmyListMap = {}; }
+	}
+	var filterKey = siteNav.attr('data-armylist-filter-key') || '';
+	if (filterKey && window._wahapediaArmyListMap) {
+		var cur = localStorage[filterKey];
+		if (cur && window._wahapediaArmyListMap[cur]) {
+			alFile = window._wahapediaArmyListMap[cur];
+		} else if (window._wahapediaArmyListMap['']) {
+			alFile = window._wahapediaArmyListMap[''];
+		}
+	}
+	if (alFile) {
+		loadArmyList(alFile, finishAfterArmyList);
+	} else {
+		$('.NavWrapper_P').hide();
+		finishAfterArmyList();
+	}
+}
+function applyNavAndInit() {
+	var siteNav = $('#siteNav');
+	if (window._wahapediaNavHtml) {
+		siteNav.html(window._wahapediaNavHtml);
+	}
+	if (typeof wahInitPagefind === 'function') { wahInitPagefind(); }
+	initAfterNav();
+	if (typeof loadErrors === 'function') { loadErrors(); }
+}
+var siteNav = $('#siteNav');
+var navSrc = siteNav.attr('data-nav-src');
+if (navSrc) {
+	if (window._wahapediaNavPromise) {
+		window._wahapediaNavPromise.always(applyNavAndInit);
+	} else {
+		jQuery.get(navSrc).done(function(html) {
+			siteNav.html(html);
+			applyNavAndInit();
+		}).fail(applyNavAndInit);
+	}
+} else {
+	if (typeof wahInitPagefind === 'function') { wahInitPagefind(); }
+	initAfterNav();
+}
+function faqErrataKeepTip(el) {
+	var tipEl = el && el.closest ? el.closest('.tooltipster-base') : null;
+	if (!tipEl || !$.tooltipster || !$.tooltipster.instances) { return; }
+	window._faqErrataTipGuard = Date.now();
+	$.each($.tooltipster.instances(), function(i, inst) {
+		var t = inst.elementTooltip && inst.elementTooltip();
+		if (t && (t === tipEl || $.contains(t, el))) {
+			try { inst.reposition(); } catch (err) {}
+		}
+	});
+	$(tipEl).trigger('mouseenter');
+}
+function faqErrataDoToggle(btn) {
+	var $btn = $(btn);
+	var $sp = $btn.closest('.faqErrataSpoiler');
+	$sp.toggleClass('faqErrataCollapsed');
+	var collapsed = $sp.hasClass('faqErrataCollapsed');
+	$btn.find('.FaqErrataToggleText').text(collapsed ? ($sp.attr('data-show') || 'Show') : ($sp.attr('data-hide') || 'Hide'));
+	faqErrataKeepTip(btn);
+}
+function faqErrataFromEvent(e) {
+	var t = e.target;
+	if (!t || !t.closest) { return null; }
+	return t.closest('.btnFaqErrataToggle') || t.closest('.faqErrataSpoiler');
+}
+function faqErrataStopTipClose(e) {
+	var el = faqErrataFromEvent(e);
+	if (el && el.closest('.tooltipster-base')) { e.stopPropagation(); }
+}
+document.addEventListener('mousedown', faqErrataStopTipClose, true);
+document.addEventListener('touchend', faqErrataStopTipClose, true);
+document.addEventListener('click', function(e) {
+	var t = e.target;
+	var btn = t && t.closest ? t.closest('.btnFaqErrataToggle') : null;
+	if (btn) {
+		e.preventDefault();
+		e.stopPropagation();
+		faqErrataDoToggle(btn);
+		return;
+	}
+	faqErrataStopTipClose(e);
+}, true);
+});
+window.wahTipNode = function(el) {
+	if (!el) { return null; }
+	return el.nodeType ? el : (el[0] || null);
+};
+window.wahTipBox = function(inst) {
+	try { return inst.elementTooltip && inst.elementTooltip(); } catch (e) { return null; }
+};
+window.wahTipOrigin = function(inst) {
+	try { return inst.elementOrigin && inst.elementOrigin(); } catch (e) { return null; }
+};
+window.wahTipIsOpen = function(inst) {
+	try {
+		var s = inst.status();
+		return !!(s && (s.open || s.state === 'appearing' || s.state === 'stable'));
+	} catch (e) { return false; }
+};
+window.wahTipIsAncestorOf = function(inst, node) {
+	var tip = window.wahTipBox(inst);
+	node = window.wahTipNode(node);
+	return !!(tip && node && (tip === node || $.contains(tip, node)));
+};
+if (!window._wahTipMouseBound) {
+	window._wahTipMouseBound = true;
+	document.addEventListener('mousemove', function(e) { window._wahTipLastEl = e.target; }, true);
+}
+window.wahTipPointerOver = function(el) {
+	if (!el) { return false; }
+	var t = window._wahTipLastEl;
+	if (t && (el === t || (el.contains && el.contains(t)))) { return true; }
+	try { return $(el).is(':hover'); } catch (e) { return false; }
+};
+window.wahCloseOtherTooltips = function(opening, origin) {
+	if (!$.tooltipster || !$.tooltipster.instances) { return; }
+	origin = window.wahTipNode(origin);
+	$.each($.tooltipster.instances(), function(i, inst) {
+		if (inst === opening) { return; }
+		if (origin && window.wahTipIsAncestorOf(inst, origin)) { return; }
+		try { inst.close(); } catch (e) {}
+	});
+};
+window.wahTipHasNestedKeep = function(inst) {
+	if (!$.tooltipster || !$.tooltipster.instances) { return false; }
+	var keep = false;
+	$.each($.tooltipster.instances(), function(i, other) {
+		if (other === inst || !window.wahTipIsOpen(other)) { return; }
+		if (window.wahTipIsAncestorOf(inst, window.wahTipOrigin(other))) {
+			keep = true;
+			return false;
+		}
+	});
+	return keep;
+};
+window.wahTipChainHovered = function(inst, seen) {
+	seen = seen || [];
+	if ($.inArray(inst, seen) !== -1) { return false; }
+	seen.push(inst);
+	if (window.wahTipPointerOver(window.wahTipOrigin(inst)) || window.wahTipPointerOver(window.wahTipBox(inst))) {
+		return true;
+	}
+	var nested = false;
+	$.each($.tooltipster.instances(), function(i, other) {
+		if (other === inst || !window.wahTipIsOpen(other)) { return; }
+		if (!window.wahTipIsAncestorOf(inst, window.wahTipOrigin(other))) { return; }
+		if (window.wahTipChainHovered(other, seen)) { nested = true; return false; }
+	});
+	return nested;
+};
+window.wahSweepOrphanTooltips = function() {
+	if (window._wahSweepTipsLock) { return; }
+	if (!$.tooltipster || !$.tooltipster.instances) { return; }
+	window._wahSweepTipsLock = true;
+	try {
+		var doomed = [];
+		$.each($.tooltipster.instances(), function(i, inst) {
+			if (!window.wahTipIsOpen(inst)) { return; }
+			if (window.wahTipChainHovered(inst)) { return; }
+			doomed.push(inst);
+		});
+		$.each(doomed, function(i, inst) { try { inst.close(); } catch (e) {} });
+	} finally {
+		window._wahSweepTipsLock = false;
+	}
+};
+window.wahTipRaiseNested = function(instance, origin) {
+	var node = window.wahTipNode(origin);
+	var z = 9999999;
+	if ($.tooltipster && $.tooltipster.instances) {
+		$.each($.tooltipster.instances(), function(i, inst) {
+			if (inst === instance) { return; }
+			if (!window.wahTipIsAncestorOf(inst, node)) { return; }
+			var box = window.wahTipBox(inst);
+			if (!box) { return; }
+			var pz = parseInt($(box).css('z-index'), 10);
+			if (!isNaN(pz) && pz >= z) { z = pz + 2; }
+		});
+	}
+	var myBox = window.wahTipBox(instance);
+	if (myBox) { $(myBox).css('z-index', z); }
+};
+
+window.wahWrapCgCard = function(html) {
+	if (typeof DOM_Wrap === 'function') { return DOM_Wrap(html || ''); }
+	if (typeof CA7_Wrap === 'function') { return CA7_Wrap(html || ''); }
+	if (typeof WEC_Wrap === 'function') { return WEC_Wrap(html || ''); }
+	if (typeof WBD_Wrap === 'function') { return WBD_Wrap(html || ''); }
+	if (typeof WTM_Wrap === 'function') { return WTM_Wrap(html || ''); }
+	return '<div class="cgCardCA7">' + (html || '') + '</div>';
+};
+window.wahFdCardHtml = function(key) {
+	if (!key || typeof ContentFD === 'undefined' || !ContentFD) { return ''; }
+	var keys = (typeof wahFDKey !== 'undefined' && wahFDKey) ? wahFDKey : [];
+	for (var i = 0; i < keys.length; i++) { if (keys[i] === key) { return ContentFD[i] || ''; } }
+	return '';
+};
+window.wahCardTipOpts = function(initFn) {
+	if (typeof sidesArr === 'undefined') { sidesArr = ['top', 'bottom', 'left', 'right']; }
+	return {
+		functionBefore: function(instance, helper) {
+			if (typeof window.wahRefreshTooltipFromHost === 'function') { window.wahRefreshTooltipFromHost(instance, helper.origin); }
+			if (typeof window.wahCloseOtherTooltips === 'function') { window.wahCloseOtherTooltips(instance, helper.origin); }
+			else { $.each($.tooltipster.instances(), function(i, inst) { if (inst !== instance) { inst.close(); } }); }
+		},
+		plugins: ['sideTip', 'scrollableTip'],
+		contentCloning: true,
+		position: sidesArr,
+		restoration: 'none',
+		maxWidth: 540,
+		viewportAware: true,
+		repositionOnScroll: false,
+		trigger: 'custom',
+		triggerOpen: { mouseenter: true, tap: true },
+		triggerClose: { click: true, mouseleave: true, tap: true },
+		functionInit: initFn
+	};
+};
+window.wahInitCardTips = function() {
+	if (!$.fn || !$.fn.tooltipster) { return; }
+	try { $('.ca7FdPickBtn.tooltipstered, .ca7FdTip.tooltipstered, .DOM_StashTip.tooltipstered').tooltipster('destroy'); } catch (e) {}
+	if (typeof ContentFD !== 'undefined' && ContentFD && ContentFD.length) {
+		$('.ca7FdPickBtn, .ca7FdTip').not('.tooltipstered').tooltipster(window.wahCardTipOpts(function(instance, helper) {
+			var key = $(helper.origin).attr('data-fd');
+			instance.content($('<div class="DOM_StashTipCard"></div>').html(window.wahWrapCgCard(window.wahFdCardHtml(key))));
+		}));
+	}
+	if ($('.DOM_StashTip').length) {
+		$('.DOM_StashTip').not('.tooltipstered').tooltipster(window.wahCardTipOpts(function(instance, helper) {
+			var el = $(helper.origin);
+			var k = el.attr('data-k');
+			var i = parseInt(el.attr('data-i'), 10);
+			var arr = (k === 'bh') ? (typeof ContentBH !== 'undefined' ? ContentBH : [])
+				: (k === 'bs') ? (typeof ContentBS !== 'undefined' ? ContentBS : [])
+				: (typeof ContentRL !== 'undefined' ? ContentRL : []);
+			instance.content($('<div class="DOM_StashTipCard"></div>').html(window.wahWrapCgCard(arr[i] || '')));
+		}));
+	}
+};
+function wahFitCardTooltip(instance) {
+	var tip = instance && instance.elementTooltip && instance.elementTooltip();
+	if (!tip) return;
+	var $tip = $(tip);
+	if (!$tip.find('.cgCardCA7, .cgCardLCA, .DOM_StashTipCard').length) return;
+	var cap = $tip.height();
+	if (!(cap > 0)) return;
+	$tip.css('min-height', 0);
+	$tip.children('.tooltipster-box').css({minHeight: 0, flex: '1 1 0%', overflow: 'hidden', maxHeight: cap + 'px'});
+	$tip.find('.tooltipster-content').css({
+		minHeight: 0,
+		maxHeight: cap + 'px',
+		overflowY: 'auto',
+		overflowX: 'hidden',
+		boxSizing: 'border-box',
+		webkitOverflowScrolling: 'touch'
+	});
+}
+$.tooltipster.setDefaults({
+arrow: true,
+delay: [200, 200],
+interactive: true,
+functionReady: function(instance, helper) {
+	if (typeof window.ChangeShowFAQErrata === 'function') { window.ChangeShowFAQErrata(); }
+	if (typeof window.wahTipRaiseNested === 'function') { window.wahTipRaiseNested(instance, helper.origin); }
+	if (!instance._wahCloseBound) {
+		instance._wahCloseBound = true;
+		instance.on('close', function(event) {
+			if (Date.now() - (window._faqErrataTipGuard || 0) < 500) { event.stop(); return; }
+			if (event.event && event.event.target && $(event.event.target).closest('.faqErrataSpoiler, .btnFaqErrataToggle').length) { event.stop(); return; }
+			if (typeof window.wahTipHasNestedKeep === 'function' && window.wahTipHasNestedKeep(instance)) { event.stop(); }
+		});
+	}
+	if (typeof wahFitCardTooltip === 'function') {
+		if (!instance._wahCardFitBound) {
+			instance._wahCardFitBound = true;
+			instance.on('repositioned', function(){ wahFitCardTooltip(instance); });
+		}
+		wahFitCardTooltip(instance);
+		requestAnimationFrame(function(){ wahFitCardTooltip(instance); });
+	}
+},
+functionAfter: function() {
+	if (typeof window.wahSweepOrphanTooltips === 'function') { window.wahSweepOrphanTooltips(); }
+},
+theme: ['tooltipster-noir', 'tooltipster-noir-customized']
+});
+</script>
+<script type="text/javascript">
+var touchHover = function() {
+    $('.tooltip, .tooltipLogin').on('touchstart', function(e) {
+          e.preventDefault();
+          return false;
+    });
+};
+$(document).ready(function() { touchHover(); });
+</script>
+</head>
+
+<body>
+<!--noindex-->
+
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-3",
+		"renderTo": "yandex_rtb_R-A-3376916-3",
+		"type": "feed"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-2",
+		"type": "fullscreen",
+		"platform": "desktop"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-1",
+		"type": "fullscreen",
+		"platform": "touch"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-5",
+		"type": "floorAd",
+		"platform": "touch"
+	})
+})
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-6",
+		"type": "floorAd",
+		"platform": "desktop"
+	})
+})
+}});</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')=='turn_it_off') {
+	var oldlink = document.getElementsByTagName("link").namedItem('magnus_did_what');
+	oldlink.href = "/kill-team3/css/magnus_did1.css";
+}
+});
+</script>
+<div id="wrapper2">
+<div id="wrapper">
+<div class="noprint">
+<div id="siteNav" data-nav-src="/kill-team3/nav.html" data-armylist-file="/kill-team3/kill-teams/legion-of-the-damned/armylist.html" data-armylist-nav="0" data-armylist-map='{"":"/kill-team3/kill-teams/legion-of-the-damned/armylist.html"}'></div>
+</div>
+<h1 class="page_header"><span class="page_header_span">Legion of the Damned</span></h1>
+<div class="noprint">
+
+</div>
+<!--/noindex-->
+<div id="wahMainContent">
+<div style="margin:0 0 15px 0;font:italic 16px times new roman, serif"><b>Reliable accounts of the Legion of the Damned in battle are few and far between. However, the fragmentary reports that do exist are similar in their description of the revenant warriors that comprise their ranks.</b></div>
+<div class="contentsWrap"><div class="BreakInsideAvoid frameStackGap frameDark Corner11" style="padding:2px; background:#c54c21;width:fit-content;max-width:100%;box-sizing:border-box;min-width:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,max-content);overflow:hidden"><div style="padding:14px;min-width:0;max-width:100%;width:auto;box-sizing:border-box;background:linear-gradient(225deg, transparent 13px, #191b1c 0)"><div class="contentsBody contentsFont"><div class="contents_header">Contents</div><div class="NavColumns2"><div class="mw1 i10 ATln"><a href="#Books" class="cnClrInv"><span class="topLevel">Books</span></a></div><div class="mw1 i10 ATln"><a href="#FAQ" class="cnClrInv"><span class="topLevel">FAQ</span></a></div><div class="mw1 i10 ATln"><a href="#Legion-of-the-Damned-Kill-Team" class="cnClrInv"><span class="topLevel">Legion of the Damned Kill Team</span></a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Operatives" class="cnClrInv">Operatives</a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Marker-Token-Guide" class="cnClrInv">Marker/Token Guide</a></div><div class="mw1 i10 ATln"><a href="#Faction-Rules" class="cnClrInv"><span class="topLevel">Faction Rules</span></a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Arrive-in-Time-of-Need" class="cnClrInv">Arrive in Time of Need</a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Pyromortis" class="cnClrInv">Pyromortis</a></div><div class="mw1 i10 ATln"><a href="#Strategy-Ploys" class="cnClrInv"><span class="topLevel">Strategy Ploys</span></a></div><div class="mw1 i10 ATln"><a href="#Firefight-Ploys" class="cnClrInv"><span class="topLevel">Firefight Ploys</span></a></div><div class="mw1 i10 ATln"><a href="#Faction-Equipment" class="cnClrInv"><span class="topLevel">Faction Equipment</span></a></div><div style="clear:both;"><div class="BreakInsideAvoid"><div class="mw1 i10 ATln"><a href="#Datacards" class="cnClrInv"><span class="topLevel">Datacards</span></a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Legionnaire-Sergeant" class="cnClrInv">Legionnaire Sergeant</a></div></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Legionnaire-Gunner" class="cnClrInv">Legionnaire Gunner</a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Legionnaire-Ancient" class="cnClrInv">Legionnaire Ancient</a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Legionnaire-Incinerator" class="cnClrInv">Legionnaire Incinerator</a></div><div class="mw1 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Spectral-Legionnaire" class="cnClrInv">Spectral Legionnaire</a></div></div></div></div></div></div></div>
+<a name="Books"></a>
+<h2 id="Books">Books</h2>
+<table bordercolor="#888" cellspacing="0" style="margin-top:4px;border-collapse:collapse;border-color:rgb(136,136,136);border-width:0px"><tbody><tr style="border-bottom:1px solid #888"><td style="text-align:left" class="WD_name_width"><b>Book</b></td><td style="text-align:center;width:160px"><b>Kind</b></td><td style="text-align:center;width:60px"><b>Edition</b></td><td style="text-align:center;width:95px"><b>Version</b></td><td style="text-align:right; width:130px"><b>Last update</b></td></tr>
+<tr class="book_tight max"><td colspan="5">&nbsp;<img src="/kill-team3/img/expansions/LoD_logo2.png"class="book_img"> Legion of the Damned</td></tr>
+<tr class=" max"><td style="text-align:left;max-width:320px"><span class="book_wide">&nbsp;<img src="/kill-team3/img/expansions/LoD_logo2.png"class="book_img"> Legion of the Damned</span></td><td style="vertical-align:middle;text-align:center;width:160px">Faction</td><td style="vertical-align:middle;text-align:center;width:60px">3</td><td style="vertical-align:middle;text-align:center;width:95px"></td><td style="vertical-align:middle;text-align:right;width:130px"><a target="_blank" href="https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_legion_of_the_damned-wj2pzgsick-ozvjapek9i.pdf" class="book_last_update">December 2026</a></td></tr>
+</tbody></table>
+<script>
+function toggleShowHistory() {
+  const elements = document.getElementsByClassName("elShowHistory");
+  const btn = document.getElementById("btnShowHistoryText");
+  const wrap = document.getElementById("btnShowHistory");
+  const isHidden = elements[0].style.display === "none";
+  for (let i = 0; i < elements.length; i++) {
+    if (isHidden) {
+      elements[i].style.display = "table-row";
+    } else {
+      elements[i].style.display = "none";
+    }
+  }
+  btn.textContent = isHidden ? "Hide History" : "Show History";
+  if (wrap) {
+    if (isHidden) {wrap.classList.add("btnShowHistoryHide");}
+    else {wrap.classList.remove("btnShowHistoryHide");}
+  }
+}
+</script>
+
+<div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-105"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(105)});</script><div id="yandex_rtb_R-A-3376916-7"></div>
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-7",
+		"renderTo": "yandex_rtb_R-A-3376916-7"
+	})
+})
+}});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div><a name="Legion-of-the-Damned-Kill-Team"></a><div class="archetype">Archetype: <a href="/kill-team3/the-rules/approved-ops-2026#Tac-Ops---Seek-and-Destroy-deck">Seek & Destroy</a> / <a href="/kill-team3/the-rules/approved-ops-2026#Tac-Ops---Security-deck">Security</a></div><h2 id="Legion-of-the-Damned-Kill-Team" class="outline_header2">Legion of the Damned Kill Team</h2><div class="Columns2"><div class="BreakInsideAvoid"><a name="Operatives"></a><h2 id="Operatives">Operatives</h2><ul class="redTriangle"><br><li>1 <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> <b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Sergeant"><span class="kwb kwbo">SERGEANT</span></a></b> operative with one of the following options:<ul class="redCircle2"><li>Bolt pistol; blazing blade</li><li>Plasma pistol; chainsword</li></ul></li><li>7 <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives selected from the following list:<ul class="redCircle2"><li><b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Gunner"><span class="kwb kwbo">GUNNER</span></a></b> with one of the following options:<ul class="redEmptyCircle2"><li>Bolt pistol; meltagun; spectral weapons</li><li>Bolt pistol; plasma gun; spectral weapons</li></ul></li><li><b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Ancient"><span class="kwb kwbo">ANCIENT</span></a></b></li><li><b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Incinerator"><span class="kwb kwbo">INCINERATOR</span></a></b></li><li><b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Spectral-Legionnaire"><span class="kwb kwbo">SPECTRAL</span></a></b></li></ul></li></ul><br>Other than <b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Spectral-Legionnaire"><span class="kwb kwbo">SPECTRAL</span></a></b> operatives, your kill team can only include each operative on this list once.<div ><br></div></div><div class="BreakInsideAvoid"><a name="Marker-Token-Guide"></a><h2 id="Marker-Token-Guide">Marker/Token Guide</h2><div class="Columns3"><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_1.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Manifestation marker</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_2.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Iron Halo token</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_3.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Vexilla Mortis token</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_4.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Malice points</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_5.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Gheist Shells token</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_6.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Imperial Tarot Scryer token</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_7.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Ghostly Flames token</div></div><div class="BreakInsideAvoid"><div class="center"><div class=" img-opa"><img border="0" src="/kill-team3/img/tokens/LoD_8.png" style="margin:0px"></div></div><div style="padding-top:10px;text-align:center">Seals of Execration token</div></div></div></div></div><div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-116"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(116)});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div><a name="Faction-Rules"></a><h2 id="Faction-Rules" class="outline_header2">Faction Rules</h2><div class="Columns2"><div class="BreakInsideAvoid"><a name="Arrive-in-Time-of-Need"></a><h3 id="Arrive-in-Time-of-Need">Arrive in Time of Need</h3><p class="ShowFluff legend2">The Legion of the Damned are said to appear as if materialising from thin air when the Imperium’s citizens and soldiers find themselves in greatest peril.</p>When setting up a <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> kill team before the battle, one friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> <b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Sergeant"><span class="kwb kwbo">SERGEANT</span></a></b> operative and one other friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative must be set up as normal. All other friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives must be set up in reserve: place them to one side instead of in the killzone.<br><br>As a <b><a href="/kill-team3/the-rules/core-rules#3.-Gambit">STRATEGIC GAMBIT</a></b> in the first, second and third turning points, place two of your Manifestation markers wholly within your manifestation range. Your manifestation range is a number of inches horizontally from your drop zone equal to twice the turning point number.<br><br>In the Firefight phase, friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives in reserve are activated as normal, but they cannot do so until there are no other friendly operatives in the killzone eligible to be activated. Whenever you activate such an operative in reserve, it materialises. To do so, set it up in the killzone in a location it can be placed as follows (it’s no longer in reserve):<ul><br><li>Wholly within your manifestation range and contesting one of your Manifestation markers, or wholly within your drop zone.</li><li>If it’s set up outside your drop zone or within <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span> of an enemy operative, give it an <span class="tooltip00002" data-tooltip-content="#tooltip_content00002"><span class="tt kwbu">Engage</span></span> order; otherwise, give it an order of your choice.</li></ul>The operative is treated as performing the <b><span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">Reposition</span></span></b> action (spend the AP accordingly). Then, remove one of your Manifestation markers (it must be the one within that operative’s <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span>, unless that operative was set up wholly within your drop zone), then continue its <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a> as normal.<br><br>You cannot set up more than two operatives per turning point as a result of this rule, and once you have done so expend all other friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives in reserve.<div ><br></div></div><div class="BreakInsideAvoid"><a name="Pyromortis"></a><h3 id="Pyromortis">Pyromortis</h3><p class="ShowFluff legend2">When the Legion of the Damned manifest, they do so wreathed in sulphurous witchfire. For as long as they remain within the bounds of reality, their hatred burns brighter and brighter until they become little more than pillars of hellfire.</p>Each friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative has a <b>PYROMORTIS</b> level. The level is equal to the turning point number (to a maximum of 4). Each friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative has additional rules determined by their <b>PYROMORTIS</b> level. These are cumulative, so if a friendly operative has a <b>PYROMORTIS</b> level of 3, it has the additional rules for levels 1 and 2 as well. A friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative’s <b>PYROMORTIS</b> level cannot be higher than 4, and it cannot be increased by more than 1 higher than the turning point number.<br><br><div class="BreakInsideAvoid"  style="""><table border="0" bordercolor="#888" cellpadding="4" cellspacing="0" style="border-collapse:collapse;border-width:0px"><tbody><tr><td><table class=" customTable" border="1" bordercolor="#888" cellpadding="4" style="border-collapse:collapse;border-color:#888888;border-width:0px"><tbody><tr><td style="border-width:2px 0 2px 2px;border-style:solid none solid solid;background-color:rgb(24,28,30);color:rgb(255,255,255);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-family:'DIN-1451',charcoal,arial black; font-weight:100;font-size:24px;width:112px;height:44px;">PYROMORTIS<br>LEVEL</td><td style="border-width:2px 2px 2px 0;border-style:solid solid solid none;background-color:rgb(24,28,30);color:rgb(255,255,255);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-family:'DIN-1451',charcoal,arial black; font-weight:100;font-size:24px;width:384px;height:44px;">ADDITIONAL RULES</td></tr><tr><td style="border-width:0 0 0 2px;border-style:none none none solid;background-color:var(--bg-color);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>1</b></td><td style="border-width:0 2px 0 2px;border-style:none solid none solid;background-color:var(--bg-color);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">None.</td></tr><tr><td style="border-width:0 0 0 2px;border-style:none none none solid;background-color:var(--row-bg);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>2</b></td><td style="border-width:0 2px 0 2px;border-style:none solid none solid;background-color:var(--row-bg);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">This operative’s APL stat becomes 3 (any current and future changes are applied to this new stat).<br><br>This operative can <span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteract</span></span> regardless of its order.</td></tr><tr><td style="border-width:0 0 0 2px;border-style:none none none solid;background-color:var(--bg-color);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>3</b></td><td style="border-width:0 2px 0 2px;border-style:none solid none solid;background-color:var(--bg-color);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">During this operative’s <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>, it can perform either two <b><span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">Shoot</span></span></b> actions or two <b><span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">Fight</span></span></b> actions. If it’s two <b><span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">Shoot</span></span></b> actions, a bolt pistol or boltgun must be selected for at least one of them.</td></tr><tr><td style="border-width:0 0 2px 2px;border-style:none none solid solid;background-color:var(--row-bg);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>4</b></td><td style="border-width:0 2px 2px 2px;border-style:none solid solid solid;background-color:var(--row-bg);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">Add 1 to both Dmg stats of this operative’s weapons.<br><br>At the end of each <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>/<span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteraction</span></span>, if this operative <span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">incapacitated</span></span> one or more operatives, it takes a dematerialise test. To do so, roll one D3 for each enemy operative it <span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">incapacitated</span></span> during that <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>/<span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteraction</span></span>. If any result is a 1, do the following in order:<ul><li><b>PSYCHIC.</b> Inflict D3 damage on each enemy operative <span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">visible</span></span> to and within 2" of this operative (roll separately for each).</li><li>Incapacitate this operative.</li></ul></td></tr></tbody></table></td></tr></tbody></table></div></div></div><div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-117"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(117)});</script><div id="yandex_rtb_R-A-3376916-8"></div>
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-8",
+		"renderTo": "yandex_rtb_R-A-3376916-8"
+	})
+})
+}});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div><a name="Strategy-Ploys"></a><h2 id="Strategy-Ploys" class="outline_header2">Strategy Ploys</h2><div class="BreakInsideAvoid"><div class="Columns2"><div class=" stratWrapper BreakInsideAvoid"><div class="stratStrategicPloy_wrap"><div class="stratName stratStrategicPloy"><span>DAMNATION BOLTS</span></div></div><p class="ShowFluff stratLegend2">The flaming bolts fired from the Legion’s guns burn through metal, flesh and – according to some Inquisitorial theories – the souls of their mortal targets.</p><div>Whenever a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative is shooting with a bolt pistol or boltgun, if its <b><span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">PYROMORTIS</span></span></b> level is equal to or higher than the target’s APL stat, that friendly operative’s weapons have the <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span> weapon rule.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratStrategicPloy_wrap"><div class="stratName stratStrategicPloy"><span>BURNING MALICE</span></div></div><p class="ShowFluff stratLegend2">Each warrior of the Legion is a manifestation of vengeance, driven by white-hot fury and the desire to bring death to the Emperor’s foes.</p><div>You gain a number of Malice points equal to the turning point number (to a maximum of 4). Whenever a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative is shooting against or fighting against an enemy operative, after you roll your attack dice, but before re-rolls, if the number of your successes is less than that friendly operative’s <b><span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">PYROMORTIS</span></span></b> level, you can spend one of your Malice points to re-roll one of your attack dice. At the end of the turning point, discard your Malice points.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratStrategicPloy_wrap"><div class="stratName stratStrategicPloy"><span>UNDYING REVENANTS</span></div></div><p class="ShowFluff stratLegend2">Simultaneously insubstantial and formidable, the ghostly forms of Legionnaires can absorb terrible punishment, repairing and reconstituting beneath a veil of shadow and flame.</p><div>One friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative can immediately regain up to x lost wounds. X is that operative’s <b><span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">PYROMORTIS</span></span></b> level.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratStrategicPloy_wrap"><div class="stratName stratStrategicPloy"><span>SUPERNATURAL MIGHT</span></div></div><p class="ShowFluff stratLegend2">The revenant warriors of the Legion of the Damned possess unnatural might, ripping through their enemies with shocking violence.</p><div>Whenever a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative is fighting, add 1 to the Atk stat of its melee weapons (to a maximum of 5).</div></div></div></div><div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-118"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(118)});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div><a name="Firefight-Ploys"></a><h2 id="Firefight-Ploys" class="outline_header2">Firefight Ploys</h2><div class="BreakInsideAvoid"><div class="Columns2"><div class=" stratWrapper BreakInsideAvoid"><div class="stratTacticalPloy_wrap"><div class="stratName stratTacticalPloy"><span>STRIKE FEAR</span></div></div><p class="ShowFluff stratLegend2">Horrific spectres from beyond the realm of the living, the Legion of the Damned inspire in their enemies a paralysing fear.</p><div>Use this firefight ploy when a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative <span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">incapacitates</span></span> an enemy operative. Select one other enemy operative <span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">visible</span></span> to and within 3" of that <span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">incapacitated</span></span> enemy operative (or vice versa). Subtract 1 from that selected enemy operative’s APL stat until the end of its next <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratTacticalPloy_wrap"><div class="stratName stratTacticalPloy"><span>ETERNAL MARTYRS</span></div></div><p class="ShowFluff stratLegend2">Such is the depth of the Legion’s wrath that they will gladly accelerate their own fiery oblivion to bring death to the Emperor’s foes.</p><div>Use this firefight ploy at the end of a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative’s <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a> if it has an <span class="tooltip00002" data-tooltip-content="#tooltip_content00002"><span class="tt kwbu">Engage</span></span> order and didn’t fail a dematerialise test (<span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">Pyromortis</span></span> faction rule, take that test first if relevant). Inflict D3 <b>PSYCHIC</b> damage on that friendly operative and each enemy operative <span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">visible</span></span> to and within 2" of it (roll separately for each).</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratTacticalPloy_wrap"><div class="stratName stratTacticalPloy"><span>SPECTRAL FORMS</span></div></div><p class="ShowFluff stratLegend2">No barrier or blockade can stop the Legion’s advance. Their ghostly forms can even pass through fortress walls to hunt their foes.</p><div>Use this firefight ploy during a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative’s <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>, when it performs an action in which it moves. Until the end of that action, subtract 2" from its Move stat and that operative can move through parts of terrain features as if they weren’t there, but must end those moves in a location it can be placed.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratTacticalPloy_wrap"><div class="stratName stratTacticalPloy"><span>THE EMPEROR’S WRATH</span></div></div><p class="ShowFluff stratLegend2">Those that despoil the Emperor’s realm must face His wrath.</p><div>Use this firefight ploy after rolling your attack dice for a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative, if it’s shooting against, fighting against or retaliating against an enemy operative that’s within your territory. That friendly operative’s weapons have the <span class="tooltip00011" data-tooltip-content="#tooltip_content00011"><span class="tt kwbu">Ceaseless</span></span> weapon rule until the end of that sequence; if it’s an <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a> during which that friendly operative also materialised, its weapons have the <span class="tooltip00012" data-tooltip-content="#tooltip_content00012"><span class="tt kwbu">Relentless</span></span> weapon rule until the end of that sequence instead.</div></div></div></div><div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-119"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(119)});</script><div id="yandex_rtb_R-A-3376916-9"></div>
+<script type="text/javascript">
+$(document).ready(function(){
+var CookieSet = $.cookie('no_ads_for_boosters');
+
+if (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {
+window.yaContextCb.push(()=>{
+	Ya.Context.AdvManager.render({
+		"blockId": "R-A-3376916-9",
+		"renderTo": "yandex_rtb_R-A-3376916-9"
+	})
+})
+}});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div><a name="Faction-Equipment"></a><h2 id="Faction-Equipment" class="outline_header2">Faction Equipment</h2><div class="BreakInsideAvoid"><div class="Columns2"><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>GHEIST SHELLS</span></div><p class="ShowFluff stratLegend2">The projectiles fired by the Legion are hideously effective, melting through steel and exploding with even greater force than ordinary bolt rounds.</p><div>Once per turning point, when a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative is performing the <b><span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">Shoot</span></span></b> action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of the action, that weapon has the <span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">Saturate</span></span> and 1" <span class="tooltip00014" data-tooltip-content="#tooltip_content00014"><span class="tt kwbu">Devastating</span> <span class="tt kwbu">1</span></span> weapon rules.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>IMPERIAL TAROT SCRYER</span></div><p class="ShowFluff stratLegend2">The Legion of the Damned appear to be bound closely to the Emperor’s Tarot. Any prediction made with those psychoactive crystal-wafers seems mirrored in the present, past and future of the Legion.</p><div>In the <a href="/kill-team3/the-rules/core-rules#2.-Ready">Ready step</a> of each Strategy phase, roll three D6: if two or more results are the same, you gain 1CP. Then, if three results are the same, or once you’ve gained 2CP from this rule, you cannot use this rule for the rest of the battle.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>GHOSTLY FLAMES</span></div><p class="ShowFluff stratLegend2">The fires wreathing each Legionnaire’s form sear any enemy who strays too close.</p><div>Once per turning point, when an enemy operative ends the <b><span class="tooltip00015" data-tooltip-content="#tooltip_content00015"><span class="tt kwbu">Charge</span></span></b> action with friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives within its <span class="tooltip00001" data-tooltip-content="#tooltip_content00001"><span class="tt kwbu">control</span> <span class="tt kwbu">range</span></span>, you can use this rule. If you do, inflict D3 damage on that enemy operative.</div></div><div class=" stratWrapper BreakInsideAvoid"><div class="stratName stratEquipment"><span>SEALS OF EXECRATION</span></div><p class="ShowFluff stratLegend2">Affixed to the hellish figures of the Legion’s warriors are parchment tokens resembling the purity seals one might find on the living, yet their text reads maddening reminders of inescapable doom.</p><div>Once per turning point, when a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.</div></div></div></div>
+<div style="clear:both"></div>
+<div><br></div>
+<div class="noprint page_breaker_ads"><div class="page_ads_br1"></div><div class="page_ads_br2"></div>
+<div class="page_ads_wrapper"><div id="ezoic-pub-ad-placeholder-120"> </div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(120)});</script></div>
+<div class="page_ads_br2"></div><div class="page_ads_br3"></div></div>
+<a name="Datacards"></a><h2 id="Datacards" class="outline_header2">Datacards</h2>
+<div><br></div>
+<a id="Legionnaire-Sergeant" name="Legionnaire-Sergeant"></a>
+<div class="pagebreak" style="position:relative">
+<div class="dsOuterFrame">
+<div class="dsName_Profile">
+<div><div class="pDisplayHeaderCell pDisplayHeaderCell_"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Sergeant<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Sergeant%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Legionnaire Sergeants command Legion of the Damned squads in battle. Clad in skull-faced helmets and wreathed in hellfire, they are macabre and terrifying warriors who lead and fight in an eerie silence that only serves to render them more terrifying to the enemies they face.</p></div></div><table width="100%" cellpadding="0" cellspacing="0">
+<tr class="pHeaderRow">
+<td class="pDisplayHeaderCell"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Sergeant<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Sergeant%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Legionnaire Sergeants command Legion of the Damned squads in battle. Clad in skull-faced helmets and wreathed in hellfire, they are macabre and terrifying warriors who lead and fight in an eerie silence that only serves to render them more terrifying to the enemies they face.</p></div></td>
+<td class="dsStatMidHide"></td><td class="pCell">APL<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsAPL.png">2</div></td>
+<td class="dsStatMid"></td><td class="pCell">MOVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsMove.png">6"</div></td>
+<td class="dsStatMid"></td><td class="pCell">SAVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsSave.png">3<span class="dsPlus">+</span></div></td>
+<td class="dsStatMid"></td><td class="pCell pCellRightmost">WOUNDS<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsWounds.png">13</div></td>
+</tr>
+</table></div>
+</div>
+<div style="clear:both"></div>
+<div class="wtOuterFrame"><table class="wTable" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td class="wTable_WEAPON"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td><td><div class="wTable1">WR</div></td></tr><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Bolt pistol</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Bolt pistol</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Plasma pistol (standard)</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Plasma pistol (standard)</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/5</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Plasma pistol (supercharge)</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Plasma pistol (supercharge)</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">4/5</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span>, <span class="tooltip00018" data-tooltip-content="#tooltip_content00018"><span class="tt kwbu">Hot</span></span>, <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span>, <span class="tooltip00018" data-tooltip-content="#tooltip_content00018"><span class="tt kwbu">Hot</span></span>, <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataMelee"></td><td colspan="6" class="pad2626"><span>Blazing blade</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataMelee"></td><td class="wTable2_short pad2626"><span>Blazing blade</span></td><td><div class="ct pad2626">5</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">4/6</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataMelee"></td><td colspan="6" class="pad2626"><span>Chainsword</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataMelee"></td><td class="wTable2_short pad2626"><span>Chainsword</span></td><td><div class="ct pad2626">5</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">4/5</div></td><td><span class="wTable1_short pad2626">-</span></td></tr></tbody></tbody></table></div>
+<div class="wtOuterFrame Columns2"><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Grasp-of-Reality" name="Grasp-of-Reality"></a><span class="redfont">Grasp of Reality</span><b>: </b>Increase this operative’s <b><span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">PYROMORTIS</span></span></b> level by 1. Whenever this operative <span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteracts</span></span>, you can change its order first.<div class="a_indent"></div></div><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Iron-Halo" name="Iron-Halo"></a><span class="redfont">Iron Halo</span><b>: </b>Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.<div class="a_indent"></div></div></div>
+<table class="dsKeywords" width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td style="max-width:830px">
+<div><span class="dsKeywordData"><span class="tooltipLEGIONOFTHEDAMNED" data-tooltip-content="#tooltip_contentLEGIONOFTHEDAMNED" data-tooltip-anchor="#tooltip_contentLEGIONOFTHEDAMNED"><span class="fkwb kwbu">LEGION</span> <span class="fkwb kwbu">OF</span> <span class="fkwb kwbu">THE</span> <span class="fkwb inb kwbu">DAMNED<span class="fskull"></span></span></span>, <span class="tooltipIMPERIUM" data-tooltip-content="#tooltip_contentIMPERIUM" data-tooltip-anchor="#tooltip_contentIMPERIUM"><span class="kwb kwbu">IMPERIUM</span></span>, <span class="tooltipADEPTUSASTARTES" data-tooltip-content="#tooltip_contentADEPTUSASTARTES" data-tooltip-anchor="#tooltip_contentADEPTUSASTARTES"><span class="kwb kwbu">ADEPTUS</span> <span class="kwb kwbu">ASTARTES</span></span>, <span class="kwb">LEADER</span>, <span class="kwb">SERGEANT</span></span></div>
+</td>
+<td style="text-align:right;" class="ShowBaseSize">&#8960;32mm</td>
+</tr></table>
+</div>
+</div>
+
+<div ><br><br></div><a id="Legionnaire-Gunner" name="Legionnaire-Gunner"></a>
+<div class="pagebreak" style="position:relative">
+<div class="dsOuterFrame">
+<div class="dsName_Profile">
+<div><div class="pDisplayHeaderCell pDisplayHeaderCell_"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Gunner<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Gunner%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Legionnaire Gunners bear to battle heavier weapons such as meltaguns and plasma guns. With these instruments of destruction they unleash their infernal wrath upon the Emperor’s enemies.</p></div></div><table width="100%" cellpadding="0" cellspacing="0">
+<tr class="pHeaderRow">
+<td class="pDisplayHeaderCell"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Gunner<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Gunner%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Legionnaire Gunners bear to battle heavier weapons such as meltaguns and plasma guns. With these instruments of destruction they unleash their infernal wrath upon the Emperor’s enemies.</p></div></td>
+<td class="dsStatMidHide"></td><td class="pCell">APL<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsAPL.png">2</div></td>
+<td class="dsStatMid"></td><td class="pCell">MOVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsMove.png">6"</div></td>
+<td class="dsStatMid"></td><td class="pCell">SAVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsSave.png">3<span class="dsPlus">+</span></div></td>
+<td class="dsStatMid"></td><td class="pCell pCellRightmost">WOUNDS<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsWounds.png">12</div></td>
+</tr>
+</table></div>
+</div>
+<div style="clear:both"></div>
+<div class="wtOuterFrame"><table class="wTable" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td class="wTable_WEAPON"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td><td><div class="wTable1">WR</div></td></tr><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Bolt pistol</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Bolt pistol</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Meltagun</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Meltagun</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">6/3</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">6"</span></span>, <span class="tooltip00014" data-tooltip-content="#tooltip_content00014"><span class="tt kwbu">Devastating</span> <span class="tt kwbu">4</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">2</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">6"</span></span>, <span class="tooltip00014" data-tooltip-content="#tooltip_content00014"><span class="tt kwbu">Devastating</span> <span class="tt kwbu">4</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">2</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Plasma gun (standard)</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Plasma gun (standard)</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">4/6</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Plasma gun (supercharge)</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Plasma gun (supercharge)</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">5/6</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00018" data-tooltip-content="#tooltip_content00018"><span class="tt kwbu">Hot</span></span>, <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00018" data-tooltip-content="#tooltip_content00018"><span class="tt kwbu">Hot</span></span>, <span class="tooltip00010" data-tooltip-content="#tooltip_content00010"><span class="tt kwbu">Lethal</span> <span class="tt kwbu">5+</span></span>, <span class="tooltip00017" data-tooltip-content="#tooltip_content00017"><span class="tt kwbu">Piercing</span> <span class="tt kwbu">1</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataMelee"></td><td colspan="6" class="pad2626"><span>Spectral weapons</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataMelee"></td><td class="wTable2_short pad2626"><span>Spectral weapons</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></span></td></tr></tbody></tbody></table></div>
+<div class="wtOuterFrame Columns2"></div>
+<table class="dsKeywords" width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td style="max-width:830px">
+<div><span class="dsKeywordData"><span class="tooltipLEGIONOFTHEDAMNED" data-tooltip-content="#tooltip_contentLEGIONOFTHEDAMNED" data-tooltip-anchor="#tooltip_contentLEGIONOFTHEDAMNED"><span class="fkwb kwbu">LEGION</span> <span class="fkwb kwbu">OF</span> <span class="fkwb kwbu">THE</span> <span class="fkwb inb kwbu">DAMNED<span class="fskull"></span></span></span>, <span class="tooltipIMPERIUM" data-tooltip-content="#tooltip_contentIMPERIUM" data-tooltip-anchor="#tooltip_contentIMPERIUM"><span class="kwb kwbu">IMPERIUM</span></span>, <span class="tooltipADEPTUSASTARTES" data-tooltip-content="#tooltip_contentADEPTUSASTARTES" data-tooltip-anchor="#tooltip_contentADEPTUSASTARTES"><span class="kwb kwbu">ADEPTUS</span> <span class="kwb kwbu">ASTARTES</span></span>, <span class="kwb">GUNNER</span></span></div>
+</td>
+<td style="text-align:right;" class="ShowBaseSize">&#8960;32mm</td>
+</tr></table>
+</div>
+</div>
+
+<div ><br><br></div><a id="Legionnaire-Ancient" name="Legionnaire-Ancient"></a>
+<div class="pagebreak" style="position:relative">
+<div class="dsOuterFrame">
+<div class="dsName_Profile">
+<div><div class="pDisplayHeaderCell pDisplayHeaderCell_"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Ancient<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Ancient%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">A Legionnaire Ancient carries to battle a morbid battle standard known as the Vexilla Mortis. This skeletal icon appears to empower those who fight beneath it.</p></div></div><table width="100%" cellpadding="0" cellspacing="0">
+<tr class="pHeaderRow">
+<td class="pDisplayHeaderCell"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Ancient<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Ancient%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">A Legionnaire Ancient carries to battle a morbid battle standard known as the Vexilla Mortis. This skeletal icon appears to empower those who fight beneath it.</p></div></td>
+<td class="dsStatMidHide"></td><td class="pCell">APL<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsAPL.png">2</div></td>
+<td class="dsStatMid"></td><td class="pCell">MOVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsMove.png">6"</div></td>
+<td class="dsStatMid"></td><td class="pCell">SAVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsSave.png">3<span class="dsPlus">+</span></div></td>
+<td class="dsStatMid"></td><td class="pCell pCellRightmost">WOUNDS<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsWounds.png">12</div></td>
+</tr>
+</table></div>
+</div>
+<div style="clear:both"></div>
+<div class="wtOuterFrame"><table class="wTable" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td class="wTable_WEAPON"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td><td><div class="wTable1">WR</div></td></tr><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Boltgun</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Boltgun</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td><span class="wTable1_short pad2626">-</span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataMelee"></td><td colspan="6" class="pad2626"><span>Spectral weapons</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataMelee"></td><td class="wTable2_short pad2626"><span>Spectral weapons</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></span></td></tr></tbody></tbody></table></div>
+<div class="wtOuterFrame Columns2"><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Vexilla-Mortis" name="Vexilla-Mortis"></a><span class="redfont">Vexilla Mortis</span><b>: </b>Once per turning point, when a friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative <span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">visible</span></span> to and within 6" of this operative either is activated or materialises, you can use this rule. If you do, until the end of the turning point, increase that friendly operative’s <b><span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">PYROMORTIS</span></span></b> level by 1.<div class="a_indent"></div></div><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Icon-Bearer" name="Icon-Bearer"></a><span class="redfont">Icon Bearer</span><b>: </b>Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.<div class="a_indent"></div></div></div>
+<table class="dsKeywords" width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td style="max-width:830px">
+<div><span class="dsKeywordData"><span class="tooltipLEGIONOFTHEDAMNED" data-tooltip-content="#tooltip_contentLEGIONOFTHEDAMNED" data-tooltip-anchor="#tooltip_contentLEGIONOFTHEDAMNED"><span class="fkwb kwbu">LEGION</span> <span class="fkwb kwbu">OF</span> <span class="fkwb kwbu">THE</span> <span class="fkwb inb kwbu">DAMNED<span class="fskull"></span></span></span>, <span class="tooltipIMPERIUM" data-tooltip-content="#tooltip_contentIMPERIUM" data-tooltip-anchor="#tooltip_contentIMPERIUM"><span class="kwb kwbu">IMPERIUM</span></span>, <span class="tooltipADEPTUSASTARTES" data-tooltip-content="#tooltip_contentADEPTUSASTARTES" data-tooltip-anchor="#tooltip_contentADEPTUSASTARTES"><span class="kwb kwbu">ADEPTUS</span> <span class="kwb kwbu">ASTARTES</span></span>, <span class="kwb">ANCIENT</span></span></div>
+</td>
+<td style="text-align:right;" class="ShowBaseSize">&#8960;32mm</td>
+</tr></table>
+</div>
+</div>
+
+<div ><br><br></div><a id="Legionnaire-Incinerator" name="Legionnaire-Incinerator"></a>
+<div class="pagebreak" style="position:relative">
+<div class="dsOuterFrame">
+<div class="dsName_Profile">
+<div><div class="pDisplayHeaderCell pDisplayHeaderCell_"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Incinerator<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Incinerator%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Legionnaire Incinerators are instruments of the Emperor’s blazing wrath. With their heavy flamers, they unleash blazing torrents of liquid fire upon the foe.</p></div></div><table width="100%" cellpadding="0" cellspacing="0">
+<tr class="pHeaderRow">
+<td class="pDisplayHeaderCell"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Legionnaire Incinerator<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Legionnaire%20Incinerator%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Legionnaire Incinerators are instruments of the Emperor’s blazing wrath. With their heavy flamers, they unleash blazing torrents of liquid fire upon the foe.</p></div></td>
+<td class="dsStatMidHide"></td><td class="pCell">APL<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsAPL.png">2</div></td>
+<td class="dsStatMid"></td><td class="pCell">MOVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsMove.png">6"</div></td>
+<td class="dsStatMid"></td><td class="pCell">SAVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsSave.png">3<span class="dsPlus">+</span></div></td>
+<td class="dsStatMid"></td><td class="pCell pCellRightmost">WOUNDS<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsWounds.png">12</div></td>
+</tr>
+</table></div>
+</div>
+<div style="clear:both"></div>
+<div class="wtOuterFrame"><table class="wTable" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td class="wTable_WEAPON"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td><td><div class="wTable1">WR</div></td></tr><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Bolt pistol</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Bolt pistol</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Heavy flamer (standard)</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Heavy flamer (standard)</span></td><td><div class="ct pad2626">5</div></td><td><div class="ct pad2626">2+</div></td><td><div class="ct pad2626">3/3</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span>, <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Heavy</span></span> (Reposition only), <span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">Saturate</span></span>, <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span> <span class="tt kwbu">2"</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">8"</span></span>, <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Heavy</span></span> (Reposition only), <span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">Saturate</span></span>, <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span> <span class="tt kwbu">2"</span></span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Heavy flamer (deluge)</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Heavy flamer (deluge)</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">2+</div></td><td><div class="ct pad2626">3/3</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">4"</span></span>, <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Heavy</span></span> (<b><span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">Reposition</span></span></b> only), <span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">Saturate</span></span>, <span class="tooltip00022" data-tooltip-content="#tooltip_content00022"><span class="tt kwbu">Seek</span></span> Light, <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span> <span class="tt kwbu">0"</span></span><span class="ast">*</span></td><td><span class="wTable1_short pad2626"><span class="tooltip00016" data-tooltip-content="#tooltip_content00016"><span class="tt kwbu">Range</span> <span class="tt kwbu">4"</span></span>, <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Heavy</span></span> (<b><span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">Reposition</span></span></b> only), <span class="tooltip00013" data-tooltip-content="#tooltip_content00013"><span class="tt kwbu">Saturate</span></span>, <span class="tooltip00022" data-tooltip-content="#tooltip_content00022"><span class="tt kwbu">Seek</span></span> Light, <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span> <span class="tt kwbu">0"</span></span><span class="ast">*</span></span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataMelee"></td><td colspan="6" class="pad2626"><span>Spectral weapons</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataMelee"></td><td class="wTable2_short pad2626"><span>Spectral weapons</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></span></td></tr></tbody></tbody></table></div>
+<div class="wtOuterFrame Columns2"><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Burning-Vanguard" name="Burning-Vanguard"></a><span class="redfont">Burning Vanguard</span><b>: </b>When this operative materialises, ignore the <span class="tooltip00020" data-tooltip-content="#tooltip_content00020"><span class="tt kwbu">Heavy</span></span> weapon rule of weapons on its datacard until the end of that <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>.<div class="a_indent"></div></div><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Torrent-0-" name="Torrent-0-"></a><span class="ast">*</span> Note that <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span> <span class="tt kwbu">0"</span></span> means you cannot select secondary targets, but this weapon still has the <span class="tooltip00021" data-tooltip-content="#tooltip_content00021"><span class="tt kwbu">Torrent</span></span> weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).<div class="a_indent"></div></div></div>
+<table class="dsKeywords" width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td style="max-width:830px">
+<div><span class="dsKeywordData"><span class="tooltipLEGIONOFTHEDAMNED" data-tooltip-content="#tooltip_contentLEGIONOFTHEDAMNED" data-tooltip-anchor="#tooltip_contentLEGIONOFTHEDAMNED"><span class="fkwb kwbu">LEGION</span> <span class="fkwb kwbu">OF</span> <span class="fkwb kwbu">THE</span> <span class="fkwb inb kwbu">DAMNED<span class="fskull"></span></span></span>, <span class="tooltipIMPERIUM" data-tooltip-content="#tooltip_contentIMPERIUM" data-tooltip-anchor="#tooltip_contentIMPERIUM"><span class="kwb kwbu">IMPERIUM</span></span>, <span class="tooltipADEPTUSASTARTES" data-tooltip-content="#tooltip_contentADEPTUSASTARTES" data-tooltip-anchor="#tooltip_contentADEPTUSASTARTES"><span class="kwb kwbu">ADEPTUS</span> <span class="kwb kwbu">ASTARTES</span></span>, <span class="kwb">INCINERATOR</span></span></div>
+</td>
+<td style="text-align:right;" class="ShowBaseSize">&#8960;32mm</td>
+</tr></table>
+</div>
+</div>
+
+<div ><br><br></div><a id="Spectral-Legionnaire" name="Spectral-Legionnaire"></a>
+<div class="pagebreak" style="position:relative">
+<div class="dsOuterFrame">
+<div class="dsName_Profile">
+<div><div class="pDisplayHeaderCell pDisplayHeaderCell_"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Spectral Legionnaire<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Spectral%20Legionnaire%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Clad in their black armour, wreathed in flame and often inlaid with bones, Spectral Legionnaires are unrelenting. They obliterate their enemies with volleys of incendiary boltgun fire.</p></div></div><table width="100%" cellpadding="0" cellspacing="0">
+<tr class="pHeaderRow">
+<td class="pDisplayHeaderCell"><div class="dsUnitHeader"><h3 class="pTable_h3"><div>Spectral Legionnaire<a target="_blank" href="https://www.google.com/search?tbm=isch&q=Warhammer%20Kill%20Team%20Legion%20of%20the%20Damned%20Spectral%20Legionnaire%20miniature"><div title="Search for model’s image on the Internet" class="tooltip picSearch"></div></a></div></h3><p class="ShowFluff legend2">Clad in their black armour, wreathed in flame and often inlaid with bones, Spectral Legionnaires are unrelenting. They obliterate their enemies with volleys of incendiary boltgun fire.</p></div></td>
+<td class="dsStatMidHide"></td><td class="pCell">APL<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsAPL.png">2</div></td>
+<td class="dsStatMid"></td><td class="pCell">MOVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsMove.png">6"</div></td>
+<td class="dsStatMid"></td><td class="pCell">SAVE<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsSave.png">3<span class="dsPlus">+</span></div></td>
+<td class="dsStatMid"></td><td class="pCell pCellRightmost">WOUNDS<div class="dsStat"><img class="dsStatImg" src="/kill-team3/img/dsWounds.png">12</div></td>
+</tr>
+</table></div>
+</div>
+<div style="clear:both"></div>
+<div class="wtOuterFrame"><table class="wTable" width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr class="wTable1"><td style="width: 46px;"><div class="ct wTable1">&nbsp;</div></td><td class="wTable_WEAPON"><div class="wTable1">NAME</div></td><td style="width: 42px;"><div class="ct wTable1">ATK</div></td><td style="width: 42px;"><div class="ct wTable1">HIT</div></td><td style="width: 42px;"><div class="ct wTable1">DMG</div></td><td><div class="wTable1">WR</div></td></tr><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataRanged"></td><td colspan="6" class="pad2626"><span>Boltgun</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataRanged"></td><td class="wTable2_short pad2626"><span>Boltgun</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td><span class="wTable1_short pad2626">-</span></td></tr></tbody><tbody class=" bkg"><tr class="wTable2_long"><td class="wsDataMelee"></td><td colspan="6" class="pad2626"><span>Spectral weapons</span></td></tr><tr class=""><td class="wTable2_long"></td><td class="wTable2_short wsDataMelee"></td><td class="wTable2_short pad2626"><span>Spectral weapons</span></td><td><div class="ct pad2626">4</div></td><td><div class="ct pad2626">3+</div></td><td><div class="ct pad2626">3/4</div></td><td colspan="2" class="wTable1_long pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></td><td><span class="wTable1_short pad2626"><span class="tooltip00019" data-tooltip-content="#tooltip_content00019"><span class="tt kwbu">Brutal</span></span></span></td></tr></tbody></tbody></table></div>
+<div class="wtOuterFrame Columns2"><div class="BreakInsideAvoid" style="padding:2px 6px 10px 6px"><a id="Flaming-Vengeance" name="Flaming-Vengeance"></a><span class="redfont">Flaming Vengeance</span><b>: </b>When this operative materialises, you can do one of the following:<ul><li>This operative is treated as performing the <b><span class="tooltip00023" data-tooltip-content="#tooltip_content00023"><span class="tt kwbu">Dash</span></span></b> action instead of the <b><span class="tooltip00003" data-tooltip-content="#tooltip_content00003"><span class="tt kwbu">Reposition</span></span></b> action, taking precedence over the normal <span class="tooltip00024" data-tooltip-content="#tooltip_content00024"><span class="tt kwbu">Arrive</span> <span class="tt kwbu">in</span> <span class="tt kwbu">Time</span> <span class="tt kwbu">of</span> <span class="tt kwbu">Need</span></span> rules.</li><li>Increase this operative’s <b><span class="tooltip00009" data-tooltip-content="#tooltip_content00009"><span class="tt kwbu">PYROMORTIS</span></span></b> level by 1 until the end of that <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>.</li></ul><div class="a_indent"></div></div></div>
+<table class="dsKeywords" width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td style="max-width:830px">
+<div><span class="dsKeywordData"><span class="tooltipLEGIONOFTHEDAMNED" data-tooltip-content="#tooltip_contentLEGIONOFTHEDAMNED" data-tooltip-anchor="#tooltip_contentLEGIONOFTHEDAMNED"><span class="fkwb kwbu">LEGION</span> <span class="fkwb kwbu">OF</span> <span class="fkwb kwbu">THE</span> <span class="fkwb inb kwbu">DAMNED<span class="fskull"></span></span></span>, <span class="tooltipIMPERIUM" data-tooltip-content="#tooltip_contentIMPERIUM" data-tooltip-anchor="#tooltip_contentIMPERIUM"><span class="kwb kwbu">IMPERIUM</span></span>, <span class="tooltipADEPTUSASTARTES" data-tooltip-content="#tooltip_contentADEPTUSASTARTES" data-tooltip-anchor="#tooltip_contentADEPTUSASTARTES"><span class="kwb kwbu">ADEPTUS</span> <span class="kwb kwbu">ASTARTES</span></span>, <span class="kwb">SPECTRAL</span></span></div>
+</td>
+<td style="text-align:right;" class="ShowBaseSize">&#8960;32mm</td>
+</tr></table>
+</div>
+</div>
+
+<!--noindex--><div class="tooltip_templates"><span id="tooltip_content00001"><div class="tooltip_header">Control Range</div><a href="/kill-team3/the-rules/core-rules#Control-Range"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+Many rules relate to control range such as moving, fighting and using <a href="/kill-team3/the-rules/core-rules#Cover">cover</a>. Something is within an operative’s control range if it’s <a href="/kill-team3/the-rules/core-rules#Visible">visible</a> to and within 1" of that operative.<br><br>Control range between operatives is mutual, therefore operatives are within each other’s control range if one of them is visible to and within 1" of the other.<br><br><div style="display:flex; justify-content:center; align-items:center;"><div class=" img-opa" style="clear:both;display:flex;justify-content:center;align-items:center;"><img border="0" src="/kill-team3/img/ControlRange.png" style="margin:0px"></div></div><i>Operatives A and B are within each other’s control range.<br><br>The terrain is within both operative B and C’s control range.<br><br>Because of the terrain, operative B is not visible to operative C, and vice versa, therefore they are not within each other’s control range.</i><br><br><div class="BreakInsideAvoid  Corner23">Imagine control range as an area of interaction the operative has with things close to it.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00002"><div class="BreakInsideAvoid"  style="""><table border="0" bordercolor="#888" cellpadding="4" cellspacing="0" style="border-collapse:collapse;border-width:0px"><tbody><tr><td><table class=" customTable" border="1" bordercolor="#888" cellpadding="4" style="border-collapse:collapse;border-color:#888888;border-width:0px"><tbody><tr><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:bottom;width:160px;height:0px;"><div class=" img-opa"><img border="0" src="/kill-team3/img/EngageToken.png" style="margin:0px"></div></td><td style="border-width:0 0 0 0;border-style:none none none none;vertical-align:top;width:640px;height:0px;"><b>Engage:</b> The operative can perform <a href="/kill-team3/the-rules/core-rules#Actions">actions</a> as normal and can counteract.</td></tr></tbody></table></td></tr></tbody></table></div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00003"><h2 class="h_actions_ds"><span>Reposition<a href="/kill-team3/the-rules/core-rules#Reposition"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">Move the active operative up to its Move stat to a location it can be placed. This must be done in one or more straight-line increments, and increments are always rounded up to the nearest inch.</div><br><div class="actionEffect">It cannot move within <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a> of an enemy operative, unless one or more other friendly operatives are already within control range of that enemy operative, in which case it can move within control range of that enemy operative but cannot finish the move there.</div><br><div class="actionConditions">An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the <b>Fall Back</b> or <b>Charge</b> action.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00004"><div class="tooltip_header">Counteract</div><a href="/kill-team3/the-rules/core-rules#Counteract"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+When you would activate a <a href="/kill-team3/the-rules/core-rules#2.-Ready">ready friendly operative</a>, if all your operatives are expended but your opponent still has ready operatives, you can select an expended friendly operative with an <a href="/kill-team3/the-rules/core-rules#Engage">Engage</a> order to perform a 1AP <a href="/kill-team3/the-rules/core-rules#Actions">action</a> (excluding <b><a href="/kill-team3/the-rules/killzones#Guard">Guard</a></b>) for free.  Each operative can only counteract once per turning point. That operative cannot move more than or be removed and set up more than 2" away while counteracting (this is not a change to its Move stat, and takes <a href="/kill-team3/the-rules/core-rules#Precedence">precedence</a> over all other rules). Counteracting is optional, so you can choose not to. In either case, activation alternates back to your opponent afterwards.<br><br><div class="BreakInsideAvoid  Corner23">Counteracting isn’t an activation, it’s instead of activating. This difference is important; for instance, it means action restrictions won't apply.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00005"><h2 class="h_actions_ds"><span>Shoot<a href="/kill-team3/the-rules/core-rules#Shoot"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">Shoot with the active operative by following the <a href="/kill-team3/the-rules/core-rules#1.-Select-Weapon">sequence below</a>. The active operative’s player is the attacker. The selected enemy operative’s player is the defender.</div><br><div class="actionConditions">An operative cannot perform this action while it has a <a href="/kill-team3/the-rules/core-rules#Conceal">Conceal</a> order, or while within <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a> of an enemy operative.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00006"><h2 class="h_actions_ds"><span>Fight<a href="/kill-team3/the-rules/core-rules#Fight"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">Fight with the active operative by following the <a href="/kill-team3/the-rules/core-rules#1.-Select-Enemy-Operative">sequence below</a>. The active operative’s player is the attacker. The selected enemy operative’s player is the defender.</div><br><div class="actionConditions">An operative cannot perform this <a href="/kill-team3/the-rules/core-rules#Actions">action</a> unless an enemy operative is within its <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a>.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00007"><div class="tooltip_header">Damage</div><a href="/kill-team3/the-rules/core-rules#Damage"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+When damage is inflicted on an operative, reduce their wounds by that amount. An operative’s starting number of wounds is determined by its Wounds stat (see <a href="/kill-team3/the-rules/core-rules#Datacards">datacards</a>). If an operative’s wounds are reduced to 0 or less, it’s incapacitated, then removed from the <a href="/kill-team3/the-rules/killzones#KILLZONES">killzone</a>. Some rules allow an incapacitated operative to perform a free <a href="/kill-team3/the-rules/core-rules#Actions">action</a> before being removed from the killzone. Such an operative cannot perform more than one free action (excluding <b><a href="/kill-team3/the-rules/core-rules#Place-Marker">Place Marker</a></b>) in this instance, and that operative’s player decides the order of any of its rules that occur before it’s removed from the killzone (taking <a href="/kill-team3/the-rules/core-rules#Precedence">precedence</a> over the player with <a href="/kill-team3/the-rules/core-rules#1.Initiative">initiative</a> deciding).<br><br>While an operative has fewer than its starting wounds remaining, it’s wounded. While it has fewer than half its starting wounds remaining, it’s also injured. Subtract 2" from the Move stat of injured operatives and worsen the Hit stat of their weapons by 1.<br><br><div class="BreakInsideAvoid  Corner23">Keep track of each operative’s remaining wounds with dice, <a href="/kill-team3/the-rules/core-rules#Tokens">tokens</a> or by writing it down.<br><br>‘Incapacitated’ and ‘removed from the killzone’ are separate. Some rules take effect when an operative is incapacitated, but before it’s removed.</div><br>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00008"><div class="tooltip_header">Visible</div><a href="/kill-team3/the-rules/core-rules#Visible-"><div class="tooltip_link"></div></a><div style="clear:both"></div>
+For an intended target to be Visible, the following must be true:<br><ul class="redCircle"><li>You can draw an imaginary, unobstructed straight line (known as a Visibility line) 1 mm wide from the head of the active operative’s miniature to any part of the miniature of the intended target (not its base).</li></ul><div class="BreakInsideAvoid  Corner23">In the rare instance that bases or parts of the active operative’s miniature prevent an intended target from being Visible to the active operative, such as when the active operative is directly below or above the intended target, treat those bases and parts as being invisible.</div><br><div class="BreakInsideAvoid  Corner23">Some rare rules will require you to select a point that is Visible (e.g. a point on the killzone). In such circumstances, you must be able to draw an imaginary, unobstructed straight line 1mm wide from the head of the active operative’s miniature to the point you would select.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00009"><div class="tooltip_header">Pyromortis</div><a href="/kill-team3/kill-teams/legion-of-the-damned#Pyromortis"><div class="tooltip_link"></div></a><div style="clear:both"></div><p class="ShowFluff legend2">When the Legion of the Damned manifest, they do so wreathed in sulphurous witchfire. For as long as they remain within the bounds of reality, their hatred burns brighter and brighter until they become little more than pillars of hellfire.</p>Each friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative has a <b>PYROMORTIS</b> level. The level is equal to the turning point number (to a maximum of 4). Each friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative has additional rules determined by their <b>PYROMORTIS</b> level. These are cumulative, so if a friendly operative has a <b>PYROMORTIS</b> level of 3, it has the additional rules for levels 1 and 2 as well. A friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative’s <b>PYROMORTIS</b> level cannot be higher than 4, and it cannot be increased by more than 1 higher than the turning point number.<br><br><div class="BreakInsideAvoid"  style="""><table border="0" bordercolor="#888" cellpadding="4" cellspacing="0" style="border-collapse:collapse;border-width:0px"><tbody><tr><td><table class=" customTable" border="1" bordercolor="#888" cellpadding="4" style="border-collapse:collapse;border-color:#888888;border-width:0px"><tbody><tr><td style="border-width:2px 0 2px 2px;border-style:solid none solid solid;background-color:rgb(24,28,30);color:rgb(255,255,255);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-family:'DIN-1451',charcoal,arial black; font-weight:100;font-size:24px;width:112px;height:44px;">PYROMORTIS<br>LEVEL</td><td style="border-width:2px 2px 2px 0;border-style:solid solid solid none;background-color:rgb(24,28,30);color:rgb(255,255,255);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-family:'DIN-1451',charcoal,arial black; font-weight:100;font-size:24px;width:384px;height:44px;">ADDITIONAL RULES</td></tr><tr><td style="border-width:0 0 0 2px;border-style:none none none solid;background-color:var(--bg-color);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>1</b></td><td style="border-width:0 2px 0 2px;border-style:none solid none solid;background-color:var(--bg-color);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">None.</td></tr><tr><td style="border-width:0 0 0 2px;border-style:none none none solid;background-color:var(--row-bg);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>2</b></td><td style="border-width:0 2px 0 2px;border-style:none solid none solid;background-color:var(--row-bg);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">This operative’s APL stat becomes 3 (any current and future changes are applied to this new stat).<br><br>This operative can <span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteract</span></span> regardless of its order.</td></tr><tr><td style="border-width:0 0 0 2px;border-style:none none none solid;background-color:var(--bg-color);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>3</b></td><td style="border-width:0 2px 0 2px;border-style:none solid none solid;background-color:var(--bg-color);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">During this operative’s <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>, it can perform either two <b><span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">Shoot</span></span></b> actions or two <b><span class="tooltip00006" data-tooltip-content="#tooltip_content00006"><span class="tt kwbu">Fight</span></span></b> actions. If it’s two <b><span class="tooltip00005" data-tooltip-content="#tooltip_content00005"><span class="tt kwbu">Shoot</span></span></b> actions, a bolt pistol or boltgun must be selected for at least one of them.</td></tr><tr><td style="border-width:0 0 2px 2px;border-style:none none solid solid;background-color:var(--row-bg);color:rgb(255,102,0);border-color:rgb(255,102,0);text-align:center;vertical-align:middle;font-size:20px;width:112px;height:0px;"><b>4</b></td><td style="border-width:0 2px 2px 2px;border-style:none solid solid solid;background-color:var(--row-bg);border-color:rgb(255,102,0);text-align:left;vertical-align:middle;width:384px;height:0px;">Add 1 to both Dmg stats of this operative’s weapons.<br><br>At the end of each <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>/<span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteraction</span></span>, if this operative <span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">incapacitated</span></span> one or more operatives, it takes a dematerialise test. To do so, roll one D3 for each enemy operative it <span class="tooltip00007" data-tooltip-content="#tooltip_content00007"><span class="tt kwbu">incapacitated</span></span> during that <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a>/<span class="tooltip00004" data-tooltip-content="#tooltip_content00004"><span class="tt kwbu">counteraction</span></span>. If any result is a 1, do the following in order:<ul><li><b>PSYCHIC.</b> Inflict D3 damage on each enemy operative <span class="tooltip00008" data-tooltip-content="#tooltip_content00008"><span class="tt kwbu">visible</span></span> to and within 2" of this operative (roll separately for each).</li><li>Incapacitate this operative.</li></ul></td></tr></tbody></table></td></tr></tbody></table></div></span></div><div class="tooltip_templates"><span id="tooltip_content00010"><div class="tooltip_header">Lethal x+</div><div style="clear:both"></div>Your successes equal to or greater than x are critical successes, e.g. Lethal 5+.</span></div><div class="tooltip_templates"><span id="tooltip_content00011"><div class="tooltip_header">Ceaseless</div><div style="clear:both"></div>You can re-roll any of your attack dice results of one result (e.g. results of 2).</span></div><div class="tooltip_templates"><span id="tooltip_content00012"><div class="tooltip_header">Relentless</div><div style="clear:both"></div>You can re-roll any of your attack dice.</span></div><div class="tooltip_templates"><span id="tooltip_content00013"><div class="tooltip_header">Saturate</div><div style="clear:both"></div>The defender cannot retain <a href="/kill-team3/the-rules/core-rules#4.-Roll-Defence-Dice">cover saves</a>.</span></div><div class="tooltip_templates"><span id="tooltip_content00014"><div class="tooltip_header">Devastating x</div><div style="clear:both"></div>Each retained critical success immediately inflicts x <a href="/kill-team3/the-rules/core-rules#Damage">damage</a> on the operative this weapon is being used against, e.g. Devastating 3. If the rule starts with a distance (e.g. 1" Devastating x), inflict x damage on that operative and each other operative <a href="/kill-team3/the-rules/core-rules#Visible">visible</a> to and within that distance of it. Note that success isn’t discarded after doing so — it can still be resolved later in the sequence.</span></div><div class="tooltip_templates"><span id="tooltip_content00015"><h2 class="h_actions_ds"><span>Charge<a href="/kill-team3/the-rules/core-rules#Charge"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">The same as the <b>Reposition</b> action, except the active operative can move an additional 2".</div><br><div class="actionEffect">It can move, and must finish the move, within <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a> of an enemy operative. If it moves within control range of an enemy operative that no other friendly operatives are within control range of, it cannot leave that operative’s control range.</div><br><div class="actionConditions">An operative cannot perform this action while it has a <a href="/kill-team3/the-rules/core-rules#Conceal">Conceal</a> order, if it’s already within control range of an enemy operative, or during the same activation in which it performed the <b>Reposition</b>, <b>Dash</b> or <b>Fall Back</b> action.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00016"><div class="tooltip_header">Range x</div><div style="clear:both"></div>Only operatives within x of the active operative can be <a href="/kill-team3/the-rules/core-rules#Valid-Target">valid targets</a>, e.g. Range 9".</span></div><div class="tooltip_templates"><span id="tooltip_content00017"><div class="tooltip_header">Piercing x</div><div style="clear:both"></div>The defender collects x less defence dice, e.g. Piercing 1. If the rule is Piercing Crits x, this only comes into effect if you retain any critical successes.</span></div><div class="tooltip_templates"><span id="tooltip_content00018"><div class="tooltip_header">Hot</div><div style="clear:both"></div>After an operative uses this weapon, roll one D6. If the result is less than the weapon’s Hit stat, inflict <a href="/kill-team3/the-rules/core-rules#Damage">damage</a> on that operative equal to the result multiplied by two. If it’s used multiple times in one <a href="/kill-team3/the-rules/core-rules#Actions">action</a> (e.g. <a href="/kill-team3/the-rules/appendix#WEAPON-RULES">Blast</a>), still only roll one D6.</span></div><div class="tooltip_templates"><span id="tooltip_contentLEGIONOFTHEDAMNED"><p>The <a href="/kill-team3/kill-teams/legion-of-the-damned"><span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span></a> keyword is used in the following Legion of the Damned datacards:</p><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Datacards</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Sergeant" class="cnClr">Legionnaire Sergeant</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Gunner" class="cnClr">Legionnaire Gunner</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Ancient" class="cnClr">Legionnaire Ancient</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Incinerator" class="cnClr">Legionnaire Incinerator</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Spectral-Legionnaire" class="cnClr">Spectral Legionnaire</a></div><div style="clear:both"></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentIMPERIUM"><p>The <span class="kwb">IMPERIUM</span> keyword is used in the following Legion of the Damned datacards:</p><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Datacards</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Sergeant" class="cnClr">Legionnaire Sergeant</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Gunner" class="cnClr">Legionnaire Gunner</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Ancient" class="cnClr">Legionnaire Ancient</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Incinerator" class="cnClr">Legionnaire Incinerator</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Spectral-Legionnaire" class="cnClr">Spectral Legionnaire</a></div><div style="clear:both"></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentADEPTUSASTARTES"><p>The <span class="kwb">ADEPTUS</span> <span class="kwb">ASTARTES</span> keyword is used in the following Legion of the Damned datacards:</p><div class="kwVisChk" style="clear:both; margin-bottom:8px;"><div class="BatRole">Datacards</div><div class="BreakInsideAvoid"><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Sergeant" class="cnClr">Legionnaire Sergeant</a></div></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Gunner" class="cnClr">Legionnaire Gunner</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Ancient" class="cnClr">Legionnaire Ancient</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Incinerator" class="cnClr">Legionnaire Incinerator</a></div><div style="clear:both"></div><div  style="padding: 1px 10px 1px 15px"><span class="bl0">•&nbsp;</span><a href="/kill-team3/kill-teams/legion-of-the-damned#Spectral-Legionnaire" class="cnClr">Spectral Legionnaire</a></div><div style="clear:both"></div></div></span></div><div class="tooltip_templates"><span id="tooltip_content00019"><div class="tooltip_header">Brutal</div><div style="clear:both"></div>Your opponent can only block with critical successes.</span></div><div class="tooltip_templates"><span id="tooltip_content00020"><div class="tooltip_header">Heavy</div><div style="clear:both"></div>An operative cannot use this weapon in an <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a> or <a href="/kill-team3/the-rules/core-rules#Counteract">counteraction</a> in which it moved, and it cannot move in an activation or counteraction in which it used this weapon. If the rule is Heavy (<b>x</b> only), where <b>x</b> is a move action, only that move is allowed, e.g. Heavy (<b><a href="/kill-team3/the-rules/core-rules#Dash">Dash</a></b> only). This weapon rule has no effect on preventing the <b><a href="/kill-team3/the-rules/killzones#Guard">Guard</a></b> action.</span></div><div class="tooltip_templates"><span id="tooltip_content00021"><div class="tooltip_header">Torrent x</div><div style="clear:both"></div>Select a <a href="/kill-team3/the-rules/core-rules#Valid-Target">valid target</a> as normal as the primary target, then select any number of other valid targets within x of the first valid target, but not within <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a> of friendly operatives, as secondary targets, e.g. Torrent 2". Shoot with this weapon against all of them in an order of your choice (roll each sequence separately).</span></div><div class="tooltip_templates"><span id="tooltip_content00022"><div class="tooltip_header">Seek</div><div style="clear:both"></div>When selecting a <a href="/kill-team3/the-rules/core-rules#Valid-Target">valid target</a>, operatives cannot use terrain for <a href="/kill-team3/the-rules/core-rules#Cover">cover</a>. If the rule is Seek Light, operatives cannot use <a href="/kill-team3/the-rules/killzones#Light">Light</a> terrain for cover. Whilst this can allow such operatives to be targeted (assuming they’re <a href="/kill-team3/the-rules/core-rules#Visible">visible</a>), it doesn’t remove their <a href="/kill-team3/the-rules/core-rules#4.-Roll-Defence-Dice">cover save</a> (if any).</span></div><div class="tooltip_templates"><span id="tooltip_content00023"><h2 class="h_actions_ds"><span>Dash<a href="/kill-team3/the-rules/core-rules#Dash"><div class="tooltip_link_white"></div></a></span><span>1AP</span></h2>
+<div class="actionEffect">The same as the <b>Reposition</b> action, except don’t use the active operative’s Move stat — it can move up to 3" instead. In addition, it cannot <a href="/kill-team3/the-rules/killzones#Climbing">climb</a> during this move, but it can <a href="/kill-team3/the-rules/killzones#Dropping">drop</a> and <a href="/kill-team3/the-rules/killzones#Jumping">jump</a>.</div><br><div class="actionConditions">An operative cannot perform this action while within <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a> of an enemy operative, or during the same activation in which it performed the <b>Charge</b> action.</div>
+</span></div><div class="tooltip_templates"><span id="tooltip_content00024"><div class="tooltip_header">Arrive in Time of Need</div><a href="/kill-team3/kill-teams/legion-of-the-damned#Arrive-in-Time-of-Need"><div class="tooltip_link"></div></a><div style="clear:both"></div><p class="ShowFluff legend2">The Legion of the Damned are said to appear as if materialising from thin air when the Imperium’s citizens and soldiers find themselves in greatest peril.</p>When setting up a <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> kill team before the battle, one friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> <b><a class="kwbOne" href="/kill-team3/kill-teams/legion-of-the-damned#Legionnaire-Sergeant"><span class="kwb kwbo">SERGEANT</span></a></b> operative and one other friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operative must be set up as normal. All other friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives must be set up in reserve: place them to one side instead of in the killzone.<br><br>As a <b><a href="/kill-team3/the-rules/core-rules#3.-Gambit">STRATEGIC GAMBIT</a></b> in the first, second and third turning points, place two of your Manifestation markers wholly within your manifestation range. Your manifestation range is a number of inches horizontally from your drop zone equal to twice the turning point number.<br><br>In the Firefight phase, friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives in reserve are activated as normal, but they cannot do so until there are no other friendly operatives in the killzone eligible to be activated. Whenever you activate such an operative in reserve, it materialises. To do so, set it up in the killzone in a location it can be placed as follows (it’s no longer in reserve):<ul><br><li>Wholly within your manifestation range and contesting one of your Manifestation markers, or wholly within your drop zone.</li><li>If it’s set up outside your drop zone or within <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a> of an enemy operative, give it an <a href="/kill-team3/the-rules/core-rules#Engage">Engage</a> order; otherwise, give it an order of your choice.</li></ul>The operative is treated as performing the <b><a href="/kill-team3/the-rules/core-rules#Reposition">Reposition</a></b> action (spend the AP accordingly). Then, remove one of your Manifestation markers (it must be the one within that operative’s <a href="/kill-team3/the-rules/core-rules#Control-Range">control range</a>, unless that operative was set up wholly within your drop zone), then continue its <a href="/kill-team3/the-rules/core-rules#Firefight-Phase">activation</a> as normal.<br><br>You cannot set up more than two operatives per turning point as a result of this rule, and once you have done so expend all other friendly <span class="inb fkwb">LEGION OF THE DAMNED<span class="fskull"></span></span><span class="kwb"></span> operatives in reserve.</span></div><div class="tooltip_templates"><span id="tooltip_contentTooltipContents"><div class="contentsWrap"><div class="BreakInsideAvoid frameStackGap frameDark Corner11" style="padding:2px; background:#c54c21;width:fit-content;max-width:100%;box-sizing:border-box;min-width:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,max-content);overflow:hidden"><div style="padding:14px;min-width:0;max-width:100%;width:auto;box-sizing:border-box;background:linear-gradient(225deg, transparent 13px, #191b1c 0)"><div class="contentsBody contentsFont"><div class="contents_header">Contents</div><div class="NavColumns2"><div class="mw3 i10 ATln"><a href="#Books" class="cnClrInv"><span class="topLevel">Books</span></a></div><div class="mw3 i10 ATln"><a href="#FAQ" class="cnClrInv"><span class="topLevel">FAQ</span></a></div><div class="mw3 i10 ATln"><a href="#Legion-of-the-Damned-Kill-Team" class="cnClrInv"><span class="topLevel">Legion of the Damned Kill Team</span></a></div><div class="mw3 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Operatives" class="cnClrInv">Operatives</a></div><div class="mw3 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Marker-Token-Guide" class="cnClrInv">Marker/Token Guide</a></div><div class="mw3 i10 ATln"><a href="#Faction-Rules" class="cnClrInv"><span class="topLevel">Faction Rules</span></a></div><div class="mw3 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Arrive-in-Time-of-Need" class="cnClrInv">Arrive in Time of Need</a></div><div class="mw3 i30 ATln"><span class="bl1">•&nbsp;</span><a href="#Pyromortis" class="cnClrInv">Pyromortis</a></div><div class="mw3 i10 ATln"><a href="#Strategy-Ploys" class="cnClrInv"><span class="topLevel">Strategy Ploys</span></a></div><div class="mw3 i10 ATln"><a href="#Firefight-Ploys" class="cnClrInv"><span class="topLevel">Firefight Ploys</span></a></div><div class="mw3 i10 ATln"><a href="#Faction-Equipment" class="cnClrInv"><span class="topLevel">Faction Equipment</span></a></div></div></div></div></div></div></span></div><div class="tooltip_templates"><span id="tooltip_contentLoginForm"><form action="/login.php" method="POST" id="disable-ads">
+<div class="lfWrapper">
+<button type="button" class="lfClose" id="btnCloseLogin" aria-label="Close"></button>
+<h4 style="padding-bottom:6px">Disable Ads</h4>
+<label class="lfLabel" for="email" id="email">E-mail:</label> <input id="user-text-field" type="email" class="lfInput_w lfInput" autocomplete="username" name="email" id="email" value="" />
+<br><div><label class="lfLabel" for="passcode" type="password">Pin code:</label> <input id="password-text-field" type="password" autocomplete="current-password" style="width:68px" class="lfInput" name="passcode" value="" /> <button class="lfButton" id="btnDisableAds">Disable Ads</button></div>
+<input type="text" style="display:none"  name="g-recaptcha-response" id="captcha-box"></input>
+<button class="lfDisableAds" id="btnGetPin">Get new pin code</button>
+<br><a href="https://boosty.to/wahapedia">Boosty</a> subscribers may disable ads:
+<br>1. Enter e-mail you have used to login on Boosty.
+<br>2. Press <b>Get new pin code</b> button (if you don’t have it already)
+<br>3. Enter pin code.
+<br>
+<br><i>Note that login database updated once a day. So, if you are a new booster - try tomorrow. And thank you!</i>
+</div>
+</form></span></div><!--/noindex-->
+<div id="wahTooltipsHost"></div>
+<div style="clear:both"></div>
+<!--noindex-->
+
+</div>
+</div>
+<div class="noprint"><div id="btnBackToTop"></div></div>
+<div class="tooltipContents btnContents_AL" data-tooltip-content="#tooltip_contentTooltipContents" id="btnContents"></div>
+<div class="tooltipArmyList" data-tooltip-content="#tooltip_contentArmyList" id="btnArmyList"></div>
+<div class="tooltip_templates"><span id="tooltip_contentArmyList"></span></div>
+<script type='text/javascript'>
+$(window).scroll(function() {
+if ($(this).scrollTop() >= 200) {
+$('#btnBackToTop').fadeIn(300); 
+} else {
+$('#btnBackToTop').fadeOut(300); 
+}
+});
+
+$('#btnBackToTop').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ToTop_Hover.png); background-image: var(--button-to-top-hover)');
+	$(this).fadeIn(300);
+	return true;
+});
+
+$('#btnBackToTop').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ToTop.png); background-image: var(--button-to-top)');
+		$(this).fadeOut(300);
+   document.body.scrollTop = 0;
+	document.documentElement.scrollTop = 0;
+	return true;
+});
+
+$('#btnBackToTop').on('click', function () { 
+	'use strict';
+   document.body.scrollTop = 0;
+   document.documentElement.scrollTop = 0;
+	return true;
+});
+
+$('#btnArmyList').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ArmyList_Hover.png); background-image: var(--button-army-list-hover)');
+	return true;
+});
+$('#btnArmyList').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_ArmyList.png); background-image: var(--button-army-list)');
+	return true;
+});
+
+$('#btnContents').on('touchstart', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_Contents_Hover.png); background-image: var(--button-contents-hover)');
+	return true;
+});
+$('#btnContents').on('touchend', function () {
+	'use strict';
+	$(this).attr('style', 'background-image: url(/kill-team3/img/Button_Contents.png); background-image: var(--button-contents)');
+	return true;
+});
+</script>
+<div class="noprint">
+	<div align="center"><div class="author">© Vyacheslav Maltsev 2013-2026</div></div>
+	<div style="display:flex;justify-content:center;align-items:center;">
+		<div class="social_buttons">
+			<a target="_blank" href="https://boosty.to/wahapedia"><div class="boosty_logo no_tooltip" title="Support on Boosty"></div></a>
+			<a target="_blank" href="https://vk.com/wahapedia"><div class="social_vk no_tooltip" title="Follow on VKontakte"></div></a>
+			<a target="_blank" href="https://discord.gg/VAXG2jRjXY"><div class="social_dd no_tooltip" title="Join Discord server"></div></a>
+			<a target="_blank" href="mailto:info@wahapedia.ru"><div class="social_email no_tooltip" title="Send e-mail"></div></a>
+		</div>		
+	</div>
+	<div id="ezoic-pub-ad-placeholder-103"></div><script>ezstandalone.cmd.push(function() {ezstandalone.showAds(103)});</script><div id="yandex_rtb_R-A-3376916-3"></div>
+</div>
+</div>
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-57173050-3', 'auto');
+ga('send', 'pageview');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YCMHCMW8RQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YCMHCMW8RQ');
+</script>
+<!--/noindex-->
+<script src="/bugreport/wah-report.js?v=18" defer></script>
+</body>
+</html>

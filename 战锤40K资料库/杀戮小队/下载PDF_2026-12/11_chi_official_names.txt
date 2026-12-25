@@ -1,0 +1,32 @@
+来源URL: 官方简中PDF三份（URL随条）＋WarCom 文章中文版测试
+抓取日期: 2026-12-25
+抓取方式: 下载官方简中PDF后 pdftotext 提取（07/08/09 号文件），WarCom 站点 locale 测试用 curl
+
+== 官方中文版结论 ==
+1. WarCom 官网无中文站：站点 locale 仅 de-de / en-gb / es-es / fr-fr / it-it / ja-jp / ko-kr（页面语言链接实测），/zh-cn/ 等路径 404 → 上述文章无官方中文网页版。
+2. 官方简中版以 PDF 形式存在于 WarCom 下载目录（downloads_v2 API，lang=chinese），三份均已下载存档：
+   - 杀戮区：哈米吉多顿 8.19 MB | https://assets.warhammer-community.com/chi_09-12_kill_team_mission_packs_killzone_armageddon-cawoqjmv16-drbucwsset.pdf （Content-Length=8583668, Last-Modified: 2026-12-09）
+   - 咒缚军团  杀戮小队 9.17 MB | https://assets.warhammer-community.com/chi_09-12_kill_team_team_rules_legion_of_the_damned-lhuwbmbpne-67k0uyn9dr.pdf （Content-Length=9613143, Last-Modified: 2026-12-09）
+   - 强蛮人暴群  杀戮小队 11.72 MB | https://assets.warhammer-community.com/chi_09-12_kill_team_team_rules_nobz_mob-cbt2hnqsev-45bgwjgdzm.pdf （Content-Length=12288471, Last-Modified: 2026-12-09）
+
+== 官方简中译名逐字清单（出处＝上述官方简中PDF）==
+杀伤区名：杀戮区：哈米吉多顿
+地形名：碉堡 / 大型废墟 / 小型废墟 / 重型残骸 / 轻型残骸 / 轻型残片
+地形分类词：制高点(Vantage) / 屋顶(Ceiling) / 重型地形 / 轻型地形 / 可穿越(Accessible) / 封闭地形(Blocking) / 设栅地形(Barred) / 不重要地形(Insignificant)
+专属规则名：探照灯(Searchlight) / 驻防碉堡(Garrisoning a Bunker)（含 进入和离开 / 内部特工 两节）/ 碉堡争斗(Bunker Fight, 1AP)
+两队队名：咒缚军团（咒缚军团 杀戮小队）/ 强蛮人暴群（强蛮人暴群 杀戮小队）
+咒缚军团特工名：咒缚军士（队长）/ 咒缚旗手 / 咒缚炮手 / 咒缚灼焰者 / 咒缚诡影 / 咒缚军团 特工（基础兵）
+咒缚军团规则/计谋/装备名：焚身业火（阵营规则，带 1-4 级表）/ 应援而至（阵营规则）/ 咒缚爆矢（战略计谋）/ 炽热恨意（战略计谋）；标识：具现标识 / 殁亡旌旗指示物 / 钢铁光环指示物 / 恨意点数 / 幽魂子弹指示物 / 帝国塔罗占卜师指示物 / 幽火指示物 / 憎恶封印
+咒缚军团武器名（数据卡节选）：爆矢手枪 / 等离子手枪（标准/过载）/ 焰燃之剑 / 链锯剑 / 爆矢枪 / 诡影武器 / 热熔枪 / 等离子枪
+强蛮人暴群特工名：杀戮头目（队长）/ 强蛮人头目 / 突突头目 / 劈砍头目 / 利爪头目 / 棍棒头目 / 烧烤头目 / 炸弹地精 / 枪地精 / 刀地精
+强蛮人暴群规则/计谋/装备名：力量即正义（阵营规则）/ 弹药矮精（阵营规则）/ 突！突！突！（战略计谋）/ WAAAGH!（战略计谋）/ 贴上去（战略计谋）/ 绿皮永不言败（战略计谋）/ 反手一击（交战计谋）/ 好运地精（交战计谋）/ 痛扁一顿（交战计谋）/ 头目旗杆（阵营装备）/ 鼠跳跳（阵营装备）；指示物：激怒指示物 / 灼烧标识 / 鼠跳跳指示物 / 技师特制枪指示物
+其他：近战 / 射击 / 冲刺 / 后撤 / 转移 / 消散测试 / 具现范围 / 降落区 等通用词见 07 号文件全文。
+备注：咒缚军团队 PDF 中未见 "Pyromortis"（火蟒类模型）数据卡；该模型如需译名应查《Armageddon 档案》(Dossier) 实体书，本次未取得。
+
+== 其他语言官方名（来自 downloads_v2 API 标题字段，仅记录非英文版名）==
+法文：Killzone: Armageddon / La Légion des Damnés / Bande de Nobz
+德文：Killzone: Armageddon / Legion of the Damned / Bossmob-Kill-Team
+意文：Killzone: Armageddon / Legione Dei Dannati / Krikka Di Nob
+西文：Zona de Aniquilación: Armageddon / Comanda Legión de los Condenados / Peña De Noblez
+日文：キルゾーン：アルマゲドン / レギオン・オヴ・ダムド キルチーム / ノブ・モブ・キルチーム
+韩文：킬존: 아마겟돈 / 망자의 군단 킬 팀 / 놉즈 몹 킬 팀

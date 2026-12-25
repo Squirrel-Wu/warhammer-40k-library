@@ -1,0 +1,3157 @@
+来源URL: https://wahapedia.ru/kill-team3/the-rules/nemesis-operatives
+抓取日期: 2026-12-25
+抓取方式: curl -sL -A Mozilla/5.0 抓取HTML后 python3 -I 脚本提取全文
+﻿
+
+Nemesis Operatives [Kill Team 3rd edition]
+
+@@H1:@@ Nemesis Operatives
+
+Contents
+Books
+Nemesis Custom Builder
+1. Allegiance
+2. Size
+3. Behaviour (NPO Only)
+4. Weapons
+5. Traits
+6. Name Operative
+7. Core Rules
+Nemesis Operative Examples
+• Armoured Sentinel
+• XV8 Crisis Battlesuit
+• Screamer-killer
+• Redemptor Dreadnought
+Nemesis Operatives Mission Packs
+• Mission Packs
+• Create a Nemesis
+Joint Ops Mission Pack
+• Joint Ops Missions
+• Joint Ops Kill Team Selection
+• NPOs & Points Stats
+• Strategy Phase
+• NPO Behaviour
+• NPO Activation Cards
+• Joint Ops Nemesis Activation
+• Threat Principle
+◦ Activation Priority
+◦ Setting Up NPOs
+◦ Fight Action
+◦ Shoot Action
+• Difficulty
+• Joint Ops Game Sequence
+01 Erosion of Power
+02 Outmanoeuvre
+03 Ambush
+04 Strongpoint Assault
+Nemesis Ops Mission Pack
+• Nemesis Ops Missions
+• Nemesis Ops Kill Team Selection
+• Nemesis Ops Activation
+• Nemesis Ops Game Sequence
+01 Territorial Gains
+02 Flanking Strike
+03 Counterassault
+04 Fracture Defences
+Ambull Mission Pack
+• Burrowing Emergence
+• Ambull NPO Activation Deck
+• Intruder Deck
+• Ambull Game Sequence
+• Ambull and Borewyrm Infestation
+01 The Hidden Enemy
+02 Decaying Generatorium
+The Archivist Mission Pack
+• The Archivist NPO Activation Deck
+• The Archivist Datacard
+• The Archivist Game Sequence
+01 Betrayal
+02 Negotiation
+Mission Map Key
+NPO Datacards
+• Aeldari
+• Chaos
+• Imperium
+• Leagues of Votann
+• Necrons
+• Orks
+• T’au Empire
+• Tyranids
+
+@@H2:Books@@ Books
+
+BookKindEditionVersionLast update
+
+Nemesis Operatives
+
+Nemesis OperativesExpansion3May 2026
+
+Q:Do custom NEMESIS operatives always need the Towering Size rule, or can it be removed (as it is with the AMBULL and ARCHIVIST NPOs)?
+A:In almost all instances, the Towering Size rule should be used. You may find with some Small NEMESIS operatives that the Towering Size rule is not necessary, but it is recommended even in these instances to disallow that operative from being given a Conceal order, and to allow it to be selected as a valid target even within control range of other operatives.
+
+@@H3:Nemesis-Custom-Builder@@ Nemesis Custom Builder
+Each NEMESIS operative needs two blank datacards to record its rules. Download and print the blank datacards below, then begin creating your NEMESIS operative by completing the following steps.
+
+Blank Nemesis datacards:
+
+@@H2:Example-datacards:-Armoured-Sentinel-Armourbane-@@ Example datacards: Armoured Sentinel ‘Armourbane’
+
+@@H3:1.-Allegiance@@ 1. Allegiance
+Select one of the following allegiance keywords and add it to the operative’s datacard: AELDARI, CHAOS, IMPERIUM, LEAGUES OF VOTANN, NECRON, ORK, T’AU EMPIRE, TYRANID. Other operatives that don’t share that keyword cannot be used in the same kill team as it. Each NEMESIS operative has an allegiance trait determined by its allegiance keyword (see step 5).
+
+@@H3:2.-Size@@ 2. Size
+Select the NEMESIS operative’s size: this determines many of its starting stats and how many weapons it can have. The bigger the operative’s size, the more powerful it is, so less operatives will be used alongside it (as explained in the Joint Ops and Nemesis Ops mission packs). In the examples section, we have specified the size of some suitable Citadel miniatures, but if your miniature isn’t present or you are customising one, simply use the size that feels most appropriate.
+
+The bigger the operative’s size, the bigger its base usually is. Unless the killzone map is designed for them, larger bases (in particular 100mm or more) can be awkward as there may be locations where the operative cannot be placed. Therefore, use your discretion when selecting the operative’s size and/or setting up the killzone for your battles. For example, close quarters killzones (e.g. Killzone: Tomb World) aren’t recommended for large NEMESIS operatives.
+SIZECONTROL*MOVESAVEWOUNDSWEAPONS
+Small (S)46"4+352
+Medium (M)56"4+502
+Large (L)66"4+753
+
+*Control is a new stat for NEMESIS operatives that’s used for the APL stat in all instances except spending action points. For example, use it for determining control of markers, and for rules that compare a dice result to the operative’s APL stat.
+
+NEMESIS operatives can activate twice per turning point, but activation restrictions and action point limits vary depending on if it’s an NPO or player operative. This is detailed in the mission pack you are playing.
+
+@@H3:3.-Behaviour-NPO-Only-@@ 3. Behaviour (NPO Only)
+If the operative is a player operative, you can choose its order and actions (other than those mentioned at the end of this section, it cannot perform mission actions or unique actions from equipment). However, if it’s an NPO (non-player operative), you must select its behaviour, which specifies its order and actions during the battle. In the examples section, we have specified the behaviour of some suitable Citadel miniatures, but again you’re free to use the one that feels most appropriate.
+
+@@H4:BRAWLER@@ BRAWLER
+This NPO will move towards the enemy to fight them, but will seek cover on its way. When activated, if it’s a NEMESIS NPO or will perform the Fight or Charge action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Charge the closest player operative via the shortest possible route.
+
+- >Reposition towards the closest player operative, to cover if possible (a subsequent Dash action can fulfil this).
+
+- >Dash towards the closest player operative, to cover if possible.
+
+@@H4:MARKSMAN@@ MARKSMAN
+This NPO will move to an ideal position to shoot the enemy. When activated, if it’s a NEMESIS NPO or will perform the Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fall Back. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission.
+
+- >Shoot.
+
+- >Reposition. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission (a subsequent Dash action can fulfil these).
+
+- >Dash. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission.
+
+@@H4:BATTLER@@ BATTLER
+This NPO will move towards the enemy to fight them, but will seek cover on its way, and will shoot if the need arises. When activated, if it’s a NEMESIS NPO or will perform the Fight, Charge or Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Charge the closest player operative via the shortest possible route.
+
+- >Reposition towards the closest player operative, to cover if possible (a subsequent Dash action can fulfil this).
+
+- >Shoot.
+
+- >Dash towards the closest player operative, to cover if possible.
+
+@@H4:GUARDIAN@@ GUARDIAN
+This NPO will shoot the enemy as a priority, but will fight if the need arises. When activated, if it’s a NEMESIS NPO or will perform the Fight, Charge or Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Shoot.
+
+- >Charge the closest player operative that’s within 4" of it via the shortest possible route.
+
+- >Reposition. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission (a subsequent Dash action can fulfil these).
+
+- >Dash. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission.
+
+NEMESIS operatives can perform the Operate Hatch and Breach mission actions, and NEMESIS NPOs will do so where necessary to fulfil their behaviour. However, close quarters killzones (e.g. Killzone: Tomb World) aren’t recommended for large NEMESIS operatives.
+
+@@H3:4.-Weapons@@ 4. Weapons
+Select a number of weapons for the operative up to the quantity permitted by its size. Weapons with the Selection x weapon rule count as x selections instead (e.g. a weapon with Selection 2 counts as two of your permitted selections). Any selections you don’t use grant you an extra nemesis trait selection in the Traits step. We have provided a list of common weapons and their potential alternatives in this section, but if a weapon you have in mind isn’t present, simply use the one that feels most appropriate – even if they belonged to different allegiances, many weapons would share common stats and rules.
+You cannot select weapons that aren’t representative of weapons the operative has (e.g. if a model has a meltagun it cannot be a heavy bolter), and if it’s been modelled with more weapons than the quantity permitted, ignore the less significant ones. The operative cannot use weapons that aren’t selected for its datacard (e.g. it cannot use grenades from universal equipment).
+
+RANGED WEAPONS
+NAMEATKHITDMGWRALTERNATIVES
+Autocannon53+5/6-Deathspitter, missile pod
+Burst cannon53+3/4Ceaseless, Torrent 1"Scatter laser, devourer
+Cyclic ion raker53+4/5Heavy (Reposition only), Piercing 1, Selection 2, Torrent 2"-
+Flamestorm cannon62+3/3Range 8", Heavy (Reposition only), Selection 2, Torrent 2"Flamespurt
+Havoc launcher43+4/6Blast 2"Grotzooka, spore mine launcher
+Heavy bolter53+4/5Piercing Crits 1, Torrent 1"-
+Heavy flamer52+3/3Range 8", Saturate, Torrent 2"Incendine combustor, liquifier gun, skorcha
+Heavy onslaught gatling cannon63+4/5Heavy (Reposition only), Selection 2, Torrent 2"Avenger chaincannon, enmitic exterminator
+Heavy phosphor blaster53+4/5Saturate, Severe-
+Heavy rail rifle53+6/7Heavy (Reposition only), Piercing 2, Selection 2Doomsday blaster, gauss destructor
+Heavy stubber53+4/5Torrent 1"Big shoota
+Lascannon43+6/7Heavy (Reposition only), Piercing 2Bright lance, dark lance
+Macro plasma incinerator (standard)53+4/6Blast 2", Heavy (Reposition only), Piercing 1, Selection 2-
+Macro plasma incinerator (supercharge)53+5/6Blast 2", Heavy (Reposition only), Lethal 5+, Piercing 1, Selection 2-
+Meltagun43+6/3Range 6", Devastating 4, Piercing 2Fusion blaster, heat lance
+Missile launcher (frag)43+3/5Blast 2"-
+Missile launcher (krak)43+5/7Piercing 1-
+Muti-melta43+6/3Devastating 4, Heavy (Reposition only), Piercing 2-
+Plasma cannon (standard)43+4/6Blast 2", Heavy (Reposition only), Piercing 1-
+Plasma cannon (supercharge)43+5/6Blast 2", Heavy (Reposition only), Hot, Lethal 5+, Piercing 1-
+Plasma gun (standard)43+4/6Piercing 1-
+Plasma gun (supercharge)43+5/6Hot, Lethal 5+, Piercing 1-
+Rokkit launcha64+4/5Blast 1"-
+Shuriken cannon53+4/5Rending, Torrent 1"-
+Splinter cannon53+3/5Lethal 5+, Torrent 1"-
+Starcannon43+5/6Lethal 5+, Piercing 1Heavy venom cannon, kustom mega-blasta
+Stranglethorn cannon53+3/5Blast 2", Lethal 5+-
+Thermal spear53+6/3Devastating 4, Heavy (Reposition only), Piercing 2, Selection 2Fusion collider
+Twinned weapon---Twinned: Select one other ranged weapon this operative has to have the Ceaseless weapon rule; if it’s a burst cannon, add 1 to its Atk stat instead.-
+
+MELEE WEAPONS
+NAMEATKHITDMGWRALTERNATIVES
+Chain weapon43+5/6Brutal, Rending-
+Close combat weapon34+4/5Selection 0-
+Dread saw53+4/5Rending-
+Fleshmower52+4/5Brutal-
+Paired weapon---Paired: Select one other melee weapon this operative has and add 1 to its Atk stat.-
+Power fist43+6/8Brutal, ShockCrushing claw
+Power scourge63+3/5Lethal 5+Lasher tendrils
+Power talon43+5/6Lethal 5+, Rending-
+Power weapon43+5/7Lethal 5+Ghostglaive
+Scything talons53+4/6CeaselessMacro-scalpels
+Thunder hammer43+6/8Shock, Stun-
+
+@@H3:5.-Traits@@ 5. Traits
+Alongside weapons, traits differentiate your NEMESIS operative from others. First, your NEMESIS operative has one allegiance trait determined by its selected allegiance keyword. These rules can be found on the relevant allegiance card:
+
+AELDARI: Arrogant Superiority
+CHAOS: Let the Galaxy Burn
+IMPERIUM: Defenders of the Imperium
+LEAGUES OF VOTANN: Acquisition at All Costs
+NECRON: Living Metal
+ORK: Waaagh!
+T’AU EMPIRE: Supporting Fire
+TYRANID: Will of the Hive Mind
+You then select one nemesis trait for your NEMESIS operative (see table below). This is best selected to capture the narrative of the operative (making it more aggressive, tough, accurate, etc.). Each weapon selection you didn’t use in the Weapons step grants you an extra nemesis trait selection, but you cannot select a nemesis trait the operative already has.
+
+Note that these rules are written from the perspective of the NEMESIS operative being friendly. If it’s being created as an enemy operative (e.g. an NPO), the rule should be used from the perspective of the NPOs, as determined by the threat principle.
+
+ALLEGIANCE TRAIT
+AELDARIArrogant SuperiorityWhenever this operative is shooting against or fighting against a ready enemy operative, if two or more fails are rolled for it, one of them can be discarded to re-roll another.
+CHAOSLet the Galaxy BurnWhenever this operative is wholly within enemy territory, its weapons have the Balanced weapon rule.
+IMPERIUMDefenders of the ImperiumWhenever an operative is shooting this operative, if this operative is wholly within your territory, one of its defence dice can be retained as a normal success without rolling it (in addition to a cover save, if any).
+LEAGUES OF VOTANNAcquisition at All CostsWhenever this operative is shooting against or fighting against an enemy operative that contests an objective marker, or and area of the killzone that determines victor (e.g. flanks), this operative’s weapons have the Balanced weapon rule.
+NECRONLiving MetalIn the Ready step of each Strategy phase, this operative regains up to D3+1 lost wounds.
+ORKWaaagh!Whenever this operative is fighting, its weapons have the Balanced weapon rule. Worsen the Hit stat of this operative’s ranged weapons by 1, but its melee weapons have the Severe weapon rule.
+T’AU EMPIRESupporting FireWhenever this operative is within 3" of another friendly T’AU EMPIRE operative, this operative’s ranged weapons have the Accurate 1 weapon rule.
+TYRANIDWill of the Hive MindIgnore changes to this operative’s stats from being injured (including its weapons’ stats).
+
+NEMESIS TRAIT
+ArmouredWhenever an operative is shooting this operative with a weapon that has a Normal Dmg stat of 3 or less, improve this operative’s Save stat by 1.
+BlitzWhenever this operative performs the Charge action during its activation, its melee weapons have the Severe and Shock weapon rules until the end of that activation.
+DuellistWhenever this operative is fighting or retaliating, you can resolve one of its successes before the normal order. If you do, that success must be used to block.
+Focused TargetingWhenever this operative is shooting during its activation, if it hasn’t performed any other actions during that activation, its ranged weapons have the Punishing weapon rule.
+Close-range LethalityWhenever this operative is shooting the closest valid target within 8" of it, its ranged weapons have the Lethal 5+ weapon rule; if the weapon already has that weapon rule, it also has the Severe weapon rule.
+FuryThis operative’s melee weapons have the Ceaseless weapon rule; if the weapon already has that weapon rule, it has the Relentless weapon rule. Worsen the Hit stat of this operative’s ranged weapons by 1.
+ImplacableIgnore any changes to this operative’s weapon stats from being injured.
+Crushing ImpactWhen this operative finishes moving during the Charge action, inflict D3+3 damage on one enemy operative within its control range.
+ShieldedOnce per battle, when an attack dice inflicts damage on this operative, you can ignore that inflicted damage.
+ShroudedWhenever an operative is shooting this operative from more than 8" away, attack dice cannot be re-rolled.
+TenaciousIgnore any changes to this operative’s Move stat from being injured.
+ToughWhenever an attack dice inflicts damage of 4 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.
+Violent DemiseIf this operative is incapacitated, before it’s removed from the killzone, inflict D6+1 damage on each other operative within 3" of it (excluding operatives with Heavy terrain wholly intervening between them and this operative).
+
+@@H3:6.-Name-Operative@@ 6. Name Operative
+Finally, choose a name for your operative, which is the name of the miniature it is or represents. You can also designate it a suitable moniker, tag or call sign, to evoke its background or (in)famous deeds.
+
+@@H3:7.-Core-Rules@@ 7. Core Rules
+NEMESIS operatives are very different to normal operatives, therefore they have some important core rules to reflect this that can be found in this section. Note that when a NEMESIS is a player operative, it doesn’t gain a faction keyword. For example, it cannot be selected for your kill team’s faction rules that specify an operative with that faction keyword.
+
+@@H4:EXTRA-DEFENCE@@ EXTRA DEFENCE
+Whenever an operative is shooting this operative, collect and roll one additional defence dice, unless this operative is injured.
+
+@@H4:BULKY@@ BULKY
+
+- >This operative cannot be placed on Vantage terrain higher than 2" from the killzone floor.
+
+- >Whenever this operative would perform the Fight action, the distance requirements of its control range can be changed to 1" horizontally and 4" vertically until the end of that action.
+
+- >This operative can move through other operatives (excluding NEMESIS operatives).
+
+- >Ignore all changes to this operative’s APL and if it’s a player operative, APL changes don’t affect the 5AP you can spend per turning point.
+
+@@H4:TOWERING-SIZE@@ TOWERING SIZE
+
+- >In the Firefight phase, whenever you determine this operative’s order, you cannot select Conceal.
+
+- >This operative cannot be in cover or obscured by Light terrain, terrain parts less than 3" tall or terrain that’s not wholly intervening.
+
+- >Whenever another operative is performing the Shoot action, being within control range of other operatives doesn’t prevent this operative from being selected as a valid target. In other words, this operative can be shot while within control range of friendly operatives.
+
+- >This operative can move through terrain parts less than 2" tall. It cannot move through Accessible terrain (excluding hatchways) unless that terrain is also less than 2" tall.
+
+- >Whenever this operative would finish a move in a terrain feature less than 2" tall, temporarily remove that terrain feature from the killzone, then return it when this operative leaves that location; if it’s an equipment terrain feature, remove it from the battle instead.
+
+@@H3:Nemesis-Operative-Examples@@ Nemesis Operative Examples
+
+@@H2:Armoured-Sentinel@@ Armoured Sentinel
+
+- >Allegiance: IMPERIUM as it will be fighting alongside a SPECTRE SQUAD kill team.
+
+- >Size: Medium, determining many of its starting stats and how many weapons it can have.
+
+- >Behaviour: Marksman, meaning it will forgo Fight actions in favour of Fall Back and Shoot actions.
+
+- >Weapons: Two weapon selections are permitted by its size. It’s modelled with a plasma cannon for its first selection, then its mechanical feet are chosen as a simple close combat weapon. As the melee weapon is Selection 0, it hasn’t used both of its weapon selection, which grants it an extra nemesis trait selection in the following step.
+
+- >Traits: As its allegiance is IMPERIUM, its allegiance trait is Defenders of the Imperium. Its first nemesis trait is Armoured, due to its armoured construction. The Focused Targeting rule is selected as its extra nemesis trait due to its targeting systems, such as the searchlight, and its propensity to lay down fire from an optimal position.
+
+- >Name: It’s given a name representative of the miniature and its notoriety among the elite of its regiment.
+
+NEMESIS NPO DATACARD
+ARMOURED SENTINEL
+‘ARMOURBANE’
+CONTROL
+MOVE
+SAVE
+WOUNDS
+
+56"4+50
+Behaviour: Marksman.
+
+Allegiance Trait: Defenders of the Imperium.
+
+Nemesis Traits: Armoured, Focused Targeting.
+IMPERIUM, NEMESIS, ARMOURED SENTINELSIZE: MEDIUM
+⌀80mm
+
+NAMEATKHITDMGWR
+Plasma cannon (standard)43+4/6Blast 2", Heavy (Reposition only), Piercing 1
+Plasma cannon (supercharge)43+5/6Blast 2", Heavy (Reposition only), Hot, Lethal 5+, Piercing 1
+Close combat weapon34+4/5Selection 0
+
+@@H2:XV8-Crisis-Battlesuit@@ XV8 Crisis Battlesuit
+
+- >Allegiance: T’AU EMPIRE as it will be fighting alongside an XV26 STEALTH BATTLESUIT kill team.
+
+- >Size: Small, determining many of its starting stats and how many weapons it can have.
+
+- >Behaviour: Marksman, meaning it will forgo Fight actions in favour of Fall Back and Shoot actions.
+
+- >Weapons: Two weapon selections are permitted by its size. It’s given a meltagun to represent its fusion blaster, and its fists are chosen as a simple close combat weapon. This melee weapon is Selection 0, so it still has a second weapon option available. As it’s modelled with two fusion blasters, its second weapon selection is the twinned weapon, giving its meltagun the Ceaseless weapon rule.
+
+- >Traits: As its allegiance is T’AU EMPIRE, its allegiance trait is Supporting Fire. Its nemesis trait is Shielded, representing advanced countermeasure technologies built into the battlesuit.
+
+- >Name: It’s given a name representative of the miniature, identifying the battlesuit’s pilot as a veteran warrior of the Fire caste.
+
+NEMESIS NPO DATACARD
+XV8 CRISIS BATTLESUIT
+‘SHAS’UI NOMURA’
+CONTROL
+MOVE
+SAVE
+WOUNDS
+
+46"4+35
+Behaviour: Marksman.
+
+Allegiance Trait: Supporting Fire.
+
+Nemesis Traits: Shielded.
+T’AU EMPIRE, NEMESIS, XV8 CRISIS BATTLESUITSIZE: SMALL
+⌀50mm
+
+NAMEATKHITDMGWR
+Twinned meltaguns43+6/3Range 6", Ceaseless, Devastating 4, Piercing 2
+Close combat weapon34+4/5Selection 0
+
+@@H2:Screamer-killer@@ Screamer-killer
+
+- >Allegiance: TYRANID as it will be fighting alongside a RAVENER kill team.
+
+- >Size: Large, determining many of its starting stats and how many weapons it can have.
+
+- >Behaviour: Battler, meaning it will Fight and Charge whenever possible, but Shoot otherwise.
+
+- >Weapons: Three weapon selections are permitted by its size. It’s given a plasma cannon to represent its bio-plasmic scream, and scything talons are chosen as its melee weapon. Its third weapon selection is the paired weapon, adding 1 to the Atk stat of its scything talons.
+
+- >Traits: As its allegiance is TYRANID, its allegiance trait is Will of the Hive Mind. Its nemesis trait is Fury, appropriate due to its preference for violent melee combat.
+
+- >Name: It’s given a name representative of the miniature and its nightmarish reputation among those operatives who have encountered it.
+
+NEMESIS NPO DATACARD
+SCREAMER-KILLER
+‘THE DEATHDIRGE OF VARL’
+CONTROL
+MOVE
+SAVE
+WOUNDS
+
+66"4+75
+Behaviour: Battler.
+
+Allegiance Trait: Will of the Hive Mind.
+
+Nemesis Traits: Fury.
+TYRANID, NEMESIS, SCREAMER-KILLERSIZE: LARGE
+⌀90mm
+
+NAMEATKHITDMGWR
+Plasma cannon (standard)44+4/6Blast 2", Heavy (Reposition only), Piercing 1
+Plasma cannon (supercharge)44+5/6Blast 2", Heavy (Reposition only), Hot, Lethal 5+, Piercing 1
+Paired scything talons63+4/6Relentless
+
+@@H2:Redemptor-Dreadnought@@ Redemptor Dreadnought
+
+- >Allegiance: IMPERIUM as it will be fighting alongside an ANGELS OF DEATH kill team.
+
+- >Size: Large, determining many of its starting stats and how many weapons it can have.
+
+- >Behaviour: Guardian, meaning it will Fight when required, but will prioritise the Shoot action whenever possible.
+
+- >Weapons: Three weapon selections are permitted by its size. It’s modelled with a heavy onslaught gatling cannon (which counts as two selections) and a power fist.
+
+- >Traits: As its allegiance is IMPERIUM, its allegiance trait is Defenders of the Imperium. Its nemesis trait is Implacable, fitting for an elite veteran of warfare.
+
+- >Name: It’s given a name representative of the miniature and its history with the chapter.
+
+NEMESIS NPO DATACARD
+REDEMPTOR DREADNOUGHT
+‘VENERABLE CARRIUS’
+CONTROL
+MOVE
+SAVE
+WOUNDS
+
+66"4+75
+Behaviour: Guardian.
+
+Allegiance Trait: Defenders of the Imperium.
+
+Nemesis Traits: Implacable.
+IMPERIUM, NEMESIS, REDEMPTOR DREADNOUGHTSIZE: LARGE
+⌀90mm
+
+NAMEATKHITDMGWR
+Heavy onslaught gatling cannon63+4/5Heavy (Reposition only), Selection 2, Torrent 2"
+Power fist43+6/8Brutal, Shock
+
+@@H3:Nemesis-Operatives-Mission-Packs@@ Nemesis Operatives Mission Packs
+This section contains four new mission packs that feature nemesis operatives for head-to-head, cooperative and solo games of Warhammer 40,000: Kill Team. This includes rules and missions for two infamous nemesis operatives: the Ambull and the Archivist.
+
+This is a new way to play Kill Team that involves your operatives fighting with and/or against a formidable nemesis, from mighty war machines to hulking monsters.
+
+@@H3:Mission-Packs@@ Mission Packs
+First you must decide on your mission pack, determined by the type of game you want to play:
+
+- >Joint Ops is for solo/cooperative games with and/or against a NEMESIS operative.
+
+- >Nemesis Ops is for head-to-head games where both players use a NEMESIS operative.
+
+- >The Ambull and the Archivist mission packs are specifically designed for those NEMESIS operatives. Both mission packs contain a Joint Ops and Adversary Ops mission. Adversary ops is for head-to-head games, but the NEMESIS operatives are a third party that can attack either player.
+
+- >With some house rules, you can use NEMESIS operatives in other mission packs (e.g. Approved Ops). NEMESIS operatives may need to be restricted from certain mission rules, so read through the mission first and do whatever feels right.
+
+Each mission pack has a game sequence detailing how to set up and play the battle. The Joint Ops and Nemesis Ops mission packs each have an optional campaign to link your games together - the outcome of each game affects which mission you play next.
+
+@@H3:Create-a-Nemesis@@ Create a Nemesis
+When selecting operatives before the battle, you must also decide on the NEMESIS operative(s) to be used. The Nemesis Custom Builder section explains in detail how to create your own NEMESIS operative, in which you customise the operative’s rules as appropriate to fit a miniature of your choice. The Nemesis Operative Examples section gives some examples of pre-created NEMESIS operatives you can use instead of creating your own, or as a guide.
+
+@@H3:Joint-Ops-Mission-Pack@@ Joint Ops Mission Pack
+This is a player vs environment (PvE) mission pack for cooperative or solo gameplay using Killzone: Volkus. It involves a player or players battling together against a collection of NPOs (non-player operatives) with one or both sides using a NEMESIS operative. If playing cooperatively, you are still one ‘player’. This means you don’t double your CP, equipment selections, etc.; you must manage them between you.
+
+If you wish, one player can be the game master. They’ll manage the NPOs - move them, roll dice for them, etc. - while one or more other players control a kill team. The game master will still control the NPOs as the rules in this mission pack specify, they just take the pressure and decision-making away from the player(s) so they can focus on their own operatives and having fun!
+
+@@H3:Joint-Ops-Missions@@ Joint Ops Missions
+The Joint Ops Missions section contains four missions. For a one-off game, you can randomly determine a mission, or select the one that interests you most. Alternatively, you can link the games together in a campaign. Begin with mission 01: Erosion of Power, then all subsequent missions are determined by the outcome of the previous one, as shown in the Campaign Progress Chart below. This diagram is just to give you an overview of the possible outcomes, so you don’t need to learn it all now - each mission will explain what to do next.
+
+@@H3:Joint-Ops-Kill-Team-Selection@@ Joint Ops Kill Team Selection
+The player(s) select one kill team. If the player(s) are using a NEMESIS operative, create it using the Nemesis Custom Builder, being mindful of its allegiance keyword and size; it must have the same allegiance keyword as your selected kill team (e.g. IMPERIUM, CHAOS, etc.). When selecting operatives, if the player(s) are using a NEMESIS operative, select a reduced number to accompany that operative as shown in the table below. The row you use is determined by the kill team’s normal starting number of operatives (i.e. excluding the NEMESIS operative), and the column you use is your NEMESIS operative’s size. If operatives count as a different number of selections (e.g. BROOD BROTHER MAGUS counting as two, or two PSYCHIC FAMILIAR operatives still counting as one), this also applies to this table.
+
+For example, when using a small NEMESIS operative, if the rest of the kill team is usually 10 operatives, 7 other operatives could be taken alongside that NEMESIS operative. These 7 must still fulfil the normal operative requirements for that team (e.g. weapon and operative limits), but the player(s) can select which three aren’t included (e.g. they could leave out a LEADER operative that’s usually required). Once you’ve selected your kill team and its operatives, if you are playing cooperatively, split the operatives between you.
+
+NEMESIS SIZE
+SMALLMEDIUMLARGE
+KILL TEAM’S NORMAL NUMBER OF OPERATIVES
+5432
+6432
+7542
+8543
+9653
+10753
+11764
+12864
+13974
+14975
+
+@@H3:NPOs-Points-Stats@@ NPOs & Points Stats
+Your kill team will fight against procedurally operated non-player operatives (known as NPOs). All NPOs, including a NEMESIS NPO if relevant, must have the same allegiance keyword. If the NPOs are using a NEMESIS operative, create it using the Nemesis Custom Builder, being mindful of its allegiance keyword and size. The other NPOs your kill team will fight against are more standard soldiers. As such, you don’t select a kill team or equipment for them. Instead, use the appropriate datacards for miniatures in your collection, found in the Nemesis Operatives card pack.
+
+Each NPO (excluding NEMESIS) has a Points stat on their datacard that’s used to determine how many NPOs are set up at the start of the battle. This amount depends on the NEMESIS NPO in the battle (if any), as specified in the Nemesis NPO Size table of each mission. For example, in mission 1, if the NPOs have a medium NEMESIS NPO, up to 8 points of NPOs must be set up before the battle.
+
+Any unused points are saved in the NPO Reinforcements pool. NPO STRATEGIC GAMBITS and NPO activation cards (see below) will also add points to the NPO Reinforcements pool, then require you to set up NPOs using those points (remove points from the pool for operatives set up).
+
+@@H3:Strategy-Phase@@ Strategy Phase
+When rolling off to decide who has initiative, roll one dice for the NPOs and one dice for the player(s). If the NPOs win the roll-off, they’ll always choose to have initiative. NPOs don’t gain any CP, but do use STRATEGIC GAMBITS (as specified by the mission). NPOs will always pass after all their required STRATEGIC GAMBITS have been used.
+
+@@H3:NPO-Behaviour@@ NPO Behaviour
+Each NPO’s datacard has a behaviour that determines what they do, detailed on behaviour cards and repeated in Behaviour (NPO Only). Each behaviour will specify what order they have when activated. Whenever an NPO would perform an action, perform the first action it can do from its behaviour. If it cannot do any, it’s expended.
+
+@@H3:NPO-Activation-Cards@@ NPO Activation Cards
+This mission pack uses a deck of cards numbered 1-13 to determine NPO activation. Whenever it’s the NPOs’ turn to activate, draw a card from the deck and consult the NPO Activation Cards table on each mission to determine how to resolve it. Once you’ve resolved it, discard that card. If you draw a card but cannot activate the operative the table specifies, skip that NPO activation and alternate back to the player(s).
+
+NPOs cannot counteract in this mission pack, but whenever it’s the NPOs’ turn to activate, still draw a card from the deck (even if all NPOs are expended). This is because the activation card may have other rules effects, such as setting up reinforcements.
+
+The NPO activation deck remains secret and cards are only revealed when drawn. However, player(s) can inspect the discard pile at any time to inform them of activation cards that remain in the deck. In the Ready step of each Strategy phase, and whenever you would draw a card from the deck but it’s empty, shuffle all NPO activation cards (including discarded ones) together to recreate the deck.
+
+A deck of NPO activation cards are provided with this publication, but if you don’t have them, you can use those provided in Kill Team: Terror on Devlan, or substitute them with standard playing cards. Simply take all the cards from one suit and treat the following cards as numbers: Ace is 1, Jack is 11, Queen is 12 and King is 13.
+
+@@H3:Joint-Ops-Nemesis-Activation@@ Joint Ops Nemesis Activation
+NEMESIS NPOs can be activated twice per turning point as a result of the NPO activation cards. Player(s) activate their friendly NEMESIS operative (if any) twice per turning point, but they cannot activate it a second time until all other friendly operatives are expended. Nemesis player operatives cannot move more than 12" per turning point and the player(s) cannot spend more than 5AP for it in total per turning point.
+
+@@H3:Threat-Principle@@ Threat Principle
+When making decisions for NPOs, use the threat principle: go with the option that’s worst for you. This can determine which ready NPO activates (if there are multiple options from the activation card), how an NPO moves, shoots and fights, how to resolve their dice, etc. There are a few examples below (containing decisions in order of priority) that you can use as a guide, but if one option feels worse for you - in particular to stop you winning the mission - go with that. If you still cannot decide, randomly choose one.
+
+@@H4:Activation-Priority@@ Activation Priority
+An NPO activation card requires a non-NEMESIS NPO to be activated, but multiple are ready, so the player(s) activate the NPO that:
+
+- >Can perform the Shoot or Fight action (as determined by its behaviour), and is the most threatening to do so (e.g. is more likely to incapacitate a player operative, is more likely to prevent the player(s) winning, etc.).
+
+- >Is not in cover from a player operative.
+
+- >Is closer to a player operative.
+
+@@H4:Setting-Up-NPOs@@ Setting Up NPOs
+NPOs must be set up as specified by the mission, but if there are multiple valid options, the player(s) set up each NPO so that it’s:
+
+- >More likely to prevent the player(s) winning.
+
+- >Better able to perform the Charge, Shoot or Fight action (as determined by the higher priority of the NPO’s behaviour).
+
+- >In cover/not a valid target.
+
+- >Evenly spaced throughout the specified area and more than 2" from other operatives.
+
+@@H4:Fight-Action@@ Fight Action
+An NPO performs the Fight action and multiple player operatives are within its control range. It fights the player operative that:
+
+- >It’s more likely to incapacitate.
+
+- >Is ready.
+
+@@H4:Shoot-Action@@ Shoot Action
+An NPO performs the Shoot action and multiple player operatives are valid targets. It shoots the player operative that:
+
+- >It’s more likely to incapacitate.
+
+- >Is not obscured.
+
+- >Is not in cover.
+
+- >Is closest.
+
+- >Is ready.
+
+@@H3:Difficulty@@ Difficulty
+If you want to increase or decrease the difficulty of the missions, here are a few methods:
+
+- >Change the number of NPOs being set up. Start with one more (or less) points worth of NPOs, and whenever you add points to the NPO Reinforcements pool, add one more (or less).
+
+- >If you find a particular type of NPO more (or less) challenging, use a different type instead. For example, if NPOs have the IMPERIUM keyword and INTERCESSOR NPOs are proving difficult, use BATTLE SISTER and CADIAN SHOCK TROOPER NPOs instead.
+
+- >When drawing NPO activation cards, draw two and select the result that’s worse for you (or better).
+
+@@H3:Joint-Ops-Game-Sequence@@ Joint Ops Game Sequence
+1. Set Up The Battle
+
+- >Select a kill team as described in Joint Ops Kill Team Selection.
+
+- >Determine the mission as described in Joint Ops Missions.
+
+- >Set up the killzone and objective markers as specified by the mission map. The mission maps use Killzone: Volkus, but you can use a different killzone and set up terrain features similarly to what’s specified. Drop zones are assigned to the player(s) and NPOs as specified by the mission map.
+
+2. Select Operatives
+
+- >Create a NEMESIS operative for each side that’s using one, following the Nemesis Custom Builder. Remember, the allegiance keyword selected must be the same for all operatives on that side (e.g. IMPERIUM, CHAOS, etc.). The player(s) select their operatives for the battle, adhering to the selection requirements in their kill team’s rules. Note that if they’re using a NEMESIS operative, its size limits the number they can select.
+
+- >The player(s) select which NPO datacards they’ll be using. Remember, all NPOs must have the same allegiance keyword, matching the NEMESIS operative’s if they’re using one. The player(s) select up to four equipment options (four in total, not four per player). Each option cannot be selected more than once. Don’t select equipment for NPOs.
+
+- >The player(s) gain 2CP (two in total, not two per player). NPOs don’t gain any CP.
+
+3. Set Up Operatives
+
+- >The player(s) set up all their equipment that’s set up before the battle (ladders, etc.).
+
+- >The mission will specify how many points of NPOs to set up, and where. If any are set up before the battle, set them up now with a Conceal order.
+
+- >The player(s) then set up their operatives. Each operative must be set up wholly within their drop zone and must be given a Conceal order.
+
+- >If a NEMESIS operative is too large to be set up wholly within its drop zone, set it up with its base touching its killzone edge instead.
+
+4. Play The Battle
+
+- >In the first turning point, the player(s) have initiative.
+
+5. End The Battle
+
+- >The battle ends when the mission specifies.
+
+- >The mission’s victory condition will specify how to determine whether it’s a win or a loss (major or minor if relevant) for the player(s). This then determines the next mission, as explained in the mission’s campaign progress chart.
+
+Joint Ops Mission 01
+
+@@H3:Erosion-of-Power@@ Erosion of Power
+
+Mission commanders have demanded a daring strike against the enemy’s supplies, with the intention of choking off their capacity to coordinate reinforcements. The target nexus sites, however - whether of communications, energy or materiel - are sure to be guarded by the foe’s most potent assets.
+
+MISSION RULES
+NPOs: Set up the NEMESIS NPO (if any) wholly within the NPO drop zone, then set up the remaining NPOs using the table below wholly within NPO territory. As an NPO STRATEGIC GAMBIT in each turning point after the first, add D3 points to the NPO Reinforcements pool, then set up NPO reinforcements from that pool. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+
+NEMESIS NPO SIZESTARTING NPO POINTS
+NONE15
+SMALL (S)11
+MEDIUM (M)8
+LARGE (L)5
+
+MISSION ACTION
+Player operatives (excluding NEMESIS) can perform the following mission action:
+
+@@H3:@@ SABOTAGE NEXUS1AP
+One objective marker the active operative controls is sabotaged until the end of the turning point. If this is the third time this action has been performed during this turning point, you gain 1 Sabotage point. Whenever an NPO activation card is drawn, you can spend 1 of your Sabotage points to discard that card without resolving its effects and skip that NPO activation.
+
+An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if that objective marker has already been sabotaged during this turning point.
+
+NPO ACTIVATION CARDS
+
+RESULTNPO ACTIVATION
+1–8Activate one non-NEMESIS NPO.
+9–10Add 1 point to the NPO Reinforcements pool. If you have enough points in the pool, set up any reinforcements. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+11–13Activate one NEMESIS NPO. During that activation it has an APL of 3. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+
+Erosion of Power activation deck · 1–13Draw cardNew turning pointCard —
+13 / 13 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+VICTORY
+
+At the end of the fourth turning point, the battle ends.
+
+Whenever a player operative performs the Sabotage Nexus mission action, you score 1VP.
+
+The result is determined by the total VP scored during the battle.
+VPRESULTNEXT MISSION
+7–9Major Win04. Strongpoint Assault (Offence)
+5–6Minor Win02. Outmanoeuvre
+3–4Minor Loss03. Ambush
+0–2Major Loss04. Strongpoint Assault (Defence)
+
+Joint Ops Mission 02
+
+@@H3:Outmanoeuvre@@ Outmanoeuvre
+
+A pocket of the enemy is massing and full-scale encirclement cannot be deployed in time. Your operatives are called upon to strike in a bold, multipronged assault to utterly disrupt the foe’s escape route and seize ground for further offensives.
+
+MISSION RULES
+NPOs: Set up the NEMESIS NPO (if any) wholly within the NPO drop zone, then set up the remaining NPOs using the table below wholly within NPO territory. As an NPO STRATEGIC GAMBIT in each turning point after the first, add D3 points to the NPO Reinforcements pool, then set up NPO reinforcements from that pool. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+
+NEMESIS NPO SIZESTARTING NPO POINTS
+NONE14
+SMALL (S)10
+MEDIUM (M)8
+LARGE (L)5
+
+Reserve: When the player(s) are setting up their operatives before the battle, half must be set up as normal. The remaining half must be set up outflanking: place them to one side instead of in the killzone. Whenever an outflanking operative is activated during the first turning point, immediately expend it.
+
+Outflank: As a STRATEGIC GAMBIT in the second turning point, the player(s) select a neutral killzone edge to also be the outflank edge. Remove the objective marker nearest to that killzone edge that’s within player territory from the killzone. Then, whenever an outflanking operative is activated, set that operative up with an order of your choice wholly within player territory with its base touching the outflank edge (it’s no longer outflanking). Then, continue its activation as normal.
+
+NPO ACTIVATION CARDS
+
+RESULTNPO ACTIVATION
+1–8Activate one non-NEMESIS NPO.
+9If player operatives control 1 or more objective markers, remove 1 point from the NPO Reinforcements pool (if any). If player operatives don’t control any objective markers, add 1 point to the NPO Reinforcements pool (note that you don’t set up any reinforcements yet). In either case, after you have done so, activate one non-NEMESIS NPO.
+10Add 1 point to the NPO Reinforcements pool. If you have enough points in the pool, set up any reinforcements. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+11–13Activate one NEMESIS NPO. During that activation it has an APL of 3. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+
+Outmanoeuvre activation deck · 1–13Draw cardNew turning pointCard —
+13 / 13 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+VICTORY
+
+At the end of any turning point after the third, the player(s) can choose to end the battle.
+
+The result is determined by the number of objective markers contested/controlled by player operatives at the end of the battle.
+OBJECTIVE MARKERSRESULTNEXT MISSION
+Player operatives control two objective markers and contest the third.Win04. Strongpoint Assault (Offence)
+Player operatives control two objective markers and don’t contest the third.Minor Loss01. Erosion of Power
+Player operatives control one or less objective markers.Major Loss03. Ambush
+
+Joint Ops Mission 03
+
+@@H3:Ambush@@ Ambush
+
+In the wake of their primary mission, your operatives’ planned extraction is compromised as vengeful enemy forces converge on their position. A signals array provides the nearest location from which the kill team’s allies can be contacted to coordinate a new exit strategy, but the circling foe know this too.
+
+MISSION RULES
+NPOs: Set up the NEMESIS NPO (if any) with its base touching the NPO killzone edge, then set up the remaining NPOs using the table below wholly within NPO territory. As an NPO STRATEGIC GAMBIT in each turning point after the first, add 1 point to the NPO Reinforcements pool, or D3 points if a player operative has performed the Coordinate Extraction mission action (see below), then set up NPO reinforcements from that pool. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+
+NEMESIS NPO SIZESTARTING NPO POINTS
+NONE13
+SMALL (S)9
+MEDIUM (M)7
+LARGE (L)5
+
+Ambush Advantage: Whenever an NPO is shooting or fighting during the same turning point in which it was set up, its weapons have the Accurate 1 weapon rule.
+MISSION ACTION
+Player operatives (excluding NEMESIS) can perform the following mission action:
+
+@@H3:@@ COORDINATE EXTRACTION1AP
+Randomly determine one killzone edge (excluding the players’) to be the escape edge.
+
+An operative cannot perform this action during the first turning point, while within control range of an enemy operative, if it doesn’t control the objective marker, or if this action has already been performed during the battle.
+
+Escape: Once the escape edge has been determined, player operatives can move over that edge while wholly within NPO territory; if any part of their base does, they’re removed from the killzone and have escaped.
+
+NPO ACTIVATION CARDS
+
+RESULTNPO ACTIVATION
+1–7Activate one non-NEMESIS NPO.
+8–9Add 1 point to the NPO Reinforcements pool, or 2 points if a player operative has performed the Coordinate Extraction mission action. If you have enough points in the pool, set up any reinforcements. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+10–11Activate one NEMESIS NPO. During that activation it has an APL of 2. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+12–13Activate one NEMESIS NPO. During that activation it has an APL of 3. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+
+Ambush activation deck · 1–13Draw cardNew turning pointCard —
+13 / 13 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+VICTORY
+
+When every player operative is either incapacitated or has escaped, the battle ends.
+
+The result is determined by the number of player operatives that have escaped at the end of the battle.
+ESCAPEDRESULTNEXT MISSION
+Three quarters or more of the player operatives escaped.Major Win02. Outmanoeuvre
+Half or more of the player operatives escaped.Minor Win01. Erosion of Power
+Less than half of the player operatives escaped.Major Loss04. Strongpoint Assault (Defence)
+
+Joint Ops Mission 04
+
+@@H3:Strongpoint-Assault@@ Strongpoint Assault
+
+A fortified position is under threat. The aggressors have deployed two powerful weapons that can bring the defences down, but they must be ushered into the ideal position and protected as they are conveyed on these routes. The strongpoint’s defenders, however, will not allow them to do so unopposed.
+
+MISSION RULES
+NPOs: Set up the NEMESIS NPO (if any) wholly within their assigned drop zone, then set up the remaining NPOs using the table below as specified by the Offence/Defence rule. As an NPO STRATEGIC GAMBIT in each turning point after the first, add D3 points to the NPO Reinforcements pool, then set up NPO reinforcements from that pool. Each reinforcement must be set up ready with a Conceal order wholly within the Offence drop zone if the NPOs have the role of Offence, or wholly within the Base area and with the Defence killzone edge within its control range if the NPOs have the role of Defence.
+
+NEMESIS NPO SIZESTARTING NPO POINTS
+NONE13
+SMALL (S)9
+MEDIUM (M)7
+LARGE (L)5
+
+Offence/Defence: The player(s) take the role of Offence or Defence. This is determined by the previous mission, unless it’s a one-off game, in which case they choose or randomise. NPOs take the other role. When setting up Defence operatives before the battle, they must be set up wholly within the Defence drop zone. When setting up Offence operatives before the battle, any can be set up in reserve: place them to one side instead of in the killzone. In the Firefight phase, Offence operatives set up in reserve are activated as normal. Whenever one is activated, set it up with an order of your choice wholly within the Offence drop zone (it’s no longer in reserve). Then, continue its activation as normal.
+
+Safeguard Munition Routes: There are two objective markers and they each start at a location marked 1 on the mission map. At the end of each turning point, if the Offence controls an objective marker, they can move that marker to the next location (i.e. from 1 to 2 or 2 to 3). If the Defence controls an objective marker, they can move that objective marker to the previous location (i.e. from 3 to 2 or 2 to 1).
+
+Threat Principle: Whenever an NPO is performing an action in which it moves, contesting an objective marker that NPOs don’t control is a high priority (if possible) for the purposes of the threat principle.
+
+NPO ACTIVATION CARDS
+
+RESULTNPO ACTIVATION
+1–7Activate one non-NEMESIS NPO.
+8–9Add 1 point to the NPO Reinforcements pool. If you have enough points in the pool, set up any reinforcements. Each reinforcement must be set up ready with a Conceal order as described in the NPOs mission rule, depending on which role the NPOs have.
+10–11Activate one NEMESIS NPO. During that activation it has an APL of 2. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+12–13Activate one NEMESIS NPO. During that activation it has an APL of 3. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point. If that NPO has already activated twice this turning point, add 1 point to the NPO Reinforcements pool.
+
+Strongpoint Assault activation deck · 1–13Draw cardNew turning pointCard —
+13 / 13 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+VICTORY
+
+At the end of the fifth turning point, the battle ends. Consult this table to determine the outcome for both roles.
+OBJECTIVE MARKERSOFFENCE RESULT / NEXT MISSIONDEFENCE RESULT / NEXT MISSION
+At least one objective marker is at location 3.Major Win
+Campaign winMajor Loss
+Campaign loss
+No objectives markers are at location 3, but both are at location 2.Minor Loss
+02. OutmanoeuvreMinor Win
+03. Ambush
+No objective markers are at location 3, and one or less is at location 2.Major Loss
+01. Erosion of PowerMajor Win
+01. Erosion of Power
+
+@@H3:Nemesis-Ops-Mission-Pack@@ Nemesis Ops Mission Pack
+This is a player vs player (PvP) mission pack for head-to-head gameplay, where both players are using a NEMESIS operative. Players pit these mighty adversaries against one another alongside the supporting operatives from their kill teams. This mission pack also has a strategic element, allowing you to influence the mission for each game.
+
+@@H3:Nemesis-Ops-Missions@@ Nemesis Ops Missions
+The Nemesis Ops Missions section contains four missions. Before the first game, each player puts a Strategy card face down, or puts a number of dice in their hand that corresponds to their selected strategy’s number. They then reveal their selections simultaneously. The mission is determined by the strategies selected, as shown in the chart below. The missions and their maps use the terms Advancing player, Holding player and Manoeuvring player, relating to the players who chose those strategies.
+
+- >If the Advance (1) and Hold (2) strategies were selected, play mission 04: Fracture Defences.
+
+- >If the Hold (2) and Manoeuvre (3) strategies were selected, play mission 02: Flanking Strike.
+
+- >If the Manoeuvre (3) and Advance (1) strategies were selected, play mission 03: Counterassault.
+
+- >If the same strategies were selected, play mission 01: Territorial Gains.
+
+You can link the games together in a campaign. If you do, for each subsequent game, repeat the above process for determining the mission. If a player lost the previous game, they must select and reveal their strategy first. The winner of the previous game can then use this information to select their strategy, however, they cannot select a strategy that would repeat the previous mission. The winner of the campaign is the first player to win three games.
+
+@@H3:Nemesis-Ops-Kill-Team-Selection@@ Nemesis Ops Kill Team Selection
+Each player selects one kill team. Each player must also create a NEMESIS operative using the Nemesis Custom Builder; be mindful of its size, and it must have the same allegiance keyword as your kill team (e.g. IMPERIUM, CHAOS, etc.). When selecting operatives for their kill team, each player must select a reduced number to accompany their NEMESIS operative, as shown in the table below. The row each player uses is determined by their kill team’s normal starting number of operatives (i.e. excluding the NEMESIS operative), and the column they use is their NEMESIS operative’s size. If operatives count as a different number of selections (e.g. BROOD BROTHER MAGUS counting as two, or two PSYCHIC FAMILIAR operatives still counting as one), this also applies to this table.
+
+For example, when using a small NEMESIS operative, if the rest of the kill team is usually 10 operatives, 7 other operatives could be taken alongside that NEMESIS operative. These 7 must still fulfil the normal operative requirements for that team (e.g. weapon and operative limits), but the player can select which three aren’t included (e.g. they could leave out a LEADER operative that’s usually required).
+
+NEMESIS SIZE
+SMALLMEDIUMLARGE
+KILL TEAM’S NORMAL NUMBER OF OPERATIVES
+5432
+6432
+7542
+8543
+9653
+10753
+11764
+12864
+13974
+14975
+
+@@H3:Nemesis-Ops-Activation@@ Nemesis Ops Activation
+Each player must activate their friendly NEMESIS operative twice per turning point, but they cannot activate it a second time until all other friendly operatives are expended. It cannot move more than 12" per turning point and each player cannot spend more than 5AP for it in total per turning point.
+
+@@H3:Nemesis-Ops-Game-Sequence@@ Nemesis Ops Game Sequence
+1. Set Up The Battle
+Each player selects a kill team for the battle. Determine the mission by selecting strategies. Remember, if a player lost the previous game they select and reveal their strategy first, but the previous mission cannot be repeated when the winner selects theirs. If playing missions 1-3, roll-off - the winner decides who has initiative. In mission 04: Fracture Defences, the Advancing player has initiative. Assign drop zones to players as specified by the mission map. Set up the killzone and objective markers (if any) as specified by the mission map. The mission maps use Killzone: Volkus, but you can use a different killzone and set up terrain similarly to what’s specified. Some missions have alternate ways of setting up terrain features and objective markers (see mission rules).
+
+2. Select Operatives
+Each player creates a NEMESIS operative using the Nemesis Custom Builder. Remember, the allegiance keyword selected must be the same as in the player’s selected kill team (e.g. IMPERIUM, CHAOS, etc.). Each player secretly selects their remaining operatives for the battle, adhering to the selection requirements in their kill team’s rules and in Nemesis Ops Kill Team Selection. Note that their NEMESIS operative’s size limits the number they can select. They then reveal their selections simultaneously. Each player secretly selects up to four equipment options. Each option cannot be selected more than once per player. They then reveal their selections simultaneously. Each player gains 2CP.
+3. Set Up Operatives
+Each player alternates setting up an item of equipment that’s set up before the battle (ladders, etc.), starting with the player with initiative. Note it’s item by item, not option by option. Starting with the player with initiative, each player sets up their NEMESIS operative, then each player alternates setting up one half of their remaining operatives (rounding up). When a player sets up an operative, it must be set up wholly within their drop zone and must be given a Conceal order. If a NEMESIS operative is too large to be set up wholly within its drop zone, set it up with its base touching its killzone edge instead.
+
+4. Play The Battle
+In the first turning point, the players roll-off and the winner decides who has initiative. If it’s a tie, the player who didn’t have initiative during set up decides.
+
+5. End The Battle
+The battle ends after four turning points have been completed. Note that mission 4 has a mission rule that can result in the battle ending later than this. If one player has no operatives in the killzone but the battle hasn’t ended, the other player plays out each remaining turning point until it does. The player with the most VP is the winner. If both players are tied, it’s a draw.
+
+Nemesis Ops Mission 01
+
+@@H3:Territorial-Gains@@ Territorial Gains
+
+Ahead of advancing forces, operatives have been tasked with securing the route for an anticipated spearhead. These fringes of the foe’s territory are a dangerous frontier, where an elite enemy kill team prowls, but seizing this channel of attack can swing the battle’s momentum in moments.
+
+MISSION RULES
+Terrain Features: Don’t set up terrain features as normal (the mission map set up is an example only). Instead, pair up terrain features according to similar size, ideally with the same Heavy or Light terrain type (e.g. using Killzone: Volkus you could pair 2 strongholds, 2 large ruins, 2 heavy rubble etc.). If there’s an odd number of terrain features, discard the additional one instead. Starting with the player with initiative, each player alternates selecting a terrain feature from each pair to add to their terrain pool (the opponent adds the other from the terrain pair to their own pool). Once each player has completed their terrain pool, starting with the player with initiative, each player alternates setting up terrain features from their pool one at a time. Whenever a player sets up a terrain feature, it must be wholly within their territory, and more than 2" from the killzone edges and other terrain features.
+
+Objective Markers: Don’t set up objective markers as normal (the mission map set up is an example only). After terrain features have been set up, the player without initiative sets up one objective marker on the centreline, equally between each player’s territory and more than 6" from the killzone edges. Then, starting with the player with initiative, each player sets up one objective marker wholly within their territory and more than 3" from their drop zone, the killzone edges and other objective markers. Each objective marker must be set up on the killzone floor.
+
+MISSION ACTION
+Friendly operatives (excluding NEMESIS) can perform the following mission action:
+
+@@H3:@@ SECURE1AP
+One objective marker the active operative controls is secured by your kill team until your opponent’s kill team secures that objective marker.
+
+An operative cannot perform this action during the first turning point, or while within control range of an enemy operative.
+
+VICTORY
+At the end of each turning point after the first, you score 1VP for each objective marker secured by your kill team.
+
+At the end of the battle, if the enemy NEMESIS operative is incapacitated, you score 2VP; if it’s injured but not incapacitated, you score 1VP.
+
+Nemesis Ops Mission 02
+
+@@H3:Flanking-Strike@@ Flanking Strike
+
+Entrenched in defensive positions, one force surveys the enemy operatives advancing from cover to cover. What at first appears to bear the hallmarks of a suicidal strike escalates rapidly, with the attackers’ reinforcements surging from the flanks to bypass the defenders’ firing lines.
+
+MISSION RULES
+Reserve: When the Manoeuvring player is setting up their operatives before the battle, half must be set up as normal. The remaining half must be set up outflanking: place them to one side instead of in the killzone. Whenever an outflanking operative is activated:
+
+If it’s the first turning point, expend it. If it’s the second turning point, set it up with an order of your choice wholly within Manoeuvring player territory with its base touching a neutral killzone edge (it’s no longer outflanking). Then, continue its activation as normal.
+Flanks: Holding player territory is divided into two flanks (left and right) as shown on the mission map. Friendly operatives contest a flank while wholly within it. Friendly operatives control a flank if the total APL stat of those contesting it is higher than that of enemy operatives. Remember to use the Control stat for NEMESIS operatives rather than APL, and note it’s only related to Holding player territory - an operative isn’t contesting a flank while within Manoeuvring player territory.
+
+VICTORY
+At the end of the third and fourth turning point:
+
+- >For each flank friendly operatives control, you score 2VP.
+
+- >For each flank friendly operatives contest but don’t control, you score 1VP.
+
+At the end of the battle, if the enemy NEMESIS operative is incapacitated, you score 2VP; if it’s injured but not incapacitated, you score 1VP.
+
+Nemesis Ops Mission 03
+
+@@H3:Counterassault@@ Counterassault
+
+An aggressive push into enemy territory by an elite group of operatives and their looming ally is on the brink of puncturing the foe’s lines, but a counterassault has been prepared to tear the throat from the incursion. As the invaders push forwards, their hunters close in for the kill.
+
+MISSION RULES
+Objective Markers: Don’t set up objective markers as normal (the mission map set up is an example only). After terrain features have been set up, each player sets up one objective marker, starting with the Advancing player. Each objective marker must be set up on the killzone floor, on the centre of the objective line (see mission map), and more than 3" from the killzone edges and the opponent’s territory.
+
+Reserve: When the Manoeuvring player is setting up their operatives before the battle, they cannot set up any in the killzone. They can set up any in reserve instead: place them to one side instead of in the killzone. Whenever an operative set up in reserve is activated, set it up with an order of your choice wholly within Manoeuvring player territory with its base touching a killzone edge, or the Manoeuvring player killzone edge if it’s a NEMESIS operative (it’s no longer in reserve). Then, continue its activation as normal.
+Table Quarters: The killzone is quartered by the centreline and the objective line (see mission map). Friendly operatives contest a killzone quarter while wholly within it. Friendly operatives control a killzone quarter if the total APL stat of those contesting it is higher than that of enemy operatives. Remember to use the Control stat for NEMESIS operatives rather than APL.
+
+MISSION ACTION
+Friendly operatives (excluding NEMESIS) can perform the following mission action:
+
+@@H3:@@ SECURE1AP
+One objective marker the active operative controls is secured by your kill team until your opponent’s kill team secures that objective marker.
+
+An operative cannot perform this action during the first turning point, or while within control range of an enemy operative.
+
+VICTORY
+At the end of the third and fourth turning point:
+
+For each objective marker secured by your kill team, you score 2VP. For each killzone quarter wholly within your opponent’s territory that friendly operatives control, you score 1VP.
+
+At the end of the battle, if the enemy NEMESIS operative is incapacitated, you score 2VP; if it's injured but not incapacitated, you score 1VP.
+
+Nemesis Ops Mission 04
+
+@@H3:Fracture-Defences@@ Fracture Defences
+
+An enemy defensive point must be breached to break a stalemate in a grinding war of attrition. A kill team are tasked with escorting a powerful ally capable of ravaging the site, alert at all times to the foe’s own specialists who are rumoured to be hidden throughout this area.
+
+MISSION RULES
+Defensive Terrain: The Advancing player has initiative before the battle. When setting up the killzone, the Holding player can change the set up of terrain features wholly within their territory from what’s specified on the mission map. Each that they change must be set up again wholly within their territory and more than 2" from other terrain features.
+
+Objective Markers: Don’t set up objective markers as normal (the mission map set up is an example only). After terrain features have been set up, the Holding player sets up three objective markers. One must be wholly within their drop zone, while the other two must be wholly within their territory and more than 2" from their drop zone. Each objective marker must be set up on the killzone floor, more than 2" from the killzone edges and more than 4" from each other.
+Reserve: When the Advancing player is setting up their operatives before the battle, they can set up any in reserve instead: place them to one side instead of in the killzone. Whenever an operative set up in reserve is activated, choose one of the following:
+
+Set it up with an order of your choice wholly within Advancing player territory with its base touching a killzone edge (it’s no longer in reserve); the operative is treated as performing the Dash action (spend the AP accordingly), then continue its activation as normal. Alternatively, expend it. Operatives in reserve at the end of the battle are incapacitated.
+
+Besieged: In the Initiative step of each Strategy phase, the Advancing player can re-roll their initiative roll. At the end of each turning point after the third, if the Advancing player has friendly operatives within Holding player territory, they can roll one D6: on a 3+, the game continues for another turning point.
+
+MISSION ACTION
+The Advancing player’s operatives (excluding NEMESIS) can perform the following mission action:
+
+@@H3:@@ DEMOLISH1-3AP
+Roll a number of D6 equal to the number of action points you spend on this action. If any result is a 3+, remove one objective marker the active operative controls from the killzone.
+
+An operative cannot perform this action during the first turning point, or while within control range of an enemy operative.
+
+VICTORY
+At the end of the battle, for each objective marker in the killzone, the Holding player scores 2VP. For each that isn’t, the Advancing player scores 2VP.
+
+At the end of the battle, if the enemy NEMESIS operative is incapacitated, you score 2VP; if it’s injured but not incapacitated, you score 1VP.
+
+@@H3:Ambull-Mission-Pack@@ Ambull Mission Pack
+This mission pack contains rules for the Ambull nemesis operative and its two Borewyrm Infestations, alongside two missions designed specifically for them. The first mission is player vs environment (PvE) for co-operative or solo gameplay against NPO adversaries, including the Ambull and Borewyrm Infestations. The second mission is player vs player (PvP), but the players must also contend with the Ambull and Borewyrm Infestations as third party adversaries, attacking either player and disrupting the battle. The Ambull nemesis operative can be used in other missions at your discretion.
+
+The AMBULL and BOREWYRM INFESTATION operatives are NPOs, meaning you use the threat principle and behaviour rules for them as normal. The AMBULL NPO is also a NEMESIS operative; it has the Extra Defence and Bulky core NEMESIS rules, but it doesn’t have Towering Size. The AMBULL and the BOREWYRM INFESTATION NPOs both have the following additional rules:
+
+@@H3:Burrowing-Emergence@@ Burrowing Emergence
+In the Set Up Operatives step, the AMBULL and BOREWYRM INFESTATION NPOs are always set up in reserve: place them to one side instead of in the killzone (they cannot be activated while in reserve). They are set up in the killzone as determined by cards drawn from the Intruder deck (see Intruder Deck).
+
+@@H3:Ambull-NPO-Activation-Deck@@ Ambull NPO Activation Deck
+The AMBULL and BOREWYRM INFESTATION NPOs use a deck of cards to determine their activations, but it only consists of NPO activation cards 1-8. Whenever it’s the Ambull NPO side’s turn to activate, if an AMBULL or BOREWYRM INFESTATION NPO is in the killzone, draw a card from the deck and consult the table below to determine how to resolve it. Once you’ve resolved it, discard that card. The AMBULL NPO can be activated twice per turning point, and BOREWYRM INFESTATION NPOs can be activated multiple times per turning point. If you draw a card but none of it can be resolved, simply skip that NPO activation. For example, if you draw an NPO activation card and you are instructed to activate a BOREWYRM INFESTATION NPO, but there’s only an AMBULL NPO in the killzone, discard that card and then the player(s)/next player activates.
+
+The NPO activation deck remains secret and cards are only revealed when drawn. However, players can inspect the discard pile at any time to inform them of activation cards that remain in the deck. In the Ready step of each Strategy phase, and whenever a card would be drawn from the deck but it’s empty, shuffle all NPO activation cards (including discarded ones) together to recreate the deck.
+
+CARDACTIVATION / RULE
+1–4Borewyrm Activation
+Activate one ready BOREWYRM INFESTATION NPO, or an expended one if none are ready.
+5Rad-Maggot Outbreak
+Roll one D6 separately for each operative (excluding AMBULL and BOREWYRM INFESTATION NPOs) on the killzone floor. If the result is less than the operative’s Save stat, inflict damage on it equal to the dice result halved (rounding up).
+6Energy Pulse
+Inflict D6 damage on each operative (excluding AMBULL and BOREWYRM INFESTATION NPOs) within 6" of the AMBULL NPO (roll separately for each).
+7Ambull Activation
+Activate the AMBULL NPO. During that activation it has an APL of 2. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+8Enraged Ambull Activation
+Activate the AMBULL NPO. During that activation it has an APL of 3 and can perform two Fight actions. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+
+Ambull activation deck · 1–8Draw cardNew turning pointCard —
+8 / 8 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+@@H3:Intruder-Deck@@ Intruder Deck
+The remaining NPO activation cards (9-13) are used to create a separate Intruder deck. At the end of each turning point after the first, and whenever an operative finishes performing a mission action (excluding Operate Hatch), draw a card from the Intruder deck (unless it’s empty) and consult the table below to determine how to resolve it, then remove it from the game.
+
+CARDRULE
+9–10No additional effect.
+11–12Set up one BOREWYRM INFESTATION NPO ready with a Conceal order (it’s no longer in reserve). If this card was drawn due to a mission action, set that NPO up within control range of the active operative; if this card was drawn due to the end of the turning point, set it up with a random objective marker within its control range, and if possible within control range of enemy operatives (randomise if necessary).
+13Set up the AMBULL NPO ready with a Conceal order (it’s no longer in reserve). If this card was drawn due to a mission action, set that NPO up within control range of the active operative; if this card was drawn due to the end of the turning point, set it up with a random objective marker within its control range, and if possible within control range of enemy operatives (randomise if necessary).
+
+Intruder deck · 9–13Draw cardNew battleCard —
+5 / 5 cards remaining
+Removed cards (0)No cards drawn.
+Cards are removed from the battle when drawn. This deck does not reshuffle; reset only for a new battle. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+@@H3:Ambull-Game-Sequence@@ Ambull Game Sequence
+1. Set Up The Battle
+Determine the mission between 1: The Hidden Enemy (Joint Ops) or 2: Decaying Generatorium (Adversary Ops). If playing mission 1, select a kill team for the player(s) as described in Joint Ops Kill Team Selection. If playing mission 2, each player selects their own kill team. If playing mission 2, roll-off - the winner decides who has initiative. Set up the killzone and objective markers as specified by the mission map. Both mission maps use Killzone: Volkus, but you can use a different killzone and set up terrain features similarly to what’s specified. Drop zones are assigned to the player(s) and NPOs as specified by the mission map. If playing mission 2, the player with initiative selects one drop zone, and their opponent has the other.
+
+2. Select Operatives
+The player(s) select their operatives for the battle, adhering to the selection requirements in their kill team’s rules. If playing mission 2, each player does this secretly before revealing their options simultaneously. If playing mission 1, the player(s) select which NPO datacards they’ll be using for the sentries NPOs. If playing mission 1, the player(s) select up to four equipment options (four in total, not four per player). If playing mission 2, each player secretly selects up to four equipment options before revealing them simultaneously. Each option cannot be selected more than once per player(s)/player. Don’t select equipment for NPOs. If playing mission 1, the player(s) gain 2CP (two in total, not two per player). If playing mission 2, each player gains 2CP. NPOs don’t gain any CP.
+3. Set Up Operatives
+The player(s) set up all their equipment that’s set up before the battle (ladders, etc.). If playing mission 2, each player alternates setting up an item of equipment, starting with the player with initiative (note it’s item by item, not option by option).
+
+- >The mission will specify how many NPOs are set up and where. In both missions, the AMBULL and BOREWYRM INFESTATION NPOs are set up in reserve. If playing mission 1, Sentry NPOs are set up before the battle, so set them up now with a Conceal order. The player(s) then set up their operatives. Each operative must be set up wholly within their drop zone and must be given a Conceal order. If playing mission 2, each player alternates setting up one third of their kill team (rounding up), starting with the player with initiative.
+
+4. Play The Battle
+If playing mission 1, roll-off in the first turning point for the player(s) and both sides of NPOs to establish a player order. If playing mission 2, the players roll-off in the first turning point and the winner decides who has initiative. If it’s a tie, the player who didn’t have initiative during set up decides.
+
+5. End The Battle
+The battle ends when the mission specifies. In mission 2, if one player has no operatives in the killzone but the battle hasn’t ended, the other player plays out each remaining turning point until it does. In both missions, the mission’s victory conditions will specify how to determine the winner.
+
+@@H3:Ambull-and-Borewyrm-Infestation@@ Ambull and Borewyrm Infestation
+
+@@H3:@@ Ambull
+
+@@H3:@@ Ambull
+
+CONTROL4
+
+MOVE6"
+
+SAVE4+
+
+WOUNDS35
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Enormous claws
+Enormous claws5
+3+
+4/5
+Brutal, Ceaseless, RendingBrutal, Ceaseless, Rending
+
+Core Nemesis Rules: Extra Defence, Bulky.
+
+Behaviour: Brawler.
+
+Rad-Maggot Symbiosis: Whenever this NPO is activated, it regains a number of lost wounds equal to its APL+1. Its APL is determined by the NPO activation card.
+
+NEMESIS, AMBULL
+
+SIZE: SMALL
+⌀50mm
+
+@@H3:@@ Borewyrm Infestation
+
+@@H3:@@ Borewyrm Infestation
+
+APL1
+
+MOVE4"
+
+SAVE5+
+
+WOUNDS5
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Vicious jaws
+Vicious jaws3
+4+
+3/4
+RendingRending
+
+Behaviour: Brawler.
+
+Small: Whenever this NPO has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2".
+
+BOREWYRM INFESTATION
+
+⌀25mm
+
+Ambull Mission 01
+
+@@H3:The-Hidden-Enemy@@ The Hidden Enemy
+
+After infiltrating an enemy-held location, your elite operatives now have orders to identify and eliminate key infrastructure assets, then to escape before the foe’s reinforcements can hunt them down. Unbeknownst to both forces, a lurking apex predator has sensed them as potential prey.
+
+MISSION RULES
+NPOs: This mission is a three-way battle - the player(s) and two opposing sides of NPOs. One NPO side is 1 AMBULL NPO and 2 BOREWYRM INFESTATION NPOs; set them up in reserve (they arrive as per the Intruder deck). The other NPO side, known as the Sentry NPOs, is D6+10 points of NPOs, each set up with a Conceal order wholly within alternating NPO drop zones, starting with a random one.
+
+Player Order: Whenever you would determine initiative, establish an order instead. Roll one D6 separately for the player(s) and each NPO side. The side with the highest result is first, the side with the second highest result is second, and so on. If two or more sides are tied, keep rolling for them until an order is established between them. Activate in the Firefight phase in side order, starting with the side that’s first.
+NPO Activation: The AMBULL and BOREWYRM INFESTATION NPOs are activated using the NPO activation deck; draw a card from this deck if any of those NPOs are in the killzone. Activate Sentry NPOs according to the threat principle and they cannot counteract.
+
+NPO Reinforcements: As a Sentry NPO STRATEGIC GAMBIT in each turning point after the first, add D3 points to the NPO Reinforcements pool, then set up NPO reinforcements from that pool. Each reinforcement must be set up ready with a Conceal order with its base touching the NPO killzone edge.
+
+Escape: Player operatives can move over the player killzone edge; if any part of their base does, they’re removed from the killzone and have escaped.
+
+MISSION ACTION
+
+Player operatives can perform the following mission action:
+
+@@H3:@@ ELIMINATE ASSETS1AP
+One objective marker the active operative controls is removed from the killzone. Note that whenever an operative finishes performing this action, you must draw a card from the Intruder deck unless it’s empty.
+
+An operative cannot perform this action during the first turning point, or while within control range of an enemy operative.
+
+VICTORY
+
+The battle ends when all player operatives have escaped or been incapacitated. VP is then scored as follows:
+
+- >For each objective marker that’s been removed from the killzone, the player(s) score 1VP. For each that hasn’t, the NPOs collectively score 1VP.
+
+- >For each third of the player(s)’ starting operatives that are incapacitated, the NPOs collectively score 1VP.
+
+At the end of the battle, if the player(s) have scored more VP than the NPOs collectively, the player(s) win. If the NPOs collectively have scored more VP than the player(s), the player(s) lose. If the scores are tied, it’s a draw.
+
+Ambull Mission 02
+
+@@H3:Decaying-Generatorium@@ Decaying Generatorium
+
+Within a ruptured generatorium on the brink of catastrophic overload, two kill teams race to salvage vital power cells and deny them from their foes before the installation becomes irradiated. But time is not the only factor; the imminent meltdown has been caused by a feeding intruder, and it is still here.
+
+MISSION RULES
+NPOs: The AMBULL and two BOREWYRM INFESTATION NPOs are third party operatives set up in reserve (they arrive as per the Intruder deck) and they are activated using the NPO activation deck. After the final player activates, but before the first player activates again, if there’s an NPO in the killzone, draw a card from the AMBULL NPO’s activation deck. In other words, the NPOs activate last in the alternating sequence.
+
+Modified Threat Principle: Whenever an NPO performs an action, the closest visible player operative it could fight/move towards (as determined by the NPO’s behaviour) is its target (or simply the closest if none are visible). If multiple players’ operatives are equally as close to the NPO, roll-off and the winner decides which operative is its target. The opponent of the player who controls that target will control the NPO for that action, and they must make every effort to charge/fight that target (as determined by the NPO’s behaviour) if the NPO can, and move as specified in the Drawn to Energy rule if it cannot.
+Drawn to Energy: Whenever an AMBULL or BOREWYRM INFESTATION NPO performs the Reposition or Dash action, move it towards the closest objective marker instead (if possible). Note that it will still perform Fight and Charge actions ahead of those actions as per its behaviour, if able.
+
+Sickening Emissions: Whenever a friendly player operative has an objective marker within its control range, you cannot re-roll their attack or defence dice.
+
+MISSION ACTION
+
+Player operatives can perform the following mission action:
+
+@@H3:@@ SIPHON POWER1AP
+One objective marker the active operative controls is siphoned. Note that whenever an operative finishes performing this action, you must draw a card from the Intruder deck unless it’s empty.
+
+An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if that objective marker has already been siphoned during this turning point.
+
+VICTORY
+
+At the end of the fourth turning point, the battle ends and the player with the most VP is the winner. If the players are tied, it’s a draw.
+
+Whenever a friendly operative performs the Siphon Power mission action, you score 1VP (to a maximum of 2VP per turning point).
+
+If a friendly operative incapacitates the AMBULL NPO, you score 2VP.
+
+Whenever a BOREWYRM INFESTATION NPO is incapacitated, place a Borewyrm marker underneath the centre of its base. Player operatives can perform the Pick Up Marker action on Borewyrm markers. At the end of the battle, you score 1VP for each Borewyrm marker friendly operatives are carrying.
+
+@@H3:The-Archivist-Mission-Pack@@ The Archivist Mission Pack
+This mission pack contains rules for the Archivist nemesis operative, alongside two missions designed specifically for it. The first mission is player vs environment (PvE) for co-operative or solo gameplay with the Archivist against NPO adversaries, but the Archivist will betray the players to achieve its own aims. The second mission is player vs player (PvP), but the Archivist acts as a third party operative that players must compete to appease and win to their side. The Archivist can be used in other missions at your discretion.
+The ARCHIVIST operative can be a friendly player operative in both missions; note that it doesn’t gain a faction keyword in these instances, so it cannot be selected for your kill team’s faction rules that specify an operative with that faction keyword. When it’s an NPO, use the threat principle and behaviour rules for it as normal. The ARCHIVIST operative is also a NEMESIS operative; it has the Extra Defence and Bulky core NEMESIS rules, but it doesn’t have Towering Size. The ARCHIVIST NPO has the following additional rule:
+
+@@H3:The-Archivist-NPO-Activation-Deck@@ The Archivist NPO Activation Deck
+The ARCHIVIST NPO uses a deck of cards to determine NPO activation. Whenever it’s the ARCHIVIST NPO’s turn to activate, draw a card from the deck and consult the NPO Activation Cards table on each mission to determine how to resolve it. Once you’ve resolved it, discard that card. The ARCHIVIST NPO can be activated twice per turning point. If you draw a card but none of it can be resolved, simply skip that NPO activation. For example, if you draw an NPO activation card and you are instructed to activate a non-ARCHIVIST NPO, but there are no ready non-ARCHIVIST NPOs to activate, discard that card and then the player(s)/next player activates. NPOs cannot counteract in this mission pack, but whenever it’s the NPOs’ turn to activate, still draw a card from the deck (even if all NPOs are expended). This is because the activation card may have other rules effects, such as setting up reinforcements.
+
+The NPO activation deck remains secret and cards are only revealed when drawn. However, players can inspect the discard pile at any time to inform them of activation cards that remain in the deck. In the Ready step of each Strategy phase, and whenever a card would be drawn from the deck but it’s empty, shuffle all NPO activation cards (including discarded ones) together to recreate the deck.
+
+@@H3:The-Archivist-Datacard@@ The Archivist Datacard
+
+@@H3:@@ The Archivist
+
+@@H3:@@ The Archivist
+
+CONTROL4
+
+MOVE6"
+
+SAVE4+
+
+WOUNDS35
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Atomic disassembler
+Atomic disassembler5
+4+
+4/2
+Range 8", Devastating 3, Piercing 2Range 8", Devastating 3, Piercing 2
+Eradicator glove
+Eradicator glove4
+4+
+5/7
+Brutal, Shock, StunBrutal, Shock, Stun
+
+Core Nemesis Rules: Extra Defence, Bulky.
+
+Behaviour: This NPO will shoot the closest player operative as a priority, but will fight if the need arises and shoot other NPOs. When activated, if it will perform the Fight or Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Shoot the closest player operative.
+
+- >Charge the closest operative with less than 10 wounds remaining.
+
+- >Reposition towards the closest player operative, to cover if possible (a subsequent Dash action can fulfil this).
+
+- >Shoot the closest NPO.
+
+- >Dash towards the closest player operative, to cover if possible.
+
+Xenotech Shielding: Whenever an operative is shooting this NPO:
+
+- >Ignore the Piercing weapon rule.
+
+- >Normal and Critical Dmg of 4 or more inflicts 1 less damage on this operative.
+
+- >This NPO can benefit from the effects of the Extra Defence core rule regardless of being injured (this takes precedence over that rule).
+
+NEMESIS, ARCHIVIST
+
+SIZE: SMALL
+⌀50mm
+
+@@H3:The-Archivist-Game-Sequence@@ The Archivist Game Sequence
+1. Set Up The Battle
+
+- >Determine the mission between 1: Betrayal (Joint Ops) or 2: Negotiation (Adversary Ops).
+
+- >If playing mission 1, select a kill team for the player(s) as described in Joint Ops Kill Team Selection. If playing mission 2, each player selects their own kill team. If playing mission 2, roll-off - the winner decides who has initiative. Set up the killzone and objective markers (if any) as specified by the mission map. The mission map for mission 1 uses Killzone: Tomb World, and the mission map for mission 2 uses Killzone: Volkus, but you can use a different killzone and set up terrain features similarly to what’s specified. Set up mission markers (if any) as specified by the mission rules. Drop zones are assigned to the player(s) and NPOs as specified by the mission map. If playing mission 2, the player with initiative selects one drop zone, and their opponent has the other.
+
+2. Select Operatives
+The player(s) select their operatives for the battle, adhering to the selection requirements in their kill team’s rules. If playing mission 2, each player does this secretly before revealing their options simultaneously. If playing mission 1, the player(s) select which NPO datacards they’ll be using for the non-ARCHIVIST NPOs. If playing mission 1, the player(s) select up to four equipment options (four in total, not four per player). If playing mission 2, each player secretly selects up to four equipment options before revealing them simultaneously. Each option cannot be selected more than once per player(s)/player. Don’t select equipment for NPOs.
+
+- >If playing mission 1, the player(s) gain 2CP (two in total, not two per player). If playing mission 2, each player gains 2CP. NPOs don’t gain any CP.
+
+3. Set Up Operatives
+The player(s) set up all their equipment that’s set up before the battle (ladders, etc.). If playing mission 2, each player alternates setting up an item of equipment, starting with the player with initiative (note it’s item by item, not option by option). The mission will specify how many NPOs are set up and where. If playing mission 1, the NPOs are set up before the battle, so set them up now with a Conceal order. If playing mission 2, the ARCHIVIST NPO isn’t set up until later.
+
+- >The player(s) then set up their operatives. Each operative must be set up wholly within their drop zone and must be given a Conceal order. If playing mission 2, each player alternates setting up one third of their kill team (rounding up), starting with the player with initiative.
+
+4. Play The Battle
+If playing mission 1, in the first turning point the player(s) have initiative. If playing mission 2, the players roll-off in the first turning point and the winner decides who has initiative. If it’s a tie, the player who didn’t have initiative during set up decides.
+
+5. End The Battle
+The battle ends when the mission specifies. In mission 2, if one player has no operatives in the killzone but the battle hasn’t ended, the other player plays out each remaining turning point until it does. In both missions, the mission’s victory conditions will specify how to determine the winner.
+
+The Archivist Mission 01
+
+@@H3:Betrayal@@ Betrayal
+
+The Archivist has aligned itself with your elite operatives in a joint venture to seize a cache of artefacts from a fortified vault. Yet, while the alien data trader is a knowledgeable and powerful ally against enemy combatants, experienced warriors will be wary of its fluid loyalties where xenotech is involved.
+
+MISSION RULES
+NPOs: Set up 15 points of NPOs wholly within NPO territory but not within the Vault marked on the mission map. As an NPO STRATEGIC GAMBIT in each turning point after the first, set up D3+2 points of NPOs wholly within NPO territory in the same manner.
+
+Archivist’s Path: Set up the ARCHIVIST wholly within the player drop zone at the point marked ‘A’ at the start of the Archivist’s Path (see mission map). It starts the battle as a friendly player operative. Whenever the ARCHIVIST player operative is activated, it must move along the Archivist’s Path towards the Vault, but all other decisions are made by the player(s). Once the ARCHIVIST becomes an NPO, it follows its behaviour and moves without following the Archivist’s Path.
+
+Xenotech Vault: Operatives cannot be set up within the Vault while the hatchway to the Vault is closed. Player operatives can perform the Pick Up Marker action on the objective marker within the Vault. While a player operative is carrying that marker, it cannot be removed from the killzone and set up again, and it cannot perform the Dash action.
+Betrayal: In the Ready step of each Strategy phase after the first, roll one D6, adding the following to the result (these are cumulative):
+
+- >1 if two or more player operatives are closer to the player killzone edge than the ARCHIVIST player operative is.
+
+- >1 if it’s the third or fourth turning point.
+
+- >2 if the objective marker is being carried by a player operative.
+
+On a 7+, or if it’s the fifth turning point, the ARCHIVIST becomes an NPO and follows its behaviour. It’s no longer a player operative for the remainder of the battle. The ARCHIVIST NPO is an enemy operative to all other operatives (and vice versa) meaning other NPOs will try to incapacitate it, and it will try to incapacitate both other NPOs and player operatives.
+
+Threat Principle: Whenever the ARCHIVIST NPO is performing an action in which it moves, moving closer to the objective marker is a high priority (if possible) for the purposes of the threat principle.
+
+NPO ACTIVATION CARDS
+
+RESULTNPO ACTIVATION
+1–9Activate one non-ARCHIVIST NPO.
+10–11Activate the ARCHIVIST NPO. During that activation it has an APL of 2. It cannot activate more than twice per turning point, and it cannot move more than 9" per turning point.
+12–13Activate the ARCHIVIST NPO. During that activation it has an APL of 3. It cannot activate more than twice per turning point, and it cannot move more than 9" per turning point.
+
+Betrayal activation deck · 1–13Draw cardNew turning pointCard —
+13 / 13 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+VICTORY
+
+The battle ends at the end of the fifth turning point.
+
+At the end of the battle, if a player operative is carrying the objective marker and is in player territory, the player(s) win.
+Otherwise, at the end of the battle, if the ARCHIVIST NPO isn’t contesting the objective marker, the player(s) draw.
+
+At the end of the battle, if the ARCHIVIST NPO is contesting the objective marker, or the objective marker isn’t within player territory, the player(s) lose.
+
+The Archivist Mission 02
+
+@@H3:Negotiation@@ Negotiation
+
+Ever the manipulator, the Archivist has leveraged the resources of a kill team to seize infocores from a derelict vessel. Others are hunting the data-rich cores too, however, and the Archivist masterfully plays both sides, seeking to ensure none have the strength to stop it claiming both hauls.
+
+MISSION RULES
+NPOs: The ARCHIVIST NPO is a third party operative. In the Ready step of the second Strategy phase, set up the ARCHIVIST NPO ready with a Conceal order touching the centre of a random neutral killzone edge, or as close as possible. After the final player activates, but before the first player activates again, if the ARCHIVIST NPO is in the killzone, draw a card from the ARCHIVIST NPO’s activation deck. In other words, the ARCHIVIST NPO activates last in the alternating sequence.
+
+Infocore Extraction: Player operatives (excluding ARCHIVIST) can perform the Pick Up Marker action on the Infocore mission markers, and operatives with an APL stat of 3 or more (excluding all changes) can carry two Infocore mission markers at a time. At the end of each turning point, each player gains a number of Negotiation points equal to the number of Infocore mission markers enemy operatives control.
+
+Negotiation: Each time the ARCHIVIST NPO would activate as a result of its NPO activation deck, each player must secretly bid any number of their own Negotiation points (that number can be 0) by putting a number of dice in their hand that corresponds to the number of Negotiation points they want to bid. They then reveal their selections simultaneously. If one player has a higher bid, that player spends the Negotiation points they bid, then controls the ARCHIVIST as a friendly player operative for the duration of that activation. If neither player bid a higher number of Negotiation points, the ARCHIVIST remains an NPO, activates as normal and follows its behaviours.
+
+Modified Threat Principle: Whenever the ARCHIVIST NPO performs an action, the closest player operative within its control range is its target. If no operatives are within its control range, the closest visible player operative controlling an Infocore mission marker it could fight/shoot/move towards (as determined by the NPO’s behaviour) is its target (or simply the closest if none are visible). If multiple operatives that meet the conditions to be the target are equally as close to the ARCHIVIST NPO, roll-off and the winner decides which operative is its target. The opponent of the player who controls that target will control the ARCHIVIST NPO for that action, and they must make every effort to fight/shoot/move towards that target (as determined by the NPO’s behaviour) while doing so. If no player operatives control an Infocore mission marker and no player is controlling the ARCHIVIST, skip the activation and discard that NPO activation card.
+
+NPO ACTIVATION CARDS
+
+RESULTNPO ACTIVATION
+1–8Skip that activation.
+9–11Activate the ARCHIVIST NPO. During that activation it has an APL of 2. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+12–13Activate the ARCHIVIST NPO. During that activation it has an APL of 3. It cannot activate more than twice per turning point, and it cannot move more than 12" per turning point.
+
+Negotiation activation deck · 1–13Draw cardNew turning pointCard —
+13 / 13 cards remaining
+Discard pile (0)No cards drawn.
+Draw without replacement. Use New turning point in the Ready step; an empty deck reshuffles before the next draw. Progress is saved for this tab.
+Enable JavaScript to draw cards.
+
+VICTORY
+
+At the end of the fourth turning point, the battle ends and the player with the most VP is the winner. If the players are tied, it’s a draw.
+
+If a friendly operative incapacitates the ARCHIVIST operative, you score 1VP.
+
+At the end of the battle, for each Infocore mission marker friendly operatives control, you score 1VP.
+
+@@H3:Mission-Map-Key@@ Mission Map Key
+The maps in this publication use the terrain features found in Killzone: Volkus and Killzone: Tomb World. Killzone: Volkus has 2x strongholds, 2x large ruins, 2x small ruins, 2x heavy rubble and 3x light rubble (rules in the Kill Team Core Book). Killzone: Tomb World has a sarcophagus, 4x debris and 2x each other terrain feature shown here (rules on Kill Team: The App). It also has 16x half pillars to complete terrain configuration. Note some maps use less than this.
+
+KILLZONE: VOLKUS MAP KEY
+
+KILLZONE: TOMB WORLD MAP KEY
+
+Joint / Adversary Ops Map Key
+
+Player / Player A Drop Zone and Territory
+
+Player / Player A Territory
+
+NPO / Player B Drop Zone and Territory
+
+NPO / Player B Territory
+
+Centreline
+
+Player / Player A Killzone Edge
+
+NPO / Player B Killzone Edge
+
+Neutral Killzone Edge
+
+Centre of Killzone
+
+Objective Marker
+Mission Marker
+
+@@H2:NPO-Datacards@@ NPO Datacards
+
+@@H3:Aeldari@@ Aeldari
+
+@@H3:@@ Guardian
+
+@@H3:@@ Guardian
+
+APL2
+
+MOVE7"
+
+SAVE4+
+
+WOUNDS8
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Flamer
+Flamer4
+2+
+3/3
+Range 8", Saturate, Torrent 2"Range 8", Saturate, Torrent 2"
+Fusion gun
+Fusion gun4
+3+
+6/3
+Range 6", Devastating 4, Piercing 2Range 6", Devastating 4, Piercing 2
+Shuriken catapult
+Shuriken catapult4
+3+
+3/4
+RendingRending
+Shuriken pistol
+Shuriken pistol4
+3+
+3/4
+Range 8", RendingRange 8", Rending
+Fists
+Fists3
+3+
+2/4
+-
+Power weapon
+Power weapon4
+3+
+4/6
+Lethal 5+Lethal 5+
+Sword
+Sword4
+3+
+4/5
+-
+
+Behaviour: Marksman, or Battler if this NPO has a shuriken pistol.
+
+Weapon Options: This NPO has either a shuriken catapult and fists or a shuriken pistol and sword. 1 in 5 can have a flamer or fusion gun instead of a shuriken catapult, and 1 in 5 can have a power weapon instead of a sword.
+
+AELDARI, ASURYANI, GUARDIAN
+
+⌀28mm
+
+@@H3:@@ Wych
+
+@@H3:@@ Wych
+
+APL2
+
+MOVE7"
+
+SAVE5+
+
+WOUNDS8
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Splinter pistol
+Splinter pistol4
+3+
+2/4
+Range 8", Lethal 5+Range 8", Lethal 5+
+Hekatarii blade
+Hekatarii blade4
+3+
+3/5
+Lethal 5+Lethal 5+
+Hydra gauntlets*
+Hydra gauntlets*5
+3+
+4/6
+-
+Razorflails*
+Razorflails*5
+3+
+3/5
+BrutalBrutal
+Shardnet & impaler*
+Shardnet & impaler*4
+3+
+4/5
+BrutalBrutal
+
+Behaviour: Battler, or Brawler if this NPO has a weapon marked with an asterisk (*).
+
+Weapon Options: This NPO has a splinter pistol and hekatarii blade. 1 in 3 can have a melee weapon marked with an asterisk (*) instead of a splinter pistol and hekatarii blade.
+
+Murderous Dexterity: Whenever this NPO is fighting or retaliating, its opponent cannot re-roll their attack dice.
+
+AELDARI, DRUKHARI, WYCH
+
+⌀25mm
+
+@@H3:@@ Kabalite Warrior
+
+@@H3:@@ Kabalite Warrior
+
+APL2
+
+MOVE7"
+
+SAVE4+
+
+WOUNDS8
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Blaster*
+Blaster*4
+3+
+4/5
+Piercing 2Piercing 2
+Dark lance*
+Dark lance*4
+3+
+6/7
+Heavy (Dash only), Piercing 2Heavy (Dash only), Piercing 2
+Shredder*
+Shredder*4
+3+
+4/5
+Rending, Torrent 2"Rending, Torrent 2"
+Splinter cannon (focused)
+Splinter cannon (focused)5
+3+
+3/5
+Heavy (Dash only), Lethal 5+Heavy (Dash only), Lethal 5+
+Splinter cannon (sweeping)*
+Splinter cannon (sweeping)*4
+3+
+3/5
+Heavy (Dash only), Lethal 5+, Torrent 1"Heavy (Dash only), Lethal 5+, Torrent 1"
+Splinter rifle
+Splinter rifle4
+3+
+2/4
+Lethal 5+Lethal 5+
+Array of blades
+Array of blades3
+3+
+3/4
+-
+
+Behaviour: Marksman. If this NPO has a weapon with the Heavy (Dash only) weapon rule, it will perform the Dash action before the Reposition action.
+
+Weapon Options: This NPO has a splinter rifle and array of blades. 1 in 5 can have a ranged weapon marked with an asterisk (*) instead of a splinter rifle. Note that if a weapon with an asterisk has multiple profiles, it’s still the same ranged weapon.
+
+AELDARI, DRUKHARI, KABALITE WARRIOR
+
+⌀25mm
+
+@@H3:Chaos@@ Chaos
+
+@@H3:@@ Chaos Cultist
+
+@@H3:@@ Chaos Cultist
+
+APL2
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS7
+
+POINTS1
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Pistol
+Pistol4
+4+
+2/3
+Range 8"Range 8"
+Close combat weapon
+Close combat weapon4
+4+
+2/3
+-
+
+Behaviour: Battler.
+
+Mob: Whenever this NPO is within 3" of any other friendly CULTIST NPOs, add 1 to both Dmg stats of this NPO’s weapons and they have the Accurate 1 weapon rule.
+
+CHAOS, CULTIST
+
+⌀25mm
+
+@@H3:@@ Lesser Daemon
+
+@@H3:@@ Lesser Daemon
+
+APL2
+
+MOVE6"
+
+SAVE4+
+
+WOUNDS10
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Daemonic weapon
+Daemonic weapon4
+3+
+4/5
+Lethal 5+Lethal 5+
+
+Behaviour: Brawler.
+
+CHAOS, LESSER DAEMON
+
+⌀25/32mm
+
+@@H3:@@ Legionary
+
+@@H3:@@ Legionary
+
+APL3
+
+MOVE6"
+
+SAVE3+
+
+WOUNDS14
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Bolt pistol
+Bolt pistol4
+3+
+3/4
+Range 8"Range 8"
+Boltgun
+Boltgun4
+3+
+3/4
+-
+Flamer*
+Flamer*4
+2+
+3/3
+Range 8", Saturate, Torrent 2"Range 8", Saturate, Torrent 2"
+Heavy bolter (focused)
+Heavy bolter (focused)5
+3+
+4/5
+Heavy (Reposition only), Piercing Crits 1Heavy (Reposition only), Piercing Crits 1
+Heavy bolter (sweeping)*
+Heavy bolter (sweeping)*4
+3+
+4/5
+Heavy (Reposition only), Piercing Crits 1, Torrent 1"Heavy (Reposition only), Piercing Crits 1, Torrent 1"
+Meltagun*
+Meltagun*4
+3+
+6/3
+Range 6", Devastating 4, Piercing 2Range 6", Devastating 4, Piercing 2
+Missile launcher (frag)
+Missile launcher (frag)4
+3+
+3/5
+Blast 2", Heavy (Reposition only)Blast 2", Heavy (Reposition only)
+Missile launcher (krak)*
+Missile launcher (krak)*4
+3+
+5/7
+Heavy (Reposition only), Piercing 1Heavy (Reposition only), Piercing 1
+Plasma gun (standard)
+Plasma gun (standard)4
+3+
+4/6
+Piercing 1Piercing 1
+Plasma gun (supercharge)*
+Plasma gun (supercharge)*4
+3+
+5/6
+Hot, Lethal 5+, Piercing 1Hot, Lethal 5+, Piercing 1
+Reaper chaincannon (focused)
+Reaper chaincannon (focused)5
+3+
+3/4
+Ceaseless, Heavy (Reposition only), PunishingCeaseless, Heavy (Reposition only), Punishing
+Reaper chaincannon (sweeping)*
+Reaper chaincannon (sweeping)*4
+3+
+3/4
+Ceaseless, Heavy (Reposition only), Punishing, Torrent 2"Ceaseless, Heavy (Reposition only), Punishing, Torrent 2"
+Chainsword
+Chainsword5
+3+
+4/5
+-
+Fists
+Fists4
+3+
+3/4
+-
+
+Behaviour: Battler, or Guardian if this NPO has a weapon marked with an asterisk (*).
+
+Weapon Options: This NPO has either a boltgun and fists or a bolt pistol and chainsword. 1 in 5 can have a ranged weapon marked with an asterisk (*) instead of a boltgun. Note that if a weapon with an asterisk has multiple profiles, it’s still the same ranged weapon.
+
+Astartes: This NPO can perform two Fight or two Shoot actions during each of its activations. If it’s two Shoot actions, a bolt pistol or boltgun must be selected for both of them.
+
+CHAOS, LEGIONARY
+
+⌀32mm
+
+@@H3:Imperium@@ Imperium
+
+@@H3:@@ Cadian Shock Trooper
+
+@@H3:@@ Cadian Shock Trooper
+
+APL2
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS7
+
+POINTS1
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Flamer*
+Flamer*4
+2+
+3/3
+Range 8", Saturate, Torrent 2"Range 8", Saturate, Torrent 2"
+Grenade launcher (frag)
+Grenade launcher (frag)4
+4+
+2/4
+Blast 2"Blast 2"
+Grenade launcher (krak)*
+Grenade launcher (krak)*4
+4+
+4/5
+Piercing 1Piercing 1
+Lasgun
+Lasgun4
+4+
+2/3
+-
+Meltagun*
+Meltagun*4
+4+
+6/3
+Range 6", Devastating 4, Piercing 2Range 6", Devastating 4, Piercing 2
+Plasma gun (standard)
+Plasma gun (standard)4
+4+
+4/6
+Piercing 1Piercing 1
+Plasma gun (supercharge)*
+Plasma gun (supercharge)*4
+4+
+5/6
+Hot, Lethal 5+, Piercing 1Hot, Lethal 5+, Piercing 1
+Bayonet
+Bayonet3
+4+
+2/3
+-
+
+Behaviour: Marksman.
+
+Weapon Options: This NPO has a lasgun and bayonet. 1 in 3 can have a ranged weapon marked with an asterisk (*) instead of a lasgun. Note that if a weapon with an asterisk has multiple profiles, it’s still the same ranged weapon.
+
+IMPERIUM, CADIAN SHOCK TROOPER
+
+⌀25mm
+
+@@H3:@@ Battle Sister
+
+@@H3:@@ Battle Sister
+
+APL2
+
+MOVE6"
+
+SAVE3+
+
+WOUNDS9
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Boltgun
+Boltgun4
+3+
+3/4
+-
+Flamer*
+Flamer*4
+2+
+3/3
+Range 8", Saturate, Torrent 2"Range 8", Saturate, Torrent 2"
+Heavy bolter (focused)
+Heavy bolter (focused)5
+3+
+4/5
+Heavy (Dash only), Piercing Crits 1Heavy (Dash only), Piercing Crits 1
+Heavy bolter (sweeping)*
+Heavy bolter (sweeping)*4
+3+
+4/5
+Heavy (Dash only), Piercing Crits 1, Torrent 1"Heavy (Dash only), Piercing Crits 1, Torrent 1"
+Heavy flamer*
+Heavy flamer*5
+2+
+3/3
+Range 8", Heavy (Dash only), Saturate, Torrent 2"Range 8", Heavy (Dash only), Saturate, Torrent 2"
+Meltagun*
+Meltagun*4
+3+
+6/3
+Range 6", Devastating 4, Piercing 2Range 6", Devastating 4, Piercing 2
+Multi-melta*
+Multi-melta*4
+3+
+6/3
+Devastating 4, Heavy (Dash only), Piercing 2Devastating 4, Heavy (Dash only), Piercing 2
+Storm bolter*
+Storm bolter*4
+3+
+3/4
+CeaselessCeaseless
+Fists
+Fists3
+3+
+2/4
+-
+
+Behaviour: Marksman. If this NPO has a weapon with the Heavy (Dash only) weapon rule, it will perform the Dash action before the Reposition action.
+
+Weapon Options: This NPO has a boltgun and fists. 1 in 5 can have a ranged weapon marked with an asterisk (*) instead of a boltgun. Note that if a weapon with an asterisk has multiple profiles, it’s still the same ranged weapon.
+
+IMPERIUM, BATTLE SISTER
+
+⌀32mm
+
+@@H3:@@ Intercessor
+
+@@H3:@@ Intercessor
+
+APL3
+
+MOVE6"
+
+SAVE3+
+
+WOUNDS14
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Bolt rifle
+Bolt rifle4
+3+
+3/4
+Piercing Crits 1Piercing Crits 1
+Heavy bolt pistol
+Heavy bolt pistol4
+3+
+3/4
+Range 8", Piercing Crits 1Range 8", Piercing Crits 1
+Chainsword
+Chainsword5
+3+
+4/5
+-
+Fists
+Fists4
+3+
+3/4
+-
+
+Behaviour: Guardian, or Battler if this NPO has a heavy bolt pistol and chainsword.
+
+Weapon Options: This NPO has either a bolt rifle and fists or a heavy bolt pistol and chainsword.
+
+Astartes: This NPO can perform two Fight or two Shoot actions during each of its activations.
+
+IMPERIUM, INTERCESSOR
+
+⌀32mm
+
+@@H3:Leagues-of-Votann@@ Leagues of Votann
+
+@@H3:@@ Hearthkyn Warrior
+
+@@H3:@@ Hearthkyn Warrior
+
+APL2
+
+MOVE5"
+
+SAVE3+
+
+WOUNDS8
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Autoch-pattern bolter
+Autoch-pattern bolter4
+4+
+3/4
+Accurate 1Accurate 1
+EtaCarn plasma beamer*
+EtaCarn plasma beamer*5
+4+
+4/5
+Piercing 1Piercing 1
+HYLas auto rifle*
+HYLas auto rifle*4
+4+
+4/5
+Ceaseless, RendingCeaseless, Rending
+HYLas rotary cannon (focused)
+HYLas rotary cannon (focused)5
+4+
+4/5
+Ceaseless, Heavy (Reposition only), SaturateCeaseless, Heavy (Reposition only), Saturate
+HYLas rotary cannon (sweeping)*
+HYLas rotary cannon (sweeping)*4
+4+
+4/5
+Ceaseless, Heavy (Reposition only), Saturate, Torrent 1"Ceaseless, Heavy (Reposition only), Saturate, Torrent 1"
+Ion blaster
+Ion blaster4
+4+
+3/4
+Piercing Crits 1Piercing Crits 1
+L7 missile launcher (blast)
+L7 missile launcher (blast)4
+4+
+3/5
+Blast 2"Blast 2"
+L7 missile launcher (focused)*
+L7 missile launcher (focused)*4
+4+
+5/6
+Piercing 1Piercing 1
+Magna rail rifle*
+Magna rail rifle*4
+4+
+4/2
+Devastating 3, Heavy (Dash only), Piercing 2Devastating 3, Heavy (Dash only), Piercing 2
+Fists
+Fists3
+4+
+2/3
+-
+
+Behaviour: Marksman. If this NPO has a magna rail rifle, it will perform the Dash action before the Reposition action.
+
+Weapon Options: This NPO has fists and either an autoch-pattern bolter or an ion blaster. 1 in 5 can have a ranged weapon marked with an asterisk (*) instead of an autoch-pattern bolter or an ion blaster.
+
+LEAGUES OF VOTANN, HEARTHKYN WARRIOR
+
+⌀28mm
+
+@@H3:@@ Brôkhyr Thunderkyn
+
+@@H3:@@ Brôkhyr Thunderkyn
+
+APL3
+
+MOVE5"
+
+SAVE3+
+
+WOUNDS12
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Bolt cannon
+Bolt cannon5
+4+
+4/5
+Heavy (Reposition only), Piercing Crits 1Heavy (Reposition only), Piercing Crits 1
+Graviton blast cannon
+Graviton blast cannon4
+4+
+4/5
+Blast 2", Heavy (Reposition only), Piercing 1, StunBlast 2", Heavy (Reposition only), Piercing 1, Stun
+SP conversion beamer (short range)
+SP conversion beamer (short range)4
+4+
+4/5
+Range 8", Heavy (Reposition only)Range 8", Heavy (Reposition only)
+SP conversion beamer (long range)
+SP conversion beamer (long range)5
+4+
+5/6
+Minimum Range 8"*, Heavy (Reposition only), Piercing 1Minimum Range 8"*, Heavy (Reposition only), Piercing 1
+Fists
+Fists3
+3+
+3/4
+-
+
+Behaviour: Marksman.
+
+Weapon Options: This NPO has fists and either a bolt cannon, a graviton blast cannon or an SP conversion beamer.
+
+Brôkhyr: This NPO can perform two Shoot actions during each of its activations, but 1 additional AP must be spent for the second action.
+
+*Minimum Range 8": Only operatives more than 8" from this NPO can be valid targets.
+
+LEAGUES OF VOTANN, BRÔKHYR THUNDERKYN
+
+⌀40mm
+
+@@H3:Necrons@@ Necrons
+
+@@H3:@@ Necron Warrior
+
+@@H3:@@ Necron Warrior
+
+APL2
+
+MOVE5"
+
+SAVE4+
+
+WOUNDS9
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Gauss flayer
+Gauss flayer4
+4+
+3/4
+Piercing 1Piercing 1
+Gauss reaper
+Gauss reaper4
+3+
+3/4
+Range 8", Piercing 1Range 8", Piercing 1
+Combat attachment
+Combat attachment3
+4+
+3/4
+-
+
+Behaviour: Marksman.
+
+Weapon Options: This NPO has a combat attachment and either a gauss flayer or a gauss reaper.
+
+Unrelenting: Whenever this NPO is shooting against the closest valid target, its weapons have the Accurate 1 weapon rule.
+
+NECRON, WARRIOR
+
+⌀32mm
+
+@@H3:@@ Lychguard
+
+@@H3:@@ Lychguard
+
+APL3
+
+MOVE5"
+
+SAVE3+
+
+WOUNDS13
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Hyperphase sword & dispersion shield
+Hyperphase sword & dispersion shield4
+3+
+4/6
+Lethal 5+, Shield*Lethal 5+, Shield*
+Warscythe
+Warscythe5
+3+
+5/7
+Lethal 5+Lethal 5+
+
+Behaviour: Brawler.
+
+Weapon Options: This NPO has a hyperphase sword & dispersion shield or a warscythe.
+
+Lychguard: This NPO can perform two Fight actions during each of its activations.
+
+*Shield: Whenever this NPO is fighting or retaliating with this weapon, each of its blocks can be allocated to block two unresolved successes (instead of one). Whenever an operative is shooting this NPO, weapons that have the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.
+
+NECRON, LYCHGUARD
+
+⌀32mm
+
+@@H3:Orks@@ Orks
+
+@@H3:@@ Gretchin
+
+@@H3:@@ Gretchin
+
+APL2
+
+MOVE6"
+
+SAVE6+
+
+WOUNDS5
+
+POINTS0.5
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Grot blasta
+Grot blasta4
+4+
+2/3
+Range 8"Range 8"
+Grot knife
+Grot knife3
+5+
+2/3
+-
+
+Behaviour: Marksman.
+
+Small: Whenever this NPO has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2".
+
+ORK, GRETCHIN
+
+⌀25mm
+
+@@H3:@@ Boy
+
+@@H3:@@ Boy
+
+APL2
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS10
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Big shoota*
+Big shoota*5
+5+
+4/5
+Heavy (Reposition only), Punishing, Torrent 1"Heavy (Reposition only), Punishing, Torrent 1"
+Rokkit launcha*
+Rokkit launcha*6
+5+
+4/5
+Blast 1"Blast 1"
+Shoota
+Shoota4
+5+
+3/4
+PunishingPunishing
+Slugga
+Slugga4
+5+
+3/4
+Range 8", PunishingRange 8", Punishing
+Choppa
+Choppa4
+3+
+4/5
+-
+Fists
+Fists3
+3+
+3/4
+-
+
+Behaviour: Battler, or Guardian if this NPO has a weapon marked with an asterisk (*).
+
+Weapon Options: This NPO has either a slugga and choppa or a shoota and fists. 1 in 5 can have their shoota replaced with a ranged weapon marked with an asterisk (*).
+
+ORK, BOY
+
+⌀32mm
+
+@@H3:@@ Nob
+
+@@H3:@@ Nob
+
+APL3
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS16
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Kustom shoota
+Kustom shoota5
+5+
+3/4
+RelentlessRelentless
+Big choppa
+Big choppa5
+3+
+5/6
+-
+Power klaw
+Power klaw4
+3+
+5/7
+Brutal, ShockBrutal, Shock
+
+Behaviour: Battler.
+
+Weapon Options: This NPO has a kustom shoota and either a big choppa or a power klaw.
+
+Nobz: This NPO can perform two Fight or two Shoot actions during each of its activations.
+
+ORK, NOB
+
+⌀40mm
+
+@@H3:T-au-Empire@@ T’au Empire
+
+@@H3:@@ Fire Warrior
+
+@@H3:@@ Fire Warrior
+
+APL2
+
+MOVE6"
+
+SAVE4+
+
+WOUNDS7
+
+POINTS1
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Pulse blaster
+Pulse blaster4
+3+
+4/4
+Range 8"Range 8"
+Pulse rifle (stationary)
+Pulse rifle (stationary)4
+4+
+4/5
+Balanced, HeavyBalanced, Heavy
+Pulse rifle (mobile)
+Pulse rifle (mobile)4
+4+
+4/5
+-
+Gun butt
+Gun butt3
+5+
+2/3
+-
+
+Behaviour: Marksman.
+
+Weapon Options: This NPO has a gun butt and either a pulse blaster or a pulse rifle.
+
+T’AU EMPIRE, FIRE WARRIOR
+
+⌀25mm
+
+@@H3:@@ XV26 Stealth Battlesuit
+
+@@H3:@@ XV26 Stealth Battlesuit
+
+APL3
+
+MOVE6"
+
+SAVE3+
+
+WOUNDS12
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Burst cannon (focused)
+Burst cannon (focused)5
+4+
+3/4
+CeaselessCeaseless
+Burst cannon (sweeping)
+Burst cannon (sweeping)4
+4+
+3/4
+Ceaseless, Torrent 1"Ceaseless, Torrent 1"
+Fusion blaster (short range)
+Fusion blaster (short range)4
+4+
+6/3
+Range 6", Devastating 4, Piercing 2Range 6", Devastating 4, Piercing 2
+Fusion blaster (long range)
+Fusion blaster (long range)4
+4+
+4/5
+Range 12", Piercing 1Range 12", Piercing 1
+Fists
+Fists3
+4+
+3/4
+-
+
+Behaviour: Marksman.
+
+Weapon Options: This NPO has a burst cannon and fists. 1 in 3 can have a fusion blaster instead of a burst cannon.
+
+Stealth Field: Whenever this NPO has a Conceal order, it’s not visible to enemy operatives more than 3" from it (this takes precedence over all other rules).
+
+T’AU EMPIRE, XV26 STEALTH BATTLESUIT
+
+⌀32mm
+
+@@H3:Tyranids@@ Tyranids
+
+@@H3:@@ Genestealer
+
+@@H3:@@ Genestealer
+
+APL2
+
+MOVE7"
+
+SAVE5+
+
+WOUNDS9
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Rending claws
+Rending claws4
+3+
+4/5
+RendingRending
+
+Behaviour: Brawler.
+
+Lightning Reflexes: Whenever this NPO is fighting, worsen the Hit stat of the enemy operative’s weapons by 1 (to a minimum of 5+).
+
+TYRANID, GENESTEALER
+
+⌀32mm
+
+@@H3:@@ Neophyte Hybrid
+
+@@H3:@@ Neophyte Hybrid
+
+APL2
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS7
+
+POINTS1
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Autogun
+Autogun4
+4+
+2/3
+-
+Flamer*
+Flamer*4
+2+
+3/3
+Range 8", Saturate, Torrent 2"Range 8", Saturate, Torrent 2"
+Grenade launcher (frag)
+Grenade launcher (frag)4
+4+
+2/4
+Blast 2"Blast 2"
+Grenade launcher (krak)*
+Grenade launcher (krak)*4
+4+
+4/5
+Piercing 1Piercing 1
+Heavy stubber (focused)
+Heavy stubber (focused)5
+4+
+4/5
+Heavy (Dash only)Heavy (Dash only)
+Heavy stubber (sweeping)*
+Heavy stubber (sweeping)*4
+4+
+4/5
+Heavy (Dash only), Torrent 1"Heavy (Dash only), Torrent 1"
+Mining laser*
+Mining laser*5
+4+
+5/6
+Heavy (Dash only), Piercing 1Heavy (Dash only), Piercing 1
+Seismic cannon (short-wave)
+Seismic cannon (short-wave)4
+3+
+4/4
+Range 6", Heavy (Dash only), Piercing Crits 1, StunRange 6", Heavy (Dash only), Piercing Crits 1, Stun
+Seismic cannon (long-wave)*
+Seismic cannon (long-wave)*6
+4+
+2/2
+Blast 1", Heavy (Dash only), StunBlast 1", Heavy (Dash only), Stun
+Shotgun
+Shotgun4
+3+
+3/3
+Range 6"Range 6"
+Webber*
+Webber*4
+3+
+3/4
+Range 12", Severe, StunRange 12", Severe, Stun
+Gun butt
+Gun butt3
+4+
+2/3
+-
+
+Behaviour: Marksman. If this NPO has a weapon with the Heavy (Dash only) weapon rule, it will perform the Dash action before the Reposition action.
+
+Weapon Options: This NPO has a gun butt and either an autogun or a shotgun. 1 in 3 can have a ranged weapon marked with an asterisk (*) instead of an autogun or a shotgun. Note that if a weapon with an asterisk has multiple profiles, it’s still the same ranged weapon.
+
+TYRANID, GENESTEALER CULT, NEOPHYTE HYBRID
+
+⌀25mm
+
+@@H3:@@ Acolyte Hybrid
+
+@@H3:@@ Acolyte Hybrid
+
+APL2
+
+MOVE6"
+
+SAVE4+
+
+WOUNDS9
+
+POINTS2
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Autopistol
+Autopistol4
+4+
+2/3
+Range 8"Range 8"
+Demolition charge
+Demolition charge4
+3+
+4/6
+Range 3", Blast 2", Heavy (Reposition only), Limited 1, Piercing 1, SaturateRange 3", Blast 2", Heavy (Reposition only), Limited 1, Piercing 1, Saturate
+Hand flamer
+Hand flamer4
+2+
+3/3
+Range 6", Saturate, Torrent 1"Range 6", Saturate, Torrent 1"
+Cult claws & knife
+Cult claws & knife4
+3+
+3/5
+RendingRending
+Heavy mining tool
+Heavy mining tool4
+3+
+4/6
+Brutal, RendingBrutal, Rending
+
+Behaviour: Battler, or Brawler if this NPO has a heavy mining tool.
+
+Weapon Options: This NPO has an autopistol and cult claws & knife. 1 in 3 can have either a heavy mining tool instead of those options, or a demolition charge or a hand flamer instead of an autopistol.
+
+TYRANID, GENESTEALER CULT, ACOLYTE HYBRID
+
+⌀32mm
+
+@@H3:@@ Aberrant
+
+@@H3:@@ Aberrant
+
+APL3
+
+MOVE6"
+
+SAVE4+
+
+WOUNDS16
+
+POINTS3
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Aberrant weapons
+Aberrant weapons4
+3+
+5/6
+Brutal, CeaselessBrutal, Ceaseless
+
+Behaviour: Brawler.
+
+Aberrant: This NPO can perform two Fight actions during each of its activations.
+
+TYRANID, GENESTEALER CULT, ABERRANT
+
+⌀32mm
+
+@@H3:@@ Termagant
+
+@@H3:@@ Termagant
+
+APL2
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS7
+
+POINTS1
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Fleshborer
+Fleshborer4
+4+
+3/4
+-
+Claws & teeth
+Claws & teeth3
+4+
+2/3
+-
+
+Behaviour: Marksman.
+
+TYRANID, TERMAGANT
+
+⌀28mm
+
+@@H3:@@ Hormagaunt
+
+@@H3:@@ Hormagaunt
+
+APL2
+
+MOVE6"
+
+SAVE5+
+
+WOUNDS7
+
+POINTS1
+
+NAME
+ATK
+HIT
+DMG
+WR
+
+Scything talons
+Scything talons4
+3+
+3/4
+-
+
+Behaviour: Brawler.
+
+TYRANID, HORMAGAUNT
+
+⌀28mm
+
+@@H4:@@ Disable Ads
+
+E-mail:
+
+Pin code: Disable Ads
+
+Get new pin code
+
+Boosty subscribers may disable ads:
+
+1. Enter e-mail you have used to login on Boosty.
+
+2. Press Get new pin code button (if you don’t have it already)
+
+3. Enter pin code.
+
+Note that login database updated once a day. So, if you are a new booster - try tomorrow. And thank you!
+
+@@H2:@@ Shoot
+1AP
+
+Shoot with the active operative by following the sequence below. The active operative’s player is the attacker. The selected enemy operative’s player is the defender.
+
+An operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.
+
+@@H2:@@ Charge
+1AP
+
+The same as the Reposition action, except the active operative can move an additional 2".
+
+It can move, and must finish the move, within control range of an enemy operative. If it moves within control range of an enemy operative that no other friendly operatives are within control range of, it cannot leave that operative’s control range.
+
+An operative cannot perform this action while it has a Conceal order, if it’s already within control range of an enemy operative, or during the same activation in which it performed the Reposition, Dash or Fall Back action.
+
+Counteract
+
+When you would activate a ready friendly operative, if all your operatives are expended but your opponent still has ready operatives, you can select an expended friendly operative with an Engage order to perform a 1AP action (excluding Guard) for free. Each operative can only counteract once per turning point. That operative cannot move more than or be removed and set up more than 2" away while counteracting (this is not a change to its Move stat, and takes precedence over all other rules). Counteracting is optional, so you can choose not to. In either case, activation alternates back to your opponent afterwards.
+
+Counteracting isn’t an activation, it’s instead of activating. This difference is important; for instance, it means action restrictions won't apply.
+
+Conceal: The operative cannot perform Shoot and Charge actions, and it cannot counteract. However, it’s not a valid target while in cover.
+
+Engage: The operative can perform actions as normal and can counteract.
+
+Valid Target
+
+Some rules require you to select a valid target for an operative. This is most common when an operative is shooting, but some rare rules require it too.
+
+If the intended target has an Engage order, it’s a valid target if it’s visible to the active operative.
+
+If the intended target has a Conceal order, it’s a valid target if it’s visible to the active operative and not in cover.
+
+Control Range
+
+Many rules relate to control range such as moving, fighting and using cover. Something is within an operative’s control range if it’s visible to and within 1" of that operative.
+
+Control range between operatives is mutual, therefore operatives are within each other’s control range if one of them is visible to and within 1" of the other.
+
+Operatives A and B are within each other’s control range.
+
+The terrain is within both operative B and C’s control range.
+
+Because of the terrain, operative B is not visible to operative C, and vice versa, therefore they are not within each other’s control range.
+
+Imagine control range as an area of interaction the operative has with things close to it.
+
+Equipment
+
+Equipment are additional rules you can select before the battle, as specified in your game sequence. Universal equipment can be selected for any kill team whereas faction equipment is specific. Each player cannot select each equipment option more than once per game.
+
+@@H2:@@ Fight
+1AP
+
+Fight with the active operative by following the sequence below. The active operative’s player is the attacker. The selected enemy operative’s player is the defender.
+
+An operative cannot perform this action unless an enemy operative is within its control range.
+
+@@H2:@@ Reposition
+1AP
+
+Move the active operative up to its Move stat to a location it can be placed. This must be done in one or more straight-line increments, and increments are always rounded up to the nearest inch.
+
+It cannot move within control range of an enemy operative, unless one or more other friendly operatives are already within control range of that enemy operative, in which case it can move within control range of that enemy operative but cannot finish the move there.
+
+An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the Fall Back or Charge action.
+
+@@H2:@@ Dash
+1AP
+
+The same as the Reposition action, except don’t use the active operative’s Move stat — it can move up to 3" instead. In addition, it cannot climb during this move, but it can drop and jump.
+
+An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the Charge action.
+
+@@H2:@@ Fall Back
+2AP
+
+The same as the Reposition action, except the active operative can move within control range of an enemy operative, but cannot finish the move there.
+
+An operative cannot perform this action unless an enemy operative is within its control range. It cannot perform this action during the same activation in which it performed the Reposition or Charge action.
+
+@@H3:@@ OPERATE HATCH1AP
+Open or close a hatchway thats access point is within the operative’s control range.
+
+An operative can perform this action during the Dash or Reposition action, and any remaining move distance can be used after it does so.
+
+An operative cannot perform this action while within control range of an enemy operative, or if that hatchway is open and its access point is within an enemy operative’s control range.
+
+Piercing x
+
+The defender collects x less defence dice, e.g. Piercing 1. If the rule is Piercing Crits x, this only comes into effect if you retain any critical successes.
+Blast x
+
+The target you select is the primary target. After shooting the primary target, shoot with this weapon against each secondary target in an order of your choice (roll each sequence separately). Secondary targets are other operatives visible to and within x of the primary target, e.g. Blast 2" (they are all valid targets, regardless of a Conceal order). Secondary targets are in cover and obscured if the primary target was.
+Torrent x
+
+Select a valid target as normal as the primary target, then select any number of other valid targets within x of the first valid target, but not within control range of friendly operatives, as secondary targets, e.g. Torrent 2". Shoot with this weapon against all of them in an order of your choice (roll each sequence separately).
+
+@@H3:@@ BREACH2AP
+Open a closed breach point thats access point is within the operative’s control range.
+
+An operative that has the word(s) ‘breach marker’, ‘grenadier’ or ‘mine’ on its datacard, or has a weapon with the Piercing 2 or Piercing Crits 2 weapon rule (excluding weapons that have the Blast or Torrent weapon rule) can perform this action for 1 less AP (to a minimum of 1AP)
+
+Roll one D6 separately for each operative that’s on the other side of the access point and has that access point within its control range: on a 4+, subtract 1 from that operative’s APL stat until the end of its next activation and inflict damage on it equal to the dice result halved (rounding up).
+
+An operative cannot perform this action while within control range of an enemy operative, or if that breach point is open. It cannot perform this action for less than 2AP during an activation/counteraction in which it performed the Charge or Shoot action (or vice versa).
+
+Ceaseless
+
+You can re-roll any of your attack dice results of one result (e.g. results of 2).
+Heavy
+
+An operative cannot use this weapon in an activation or counteraction in which it moved, and it cannot move in an activation or counteraction in which it used this weapon. If the rule is Heavy (x only), where x is a move action, only that move is allowed, e.g. Heavy (Dash only). This weapon rule has no effect on preventing the Guard action.
+Range x
+
+Only operatives within x of the active operative can be valid targets, e.g. Range 9".
+Saturate
+
+The defender cannot retain cover saves.
+Severe
+
+If you don’t retain any critical successes, you can change one of your normal successes to a critical success. The Devastating and Piercing Crits weapon rules still take effect, but Punishing and Rending don’t.
+Lethal x+
+
+Your successes equal to or greater than x are critical successes, e.g. Lethal 5+.
+Devastating x
+
+Each retained critical success immediately inflicts x damage on the operative this weapon is being used against, e.g. Devastating 3. If the rule starts with a distance (e.g. 1" Devastating x), inflict x damage on that operative and each other operative visible to and within that distance of it. Note that success isn’t discarded after doing so — it can still be resolved later in the sequence.
+Hot
+
+After an operative uses this weapon, roll one D6. If the result is less than the weapon’s Hit stat, inflict damage on that operative equal to the result multiplied by two. If it’s used multiple times in one action (e.g. Blast), still only roll one D6.
+Rending
+
+If you retain any critical successes, you can retain one of your normal successes as a Critical success instead.
+Brutal
+
+Your opponent can only block with critical successes.
+Shock
+
+The first time you strike with a critical success in each sequence, also discard one of your opponent’s unresolved normal successes (or a critical success if there are none).
+Stun
+
+If you retain any critical successes, subtract 1 from the APL stat of the operative this weapon is being used against until the end of its next activation.
+Dice (D6, D3)
+
+Use 6-sided dice to determine the outcome of various rules. This will often require x+, where x is the lowest possible result, e.g. 3+. Sometimes a result within a range will be required, e.g. 1-3. Some rare rules require you to roll a D3. To do so, roll one D6 and halve the result (rounding up). Some require xD6 or xD3 (e.g. 2D6 or 3D3). Roll x number of dice and add the results together. Some require D6+x or D3+x (e.g. D6+2 or D3+3). Roll that dice and add x to the result.
+
+Some rules allow you to re-roll a dice roll. You can never re-roll a dice roll more than once, and you cannot select the original result, even if the new result is worse. If it’s an attack or defence dice, you re-roll before it’s retained or discarded. If you can re-roll multiple different dice, you can do this in any order, including seeing the result of one re-roll before deciding on the next. If multiple players can re-roll dice at the same time (e.g. during a Fight action), they alternate either re-rolling a dice or passing until they both pass in succession, starting with the player with initiative (this takes precedence over initiative and rules that would happen at the same time).
+
+For example, if a 4+ is required, a dice result of 4, 5 or 6 fulfils this, and if a 1-4 is required, a dice result of 1, 2, 3 or 4 fulfils this.
+
+Balanced
+
+You can re-roll one of your attack dice.
+Accurate x
+
+You can retain up to x attack dice as normal successes without rolling them. If a weapon has more than one instance of Accurate x, you can treat it as one instance of Accurate 2 instead (this takes precedence over x rules).
+Damage
+
+When damage is inflicted on an operative, reduce their wounds by that amount. An operative’s starting number of wounds is determined by its Wounds stat (see datacards). If an operative’s wounds are reduced to 0 or less, it’s incapacitated, then removed from the killzone. Some rules allow an incapacitated operative to perform a free action before being removed from the killzone. Such an operative cannot perform more than one free action (excluding Place Marker) in this instance, and that operative’s player decides the order of any of its rules that occur before it’s removed from the killzone (taking precedence over the player with initiative deciding).
+
+While an operative has fewer than its starting wounds remaining, it’s wounded. While it has fewer than half its starting wounds remaining, it’s also injured. Subtract 2" from the Move stat of injured operatives and worsen the Hit stat of their weapons by 1.
+
+Keep track of each operative’s remaining wounds with dice, tokens or by writing it down.
+
+‘Incapacitated’ and ‘removed from the killzone’ are separate. Some rules take effect when an operative is incapacitated, but before it’s removed.
+
+Punishing
+
+If you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.
+Relentless
+
+You can re-roll any of your attack dice.
+Killzone Floor
+
+The killzone floor is the lowest level of the killzone (i.e. the game board). Anything that’s on a marker that’s on the killzone floor is also on the killzone floor.
+
+MARKSMAN
+
+This NPO will move to an ideal position to shoot the enemy. When activated, if it’s a NEMESIS NPO or will perform the Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fall Back. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission.
+
+- >Shoot.
+
+- >Reposition. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission (a subsequent Dash action can fulfil these).
+
+- >Dash. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission.
+
+BATTLER
+
+This NPO will move towards the enemy to fight them, but will seek cover on its way, and will shoot if the need arises. When activated, if it’s a NEMESIS NPO or will perform the Fight, Charge or Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Charge the closest player operative via the shortest possible route.
+
+- >Reposition towards the closest player operative, to cover if possible (a subsequent Dash action can fulfil this).
+
+- >Shoot.
+
+- >Dash towards the closest player operative, to cover if possible.
+
+GUARDIAN
+
+This NPO will shoot the enemy as a priority, but will fight if the need arises. When activated, if it’s a NEMESIS NPO or will perform the Fight, Charge or Shoot action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Shoot.
+
+- >Charge the closest player operative that’s within 4" of it via the shortest possible route.
+
+- >Reposition. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission (a subsequent Dash action can fulfil these).
+
+- >Dash. If possible, to a location where there’s a valid target that isn’t obscured, if not, to a location that’s appropriate for the NPOs to better win the mission.
+
+Roll-off
+
+lf a rule requires a roll-off, both players roll one D6 and whoever has the highest wins the roll-off. If there’s a tie, roll-off again.
+
+Expended
+
+- >When you’ve finished with your operative’s activation, that operative is expended. While expended, an operative is not ready.
+
+@@H3:@@ SABOTAGE NEXUS1AP
+One objective marker the active operative controls is sabotaged until the end of the turning point. If this is the third time this action has been performed during this turning point, you gain 1 Sabotage point. Whenever an NPO activation card is drawn, you can spend 1 of your Sabotage points to discard that card without resolving its effects and skip that NPO activation.
+
+An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if that objective marker has already been sabotaged during this turning point.
+
+@@H3:@@ COORDINATE EXTRACTION1AP
+Randomly determine one killzone edge (excluding the players’) to be the escape edge.
+
+An operative cannot perform this action during the first turning point, while within control range of an enemy operative, if it doesn’t control the objective marker, or if this action has already been performed during the battle.
+
+EXTRA DEFENCE
+
+Whenever an operative is shooting this operative, collect and roll one additional defence dice, unless this operative is injured.
+BULKY
+
+- >This operative cannot be placed on Vantage terrain higher than 2" from the killzone floor.
+
+- >Whenever this operative would perform the Fight action, the distance requirements of its control range can be changed to 1" horizontally and 4" vertically until the end of that action.
+
+- >This operative can move through other operatives (excluding NEMESIS operatives).
+
+- >Ignore all changes to this operative’s APL and if it’s a player operative, APL changes don’t affect the 5AP you can spend per turning point.
+
+TOWERING SIZE
+
+- >In the Firefight phase, whenever you determine this operative’s order, you cannot select Conceal.
+
+- >This operative cannot be in cover or obscured by Light terrain, terrain parts less than 3" tall or terrain that’s not wholly intervening.
+
+- >Whenever another operative is performing the Shoot action, being within control range of other operatives doesn’t prevent this operative from being selected as a valid target. In other words, this operative can be shot while within control range of friendly operatives.
+
+- >This operative can move through terrain parts less than 2" tall. It cannot move through Accessible terrain (excluding hatchways) unless that terrain is also less than 2" tall.
+
+- >Whenever this operative would finish a move in a terrain feature less than 2" tall, temporarily remove that terrain feature from the killzone, then return it when this operative leaves that location; if it’s an equipment terrain feature, remove it from the battle instead.
+
+Precedence
+
+Some rare rules will conflict with each other, so it must be established which takes precedence. In order of priority, a rule takes precedence if:
+
+1
+
+It specifically says so.
+
+2
+
+The online designer’s commentary says so.
+
+3
+
+It’s not found in the core book (i.e. other rules take precedence over core book rules).
+
+4
+
+It says ‘cannot’.
+
+5
+
+The active operative’s controlling player decides.
+
+6
+
+The player with initiative decides.
+
+If a rule on a datacard says ‘this operative can perform two Shoot actions during its activation’, this takes precedence over the core rules for action restrictions, as per precedence priority 3.
+
+Seek
+
+When selecting a valid target, operatives cannot use terrain for cover. If the rule is Seek Light, operatives cannot use Light terrain for cover. Whilst this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any).
+
+@@H3:@@ SIPHON POWER1AP
+One objective marker the active operative controls is siphoned. Note that whenever an operative finishes performing this action, you must draw a card from the Intruder deck unless it’s empty.
+
+An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if that objective marker has already been siphoned during this turning point.
+
+@@H2:@@ Pick Up Marker
+1AP
+
+Remove a marker the active operative controls that the Pick Up Marker action can be performed upon. That operative is now carrying, contesting and controlling that marker.
+
+An operative cannot perform this action while within control range of an enemy operative, or while it’s already carrying a marker.
+
+The AELDARI keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Guardian
+
+• Kabalite Warrior
+
+• Wych
+
+BRAWLER
+
+This NPO will move towards the enemy to fight them, but will seek cover on its way. When activated, if it’s a NEMESIS NPO or will perform the Fight or Charge action during that activation, give it an Engage order. Otherwise, give it a Conceal order.
+
+- >Fight.
+
+- >Charge the closest player operative via the shortest possible route.
+
+- >Reposition towards the closest player operative, to cover if possible (a subsequent Dash action can fulfil this).
+
+- >Dash towards the closest player operative, to cover if possible.
+
+The DRUKHARI keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Kabalite Warrior
+
+• Wych
+
+The CHAOS keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Chaos Cultist
+
+• Legionary
+
+• Lesser Daemon
+
+The IMPERIUM keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Battle Sister
+
+• Cadian Shock Trooper
+
+• Intercessor
+
+The LEAGUES OF VOTANN keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Brôkhyr Thunderkyn
+
+• Hearthkyn Warrior
+
+*Minimum Range 8"
+
+Only operatives more than 8" from this NPO can be valid targets.
+*Shield
+
+Whenever this NPO is fighting or retaliating with this weapon, each of its blocks can be allocated to block two unresolved successes (instead of one). Whenever an operative is shooting this NPO, weapons that have the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.
+The ORK keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Boy
+
+• Gretchin
+
+• Nob
+
+The T’AU EMPIRE keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Fire Warrior
+
+• XV26 Stealth Battlesuit
+
+The TYRANID keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Aberrant
+
+• Acolyte Hybrid
+
+• Genestealer
+
+• Hormagaunt
+
+• Neophyte Hybrid
+
+• Termagant
+
+The GENESTEALER CULT keyword is used in the following NPO datacards:
+NEMESIS NPO DATACARD POINTS
+• Aberrant
+
+• Acolyte Hybrid
+
+• Neophyte Hybrid
+
+Limited x
+
+After an operative uses this weapon a number of times in the battle equal to x, they no longer have it. If it’s used multiple times in one action (e.g. Blast), treat this as one use.
+Contents
+Books
+Nemesis Custom Builder
+1. Allegiance
+2. Size
+3. Behaviour (NPO Only)
+4. Weapons
+5. Traits
+6. Name Operative
+7. Core Rules
+Nemesis Operative Examples
+• Armoured Sentinel
+• XV8 Crisis Battlesuit
+• Screamer-killer
+• Redemptor Dreadnought
+Nemesis Operatives Mission Packs
+• Mission Packs
+• Create a Nemesis
+Joint Ops Mission Pack
+• Joint Ops Missions
+• Joint Ops Kill Team Selection
+• NPOs & Points Stats
+• Strategy Phase
+• NPO Behaviour
+• NPO Activation Cards
+• Joint Ops Nemesis Activation
+• Threat Principle
+◦ Activation Priority
+◦ Setting Up NPOs
+◦ Fight Action
+◦ Shoot Action
+• Difficulty
+• Joint Ops Game Sequence
+01 Erosion of Power
+02 Outmanoeuvre
+03 Ambush
+04 Strongpoint Assault
+Nemesis Ops Mission Pack
+• Nemesis Ops Missions
+• Nemesis Ops Kill Team Selection
+• Nemesis Ops Activation
+• Nemesis Ops Game Sequence
+01 Territorial Gains
+02 Flanking Strike
+03 Counterassault
+04 Fracture Defences
+Ambull Mission Pack
+• Burrowing Emergence
+• Ambull NPO Activation Deck
+• Intruder Deck
+• Ambull Game Sequence
+• Ambull and Borewyrm Infestation
+01 The Hidden Enemy
+02 Decaying Generatorium
+The Archivist Mission Pack
+• The Archivist NPO Activation Deck
+• The Archivist Datacard
+• The Archivist Game Sequence
+01 Betrayal
+02 Negotiation
+Mission Map Key
+NPO Datacards
+• Aeldari
+• Chaos
+• Imperium
+• Leagues of Votann
+• Necrons
+• Orks
+• T’au Empire
+• Tyranids
+
+© Vyacheslav Maltsev 2013-2026
+
+

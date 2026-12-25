@@ -1,0 +1,558 @@
+来源URL: https://www.warhammer-community.com/api/search/downloads/ (POST {"index":"downloads_v2","searchTerm":"","gameSystem":"kill-team"})
+抓取日期: 2026-12-25
+抓取方式: curl POST JSON API（v2 索引，全语言555条）后 python3 -I 解析过滤
+[02/04/2025] (upd:17/06/2026) 정화사역단 킬 팀 (9.11 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_17-06_kill_team_team_rules_sanctifiers-zpq1gsisey-llkxxdtjuy.pdf
+[02/04/2025] (upd:25/02/2026) Sanctifiers (4.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_25-02_kt_teamrules_sanctifiers-3vpsecfbfe-vclbyfaed7.pdf
+[02/04/2025] (upd:25/02/2026) Sanktifikator-Kill-Team (11.01 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_25-02_kt_teamrules_sanctifiers-vduq9vdnqq-4w5yese0pc.pdf
+[02/04/2025] (upd:25/02/2026) Santificadores (10.98 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_25-02_kt_teamrules_sanctifiers-1na06t1xyu-9zmdotkjtl.pdf
+[02/04/2025] (upd:25/02/2026) Santificanti (10.97 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_25-02_kt_teamrules_sanctifiers-dyislqkhlg-tvidnoumnn.pdf
+[02/04/2025] (upd:25/02/2026) サンクティファイアー・キルチーム (11.53 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_25-02_kt_teamrules_sanctifiers-ymllnjtikw-p5vlgf4g5s.pdf
+[02/04/2025] (upd:25/02/2026) 净化者杀戮小队 (11.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_25-02_kt_teamrules_sanctifiers-7pmp0fblip-5lhflpvq7d.pdf
+[02/04/2025] (upd:28/10/2026) Bluternter-Kill-Team (11.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_goremongers-f9rjz7kcwu-yoawrevwtj.pdf
+[02/04/2025] (upd:28/10/2026) Goremongers (10.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf
+[02/04/2025] (upd:28/10/2026) Goremongers (11.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_goremongers-cvxznlngks-c0jwwxy07w.pdf
+[02/04/2025] (upd:28/10/2026) Sanguinorosi (11.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_goremongers-rtxy3leior-ufacx4oikq.pdf
+[02/04/2025] (upd:28/10/2026) Siembrasangres (10.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_goremongers-gvt0fc5dd7-rbao9jtxmo.pdf
+[02/04/2025] (upd:28/10/2026) ゴアモンガー・キルチーム (11.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_goremongers-xlb042xxpm-mbns98ptqj.pdf
+[02/04/2025] (upd:28/10/2026) 洒血狂杀戮小队 (11.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_goremongers-wgypzkh3aq-q6qxz8d7y2.pdf
+[02/04/2025] (upd:28/10/2026) 유혈광 킬 (11.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_goremongers-phtcvif9mi-euau83gpks.pdf
+[02/04/2025] (upd:29/04/2026) Sanctificateurs (11.02 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_29-04_kt_teamrules_sanctifiers-xvdvjabu8p-hrbb8suctp.pdf
+[02/10/2024] (upd:02/12/2026) Cibleurs (9.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_pathfinders-ykwifzhnji-t1v1piyvb2.pdf
+[02/10/2024] (upd:02/12/2026) Esploratori (10.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_pathfinders-nib2ymhugi-6zmpk0p4fw.pdf
+[02/10/2024] (upd:02/12/2026) Pathfinders (9.31 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf
+[02/10/2024] (upd:02/12/2026) Rastreadores (10.22 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_pathfinders-l8thuj9117-icsk7uxy60.pdf
+[02/10/2024] (upd:02/12/2026) Späher (8.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_pathfinders-ou1vuy3ikc-admtjdbaxx.pdf
+[02/10/2024] (upd:02/12/2026) パスファインダー (9.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_pathfinders-korm4rqwu4-dmit5zalei.pdf
+[02/10/2024] (upd:02/12/2026) 探路者 (10.51 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_pathfinders-5qw2vrmswu-2sehcwg9kt.pdf
+[02/10/2024] (upd:16/12/2026) 군단병 (1.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_legionaries_online_rules-vwme9ay0zc-nslkjd6xaj.pdf
+[02/10/2024] (upd:16/12/2026) 죽음군단 (2.03 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_death_korps_online_rules-me5pxhe5sh-szjc21kiua.pdf
+[02/10/2024] (upd:17/06/2026) 카스르킨 (7.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_17-06_kill_team_team_rules_kasrkin-lohblfwkro-j4skz9ccyd.pdf
+[02/10/2024] (upd:17/06/2026) 하스킨 인양단 (7.73 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_17-06_kill_team_team_rules_hearthkyn_salvagers-dakr010bjt-yca5yvykya.pdf
+[02/10/2024] (upd:17/12/2025) Filosierpe (12.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_17-12_killteam_wyrmblade_online_rules-y3vunl19pa-rwt6ty6504.pdf
+[02/10/2024] (upd:17/12/2025) Lama del Wyrm (12.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_17-12_killteam_wyrmblade_online_rules-ttjovdd4do-3umjybe5ua.pdf
+[02/10/2024] (upd:17/12/2025) Lame de Guivre (12.58 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_17-12_killteam_wyrmblade_online_rules-cakdvhdp9m-b208aqzlip.pdf
+[02/10/2024] (upd:17/12/2025) Wyrmblade (12.53 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf
+[02/10/2024] (upd:17/12/2025) Wyrmklinge (12.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_17-12_killteam_wyrmblade_online_rules-hxk8eszv0k-nzhoqfvvuz.pdf
+[02/10/2024] (upd:17/12/2025) Équipe d'Attaque Phobos (15.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_17-12_kt_phobos_strike_team_online_rules-u7o6bfrhbr-wxitx5tk1r.pdf
+[02/10/2024] (upd:17/12/2025) ウィルムブレイド (12.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_17-12_killteam_wyrmblade_online_rules-2qmfq5tom2-dtgepopmcs.pdf
+[02/10/2024] (upd:17/12/2025) 恐惧突袭小队 (15.59 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_17-12_kt_phobos_strike_team_online_rules-amdcnrkzej-6bxexrftwx.pdf
+[02/10/2024] (upd:17/12/2025) 虫刃 (12.78 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_17-12_killteam_wyrmblade_online_rules-iqwfdct48b-tfvqiajlbt.pdf
+[02/10/2024] (upd:22/07/2026) Bandaestirpe Acechante (7.89 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_22-07_kill_team_team_rules_farstalker_kinband-i1w9qcai8t-0xmbn11g5n.pdf
+[02/10/2024] (upd:22/07/2026) Farstalker Kinband (7.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_22-07_kill_team_team_rules_farstalker_kinband-d5j2c72vs0-mulu2ghc6b.pdf
+[02/10/2024] (upd:22/07/2026) Fernpirscher-Sippenschar (7.92 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_22-07_kill_team_team_rules_farstalker_kinband-kqnxbbznuk-rrxkr2ejdo.pdf
+[02/10/2024] (upd:22/07/2026) Muta della Lunga Caccia (7.89 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_22-07_kill_team_team_rules_farstalker_kinband-tqlcpqewac-0xkuhscx02.pdf
+[02/10/2024] (upd:22/07/2026) Parenté d'Exorôdeurs (7.91 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_22-07_kill_team_team_rules_farstalker_kinband-qpd4yd2qy0-qpswlv9cur.pdf
+[02/10/2024] (upd:22/07/2026) ファーストーカー・キンバンド (8.29 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_22-07_kill_team_team_rules_farstalker_kinband-tl3bddc48u-ezezoneeo2.pdf
+[02/10/2024] (upd:22/07/2026) 远猎者族团 (8.15 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_22-07_kill_team_team_rules_farstalker_kinband-hpczfjeyxp-su2q6yb7bc.pdf
+[02/10/2024] (upd:22/07/2026) 먼길밟이 혈족단 (1.76 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_22-07_kill_team_team_rules_farstalker_kinband-rmrukcfcat-f9ptwjidrj.pdf
+[02/10/2024] (upd:23/07/2025) Kill Team Lite Rules (1.09 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_jul25_kt_lite_rules-jmjv4hdamy-qlsqxdf83p.pdf
+[02/10/2024] (upd:23/07/2025) Kill Team: Regole Lite (1.09 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_jul25_kt_lite_rules-bk1huvex2c-mgdfopgfy9.pdf
+[02/10/2024] (upd:23/07/2025) Kurzregeln für Kill Team (1.10 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_jul25_kt_lite_rules-otmg2ifdo7-ojft7onsx0.pdf
+[02/10/2024] (upd:23/07/2025) Reglas abreviadas de Kill Team (1.09 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_jul25_kt_lite_rules-c5jizlf0cn-yaegg6o95g.pdf
+[02/10/2024] (upd:23/07/2025) Règles Abrégées de Kill Team (1.09 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_jul25_kt_lite_rules-nbkiv4eyi5-7p2ihqalg2.pdf
+[02/10/2024] (upd:23/07/2025) キルチーム簡易版ルール (1.25 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_jul25_kt_lite_rules-8sqkx4gcoz-smyy05adsf.pdf
+[02/10/2024] (upd:23/07/2025) 简化规则 (1.16 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_jul25_kt_lite_rules-rfhrluyapq-prxklupx0j.pdf
+[02/10/2024] (upd:26/08/2026) Angeli della Morte (8.13 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_26-08_killteam_angels_of_death_online_rules-n6koak3zli-ssoj7w9i2v.pdf
+[02/10/2024] (upd:26/08/2026) Angels of Death (7.62 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_26-08_killteam_angels_of_death_online_rules-1rwlnicmkz-qjtykwlybg.pdf
+[02/10/2024] (upd:26/08/2026) Anges de la Mort (8.22 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_26-08_killteam_angels_of_death_online_rules-eu7wcpfqeb-p7mkuoztyi.pdf
+[02/10/2024] (upd:26/08/2026) Engel des Todes (8.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_26-08_killteam_angels_of_death_online_rules-cmbqxbso70-rmrcvgmdhd.pdf
+[02/10/2024] (upd:26/08/2026) Ángeles de la Muerte (8.21 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_26-08_killteam_angels_of_death_online_rules-3bsjic05vq-yhwgfqnmdp.pdf
+[02/10/2024] (upd:26/08/2026) エンジェル・オヴ・デス (7.97 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_26-08_killteam_angels_of_death_online_rules-mlrwjldkb2-pysnyokemc.pdf
+[02/10/2024] (upd:26/08/2026) 死亡天使 (8.44 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_26-08_killteam_angels_of_death_online_rules-ucrwvujljx-kukxkmywf0.pdf
+[02/10/2024] (upd:26/08/2026) 죽음의 천사 (1.79 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_26-08_killteam_angels_of_death_online_rules-r5xuw7hgvi-vonnpicgnb.pdf
+[02/10/2024] (upd:28/10/2026) Artiglio Nemesis (9.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_nemesis_claw-9kceshnaz3-nyjqgdmutd.pdf
+[02/10/2024] (upd:28/10/2026) Asaltantes Phobos (10.80 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_phobos_strike_team-kxsf68cavb-cotrmdaw5h.pdf
+[02/10/2024] (upd:28/10/2026) Garra Némesis (9.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_nemesis_claw-t7syoywqtc-us7ewqlkf9.pdf
+[02/10/2024] (upd:28/10/2026) Griffe Némésis (9.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_nemesis_claw-dxab2edqhd-ofrhmis8rr.pdf
+[02/10/2024] (upd:28/10/2026) Hand des Archons (8.44 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_hand_of_the_archon-3tkfc5h0av-cizawtcjvo.pdf
+[02/10/2024] (upd:28/10/2026) Hand of the Archon (7.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hand_of_the_archon-1pzipa9jpj-tgfmqz67em.pdf
+[02/10/2024] (upd:28/10/2026) Legionari (9.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_legionaries-emebsjktxo-pnerryaiat.pdf
+[02/10/2024] (upd:28/10/2026) Legionaries (8.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_legionaries-6yndlnh6ss-sj6tq9mwfg.pdf
+[02/10/2024] (upd:28/10/2026) Legionarios (9.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_legionaries-zxhawisdga-c10mmd9nsj.pdf
+[02/10/2024] (upd:28/10/2026) Legionäre (9.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_legionaries-kp2qtfbyki-c4bh7868ul.pdf
+[02/10/2024] (upd:28/10/2026) Légionnaires (9.46 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_legionaries-prdjcdc6ko-5ta7dzzr4h.pdf
+[02/10/2024] (upd:28/10/2026) Main de l'Archonte (8.47 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_hand_of_the_archon-wvj7bknqpt-vt8cputkfr.pdf
+[02/10/2024] (upd:28/10/2026) Mano del Arconte (8.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_hand_of_the_archon-sruyrejbcf-fsdg7p7plv.pdf
+[02/10/2024] (upd:28/10/2026) Mano dell'Arconte (8.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_hand_of_the_archon-fv7ysyjkt3-3odxwm58dd.pdf
+[02/10/2024] (upd:28/10/2026) Nemesis Claw (8.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_nemesis_claw-ybccnd9qcw-2c6utdqxa5.pdf
+[02/10/2024] (upd:28/10/2026) Nemesisklaue (9.42 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_nemesis_claw-hf3cmevfqk-rnotkbrhxd.pdf
+[02/10/2024] (upd:28/10/2026) Novices (8.13 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_novitiates-pywxladp8f-nyxyc9adne.pdf
+[02/10/2024] (upd:28/10/2026) Novicias (8.11 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_novitiates-b3cplce66q-nq1e7atjf6.pdf
+[02/10/2024] (upd:28/10/2026) Novitiates (7.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_novitiates-fbgjxsr6jr-n9u67y9fqg.pdf
+[02/10/2024] (upd:28/10/2026) Novizie (8.13 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_novitiates-n3tyrkwoxv-nerihqhmy6.pdf
+[02/10/2024] (upd:28/10/2026) Novizinnen (8.15 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_novitiates-1eg105vljd-8qm62j0c10.pdf
+[02/10/2024] (upd:28/10/2026) Phobos Strike Team (9.81 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf
+[02/10/2024] (upd:28/10/2026) Phobos-Einsatzteam (10.82 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_phobos_strike_team-qn3swmbf3f-nhgntvb6lc.pdf
+[02/10/2024] (upd:28/10/2026) Team d'Attacco Phobos (10.81 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_phobos_strike_team-fy2cwpfmxf-p4eikbwgfb.pdf
+[02/10/2024] (upd:28/10/2026) ネメシスクロウ (9.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_nemesis_claw-tcq3ygouyd-kee3scvbg9.pdf
+[02/10/2024] (upd:28/10/2026) ノヴィシエイト (8.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_novitiates-otgyqny60t-no593ypza2.pdf
+[02/10/2024] (upd:28/10/2026) ハンド・オヴ・アーコン (8.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_hand_of_the_archon-y6od7izceb-utpuu0ndq2.pdf
+[02/10/2024] (upd:28/10/2026) フォボス・ストライクチーム (10.73 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_phobos_strike_team-pati71shij-fokhflh8ii.pdf
+[02/10/2024] (upd:28/10/2026) レギオナリー (9.38 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_legionaries-bl2ns4vcug-k4tlqunrfa.pdf
+[02/10/2024] (upd:28/10/2026) 军团 (9.74 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_legionaries-tdfhthbf5c-njj9wyoamq.pdf
+[02/10/2024] (upd:28/10/2026) 复仇之爪 (9.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_nemesis_claw-fr7kpctkot-0coyfazh6y.pdf
+[02/10/2024] (upd:28/10/2026) 执政官之手 (8.74 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_hand_of_the_archon-jxpvltskcm-6e8qwect5j.pdf
+[02/10/2024] (upd:28/10/2026) 见习修女 (8.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_novitiates-ushqb4syhq-meolrueimc.pdf
+[02/10/2024] (upd:28/10/2026) 집정관의 손 (7.37 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_hand_of_the_archon-mzucbkbndw-ohuuclteit.pdf
+[02/10/2024] (upd:28/10/2026) 천벌갈퀴 (8.25 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_nemesis_claw-xeicxyprrn-kovggna25u.pdf
+[02/10/2024] (upd:28/10/2026) 포보스 타격반 (2.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_phobos_strike_team-wtypplotub-v66spwbxxp.pdf
+[02/10/2024] (upd:29/04/2026) Confratelli del Focolare Cercatori (8.25 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_29-04_kill_team_team_rules_hearthkyn_salvagers-utrvo2kdbs-touyrvvro3.pdf
+[02/10/2024] (upd:29/04/2026) Death Korps (8.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_29-04_kill_team_team_rules_death_korps-t7f9rdqq5a-uzoyjhayvf.pdf
+[02/10/2024] (upd:29/04/2026) Death Korps (8.88 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_29-04_kill_team_team_rules_death_korps-xog9m3hslm-y5uivjtjmq.pdf
+[02/10/2024] (upd:29/04/2026) Flammkyn-Bergungscrew (8.29 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_29-04_kill_team_team_rules_hearthkyn_salvagers-t0oikrzkrz-zeyvgfhynn.pdf
+[02/10/2024] (upd:29/04/2026) Hearthkyn Salvagers (8.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_29-04_kill_team_team_rules_hearthkyn_salvagers-7ih6r2u7u4-sof3ovjopi.pdf
+[02/10/2024] (upd:29/04/2026) Kaserkin (8.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_29-04_kt_teamrules_kasrkin-htuskvnxek-glcgtcig5m.pdf
+[02/10/2024] (upd:29/04/2026) Kasrkin (8.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_29-04_kt_teamrules_kasrkin-9s2gsy4iq7-hexyjwjqrx.pdf
+[02/10/2024] (upd:29/04/2026) Kasrkin (8.43 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_29-04_kt_teamrules_kasrkin-uezj5anlet-uqxk7ylgni.pdf
+[02/10/2024] (upd:29/04/2026) Kasrkin (8.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_29-04_kt_teamrules_kasrkin-4xm5qp2o5r-vhypsbfldk.pdf
+[02/10/2024] (upd:29/04/2026) Kasrkins (8.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_29-04_kt_teamrules_kasrkin-7aqpmydiwx-vgge9dtvs5.pdf
+[02/10/2024] (upd:29/04/2026) Korps de la Muerte (8.87 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_29-04_kill_team_team_rules_death_korps-jwdcpltiws-sdhhz6g0wt.pdf
+[02/10/2024] (upd:29/04/2026) Récupérateurs Âtrekogs (8.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_29-04_kill_team_team_rules_hearthkyn_salvagers-olrfruemer-ybxqtbgi2m.pdf
+[02/10/2024] (upd:29/04/2026) Squadroni della Morte (8.86 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_29-04_kill_team_team_rules_death_korps-js6u354vb6-zdx8pb3eks.pdf
+[02/10/2024] (upd:29/04/2026) Sucesores Recuperadores (8.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_29-04_kill_team_team_rules_hearthkyn_salvagers-rk5vjffm7l-2noqah11qa.pdf
+[02/10/2024] (upd:29/04/2026) Todeskorps (8.90 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_29-04_kill_team_team_rules_death_korps-0sctuyd45u-kwj5q8unks.pdf
+[02/10/2024] (upd:29/04/2026) カサーキン (8.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_29-04_kt_teamrules_kasrkin-hdc0zze1hs-q4i9kwhhjp.pdf
+[02/10/2024] (upd:29/04/2026) デスコーア (9.31 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_29-04_kill_team_team_rules_death_korps-9hvzzb7xgh-1esxlxew7x.pdf
+[02/10/2024] (upd:29/04/2026) ハースキン・サルヴェイジャー (8.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_29-04_kill_team_team_rules_hearthkyn_salvagers-gfjws8lxrd-c8vebwmehj.pdf
+[02/10/2024] (upd:29/04/2026) 卡舍津 (8.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_29-04_kt_teamrules_kasrkin-ej30uajde9-f8aizhnuuz.pdf
+[02/10/2024] (upd:29/04/2026) 死亡军团 (9.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_29-04_kill_team_team_rules_death_korps-0a8miywn7w-8mtx9xezxq.pdf
+[02/10/2024] (upd:29/04/2026) 炉心打捞者 (8.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_29-04_kill_team_team_rules_hearthkyn_salvagers-vk0lsbzumy-z7gnhxkxfr.pdf
+[03/06/2025] (upd:09/12/2026) Approved Ops 2026 Tournament Companion (9.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-vhztk7wb6x-msxmxtfjb5.pdf
+[03/06/2025] (upd:09/12/2026) Ayuda de torneo: Operaciones Aprobadas 2026 (9.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-za6epuyteu-cv62ncoggb.pdf
+[03/06/2025] (upd:09/12/2026) Compagnon De Tournoi Opés Approuvées 2026 (9.42 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-fhfljfpabi-btjchdzbka.pdf
+[03/06/2025] (upd:09/12/2026) Genehmigte Einsätze 2026: Turnierleitfaden (9.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-mpdd0mu1ja-rohpfu6vha.pdf
+[03/06/2025] (upd:09/12/2026) Op Certificate 2026 Guida Per Tornei (9.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-qrft6okjet-zopduyyacj.pdf
+[03/06/2025] (upd:09/12/2026) 承認作戦 2026 トーナメント・コンパニオン (9.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-mq2g97opyy-e8q08k78ka.pdf
+[03/06/2025] (upd:09/12/2026) 认证行动 2026 锦标赛手册 (9.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-cnytc0tgrx-bzbhkx7fb8.pdf
+[03/06/2025] (upd:09/12/2026) 토너먼트  안내서 (9.62 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-kuzy316umo-f8whdbjphn.pdf
+[03/12/2024] (upd:03/12/2024) El pack de misiones del Teniente Titus (1.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_kt_lieutenant_titus_mission_pack_warcom-2crnmfqcq5-atryfsd0g4.pdf
+[03/12/2024] (upd:03/12/2024) Lieutenant Titus Mission Pack (1.46 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_kt_lieutenant_titus_mission_pack_warcom-8pbo4zdtxy-s4n4cfrgz9.pdf
+[03/12/2024] (upd:03/12/2024) Missionspaket: Lieutenant Titus (1.47 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_kt_lieutenant_titus_mission_pack_warcom-qmcqdz7dsm-usicyr2mag.pdf
+[03/12/2024] (upd:03/12/2024) Pacchetto Missioni Tenente Titus (1.46 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_kt_lieutenant_titus_mission_pack_warcom-c6jdihmzy7-xkzw4898ce.pdf
+[03/12/2024] (upd:03/12/2024) Pack de Missions du Lieutenant Titus (1.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_kt_lieutenant_titus_mission_pack_warcom-qmulgigwbi-522lclxbdy.pdf
+[03/12/2024] (upd:03/12/2024) 副官タイタス・ミッションパック (1.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_kt_lieutenant_titus_mission_pack_warcom-dxqp4nvcqi-g4dzhih15u.pdf
+[03/12/2024] (upd:03/12/2024) 泰图斯副官任务手册 (2.29 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_kt_lieutenant_titus_mission_pack_warcom-oaoauiuwmc-hes1nizhwg.pdf
+[06/05/2026] (upd:06/05/2026) Ambull Mission Pack (7.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_ambull_mission_pack-fxyqry76tu-hy0r3phikw.pdf
+[06/05/2026] (upd:06/05/2026) Ambull: Pack de Misiones (7.70 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_ambull_mission_pack-x4cunriegy-0y83sacfev.pdf
+[06/05/2026] (upd:06/05/2026) El Archivista: Pack De Misión (7.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_the_archivist_mission_pack-fbhvdzwmo2-m1hsivzgvh.pdf
+[06/05/2026] (upd:06/05/2026) Joint Ops: Terror on Devlan (25.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_terror_on_devlan_mission_pack-xxesbxnr8b-lyb0mbmtbe.pdf
+[06/05/2026] (upd:06/05/2026) Kooperationseinsätze: Schrecken Auf Devlan (25.61 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_terror_on_devlan_mission_pack-uh9d3x5ftl-ptjecqenys.pdf
+[06/05/2026] (upd:06/05/2026) Missionspaket Der Archivar (7.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_the_archivist_mission_pack-u1icnvptua-obwqht3wos.pdf
+[06/05/2026] (upd:06/05/2026) Missionspaket: Ambull (7.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_ambull_mission_pack-obqgjp0zqd-3lm4iyd7rl.pdf
+[06/05/2026] (upd:06/05/2026) Operaciones Conjuntas: Terror En Devlan () locale=en-gb lang= cat= | (no file)
+[06/05/2026] (upd:06/05/2026) Operazioni Congiunte: Orrore Su Devlan (25.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_terror_on_devlan_mission_pack-kivaesi0jj-bvngpe8mh0.pdf
+[06/05/2026] (upd:06/05/2026) Opés Conjointes: Terreur sur Devlan (25.58 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_terror_on_devlan_mission_pack-ttfj6crvyw-bgtf7pbnl4.pdf
+[06/05/2026] (upd:06/05/2026) Paccheto Missioni L’Archivist (7.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_the_archivist_mission_pack-q7byenxv97-wq5xvxriga.pdf
+[06/05/2026] (upd:06/05/2026) Pacchetto Missioni Ambull (7.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_ambull_mission_pack-e9ldvvj22a-2qzg6q0ktc.pdf
+[06/05/2026] (upd:06/05/2026) Pack de Mission Ambull (7.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_ambull_mission_pack-biyxue0qnm-scwrom9u4u.pdf
+[06/05/2026] (upd:06/05/2026) Pack de Missions Archiviste (7.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_the_archivist_mission_pack-xfiapdy1dm-37bktznrba.pdf
+[06/05/2026] (upd:06/05/2026) The Archivist Mission Pack (7.66 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_the_archivist_mission_pack-izuueemzxv-hjug8aifii.pdf
+[06/05/2026] (upd:06/05/2026) アンブル  ミッションパック (7.92 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_ambull_mission_pack-syoatoosfo-wuq6jmiaos.pdf
+[06/05/2026] (upd:06/05/2026) 协作行动:   德维兰上的惧物 (25.88 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_terror_on_devlan_mission_pack-lvvwtftj9f-jqqj58xq8a.pdf
+[06/05/2026] (upd:06/05/2026) 協同任務：デヴランの恐怖 (26.02 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_terror_on_devlan_mission_pack-v51lcqqdkr-is4oi1wcdh.pdf
+[06/05/2026] (upd:06/05/2026) 归档者  任务包 (7.15 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_the_archivist_mission_pack-9joj3ootdb-xneeknbgaf.pdf
+[06/05/2026] (upd:06/05/2026) 蚁牛  任务包 (7.82 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_ambull_mission_pack-ze7yo4k7qr-j7uhxehwqq.pdf
+[06/05/2026] (upd:06/05/2026) 記録収集者   ミッションパック (7.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_the_archivist_mission_pack-dgmklefaf7-9a6fq3r4ty.pdf
+[06/05/2026] (upd:28/10/2026) Escouade Spectre (9.17 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_spectre_squad-ec4tqahwkf-vzs8neccbd.pdf
+[06/05/2026] (upd:28/10/2026) Escuadra Espectro (9.16 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_spectre_squad-w0zkyxbpcm-7wak10dmr2.pdf
+[06/05/2026] (upd:28/10/2026) Schemen-Trupp (9.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_spectre_squad-cmsmrvkao8-ydzhn9wcdo.pdf
+[06/05/2026] (upd:28/10/2026) Spectre Squad (8.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf
+[06/05/2026] (upd:28/10/2026) Squadra Spettro (9.16 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_spectre_squad-vdp71d2brt-gumcraea0h.pdf
+[06/05/2026] (upd:28/10/2026) スペクター・スカッド (9.58 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_spectre_squad-hn1xiytp24-aqrlj02gql.pdf
+[06/05/2026] (upd:28/10/2026) 魅影小队 (9.43 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_spectre_squad-srdu6v6uza-clggz7zfjv.pdf
+[06/05/2026] (upd:28/10/2026) 유령 분대 (1.80 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_spectre_squad-a4cziztly1-dsp4wasqgd.pdf
+[06/11/2024] (upd:28/10/2026) Marines da la Peste (10.70 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_plague_marines-6idm2rh72t-iyg7oo4sot.pdf
+[06/11/2024] (upd:28/10/2026) Marines de la Plaga (10.70 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_plague_marines-rtw5ubzpot-7tegvf8ni6.pdf
+[06/11/2024] (upd:28/10/2026) Marines della Peste (10.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_plague_marines-uzroet0kvs-wubz7d0dsz.pdf
+[06/11/2024] (upd:28/10/2026) Plague Marines (10.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf
+[06/11/2024] (upd:28/10/2026) Seuchenmarines (10.72 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_plague_marines-i2oqbwqe8m-t4tioqlvxw.pdf
+[06/11/2024] (upd:28/10/2026) プレーグマリーン (11.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_plague_marines-tqcik7nrey-0gashk8lyb.pdf
+[06/11/2024] (upd:28/10/2026) 瘟疫战士 (10.99 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_plague_marines-yosa8lclcj-sdrix0z4ko.pdf
+[06/11/2024] (upd:28/10/2026) 플레이그 마린 (10.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_plague_marines-9j8diohntv-ip2ecxkspj.pdf
+[07/10/2024] (upd:07/10/2024) Missionspaket Die Große Kanone feuert (3.06 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_the_great_gun_fires_mission_pack_core_rules-gyqhrpi4i1-b46wilfm6c.pdf
+[07/10/2024] (upd:07/10/2024) Pacchetto Missioni La Grande Arma fa fuoco (2.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/rules-downloads/kill-team/mission-packs/hivestorm-mission/killteam_missionpacks_hivestorm_ita_07.10.24.pdf
+[07/10/2024] (upd:07/10/2024) Pack de Misiones El Gran Cañón dispara (3.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/rules-downloads/kill-team/mission-packs/hivestorm-mission/killteam_missionpacks_hivestorm_spa_07.10.24.pdf
+[07/10/2024] (upd:07/10/2024) Pack de Missions Le Tir du Grand Canon (3.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/rules-downloads/kill-team/mission-packs/hivestorm-mission/killteam_missionpacks_hivestorm_fre_07.10.24.pdf
+[07/10/2024] (upd:07/10/2024) The Great Gun Fires Mission Pack (2.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/rules-downloads/kill-team/mission-packs/hivestorm-mission/killteam_missionpacks_hivestorm_eng_07.10.24.pdf
+[07/10/2024] (upd:07/10/2024) ハイヴストーム ローンチイベント・ミッション 巨 グ レ イ ト・ガ ン 砲の轟撃 (2.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/rules-downloads/kill-team/mission-packs/hivestorm-mission/killteam_missionpacks_hivestorm_jpn_07.10.24.pdf
+[07/10/2024] (upd:07/10/2024) 巢都风暴发射典礼任务 巨炮开火 (3.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/rules-downloads/kill-team/mission-packs/hivestorm-mission/killteam_missionpacks_hivestorm_chi_07.10.24.pdf
+[09/12/2026] (upd:09/12/2026) Bande de Nobz (11.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_09-12_kill_team_team_rules_nobz_mob-fnidhcokvz-ykmn1tw6br.pdf
+[09/12/2026] (upd:09/12/2026) Bossmob-Kill-Team (11.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_09-12_kill_team_team_rules_nobz_mob-ryglxhrpnq-uqwgvjkhxa.pdf
+[09/12/2026] (upd:09/12/2026) Comanda Legión de los Condenados (8.93 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_09-12_kill_team_team_rules_legion_of_the_damned-cm5jdc138m-8aexcvuvml.pdf
+[09/12/2026] (upd:09/12/2026) Killzone: Armageddon (8.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_09-12_kill_team_mission_packs_killzone_armageddon-8e33xh2gbg-y0b3wynkls.pdf
+[09/12/2026] (upd:09/12/2026) Killzone: Armageddon (8.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_09-12_kill_team_mission_packs_killzone_armageddon-0neyop6h5u-vpnwooylcr.pdf
+[09/12/2026] (upd:09/12/2026) Killzone: Armageddon (8.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_09-12_kill_team_mission_packs_killzone_armageddon-xeb7vvpcea-tev60wq1dk.pdf
+[09/12/2026] (upd:09/12/2026) Killzone: Armageddon (8.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_09-12_kill_team_mission_packs_killzone_armageddon-dlmkclabpk-rxoiz1bnkg.pdf
+[09/12/2026] (upd:09/12/2026) Krikka Di Nob (11.47 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_09-12_kill_team_team_rules_nobz_mob-pfnmdqn88x-o3blghrp6o.pdf
+[09/12/2026] (upd:09/12/2026) La Légion des Damnés (8.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_09-12_kill_team_team_rules_legion_of_the_damned-kcbpac02zt-pzpfpiyio7.pdf
+[09/12/2026] (upd:09/12/2026) Legion of the Damned (7.70 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_legion_of_the_damned-wj2pzgsick-ozvjapek9i.pdf
+[09/12/2026] (upd:09/12/2026) Legion of the Damned (8.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_09-12_kill_team_team_rules_legion_of_the_damned-20ler8drte-tvmcrad2ax.pdf
+[09/12/2026] (upd:09/12/2026) Legione Dei Dannati (8.93 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_09-12_kill_team_team_rules_legion_of_the_damned-nzgfc1rqpm-cqgkj27bcv.pdf
+[09/12/2026] (upd:09/12/2026) Nobz Mob (10.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf
+[09/12/2026] (upd:09/12/2026) Peña De Noblez (11.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_09-12_kill_team_team_rules_nobz_mob-uyryhhc5lk-qdyywdxuy4.pdf
+[09/12/2026] (upd:09/12/2026) Zona de Aniquilación: Armageddon (8.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_09-12_kill_team_mission_packs_killzone_armageddon-uir3qdgfdu-hyynhbexoy.pdf
+[09/12/2026] (upd:09/12/2026) キルゾーン：  アルマゲドン (8.21 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_09-12_kill_team_mission_packs_killzone_armageddon-as1kkd3zq2-hqfd8iksvk.pdf
+[09/12/2026] (upd:09/12/2026) ノブ・モブ・キルチーム (11.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_09-12_kill_team_team_rules_nobz_mob-xsdvran5xd-hqmftdv1ee.pdf
+[09/12/2026] (upd:09/12/2026) レギオン・オヴ・ダムド  キルチーム (8.77 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_09-12_kill_team_team_rules_legion_of_the_damned-8rkncf6iop-ck4aslnk4r.pdf
+[09/12/2026] (upd:09/12/2026) 咒缚军团  杀戮小队 (9.17 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_09-12_kill_team_team_rules_legion_of_the_damned-lhuwbmbpne-67k0uyn9dr.pdf
+[09/12/2026] (upd:09/12/2026) 强蛮人暴群  杀戮小队 (11.72 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_09-12_kill_team_team_rules_nobz_mob-cbt2hnqsev-45bgwjgdzm.pdf
+[09/12/2026] (upd:09/12/2026) 杀戮区：哈米吉多顿 (8.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_09-12_kill_team_mission_packs_killzone_armageddon-cawoqjmv16-drbucwsset.pdf
+[09/12/2026] (upd:09/12/2026) 놉즈 몹   킬 팀 (10.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_09-12_kill_team_team_rules_nobz_mob-ccrqqpqxd9-ihf5sy3kmc.pdf
+[09/12/2026] (upd:09/12/2026) 망자의 군단 킬 팀 (8.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_09-12_kill_team_team_rules_legion_of_the_damned-4anchpkn2c-oie6zdflg8.pdf
+[09/12/2026] (upd:09/12/2026) 킬존:  아마겟돈 (8.22 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_09-12_kill_team_mission_packs_killzone_armageddon-wbqcmdbikv-tysvq9fdzs.pdf
+[10/09/2025] (upd:02/12/2026) Approved Ops: Update Log (1.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_key_downloads_approved_ops_update_log-rceka2kege-xjccqr1ikd.pdf
+[10/09/2025] (upd:02/12/2026) Comando Vigías De La Muerte (11.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_team_rules_deathwatch-rf2bsuqfv5-dmw8unomfq.pdf
+[10/09/2025] (upd:02/12/2026) Deathwatch (10.43 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_team_rules_deathwatch-qxpeepdfhx-ztib6txakz.pdf
+[10/09/2025] (upd:02/12/2026) Deathwatch (11.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_team_rules_deathwatch-q0hm7b5w9s-awquo9ixdr.pdf
+[10/09/2025] (upd:02/12/2026) Deathwatch (11.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_team_rules_deathwatch-crw96wtosl-3rkmgycdfr.pdf
+[10/09/2025] (upd:02/12/2026) Deathwatch (9.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_team_rules_deathwatch-68oblpkbwd-akup1h9gjd.pdf
+[10/09/2025] (upd:02/12/2026) D’Opés Approuvées: Journal De Bord (1.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_key_downloads_approved_ops_update_log-fuvitej7mr-5lpumnmyhr.pdf
+[10/09/2025] (upd:02/12/2026) Genehmigte Einsätze: Update-Log (375.22 KB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_key_downloads_approved_ops_update_log-1gzhq18q4k-psvjn7ky0l.pdf
+[10/09/2025] (upd:02/12/2026) Op Certificate: Registro Degli Aggiornamenti (1.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_key_downloads_approved_ops_update_log-7qyel6sc7d-oawaugabke.pdf
+[10/09/2025] (upd:02/12/2026) Operaciones Aprobadas: Registro De Actualización (1.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_key_downloads_approved_ops_update_log-4myehggddg-yx74jsufqc.pdf
+[10/09/2025] (upd:02/12/2026) デスウォッチ (11.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_team_rules_deathwatch-owvpjd4aot-vpgytkjcct.pdf
+[10/09/2025] (upd:02/12/2026) 承認作戦: アップデート・ログ (1.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_key_downloads_approved_ops_update_log-celliij4ng-cunzqg2qgb.pdf
+[10/09/2025] (upd:02/12/2026) 死亡守望 (11.42 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_team_rules_deathwatch-xj3hkhr7xb-dgl3gkgkr8.pdf
+[10/09/2025] (upd:02/12/2026) 认证行动: 更新日志 (1.43 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_key_downloads_approved_ops_update_log-z26t17bmxe-3scogpv6zw.pdf
+[10/09/2025] (upd:02/12/2026) 데스워치 (10.81 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_team_rules_deathwatch-8ahjxgnmy8-rcdbbubpjl.pdf
+[10/09/2025] (upd:28/10/2026) Canoptek Circle (12.10 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_canoptek_circle-bycd4gthzi-muwxpurwyi.pdf
+[10/09/2025] (upd:28/10/2026) Cerchia Canoptek (12.51 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_canoptek_circle-tgyefongee-cdhjbkhl6x.pdf
+[10/09/2025] (upd:28/10/2026) Cercle Canoptek (12.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_canoptek_circle-l7htjfmiik-axsh6ytlax.pdf
+[10/09/2025] (upd:28/10/2026) Círculo Canóptico (12.72 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_canoptek_circle-60zfgh42zw-jzsgeieqed.pdf
+[10/09/2025] (upd:28/10/2026) Kanoptechzirkel (12.33 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_canoptek_circle-tpshp7mkfq-ulxoptk7op.pdf
+[10/09/2025] (upd:28/10/2026) Killzone : Monde-nécropole (17.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_mission_packs_killzone_tomb_world-vandagvqxa-wrk2r6wfeu.pdf
+[10/09/2025] (upd:28/10/2026) Killzone Tomb World (17.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_mission_packs_killzone_tomb_world-pusprfnlhc-75arwn1hqp.pdf
+[10/09/2025] (upd:28/10/2026) Killzone: Gruftwelt (17.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_mission_packs_killzone_tomb_world-x6x61cvgtc-39bvqfjrpx.pdf
+[10/09/2025] (upd:28/10/2026) Killzone: Mondo Tomba (17.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_mission_packs_killzone_tomb_world-nl60149ux0-bwcqjjfutj.pdf
+[10/09/2025] (upd:28/10/2026) Zona de aniquilación: Mundo Necrópolis (17.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_mission_packs_killzone_tomb_world-v9flkblphc-01vs5zgfjw.pdf
+[10/09/2025] (upd:28/10/2026) カノプテック・サークル (12.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_canoptek_circle-euxobvjxfw-k3vj6ozbbr.pdf
+[10/09/2025] (upd:28/10/2026) キルゾーン： 墳墓惑星 (17.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_mission_packs_killzone_tomb_world-cecxjbtlz6-pt5ibyhqdy.pdf
+[10/09/2025] (upd:28/10/2026) 冥工之环 (13.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_canoptek_circle-og6b127z05-m0swlvlcwg.pdf
+[10/09/2025] (upd:28/10/2026) 杀戮区：墓穴世界 (17.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_mission_packs_killzone_tomb_world-omyeedrk8w-hrf3vnn6du.pdf
+[10/09/2025] (upd:28/10/2026) 카놉텍 회합 (2.01 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_canoptek_circle-pyrasv8it3-tlk52tdkg5.pdf
+[10/09/2025] (upd:28/10/2026) 킬존:  묘실 행성 (17.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_mission_packs_killzone_tomb_world-gohdgydy0d-yqz65iyncn.pdf
+[17/12/2025] (upd:17/12/2025) Ctesiphus Expedition (31.75 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_17-12_kill_team_team_rules_ctesiphus_expedition-4gmks2si6k-rne9inhkqe.pdf
+[17/12/2025] (upd:17/12/2025) Ctesiphus-Expedition (31.76 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_17-12_kill_team_team_rules_ctesiphus_expedition-t8kp7xc5or-pmn79yoxit.pdf
+[17/12/2025] (upd:17/12/2025) Expedición Ctesiphus (31.75 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_17-12_kill_team_team_rules_ctesiphus_expedition-1g2bzmabxv-t26ytdzbcn.pdf
+[17/12/2025] (upd:17/12/2025) Expédition sur Ctesiphus (31.76 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_17-12_kill_team_team_rules_ctesiphus_expedition-54id3y9ikb-yvnxe8ksnj.pdf
+[17/12/2025] (upd:17/12/2025) Spedizione Ctesiphus (31.74 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_17-12_kill_team_team_rules_ctesiphus_expedition-lls6lofpgr-yjpfp6gx3q.pdf
+[17/12/2025] (upd:17/12/2025) クテシファス 遠征 (32.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_17-12_kill_team_team_rules_ctesiphus_expedition-1xa74rrjzb-deiiod2a4i.pdf
+[17/12/2025] (upd:17/12/2025) 泰希斐斯 探索 (31.73 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_17-12_kill_team_team_rules_ctesiphus_expedition-tc768rkshp-qqihn44i8m.pdf
+[18/12/2024] (upd:02/12/2026) Core Rules: Update Log (3.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_key_downloads_core_rules_update_log-jkflhrcqzs-zcnt2bj4j3.pdf
+[18/12/2024] (upd:02/12/2026) Grundregeln: Update-log (3.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_key_downloads_core_rules_update_log-sjqq4ujfqj-co61ukv6w2.pdf
+[18/12/2024] (upd:02/12/2026) Ratling (10.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_ratlings-zljpwvhiop-eiz5zxjagj.pdf
+[18/12/2024] (upd:02/12/2026) Ratlings (9.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf
+[18/12/2024] (upd:02/12/2026) Ratlings (9.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_ratlings-nq4jjs56bv-tflq6uxqay.pdf
+[18/12/2024] (upd:02/12/2026) Rattlinge (9.14 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_ratlings-pvtidtvwx5-zk7tswo7lx.pdf
+[18/12/2024] (upd:02/12/2026) Reglas básicas: registro de actualización (3.72 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_key_downloads_core_rules_update_log-d0hyr7cfza-kbr6tr3h3y.pdf
+[18/12/2024] (upd:02/12/2026) Regole base: registro degli aggiornamenti (3.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_key_downloads_core_rules_update_log-s0agv581lx-lprwikqpwr.pdf
+[18/12/2024] (upd:02/12/2026) Rátidos (9.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_ratlings-hblz96wfi8-yosh6ihjvu.pdf
+[18/12/2024] (upd:02/12/2026) Règles de base: journal de bord (3.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_key_downloads_core_rules_update_log-jinqmltuau-6y8w2llyzz.pdf
+[18/12/2024] (upd:02/12/2026) コアルール：アップデート・ログ (3.88 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_key_downloads_core_rules_update_log-g3u8wkgzk2-cu6z9a1www.pdf
+[18/12/2024] (upd:02/12/2026) ラットリング (10.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_ratlings-p1bgpdbemq-u8roxu61uj.pdf
+[18/12/2024] (upd:02/12/2026) 核心规则：更新日志 (3.81 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_key_downloads_core_rules_update_log-7ukp5voqr6-drplzxl3zg.pdf
+[18/12/2024] (upd:02/12/2026) 莱特林 (10.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_ratlings-eameagdirh-nme9o0j0lh.pdf
+[18/12/2024] (upd:02/12/2026) 기본 규칙: 업데이트 로그 (3.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_key_downloads_core_rules_update_log-xndliqf4la-3neal3uy6q.pdf
+[18/12/2024] (upd:02/12/2026) 래틀링 킬 팀 (10.03 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_ratlings-dmy0ds0e6t-xipiaslnex.pdf
+[18/12/2024] (upd:17/06/2026) Abrissbande (9.63 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_17-06_kill_team_team_rules_wrecka_krew_online_rules-xidhk8rydt-1joclbduww.pdf
+[18/12/2024] (upd:17/06/2026) Bande de Bouzilleurs (9.62 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_17-06_kill_team_team_rules_wrecka_krew_online_rules-qaqfbo539r-wyx6gnz0k6.pdf
+[18/12/2024] (upd:17/06/2026) Demoledorez (8.81 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_17-06_kill_team_team_rules_wrecka_krew_online_rules-7km56fxsly-4ky2wu0u8p.pdf
+[18/12/2024] (upd:17/06/2026) Krikka Zpakkatrice (9.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_17-06_kill_team_team_rules_wrecka_krew_online_rules-dk6xfhexet-xgggnmkgj2.pdf
+[18/12/2024] (upd:17/06/2026) Wrecka Krew (9.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_wrecka_krew_online_rules-1o31d0dshf-1p2z1ugswl.pdf
+[18/12/2024] (upd:17/06/2026) レッカクルー (10.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_17-06_kill_team_team_rules_wrecka_krew_online_rules-dmncc87ljt-2tncfvuxcv.pdf
+[18/12/2024] (upd:17/06/2026) 破坏专队 (9.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_17-06_kill_team_team_rules_wrecka_krew_online_rules-1s52v3jlts-xkpakgi87j.pdf
+[18/12/2024] (upd:17/06/2026) 레카 크루 (9.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_17-06_kill_team_team_rules_wrecka_krew_online_rules-nhvu6mtar3-kqonvedzxi.pdf
+[19/11/2025] (upd:02/12/2026) Exploradores Lobo (10.11 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_wolf_scouts-4arhmthaxu-zh77nwehur.pdf
+[19/11/2025] (upd:02/12/2026) Lupi Esploratori (10.10 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_wolf_scouts-rjvbwt9zfb-qcc9lf2mik.pdf
+[19/11/2025] (upd:02/12/2026) Scouts Space Wolves (10.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_wolf_scouts-rqhgvr5pal-bgkr5m0wyd.pdf
+[19/11/2025] (upd:02/12/2026) Wolf Scouts (9.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf
+[19/11/2025] (upd:02/12/2026) Wolfscouts-Kill-Team (9.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_wolf_scouts-fwq8kj1sjc-vukqghgg4n.pdf
+[19/11/2025] (upd:02/12/2026) ウルフスカウト キルチーム (10.62 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_wolf_scouts-bfif52xjju-zoum8gyvbc.pdf
+[19/11/2025] (upd:02/12/2026) 狼侦察 杀戮小队 (10.46 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_wolf_scouts-il6sgcztsy-rqxzrnyfhy.pdf
+[19/11/2025] (upd:02/12/2026) 늑대 척후 (9.89 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_wolf_scouts-5nyupolxhn-elnzfbhgws.pdf
+[19/11/2025] (upd:19/11/2025) Missionspaket Gruftwelt (18.22 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_19-11_kt_mission_pack_tomb_world-ykfr54otd3-vubh2x7g8i.pdf
+[19/11/2025] (upd:19/11/2025) Pacchetto Missioni Mondo Tomba (18.16 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_19-11_kt_mission_pack_tomb_world-jixamnva0b-rllb8jn29s.pdf
+[19/11/2025] (upd:19/11/2025) Pack de Misiones Mundo Necrópolis (17.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_19-11_kt_mission_pack_tomb_world-2oechp3mcw-vqyych5gaw.pdf
+[19/11/2025] (upd:19/11/2025) Pack de Mission de Monde-Nécropole (17.87 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_19-11_kt_mission_pack_tomb_world-ipioqela6b-smngdtmj8q.pdf
+[19/11/2025] (upd:19/11/2025) Tomb World Mission Pack (17.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_19-11_kt_mission_pack_tomb_world-nmh1irpi3k-61f8fzzxqa.pdf
+[19/11/2025] (upd:19/11/2025) 『協同作戦：墳墓惑星』 ミッションパック (19.28 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_19-11_kt_mission_pack_tomb_world-aowm8rdnbg-rol22zeadc.pdf
+[19/11/2025] (upd:19/11/2025) 协作行动：墓穴世界任务包 (18.06 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_19-11_kt_mission_pack_tomb_world-hbehpoamb7-lkypmskr0z.pdf
+[19/11/2025] (upd:22/07/2026) 협동 작전:  묘실 행성 임무 팩 (17.14 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_22-07_kill_team_mission_packs_tomb_world_mission_pack-ehotmk9ici-pxmlqzanno.pdf
+[19/11/2025] (upd:28/10/2026) Esoscheletri XV26 Stealth (9.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_xv26_stealth_battlesuits-rcjdrkxggb-g69ubvj1xy.pdf
+[19/11/2025] (upd:28/10/2026) Exo-armoures XV26 Stealth (9.87 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_xv26_stealth_battlesuits-1yxg0zsta9-jkuy6xhlki.pdf
+[19/11/2025] (upd:28/10/2026) Exoarmaduras XV26 Sigilo (9.86 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_xv26_stealth_battlesuits-bokogvsiow-rgr64iyynt.pdf
+[19/11/2025] (upd:28/10/2026) XV26 Stealth Battlesuits (9.23 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_xv26_stealth_battlesuits-mb2kbsidpq-tuh1yilji3.pdf
+[19/11/2025] (upd:28/10/2026) XV26 隐形战斗服 杀戮小队 (10.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_xv26_stealth_battlesuits-ervlayi6if-wdmllfc4fc.pdf
+[19/11/2025] (upd:28/10/2026) XV26 스텔스 배틀슈트 (9.76 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_xv26_stealth_battlesuits-bjgjmmzv2g-2bjge6uyer.pdf
+[19/11/2025] (upd:28/10/2026) XV26-Geist-Kampfanzüg-Kill-Team (9.89 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_xv26_stealth_battlesuits-rkufgrlzq8-6ggkfdfjoq.pdf
+[19/11/2025] (upd:28/10/2026) XV26ステルス・バトルスーツ キルチーム (10.37 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_xv26_stealth_battlesuits-y0qczj0ohh-14cn6vrdkn.pdf
+[20/11/2024] (upd:02/12/2026) Abordadores de la Armada Imperial (8.79 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_imperial_navy_breachers-7vxris0zba-by5qjrejhp.pdf
+[20/11/2024] (upd:02/12/2026) Agenten der Inquisition (8.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_team_rules_inquisitorial_agents_online_rules-ouxnxkt0mb-7qwntkhezm.pdf
+[20/11/2024] (upd:02/12/2026) Agenti Inquisitoriali (9.33 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_team_rules_inquisitorial_agents_online_rules-vuxi8iwxrt-pq9mu67tdf.pdf
+[20/11/2024] (upd:02/12/2026) Allgemeine Ausrüstung (1.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_key_downloads_universal_equipment-ge2y2xzfzc-vfggmpryg2.pdf
+[20/11/2024] (upd:02/12/2026) Aquelarre Disforme (10.14 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_warpcoven-rfon15npci-p18gwn4ihp.pdf
+[20/11/2024] (upd:02/12/2026) Brood Brothers (7.42 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_brood_brothers-zwwvkzz8wq-qhbgw1izoi.pdf
+[20/11/2024] (upd:02/12/2026) Cerchia Ierotek (12.99 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_hierotek_circle-dfupov1k56-jdqarstjga.pdf
+[20/11/2024] (upd:02/12/2026) Cercle Hierotek (13.06 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_hierotek_circle-ouoma8fyss-u6xaj5htja.pdf
+[20/11/2024] (upd:02/12/2026) Chaos Cult (7.73 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf
+[20/11/2024] (upd:02/12/2026) Chaoskult (7.30 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_team_rules_chaos_cult-g7ngd0rda0-d7lmhvbwgm.pdf
+[20/11/2024] (upd:02/12/2026) Confratelli di Caccia Yaegir (7.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_hernkyn_yaegirs-hvc8weqx2q-sfmlz5esky.pdf
+[20/11/2024] (upd:02/12/2026) Congrega Warp (10.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_warpcoven-sbosxbopqe-ungppzacm1.pdf
+[20/11/2024] (upd:02/12/2026) Corstellaires d'Elucia (8.38 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_team_rules_elucidian_starstriders-qc1brhxilm-ujp8eta8lq.pdf
+[20/11/2024] (upd:02/12/2026) Coterie du Warp (10.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_warpcoven-pjrqgwowjg-mipmqg5xyu.pdf
+[20/11/2024] (upd:02/12/2026) Culte du Chaos (8.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_team_rules_chaos_cult-04pojgubif-sjvtlib8ls.pdf
+[20/11/2024] (upd:02/12/2026) Culto del Caos (8.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_team_rules_chaos_cult-l2g2hmicaw-xgelssilj1.pdf
+[20/11/2024] (upd:02/12/2026) Culto del Caos (8.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_team_rules_chaos_cult-mivjfvkfob-dl0s6ac13w.pdf
+[20/11/2024] (upd:02/12/2026) Círculo de Hierotecnólogos (13.00 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_hierotek_circle-nknvoeofwm-xvcqhbomzu.pdf
+[20/11/2024] (upd:02/12/2026) Elucias Sternwanderer (7.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_team_rules_elucidian_starstriders-alqip2nl5m-t33e1d9jlj.pdf
+[20/11/2024] (upd:02/12/2026) Elucidian Starstriders (7.13 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_team_rules_elucidian_starstriders-3u1zcpujoa-gepamoltkb.pdf
+[20/11/2024] (upd:02/12/2026) Entertruppen der Imperialen Kriegsflotte (7.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_imperial_navy_breachers-lu64is9f63-o8e5bxunrx.pdf
+[20/11/2024] (upd:02/12/2026) Equipaggiamenti Universali (2.43 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_key_downloads_universal_equipment-kkoy2ekmf5-abnkpdokwl.pdf
+[20/11/2024] (upd:02/12/2026) Equipo universal (2.44 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_key_downloads_universal_equipment-vsjnvqniai-y6ggw1iuy9.pdf
+[20/11/2024] (upd:02/12/2026) Escouade Scout (8.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_scout_squad-arjc4o503l-qd8ousl83o.pdf
+[20/11/2024] (upd:02/12/2026) Escuadra de Exploradores (8.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_scout_squad-ywcrh2yxcc-9iucyrhyue.pdf
+[20/11/2024] (upd:02/12/2026) Fratelli di Nidiata (7.93 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_brood_brothers-vr3lnjcnr7-mfzoy9i36b.pdf
+[20/11/2024] (upd:02/12/2026) Frères de Couvain (7.93 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_brood_brothers-axagia1v3i-yapne7ckdt.pdf
+[20/11/2024] (upd:02/12/2026) Hermanos de Progenie (7.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_brood_brothers-ku8d7kvraa-enctlmp3qb.pdf
+[20/11/2024] (upd:02/12/2026) Hernkyn Yaegirs (6.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_hernkyn_yaegirs-d0yqfyo42x-eyptbnkebb.pdf
+[20/11/2024] (upd:02/12/2026) Hernkyn-Yaeger (6.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_hernkyn_yaegirs-ftprrdwfsl-s6iwyyww27.pdf
+[20/11/2024] (upd:02/12/2026) Hierotek Circle (12.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_hierotek_circle-hvibgju874-tpilpli4bp.pdf
+[20/11/2024] (upd:02/12/2026) Hierotek-Zirkel (12.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_hierotek_circle-8cehiddm4j-mqdcy8ki0r.pdf
+[20/11/2024] (upd:02/12/2026) Imperial Navy Breachers (8.30 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf
+[20/11/2024] (upd:02/12/2026) Incursori della Marina Imperiale (8.78 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_imperial_navy_breachers-7rao1sjrcc-offytfcw6m.pdf
+[20/11/2024] (upd:02/12/2026) Inquisitorial Agents (8.36 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_team_rules_inquisitorial_agents_online_rules-zkyu3ofz96-omof4qhenj.pdf
+[20/11/2024] (upd:02/12/2026) Mandragore (8.25 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_mandrakes-bqaqd8e3zh-s7nuculzij.pdf
+[20/11/2024] (upd:02/12/2026) Mandragores (8.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_mandrakes-2g7lgdn53x-vmrxjyoymv.pdf
+[20/11/2024] (upd:02/12/2026) Mandrakes (7.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_mandrakes-4r3ce9lvn0-2y6g3camgx.pdf
+[20/11/2024] (upd:02/12/2026) Mandraks (7.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_mandrakes-v3oqgd1avd-dbup2nw7s4.pdf
+[20/11/2024] (upd:02/12/2026) Mandrágoras (8.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_mandrakes-e8geokxijp-6daoi2veq9.pdf
+[20/11/2024] (upd:02/12/2026) Operativos Inquisitoriales (9.33 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_team_rules_inquisitorial_agents_online_rules-w4rck6d82z-aesqeeysnc.pdf
+[20/11/2024] (upd:02/12/2026) Recorrestrellas Elucidianos (8.37 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_team_rules_elucidian_starstriders-vwdwndosp2-4wui3vazmz.pdf
+[20/11/2024] (upd:02/12/2026) Rottenbrüder (7.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_brood_brothers-ixi5fpvtwj-hsbnkuefbk.pdf
+[20/11/2024] (upd:02/12/2026) Sapeurs de la Marine Impériale (9.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_imperial_navy_breachers-fridxewphu-2fd45jwq0m.pdf
+[20/11/2024] (upd:02/12/2026) Scout Squad (7.88 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf
+[20/11/2024] (upd:02/12/2026) Scouttrupp (8.77 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_scout_squad-9ch1jvszkp-ez8kzyjrr5.pdf
+[20/11/2024] (upd:02/12/2026) Solcastelle di Elucia (8.36 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_team_rules_elucidian_starstriders-uexxjkwupz-vqac98wpj4.pdf
+[20/11/2024] (upd:02/12/2026) Squadra Esploratori (8.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_scout_squad-pbhfgphl2v-kwnrbpxz52.pdf
+[20/11/2024] (upd:02/12/2026) Suite Inquisitoriale (9.33 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_team_rules_inquisitorial_agents_online_rules-5bjif1jq7z-2axfyalhvi.pdf
+[20/11/2024] (upd:02/12/2026) Universal Equipment (1.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_key_downloads_universal_equipment-nyrjml8iwn-h7nplz9nod.pdf
+[20/11/2024] (upd:02/12/2026) Warpcoven (9.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_warpcoven-i14kodeunw-u2jzvy7oef.pdf
+[20/11/2024] (upd:02/12/2026) Warpzirkel (9.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_warpcoven-qkr6wjxysq-mqfgwiysus.pdf
+[20/11/2024] (upd:02/12/2026) Yaegirs Hernkogs (7.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_hernkyn_yaegirs-ubqfzootuz-udwc7jdo6f.pdf
+[20/11/2024] (upd:02/12/2026) Yaegirs Hernkyn (7.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_hernkyn_yaegirs-3y3ualrono-e1yb3yqqpi.pdf
+[20/11/2024] (upd:02/12/2026) Équipement Universel (2.44 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_key_downloads_universal_equipment-ydfkod2spj-hgks51ihjb.pdf
+[20/11/2024] (upd:02/12/2026) インクィジトリアル・エージェント (9.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_team_rules_inquisitorial_agents_online_rules-apdh0zq0hx-lhdjwmavyu.pdf
+[20/11/2024] (upd:02/12/2026) インペリアルネイヴィー・ブリーチャー (8.76 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_imperial_navy_breachers-pw80fljmmp-nl50ua1rxz.pdf
+[20/11/2024] (upd:02/12/2026) エルーシディアン・スターストライダー (8.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_team_rules_elucidian_starstriders-uroslxuksi-qi0btfqv6t.pdf
+[20/11/2024] (upd:02/12/2026) ケイオスカルト (8.22 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_team_rules_chaos_cult-souwbonzbe-6r1d8qjoib.pdf
+[20/11/2024] (upd:02/12/2026) スカウト・スカッド (8.80 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_scout_squad-ijhp7ptffv-9udgyzyehk.pdf
+[20/11/2024] (upd:02/12/2026) ハイエロテック・サークル (9.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_hierotek_circle-9mfawmgnet-ijklrvbbnt.pdf
+[20/11/2024] (upd:02/12/2026) ブルードブラザー (7.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_brood_brothers-6icok1zitr-9issskmdiu.pdf
+[20/11/2024] (upd:02/12/2026) ヘルンキン・イェーギル (7.17 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_hernkyn_yaegirs-27fe9xm4cf-6qfiq72stm.pdf
+[20/11/2024] (upd:02/12/2026) マンドレイク (8.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_mandrakes-ofygghtwdo-dyh3njyhic.pdf
+[20/11/2024] (upd:02/12/2026) ワープコヴン (10.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_warpcoven-lzmauotxy5-xisilejrfs.pdf
+[20/11/2024] (upd:02/12/2026) 侦查小队 (9.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_scout_squad-00riq6tnpf-flbdiv0f98.pdf
+[20/11/2024] (upd:02/12/2026) 共通装備 (2.16 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_key_downloads_universal_equipment-ydaovdvze9-ff3ezrvdyg.pdf
+[20/11/2024] (upd:02/12/2026) 审判厅特勤 (9.70 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_team_rules_inquisitorial_agents_online_rules-ariadodp4i-qzquhgj2wx.pdf
+[20/11/2024] (upd:02/12/2026) 帝国海军跳帮者 (9.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_imperial_navy_breachers-wtun5ujjhh-j7rkpxokxz.pdf
+[20/11/2024] (upd:02/12/2026) 族群裔兵 (8.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_brood_brothers-azdqbon2my-kfttcdet5y.pdf
+[20/11/2024] (upd:02/12/2026) 曼德拉 (8.59 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_mandrakes-aqmmpafghh-zh78afrjc5.pdf
+[20/11/2024] (upd:02/12/2026) 次元密会 (10.89 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_warpcoven-jyhvznnbmh-nau1ray7lq.pdf
+[20/11/2024] (upd:02/12/2026) 混沌教派 (8.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_team_rules_chaos_cult-ueltrxmwdv-u9i5krxqe6.pdf
+[20/11/2024] (upd:02/12/2026) 神圣技师之环 (13.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_hierotek_circle-ogxmwmgbv6-u9osynhpf3.pdf
+[20/11/2024] (upd:02/12/2026) 艾露西亚星行者 (8.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_team_rules_elucidian_starstriders-lilngqluqo-m7xi5lrwa0.pdf
+[20/11/2024] (upd:02/12/2026) 远行者猎手 (7.51 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_hernkyn_yaegirs-h9wpdfxgz2-h3dbtuildy.pdf
+[20/11/2024] (upd:02/12/2026) 通用装备 (2.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_key_downloads_universal_equipment-l2l9pfwucy-mhlz369kkm.pdf
+[20/11/2024] (upd:02/12/2026) 공용 장비 (2.10 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_key_downloads_universal_equipment-3rhz0hu13u-djoilaex6g.pdf
+[20/11/2024] (upd:02/12/2026) 맨드레이크 (7.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_mandrakes-alvhrprccw-68ywvgezfq.pdf
+[20/11/2024] (upd:02/12/2026) 무리 형제단 (7.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_brood_brothers-zdcqg10thn-vjnzv3qwtd.pdf
+[20/11/2024] (upd:02/12/2026) 스카웃 분대 (7.87 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_scout_squad-i5nzdugj34-k7mhu8x1w9.pdf
+[20/11/2024] (upd:02/12/2026) 이단심문관 심복요원 (8.23 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_team_rules_inquisitorial_agents_online_rules-q3czv7pquv-9nddgdrd3y.pdf
+[20/11/2024] (upd:02/12/2026) 제국 해군 돌파조 (8.06 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_imperial_navy_breachers-bcyhryiiow-68mkpgq21v.pdf
+[20/11/2024] (upd:02/12/2026) 카오스 사교도 (7.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_team_rules_chaos_cult-knglxeh4b0-zlz90xsa9r.pdf
+[20/11/2024] (upd:02/12/2026) 헤른킨 예이기르 (6.66 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_hernkyn_yaegirs-3vjrnrq3u2-hq54hn9a0v.pdf
+[20/11/2024] (upd:02/12/2026) 히에로텍 회합 (11.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_hierotek_circle-6pgvzxt7sq-rxcfh0eepb.pdf
+[20/11/2024] (upd:16/12/2026) 엘루시아의 성간활보자 (1.66 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_elucidian_starstriders_online_rules-8foog8pzsx-w1aezol8cc.pdf
+[20/11/2024] (upd:17/06/2026) Kommandos (7.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf
+[20/11/2024] (upd:17/06/2026) Kommandos (7.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_17-06_kill_team_team_rules_kommandos_online_rules-bl4hixcmm1-jvgquq9eyk.pdf
+[20/11/2024] (upd:17/06/2026) Kommandos (7.97 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_17-06_kill_team_team_rules_kommandos_online_rules-ozodh5vhrs-kgyhohciuz.pdf
+[20/11/2024] (upd:17/06/2026) Orkomandos (7.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_17-06_kill_team_team_rules_kommandos_online_rules-arp511zdgg-39qoimpu2t.pdf
+[20/11/2024] (upd:17/06/2026) Zabotatori (7.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_17-06_kill_team_team_rules_kommandos_online_rules-rzgou08s8o-34wimyuske.pdf
+[20/11/2024] (upd:17/06/2026) コマンド (7.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_17-06_kill_team_team_rules_kommandos_online_rules-ggqr36hze5-qbejglgmjh.pdf
+[20/11/2024] (upd:17/06/2026) 特种兵 (8.29 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_17-06_kill_team_team_rules_kommandos_online_rules-7vega45ddm-sxypdtebhg.pdf
+[20/11/2024] (upd:17/06/2026) 케인의 칼날 (6.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_17-06_kill_team_team_rules_blades_of_khaine-2nerb8mcmy-v6shz34y1u.pdf
+[20/11/2024] (upd:20/11/2024) Deadly Sniper Mission Pack (4.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_eng_20-puwbum7ej6-n24dgcrcdd.pdf
+[20/11/2024] (upd:20/11/2024) Missionspaket Tödlicher Scharfschütze (3.74 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_ger_20-nyzaw3bgmk-ywgvtr2qyq.pdf
+[20/11/2024] (upd:20/11/2024) Pacchetto Missioni Tiratore Infallibile (5.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_ita_20-eyvgb6l2te-i6mtd6njbe.pdf
+[20/11/2024] (upd:20/11/2024) Pack de Misiones Francotirador Letal (2.89 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_spa_20-5nmkprabfo-bslbir1gce.pdf
+[20/11/2024] (upd:20/11/2024) Pack de Mission Sniper Mortel (5.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_fre_20-qzwamhaigh-a4d6xtegqm.pdf
+[20/11/2024] (upd:20/11/2024) ミッションパック (5.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_jpn_20-sranq1ojzj-hfnbbptafs.pdf
+[20/11/2024] (upd:20/11/2024) 致命狙击手任务包 (5.62 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kt_sniper_rules_chi_20-zn5kjric23-qunpq6qnst.pdf
+[20/11/2024] (upd:26/08/2026) Aquilons du Tempestus (12.51 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_tempestus_aquilons_online_rules-s3fvkfhwjb-jo45zmzcqs.pdf
+[20/11/2024] (upd:26/08/2026) Tempestus Aquilon (12.52 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_tempestus_aquilons_online_rules-4mzivyt0cn-b0u06sjlfl.pdf
+[20/11/2024] (upd:26/08/2026) Tempestus Aquilons (11.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_tempestus_aquilons_online_rules-ulwuv6xiox-urjoo7nn95.pdf
+[20/11/2024] (upd:26/08/2026) Tempestus Aquilons (12.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_tempestus_aquilons_online_rules-da2ynswoma-nwarwf73hx.pdf
+[20/11/2024] (upd:26/08/2026) Tempestus-Aquilons (12.53 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_tempestus_aquilons_online_rules-jdllqvf3qo-o1klfvxiq9.pdf
+[20/11/2024] (upd:26/08/2026) テンペストゥス・アクィロン (12.30 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_tempestus_aquilons_online_rules-0zjcfrbnhh-yvfdlqlnka.pdf
+[20/11/2024] (upd:26/08/2026) 风暴飞鹰 (12.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_tempestus_aquilons_online_rules-mhojgdp0ws-2rmgpf6qvf.pdf
+[20/11/2024] (upd:26/08/2026) 템페스투스 아퀼론 (11.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_tempestus_aquilons_online_rules-arkmkhd2qs-hihb4tw2uk.pdf
+[20/11/2024] (upd:28/01/2026) Corsair Voidscarred (17.47 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-01_kill_team_team_rules_corsair_voidscarred-3war9i1i61-vjohvdpcb9.pdf
+[20/11/2024] (upd:28/01/2026) Corsari Sfregiati dal Vuoto (17.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-01_kill_team_team_rules_corsair_voidscarred-ch1abmzxau-gvjxlbg9pj.pdf
+[20/11/2024] (upd:28/01/2026) Corsarios del Vacío (17.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-01_kill_team_team_rules_corsair_voidscarred-b7loikpvmt-polme6u6ra.pdf
+[20/11/2024] (upd:28/01/2026) Sternwunden-Korsaren (17.47 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-01_kill_team_team_rules_corsair_voidscarred-eutl1q1qwx-gbxlft11ew.pdf
+[20/11/2024] (upd:28/01/2026) コルセア・ヴォイドスカー (17.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-01_kill_team_team_rules_corsair_voidscarred-twxsywb3b8-ehhmrsexds.pdf
+[20/11/2024] (upd:28/01/2026) 虚空创痕海盗 (17.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-01_kill_team_team_rules_corsair_voidscarred-lwb36vob3e-gsctrszstx.pdf
+[20/11/2024] (upd:28/10/2026) Aguijones Alados Véspid (12.55 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_vespid_stingwings-2vvznx7t8i-dv6hpjusju.pdf
+[20/11/2024] (upd:28/10/2026) Blooded (7.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf
+[20/11/2024] (upd:28/10/2026) Clade da Caccia (9.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_hunter_clade-tl1tpjjppx-ul3wec70g0.pdf
+[20/11/2024] (upd:28/10/2026) Clade de Chasse (9.95 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_hunter_clade-bbbaqpm4nd-c90m9aiqwt.pdf
+[20/11/2024] (upd:28/10/2026) Clado de Caza (9.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_hunter_clade-3qlinc1lnw-x0phhgaiki.pdf
+[20/11/2024] (upd:28/10/2026) Compañía de Bailarines del vacío (7.44 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_void-dancer_troupe-seodf2pity-xkyyqnokxc.pdf
+[20/11/2024] (upd:28/10/2026) Danseurs de la Toile (7.42 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_void-dancer_troupe-wwikf2hems-j0viao36hv.pdf
+[20/11/2024] (upd:28/10/2026) Escouade d'Exaction (8.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_exaction_squad-4rz97tlzev-oolshymmy5.pdf
+[20/11/2024] (upd:28/10/2026) Escuadra de Exacción (8.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_exaction_squad-txyei8asnp-ixng4i1shk.pdf
+[20/11/2024] (upd:28/10/2026) Exaction Squad (7.55 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_exaction_squad-k74wxsnlnw-zyou5llnox.pdf
+[20/11/2024] (upd:28/10/2026) Expoliagores Impíos (7.33 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_fellgor_ravagers-k96njjbc0n-d2etvmjn5x.pdf
+[20/11/2024] (upd:28/10/2026) Fellgor Ravagers (7.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_fellgor_ravagers-fqibsrozih-vevv8hkwbg.pdf
+[20/11/2024] (upd:28/10/2026) Finstergor-Verwüster (7.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_fellgor_ravagers-avqc7ckqz4-j54c1wmkyu.pdf
+[20/11/2024] (upd:28/10/2026) Frelons Vespides (12.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_vespid_stingwings-kqvvzbatsu-gkgxll5hri.pdf
+[20/11/2024] (upd:28/10/2026) Gellerpockenwirte (10.51 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_gellerpox_infected-np0bsyqgmq-magvfaqqjg.pdf
+[20/11/2024] (upd:28/10/2026) Gellerpox Infected (9.87 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf
+[20/11/2024] (upd:28/10/2026) Hunter Clade (9.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf
+[20/11/2024] (upd:28/10/2026) Impénitents (8.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_blooded-ghrescbgra-6qvbmxerbj.pdf
+[20/11/2024] (upd:28/10/2026) Infectados Geller (10.49 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_gellerpox_infected-rizx62spty-kibialpvb4.pdf
+[20/11/2024] (upd:28/10/2026) Infetti Gellerpox (10.48 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_gellerpox_infected-rvsgjk3vie-te6vm40vay.pdf
+[20/11/2024] (upd:28/10/2026) Insanguinati (8.64 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_blooded-bary3j9jlv-9ggseuqykv.pdf
+[20/11/2024] (upd:28/10/2026) Jagdklade (9.98 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_hunter_clade-xqnuddfkhv-rebbbqyb5o.pdf
+[20/11/2024] (upd:28/10/2026) Malogor Predoni (7.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_fellgor_ravagers-t9snzz2cnk-hux4gnpll0.pdf
+[20/11/2024] (upd:28/10/2026) Ravageurs Affregors (7.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_fellgor_ravagers-mxdjzdojdu-gky0jp5ghp.pdf
+[20/11/2024] (upd:28/10/2026) Schimmertänzer-Ensemble (7.45 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_void-dancer_troupe-dxvyffiltd-eguv53xfpw.pdf
+[20/11/2024] (upd:28/10/2026) Squadra di Esazione (8.52 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_exaction_squad-7rpoqs2cyx-jbbwx11xao.pdf
+[20/11/2024] (upd:28/10/2026) Troupe di Danzatori del Vuoto (7.32 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_void-dancer_troupe-9p0lw1h9uh-4xoggw9wey.pdf
+[20/11/2024] (upd:28/10/2026) Ungidos (8.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_blooded-hnxxwzt3d4-tphe5rs4oo.pdf
+[20/11/2024] (upd:28/10/2026) Varioleux Geller (11.13 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_gellerpox_infected-avxnkczcsh-tfhryi9gdt.pdf
+[20/11/2024] (upd:28/10/2026) Vernarbte (8.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_blooded-eupqwjugru-bvhj7rmk4p.pdf
+[20/11/2024] (upd:28/10/2026) Vespid Alacuminata (12.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_vespid_stingwings-ugzg8syneq-m8zgubzl7z.pdf
+[20/11/2024] (upd:28/10/2026) Vespid Stingwings (11.35 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_vespid_stingwings-nlzpwv7uek-hi7rw05vox.pdf
+[20/11/2024] (upd:28/10/2026) Vespid-Stachelflügel (12.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_vespid_stingwings-stlkpmmntb-zmw29l5pln.pdf
+[20/11/2024] (upd:28/10/2026) Void-Dancer Troupe (6.20 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf
+[20/11/2024] (upd:28/10/2026) Vollstreckertrupp (8.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_exaction_squad-tpyanbsxk0-f8spr04f8l.pdf
+[20/11/2024] (upd:28/10/2026) エグザクション・スカッドe (8.43 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_exaction_squad-xgkykelzih-ojtrzq1nqs.pdf
+[20/11/2024] (upd:28/10/2026) ゲラーポクス感染群 (11.02 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_gellerpox_infected-x6ms2oe5li-0vesdeygmd.pdf
+[20/11/2024] (upd:28/10/2026) ハンタークレイド (9.76 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_hunter_clade-chpfuoslcd-7xjhysrz99.pdf
+[20/11/2024] (upd:28/10/2026) フェルゴウル・ラヴェイジャー (7.79 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_fellgor_ravagers-s0fglnzgq7-eijnr0z9hc.pdf
+[20/11/2024] (upd:28/10/2026) ブラッディド (8.59 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_blooded-qcs92xbhcu-1mg6zwfi4d.pdf
+[20/11/2024] (upd:28/10/2026) ヴェスピッド・スティングウィング (12.40 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_vespid_stingwings-yinqmoyvwj-riel9uriar.pdf
+[20/11/2024] (upd:28/10/2026) ヴォイドダンサー・トルゥプ (7.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_void-dancer_troupe-7mlqwowyjw-uylagftbvq.pdf
+[20/11/2024] (upd:28/10/2026) 强征小队 (8.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_exaction_squad-pao2gdccdo-x0onspaxeo.pdf
+[20/11/2024] (upd:28/10/2026) 恶角兽掠夺者 (7.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_fellgor_ravagers-bez050lbav-9z18tgrrzh.pdf
+[20/11/2024] (upd:28/10/2026) 浴血者 (8.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_blooded-cupvljuknx-tpx5uw1fui.pdf
+[20/11/2024] (upd:28/10/2026) 猎手支队 (10.25 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_hunter_clade-wdl9h20lj3-xdlepm5ubg.pdf
+[20/11/2024] (upd:28/10/2026) 盖勒痘魔 (10.77 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_gellerpox_infected-aed6k6uc0m-scef4etygk.pdf
+[20/11/2024] (upd:28/10/2026) 胡蜂尖翼 (12.94 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_vespid_stingwings-ipkqssitjv-sbedxlwi52.pdf
+[20/11/2024] (upd:28/10/2026) 虚空舞者剧团 (7.75 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_void-dancer_troupe-gtjjo57svh-zyifbupjlm.pdf
+[20/11/2024] (upd:28/10/2026) 공허상흔 해적단 (1.82 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_corsair_voidscarred-mbqxxtkrtj-5gjupgim3q.pdf
+[20/11/2024] (upd:28/10/2026) 베스피드 독침날개 (11.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_vespid_stingwings-nuajzcigrq-qxqdthgwl9.pdf
+[20/11/2024] (upd:28/10/2026) 집행 분대 (2.07 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_exaction_squad-udgmvvvhx5-2x4iw59fue.pdf
+[20/11/2024] (upd:28/10/2026) 코만도 (1.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_kommandos-mr2wnow95f-ik6dudpk1l.pdf
+[20/11/2024] (upd:28/10/2026) 펠고어 약탈자 (7.74 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_fellgor_ravagers-c3lndlv0g3-w7zpwtqv7w.pdf
+[20/11/2024] (upd:29/04/2026) Blades of Khaine (7.25 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_29-04_killl_team_team_rules_blades_of_khaine-p7jsqt6jno-y4kh2lus1f.pdf
+[20/11/2024] (upd:29/04/2026) Corsaires Néantis (11.88 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_29-04_kt_teamrules_corsair_voidscarred-glf769z2gi-ihjjr1w5lt.pdf
+[20/11/2024] (upd:29/04/2026) Filos de Khaine (7.22 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_29-04_killl_team_team_rules_blades_of_khaine-qsnvs1zdc8-k7uinkxkhv.pdf
+[20/11/2024] (upd:29/04/2026) Klingen des Khaine (7.30 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_29-04_killl_team_team_rules_blades_of_khaine-56cguzvbte-xr7cvpzsva.pdf
+[20/11/2024] (upd:29/04/2026) Lame di Khaine (7.26 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_29-04_killl_team_team_rules_blades_of_khaine-mj7alzttib-3dvxxnpb9h.pdf
+[20/11/2024] (upd:29/04/2026) Lames de Khaine (7.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_29-04_killl_team_team_rules_blades_of_khaine-wwz2efplb3-acnew6uwqe.pdf
+[20/11/2024] (upd:29/04/2026) ブレイド・オヴ・カイン (7.66 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_29-04_killl_team_team_rules_blades_of_khaine-jaadxdqowf-6zhga743xl.pdf
+[20/11/2024] (upd:29/04/2026) 凯恩之刃 (7.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_29-04_killl_team_team_rules_blades_of_khaine-yoccnovgju-pxmy7nghj5.pdf
+[22/07/2026] (upd:02/12/2026) Comando de Señores Dragoneros Exoditas (11.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_team_rules_exodite_dragon_masters-msjd5sbljv-vqovlmshfn.pdf
+[22/07/2026] (upd:02/12/2026) Esoditi Signori dei Draghi (11.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_team_rules_exodite_dragon_masters-ypyzsf2cu0-1dnmxhcpks.pdf
+[22/07/2026] (upd:02/12/2026) Exodite Dragon Masters (10.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_team_rules_exodite_dragon_masters-keb0dy4o25-yphc7eh2ct.pdf
+[22/07/2026] (upd:02/12/2026) Exoditen-Drachenmeister (10.06 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_team_rules_exodite_dragon_masters-kcuuxcynrz-msk7tr2xyd.pdf
+[22/07/2026] (upd:02/12/2026) Maîtres Dragons Exodites (11.58 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_team_rules_exodite_dragon_masters-g53ca9gdiq-3lbcrjxmny.pdf
+[22/07/2026] (upd:02/12/2026) エクソダイト・ドラゴンマスター (11.93 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_team_rules_exodite_dragon_masters-5akxzyxk1j-wrkttxh7ux.pdf
+[22/07/2026] (upd:02/12/2026) 流亡驭龙师 (12.23 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_team_rules_exodite_dragon_masters-aqztwn9tmb-0crrmesblj.pdf
+[22/07/2026] (upd:02/12/2026) 엑소다이트 용의 달인 (1.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_team_rules_exodite_dragon_masters-hniu8juqhw-qjnaszags5.pdf
+[22/07/2026] (upd:22/07/2026) Exodite Architecture Terrain Templates (1.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-uyhsjpzv6w-tkm2bqogxz.pdf
+[22/07/2026] (upd:22/07/2026) Gabarits de Stèles-Esprits (1.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-pebvk3gw0v-42nhnmwezw.pdf
+[22/07/2026] (upd:22/07/2026) Plantillas de Terreno de Arquitectura Exodita (1.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-7autisaiez-dbq8xe8rgz.pdf
+[22/07/2026] (upd:22/07/2026) Sagome degli Elementi di Architettura Esodita (1.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-1lnsxjba8z-xrn2z1bk3r.pdf
+[22/07/2026] (upd:22/07/2026) Schablonen Für Exoditen-Architektur (1.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-qlqqhzyfu4-wqttlik6w2.pdf
+[22/07/2026] (upd:22/07/2026) エクソダイトの構築物地形テンプレート (1.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-37eswkhfcp-cudrchctep.pdf
+[22/07/2026] (upd:22/07/2026) 流亡者建筑地形模版 (1.66 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-a4qmflf0h0-rcpaguvjdh.pdf
+[22/07/2026] (upd:22/07/2026) 엑소다이트 건축물 지형 템플릿 (1.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_22-07_kill_team_key_downloads_exodite_architecture_terrain_templates-bpqoosfa1t-0xl7wm44bq.pdf
+[25/02/2026] (upd:25/02/2026) Joint Ops: Shadowhunt Mission Pack (30.39 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_25-02_kt_missionpacks_shadowhunt_mission_pack-rwuncqguq4-cchozr3air.pdf
+[25/02/2026] (upd:25/02/2026) Missionspaket Kooperationseinsätze: Schattenjagd (30.41 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_25-02_kt_missionpacks_shadowhunt_mission_pack-k2hpa4qkmc-ffmlweufxd.pdf
+[25/02/2026] (upd:25/02/2026) Op Congiunte: Pacchetto Missioni Caccia nell'Ombra (31.52 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_25-02_kt_missionpacks_shadowhunt_mission_pack-42ixndztc5-lkynwytywy.pdf
+[25/02/2026] (upd:25/02/2026) Operaciones Conjuntas: Pack de Misiones Cazando en las Sombras (30.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_25-02_kt_missionpacks_shadowhunt_mission_pack-yfwylyttr4-bvi8sgu2yv.pdf
+[25/02/2026] (upd:25/02/2026) Pack de Missions d'Opés Conjointes : Traque de l'Ombre (30.53 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_25-02_kt_missionpacks_shadowhunt_mission_pack-up6aaktdlx-x13pyaovc7.pdf
+[25/02/2026] (upd:25/02/2026) 协作行动: 幽影狩猎任务包 (30.59 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_25-02_kt_missionpacks_shadowhunt_mission_pack-cauu1c95aj-lk963xirtf.pdf
+[25/02/2026] (upd:25/02/2026) 協同任務：シャドウハント ミッションパック (30.96 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_25-02_kt_missionpacks_shadowhunt_mission_pack-uytqu8e3mu-tk4gzj8vav.pdf
+[25/02/2026] (upd:26/08/2026) Killzone : Monde-nécropole journal de bord (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_killzone_tomb_world_update_log-wh8d0osvzg-lmv6pwtfb8.pdf
+[25/02/2026] (upd:26/08/2026) Killzone: Gruftwelt Update-log (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_killzone_tomb_world_update_log-juiweat4y7-vmz20nudd3.pdf
+[25/02/2026] (upd:26/08/2026) Killzone: Mondo Tomba registro degli aggiornamenti (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_killzone_tomb_world_update_log-lycyswwlst-kghscf1vs6.pdf
+[25/02/2026] (upd:26/08/2026) Killzone: Tomb World Update Log (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_killzone_tomb_world_update_log-ptyzlo3dfr-ivlzsazxnf.pdf
+[25/02/2026] (upd:26/08/2026) Zona de aniquilación: Mundo Necrópolis registro de actualización (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_killzone_tomb_world_update_log-svwk6m8i9z-nbvogi2yew.pdf
+[25/02/2026] (upd:26/08/2026) キルゾーン： 墳墓惑星 アップデート・ログ (1.15 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_killzone_tomb_world_update_log-roy8nlkj1n-sw2dmzdldi.pdf
+[25/02/2026] (upd:26/08/2026) 杀戮区：墓穴世界 更新日志 (1.12 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_killzone_tomb_world_update_log-paetblldfu-eiotjsjuvb.pdf
+[25/02/2026] (upd:26/08/2026) 킬존: 묘실 행성 업데이트 로그 (1.11 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_killzone_tomb_world_update_log-wpxrwxpipl-kxrjed4fwd.pdf
+[25/06/2025] (upd:25/06/2025) Blood and Zeal Mission Pack (3.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_25-06_kill_team_blood_and_zeal_mission_pack-mbwbeocxvq-acdl2frmxf.pdf
+[25/06/2025] (upd:25/06/2025) Missionspaket: Inbrunst und blut (3.55 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_25-06_kill_team_blood_and_zeal_mission_pack-ciy3n25f0q-bc0kicpfoh.pdf
+[25/06/2025] (upd:25/06/2025) Pacchetto missioni Sangue e Zelo (3.56 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_25-06_kill_team_blood_and_zeal_mission_pack-43v78f72wy-rhphvtyuv5.pdf
+[25/06/2025] (upd:25/06/2025) Pack de Missions de sang et zèle (3.54 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_25-06_kill_team_blood_and_zeal_mission_pack-8ktfjm0xul-kaiwwiiwkq.pdf
+[25/06/2025] (upd:25/06/2025) Sangre y fervor: pack de misiones (3.57 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_25-06_kill_team_blood_and_zeal_mission_pack-1fhqzt7s3r-va5konxsyi.pdf
+[25/06/2025] (upd:25/06/2025) 炽血与虔诚 (3.65 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_25-06_kill_team_blood_and_zeal_mission_pack-rdydrlo6xg-ei8we8lrxp.pdf
+[25/06/2025] (upd:25/06/2025) 血と熱狂 ミッションパック (3.73 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_25-06_kill_team_blood_and_zeal_mission_pack-qxcj7jemkr-oqwfy0lmye.pdf
+[25/06/2025] (upd:26/08/2026) Battleclade (9.44 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf
+[25/06/2025] (upd:26/08/2026) Clade da Battaglia (10.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_battleclade_online_rules-hxu8daf21n-5fmg88n2vr.pdf
+[25/06/2025] (upd:26/08/2026) Clade de combat (10.69 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_battleclade_online_rules-thos4yfz1v-epjnegwznh.pdf
+[25/06/2025] (upd:26/08/2026) Comando clado de batalla (10.68 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_battleclade_online_rules-lggxpac8vd-xirpzjin9z.pdf
+[25/06/2025] (upd:26/08/2026) Kampfklade (10.71 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_battleclade_online_rules-ayzhod1ont-xbmb5ptqen.pdf
+[25/06/2025] (upd:26/08/2026) バトルクレイド・キルチーム (10.72 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_battleclade_online_rules-gm5u5ggoqz-tivlxpcldg.pdf
+[25/06/2025] (upd:26/08/2026) 战斗支队杀戮小队 (10.99 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_battleclade_online_rules-zpi7nm9ixz-slpemrn73a.pdf
+[25/06/2025] (upd:26/08/2026) 전투계통 킬 팀 (1.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_battleclade_online_rules-5apjy22pmq-ftrz9xfsrv.pdf
+[25/06/2025] (upd:28/10/2026) Mántifex (10.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_28-10_kill_team_team_rules_raveners-axkiq9c0in-3jqimdgdpl.pdf
+[25/06/2025] (upd:28/10/2026) Predatori (10.83 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_28-10_kill_team_team_rules_raveners-w9uqrb9jeb-wywpopuemp.pdf
+[25/06/2025] (upd:28/10/2026) Raveners (9.60 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf
+[25/06/2025] (upd:28/10/2026) Rôdeurs (10.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_28-10_kill_team_team_rules_raveners-gsdfl5xebl-adenfkqp3o.pdf
+[25/06/2025] (upd:28/10/2026) Venator (10.87 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_28-10_kill_team_team_rules_raveners-j7lk2veufa-z6baqdweli.pdf
+[25/06/2025] (upd:28/10/2026) ラヴェナー (10.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_28-10_kill_team_team_rules_raveners-tpy1pqqsdw-tzmaccy4wb.pdf
+[25/06/2025] (upd:28/10/2026) 蛇虫 (11.15 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_28-10_kill_team_team_rules_raveners-beyl3gklq6-kkwc9kiis4.pdf
+[25/06/2025] (upd:28/10/2026) 래버너 킬 팀 (10.03 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_28-10_kill_team_team_rules_raveners-nu0j440esi-uophgewcel.pdf
+[27/08/2025] (upd:26/08/2026) Mission Packs Update Log (1.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_mission_packs_update_log-51t6hsixc0-buxngu8xav.pdf
+[27/08/2025] (upd:26/08/2026) Missionspakete: Update-Log (1.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_mission_packs_update_log-r4lrbrhlzv-uksfeyoyn1.pdf
+[27/08/2025] (upd:26/08/2026) Pacchetto Missioni: Registro degli Aggiornamenti (1.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_mission_packs_update_log-q5labgfhv1-kohcb0yo5c.pdf
+[27/08/2025] (upd:26/08/2026) Packs de Misiones: Registro de Actualizaciones (1.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_mission_packs_update_log-l4jodbpv9a-lpnzokkcg3.pdf
+[27/08/2025] (upd:26/08/2026) Packs de Mission : Journal de Bord (1.04 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_mission_packs_update_log-f5nviwarot-ysu0wslzv3.pdf
+[27/08/2025] (upd:26/08/2026) ミッションパック： アップデート・ログ (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_mission_packs_update_log-fodo6yo9ug-lwpujdnxrd.pdf
+[27/08/2025] (upd:26/08/2026) 任务包： 更新日志 (1.08 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_mission_packs_update_log-hls009mwyx-duanedpwtv.pdf
+[27/08/2025] (upd:26/08/2026) 임무 팩: 업데이트 로그 (1.05 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_mission_packs_update_log-6hxe0szz0k-y2gspfgd48.pdf
+[27/08/2025] (upd:27/08/2025) Missionspaket: Typhon (16.80 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_aug25_kt_typhon_mission_pack-uiuheknlj9-lbzux7vsxo.pdf
+[27/08/2025] (upd:27/08/2025) Pacchetto Missioni Tifone (16.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_aug25_kt_typhon_mission_pack-tq5eawdb8a-tgxdg5vtwr.pdf
+[27/08/2025] (upd:27/08/2025) Pack de Missions Typhon (16.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_aug25_kt_typhon_mission_pack-loiv6rwp2v-u0pdkea6uk.pdf
+[27/08/2025] (upd:27/08/2025) Tifón: Pack de Misiones (16.85 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_aug25_kt_typhon_mission_pack-o0lbvxxzmb-7xgzton4fv.pdf
+[27/08/2025] (upd:27/08/2025) Typhon Mission Pack (16.84 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_aug25_kt_typhon_mission_pack-ydwnd50fsr-2twheuflko.pdf
+[27/08/2025] (upd:27/08/2025) 『協同作戦：タイフォン』 ミッションパック (17.34 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_aug25_kt_typhon_mission_pack-rzr0g4be3h-wyv8sqtmze.pdf
+[27/08/2025] (upd:27/08/2025) 协作行动: 提丰 任务包 (17.02 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_aug25_kt_typhon_mission_pack-1gzpqlwuse-qfryvasohh.pdf
+[28/01/2026] (upd:02/12/2026) Ala Asesina (12.91 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kill_team_team_rules_murderwing-iu2lsvcjbx-so1w6u8kma.pdf
+[28/01/2026] (upd:02/12/2026) Celestia Insidiae (8.00 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kt_team_rules_celestian_insidiants-st0xqyppue-pgvfkdybpm.pdf
+[28/01/2026] (upd:02/12/2026) Celestian Insidiants (9.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kt_team_rules_celestian_insidiants-u9semoghkr-rkv7lkdmaf.pdf
+[28/01/2026] (upd:02/12/2026) Celestine Insidiant (9.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kt_team_rules_celestian_insidiants-hgmqbv0svz-oziozwhtof.pdf
+[28/01/2026] (upd:02/12/2026) Céleste Insidiatrice (9.19 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kt_team_rules_celestian_insidiants-bue8ci4nd4-6ez96kd9es.pdf
+[28/01/2026] (upd:02/12/2026) Insidiadora Celeste (9.18 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_02-12_kt_team_rules_celestian_insidiants-rb66g5agjy-ecmafn5nef.pdf
+[28/01/2026] (upd:02/12/2026) Meurtrescadre (12.92 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_02-12_kill_team_team_rules_murderwing-zrb7tnuqqg-j68cxyjgld.pdf
+[28/01/2026] (upd:02/12/2026) Mordgeschwader (11.47 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_02-12_kill_team_team_rules_murderwing-ciwms4esyi-cvjngu2uf8.pdf
+[28/01/2026] (upd:02/12/2026) Murderwing (11.67 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf
+[28/01/2026] (upd:02/12/2026) Stormo Assassino (12.90 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_02-12_kill_team_team_rules_murderwing-aft7fneqeo-vqt4bokp8t.pdf
+[28/01/2026] (upd:02/12/2026) セレスティアン・インシディアント (9.63 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kt_team_rules_celestian_insidiants-pfntvaifet-m4tib0jjqe.pdf
+[28/01/2026] (upd:02/12/2026) マーダーウィング (12.92 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_02-12_kill_team_team_rules_murderwing-efxuw9osdo-dmwbyn3ege.pdf
+[28/01/2026] (upd:02/12/2026) 屠戮之翼 (13.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kill_team_team_rules_murderwing-tqfitnk1uw-wpj6ko4cl6.pdf
+[28/01/2026] (upd:02/12/2026) 洁天使隐伏者 (9.52 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_02-12_kt_team_rules_celestian_insidiants-owvzeb7z1w-wgdgbvff33.pdf
+[28/01/2026] (upd:02/12/2026) 살육날개 (11.80 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kill_team_team_rules_murderwing-iwvivuqczl-faud0xvpne.pdf
+[28/01/2026] (upd:02/12/2026) 셀레스티안 항마단 (9.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/kor_02-12_kt_team_rules_celestian_insidiants-1g80qsdrpg-sv7bddquts.pdf
+[30/04/2025] (upd:30/04/2025) Missionspaket Volkus-Anlage (9.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ger_kt_volkus_compound_mission_pack-bbu5g7bwwy-5h8yyjfoxl.pdf
+[30/04/2025] (upd:30/04/2025) Pacchetto Missioni Complesso Volkus (9.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/ita_kt_volkus_compound_mission_pack-kqpfsdu5z3-edq5e4u0sm.pdf
+[30/04/2025] (upd:30/04/2025) Pack de Misiones Recinto Volkus (9.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/spa_kt_volkus_compound_mission_pack-xa45k2tdpx-g9zm2bxcjr.pdf
+[30/04/2025] (upd:30/04/2025) Pack de Mission de Siège d'Enceinte (9.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/fre_kt_volkus_compound_mission_pack-mferhl18mo-3bpnsgkqol.pdf
+[30/04/2025] (upd:30/04/2025) Volkus Compound Mission Pack (9.27 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/eng_kt_volkus_compound_mission_pack-oai8j5hmhd-a6ugpgdgkj.pdf
+[30/04/2025] (upd:30/04/2025) ヴォルクス敷地 ミッションパック (9.50 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/jpn_kt_volkus_compound_mission_pack-j8l7uj92lo-fka7cjp2ue.pdf
+[30/04/2025] (upd:30/04/2025) 沃库斯围堡 任务包 (9.24 MB) locale=en-gb lang= cat= | https://assets.warhammer-community.com/chi_kt_volkus_compound_mission_pack-6pd2vfxjeq-ldif7taxzx.pdf

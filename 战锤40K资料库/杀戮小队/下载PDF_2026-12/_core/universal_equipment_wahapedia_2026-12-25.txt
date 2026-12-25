@@ -1,0 +1,347 @@
+来源URL: https://wahapedia.ru/kill-team3/the-rules/universal-equipment/
+抓取日期: 2026-12-25
+抓取方式: curl -sL -A "Mozilla/5.0" --max-time 60 抓取HTML后以 python3 -I 脚本去标签转纯文本
+==============================
+
+
+### Universal Equipment
+
+The following equipment options are available to all kill teams, alongside their faction equipment. You cannot select each option more than once per battle.
+
+Contents
+Books
+Universal Equipment
+
+### Books
+
+Show History
+
+|
+Book | Kind | Edition | Version | Last update |
+
+Universal Equipment |
+
+Universal Equipment | Supplement | 3 | November ’26 | December 2026 |
+| 3 | January ’26 | January 2026 |
+| 3 | January ’26 | June 2026 |
+| 3 | October ’26 | October 2026 |
+
+Q: | Does an operative need to be inside a portable barricade to be connected to it and gain cover? |
+A: | Yes.
+|
+
+Q: | When an operative is being shot with a weapon that has the Piercing 2 weapon rule, can I use the effects of a smoke grenadefrom universal equipment to reduce it to Piercing 1, then another rule that worsens the Piercing weapon rule by 1 (e.g. AEGIS Storm Shield) to ignore the Piercing weapon rule entirely? |
+A: | Yes.
+|
+
+Q: | Can I place a ladder wholly within my territory against terrain that’s on the centreline? |
+A: | Yes.
+|
+
+Q: | Can I climb a ladder if there are no other climbable parts of terrain within 1" of my operative to a vantage that’s over 3" above that operative? |
+A: | Yes.
+|
+
+Q: | Can an operative continue the same climb after a ladder is no longer within its control range and still reduce the vertical distance it climbed with the ladder (e.g. to reach the highest level of the Killzone: Volkus large stronghold from the outside)? |
+A: | No.
+|
+
+### Universal Equipment
+1X AMMO CACHE
+Whether stockpiles deliberately set out for warriors to access quickly, or the abandoned munitions of the slain, these caches can prove vital for a swift reload in the heat of battle.
+
+Before the battle, you can set up one of your Ammo Cache markers wholly within your territory. Friendly operatives can perform the following mission action during the battle.
+
+### AMMO RESUPPLY0AP
+One of your Ammo Cache markers the active operative controls is used during this turning point.
+
+Until the start of the next turning point, whenever this operative is shooting with a weapon from its datacard, you can re-roll one of your attack dice.
+
+An operative cannot perform this action while within control range of an enemy operative, if that marker isn’t yours, or if that marker has been used this turning point.
+
+1X RAZOR WIRE
+Spooled rapidly out and affixed to jutting posts, razor wire acts as an easily deployed barrier and a painful deterrent to enemy operatives seeking to attack along particular routes.
+
+Razor wire is Exposed and Obstructing terrain. Before the battle, you can set it up wholly within your territory, on the killzone floor and more than 2" from other equipment terrain features, access points and Accessible terrain.
+
+Obstructing: Whenever an operative would cross over this terrain feature within 1" of it, treat the distance as an additional 1".
+
+1X COMMS DEVICE
+Communications devices can be swiftly hijacked and employed to coordinate operations or call in support during a firefight.
+
+Before the battle, you can set up one of your Comms Device markers wholly within your territory. While a friendly operative controls this marker, add 3" to the distance requirements of its SUPPORT rules that refer to friendly operatives (e.g. ‘select one friendly operative within 6"’ would be 9" instead). Note that you cannot benefit from your opponent’s Comms Device markers.
+
+1X MINES
+The battlefields of the 41st Millennium are plagued by myriad types of mine, from simple frag charges to monofilament web-snares and microplasma charges. Ultimately, all serve a similar, horrible purpose.
+
+Before the battle, you can set up one of your Mines markers wholly within your territory and more than 2" from other markers, access points and Accessible terrain. The first time that marker is within an operative’s control range, remove that marker and inflict D3+3 damage on that operative.
+
+2X LIGHT BARRICADES
+Designed to be lugged into place and then deployed by operatives and combat engineers, these barriers are proof against small arms fire.
+
+Light barricades are Light terrain, except the feet, which are Insignificant and Exposed. Before the battle, you can set up any of them wholly within your territory, on the killzone floor and more than 2" from other equipment terrain features, access points and Accessible terrain.
+
+1X HEAVY BARRICADE
+A redoubtable slab of plasteel and adamantine, this layered protective barrier provides shelter amidst the fiercest firefights.
+
+A heavy barricade is Heavy terrain. Before the battle, you can set it up wholly within 4" of your drop zone, on the killzone floor and more than 2" from other equipment terrain features, access points and Accessible terrain.
+
+2X LADDERS
+Carried into battle in their compacted forms, these ladders provide a rapid route of ingress to strongholds, or access to vital vantage points.
+
+Ladders are Insignificant and Exposed terrain. Before the battle, you can set up any of them as follows:
+
+- Wholly within your territory.
+- Upright against terrain that’s at least 2" tall.
+- More than 2" from other equipment terrain features.
+- More than 1" from doors and access points.
+
+In addition, an operative can either move through ladders as if they aren’t there (but cannot finish on them), or climb them. Once per action, whenever an operative is climbing the terrain feature a ladder is placed against, treat the vertical distance as 1" if the ladder is within that operative’s control range during that entire climb. Note that if an operative then continues climbing another terrain feature during that action (including another ladder), that distance is determined as normal.
+
+1X PORTABLE BARRICADE
+A suppression shield with armoured feet that provides mobile cover.
+
+A portable barricade is Light, Protective and Portable terrain, except the feet which are Insignificant and Exposed. Before the battle, you can set it up wholly within your territory, on the killzone floor and more than 2" from other equipment terrain features, access points and Accessible terrain.
+
+Protective: While an operative is in cover from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).
+
+Portable: This terrain feature only provides cover while an operative is connected to it and if the shield is intervening (ignore its feet). Operatives connected to the inside of it can perform the following unique action during the battle.
+
+### MOVE WITH BARRICADE 1AP
+The same as the Reposition action, except the active operative can move no more than its Move stat minus 2" and cannot climb, drop, jump or use any kill team’s rules that remove it and set it back up again (e.g. HEARTHKYN SALVAGER FLY, MANDRAKE SHADOW PASSAGE).
+
+Before this operative moves, remove the portable barricade it’s connected to. After it moves, set up the portable barricade so it’s connected again, but the portable barricade cannot be set up within 2" of other equipment terrain features, access points or Accessible terrain. If this is not possible, the portable barricade is not set up again.
+
+This action is treated as a Reposition action. An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the Fall Back or Charge action.
+
+UTILITY GRENADES
+From neuro-suppressant psybombs to smoke-belching chemical charges, grenades of this sort can suppress the enemy and be the difference between life and death.
+When you select this equipment, select two utility grenades (2 smoke, 2 stun, or 1 smoke and 1 stun). Each selection is a unique action your operatives can perform, but your kill team can only perform that action a total number of times during the battle equal to your selection.
+
+### SMOKE GRENADE 1AP
+Place one of your Smoke Grenade markers within 6" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. The marker creates an area of smoke 1" horizontally and unlimited height vertically from (but not below) it.
+
+While an operative is wholly within an area of smoke, it’s obscured to operatives more than 2" from it, and vice versa. In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2" of each other
+
+In the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).
+
+An operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.
+
+### STUN GRENADE 1AP
+Select one enemy operative visible to and within 6" of this operative. That operative and each other operative within 1" of it takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, or a 2+ if it’s a valid target to this operative, subtract 1 from its APL stat until the end of its next activation.
+
+An operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.
+
+EXPLOSIVE GRENADES
+A variety of offensive grenades are employed by the forces of the 41st Millennium. These range from simple fragmentation grenades to plasma and gravitic concussion grenades, while even more exotic devices are used to crack open enemy armour.
+When you select this equipment, select two explosive grenades (2 frag, 2 krak, or 1 frag and 1 krak). Each selection is a ranged weapon your operatives can use, but your kill team can only use that weapon a total number of times during the battle equal to your selection.
+
+| NAME
+| ATK
+| HIT
+| DMG
+|
+| Frag grenade | 4
+| 4+
+| 2/4
+|
+
+WR
+|
+Range 6", Blast 2", Saturate
+|
+
+| NAME
+| ATK
+| HIT
+| DMG
+|
+| Krak grenade | 4
+| 4+
+| 4/5
+|
+
+WR
+|
+Range 6", Piercing 1, Saturate
+|
+
+BREACHING CHARGE
+This explosive device can blast a tactical insertion point through even the most formidable bulkhead or bunker wall.
+Once per battle, when a friendly operative performs the Breach action, you can use this rule. If you do, that operative can perform that action for 1 less AP (to a minimum of 1AP) as though it had the word ‘breach marker’ on its datacard.
+
+### Disable Ads
+
+E-mail:
+
+Pin code: Disable Ads
+
+Get new pin code
+
+Boosty subscribers may disable ads:
+
+1. Enter e-mail you have used to login on Boosty.
+
+2. Press Get new pin code button (if you don’t have it already)
+
+3. Enter pin code.
+
+Note that login database updated once a day. So, if you are a new booster - try tomorrow. And thank you!
+
+Killzone Floor
+
+The killzone floor is the lowest level of the killzone (i.e. the game board). Anything that’s on a marker that’s on the killzone floor is also on the killzone floor.
+
+### Reposition1AP
+
+Move the active operative up to its Move stat to a location it can be placed. This must be done in one or more straight-line increments, and increments are always rounded up to the nearest inch.
+
+It cannot move within control range of an enemy operative, unless one or more other friendly operatives are already within control range of that enemy operative, in which case it can move within control range of that enemy operative but cannot finish the move there.
+
+An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the Fall Back or Charge action.
+
+Climbing
+
+An operative must be within 1" horizontally and 3" vertically of terrain that’s visible to them to climb it. Each climb is treated as a minimum of 2" vertically (e.g. a 1" distance is treated as 2").
+
+Dropping
+
+Operatives drop down when they move off terrain or after they’ve jumped. Ignore 2" of vertical distance that they drop during each action. This means a vertical drop of 2" or less is ignored. If they drop multiple times during an action, only 2" total is ignored, not 2" from each drop.
+
+Jumping
+
+Operatives can jump from Vantage terrain higher than 2" from the killzone floor when they move off it. You can move them up to 4" horizontally from the edge when they jump, done like any other move except in one straight-line increment. The operative must then drop or climb from there.
+When jumping from Vantage terrain, if there is a terrain part such as a rampart at the edge the operative would jump from, the operative must climb it first then jump from the highest point it must climb over. When jumping to a terrain feature, you can ignore its height difference of 1" or less, including its rampart (if any). However, when jumping from a terrain feature, if it has a rampart, you must climb it first.
+
+Control Range
+
+Many rules relate to control range such as moving, fighting and using cover. Something is within an operative’s control range if it’s visible to and within 1" of that operative.
+
+Control range between operatives is mutual, therefore operatives are within each other’s control range if one of them is visible to and within 1" of the other.
+
+Operatives A and B are within each other’s control range.
+
+The terrain is within both operative B and C’s control range.
+
+Because of the terrain, operative B is not visible to operative C, and vice versa, therefore they are not within each other’s control range.
+
+Imagine control range as an area of interaction the operative has with things close to it.
+
+### Fall Back2AP
+
+The same as the Reposition action, except the active operative can move within control range of an enemy operative, but cannot finish the move there.
+
+An operative cannot perform this action unless an enemy operative is within its control range. It cannot perform this action during the same activation in which it performed the Reposition or Charge action.
+
+### Charge1AP
+
+The same as the Reposition action, except the active operative can move an additional 2".
+
+It can move, and must finish the move, within control range of an enemy operative. If it moves within control range of an enemy operative that no other friendly operatives are within control range of, it cannot leave that operative’s control range.
+
+An operative cannot perform this action while it has a Conceal order, if it’s already within control range of an enemy operative, or during the same activation in which it performed the Reposition, Dash or Fall Back action.
+
+1X PORTABLE BARRICADE
+A suppression shield with armoured feet that provides mobile cover.
+
+A portable barricade is Light, Protective and Portable terrain, except the feet which are Insignificant and Exposed. Before the battle, you can set it up wholly within your territory, on the killzone floor and more than 2" from other equipment terrain features, access points and Accessible terrain.
+
+Protective: While an operative is in cover from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).
+
+Portable: This terrain feature only provides cover while an operative is connected to it and if the shield is intervening (ignore its feet). Operatives connected to the inside of it can perform the following unique action during the battle.
+
+### MOVE WITH BARRICADE 1AP
+The same as the Reposition action, except the active operative can move no more than its Move stat minus 2" and cannot climb, drop, jump or use any kill team’s rules that remove it and set it back up again (e.g. HEARTHKYN SALVAGER FLY, MANDRAKE SHADOW PASSAGE).
+
+Before this operative moves, remove the portable barricade it’s connected to. After it moves, set up the portable barricade so it’s connected again, but the portable barricade cannot be set up within 2" of other equipment terrain features, access points or Accessible terrain. If this is not possible, the portable barricade is not set up again.
+
+This action is treated as a Reposition action. An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the Fall Back or Charge action.
+
+Piercing x
+
+The defender collects x less defence dice, e.g. Piercing 1. If the rule is Piercing Crits x, this only comes into effect if you retain any critical successes.
+
+| Engage: The operative can perform actions as normal and can counteract. |
+
+|
+
+### Shoot1AP
+
+Shoot with the active operative by following the sequence below. The active operative’s player is the attacker. The selected enemy operative’s player is the defender.
+
+An operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.
+
+Counteract
+
+When you would activate a ready friendly operative, if all your operatives are expended but your opponent still has ready operatives, you can select an expended friendly operative with an Engage order to perform a 1AP action (excluding Guard) for free. Each operative can only counteract once per turning point. That operative cannot move more than or be removed and set up more than 2" away while counteracting (this is not a change to its Move stat, and takes precedence over all other rules). Counteracting is optional, so you can choose not to. In either case, activation alternates back to your opponent afterwards.
+
+Counteracting isn’t an activation, it’s instead of activating. This difference is important; for instance, it means action restrictions won't apply.
+
+| Conceal: The operative cannot perform Shoot and Charge actions, and it cannot counteract. However, it’s not a valid target while in cover. |
+
+|
+
+Valid Target
+
+Some rules require you to select a valid target for an operative. This is most common when an operative is shooting, but some rare rules require it too.
+
+| If the intended target has an Engage order, it’s a valid target if it’s visible to the active operative. |
+
+| If the intended target has a Conceal order, it’s a valid target if it’s visible to the active operative and not in cover. |
+
+|
+
+### SMOKE GRENADE 1AP
+Place one of your Smoke Grenade markers within 6" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. The marker creates an area of smoke 1" horizontally and unlimited height vertically from (but not below) it.
+
+While an operative is wholly within an area of smoke, it’s obscured to operatives more than 2" from it, and vice versa. In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2" of each other
+
+In the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).
+
+An operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.
+
+### STUN GRENADE 1AP
+Select one enemy operative visible to and within 6" of this operative. That operative and each other operative within 1" of it takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, or a 2+ if it’s a valid target to this operative, subtract 1 from its APL stat until the end of its next activation.
+
+An operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.
+
+2X LADDERS
+Carried into battle in their compacted forms, these ladders provide a rapid route of ingress to strongholds, or access to vital vantage points.
+
+Ladders are Insignificant and Exposed terrain. Before the battle, you can set up any of them as follows:
+
+- Wholly within your territory.
+- Upright against terrain that’s at least 2" tall.
+- More than 2" from other equipment terrain features.
+- More than 1" from doors and access points.
+
+In addition, an operative can either move through ladders as if they aren’t there (but cannot finish on them), or climb them. Once per action, whenever an operative is climbing the terrain feature a ladder is placed against, treat the vertical distance as 1" if the ladder is within that operative’s control range during that entire climb. Note that if an operative then continues climbing another terrain feature during that action (including another ladder), that distance is determined as normal.
+
+Range x
+
+Only operatives within x of the active operative can be valid targets, e.g. Range 9".
+Blast x
+
+The target you select is the primary target. After shooting the primary target, shoot with this weapon against each secondary target in an order of your choice (roll each sequence separately). Secondary targets are other operatives visible to and within x of the primary target, e.g. Blast 2" (they are all valid targets, regardless of a Conceal order). Secondary targets are in cover and obscured if the primary target was.
+Saturate
+
+The defender cannot retain cover saves.
+Torrent x
+
+Select a valid target as normal as the primary target, then select any number of other valid targets within x of the first valid target, but not within control range of friendly operatives, as secondary targets, e.g. Torrent 2". Shoot with this weapon against all of them in an order of your choice (roll each sequence separately).
+
+### BREACH2AP
+Open a closed breach point thats access point is within the operative’s control range.
+
+An operative that has the word(s) ‘breach marker’, ‘grenadier’ or ‘mine’ on its datacard, or has a weapon with the Piercing 2 or Piercing Crits 2 weapon rule (excluding weapons that have the Blast or Torrent weapon rule) can perform this action for 1 less AP (to a minimum of 1AP)
+
+Roll one D6 separately for each operative that’s on the other side of the access point and has that access point within its control range: on a 4+, subtract 1 from that operative’s APL stat until the end of its next activation and inflict damage on it equal to the dice result halved (rounding up).
+
+An operative cannot perform this action while within control range of an enemy operative, or if that breach point is open. It cannot perform this action for less than 2AP during an activation/counteraction in which it performed the Charge or Shoot action (or vice versa).
+
+Contents
+Books
+Universal Equipment
+
+© Vyacheslav Maltsev 2013-2026
+

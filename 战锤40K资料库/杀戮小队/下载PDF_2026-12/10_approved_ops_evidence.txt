@@ -1,0 +1,43 @@
+来源URL: (多个，见各条)
+抓取日期: 2026-12-25
+抓取方式: 网页/PDF 原文逐字摘录，URL 与出处随条标注
+
+== 结论 ==
+12-19（Kill Team: Armageddon 发售日）之后，没有新增哈米吉多顿杀伤区的地图/任务类官方文件：
+- Approved Ops: Update Log 线上文件与本地 12-02 版逐字节一致（Content-Length=1415691，Last-Modified: 2026-11-27），其中不含任何 Armageddon/Hivesprawl 字样；该日志仅覆盖 "APPROVED OPS CARD PACK 2025 ERRATA (NOVEMBER '26)"。
+- Mission Packs Update Log 同样未变（Content-Length=1086205，Last-Modified: 2026-08-19）。
+- 下载目录（downloads_v2 API）中无晚于 09/12/2026 的任何条目；Approved Ops 相关 PDF 仅两份：Update Log [02/12/2026] 与 Approved Ops 2026 Tournament Companion [09/12/2026]，URL 均与 12-14 快照一致。
+- 哈米吉多顿的 Approved Ops 2026 地图（每杀伤区 6 张布防图）是 AO2026 卡包内容，2026-12-04 已由 WarCom 文章公布、12-05 与 Kill Team: Armageddon 同批预购、12-19 随盒发售——并非 12-19 之后的新增。
+
+== 证据 1：WarCom 文章 2026-12-04（kgxjgcwa）==
+URL: https://www.warhammer-community.com/en-gb/articles/kgxjgcwa/shake-up-your-games-with-kill-team-approved-ops-2026/
+原文（"Enter the killzone" 节，正文逐字）:
+"The new Tac Ops create some seriously cinematic moments as your asymmetric objectives clash against each other, and some kill teams may need to change their tried and tested tactics to compete in the new season. They'll have brand new terrain maps to do it in too, as the Approved Ops 2026 pack includes six killzone layouts each for Armageddon, Volkus, and Tomb World setups designed around the new objectives."
+"The Kill Team Approved Ops 2026 pack goes up for pre-order alongside Kill Team: Armageddon and the Exodite Dragon Masters kill team on Saturday."
+
+== 证据 2：Approved Ops 2026 Tournament Companion PDF（09-12，已下载存档）==
+URL: https://assets.warhammer-community.com/eng_09-12_kill_team_approved_ops_2026_key_downloads_tournament_companion-vhztk7wb6x-msxmxtfjb5.pdf
+Content-Length=9953697, Last-Modified: 2026-12-09（与 12-14 快照同一 URL，线上未变）
+原文逐字（Recommended Terrain Layouts 节）:
+"Approved Ops 2026 contains 6 terrain layouts for each killzone currently in the Kill Team product range."
+"This companion also contains 6 maps to be used with Killzone: Hivesprawl, which can be played with a Combat Patrol terrain set or half of a Battlefield Armageddon terrain set."
+注意：此处 "Battlefield Armageddon terrain set" 是 40K 大桌的 "Battlefields: Armageddon" 地形套装，与 Killzone: Armageddon 杀伤区是两个产品，不要混淆。
+该文件中 "Armageddon" 共出现 3 次：上述两句 + 赛季图 "ARMAGEDDON SEASON"（赛季时间轴图形，与 SPECTRE SQUAD / EXODITE DRAGON MASTERS / NOBZ MOB 并列）。无哈米吉多顿杀伤区的任务/地图规则文字。
+
+== 证据 3：Wahapedia Approved Ops 2026 页（含 Armageddon 地图页签）==
+URL: https://wahapedia.ru/kill-team3/the-rules/approved-ops-2026
+页面含 "Armageddon" 独立页签（6 张布防图，图片直链）:
+https://wahapedia.ru/kill-team3/img/maps/cards/2026Armageddon1.png
+https://wahapedia.ru/kill-team3/img/maps/cards/2026Armageddon2.png
+https://wahapedia.ru/kill-team3/img/maps/cards/2026Armageddon3.png
+https://wahapedia.ru/kill-team3/img/maps/cards/2026Armageddon4.png
+https://wahapedia.ru/kill-team3/img/maps/cards/2026Armageddon5.png
+https://wahapedia.ru/kill-team3/img/maps/cards/2026Armageddon6.png
+同一页还有 Volkus / Tomb World / Hivesprawl 各 6 图页签；地图为图片，无附加规则文字。
+Wahapedia 该页转录的 Tournament Companion 全文与官方 PDF 一致（含 "Approved Ops 2026 contains 6 terrain layouts for each killzone currently in the Kill Team product range."）。
+
+== 证据 4：WarCom 12-19 发售日文章 ==
+URL: https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store/
+原文逐字（Kill Team 节）:
+"We've been hunting it for a very long time, and today is the day The Red Terror emerges from its hiding place! You can also grab the Exodite Dragon Masters, and, if you're quick, there might even be a copy of the Kill Team: Armageddon boxed set waiting on the shelf."
+（仅为发售信息，无新规则。）

@@ -1,0 +1,34 @@
+来源URL: (多个，见下)
+抓取日期: 2026-12-25
+抓取方式: 失败途径记录（无原文抓取，仅记录报错）
+
+1. WarCom 下载 API 旧参数失效（已解决）
+   - POST /api/search/downloads/ {"game":"kill-team"} → HTTP 500 {"error":"Index prod_undefined does not exist"}
+   - {"index":"prod_downloads"} → 500 "Index prod_prod_downloads does not exist"（服务器自动加 prod_ 前缀）
+   - 结论：12-14 时的调用方式已失效。逆向 /_next/static/immutable/chunks/3gd2pcnaqx84g.js 得到现用参数：
+     {"index":"downloads_v2","searchTerm":"","gameSystem":"kill-team"} → 200，555 条全语言（已用此参数完成抓取）。
+   - 附带：{"index":"downloads",...}（v1 索引）仍可用但固定返回同一批 1000 条（totalHits=1789 的第二页），page/hitsPerPage 参数被服务器忽略。
+
+2. WarCom 文章搜索端点试错（已解决）
+   - POST /api/search/articles/ → 404（端点不存在）
+   - POST /api/search/news/ 各种参数 → 500 {"error":"Cannot read properties of undefined (reading 'length')"}（参数结构未逆向成功，且非必需）
+   - 正确端点：POST /api/search/ {"index":"articles","searchTerm":...,"page":0,"locale":"en-gb"}（亦支持 index=articles_date_desc）→ 200（已用）。
+
+3. WarCom 中文站（无此站点，非报错）
+   - /zh-cn/、/zh-hans/、/cn/ 前缀 → 307 跳回 /en-gb/ 后 404；页面语言链接仅 de-de/en-gb/es-es/fr-fr/it-it/ja-jp/ko-kr。
+   - 结论：WarCom 官网无中文版文章；官方简中名称只能取自官方简中 PDF（已下载）。
+
+4. Wahapedia 路径试探
+   - /kill-team3/killzones/killzone-volkus/ → 404（任务给定的路径不存在；实际为 /kill-team3/the-rules/killzones 与 /kill-team3/the-rules/volkus-compound）
+   - /kill-team3/the-rules/killzone-armageddon 与 /kill-team3/the-rules/armageddon → 404（无独立页，Armageddon 内容内嵌于 the-rules/killzones 总页）
+   - /kill-team3/ → 403（区段首页拒绝，与 12-14 记录一致；深层页 200）
+   - /sitemap.xml → 404
+   - /kill-team3/the-rules/the-missions 页 → 200 但无 Armageddon 内容（AO2026 的 Armageddon 地图在 approved-ops-2026 页）
+
+5. 网络抖动（重试后成功）
+   - POST /api/search/ 首次 HTTP=000（连接超时，exit 28）；--retry 后 200。
+   - 下载 API page0 请求一次 exit 28（传输中途超时，JSON 截断）；加大 --max-time 并 --compressed 后 200。
+   - Wahapedia 后台批量抓取中 killzones.html 一次返回不完整页面（89773 字节，缺 Searchlight/Garrisoning 等锚点），已用完整抓取（246944 字节）覆盖；其余 15 页完整。
+
+6. 本次未再尝试（上次已失败、本次亦无必要）
+   - Reddit .json / old.reddit、warhammerguild.com、1d6chan、ktdash.app、canyourollacrit.com：12-14 已记录被拒（403/000）；本轮规则原文已从官方 PDF 与 Wahapedia 取得，无社区转述需求，故未重试。
