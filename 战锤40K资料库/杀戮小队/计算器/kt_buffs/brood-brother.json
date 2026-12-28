@@ -1,0 +1,684 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "brood-brother",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "全队默认单射；领军的族长之拳双射见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": [
+          "brood-brother:primus"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "Fist of the Patriarch: This operative can either perform two Shoot or two Fight actions during its activation.",
+      "anchor": "kt_data/official/brood-brother.txt:333",
+      "note": "族长之拳（能力名）：领军可双射或双近战（二选一）。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "brood-brother:crossfire-reroll",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "CROSSFIRE",
+        "name_zh": "交叉火力",
+        "anchor": "kt_data/official/brood-brother.txt:432"
+      },
+      "text_en": "Whenever a friendly BROOD BROTHER operative is shooting against, fighting against or retaliating against an enemy operative that has any of your Crossfire tokens, you can remove any of those tokens. For each that you do, you can re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "crossfire",
+          "prompt": "目标身上是否有交叉火力（Crossfire）指示物？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "crossfire_tokens",
+              "min": 2,
+              "prompt": "是否移除两枚交叉火力指示物（目标身上至少两枚）？"
+            }
+          ],
+          "effect": {
+            "reroll_one": 2
+          },
+          "note": "移除两枚：重投两颗攻击骰"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每移除一枚换一次重投，由玩家择量）"
+      },
+      "timing": "射击目标带有交叉火力指示物时（掷攻击骰后）",
+      "notes": "指示物值 1 与 2（令牌指南），一名特工可积多枚；移除数量用 --res crossfire_tokens=N 表达——未提供 --res 时本条进待确认（'假设成立'按变体 1＝移除两枚给数），--res crossfire_tokens=1 才按基础效果重投 1 颗。近战与反击分支不建模。指示物的获得见 brood-brother:crossfire-gain 与两条选指条目。"
+    },
+    {
+      "id": "brood-brother:crossfire-gain",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "CROSSFIRE",
+        "name_zh": "交叉火力",
+        "anchor": "kt_data/official/brood-brother.txt:427"
+      },
+      "text_en": "Whenever a friendly BROOD BROTHER operative is shooting against or fighting against an enemy operative, after resolving all of your attack dice, if that enemy operative isn’t incapacitated it gains one of your Crossfire tokens.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击/近战结算完全部攻击骰后",
+      "notes": "标记经济条目：结算后目标未失能则获得一枚交叉火力指示物（本序列不生效，供后续序列 brood-brother:crossfire-reroll 使用）。"
+    },
+    {
+      "id": "brood-brother:coordinate-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Coordinate",
+        "name_zh": "协同",
+        "anchor": "kt_data/official/brood-brother.txt:56"
+      },
+      "text_en": "Coordinate: STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative to gain one of your Crossfire tokens.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "brood-brother:commander"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（战略诡计，指挥官须在场）"
+      },
+      "timing": "第一转折点战略阶段选定一名敌军特工时",
+      "notes": "前置选指条目：给一名敌军特工一枚交叉火力指示物；重投效果由 brood-brother:crossfire-reroll 承载（target_token crossfire）。原文未写选择时点，战略诡计在战略阶段使用。"
+    },
+    {
+      "id": "brood-brother:lookout-setup",
+      "source": {
+        "type": "equipment",
+        "name_en": "LOOKOUT",
+        "name_zh": "警戒守望",
+        "anchor": "kt_data/official/brood-brother.txt:683"
+      },
+      "text_en": "STRATEGIC GAMBIT. Select one enemy operative visible to a friendly BROOD BROTHER operative to gain one of your Crossfire tokens.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "lookout",
+        "prompt": "是否选派了〈警戒守望〉（并以此战略诡计标记了一名敌军特工）？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（战略诡计）"
+      },
+      "timing": "战略阶段选定一名对己方可见的敌军特工时",
+      "notes": "前置选指条目：给一名对任一己方裔兵可见的敌军特工一枚交叉火力指示物；重投效果由 brood-brother:crossfire-reroll 承载。"
+    },
+    {
+      "id": "brood-brother:embedded",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "EMBEDDED",
+        "name_zh": "驻防",
+        "anchor": "kt_data/official/brood-brother.txt:519"
+      },
+      "text_en": "Whenever an enemy operative is shooting a friendly BROOD BROTHER operative, if you can retain any cover saves as a result of Heavy terrain, you can retain one additional cover save.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_cover_terrain",
+          "v": "heavy"
+        }
+      ],
+      "effect": {
+        "cover_save_add": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "被射击、借重型地形保留掩体豁免时",
+      "notes": "只在能借重型地形保留至少一个掩体豁免时生效（不在掩体或借轻型地形时无效）。队伍组建时可用选派名额（至多三条）把本计谋整场降为0CP（费用换算见 not_for_shooting 未列，组建层）。"
+    },
+    {
+      "id": "brood-brother:psiren-caster",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Psiren Caster",
+        "name_zh": "教条传播器",
+        "anchor": "kt_data/official/brood-brother.txt:12"
+      },
+      "text_en": "Whenever a friendly BROOD BROTHER operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of this operative, you can re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_6_of_agitator",
+          "prompt": "目标是否在煽动者（AGITATOR，教条传播器持有者）6 寸内？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "目标在煽动者 6 寸内时掷攻击骰后",
+      "notes": "己方任何裔兵特工对 6 寸内目标射击均可重投一颗攻击骰（原文 you can）。近战与反击分支不建模。"
+    },
+    {
+      "id": "brood-brother:grenadier-hit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/official/brood-brother.txt:110"
+      },
+      "text_en": "Grenadier: This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "brood-brother:sapper"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该工程兵用战术手雷/爆破手雷射击时",
+      "notes": "用战术手雷（frag）或爆破手雷（krak）时命中属性+1；使用手雷不计入手雷的限次。数据集正文缺 '(see universal equipment)' 字样（见报告'数据集异常'），本条按官方原文登记。"
+    },
+    {
+      "id": "brood-brother:idolisation",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "IDOLISATION",
+        "name_zh": "崇拜",
+        "anchor": "kt_data/official/brood-brother.txt:595"
+      },
+      "text_en": "Use this firefight ploy when a friendly BROOD BROTHER operative (excluding LEADER) within 6\" of a friendly BROOD BROTHER LEADER or BROOD BROTHER ICONWARD operative is shooting, fighting or retaliating, in the Roll Attack Dice step. You can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "LEADER",
+            "ICONWARD"
+          ],
+          "v": 6
+        },
+        {
+          "k": "custom",
+          "name": "shooter_not_leader",
+          "prompt": "射击的特工是否不带领袖（LEADER）关键词？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "掷攻击骰步骤（掷骰后择一效果）",
+      "notes": "效果二选一：①保留一颗失败骰为普成（词表无对应键，只列不算——见报告'引擎词表缺口'）②保留一颗普成为暴成（promote_crit，本条建模；引擎按一颗普成保留为暴成）。friendly_within 不含射手自身；领袖/持徽手 6 寸内才可用。friendly_within 谓词按引擎口径含可见性，原文只写距离（within 6\"）无可见性要求——领袖/持徽手在掩体后 6 寸内（不可见）时按原文仍有效，本登记会漏算（谓词通用口径，blooded:gruelling-disciplinarian、novitiates:glorious-hymnal 同）。近战与反击分支不建模。"
+    },
+    {
+      "id": "brood-brother:cult-talisman",
+      "source": {
+        "type": "equipment",
+        "name_en": "CULT TALISMAN",
+        "name_zh": "教派护符",
+        "anchor": "kt_data/official/brood-brother.txt:671"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly BROOD BROTHER operative (excluding PATRIARCH), in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "BROODGUARD",
+          "PSYCHIC FAMILIAR"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "cult-talisman",
+        "prompt": "是否选派了〈教派护符〉？（族长除外，其余特工均受益）"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰时",
+      "notes": "掷防御骰后把一颗普成保留为暴成（暴成的格挡可挡普伤）；适用对象用关键词表达：除族长外的裔兵特工均带 BROODGUARD 或 PSYCHIC FAMILIAR（占星师/族长/领军为 BROODCOVEN，被排除）。"
+    },
+    {
+      "id": "brood-brother:spiritual-leader",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Spiritual Leader",
+        "name_zh": "精神领袖",
+        "anchor": "kt_data/official/brood-brother.txt:284"
+      },
+      "text_en": "Spiritual Leader: STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following for friendly BROOD BROTHER operatives to have until the end of the turning point or until this operative is incapacitated (whichever comes first):\n• You can ignore any changes to friendly BROOD BROTHER operatives’ stats from being injured (including their weapons’ stats).\n• You can ignore any changes to the APL stat of friendly BROOD BROTHER operatives.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "choice": {
+        "group": "spiritual_leader",
+        "name": "ignore-injured",
+        "prompt": "本转折点'精神领袖'战略诡计选的是'无视重创属性改变'分支吗？（效果至转折点结束或占星师失能）"
+      },
+      "tier": "T2",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每转折点一次（战略诡计，占星师须在场）"
+      },
+      "timing": "战略阶段启动，持续整转折点",
+      "notes": "分支择一：①无视重创属性改变（含武器属性）＝ignore_injured，本条建模，与核心'已重创命中恶化1'不叠加；按 deathwatch:know-no-fear 先例以 flag injured 作为条目级共同前提（未重创时本条无作用）；②无视APL属性改变（不建模，见 not_for_shooting）。效果至转折点结束或占星师失能（先到者）——后者由调用方把握。11月勘误删去旧第一条款'射击裔兵时无视穿刺'，现行卡片已无该条款。"
+    },
+    {
+      "id": "brood-brother:alpha-predator",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Alpha Predator",
+        "name_zh": "顶尖掠食者",
+        "anchor": "kt_data/official/brood-brother.txt:356"
+      },
+      "text_en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "brood-brother:patriarch"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "原文只写 ignore the Piercing weapon rule；按本库登记惯例（见 deathwatch:storm-shield），穿刺（Piercing x）与穿暴（Piercing Crits x）视为同一'穿刺'规则族，引擎键同时无视穿刺与穿暴，饱和照常。同条目的双激活与移动/AP上限不建模。"
+    },
+    {
+      "id": "brood-brother:monster-brute",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Monster",
+        "name_zh": "怪物",
+        "anchor": "kt_data/official/brood-brother.txt:365"
+      },
+      "text_en": "Monster: This operative cannot use any weapons that aren’t on its datacard, or perform unique actions (excluding Into Shadow and Mind Control). Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "brood-brother:patriarch"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "怪物规则中的粗野条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体，可因此被选中，掩体豁免照常保留。其余条款（不能用数据卡外武器、限独特行动）为武器/行动可用性限制，引擎不建模。"
+    },
+    {
+      "id": "brood-brother:small-conceal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Small",
+        "name_zh": "小型",
+        "anchor": "kt_data/official/brood-brother.txt:392"
+      },
+      "text_en": "Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "brood-brother:psychic-familiar"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其 2 寸内例外（合法性层只列不算）。其余条款（不能用数据卡外武器、限独特行动、撤退省1AP）不建模。"
+    },
+    {
+      "id": "brood-brother:resilient",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Resilient",
+        "name_zh": "坚韧",
+        "anchor": "kt_data/official/brood-brother.txt:172"
+      },
+      "text_en": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "brood-brother:veteran"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时",
+      "notes": "每颗普伤≥3 的骰各减 1（scope each，不限次）；暴伤不减。近战分支不建模。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Devoted",
+      "why": "近战/反击时无视一颗普成对自己的伤害（对刀不验收）"
+    },
+    {
+      "name_en": "Cult Icon",
+      "why": "4寸内标识控制时己方争夺APL总视作+1（标识层）"
+    },
+    {
+      "name_en": "Broodmind Devotion",
+      "why": "6寸内友方裔兵失能前可免费执行1AP行动（可为射击，属濒死例外行动，激活层不建模；不能选近战与炸弹）"
+    },
+    {
+      "name_en": "Assassin",
+      "why": "隐蔽命令下可冲锋（移动层）"
+    },
+    {
+      "name_en": "Counterattack",
+      "why": "近战/反击中对方每结算一颗普成对该敌军造1伤（对刀不验收）"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "3寸内友方免失能（留1血）＋免费冲刺＋双方APL-1（激活/回血层，非射击序列）"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "回2D3血（不进射击序列）"
+    },
+    {
+      "name_en": "Final Defiance",
+      "why": "失能移出前免费执行炸弹独特行动（非射击序列）"
+    },
+    {
+      "name_en": "EXPLOSIVES",
+      "why": "布设/起爆炸弹，2寸内2D6伤害（非射击序列伤害）"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "武器可用性限制：隐匿狙击档案仅限本场第一次射击行动使用——引擎无'本场首次'武器限制键（见报告'引擎词表缺口'）"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "激活顺序条款（列兵/使魔耗尽后连锁激活）"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加友军裔兵APL 1（APL增减只列不算）"
+    },
+    {
+      "name_en": "JAM",
+      "why": "干扰敌军激活/行动顺序（激活层）"
+    },
+    {
+      "name_en": "Elusive",
+      "why": "敌控制范围内可执行任务行动、穿越敌军等（移动/任务层）"
+    },
+    {
+      "name_en": "TELEPATHIC OVERLOAD",
+      "why": "APL-1（APL增减只列不算）"
+    },
+    {
+      "name_en": "MENTAL ONSLAUGHT",
+      "why": "灵能直接伤害（2/4伤+对APL检定追加），非射击序列"
+    },
+    {
+      "name_en": "MIND CONTROL",
+      "why": "夺取敌军控制权并使其执行行动（控制/激活层；每场一次）"
+    },
+    {
+      "name_en": "Mastermind",
+      "why": "先攻掷骰加值/重掷（先攻层）"
+    },
+    {
+      "name_en": "INTO SHADOW",
+      "why": "族长 1AP 改变自身命令（命令变更层，对射击序列无数值影响）"
+    },
+    {
+      "name_en": "CONSPIRE",
+      "why": "获得1CP（费用经济）"
+    },
+    {
+      "name_en": "Spiritual Leader（APL分支）",
+      "why": "分支②'无视APL属性改变'（APL增减只列不算；重创分支已另立条目 brood-brother:spiritual-leader）"
+    },
+    {
+      "name_en": "CULT DEVOTION",
+      "why": "近战/反击失能时掷D6换补刀（对刀不验收）"
+    },
+    {
+      "name_en": "PERVASIVE",
+      "why": "每次激活可无视一次攀爬的前2寸垂直距离（移动层）"
+    },
+    {
+      "name_en": "UPRISING",
+      "why": "交战命令激活后第一次射击/近战时，指示物改为选中时立即给予（原为结算后给予）——指示物发放时点变化，使同一激活的第二次射击即可用指示物；不建模时点差"
+    },
+    {
+      "name_en": "UNQUESTIONING LOYALTY",
+      "why": "目标调换（合法性层，词表无对应键）：领袖被选为射击/近战目标时可改选3寸内另一名可见裔兵（即使本不合法）；射击分支中替身只在原目标处于掩体/被遮挡时同样视为如此；对爆炸/洪流武器无效果；老兵'护卫'可使本计谋对指定裔兵0CP"
+    },
+    {
+      "name_en": "RUTHLESS COORDINATION",
+      "why": "遮挡/掩体判定改从另一名双方均可见的裔兵视角判定（词表无对应键；官方问答：烟雾类规则在该场景无效）；制高点加成不随移"
+    },
+    {
+      "name_en": "INSIDIOUS",
+      "why": "激活之间免费冲刺（移动层；第一转折点不可用）"
+    },
+    {
+      "name_en": "COVERT GUISES",
+      "why": "第一转折点空投区内的裔兵免费重新部署（移动层）"
+    },
+    {
+      "name_en": "CULT KNIVES",
+      "why": "只给裔兵一把近战武器教派利刃3/4（对刀不验收）"
+    },
+    {
+      "name_en": "队伍选派名额换0CP计谋",
+      "why": "组建层：至多三次用选派名额把一条裔兵计谋整场降为0CP（'相当于'名额照算）；已按1CP登记的计谋条目不改数值"
+    }
+  ]
+}

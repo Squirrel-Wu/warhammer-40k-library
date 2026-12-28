@@ -1,0 +1,987 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "blooded",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "blooded:blooded-token-accurate",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "BLOODED",
+        "name_zh": "浴血者",
+        "anchor": "kt_data/official/blooded.txt:323"
+      },
+      "text_en": "Whenever a friendly BLOODED operative has one of your Blooded tokens, its weapons have the Accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE OF THE GODS, you can retain one of your normal successes as a result of the Accurate 1 weapon rule as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "has_blooded_token",
+          "prompt": "该特工是否拥有一个浴血（Blooded）指示物？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "拥有指示物的特工执行射击动作时",
+      "notes": "精准 1＝可重投一颗攻击骰，拥有指示物即无条件适用（本条只承载精准 1；注视下的升暴另立 blooded:blooded-token-promote-crit）。指示物来源：每战略阶段准备步骤、每次转折点首次击杀敌军、每次转折点己方特工在敌军 6 寸内失能各得 1 枚，另可经战略诡计分派（标记经济，见 not_for_shooting）。"
+    },
+    {
+      "id": "blooded:blooded-token-promote-crit",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "BLOODED — Gaze promotion",
+        "name_zh": "浴血者：注视升暴",
+        "anchor": "kt_data/official/blooded.txt:323"
+      },
+      "text_en": "Whenever a friendly BLOODED operative has one of your Blooded tokens, its weapons have the Accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE OF THE GODS, you can retain one of your normal successes as a result of the Accurate 1 weapon rule as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "has_blooded_token",
+          "prompt": "该特工是否拥有一个浴血（Blooded）指示物？"
+        },
+        {
+          "k": "flag",
+          "name": "under_gaze",
+          "prompt": "该特工是否处于神明注视（GAZE OF THE GODS）下？"
+        },
+        {
+          "k": "custom",
+          "name": "accurate_retained_normal",
+          "prompt": "本序列是否因精准 1 重投并保留过普成（注视下的升暴只作用于该骰）？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "ambiguity": true,
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "拥有指示物且处于注视下的特工执行射击动作时",
+      "notes": "升暴两读：(a) 窄读（本登记）——只允许'作为精准 1 结果保留的那颗普成'改留为暴成（原文 as a result of the Accurate 1 weapon rule，RAW 326–329），故三个前提齐备才适用：序列内没用精准 1 重投保留普成时本条完全不适用；(b) 宽读（引擎 promote_crit 原生口径）——无条件把一颗普成保留为暴成。有精准保留骰时两读数值等价；若按宽读注入则高估上界＝全额升暴收益（实例 bl:gunner 熔枪 vs kas:gunner 6 寸：+16.67pp，因重投骰 4+ 保留为普成概率约 1/2，期望高估约 +8pp 量级）。与精准 1 条（blooded:blooded-token-accurate）配套；注视来源：阵营规则战略诡计（4 名以上特工有指示物时可指定一人，至转折点结束）、首领'强权领导'（见 blooded:lead-with-strength）、神射手'低语于血中之名'（见 blooded:a-name-whispered-promote-crit 配套说明）。"
+    },
+    {
+      "id": "blooded:lead-with-strength",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Lead With Strength",
+        "name_zh": "强权领导",
+        "anchor": "kt_data/official/blooded.txt:11"
+      },
+      "text_en": "Whenever this operative has one of your Blooded tokens or is wholly within your opponent’s territory, treat it as if it’s under the GAZE OF THE GODS.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-chieftain"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "has_blooded_token",
+              "prompt": "该特工是否拥有一个浴血（Blooded）指示物？"
+            },
+            {
+              "k": "custom",
+              "name": "accurate_retained_normal",
+              "prompt": "本序列是否因精准 1 重投并保留过普成（注视下的升暴只作用于该骰）？"
+            }
+          ],
+          "effect": {
+            "promote_crit": true
+          },
+          "note": "拥有指示物：视同处于神明注视下；有指示物即有精准 1，升暴只作用于精准 1 保留的那颗普成"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "wholly_in_opponent_territory",
+              "prompt": "该特工是否完全位于对手领地内？"
+            }
+          ],
+          "effect": {},
+          "note": "完全位于对手领地内：视同处于神明注视下；无指示物时无精准 1、升暴无可作用之骰，射击数值收益为零（注视另有名誉时刻 APL 收益，只列不算）"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该首领执行射击动作时",
+      "notes": "两前提为或（互斥变体，都不成立则无效果）。注视的射击收益（精准 1 普成改留暴成）仅当与指示物（精准 1）并存时才有：无指示物的首领即使被视同注视，也没有可升暴之骰，领地分支对射击数值收益为零。升暴变体另加'本序列因精准 1 重投并保留过普成'条件——原文限'作为精准 1 结果保留的那颗普成'（RAW 326–329），有精准保留骰时引擎 promote_crit 与之等价。注视还使'名誉时刻'计谋可用（只加 APL，见 not_for_shooting）。"
+    },
+    {
+      "id": "blooded:a-name-whispered-in-blood",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "A Name Whispered In Blood",
+        "name_zh": "低语于血中之名",
+        "anchor": "kt_data/official/blooded.txt:195"
+      },
+      "text_en": "A Name Whispered In Blood: STRATEGIC GAMBIT in the first turning point. Select one enemy operative. Whenever this operative is shooting that enemy operative, treat this operative as if it has one of your Blooded tokens and is under the GAZE OF THE GODS.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-sharpshooter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "whispered_in_blood_target",
+          "prompt": "目标是否为'低语于血中之名'战略诡计选定的敌军特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（限第一转折点启动，战略诡计）"
+      },
+      "timing": "该神射手射击被选定目标时",
+      "notes": "视同拥有指示物且处于注视下：本条只承载精准 1（拥有指示物即无条件）；注视下的升暴另立 blooded:a-name-whispered-promote-crit。原文未写效果结束时点，按诡计选定后常驻理解（对选定目标的全部射击），duration=battle 使双射两发均计入。"
+    },
+    {
+      "id": "blooded:a-name-whispered-promote-crit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "A Name Whispered In Blood — Gaze promotion",
+        "name_zh": "低语于血中之名：注视升暴",
+        "anchor": "kt_data/official/blooded.txt:195"
+      },
+      "text_en": "A Name Whispered In Blood: STRATEGIC GAMBIT in the first turning point. Select one enemy operative. Whenever this operative is shooting that enemy operative, treat this operative as if it has one of your Blooded tokens and is under the GAZE OF THE GODS.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-sharpshooter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "whispered_in_blood_target",
+          "prompt": "目标是否为'低语于血中之名'战略诡计选定的敌军特工？"
+        },
+        {
+          "k": "custom",
+          "name": "accurate_retained_normal",
+          "prompt": "本序列是否因精准 1 重投并保留过普成（注视下的升暴只作用于该骰）？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "ambiguity": true,
+      "tier": "T2",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "随 blooded:a-name-whispered-in-blood 使用（每场一次，限第一转折点）"
+      },
+      "timing": "该神射手射击被选定目标、且本序列有精准 1 保留的普成时",
+      "notes": "升暴两读同 blooded:blooded-token-promote-crit：窄读（本登记）只作用于'作为精准 1 结果保留的那颗普成'，序列内没有精准保留骰时本条完全不适用；宽读（引擎口径）无条件一颗、高估上界＝全额升暴收益。视同注视的升暴以'视同拥有指示物'带来的精准 1 为前提（精准 1 见 blooded:a-name-whispered-in-blood）。"
+    },
+    {
+      "id": "blooded:reckless-aspirant",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "RECKLESS ASPIRANT",
+        "name_zh": "鲁莽进取",
+        "anchor": "kt_data/official/blooded.txt:377"
+      },
+      "text_en": "Whenever a friendly BLOODED operative that’s wholly within your opponent’s territory and doesn’t have one of your Blooded tokens is shooting or fighting, its weapons have the Accurate 1 weapon rule. Whenever a friendly BLOODED operative that has one of your Blooded tokens is wholly within your opponent’s territory, its weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "wholly_in_opponent_territory",
+          "prompt": "该特工是否完全位于对手领地内？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "wholly_in_opponent_territory",
+              "prompt": "该特工是否完全位于对手领地内？"
+            },
+            {
+              "k": "flag",
+              "name": "has_blooded_token",
+              "prompt": "该特工是否拥有一个浴血（Blooded）指示物？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "punishing"
+            ]
+          },
+          "note": "领地内且有指示物：惩戒（两分支按有无指示物对同一特工互斥；矛盾输入时程序取首个全真变体＝惩戒）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "wholly_in_opponent_territory",
+              "prompt": "该特工是否完全位于对手领地内？"
+            },
+            {
+              "k": "custom",
+              "name": "no_blooded_token",
+              "prompt": "该特工是否没有浴血（Blooded）指示物？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 1
+              }
+            ]
+          },
+          "note": "领地内且无指示物：精准 1"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "战略阶段启动后，完全位于对手领地内的特工射击时",
+      "notes": "两分支按'有无指示物'对同一特工互斥。变体各自带完整前提（领地＋指示物状态）：领地未知时两变体皆未知、整条进待确认（不注入）；指示物未知时同样进待确认——不作兜底假设。矛盾输入（同时声明有与无指示物）时程序取首个全真变体＝惩戒，不会叠加。惩戒＝普成砍穿伤害+1；精准 1＝可重投一颗攻击骰。近战分支不建模。"
+    },
+    {
+      "id": "blooded:malevolent-grit",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "MALEVOLENT GRIT",
+        "name_zh": "歹毒勇气",
+        "anchor": "kt_data/official/blooded.txt:391"
+      },
+      "text_en": "Whenever an operative is shooting a friendly BLOODED operative that has one of your Blooded tokens or is wholly within your opponent’s territory, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "has_blooded_token",
+              "prompt": "被射击的特工是否拥有一个浴血（Blooded）指示物？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "被射特工拥有指示物"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "wholly_in_opponent_territory",
+              "prompt": "被射击的特工是否完全位于你的对手的领地内？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "被射特工完全位于对手领地内（即我方领地）"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "掷防御骰后",
+      "notes": "两前提为或（互斥变体，都不成立则无效果）：拥有指示物，或完全位于对手领地内。"
+    },
+    {
+      "id": "blooded:glory-kill",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "GLORY KILL",
+        "name_zh": "荣耀击杀",
+        "anchor": "kt_data/official/blooded.txt:415"
+      },
+      "text_en": "Select one enemy operative. Until the end of the turning point, whenever a friendly BLOODED operative is shooting against, fighting against or retaliating against that enemy operative, that shooting, fighting or retaliating operative’s weapons have the Ceaseless weapon rule, or Relentless if it has one of your Blooded tokens.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "glory_kill",
+          "prompt": "目标是否为本转折点'荣耀击杀'战略计谋选定的敌军特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "has_blooded_token",
+              "prompt": "射击的特工是否拥有一个浴血（Blooded）指示物？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "射手拥有指示物：不懈改为无情"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "战略阶段启动后射击被选定目标时",
+      "notes": "官方勘误段（PREVIOUS ERRATAS）把首句改为 Select one enemy operative visible to a friendly BLOODED operative.，而现行卡片正文与数据集均为无可见性前提的旧文——按现行卡片正文登记（选择不要求可见性），出入见报告。不懈＝重投失败面中计数最大那一面的全部骰；无情＝重投全部失败骰。近战与反击分支不建模。"
+    },
+    {
+      "id": "blooded:callous-disregard",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "CALLOUS DISREGARD",
+        "name_zh": "冷漠无情",
+        "anchor": "kt_data/official/blooded.txt:461"
+      },
+      "text_en": "Use this firefight ploy when a friendly BLOODED operative performs the Shoot action and you’re selecting a valid target. Having other friendly BLOODED operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected. Until the end of that action, whenever you discard an attack dice as a fail, inflict damage equal to the dice result on one friendly operative of your choice within control range of the target.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "执行射击行动选择有效目标时",
+      "notes": "合法性层只列不算：敌方特工控制范围内有其他己方浴血特工，不妨碍该敌军被选中（核心规则本会禁止）。后半段'弃失败攻击骰时对目标控制范围内一名己方特工造等同骰面的伤害'为自伤代价层（原文为陈述式 inflict，无 must），词表无对应键，只列不算（引擎不计自伤）。"
+    },
+    {
+      "id": "blooded:sinister-trophies",
+      "source": {
+        "type": "equipment",
+        "name_en": "SINISTER TROPHIES",
+        "name_zh": "阴森战利品",
+        "anchor": "kt_data/official/blooded.txt:482"
+      },
+      "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly BLOODED operative that has one of your Blooded tokens and is within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "has_blooded_token",
+          "prompt": "被射击的特工是否拥有一个浴血（Blooded）指示物？"
+        },
+        {
+          "k": "target_within",
+          "v": 2
+        }
+      ],
+      "effect": {
+        "deny_attacker_reroll_results": [
+          1
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "sinister-trophies",
+        "prompt": "是否选派了〈阴森战利品〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方掷攻击骰后（掷 1 的骰不能重投）",
+      "notes": "原文 'is within 2\" of it'＝被射特工在射击它的敌军特工 2 寸内（it 指先行词 enemy operative；距离对称，target_within 表达）。近战与反击分支不建模。"
+    },
+    {
+      "id": "blooded:gruelling-disciplinarian",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Gruelling Disciplinarian",
+        "name_zh": "严苛纪律",
+        "anchor": "kt_data/official/blooded.txt:100"
+      },
+      "text_en": "• Whenever a friendly BLOODED operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).\n• Whenever a friendly BLOODED operative is activated within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured until the end of its activation (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "friendly_within",
+              "keywords_any": [
+                "ENFORCER"
+              ],
+              "v": 6
+            }
+          ],
+          "effect": {
+            "ignore_injured": true
+          },
+          "note": "执行射击时在执行者（ENFORCER）6 寸内（常驻条款）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "activated_within_6_of_enforcer",
+              "prompt": "该特工本激活是否在执行者 6 寸内被激活（效果持续到激活结束）？"
+            }
+          ],
+          "effect": {
+            "ignore_injured": true
+          },
+          "note": "本激活中在执行者 6 寸内被激活：即使其后离开 6 寸也有效至激活结束"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "已重创的特工执行射击动作时",
+      "notes": "两前提为或（互斥变体）。'无视重创带来的属性改变（含武器属性）'＝ignore_injured，与核心规则'已重创命中恶化1'不叠加（引擎键直接处理）；按 deathwatch:know-no-fear 先例以 flag injured 作为条目级共同前提（未重创时本条无作用）。第二条款只在被激活时判定一次位置。friendly_within 谓词按引擎口径含可见性，原文两条款只写距离（within 6\" of this operative）无可见性要求——执行者在掩体后 6 寸内（不可见）时按原文仍有效，本登记会漏算（谓词通用口径，brood-brother:idolisation、novitiates:glorious-hymnal 同）。"
+    },
+    {
+      "id": "blooded:camo-cloak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Camo Cloak",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/official/blooded.txt:191"
+      },
+      "text_en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-sharpshooter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "cover_save_add": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "与制高点的掩体豁免改善不叠加。只在本来就能保留至少一个掩体豁免时生效（被饱和剥光或不在掩体中无效）。"
+    },
+    {
+      "id": "blooded:grenadier-hit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/official/blooded.txt:62"
+      },
+      "text_en": "Grenadier: This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-brimstone-grenadier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该硫磺掷弹兵用战术手雷/爆破手雷射击时",
+      "notes": "用战术手雷（frag）或爆破手雷（krak）时命中属性+1；使用手雷不计入手雷的限次（组建层备注）。"
+    },
+    {
+      "id": "blooded:tough",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Tough",
+        "name_zh": "强韧",
+        "anchor": "kt_data/official/blooded.txt:271"
+      },
+      "text_en": "Whenever this operative is fighting or retaliating, or an operative is shooting it, Normal Dmg of 3 or more inflicts 1 less damage on it. This isn’t cumulative with the Fortified STIMM rule (see CORPSEMAN).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-thug"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算防御骰/伤害时",
+      "notes": "每颗普伤≥3 的骰各减 1（scope each，不限次）；暴伤不减。原文明示与'坚固（Fortified）兴奋剂'不叠加——两者同型效果并存时调用方需择一，引擎不建模互斥。近战分支不建模。"
+    },
+    {
+      "id": "blooded:shielding",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shielding",
+        "name_zh": "架盾",
+        "anchor": "kt_data/official/blooded.txt:255"
+      },
+      "text_en": "Whenever this operative is activated, you can use this rule. If you do, until the start of this operative’s next activation:\n• Subtract 2\" from its Move stat.\n• Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blooded:traitor-trench-sweeper"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "shielding_active",
+          "prompt": "战壕清理者本次激活是否启用了'架盾'（效果到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "fails"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次激活可选择启用一次（免费，效果到下次激活开始）"
+      },
+      "timing": "效果期内被射击掷防御骰后",
+      "notes": "'可重投任意颗防御骰'按重投全部失败骰建模（def_reroll fails）。移动-2寸不建模。"
+    },
+    {
+      "id": "blooded:brute-ogryn",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Brute",
+        "name_zh": "粗野",
+        "anchor": "kt_data/official/blooded.txt:234"
+      },
+      "text_en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "blooded:traitor-ogryn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "减益型条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体——可因此被选中（若可见），但掩体豁免（若有）照常保留、不剥。重型地形掩护不受影响。"
+    },
+    {
+      "id": "blooded:stimm-fortified",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "STIMM Rules — Fortified",
+        "name_zh": "兴奋剂规则：坚固",
+        "anchor": "kt_data/official/blooded.txt:137"
+      },
+      "text_en": "• Fortified: Whenever an attack dice inflicts damage of 3 or more on the operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "choice": {
+        "group": "stimm",
+        "name": "fortified",
+        "prompt": "哪名特工获得了'坚固（Fortified）'兴奋剂？（只作用于该特工）"
+      },
+      "setup": [
+        "blooded:stimms-setup",
+        "blooded:regular-dosage"
+      ],
+      "tier": "T4",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（授予后整场有效；每项兴奋剂对每名特工每场限一次）"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "每颗伤害≥3 的攻击骰掷一颗 D6，5+ 则该骰伤害减 1（普伤暴伤均算，原文 an attack dice）。原文 for the battle→duration battle（双射两发都算）。与'强韧'（暴徒）原文明示不叠加。recipient 为战中选择，applies 置空由 choice 问答指名；无 setup 链时也可由'常规剂量'（部署时）授予。"
+    },
+    {
+      "id": "blooded:stimms-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "STIMMS",
+        "name_zh": "兴奋剂",
+        "anchor": "kt_data/official/blooded.txt:83"
+      },
+      "text_en": "STIMMS 1AP\nSelect one friendly BLOODED operative within this operative’s control range, then select the Rejuvenated STIMM rule, or one other STIMM rule for that operative to have for the battle. You cannot select each STIMM rule for each operative more than once per battle.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "blooded:traitor-corpseman"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每项兴奋剂对每名特工每场限一次"
+      },
+      "timing": "尸人执行兴奋剂独特行动时",
+      "notes": "前置动作条目：选定控制范围内一名己方浴血特工并授予一项兴奋剂（整场有效）。数值效果由 blooded:stimm-fortified 承载（经 setup 关联）；'狂怒（Enraged）'只给近战武器无情（不建模）；'焕新（Rejuvenated）'为回血（不建模）。不能在敌控制范围内执行。"
+    },
+    {
+      "id": "blooded:regular-dosage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Regular Dosage",
+        "name_zh": "常规剂量",
+        "anchor": "kt_data/official/blooded.txt:128"
+      },
+      "text_en": "Regular Dosage: At the end of the Select Operatives step, if this operative is selected for deployment, you can select one other friendly BLOODED operative to gain one STIMM rule for the battle (excluding Rejuvenated).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "blooded:traitor-corpseman"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（部署选派时）"
+      },
+      "timing": "选派特工步骤结束时（战前）",
+      "notes": "战前选派条目：若尸人被选派上场，可让另一名己方浴血特工获得一项兴奋剂（不含焕新），整场有效。数值效果由 blooded:stimm-fortified 承载。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "BLOODED（指示物获得与战略诡计分派）",
+      "why": "标记经济：每战略阶段准备步骤、每次转折点首次击杀敌军、每次转折点己方特工在敌军6寸内失能各得1枚；战略诡计可分派指示物并在4枚以上时指定一人处于神明注视（至转折点结束）；对射击的数值加成由 blooded:blooded-token-accurate 承载"
+    },
+    {
+      "name_en": "Blooded Icon",
+      "why": "6寸内己方特工失能时回收其指示物（标记经济）"
+    },
+    {
+      "name_en": "Explosive Demise",
+      "why": "失能移出前对2寸内可见敌军造D3+2伤（未用过魔化炸弹则D6+2），非射击序列"
+    },
+    {
+      "name_en": "Unholy Sustenance",
+      "why": "近战/反击击杀时回D3伤（对刀不验收）"
+    },
+    {
+      "name_en": "* Blood Offering",
+      "why": "近战首砍穿获得浴血指示物（对刀不验收，标记经济）"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加友军APL 1（APL增减只列不算）"
+    },
+    {
+      "name_en": "SACRILEGIOUS ACTUATION",
+      "why": "获得一枚浴血指示物（标记经济）"
+    },
+    {
+      "name_en": "Wretched",
+      "why": "隐蔽命令下可冲锋＋近战中失能时用未结算成功补刀（移动/近战层）"
+    },
+    {
+      "name_en": "* Stalk",
+      "why": "近战武器规则：控制范围内有轻型或重型地形时该近战武器致命5+（对刀不验收）"
+    },
+    {
+      "name_en": "Avalanche of Muscle",
+      "why": "冲锋移动结束时对控制范围内一名敌军造D3伤（移动层直接伤害）"
+    },
+    {
+      "name_en": "Chem-enhanced",
+      "why": "免疫自身APL属性改变与敌军震撼/晕眩武器规则（APL/状态层，只列不算）"
+    },
+    {
+      "name_en": "Slow-witted",
+      "why": "拾取标识与任务行动加花1AP（任务行动层）"
+    },
+    {
+      "name_en": "* Shield",
+      "why": "近战一格挡挡两个未结算成功（对刀不验收）"
+    },
+    {
+      "name_en": "MOMENT OF REPUTE",
+      "why": "只加处于注视下特工的APL 1（APL增减只列不算）"
+    },
+    {
+      "name_en": "REWARD EARNED",
+      "why": "2寸内带指示物击杀敌军时获得一枚指示物（标记经济；混沌印记装备可使其0CP）"
+    },
+    {
+      "name_en": "BITTER DEMISE",
+      "why": "己方特工失能移出前掷D3（带指示物2+）对2寸内可见敌军造等同结果伤害，非射击序列"
+    },
+    {
+      "name_en": "DARK FAVOUR",
+      "why": "目标调换（合法性层，词表无对应键）：带指示物特工被选为射击/近战目标时可改选3寸内另一名可见己方浴血特工（即使本不合法）；射击分支中替身只在原目标处于掩体/被遮挡时同样视为如此；对爆炸/洪流武器无效果"
+    },
+    {
+      "name_en": "CHAOS SIGIL",
+      "why": "只把赢取奖赏交战计谋降为0CP（费用修正）"
+    },
+    {
+      "name_en": "SYMBOLS OF BLOODY WORSHIP",
+      "why": "行动结束未失能但对敌军造成过伤害时回1血（结算后回血，非射击序列数值）"
+    },
+    {
+      "name_en": "WICKED BLADES",
+      "why": "刺刀、刺刀和护盾、土制利刃（均为近战武器）两项伤害各+1（对刀不验收）"
+    },
+    {
+      "name_en": "STIMM Enraged",
+      "why": "只给近战武器无情（对刀不验收）"
+    },
+    {
+      "name_en": "STIMM Rejuvenated",
+      "why": "回2D3血（不进射击序列）"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "激活顺序条款（列兵耗尽后须再激活另一名就绪列兵）"
+    },
+    {
+      "name_en": "ENFORCE",
+      "why": "执行者 1AP 授另一名 3 寸内特工一次免费 1AP 行动（移动不超 2 寸；通讯兵不能用渎神激励/传讯）——激活/行动经济层，对射击序列无数值影响"
+    }
+  ]
+}

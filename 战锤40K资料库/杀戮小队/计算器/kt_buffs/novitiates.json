@@ -1,0 +1,693 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "novitiates",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "novitiates:acts-of-faith-guidance-atk",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "ACTS OF FAITH — GUIDANCE",
+        "name_zh": "信仰之举：指引",
+        "anchor": "kt_data/official/novitiates.txt:251"
+      },
+      "text_en": "You can re-roll one of your dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "faith_points",
+          "min": 1,
+          "prompt": "是否支付 1 信仰点，在掷攻击骰步骤使用〈指引〉重投一颗骰？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每序列至多一项信仰行为（信仰点费用以 resource 门槛表达）"
+      },
+      "timing": "己方特工射击掷攻击骰后",
+      "notes": "信仰之举第一项（指引，1点）：射击序列中即重投一颗攻击骰（原文泛指 any of your dice，近战为攻击骰、被射时为防御骰，守方分支另立 novitiates:acts-of-faith-guidance-def）。信仰点在每战略阶段准备步骤按存活特工数的一半（向上取整）获得（经济见 not_for_shooting）；重投互斥由引擎统一处理（每颗骰每序列至多重投一次）。"
+    },
+    {
+      "id": "novitiates:acts-of-faith-guidance-def",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "ACTS OF FAITH — GUIDANCE",
+        "name_zh": "信仰之举：指引",
+        "anchor": "kt_data/official/novitiates.txt:251"
+      },
+      "text_en": "You can re-roll one of your dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "faith_points",
+          "min": 1,
+          "prompt": "是否支付 1 信仰点，在掷防御骰步骤使用〈指引〉重投一颗骰？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每序列至多一项信仰行为（信仰点费用以 resource 门槛表达）"
+      },
+      "timing": "己方特工被射击、掷防御骰后",
+      "notes": "指引的守方分支：重投一颗防御骰。"
+    },
+    {
+      "id": "novitiates:acts-of-faith-blessing-atk",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "ACTS OF FAITH — BLESSING",
+        "name_zh": "信仰之举：祝福",
+        "anchor": "kt_data/official/novitiates.txt:253"
+      },
+      "text_en": "You can retain one of your normal successes as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "faith_points",
+          "min": 2,
+          "prompt": "是否支付 2 信仰点，在掷攻击骰步骤使用〈祝福〉？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每序列至多一项信仰行为（信仰点费用以 resource 门槛表达）"
+      },
+      "timing": "己方特工射击掷攻击骰后",
+      "notes": "信仰之举第二项（祝福，2点）：一颗普成保留为暴成（守方分支 novitiates:acts-of-faith-blessing-def）。"
+    },
+    {
+      "id": "novitiates:acts-of-faith-blessing-def",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "ACTS OF FAITH — BLESSING",
+        "name_zh": "信仰之举：祝福",
+        "anchor": "kt_data/official/novitiates.txt:253"
+      },
+      "text_en": "You can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "faith_points",
+          "min": 2,
+          "prompt": "是否支付 2 信仰点，在掷防御骰步骤使用〈祝福〉？"
+        }
+      ],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每序列至多一项信仰行为（信仰点费用以 resource 门槛表达）"
+      },
+      "timing": "己方特工被射击、掷防御骰后",
+      "notes": "祝福的守方分支：一颗防御普成保留为暴成（暴成格挡可挡普伤）。"
+    },
+    {
+      "id": "novitiates:ardent-vengeance",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ARDENT VENGEANCE",
+        "name_zh": "热诚复仇",
+        "anchor": "kt_data/official/novitiates.txt:357"
+      },
+      "text_en": "Whenever a friendly NOVITIATE operative is shooting against, fighting against or retaliating against an expended enemy operative, that friendly operative’s weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_expended",
+          "prompt": "目标是否为已用尽（本激活已结束）的敌军特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "战略阶段启动后射击已用尽目标时",
+      "notes": "惩戒＝普成砍穿伤害+1；近战与反击分支不建模。"
+    },
+    {
+      "id": "novitiates:glorious-hymnal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Glorious Hymnal",
+        "name_zh": "光辉赞美诗",
+        "anchor": "kt_data/official/novitiates.txt:203"
+      },
+      "text_en": "SUPPORT. Whenever a friendly NOVITIATE operative is within 3\" of this operative, that friendly operative’s weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "PRECEPTOR"
+          ],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时（射手在训导者 3 寸内）",
+      "notes": "严酷＝无暴成时把一颗普成改留成暴（触发毁灭/穿暴；惩戒与撕裂不触发）。friendly_within 不含射手自身（训导者自己不因本条获益，除非另有另一名训导者在旁）。friendly_within 谓词按引擎口径含可见性，原文只写距离（within 3\"）无可见性要求——训导者在掩体后 3 寸内（不可见）时按原文仍有效，本登记会漏算（谓词通用口径，blooded:gruelling-disciplinarian、brood-brother:idolisation 同）。近战同享，近战分支不建模。"
+    },
+    {
+      "id": "novitiates:guided-by-faith",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "GUIDED BY FAITH",
+        "name_zh": "信仰指引",
+        "anchor": "kt_data/official/novitiates.txt:396"
+      },
+      "text_en": "Use this firefight ploy when a friendly NOVITIATE operative is performing the Shoot action and you’re selecting a ranged weapon. Until the end of that action, whenever that operative is shooting an operative within 6\" of it, that weapon has the Seek Light weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_max",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "执行射击动作选择远程武器时（对 6 寸内目标生效）",
+      "notes": "索敌（轻型）＝选目标时对方不能借轻型地形作掩体，只影响可选目标合法性、不剥掩体豁免；本行动内对 6 寸内的目标生效（within 6\" 含等号，range_max）。"
+    },
+    {
+      "id": "novitiates:sanctified-rounds",
+      "source": {
+        "type": "equipment",
+        "name_en": "SANCTIFIED ROUNDS",
+        "name_zh": "圣化弹药",
+        "anchor": "kt_data/official/novitiates.txt:474"
+      },
+      "text_en": "Whenever a friendly NOVITIATE operative is shooting with an autogun, autopistol, relic bolt pistol or relic boltgun, if you spend a Faith point, that weapon has the Piercing Crits 1 weapon rule until the end of that sequence.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "autogun",
+          "autopistol",
+          "relic bolt pistol",
+          "relic boltgun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "faith_points",
+          "min": 1,
+          "prompt": "是否支付 1 信仰点启动〈圣化弹药〉？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing_crits",
+            "x": 1
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "sanctified-rounds",
+        "prompt": "是否选派了〈圣化弹药〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次射击可支付启用（至该序列结束；信仰点经济与信仰行为共用）"
+      },
+      "timing": "用自动枪/自动手枪/圣遗爆矢手枪/圣遗爆矢枪射击、掷攻击骰前",
+      "notes": "穿暴1＝保留到暴成的砍穿无视 1 点格挡。原文未写每序列限一次，按信仰点支付次数理解（一次支付至该序列结束）。信仰点支出与信仰行为共用，调用方合计 --res faith_points。"
+    },
+    {
+      "id": "novitiates:null-rod-damage-block",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Null Rod",
+        "name_zh": "虚无权杖",
+        "anchor": "kt_data/official/novitiates.txt:11"
+      },
+      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "novitiates:novitiate-condemnor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_is_psychic_ranged_panel",
+          "prompt": "本次攻击武器是否为 PSYCHIC（灵能）远程武器，且伤害全部来自攻击骰的面板普伤/暴伤（面板伤非 0/0、且无毁灭 Devastating 直伤）？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被灵能远程武器射击时（每颗伤害骰均无效）",
+      "notes": "过渡写法：等待程序层新键（如 zero_damage_from:{psychic_ranged:true}，把面板伤与毁灭直伤一并归零）。守方条目的 weapon_* 过滤被引擎忽略（kt_calc.py:887–888），适用范围只能靠本旗标＋本说明：引擎 dmg_reduce 只作用于砍穿的攻击骰面板伤（触发看面板原始伤害），不含毁灭直伤——故旗标把适用范围限定到'伤害全部来自砍穿面板伤'的灵能远程，本条在这些武器上数值准确；带毁灭直伤或 0/0 面板的灵能远程（实例：混沌教徒 Mindwitch 地狱凝视 Infernal gaze 0/0＋毁灭 2，旗标开/关期望伤同为 5.94，RAW 应全免）不在本条适用范围，见 novitiates:null-rod-unmodelled（只列不算）。误开旗标会把非灵能武器的砍穿伤错误清零（实例：熔枪 6.52→2.47 残余毁灭），由问句把关。"
+    },
+    {
+      "id": "novitiates:null-rod-unmodelled",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Null Rod",
+        "name_zh": "虚无权杖",
+        "anchor": "kt_data/official/novitiates.txt:11"
+      },
+      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "novitiates:novitiate-condemnor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被灵能远程武器射击时",
+      "notes": "只列不算：词表无'使攻方某类武器完全不能造伤'的键，且引擎 dmg_reduce 只作用于砍穿面板伤、不含毁灭直伤（kt_engine 口径），无法数值化。承载面＝带毁灭直伤或 0/0 面板的灵能远程（实例：混沌教徒 Mindwitch 地狱凝视 0/0＋毁灭 2——RAW 应全免，引擎按无此条计算会偏高）以及一切'灵能远程完全不能造伤'的语义。伤害全部来自砍穿面板伤的灵能远程已由 novitiates:null-rod-damage-block（旗标限定）数值化。程序层新键（如 zero_damage_from psychic_ranged）就绪后两并入一。"
+    },
+    {
+      "id": "novitiates:auto-broadcaster",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUTO-BROADCASTER",
+        "name_zh": "自动广播器",
+        "anchor": "kt_data/official/novitiates.txt:42"
+      },
+      "text_en": "Whenever an enemy operative within 3\" of your Auto-broadcaster marker is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_within_3_of_broadcaster",
+          "prompt": "射击的敌军特工是否在自动广播器指示物 3 寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（0AP 放置/移动指示物后效果常驻；书记官失能则移除指示物）"
+      },
+      "timing": "敌方射击时",
+      "notes": "对方攻击骰全部不可重投（deny_attacker_rerolls 清零攻方全部重投）。指示物放置/移动（0AP，水平8寸内；不能在敌控制范围内执行）不建模；近战与反击分支不建模。"
+    },
+    {
+      "id": "novitiates:anti-psyker-stakethrower",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Anti-PSYKER",
+        "name_zh": "* 针对灵能者",
+        "anchor": "kt_data/official/novitiates.txt:19"
+      },
+      "text_en": "*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, add 1 to both Dmg stats of this weapon and it has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "novitiates:novitiate-condemnor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "condemnor stakethrower"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_keyword_any",
+          "v": [
+            "PSYKER"
+          ]
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        },
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对带 PSYKER 关键词的目标射击时",
+      "notes": "降罪者刺杀投掷器的条件武器规则（数据卡面板标 Anti-PSYKER*，引擎不自动结算故登记）：普伤暴伤各+1＋致命5+。虚无权杖（近战）带同规则，近战分支不建模。"
+    },
+    {
+      "id": "novitiates:militant-faith",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Militant Faith",
+        "name_zh": "武装信徒",
+        "anchor": "kt_data/official/novitiates.txt:185"
+      },
+      "text_en": "Whenever this operative is shooting, fighting or retaliating, if you use an ACT OF FAITH during that sequence and an enemy operative is incapacitated, the Faith points spent on that ACT OF FAITH are refunded. If you use the Icon of Faith equipment, Faith points are only refunded for one of those ACTS OF FAITH (your choice).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "novitiates:novitiate-militant"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该武装信徒的射击序列中使用了信仰行为且击杀目标时",
+      "notes": "费用层只列不算：该序列所用信仰行为的信仰点返还（装备信仰圣徽时序列内两项只返还其一）。实际信仰点结余由调用方维护 --res faith_points。"
+    },
+    {
+      "id": "novitiates:icon-of-faith",
+      "source": {
+        "type": "equipment",
+        "name_en": "ICON OF FAITH",
+        "name_zh": "信仰圣徽",
+        "anchor": "kt_data/official/novitiates.txt:462"
+      },
+      "text_en": "Once per turning point, you can use up to two ACTS OF FAITH during a sequence, but each one must be different. This takes precedence over the normal ACTS OF FAITH rules.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "icon-of-faith",
+        "prompt": "是否选派了〈信仰圣徽〉？"
+      },
+      "timing": "序列内使用第二项信仰行为时",
+      "notes": "选派层：每序列信仰行为上限 1→2 且须不同（优先于核心规则）；与四个信仰行为条目联动（resource 门槛不变，调用方把两项费用合计提供）。本身不改骰值，只列不算。"
+    },
+    {
+      "id": "novitiates:auto-chastisers",
+      "source": {
+        "type": "equipment",
+        "name_en": "AUTO-CHASTISERS",
+        "name_zh": "自动儆戒器",
+        "anchor": "kt_data/official/novitiates.txt:439"
+      },
+      "text_en": "Once per turning point, when a friendly NOVITIATE operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can inflict 1-3 damage on that friendly operative (but not enough to incapacitate it). If you do, you can use one ACT OF FAITH for free during that sequence with a Faith points cost no more than the damage you inflicted from this rule.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "auto-chastisers",
+        "prompt": "是否选派了〈自动儆戒器〉？"
+      },
+      "timing": "掷攻击骰步骤（自伤换免费信仰行为）",
+      "notes": "选派层只列不算：自伤 1~3 点换取一次免费信仰行为（费用≤自伤值；免费行为仍受每序列信仰行为上限约束）。自伤与免费行为由调用方把握（自伤值可并入 --res faith_points 的可用额度理解）；自伤不进射击序列数值。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "ACTS OF FAITH（信仰点获得）",
+      "why": "每战略阶段准备步骤获得＝存活见习特工数一半（向上取整）的信仰点；标记经济（--res faith_points 输入）"
+    },
+    {
+      "name_en": "ACTS OF FAITH — INTERVENTION",
+      "why": "把一颗失败骰保留为普成（3点）：词表无'失败骰保留为成功'键，攻方（攻击骰）与守方（防御骰）两分支均只列不算——见报告'引擎词表缺口'"
+    },
+    {
+      "name_en": "DEFENDERS OF THE FAITH",
+      "why": "争夺标识的己方特工被射时，结算攻击骰步骤可把一颗普成的伤害减半（向上取整、下限2）——词表无'减半'键只列不算；官方勘误把卡片正文'objective marker''from one success'改为'objective marker or one of your mission markers''from one normal success'，勘误与现行卡片不一致（见报告）"
+    },
+    {
+      "name_en": "BLESSED REJUVENATION",
+      "why": "支付信仰点的行动结束时该特工回至多D3血（回血层；行动中失能则无效）"
+    },
+    {
+      "name_en": "RIGHTEOUS ADVANCE",
+      "why": "至多三分之一特工免费冲刺且须逼近（移动层；第一转折点不可用）"
+    },
+    {
+      "name_en": "GLORIOUS MARTYRDOM",
+      "why": "失能移出前对2寸内每个可见敌军获得1信仰点并造D3伤（非射击序列；此时'鼓舞人心的模范'不生效）"
+    },
+    {
+      "name_en": "BLAZING INFERNO",
+      "why": "燃烧指示物：用圣殿喷火器射击暴成造伤时贴指示物，敌军激活时受D3伤（可用APL-1消指示物）——本序列只贴标记不造伤；'净化者'的火焰净化可使本计谋对指定特工0CP（每转折点一次）；净化者规则原文写 the Inferno firefight ploy，与本计谋卡名 BLAZING INFERNO 措辞不一致（见报告）"
+    },
+    {
+      "name_en": "BLINDING AURA",
+      "why": "合法性层词表无对应键：被选为目标后本激活/反应内，只要其距该敌军超过2寸对方就不能选它（无其他合法目标则行动结束但仍视为已执行）；对爆炸次要目标无效果"
+    },
+    {
+      "name_en": "Inspirational Example",
+      "why": "击杀获得1~2信仰点（标记经济；光荣殉教时无效）"
+    },
+    {
+      "name_en": "Unflinching Example",
+      "why": "近战控制范围内击杀就绪敌军获得1~2信仰点（近战+标记经济）"
+    },
+    {
+      "name_en": "Divine Acquisition",
+      "why": "任务行动控制标识时获得=转折点数的信仰点（任务层+标记经济）"
+    },
+    {
+      "name_en": "Relic Seeker",
+      "why": "每激活一次任务类行动省1AP（任务行动层）"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "标识控制时自身APL视作+1（标识层）"
+    },
+    {
+      "name_en": "RAISE ICON",
+      "why": "获得信仰点（控制标识则再加转折点数）（标记经济；每转折点一次）"
+    },
+    {
+      "name_en": "STIRRING RHETORIC",
+      "why": "只加友军APL 1（上限合计3）（APL增减只列不算）"
+    },
+    {
+      "name_en": "WHIP INTO FRENZY",
+      "why": "目标APL+1、移动+1寸、下次激活两次近战（其一免费）（APL/移动/近战层）"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "3寸内友方免失能（留1血）＋免费冲刺＋双方APL-1（激活/回血层，非射击序列）"
+    },
+    {
+      "name_en": "CHIRURGEON'S TOOLS",
+      "why": "回2D3血（不进射击序列）"
+    },
+    {
+      "name_en": "Absolution Through Destruction",
+      "why": "近战行动后追加免费近战（至多连续两次）（对刀不验收）"
+    },
+    {
+      "name_en": "* Zealous Rage",
+      "why": "近战时该武器不懈（对刀不验收）"
+    },
+    {
+      "name_en": "* Riposte",
+      "why": "暴成格挡时反造成暴伤（对刀不验收；官方问答确认属攻击骰伤害可被减免）"
+    },
+    {
+      "name_en": "HOLY EMBROCATIONS",
+      "why": "无视重创带来的移动属性改变（移动层）"
+    },
+    {
+      "name_en": "Null Rod（其余条款）",
+      "why": "6寸内敌军不能执行PSYCHIC行动/使用PSYCHIC加成规则、不能用PSYCHIC远程武器，PSYCHIC近战武器无武器规则且伤害上限3/4——武器/行动禁用层词表无对应键（见报告'引擎词表缺口'）；'灵能远程不能造伤'的数值面由 novitiates:null-rod-damage-block（砍穿面板伤灵能远程，旗标限定）与 novitiates:null-rod-unmodelled（带毁灭直伤/零面板伤灵能远程，只列不算）两条承载"
+    },
+    {
+      "name_en": "Purge with Flame",
+      "why": "只把燃烧地狱火降为0CP（费用修正；原文名措辞出入见 BLAZING INFERNO 条）"
+    }
+  ]
+}

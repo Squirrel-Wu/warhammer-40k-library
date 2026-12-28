@@ -1,0 +1,527 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "chaos-cult",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则无多射条款，全队默认单射（变异者/受难者数据卡无远程武器）。"
+  },
+  "entries": [
+    {
+      "id": "chaos-cult:exaltation-ignore-injured",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "EXALTATION IN PAIN",
+        "name_zh": "痛苦之乐",
+        "anchor": "kt_data/official/chaos-cult.txt:275"
+      },
+      "text_en": "You can ignore any changes to the Hit stat of friendly CHAOS CULT operatives’ weapons from being injured. Whenever an operative is shooting a friendly CHAOS CULT operative that’s wounded, you can re-roll one of your defence dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "战略阶段启动，持续整转折点",
+      "notes": "第一段：无视重创带来的武器命中属性改变＝ignore_injured，与核心'已重创命中恶化1'不叠加（引擎键直接处理）。官方勘误段把第一句改为'…from being injured (including their weapons' stats).'，现行卡片正文无括注——按现行卡片正文登记（对引擎效果无差别），出入见报告。第二段（守方重投）另立条目 chaos-cult:exaltation-def-reroll。"
+    },
+    {
+      "id": "chaos-cult:exaltation-def-reroll",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "EXALTATION IN PAIN",
+        "name_zh": "痛苦之乐",
+        "anchor": "kt_data/official/chaos-cult.txt:275"
+      },
+      "text_en": "You can ignore any changes to the Hit stat of friendly CHAOS CULT operatives’ weapons from being injured. Whenever an operative is shooting a friendly CHAOS CULT operative that’s wounded, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded",
+          "prompt": "被射击的特工是否已受伤（wounded：耐伤低于起始值即成立，含重创；满血则否）？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "已受伤的特工被射击、掷防御骰后",
+      "notes": "第二段：'that's wounded'按核心规则口径——耐伤低于起始值即 wounded，injured（重创，耐伤低于一半）是其子集（core_rules 行 433），即掉过血的目标都可重投；重投一颗防御骰。"
+    },
+    {
+      "id": "chaos-cult:sickening-aura",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SICKENING AURA",
+        "name_zh": "恶心气场",
+        "anchor": "kt_data/official/chaos-cult.txt:396"
+      },
+      "text_en": "Whenever an enemy operative is within control range of friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_within_control_range_of_mutant_or_torment",
+          "prompt": "射击的敌军特工是否处于任一己方变异者（MUTANT）或受难者（TORMENT）控制范围内？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（原文未写费用，按默认1CP）"
+      },
+      "timing": "敌方射击时",
+      "notes": "对被该敌军射击的任何己方特工生效。原文明示不与重创叠加：射手已重创时恶化合计应为 1——引擎把重创恶化（程序层核心规则）与本条 attacker_hit_worsen 相加会双计（实例 kas:gunner 重创 70.14%→气场 54.73%，多降 15.41pp，RAW 应为 0），调用方需按不叠加裁定；与 P4 legionary:quicksilver-speed 同型，已提请程序层落实'重创时置 0'。近战/反击分支不建模。"
+    },
+    {
+      "id": "chaos-cult:chitinous",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "ACCURSED GIFTS — Chitinous",
+        "name_zh": "诅咒之礼：甲壳质",
+        "anchor": "kt_data/official/chaos-cult.txt:255"
+      },
+      "text_en": "Improve this operative’s Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "MUTANT",
+          "TORMENT"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "save_add": 1
+      },
+      "choice": {
+        "group": "accursed_gift",
+        "name": "chitinous",
+        "prompt": "天赐突变（主/副礼物）选的是'甲壳质'（Chitinous）吗？（全部变异者有主礼物，全部受难者有主+副礼物）"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（选定后整场有效；同一礼物每场只能选一次）"
+      },
+      "timing": "被射击结算豁免时",
+      "notes": "天赐突变的选择发生在战中（虔信者首次变异时选主礼物、变异者首次升格受难时选副礼物，经变异阵营规则/憎恶突变计谋），故带 choice 由用户点名；'全部变异者有主礼物、全部受难者有主副礼物'的归属由调用方把握。六礼物中唯一影响射击数值的一项（豁免+1）。"
+    },
+    {
+      "id": "chaos-cult:unnatural-regeneration",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Unnatural Regeneration",
+        "name_zh": "超自然再生",
+        "anchor": "kt_data/official/chaos-cult.txt:159"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "MUTANT",
+          "TORMENT"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "变异者与受难者卡同文（anchor 取变异者卡）。每颗伤害≥3 的攻击骰掷一颗 D6，5+ 则该骰伤害减 1（普伤暴伤均算，原文 an attack dice）。与污秽祝福对同一骰二选一（互斥见 chaos-cult:vile-blessing 备注）。"
+    },
+    {
+      "id": "chaos-cult:ruinous-icon-invigoration",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "RUINOUS ICON — Invigoration",
+        "name_zh": "毁灭徽记：激励",
+        "anchor": "kt_data/official/chaos-cult.txt:32"
+      },
+      "text_en": "• Invigoration: PSYCHIC. Whenever a friendly CHAOS CULT operative is within 4\" of this operative, Normal and Critical Dmg of 4 or more inflicts 1 less damage on that operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_4_of_iconarch",
+          "prompt": "被射击的己方特工是否在徽记头领（ICONARCH）4 寸内？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          },
+          {
+            "when": "crit",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "choice": {
+        "group": "ruinous_icon",
+        "name": "invigoration",
+        "prompt": "毁灭徽记效果当前选的是'激励'（Invigoration）吗？（效果至徽记头领下次激活开始/失能/再次执行本行动）"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果期内每序列生效；不能在敌控制范围内执行）"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "普伤与暴伤均≥4 各减 1（scope each）。窗口型效果（至下次激活开始），由 choice 问答代表效果期内；近战同享，近战分支不建模。"
+    },
+    {
+      "id": "chaos-cult:ruinous-icon-deterioration",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "RUINOUS ICON — Deterioration",
+        "name_zh": "毁灭徽记：恶化",
+        "anchor": "kt_data/official/chaos-cult.txt:36"
+      },
+      "text_en": "• Deterioration: PSYCHIC. Whenever an enemy operative is within 4\" of this operative, Normal and Critical Dmg inflicts 1 more damage on that operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_4_of_iconarch",
+          "prompt": "目标是否在徽记头领（ICONARCH）4 寸内？"
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        }
+      },
+      "choice": {
+        "group": "ruinous_icon",
+        "name": "deterioration",
+        "prompt": "毁灭徽记效果当前选的是'恶化'（Deterioration）吗？（效果至徽记头领下次激活开始/失能/再次执行本行动）"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果期内每序列生效；不能在敌控制范围内执行）"
+      },
+      "timing": "射击处于徽记头领 4 寸内的目标时",
+      "notes": "'Normal and Critical Dmg inflicts 1 more damage on that operative'——加 1 的是处于徽记头领 4 寸内的那名敌军特工所受伤害（该特工为任何来源所伤均+1，含我方射击）；普伤与暴伤各+1。与激励互斥（同一 1AP 行动二选一，choice 分组相同、name 不同，两项不会同时点名）。"
+    },
+    {
+      "id": "chaos-cult:unholy-talisman",
+      "source": {
+        "type": "equipment",
+        "name_en": "UNHOLY TALISMAN",
+        "name_zh": "不洁护身符",
+        "anchor": "kt_data/official/chaos-cult.txt:455"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly CHAOS CULT operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "unholy-talisman",
+        "prompt": "是否选派了〈不洁护身符〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰时",
+      "notes": "掷防御骰后把一颗普成保留为暴成（暴成的格挡可挡普伤）。近战分支同理但不建模。"
+    },
+    {
+      "id": "chaos-cult:vile-blessing",
+      "source": {
+        "type": "equipment",
+        "name_en": "VILE BLESSING",
+        "name_zh": "污秽祝福",
+        "anchor": "kt_data/official/chaos-cult.txt:466"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly CHAOS CULT operative (excluding DEVOTEE), you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "DARK COMMUNE",
+          "MUTANT",
+          "TORMENT"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "vile-blessing",
+        "prompt": "是否选派了〈污秽祝福〉？（每场一次，整颗忽略一颗普伤）"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "整颗忽略一颗普伤骰（引擎约定 amount 99＝该骰伤害按 0 计；scope first＝每场一次，实际择时由玩家把握，引擎按第一颗符合条件的骰建模）。只免普伤，暴伤不减。适用对象用关键词表达排除虔信者（其余特工均带 DARK COMMUNE/MUTANT/TORMENT 之一）。原文互斥条款：对变异者/受难者的同一骰，'超自然再生'与本规则二选一，不可先掷再生再看结果改用本规则——互斥未建模，调用方裁定。"
+    },
+    {
+      "id": "chaos-cult:brute-torment",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Brute",
+        "name_zh": "粗野",
+        "anchor": "kt_data/official/chaos-cult.txt:110"
+      },
+      "text_en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "chaos-cult:torment"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "减益型条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体——可因此被选中（若可见），但掩体豁免（若有）照常保留、不剥。重型地形掩护不受影响。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "ACCURSED GIFTS — Deformed Wings",
+      "why": "攀爬垂直距离视作2寸、坠落忽略垂直距离（移动层）"
+    },
+    {
+      "name_en": "ACCURSED GIFTS — Fleet",
+      "why": "移动+1寸（移动层）"
+    },
+    {
+      "name_en": "ACCURSED GIFTS — Horned",
+      "why": "冲锋移动结束时对控制范围敌军造1伤（受难者D3）（移动层直接伤害）"
+    },
+    {
+      "name_en": "ACCURSED GIFTS — Sinewed",
+      "why": "近战武器命中免疫重创改变＋近战武器获残暴（对刀不验收）"
+    },
+    {
+      "name_en": "ACCURSED GIFTS — Barbed",
+      "why": "近战不能被协助＋首砍穿溅射1伤（受难者D3）（对刀不验收）"
+    },
+    {
+      "name_en": "MUTATION",
+      "why": "形态转换（虔信者→变异者→受难者/回血）：变型改特工类型与武器；变异者/受难者数据卡无远程武器，射击层不建模；变异限额与上限为簿记"
+    },
+    {
+      "name_en": "FERVENT ONSLAUGHT",
+      "why": "只给近战武器精准1/精准2（变异者或受难者为精准2）（对刀不验收）"
+    },
+    {
+      "name_en": "CREATURES OF NIGHTMARE",
+      "why": "标识控制时敌方争夺APL总视作-1（变异者/受难者2寸内）（标识层）"
+    },
+    {
+      "name_en": "FAITHFUL FOLLOWER",
+      "why": "目标调换（合法性层，词表无对应键）：黑暗聚会特工被选为射击/近战目标时可改选3寸内另一名可见特工（即使本不合法）；射击分支中替身只在原目标处于掩体/被遮挡时同样视为如此；对爆炸/洪流武器无效果"
+    },
+    {
+      "name_en": "ABHORRENT MUTATION",
+      "why": "选派层：激活时给特工追加一项天赐突变（每特工每场一次）；数值按对应天赐突变条目走（射击相关仅甲壳质，见 chaos-cult:chitinous）"
+    },
+    {
+      "name_en": "FRENZIED DEMISE",
+      "why": "变异者/受难者失能移出前对2寸内可见敌军造D3伤（受难者D6），非射击序列"
+    },
+    {
+      "name_en": "UNLEASH THE DAEMON",
+      "why": "本激活可执行两次近战行动（其中一次免费）（对刀不验收）"
+    },
+    {
+      "name_en": "BALEFUL SCRIPT",
+      "why": "选派层：每场一次改变一项天赐突变（憎恶突变所得礼物仅该特工受益）"
+    },
+    {
+      "name_en": "COVERT GUISES",
+      "why": "第一转折点空投区内的虔信者免费重新部署（移动层）"
+    },
+    {
+      "name_en": "INCITE SLAUGHTER",
+      "why": "9寸内友军免费近战行动（对刀不验收）"
+    },
+    {
+      "name_en": "INCITE URGENCY",
+      "why": "9寸内友军免费冲锋/冲刺（移动层）"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "标识控制时自身APL视作+1（标识层）"
+    },
+    {
+      "name_en": "Cut Them Down",
+      "why": "敌军撤退时对其实施D3+1伤（两把同型则2D3+2）（移动层直接伤害）"
+    },
+    {
+      "name_en": "Attuned In Purpose",
+      "why": "同时激活另一名祝福战刃（激活层）"
+    },
+    {
+      "name_en": "HEINOUS DELUGE",
+      "why": "APL-1（APL增减只列不算）"
+    },
+    {
+      "name_en": "MALEFIC VORTEX",
+      "why": "漩涡指示物直接伤害（立即+每战略阶段准备步骤1伤）（非射击序列）"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "激活顺序条款（虔信者耗尽后连锁激活）"
+    },
+    {
+      "name_en": "Accursed Mutant",
+      "why": "不能执行独特行动＋任务行动加花1AP（行动限制层）"
+    },
+    {
+      "name_en": "Accursed Torment",
+      "why": "不能用数据卡外武器＋不能拾取标识/独特/任务行动（行动限制层）"
+    }
+  ]
+}
