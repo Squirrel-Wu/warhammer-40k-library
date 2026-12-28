@@ -6,7 +6,9 @@
      新引擎默认口径在"守方最优格挡修正"与"惩戒/近距离突击按原文计普成"两处与旧引擎
      的可证差异之外逐位相等（触发器与断言见 _case1）。
   2. 多重投与守方新参数：独立暴力实现（单颗骰逐个枚举，不调用 kt_engine/旧引擎内部）
-     逐位对拍。
+     逐位对拍；覆盖 no_reroll_faces / force_reroll_crits / def_promote_crit /
+     def_reroll='one_result' / dmg_reduce 带 chance / dmg_cap / def_crit_threshold /
+     def_salvage / crit_as_normal_once 各至少 3 个固定用例 + 随机大杂烩。
   3. 重投互斥：旧引擎 balance=2 会把同一颗骰重投两次；新引擎(均衡+reroll_one)每颗骰
      最多一次——用暴力实现证明新值才是规则正确值，并报告差异幅度。
   4. 锚点复现：库内已验收数字 × (旧引擎原调用, 新引擎等价参数, 手册印载值) 三方对拍。
@@ -182,14 +184,18 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
              saturate=False, severe=False, rending=False, punishing=False, accurate=0,
              dev=None, crit_d3=None, close_assault=False, promote=False, brutal=False,
              balanced=False, relentless=False, ceaseless=False, reroll_one=0,
+             no_reroll_faces=(), force_reroll_crits=False,
              dmg_add_n=0, dmg_add_c=0, smoke=False, in_cover=False, cover_saves=None,
-             cover_save_crit=False, obscured=False, def_reroll=None, save_add=0,
-             pierce_only_on_crit=False, ignore_pierce_saturate=False, dmg_reduce=()):
+             cover_save_crit=False, obscured=False, def_reroll=None,
+             def_promote_crit=False, def_crit_threshold=6, def_salvage=False,
+             crit_as_normal_once=False, save_add=0, pierce_only_on_crit=False,
+             ignore_pierce_saturate=False, dmg_reduce=(), dmg_cap=None):
     """完全独立的暴力实现：按单颗骰枚举（6**A 攻骰 × 6**t 重投分支 × 6**D 防骰），
     不调用 kt_engine 与旧引擎的任何内部函数。语义按规则原文与 ENGINE.md 口径。"""
     crit = lambda f: f == 6 or (lethal is not None and f >= lethal)
     succ = lambda f: f >= hit or crit(f)
     fail = lambda f: not succ(f)
+    excluded = set(no_reroll_faces)
 
     Ar = A - accurate
     stage1 = defaultdict(float)                            # (保留骰面, 重投骰数) → 概率
@@ -197,21 +203,20 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
         stage1[((), 0)] = 1.0
     else:
         for roll in product(range(1, 7), repeat=Ar):
-            idx_fail = [i for i, f in enumerate(roll) if fail(f)]
-            touched = set()
+            idx_fail = [i for i, f in enumerate(roll) if fail(f) and f not in excluded]
+            rr = {i for i, f in enumerate(roll) if force_reroll_crits and f == 6}
             if relentless and idx_fail:
-                touched = set(idx_fail)                    # 无情：全部失败骰
+                rr |= set(idx_fail)                        # 无情：全部可重投失败骰
             elif ceaseless and idx_fail:                   # 不懈：最大计数失败面
                 cnt = {}
                 for i in idx_fail:
                     cnt[roll[i]] = cnt.get(roll[i], 0) + 1
                 best = max(cnt.values())
                 face = min(f for f, c in cnt.items() if c == best)
-                touched = {i for i in idx_fail if roll[i] == face}
+                rr |= {i for i in idx_fail if roll[i] == face}
             s = (1 if balanced else 0) + reroll_one
-            untouched = [i for i in idx_fail if i not in touched]
-            take = set(untouched[:min(s, len(untouched))])  # 单骰重投只碰未触碰失败骰
-            rr = touched | take
+            untouched = [i for i in idx_fail if i not in rr]
+            rr |= set(untouched[:min(s, len(untouched))])  # 单骰重投只碰未触碰失败骰
             kept = tuple(f for i, f in enumerate(roll) if i not in rr)
             stage1[(kept, len(rr))] += (1.0 / 6.0) ** Ar
 
@@ -304,6 +309,7 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
         if n in dd_cache:
             return dd_cache[n]
         out = defaultdict(float)
+        ct_eff = min(6, max(def_crit_threshold, save_eff))  # 阈值只划成功骰的普/暴
         if n <= 0:
             out[(0, 0)] = 1.0
         else:
@@ -312,14 +318,24 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
                 rr = set()
                 if def_reroll == "one" and fl:
                     rr = {fl[0]}
+                elif def_reroll == "one_result" and fl:    # 重投同一点数的全部失败骰
+                    cnt = {}
+                    for i in fl:
+                        cnt[droll[i]] = cnt.get(droll[i], 0) + 1
+                    best = max(cnt.values())
+                    face = min(f for f, c in cnt.items() if c == best)
+                    rr = {i for i in fl if droll[i] == face}
                 elif def_reroll == "fails":
                     rr = set(fl)
                 kept = [f for i, f in enumerate(droll) if i not in rr]
                 base_p = (1.0 / 6.0) ** n
                 for fresh in product(range(1, 7), repeat=len(rr)):
                     fc = kept + list(fresh)
-                    K = fc.count(6)
-                    D = sum(1 for f in fc if f >= save_eff and f != 6)
+                    K = sum(1 for f in fc if f >= ct_eff)
+                    D = sum(1 for f in fc if save_eff <= f < ct_eff)
+                    nfl = sum(1 for f in fc if f < save_eff)
+                    if def_salvage and nfl >= 2:           # 弃1失败、另1保留为普成
+                        D += 1
                     out[(D, K)] += base_p * (1.0 / 6.0) ** len(rr)
         dd_cache[n] = dict(out)
         return dd_cache[n]
@@ -328,11 +344,16 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
     dev_c = dev or 0
     # 守方格挡目标：暴击砍穿的承伤含致命一击('strike')骑乘 +D3 的期望(+2)
     dcs_obj = dcs + (2 if crit_d3 == "strike" else 0)
+    # 每段序列第一颗砍穿暴击改按普伤（守方限次规则）：仅暴伤>普伤时生效（对守方取优）
+    cvt_save = (dcs - dns) if (crit_as_normal_once and dcs > dns) else 0
     blk_cache = {}
     for (N, C), p in agg.items():
         nd = max(0, 3 - pierce_eff(C))
         for (D, K), dp in def_pool(nd).items():
             ndf, KK = D + cnorm, K + ccrit
+            if def_promote_crit and ndf > 0:               # 守方 1 普成改保留为暴成
+                ndf -= 1
+                KK += 1
             key = (N, C, ndf, KK)
             if key in blk_cache:
                 tn, tc = blk_cache[key]
@@ -341,7 +362,9 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
                 if brutal:
                     for z in range(min(KK, C) + 1):
                         w = min(KK - z, N)
-                        cand = ((C - z) * dcs_obj + (N - w) * dns, N - w, C - z)
+                        tcc = C - z
+                        cand = (tcc * dcs_obj + (N - w) * dns - (cvt_save if tcc > 0 else 0),
+                                N - w, tcc)
                         if best is None or cand[0] < best[0]:
                             best = cand
                 else:
@@ -350,37 +373,69 @@ def bf_shoot(A, hit, dmg_n, dmg_c, save, *, lethal=None, pierce=0, pierce_crits=
                         for pp in range(min(r // 2, C) + 1):
                             for z in range(min(KK, C - pp) + 1):
                                 for w in range(min(KK - z, N - x) + 1):
-                                    cand = ((C - pp - z) * dcs_obj + (N - x - w) * dns,
-                                            N - x - w, C - pp - z)
+                                    tcc = C - pp - z
+                                    cand = (tcc * dcs_obj + (N - x - w) * dns
+                                            - (cvt_save if tcc > 0 else 0),
+                                            N - x - w, tcc)
                                     if best is None or cand[0] < best[0]:
                                         best = cand
                 tn, tc = best[1], best[2]
                 blk_cache[key] = (tn, tc)
             strike = tn * dns + tc * dcs
-            if dmg_reduce:
-                cur_n, cur_c, off = dns, dcs, 0
-                for r in dmg_reduce:
-                    qn = tn if (r["when"] in ("normal", "any") and dmg_n >= r["min_dmg"]) else 0
-                    qc = tc if (r["when"] in ("crit", "any") and dmg_c >= r["min_dmg"]) else 0
+            if cvt_save and tc >= 1:                       # 第一颗砍穿暴击改按普伤
+                strike -= cvt_save
+            red = {0: 1.0}                                 # 总减伤量 → 概率（逐项独立卷积）
+            for r in dmg_reduce:
+                qn = tn if (r["when"] in ("normal", "any") and dmg_n >= r["min_dmg"]) else 0
+                qc = tc if (r["when"] in ("crit", "any") and dmg_c >= r["min_dmg"]) else 0
+                item = {0: 1.0}
+                if "chance" in r:
+                    x = int(r["chance"].rstrip("+"))
+                    p_hit = sum(1.0 / 6.0 for face in range(1, 7) if face >= x)
+                    if r["scope"] == "each":               # 每颗符合骰各掷一颗 D6
+                        for cnt, cut in ((qn, min(r["amount"], dns)),
+                                         (qc, min(r["amount"], dcs))):
+                            for _ in range(cnt):
+                                nxt = defaultdict(float)
+                                for v, q in item.items():
+                                    nxt[v] += q * (1.0 - p_hit)
+                                    nxt[v + cut] += q * p_hit
+                                item = dict(nxt)
+                    elif qn + qc > 0:                      # 'first' 只掷一次
+                        item = {0: 1.0 - p_hit, r["amount"]: p_hit}
+                else:
+                    t = 0
                     if r["scope"] == "each":
                         if qn:
-                            cur_n = max(0, cur_n - r["amount"])
+                            t += qn * min(r["amount"], dns)
                         if qc:
-                            cur_c = max(0, cur_c - r["amount"])
+                            t += qc * min(r["amount"], dcs)
                     elif qn + qc > 0:
-                        off -= r["amount"]
-                strike = max(0, tn * cur_n + tc * cur_c + off)
-            base = strike + dev_c * C
-            k = C if crit_d3 == "retention" else (tc if crit_d3 == "strike" else 0)
-            sums = {0: 1.0}
-            for _ in range(k):
+                        t = r["amount"]
+                    item = {t: 1.0}
                 nxt = defaultdict(float)
-                for v, q in sums.items():
-                    for e in (1, 2, 3):
-                        nxt[v + e] += q / 3.0
-                sums = dict(nxt)
-            for e, q in sums.items():
-                full[base + e] += p * dp * q
+                for v1, q1 in red.items():
+                    for v2, q2 in item.items():
+                        nxt[v1 + v2] += q1 * q2
+                red = dict(nxt)
+            for t_red, pr in red.items():
+                base = strike - t_red
+                if base < 0:
+                    base = 0
+                base += dev_c * C
+                k = C if crit_d3 == "retention" else (tc if crit_d3 == "strike" else 0)
+                sums = {0: 1.0}
+                for _ in range(k):
+                    nxt = defaultdict(float)
+                    for v, q in sums.items():
+                        for e in (1, 2, 3):
+                            nxt[v + e] += q / 3.0
+                    sums = dict(nxt)
+                for e, q in sums.items():
+                    v = base + e
+                    if dmg_cap is not None and v > dmg_cap:
+                        v = dmg_cap
+                    full[v] += p * dp * q * pr
     return dict(full)
 
 
@@ -426,8 +481,93 @@ CASE2_CFGS = [
     # dmg_add（近距离突击+1/+1 口径）
     dict(A=4, hit=3, dmg_n=3, dmg_c=3, save=3, dmg_add_n=1, dmg_add_c=1, close_assault=True),
     dict(A=4, hit=3, dmg_n=2, dmg_c=3, save=3, dmg_add_n=2, dmg_add_c=0, dev=1),
+    # def_promote_crit（守方普成升暴成；含掩体普成升暴 / brutal / 暴伤<普伤角）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=4, def_promote_crit=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=6, save=5, def_promote_crit=True, in_cover=True,
+         cover_save_crit=True),
+    dict(A=3, hit=4, dmg_n=4, dmg_c=3, save=3, def_promote_crit=True, brutal=True, pierce=1),
+    dict(A=4, hit=2, dmg_n=2, dmg_c=5, save=6, def_promote_crit=True, def_reroll="fails", dev=2),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=5, def_promote_crit=True, def_reroll="one",
+         obscured=True),
+    # def_reroll='one_result'（重投同一点数的全部失败防御骰）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=4, def_reroll="one_result"),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=5, def_reroll="one_result", pierce=1, in_cover=True),
+    dict(A=3, hit=4, dmg_n=4, dmg_c=6, save=3, def_reroll="one_result", save_add=1,
+         def_promote_crit=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=4, def_reroll="one_result", cover_saves=2,
+         cover_save_crit=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=6, def_reroll="one_result", def_salvage=True),
+    # no_reroll_faces（限制全部攻方重投来源）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=4, relentless=True, no_reroll_faces=(1,)),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, ceaseless=True, no_reroll_faces=(2,)),
+    dict(A=4, hit=4, dmg_n=3, dmg_c=4, save=3, balanced=True, reroll_one=1,
+         no_reroll_faces=(1, 3)),
+    dict(A=4, hit=2, dmg_n=2, dmg_c=4, save=4, relentless=True, ceaseless=True,
+         no_reroll_faces=(1, 2), lethal=5),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, balanced=True, no_reroll_faces=(5,)),
+    # force_reroll_crits（掷 6 必须重投一次；被强投骰不再被其他来源重投）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=4, force_reroll_crits=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, relentless=True, force_reroll_crits=True,
+         lethal=5),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=6, save=4, force_reroll_crits=True, balanced=True,
+         reroll_one=1, dev=2),
+    dict(A=4, hit=5, dmg_n=6, dmg_c=3, save=5, force_reroll_crits=True, punishing=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, force_reroll_crits=True, no_reroll_faces=(6,)),
+    # dmg_reduce 带 chance（精确二项 / 单骰；混合确定项）
+    dict(A=4, hit=3, dmg_n=4, dmg_c=4, save=3,
+         dmg_reduce=({"when": "any", "min_dmg": 3, "amount": 1, "scope": "each",
+                      "chance": "5+"},)),
+    dict(A=4, hit=3, dmg_n=4, dmg_c=5, save=3,
+         dmg_reduce=({"when": "crit", "min_dmg": 5, "amount": 2, "scope": "first",
+                      "chance": "4+"},)),
+    dict(A=4, hit=3, dmg_n=4, dmg_c=4, save=3,
+         dmg_reduce=({"when": "any", "min_dmg": 3, "amount": 1, "scope": "each"},
+                     {"when": "any", "min_dmg": 3, "amount": 1, "scope": "first",
+                      "chance": "3+"})),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=5, save=4, pierce=1,
+         dmg_reduce=({"when": "normal", "min_dmg": 3, "amount": 2, "scope": "each",
+                      "chance": "6+"},
+                     {"when": "crit", "min_dmg": 4, "amount": 3, "scope": "each",
+                      "chance": "5+"})),
+    dict(A=4, hit=3, dmg_n=4, dmg_c=6, save=3, crit_d3="strike", dev=1,
+         dmg_reduce=({"when": "any", "min_dmg": 4, "amount": 4, "scope": "each",
+                      "chance": "2+"},)),
+    # dmg_cap（先减伤后截上限；含毁灭/骑乘总伤）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, dmg_cap=5),
+    dict(A=4, hit=3, dmg_n=4, dmg_c=6, save=4, dev=2, crit_d3="strike", dmg_cap=10),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, dmg_cap=3,
+         dmg_reduce=({"when": "any", "min_dmg": 3, "amount": 1, "scope": "each",
+                      "chance": "4+"},)),
+    dict(A=4, hit=3, dmg_n=6, dmg_c=6, save=6, dmg_cap=0),
+    # def_crit_threshold（防御骰 ≥5 / ≥4 即暴成）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=5, def_crit_threshold=5),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=6, save=4, def_crit_threshold=5, def_reroll="fails",
+         pierce=1),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, def_crit_threshold=4, brutal=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=6, save=5, def_crit_threshold=4, save_add=2,
+         def_salvage=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, def_crit_threshold=5, in_cover=True,
+         cover_save_crit=True, def_reroll="one_result"),
+    # def_salvage（守方 ≥2 失败防御骰：弃1留1普成；与升暴/暴门槛同用）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=5, def_salvage=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=4, def_salvage=True, pierce=2, def_reroll="one"),
+    dict(A=4, hit=3, dmg_n=4, dmg_c=3, save=6, def_salvage=True, def_promote_crit=True,
+         brutal=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, def_salvage=True, def_crit_threshold=5,
+         def_reroll="one_result"),
+    # crit_as_normal_once（第一颗砍穿暴击按普伤；暴伤≤普伤时等同没开）
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, crit_as_normal_once=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=4, save=3, crit_as_normal_once=True, crit_d3="strike",
+         dev=1),
+    dict(A=4, hit=3, dmg_n=4, dmg_c=4, save=4, crit_as_normal_once=True),
+    dict(A=4, hit=3, dmg_n=6, dmg_c=3, save=5, crit_as_normal_once=True),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=6, save=3, crit_as_normal_once=True, pierce=1,
+         in_cover=True, brutal=True,
+         dmg_reduce=({"when": "crit", "min_dmg": 5, "amount": 2, "scope": "each"},)),
+    dict(A=4, hit=3, dmg_n=3, dmg_c=5, save=3, crit_as_normal_once=True,
+         def_promote_crit=True, dmg_cap=8, crit_d3="retention"),
 ]
-CASE2_N_RAND = 36
+CASE2_N_RAND = 60
 
 
 def _case2(log):
@@ -448,15 +588,30 @@ def _case2(log):
                    dmg_add_n=rng.randint(0, 1), dmg_add_c=rng.randint(0, 1),
                    smoke=rng.random() < .3, in_cover=rng.random() < .4,
                    cover_saves=rng.choice([None, 0, 1, 2]), cover_save_crit=rng.random() < .3,
-                   obscured=rng.random() < .3, def_reroll=rng.choice([None, "one", "fails"]),
+                   obscured=rng.random() < .3,
                    save_add=rng.randint(0, 2), pierce_only_on_crit=rng.random() < .3,
                    ignore_pierce_saturate=rng.random() < .2,
-                   crit_d3=rng.choice([None, "strike", "retention"]))
+                   crit_d3=rng.choice([None, "strike", "retention"]),
+                   no_reroll_faces=rng.choice([(), (), (1,), (2,), (1, 3), (5,)]),
+                   force_reroll_crits=rng.random() < .3,
+                   def_promote_crit=rng.random() < .3,
+                   def_crit_threshold=rng.choice([6, 6, 6, 5, 5, 4]),
+                   def_salvage=rng.random() < .3,
+                   crit_as_normal_once=rng.random() < .3,
+                   dmg_cap=rng.choice([None, None, 2, 4, 6, 9]))
+        cfg["def_reroll"] = rng.choice([None, "one", "fails", "one_result"])
         if rng.random() < .5:
-            cfg["dmg_reduce"] = ({"when": rng.choice(["normal", "crit", "any"]),
-                                  "min_dmg": rng.randint(1, 5),
-                                  "amount": rng.randint(1, 3),
-                                  "scope": rng.choice(["first", "each"])},)
+            n_items = 2 if rng.random() < .35 else 1
+            items = []
+            for _ in range(n_items):
+                it = {"when": rng.choice(["normal", "crit", "any"]),
+                      "min_dmg": rng.randint(1, 5),
+                      "amount": rng.randint(1, 3),
+                      "scope": rng.choice(["first", "each"])}
+                if rng.random() < .5:
+                    it["chance"] = rng.choice(["2+", "3+", "4+", "5+", "6+"])
+                items.append(it)
+            cfg["dmg_reduce"] = tuple(items)
         cfgs.append(cfg)
     bad = 0
     mx = 0.0
@@ -671,7 +826,15 @@ def _case5(log):
         out.append(("cover_save_crit", dict(kw, cover_saves=max(1, kw.get("cover_saves", 1 if kw["in_cover"] else 0)), cover_save_crit=True)))
         out.append(("save_add+1", dict(kw, save_add=kw.get("save_add", 0) + 1)))
         out.append(("def_reroll=one", dict(kw, def_reroll="one")))
+        out.append(("def_reroll=one_result", dict(kw, def_reroll="one_result")))
         out.append(("def_reroll=fails", dict(kw, def_reroll="fails")))
+        out.append(("def_promote_crit", dict(kw, def_promote_crit=True)))
+        out.append(("def_crit_threshold=5", dict(kw, def_crit_threshold=5)))
+        out.append(("def_salvage", dict(kw, def_salvage=True)))
+        out.append(("crit_as_normal_once", dict(kw, crit_as_normal_once=True)))
+        out.append(("no_reroll_faces=(1,)", dict(kw, no_reroll_faces=(1,))))
+        out.append(("force_reroll_crits", dict(kw, force_reroll_crits=True)))
+        out.append(("dmg_cap=3", dict(kw, dmg_cap=3)))
         out.append(("smoke", dict(kw, smoke=True)))
         out.append(("obscured", dict(kw, obscured=True)))
         out.append(("pierce_only_on_crit", dict(kw, pierce_only_on_crit=True)))
@@ -698,7 +861,22 @@ def _case5(log):
                 n_bad += 1
                 if n_bad <= 8:
                     log("  ✗ 守方增益 '%s' 使期望伤上升: %.4f → %.4f\n    %s" % (name, e0, e1, kw))
-    log("  用例数=%d（40 基组 × 17+2 攻方增益 + 12 守方增益；精准不列为单调增益）  违例=%d"
+        # 带 chance 的减伤：期望伤介于 不减 与 确定减 之间（achieve 按精确分布）
+        e_det = E(eng.shoot_dist(**dict(kw, dmg_reduce=({"when": "any", "min_dmg": 1,
+                                                         "amount": 1, "scope": "each"},))))
+        e_ch = E(eng.shoot_dist(**dict(kw, dmg_reduce=({"when": "any", "min_dmg": 1,
+                                                        "amount": 1, "scope": "each",
+                                                        "chance": "4+"},))))
+        n += 2
+        if not (e_det - 1e-9 <= e_ch <= e0 + 1e-9):
+            n_bad += 1
+            if n_bad <= 8:
+                log("  ✗ chance 减伤期望越界: 不减=%.4f 确定减=%.4f chance=%.4f\n    %s"
+                    % (e0, e_det, e_ch, kw))
+    log("  用例数=%d（40 基组 × 19 攻方增益 + 20 守方增益 + chance 区间 2；"
+        "精准不列为单调增益；no_reroll_faces/force_reroll_crits 为攻方限制→按守方增益断言不升；"
+        "新参数守方增益=def_promote_crit/def_crit_threshold 5/def_salvage/"
+        "crit_as_normal_once/dmg_cap）  违例=%d"
         % (n, n_bad))
     return n, n - n_bad, n_bad, 0.0
 
@@ -713,6 +891,12 @@ def _case6(log):
                                          "scope": "first"},)),
         dict(A=6, hit=2, dmg_n=3, dmg_c=3, save=3, relentless=True, brutal=True,
              cover_saves=2, cover_save_crit=True, save_add=1, crit_d3="strike"),
+        dict(A=6, hit=3, dmg_n=3, dmg_c=4, save=4, def_reroll="one_result",
+             def_promote_crit=True, def_salvage=True, def_crit_threshold=5,
+             relentless=True, no_reroll_faces=(1,), force_reroll_crits=True,
+             in_cover=True, dmg_cap=12,
+             dmg_reduce=({"when": "any", "min_dmg": 3, "amount": 1, "scope": "each",
+                          "chance": "4+"},)),
     ]
     worst = 0.0
     for cfg in cfgs:
