@@ -1,0 +1,1051 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "elucidian-starstrider",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无阵营双射条款；船兵队长经〈无息枪火〉独特行动（1AP）本激活可射两段：一段遗物激光手枪、一段精密霰弹枪（近距离档），先后任意——两段必须各用不同武器，同一把武器两发不合法。引擎双射为同武器模型，表达不了'一段手枪一段霰枪'：任何武器都不因此按 n=2 算，请按两次单射分别计算（一次 --wpn relic laspistol、一次 --wpn artificer shotgun (close range)，各段单独套用强化、限次强化各只作用该段）。见 elucidian-starstrider:uncompromising-fire 条目。同库先例：hand-of-the-archon（无情猎手）、corsair-voidscarred:pistol-barrage 同口径。"
+  },
+  "entries": [
+    {
+      "id": "elucidian-starstrider:privateer-support-assets",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Privateer Support Assets",
+        "name_zh": "私掠者支援资产",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/faction_rules/8"
+      },
+      "text_en": "The Starstriders never stray too far from the New Dawn. Overhead, its massive batteries of ship-based artillery rain down on enemies, providing invaluable air support.\nOnce per Firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.\nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target’s cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\nNAME ATK HIT DMG\nArcheotech beam 4 3+ 6/7\nWR\nHeavy (Reposition only), Piercing 2, Silent\nNAME ATK HIT DMG\nPlasma battery 5 4+ 5/6\nWR\nHeavy (Reposition only), Lethal 5+, Piercing 1, Silent\nNAME ATK HIT DMG\nMacrocannon 5 4+ 4/5\nWR\nHeavy (Reposition only), Piercing Crits 1, Saturate, Silent, Torrent 2\"\nNAME ATK HIT DMG\nGuided shell 5 4+ 3/4\nWR\nBlast 2\", Heavy (Reposition only), Silent\nNAME ATK HIT DMG\nCluster bomb 5 4+ 2/3\nWR\nBlast 3\", Heavy (Reposition only), Silent",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidmaster",
+          "elucidian-starstrider:voidsman",
+          "elucidian-starstrider:elucia-vhane"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "交战阶段每转折点一次选定；每种舰炮每场一次"
+      },
+      "timing": "NAVIS／艾露西亚·范雯执行射击动作时选舰炮代替自身武器",
+      "notes": "五门支援资产面板（数据卡外武器，程序武器表不载，结算须调用方按面板手动建场景）：考古科技光束 A4 3+ 6/7（重型（仅重新部署）、穿刺 2、静默）；等离子炮阵 A5 4+ 5/6（重型（仅重新部署）、致命 5+、穿刺 1、静默）；宏炮 A5 4+ 4/5（重型（仅重新部署）、穿暴 1、饱和、静默、洪流 2\"）；制导炮弹 A5 4+ 3/4（爆炸 2\"、重型（仅重新部署）、静默）；集束炸弹 A5 4+ 2/3（爆炸 3\"、重型（仅重新部署）、静默）。面板无 Range 行＝不限射程；仍须按正常规则选合法目标（炮击由杀戮区内特工引导但从上方射来）。洪流／爆炸的次要目标只列不算。绝对权威类（如审判庭的 ABSOLUTE AUTHORITY）等对手规则对本队计谋的否定属合法性层，不在本表登记。改良型坐标链路见 improved-coordinates-uplink；速射炮阵见 rapid-gunnery。"
+    },
+    {
+      "id": "elucidian-starstrider:privateer-support-cover-change",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Privateer Support Assets",
+        "name_zh": "私掠者支援资产",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/faction_rules/8"
+      },
+      "text_en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target’s cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidmaster",
+          "elucidian-starstrider:voidsman",
+          "elucidian-starstrider:elucia-vhane"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "using_support_asset",
+          "prompt": "本次射击是否使用私掠者支援资产武器？"
+        },
+        {
+          "k": "custom",
+          "name": "target_base_under_vantage",
+          "prompt": "目标底座是否有任意部分位于制高点地形下方？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "使用舰炮判定目标掩体豁免时",
+      "notes": "舰炮射击的掩体豁免判定整体替换：目标底座任一部分在制高点地形下＝有掩体豁免（场景 in_cover=true），否则无（in_cover=false）——引擎以场景传参，无'替换掩体判定'效果键，只列不算。原文注明这不改变合法目标的选取。"
+    },
+    {
+      "id": "elucidian-starstrider:merciless",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Merciless",
+        "name_zh": "冷酷",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Whenever this operative is shooting against, fighting against or retaliating against an enemy operative that was already wounded when the action started, this operative’s weapons have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:elucia-vhane"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded_at_action_start",
+          "prompt": "目标在行动开始时是否已受伤（重创）？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "weapon_already_balanced",
+              "prompt": "本次所用武器是否已自带均衡武器规则？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "武器已带均衡：改为不懈"
+        },
+        {
+          "when": [],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "武器未带均衡：给均衡"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作掷攻击骰前",
+      "notes": "近战／反击分支不建模（对刀不验收）。'该武器已带均衡'按问句逐序列判定。两读：范雯用舰炮射击时'本特工的武器'是否含支援资产武器——字面含（正在使用的武器），登记按字面；若按'数据卡武器'裁定，舰炮射击时本条不适用。"
+    },
+    {
+      "id": "elucidian-starstrider:disruption-field",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Disruption Field",
+        "name_zh": "干扰立场",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/0/abilities/2"
+      },
+      "text_en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:elucia-vhane"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "ignore_pierce＝无视对方的穿刺与穿暴（饱和照常）；穿暴与穿刺同属 Piercing 系规则（口径同 vespid-stingwings:evasive-drone-pierce）。"
+    },
+    {
+      "id": "elucidian-starstrider:rapid-reflexes",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Rapid Reflexes",
+        "name_zh": "快速反应",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:death-cult-executioner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "口径同 elucidian-starstrider:disruption-field。"
+    },
+    {
+      "id": "elucidian-starstrider:trained-assassin",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "TRAINED ASSASSIN",
+        "name_zh": "历练刺客",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/2/abilities/3"
+      },
+      "text_en": "Change this operative’s order. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:death-cult-executioner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行该独特动作时",
+      "notes": "改自身命令（隐蔽→交战）可使其成为合法射击目标／自己获得射击资格；命令由场景 order 传参，本条只列。不能在敌方特工控制范围内执行。"
+    },
+    {
+      "id": "elucidian-starstrider:voltaghiest-array",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Voltaghiest Array",
+        "name_zh": "电光幽魂阵列",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative that’s within 4\" of this operative, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "near_lectro_maester",
+          "prompt": "被射击的星行者特工是否在驭电大师 4 寸内？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后",
+      "notes": "原文只写'within 4\" of this operative'，无可见性要求；按问句判定距离（含驭电大师自己被射？原文主语是 friendly operative——'a friendly ELUCIDIAN STARSTRIDER operative'，字面含驭电大师自己，登记按字面全队）。引擎口径只重投失败的防御骰。"
+    },
+    {
+      "id": "elucidian-starstrider:calibrate-voltagheist",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CALIBRATE VOLTAGHEIST",
+        "name_zh": "校准电光幽魂",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/3/abilities/2"
+      },
+      "text_en": "Select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Charge: This operative’s voltaic pistol has the Lethal 4+ weapon rule. Field: Whenever an enemy operative ends the Charge, Dash, Fall Back or Reposition action visible to and within 4\" of this operative, inflict D6 damage on that enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:lectro-maester"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（重设即替换生效项）"
+      },
+      "timing": "执行该校准独特动作时（二选一持续到下次激活开始）",
+      "notes": "二选一：充能（Charge）＝伏打手枪得致命 4+（见 calibrate-charge-lethal，经 setup 关联）；力场（Field）＝敌方结束冲锋／冲刺／撤退／重新部署且在其 4 寸内可见时受 D6 伤（反应直接伤，见 not_for_shooting）。不能在敌方控制范围内执行。0AP 独特动作。"
+    },
+    {
+      "id": "elucidian-starstrider:calibrate-charge-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CALIBRATE VOLTAGHEIST",
+        "name_zh": "校准电光幽魂",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/3/abilities/2"
+      },
+      "text_en": "Select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Charge: This operative’s voltaic pistol has the Lethal 4+ weapon rule. Field: Whenever an enemy operative ends the Charge, Dash, Fall Back or Reposition action visible to and within 4\" of this operative, inflict D6 damage on that enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:lectro-maester"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "voltaic pistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "calibrate_charge",
+          "prompt": "驭电大师当前是否有'充能'校准生效（至其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 4
+          }
+        ]
+      },
+      "setup": "elucidian-starstrider:calibrate-voltagheist",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（重设即替换生效项）"
+      },
+      "timing": "用伏打手枪执行射击动作时",
+      "notes": "原文持续到下次激活开始／失能／再次校准（先到者）——可跨转折点，duration 不填；生效窗口由问句判定。同名武器规则不叠加：伏打手枪自带 1\" 毁灭 1（带距离毁灭，溅射只列不算）。"
+    },
+    {
+      "id": "elucidian-starstrider:normaliser-helm",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Normaliser Helm",
+        "name_zh": "医护头盔",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "near_rejuvenat_adept",
+          "prompt": "射手是否在医疗专家 6 寸内？"
+        },
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重创射手执行射击动作时",
+      "notes": "重创对武器属性（命中值恶化）的改动被无视；命中值恶化本身是核心规则由程序处理，本条以攻方 ignore_injured 抵消。原文'a friendly ... operative'字面含医疗专家自己（自己距自己 0 寸），登记按字面全队。武器其他属性改动的忽略引擎无键不建模。"
+    },
+    {
+      "id": "elucidian-starstrider:disciplinarian",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Disciplinarian",
+        "name_zh": "纪律严明",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/5/abilities/0"
+      },
+      "text_en": "SUPPORT. Whenever another friendly ELUCIDIAN STARSTRIDER NAVIS operative is within 3\" of this operative, that friendly operative’s ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidsman"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "VOIDMASTER"
+          ],
+          "v": 3
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "weapon_already_balanced",
+              "prompt": "本次所用武器是否已自带均衡武器规则？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "武器已带均衡：改为不懈"
+        },
+        {
+          "when": [],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "武器未带均衡：给均衡"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "武装船兵执行射击动作时",
+      "notes": "光环对象是'另一名 NAVIS 特工'（除队长自己即武装船兵），applies 定死 voidsman。friendly_within 含可见性判定（原文只写 3 寸内，略严近似）。原文排除支援资产武器——舰炮不在程序武器表，程序口径下无影响；若手工结算舰炮射击则本条不适用（另见 privateer-support-assets）。SUPPORT 关键词本身无内置规则（核心 600 行）。"
+    },
+    {
+      "id": "elucidian-starstrider:hardy",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Hardy",
+        "name_zh": "硬汉",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidmaster"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "amount 99＝整颗普伤忽略（与 nemesis-claw:portent 同约定）；scope first＝每条射击序列至多一次，'每场一次'的跨序列簿记由调用方处理。近战等非射击序列不建模。"
+    },
+    {
+      "id": "elucidian-starstrider:uncompromising-fire",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "UNCOMPROMISING FIRE",
+        "name_zh": "无息枪火",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/5/abilities/2"
+      },
+      "text_en": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select its relic laspistol for one action and its artificer shotgun (close range) for the other (in any order). This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidmaster"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每次激活一次（1AP 独特行动）"
+      },
+      "timing": "执行无息枪火独特动作时",
+      "ambiguity": true,
+      "notes": "两次免费射击行动（优先于行动限制）：一段必须遗物激光手枪、另一段精密霰弹枪（近距离档），顺序任选；两段必须各用不同武器，同一把武器两发不合法；隐蔽命令下不能用；本激活已执行过射击行动则不能用（反之亦然）。引擎双射按同一武器建模，本行动两段不同武器——请按两次单射分别计算（每段各自套用强化，限次强化各只作用该段）。卡片正文与勘误引文两读（官方 RAW 214-216 vs PREVIOUS ERRATAS RAW 531-536）：勘误版条件另含 'or while within control range of an enemy operative'（不能在敌方特工控制范围内执行）——按现行卡片正文为准，本条不采；若采用勘误读法，执行时还须不在敌方特工控制范围内。"
+    },
+    {
+      "id": "elucidian-starstrider:lethal-proximity",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "LETHAL PROXIMITY",
+        "name_zh": "致命距离",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is shooting an operative within 6\" of it, that friendly operative’s ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "原文排除支援资产武器——舰炮不在程序武器表，程序口径下无影响。均衡＝重投一颗攻击骰。"
+    },
+    {
+      "id": "elucidian-starstrider:stake-claim",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "STAKE CLAIM",
+        "name_zh": "权益声明",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/ploys/strategy/1"
+      },
+      "text_en": "Place your Claim marker in the killzone. Whenever a friendly ELUCIDIAN STARSTRIDER operative is shooting against (excluding with PRIVATEER SUPPORT ASSET weapons), fighting against or retaliating against an enemy operative that’s within 3\" of that marker, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. At the end of the turning point, remove your Claim marker from the killzone.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_near_claim_marker",
+          "prompt": "目标是否在本转折点放置的申索（Claim）标识 3 寸内？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "claim_retain_fail_as_normal",
+              "prompt": "是否选择把一颗失败攻击骰按普成保留（而非弃掉）？"
+            }
+          ],
+          "effect": {},
+          "note": "失败骰留普成：引擎无'无前提惩戒'键，只列不算（建议键 retain_fail_as_normal）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "claim_promote_crit",
+              "prompt": "是否选择把一颗普成留成暴成？"
+            }
+          ],
+          "effect": {
+            "promote_crit": true
+          },
+          "note": "一颗普成留成暴成"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "掷攻击骰步骤中（二选一）",
+      "notes": "两选项为'或'，每次射击二选一（程序取第一个作答为真的变体，用户按实际选择作答）。失败骰留普成与惩戒（Punishing）第二句同文但无'保留到暴成'前提，引擎惩戒键带前提、不采（只列不算）。原文排除支援资产武器（舰炮不在程序武器表，程序口径下无影响）。标识在转折点结束时移除。近战／反击分支不建模。"
+    },
+    {
+      "id": "elucidian-starstrider:undaunted-explorers",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "UNDAUNTED EXPLORERS",
+        "name_zh": "无畏探险家",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/ploys/strategy/2"
+      },
+      "text_en": "The first time an attack dice inflicts damage on each friendly ELUCIDIAN STARSTRIDER operative during the turning point in the Resolve Attack Dice step, you can halve that inflicted damage (rounding up, to a minimum of 2).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "被攻击骰打中结算伤害时（本转折点首次）",
+      "notes": "伤害减半（向上取整、至少 2）且每特工每转折点只首次生效——引擎 dmg_reduce 只支持固定减量、窗口式（每转折点每特工一次）不建模，只列不算（建议键 dmg_halve，形如 {\"rounding\":\"up\",\"min\":2,\"window\":\"each_operative_per_tp\"}）。近战等其他伤害源字面同样适用（'attack dice'），登记供调用方知晓。"
+    },
+    {
+      "id": "elucidian-starstrider:quick-march-legality",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "QUICK MARCH",
+        "name_zh": "迅捷行军",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative performs the Reposition action during its activation, you can use this rule. If you do, add 1\" to its Move stat until the end of that activation, but it must end that move closer to your opponent’s drop zone and cannot use a PRIVATEER SUPPORT ASSET during that activation.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "quick_march_used_this_activation",
+          "prompt": "该特工本激活是否因迅捷行军执行过重新部署？"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "该特工本激活选武器时",
+      "notes": "本计谋主体（重新部署移动+1寸）属移动层，见 not_for_shooting；本条只登记其对舰炮的合法性限制：启动本计谋的特工该激活不能使用私掠者支援资产。"
+    },
+    {
+      "id": "elucidian-starstrider:combined-arms",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COMBINED ARMS",
+        "name_zh": "联合作战",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly ELUCIDIAN STARSTRIDER operative, if it’s shooting an enemy operative that’s been shot by another friendly ELUCIDIAN STARSTRIDER operative during this turning point. You can re-roll any of your attack dice. You cannot use this ploy while shooting with a PRIVATEER SUPPORT ASSET.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_shot_by_another_this_tp",
+          "prompt": "目标本转折点是否已被另一名友军星行者射过？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "重掷任意攻击骰＝无情（kasrkin:neutralise-target 同口径）。原文禁止对舰炮射击使用本计谋——舰炮不在程序武器表，程序口径下无影响；手工结算舰炮时本计谋不可用。前置条件（队友先射同一目标）为 T4。"
+    },
+    {
+      "id": "elucidian-starstrider:hot-shot-capacitor-packs",
+      "source": {
+        "type": "equipment",
+        "name_en": "HOT SHOT CAPACITOR PACKS",
+        "name_zh": "高能电容包",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/equipment/faction/1"
+      },
+      "text_en": "Up to twice per turning point, whenever a friendly ELUCIDIAN STARSTRIDER operative is performing the Shoot action and you select a laspistol, lasgun or relic laspistol, you can use this rule. If you do, until the end of the turning point, add 1 to both Dmg stats of that weapon and it has the Hot and Piercing Crits 1 weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "laspistol",
+          "lasgun",
+          "relic laspistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        },
+        "add_rules": [
+          {
+            "rule": "piercing_crits",
+            "x": 1
+          },
+          "hot"
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "hot-shot-capacitor-packs",
+        "prompt": "是否选派了〈高能电容包〉？"
+      },
+      "tier": "T2",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点至多两次（每次指定一件武器）"
+      },
+      "timing": "执行射击动作选定武器时",
+      "notes": "加伤持续到转折点结束（duration turning_point）：同一武器本转折点后续射击都享受；'至多两次'为启动簿记（每次指定一件武器），由调用方处理。Hot（过热）规则只列不算：用后掷 D6，小于命中值则受结果×2 伤（引擎 hot_self_damage 单列，调用方按需卷积）。weapon_name_any 按子串匹配（relic laspistol 已被 laspistol 覆盖，显式并列照原文）。add_rules 的 'hot' 为纯列键：进程序'只列不算'清单显示过热自伤提醒，不计入数值。"
+    },
+    {
+      "id": "elucidian-starstrider:improved-coordinates-uplink",
+      "source": {
+        "type": "equipment",
+        "name_en": "IMPROVED COORDINATES UPLINK",
+        "name_zh": "改良型坐标链路",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/equipment/faction/2"
+      },
+      "text_en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, if the target is within 6\" of a friendly ELUCIDIAN STARSTRIDER NAVIS operative, the target cannot be obscured and that weapon has the Saturate weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidmaster",
+          "elucidian-starstrider:voidsman",
+          "elucidian-starstrider:elucia-vhane"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "using_support_asset",
+          "prompt": "本次射击是否使用私掠者支援资产武器？"
+        },
+        {
+          "k": "target_near_attacker_team",
+          "v": 6,
+          "keywords_any": [
+            "NAVIS"
+          ]
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true,
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "improved-coordinates-uplink",
+        "prompt": "是否选派了〈改良型坐标链路〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "使用舰炮执行射击动作时",
+      "notes": "目标不能被遮挡＝攻方 ignore_obscured；饱和剥守方掩体豁免（注意与支援资产的掩体判定替换叠加：先按 privateer-support-cover-change 判定有无掩体，饱和再剥掉）。target_near_attacker_team 量目标与任一 NAVIS 特工（关键词 NAVIS）的距离。"
+    },
+    {
+      "id": "elucidian-starstrider:rapid-gunnery",
+      "source": {
+        "type": "equipment",
+        "name_en": "RAPID GUNNERY",
+        "name_zh": "速射炮阵",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/equipment/faction/3"
+      },
+      "text_en": "Once per battle, when selecting a PRIVATEER SUPPORT ASSET, you can select one that’s already been used during the battle. This takes precedence over the normal PRIVATEER SUPPORT ASSET rules.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidmaster",
+          "elucidian-starstrider:voidsman",
+          "elucidian-starstrider:elucia-vhane"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "rapid-gunnery",
+        "prompt": "是否选派了〈速射炮阵〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "选舰炮时",
+      "notes": "优先生于正常支援资产规则：每场一次可再选一种已用过的舰炮。使用次数簿记层，与 privateer-support-assets 的'每种每场一次'配合。"
+    },
+    {
+      "id": "elucidian-starstrider:armoured-undersuit",
+      "source": {
+        "type": "equipment",
+        "name_en": "ARMOURED UNDERSUIT",
+        "name_zh": "装甲内衬",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/equipment/faction/0"
+      },
+      "text_en": "Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative (excluding CANID) that has a 5+ Save stat, you can retain one of your defence dice results of 4 as a normal success.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:death-cult-executioner",
+          "elucidian-starstrider:voidmaster",
+          "elucidian-starstrider:voidsman"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "armoured-undersuit",
+        "prompt": "是否选派了〈装甲内衬〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后（对结果为 4 的骰改判保留）",
+      "notes": "把一颗掷出 4 的防御骰按普成保留（对 5+ 豁免的特工，4 本是失败）——引擎无'指定面数改判保留'键，只列不算（建议键 def_retain_face，形如 {\"face\":4,\"n\":1,\"as\":\"normal\"}）。applies 按原文限定 5+ 豁免且排除猎犬（Canid）：处刑者、船长、船兵三名。"
+    },
+    {
+      "id": "elucidian-starstrider:crewmen-counteract-shoot",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Crewmen",
+        "name_zh": "船员",
+        "anchor": "kt_data/teams/elucidian-starstrider.json#/operatives/6/abilities/0"
+      },
+      "text_en": "Once per turning point, whenever you would counteract, if you haven’t used a PRIVATEER SUPPORT ASSET during this turning point, you can use this rule. If you do, you can counteract with one friendly ELUCIDIAN STARSTRIDER VOIDSMAN operative that has a Conceal order, but during that counteraction you cannot perform any actions other than Shoot, and you must use a PRIVATEER SUPPORT ASSET to do so.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "elucidian-starstrider:voidsman"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "本转折点反击（counteract）时",
+      "notes": "允许隐蔽命令的武装船兵反击且该反击中只可执行射击动作、必须用私掠者支援资产——反应射击（反击行动中的射击）不属本表口径，词表无键只列不算；前提是本转折点尚未用过支援资产（与 privateer-support-assets 的每交战阶段一次共享簿记）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Warrant of Trade",
+      "why": "每场至多四次的贸易许可使用额度（选派经济层）；各条款效果见下"
+    },
+    {
+      "name_en": "Consideration",
+      "why": "多选一件装备选项（装备选派层，具体效果见各装备条目）"
+    },
+    {
+      "name_en": "Coordinate",
+      "why": "多得 1CP（费用经济）"
+    },
+    {
+      "name_en": "Coerce",
+      "why": "部署顺序强制与装备部署选择（部署层）"
+    },
+    {
+      "name_en": "Explore",
+      "why": "免费重新部署（移动层）"
+    },
+    {
+      "name_en": "Bribe",
+      "why": "跳过一次激活（激活经济层）"
+    },
+    {
+      "name_en": "Seize",
+      "why": "先手掷骰重投（先手判定，不在射击序列）"
+    },
+    {
+      "name_en": "Adaptable Terms (Approved Ops only)",
+      "why": "换任务行动（任务层）"
+    },
+    {
+      "name_en": "Digital Lasers",
+      "why": "只在近战行动掷攻击骰步骤白给 1 伤（对刀不验收）"
+    },
+    {
+      "name_en": "Reputation to Maintain",
+      "why": "首次失能敌军后多得 1CP 或多用一次贸易许可（经济层）"
+    },
+    {
+      "name_en": "Beast（猎犬）",
+      "why": "动作白名单不含射击动作且数据卡无远程武器"
+    },
+    {
+      "name_en": "Loyal Companion",
+      "why": "强制近战目标替换与免费冲锋（近战／移动层）"
+    },
+    {
+      "name_en": "GATHER",
+      "why": "免费冲刺／重新部署＋搬标识（移动与任务层）"
+    },
+    {
+      "name_en": "Bladed Stance",
+      "why": "近战／反击提前结算一颗成功（对刀不验收）"
+    },
+    {
+      "name_en": "Zealot",
+      "why": "近战失能时用未结算成功回砍（对刀不验收）"
+    },
+    {
+      "name_en": "CALIBRATE VOLTAGHEIST — Field",
+      "why": "敌方结束移动动作时反应 D6 直接伤（反应直接伤，不在射击序列）"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "免死保 3 血＋免费冲刺（移动层）；原文注明对射击动作且自己是主要或次要目标时不可用，只影响可用性不改骰"
+    },
+    {
+      "name_en": "HEALING SERUM",
+      "why": "回血独特动作"
+    },
+    {
+      "name_en": "Missionary of the Martian Creed",
+      "why": "任务类动作省 1AP（任务层）"
+    },
+    {
+      "name_en": "UNCOMPROMISING FIRE（动作本身）",
+      "why": "双射已入 shoot_count_overrides；本行只记动作层（1AP、优于行动限制等）"
+    },
+    {
+      "name_en": "SURVIVALIST",
+      "why": "回血＋忽略 APL 属性改动（APL 不建模）"
+    },
+    {
+      "name_en": "GREAT ENDURANCE",
+      "why": "APL+1（APL 不建模）"
+    },
+    {
+      "name_en": "WELL-DRILLED",
+      "why": "激活顺序编排（激活层）"
+    },
+    {
+      "name_en": "QUICK MARCH（主体）",
+      "why": "重新部署移动+1寸（移动层）；对舰炮的合法性限制另立条目 quick-march-legality"
+    }
+  ]
+}

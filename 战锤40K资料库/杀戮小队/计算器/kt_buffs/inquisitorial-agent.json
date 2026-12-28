@@ -1,0 +1,927 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "inquisitorial-agent",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无阵营双射条款；手枪兵经〈双枪齐射〉独特行动（1AP）本激活可射两段：一段带瞄具等离子手枪（任一档）、一段消音自动手枪，先后任意——两段必须各用不同武器，同一把武器两发不合法。引擎双射为同武器模型，表达不了'一段等离子手枪一段自动手枪'：任何武器都不因此按 n=2 算，请按两次单射分别计算（一次 --wpn 'scoped plasma pistol'、一次 --wpn 'suppressed autopistol'，各段单独套用强化、限次强化各只作用该段）。见 inquisitorial-agent:pistol-barrage 条目。同库先例：corsair-voidscarred:pistol-barrage 同口径。"
+  },
+  "entries": [
+    {
+      "id": "inquisitorial-agent:tomes-denunciation",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Inquisitorial Tomes — Denunciation",
+        "name_zh": "审判书典：申斥",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/0/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following INQUISITORIAL TOME rules for this operative to have, and one for a friendly INQUISITORIAL AGENT TOME-SKULL operative to have (they cannot be the same, and ignore the rule you didn’t select for each operative): Denunciation: Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against an enemy operative within 2\" of friendly operatives with this rule, add 1 to the Atk stat of that friendly operative’s weapons. Sanctification: Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly INQUISITORIAL AGENT operative within 2\" of friendly operatives with this rule, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 2).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_near_denunciation_holder",
+          "prompt": "目标是否在持有'申斥'（Denunciation）典则的特工（审讯者或典籍之颅）2 寸内？"
+        }
+      ],
+      "effect": {
+        "attack_add": 1
+      },
+      "choice": {
+        "group": "inquisitorial_tome",
+        "name": "denunciation",
+        "prompt": "审判书典是否选派了'申斥'（Denunciation）？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（战略诡计选派后常驻）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "审判之书宣言时点（官方比对记录）：勘误史（PREVIOUS ERRATAS，官方 RAW 850-857）曾把触发改为 'STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated'；现行正文（RAW 52-53）与数据集均无 'and/or when this operative is activated'（仅限位于杀戮区时）——按红线以现行正文为准，本条按战略诡计在战略阶段选派登记。审讯者与典籍之颅各持一条所选典则、不能相同，未选的那条对各自无效；持典者由问句按局况判定（典籍之颅即使审讯者离场也保留典则，见 Consecrated Tome）。近战／反击分支不建模。 attack_add 即加武器攻击属性（攻击骰数）。"
+    },
+    {
+      "id": "inquisitorial-agent:tomes-sanctification",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Inquisitorial Tomes — Sanctification",
+        "name_zh": "审判书典：祝圣",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/0/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following INQUISITORIAL TOME rules for this operative to have, and one for a friendly INQUISITORIAL AGENT TOME-SKULL operative to have (they cannot be the same, and ignore the rule you didn’t select for each operative): Denunciation: Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against an enemy operative within 2\" of friendly operatives with this rule, add 1 to the Atk stat of that friendly operative’s weapons. Sanctification: Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly INQUISITORIAL AGENT operative within 2\" of friendly operatives with this rule, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_near_sanctification_holder",
+          "prompt": "被射击的特工是否在持有'祝圣'（Sanctification）典则的特工（审讯者或典籍之颅） 2 寸内？"
+        }
+      ],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "choice": {
+        "group": "inquisitorial_tome",
+        "name": "sanctification",
+        "prompt": "审判书典是否选派了'祝圣'（Sanctification）？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（战略诡计选派后常驻）"
+      },
+      "timing": "被射击时（削对方攻击骰数）",
+      "notes": "审判之书宣言时点（官方比对记录）：勘误史（PREVIOUS ERRATAS，官方 RAW 850-857）曾把触发改为 'STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated'；现行正文（RAW 52-53）与数据集均无 'and/or when this operative is activated'（仅限位于杀戮区时）——按红线以现行正文为准，本条按战略诡计在战略阶段选派登记。审讯者与典籍之颅各持一条所选典则、不能相同，未选的那条对各自无效；持典者由问句按局况判定（典籍之颅即使审讯者离场也保留典则，见 Consecrated Tome）。近战／反击分支不建模。 原文攻击属性减 1 且'至多降到 2'；引擎键 attacker_attack_worsen 下限为 1 颗——对攻击属性 2 的武器引擎会多减 1 颗（近似，场景层应按原文下限 2 修正），攻击属性 3 及以上无差异。攻击骰可能被降到 2 以下（攻击属性 2 的武器被引擎减到 1 颗），属低估，待引擎 attacker_attack_worsen 下限修复。"
+    },
+    {
+      "id": "inquisitorial-agent:hexorcise-defence",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Hexorcise",
+        "name_zh": "驱巫",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is visible to and within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_hexorcist",
+          "prompt": "射击的敌方特工是否对驱巫师可见且在其 6 寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方射击掷攻击骰前后（禁其重投）",
+      "notes": "原文'cannot re-roll their attack or defence dice for that operative'同时覆盖该敌方特工的攻击骰与防御骰，分建两条：本条禁其攻击骰重投（我方被其射击时），hexorcise-attack 禁其防御骰重投（我方射击它时）。近战／反击的重投禁止不建模。"
+    },
+    {
+      "id": "inquisitorial-agent:hexorcise-attack",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Hexorcise",
+        "name_zh": "驱巫",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is visible to and within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_near_attacker_team",
+          "v": 6,
+          "keywords_any": [
+            "HEXORCIST"
+          ]
+        }
+      ],
+      "effect": {
+        "deny_defence_rerolls": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "我方射击 6 寸内可见敌军时（禁其重投防御骰）",
+      "notes": "target_near_attacker_team 含可见性判定，与原文 'visible to and within 6\"' 一致。"
+    },
+    {
+      "id": "inquisitorial-agent:chasten",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CHASTEN",
+        "name_zh": "惩戒",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Select one enemy operative that’s a valid target for this operative and within 6\" of it, then select one additional rule (including a unique action) that enemy operative has on its datacard (excluding a weapon rule or a rule that states it is ignored for the kill/elimination op). Until the end of that enemy operative’s next activation, it’s treated as not having that additional rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:hexorcist-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行该独特动作时",
+      "notes": "选一名 6 寸内合法目标，指定其数据卡上的一条附加规则（武器规则与'被杀/歼灭行动忽略'类规则除外）到其下次激活结束前视为没有——被剥夺的若是射击类规则（如重投、掩体增益），按该规则条目停用处理；本条只列。不能在敌方控制范围内执行。勘误史改文已并入正文。"
+    },
+    {
+      "id": "inquisitorial-agent:scry",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SCRY",
+        "name_zh": "预知",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/6/abilities/2"
+      },
+      "text_en": "PSYCHIC. Select one friendly INQUISITORIAL AGENT operative within 6\" of this operative, then select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Guidance: PSYCHIC. Whenever the selected operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. Protection: PSYCHIC. Whenever an operative is shooting the selected operative, in the Roll Defence Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:mystic-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（重施即替换生效项）"
+      },
+      "timing": "执行该灵能独特动作时（二选一持续到奥术师下次激活开始）",
+      "notes": "选 6 寸内一名友军审判庭特勤，二选一：指引（Guidance，见 scry-guidance，经 setup 关联）／保护（Protection，见 scry-protection）。灵能动作：注意我方寂静修女 6 寸内不能执行灵能动作（Psychic Null，合法性层）。不能在敌方控制范围内执行。勘误史删句已并入正文。"
+    },
+    {
+      "id": "inquisitorial-agent:scry-guidance",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SCRY",
+        "name_zh": "预知",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/6/abilities/2"
+      },
+      "text_en": "PSYCHIC. Select one friendly INQUISITORIAL AGENT operative within 6\" of this operative, then select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Guidance: PSYCHIC. Whenever the selected operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. Protection: PSYCHIC. Whenever an operative is shooting the selected operative, in the Roll Defence Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "scry_guidance",
+          "prompt": "射手当前是否受'指引'（Guidance）预知效果（至奥术师下次激活开始）？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "guidance_retain_fail_as_normal",
+              "prompt": "是否选择把一颗失败攻击骰按普成保留（而非弃掉）？"
+            }
+          ],
+          "effect": {},
+          "note": "失败骰留普成：引擎无'无前提惩戒'键，只列不算（建议键 retain_fail_as_normal）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "guidance_promote_crit",
+              "prompt": "是否选择把一颗普成留成暴成？"
+            }
+          ],
+          "effect": {
+            "promote_crit": true
+          },
+          "note": "一颗普成留成暴成"
+        }
+      ],
+      "setup": "inquisitorial-agent:scry",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（重施即替换生效项）"
+      },
+      "timing": "掷攻击骰步骤中（二选一）",
+      "notes": "两选项为'或'，每次射击二选一（程序取第一个作答为真的变体）。失败骰留普成与惩戒第二句同文但无'保留到暴成'前提，引擎惩戒键带前提、不采（只列不算）。近战／反击分支不建模。"
+    },
+    {
+      "id": "inquisitorial-agent:scry-protection",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SCRY",
+        "name_zh": "预知",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/6/abilities/2"
+      },
+      "text_en": "PSYCHIC. Select one friendly INQUISITORIAL AGENT operative within 6\" of this operative, then select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Guidance: PSYCHIC. Whenever the selected operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. Protection: PSYCHIC. Whenever an operative is shooting the selected operative, in the Roll Defence Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "scry_protection",
+          "prompt": "被射特工当前是否受'保护'（Protection）预知效果（至奥术师下次激活开始）？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "protection_retain_fail_as_normal",
+              "prompt": "是否选择把一颗失败防御骰按普成保留（而非弃掉）？"
+            }
+          ],
+          "effect": {},
+          "note": "失败防御骰留普成：引擎无键，只列不算（建议键 def_retain_fail_as_normal）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "protection_promote_crit",
+              "prompt": "是否选择把一颗防御普成留成暴成？"
+            }
+          ],
+          "effect": {
+            "def_promote_crit": true
+          },
+          "note": "一颗防御普成留成暴成"
+        }
+      ],
+      "setup": "inquisitorial-agent:scry",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（重施即替换生效项）"
+      },
+      "timing": "掷防御骰步骤中（二选一）",
+      "notes": "守方'失败留普成'与守方救回类（def_salvage_fail_on_two_fails）不同：无需两颗失败、作用于任意一颗失败防御骰——引擎无键，只列不算。"
+    },
+    {
+      "id": "inquisitorial-agent:chem-mask",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Chem-mask",
+        "name_zh": "化学面具",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/7/abilities/0"
+      },
+      "text_en": "You can ignore any changes to this operative’s APL stat, and any changes to its stats from being injured. This operative isn’t affected by enemy operatives’ Shock and Stun weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:penal-legionnaire-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重创射手执行射击动作时",
+      "notes": "原文忽略对 APL 的改动与重创带来的属性改动（含武器属性）：APL 不建模；重创命中值恶化由核心规则处理、本条以攻方 ignore_injured 抵消。不受敌方震撼（射击序列中本无效果）与晕眩（APL 减益）武器规则影响，只列不算。"
+    },
+    {
+      "id": "inquisitorial-agent:cruel",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Cruel",
+        "name_zh": "心狠手辣",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/7/abilities/1"
+      },
+      "text_en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative’s weapons have the Relentless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:penal-legionnaire-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded",
+          "prompt": "目标是否已受伤（重创）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "近战／反击分支不建模（对刀不验收）。"
+    },
+    {
+      "id": "inquisitorial-agent:pistolier",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Pistolier",
+        "name_zh": "手枪兵",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/8/abilities/0"
+      },
+      "text_en": "You can ignore any changes to the Hit stat of this operative’s ranged weapons.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:pistolier-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重创射手执行射击动作时",
+      "notes": "原文无视对远程武器命中属性的一切改动；引擎只建模重创恶化（核心规则），故以 ignore_injured 承载重创分支，其他改动来源本队未见、若有则未建模。"
+    },
+    {
+      "id": "inquisitorial-agent:pistol-barrage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PISTOL BARRAGE",
+        "name_zh": "双枪齐射",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select a profile of its scoped plasma pistol for one action and its suppressed autopistol for the other (in any order). This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:pistolier-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每次激活一次（1AP 独特行动）"
+      },
+      "timing": "执行双枪齐射独特动作时",
+      "notes": "两次免费射击行动（优先于行动限制）：一段必须带瞄具等离子手枪（标准／过载任一档）、另一段消音自动手枪，顺序任选；两段必须各用不同武器，同一把武器两发不合法；隐蔽命令下不能用；本激活已执行过射击行动则不能用（反之亦然）。引擎双射按同一武器建模，本行动两段不同武器——请按两次单射分别计算（每段各自套用强化，限次强化各只作用该段）。勘误后条件与现行卡片正文逐字一致（官方 RAW 240-245 vs PREVIOUS ERRATAS 872-876），无隐藏条款。"
+    },
+    {
+      "id": "inquisitorial-agent:zealot",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Zealot",
+        "name_zh": "狂信徒",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/9/abilities/1"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:questkeeper-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被攻击骰打中结算伤害时（逐骰掷 D6）",
+      "notes": "引擎按武器面板原始伤害值判定触发（kasrkin:ice-in-your-veins 同口径），每颗面板普伤或暴伤≥3 的砍穿骰各掷一颗 D6、5+ 才减 1（精确二项分布）。近战等其他伤害源字面同样适用，本表只登记被射击分支。"
+    },
+    {
+      "id": "inquisitorial-agent:psychic-null-no-damage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Psychic Null",
+        "name_zh": "灵能无效化",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/11/abilities/0"
+      },
+      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "ANATHEMA PSYKANA"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_psychic_ranged",
+          "prompt": "攻方是否在用灵能（PSYCHIC）远程武器射击？"
+        }
+      ],
+      "effect": {
+        "dmg_cap": 0
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被灵能远程武器射击结算伤害时",
+      "notes": "dmg_cap 0＝本次射击总伤上限 0（按引擎参数设计应把毁灭与致命一击骑乘一并截断），即'不能造成伤害'。但程序当前以 falsy 判断读取 dmg_cap，0 被丢弃不执行：实测 `python3 -I kt_calc.py --atk es:lectro-maester --wpn 'voltaic pistol' --def ia:sister-of-silence-prosecutor --flags attacker_weapon_psychic_ranged` 守方＋T1 行（生效强化：灵能无效化）期望伤 4.72 照常输出（应为 0）——程序修复（改 `is not None`）前本条数字不可采信，修复后自动生效。三名寂静修女（判官／警戒者／猎巫者）数据卡同文，applies 按关键词 ANATHEMA PSYKANA 覆盖。近战等非射击序列不建模。"
+    },
+    {
+      "id": "inquisitorial-agent:psychic-null-aura",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Psychic Null",
+        "name_zh": "灵能无效化",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/operatives/11/abilities/0"
+      },
+      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "ANATHEMA PSYKANA"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_sister",
+          "prompt": "射击的敌方特工是否在任一寂静修女 6 寸内？"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方特工选择武器与动作时",
+      "notes": "光环（对任何特工生效）：6 寸内不能执行灵能动作、不能用灵能附加规则、不能用灵能远程武器（灵能近战武器无武器规则且伤上限 3/4）——敌方灵能射击的合法性限制，只列不算；若对手坚持用灵能远程武器射击修女，伤害部分见 psychic-null-no-damage。注意对己方灵能特工（奥术师）同样生效。"
+    },
+    {
+      "id": "inquisitorial-agent:intense-scrutiny",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "INTENSE SCRUTINY",
+        "name_zh": "严密检查",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever you’re selecting a valid target for a friendly INQUISITORIAL AGENT operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly INQUISITORIAL AGENT operative is within 2\" as normal.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "选合法目标时",
+      "notes": "核心规则'特工在射手 2 寸内不能处于掩体'扩为 4 寸：只影响可选目标判定（掩体中的隐蔽目标变为可选），不剥掩体豁免——射手 2 寸内掩体豁免照常失效（核心规则照常）。官方问答（faq）：对手'优先于其他一切规则'的不可选目标条款（如 In Position）的 2 寸例外也扩为 4 寸（A: Yes）。"
+    },
+    {
+      "id": "inquisitorial-agent:quarry",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "QUARRY",
+        "name_zh": "猎物",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/ploys/strategy/2"
+      },
+      "text_en": "Select one enemy operative to be your quarry for the turning point. Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against your quarry, that friendly operative’s weapons have the Ceaseless weapon rule. Whenever your quarry is incapacitated, you can select a new enemy operative to be your quarry (and can continue to do so during this turning point).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_is_quarry",
+          "prompt": "目标是否为本转折点选定的猎物（Quarry）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "猎物为本转折点选定的一名敌方特工（动态目标，故用问句而非 choice 闸门）；猎物失能可改选新猎物（官方问答：连杀（爆炸／洪流）时在该行动结束、移除失能特工后改选）。审判圣徽装备可每场一次改选猎物（见 not_for_shooting）。近战／反击分支不建模。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "inquisitorial-agent:irrefutable-jurisdiction",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "IRREFUTABLE JURISDICTION",
+        "name_zh": "绝对审判",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative that’s within 3\" of an objective marker, you can re-roll one of your defence dice. If that friendly operative contests that marker, you can re-roll any of your defence dice results of one result instead (e.g. results of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "defender_contests_marker",
+              "prompt": "被射特工是否正在争夺该目标标识（在标识控制范围内）？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one_result"
+          },
+          "note": "争夺标识：可重投同一结果的任意颗防御骰（取失败骰最多的那一面）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "defender_near_objective",
+              "prompt": "被射特工是否在任一目标标识 3 寸内？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "标识 3 寸内：重投一颗防御骰"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "掷防御骰后（两档重投）",
+      "notes": "两档递进：争夺标识（更优）排在前面；都不满足则无效果。引擎 def_reroll 'one_result' 取失败骰最多的那一面全部重投（并列取最低面），与原文 'results of one result' 一致；只重投失败的防御骰，掩体豁免（直留）不可重投。"
+    },
+    {
+      "id": "inquisitorial-agent:the-emperors-will",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "THE EMPEROR'S WILL",
+        "name_zh": "帝皇的意志",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly INQUISITORIAL AGENT operative is activated. Until the end of that operative’s activation, you can ignore any changes to its stats (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时（激活内生效）",
+      "notes": "原文忽略该激活内对属性的一切改动（含武器属性）：引擎只建模重创命中恶化，本条以 ignore_injured 承载；APL 等其他属性改动不建模。"
+    },
+    {
+      "id": "inquisitorial-agent:armoured-bodysuits",
+      "source": {
+        "type": "equipment",
+        "name_en": "ARMOURED BODYSUITS",
+        "name_zh": "装甲紧身衣",
+        "anchor": "kt_data/teams/inquisitorial-agent.json#/equipment/faction/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative (excluding TOME-SKULL) that has a 5+ Save stat, you can retain one of your defence dice results of 4 as a normal success.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "inquisitorial-agent:interrogator-agent",
+          "inquisitorial-agent:death-world-veteran-agent",
+          "inquisitorial-agent:enlightener-agent",
+          "inquisitorial-agent:hexorcist-agent",
+          "inquisitorial-agent:mystic-agent",
+          "inquisitorial-agent:penal-legionnaire-agent",
+          "inquisitorial-agent:pistolier-agent",
+          "inquisitorial-agent:questkeeper-agent"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "armoured-bodysuits",
+        "prompt": "是否选派了〈装甲紧身衣〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后（对结果为 4 的骰改判保留）",
+      "notes": "把一颗掷出 4 的防御骰按普成保留（对 5+ 豁免的特工，4 本是失败）——引擎无'指定面数改判保留'键，只列不算（建议键 def_retain_face，形如 {\"face\":4,\"n\":1,\"as\":\"normal\"}）；只列不算＝守方收益未计入，属低估。applies 按原文限定 5+ 豁免且排除典籍之颅（5+ 但为 TOME-SKULL）：审讯者、死亡世界老兵、教化者、驱巫师、奥术师、刑罚兵团士兵、手枪兵、任务使八名；赦免学者 4+、枪炮奴工 4+、风暴忠嗣军 4+、寂静修女 3+ 不适用。与 elucidian-starstrider:armoured-undersuit 同句式同口径。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Inquisitorial Requisition",
+      "why": "征用特工的选军与原阵营规则/计谋/装备禁用（选军层）；官方选军节的 Piercing 2 限 1 件、穿刺 X（不含穿暴）合计限 3 件为选军武器限制，不属射击序列；官方问答：经征用卡保留的原阵营规则仅限被征用特工自身，不影响本队其他特工（如被征用处刑小队的 Ruthless Efficiency 仅其自身可用）；官方问答原文：\"Only the requisitioned EXACTION SQUAD operatives can use the Ruthless Efficiency faction rule.\""
+    },
+    {
+      "name_en": "Consecrated Tome",
+      "why": "典籍之颅可持典则且审讯者离场后保留（典则效果见 tomes 两条目）"
+    },
+    {
+      "name_en": "Machine",
+      "why": "动作白名单不含射击动作（且数据卡无武器）"
+    },
+    {
+      "name_en": "Expendable",
+      "why": "对击杀/歼灭行动与胜负计分的忽略（任务层）"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "审讯者与典籍之颅联动激活（激活层）"
+    },
+    {
+      "name_en": "Scrivener",
+      "why": "对手重复用计谋时得 CP（费用经济）"
+    },
+    {
+      "name_en": "Irrefutable Report",
+      "why": "争夺标识时恒控制（任务层）"
+    },
+    {
+      "name_en": "Lightly Armed",
+      "why": "武器/独特动作使用限制（合法性层，该特工数据卡只有近战武器）"
+    },
+    {
+      "name_en": "Hunter",
+      "why": "隐蔽命令下可冲锋（近战/移动层）"
+    },
+    {
+      "name_en": "Weathered",
+      "why": "只在近战/反击时忽略一颗普伤（对刀不验收）"
+    },
+    {
+      "name_en": "No Escape",
+      "why": "掷骰阻止撤退行动（移动层）"
+    },
+    {
+      "name_en": "Extract Information",
+      "why": "控制范围内敌军失能时得 CP（经济层）"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "标识控制判定按 APL+1（任务层）"
+    },
+    {
+      "name_en": "Lobotomised",
+      "why": "队友 3 寸内激活时 APL+1（APL 不建模）"
+    },
+    {
+      "name_en": "Medic!（风暴忠嗣军医疗兵）",
+      "why": "免死保 1 血＋免费冲刺＋APL-1（移动层）；对射击动作且自己是主要或次要目标时不可用，只影响可用性不改骰"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "回血独特动作"
+    },
+    {
+      "name_en": "Adaptive Equipment",
+      "why": "烟雾/震荡手雷行动走通用装备层（kt_buffs/universal.json）；本条只是不占使用次数的权限"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "APL+1（APL 不建模）"
+    },
+    {
+      "name_en": "DENOUNCE",
+      "why": "禁止目标激活或执行动作（激活层，间接禁射但不改骰）；费用递增簿记"
+    },
+    {
+      "name_en": "ABSOLUTE AUTHORITY",
+      "why": "否定对手计谋并退其 CP（计谋层）；官方问答：须在计谋宣言时、其规则结算前使用"
+    },
+    {
+      "name_en": "RELENTLESS IN PURSUIT",
+      "why": "敌方移动后免费重新部署/冲锋（移动层）"
+    },
+    {
+      "name_en": "INTIMIDATING PRESENCE",
+      "why": "敌方拾取/任务动作加价 1AP（行动经济层）"
+    },
+    {
+      "name_en": "INQUISITORIAL ROSETTE",
+      "why": "每场一次改选猎物（选派层）；猎物增益见 quarry 条目问句"
+    },
+    {
+      "name_en": "COMBAT DAGGERS",
+      "why": "只加一把近战武器（修女持用时攻击+1 属近战）"
+    },
+    {
+      "name_en": "SERVO-SKULL",
+      "why": "任务动作省 1AP（任务层）"
+    },
+    {
+      "name_en": "Irrepressible Purpose",
+      "why": "只在近战失能时用未结算成功回砍（对刀不验收）"
+    }
+  ]
+}

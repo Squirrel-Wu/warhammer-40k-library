@@ -1,0 +1,840 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "celestian-insidiants",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无阵营双射条款；本队无额外射击次数规则。"
+  },
+  "entries": [
+    {
+      "id": "celestian-insidiants:inspiration-severe",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Inspiration",
+        "name_zh": "圣勉",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/faction_rules/3"
+      },
+      "text_en": "Veteran Celestians of the Orders Militant lead by example, inspiring their sisters by throwing themselves into the heaviest fighting against the deadliest of enemies.\nWhenever a friendly CELESTIAN INSIDIANT operative:\n- Incapacitates an enemy operative that has a Wounds stat of 6 or more, that friendly operative becomes INSPIRING.\n- Performs the Charge action, before it moves, it becomes INSPIRING.\nWhenever a friendly CELESTIAN INSIDIANT operative is INSPIRING, weapons on its datacard have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "inspiring",
+          "prompt": "该特工当前是否处于激励（INSPIRING）状态？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "激励状态下执行射击动作时",
+      "notes": "激励来源：使耐伤 6+ 的敌军失能、执行冲锋动作（移动前即激励）、灵魂导师（spiritual-mentor）、圣勉烬火（inspirational-pyre）、热忱信徒（devotion）、自笞鞭（auto-flagellator）、殉道荣光（近战分支，见 not_for_shooting）。严酷＝无暴成时 1 颗普成升暴（触发毁灭/穿暴，惩戒/撕裂不触发）。"
+    },
+    {
+      "id": "celestian-insidiants:anti-psyker-lethal",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Weapons of the Witch Hunters — *Anti-PSYKER",
+        "name_zh": "猎巫者的武备：诛灵",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/faction_rules/2"
+      },
+      "text_en": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives.\nFor the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "Anti-PSYKER *"
+        ]
+      },
+      "when": [
+        {
+          "k": "target_keyword_any",
+          "v": [
+            "PSYKER"
+          ]
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "用带诛灵规则的武器射灵能关键词目标时",
+      "notes": "脚注武器规则 *Anti-PSYKER（数据卡武器规则数组作 'Anti-PSYKER *'，applies 按 weapon_rule_any 基名匹配）。远程武器带此规则：遗物猎殺投掷矢（隐伏长执）、猎殺投掷矢（司圣者、战士）；虚无权杖／告诫之杖（近战）同样带——近战分支不建模（对刀不验收）。"
+    },
+    {
+      "id": "celestian-insidiants:witch-hunters-no-damage",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Weapons of the Witch Hunters",
+        "name_zh": "猎巫者的武备",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/faction_rules/2"
+      },
+      "text_en": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives.\nFor the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_psychic_ranged",
+          "prompt": "攻方是否在用灵能（PSYCHIC）远程武器射击？"
+        }
+      ],
+      "effect": {
+        "dmg_cap": 0
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被灵能远程武器射击结算伤害时",
+      "notes": "dmg_cap 0＝本次射击总伤上限 0（按引擎参数设计应把毁灭与致命一击骑乘一并截断），即'不能造成伤害'。但程序当前以 falsy 判断读取 dmg_cap，0 被丢弃不执行：实测 `python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def ci:insidiant-superior --flags attacker_weapon_psychic_ranged` 常驻行（生效强化：猎巫者的武备）期望伤 8.53 照常输出（应为 0）——程序修复（改 `is not None`）前本条数字不可采信，修复后自动生效。阵营规则常驻。"
+    },
+    {
+      "id": "celestian-insidiants:witch-hunters-aura",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Weapons of the Witch Hunters",
+        "name_zh": "猎巫者的武备",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/faction_rules/2"
+      },
+      "text_en": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives.\nFor the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_celestian",
+          "prompt": "射击的敌方特工是否在任一洁天使隐伏者 3 寸内？"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方特工选择武器与动作时",
+      "notes": "光环（对任何特工生效）：3 寸内不能执行灵能动作、不能用灵能附加规则、不能用灵能远程武器（灵能近战武器无武器规则且伤上限 3/4）；洁天使也不能被灵能动作选为目标、不视为在其所需距离内。官方问答（faq）：3 寸内的特工不能被该距离之外的特工选为灵能规则或动作的目标，灵能规则对其完全无效。敌方灵能射击的合法性限制，只列不算；若对手坚持用灵能远程武器射击，伤害部分见 witch-hunters-no-damage。"
+    },
+    {
+      "id": "celestian-insidiants:martyrdom",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Martyrdom",
+        "name_zh": "殉道",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/faction_rules/0"
+      },
+      "text_en": "Vaunted veterans of the Orders Militant, Celestian Insidiants hunt witches with extreme prejudice. Those struck down in the course of their duties become martyrs, their deaths only serving to harden the resolve of their surviving sisters.\nWhenever an INSPIRING friendly CELESTIAN INSIDIANT operative is incapacitated, before it’s removed from the killzone, select one other friendly CELESTIAN INSIDIANT operative that operative is visible to or within 6\" of.\nThen, that selected operative gains one BENEDICTION (incapacitated operatives cannot be selected for a BENEDICTION).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次激励特工失能触发一次）"
+      },
+      "timing": "激励的友军失能、移出杀戮区前",
+      "notes": "选另一名其可见或 6 寸内的友军洁天使，授一条祷祝（Benedictions 四选一，失能特工不可被选）。祷祝效果：炽热（Ardour，APL+1，不建模）、烈怒（Wrath，见 benediction-wrath，经 setup 关联）、复原（Restoration，回血）、恳切（Exigence，免费冲锋/冲刺）。VOCIFERA MORTIS 装备放宽选人距离（见 not_for_shooting）。"
+    },
+    {
+      "id": "celestian-insidiants:benediction-wrath",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Benedictions — Wrath",
+        "name_zh": "祷祝：烈怒",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/faction_rules/1"
+      },
+      "text_en": "BENEDICTION EFFECT Ardour Until the end of the battle, add 1 to that operative’s APL stat. You cannot select this BENEDICTION for a SUPERIOR operative. Wrath Until the end of the battle, weapons on that operative’s datacard have the Ceaseless weapon rule Restoration That operative regains up to D3+2 lost wounds. Exigence That operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\"), but must end that move closer to that incapacitated INSPIRING operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "benediction_wrath",
+          "prompt": "该特工是否持有效果为烈怒（Wrath）的祷祝（数据卡武器不懈）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "setup": [
+        "celestian-insidiants:martyrdom",
+        "celestian-insidiants:speak-of-her-deeds"
+      ],
+      "tier": "T2",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次授祷祝一次）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "原文持续到战斗结束（duration battle）。祷祝来源：殉道（martyrdom）或传述她迹（speak-of-her-deeds，不含恳切）。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "celestian-insidiants:speak-of-her-deeds",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPEAK OF HER DEEDS",
+        "name_zh": "传述她迹",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/4/abilities/1"
+      },
+      "text_en": "SUPPORT. Select an INSPIRING friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. That operative is no longer INSPIRING. Then, select another friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. Resolve one BENEDICTION from the Martyrdom faction rule on that operative (excluding Exigence). This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-denuncia"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行该独特动作时",
+      "notes": "选一名激励的友军使其不再激励，再选另一名 6 寸内可见友军结算一条祷祝（不含恳切/Exigence）——烈怒分支见 benediction-wrath（经 setup 关联）。不能在敌方控制范围内执行。勘误史改文（excluding Exigence）已并入正文。"
+    },
+    {
+      "id": "celestian-insidiants:holy-defender",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Holy Defender",
+        "name_zh": "守圣者",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Once per turning point, when a friendly CELESTIAN INSIDIANT operative visible to and within 2\" of this operative is selected as the valid target of a Shoot action or to fight against during the Fight action, you can use this rule. If you do, this operative becomes the valid target or is fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat this operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, this operative is only in cover or obscured if the original target was. This rule has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-abjuror"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "2 寸内可见友军被选为射击目标时",
+      "notes": "守圣者替代成为合法被射目标（即使她本不合法）；射击分支中她的掩体/遮挡照原目标判定——场景层换目标后按原目标的 in_cover／obscured 传参，引擎无目标替换键，只列不算。爆炸或洪流武器射击时本规则无效。近战替代部分不建模（对刀不验收）。"
+    },
+    {
+      "id": "celestian-insidiants:null-field",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Null Field",
+        "name_zh": "虚无力场",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/2/abilities/1"
+      },
+      "text_en": "This operative starts the battle with a null range of 1\". Whenever an enemy operative is within null range of this operative, subtract 2\" from the Move stat of that enemy operative and worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_in_null_range",
+          "prompt": "射击的敌方特工是否在肃戒者的虚无范围内（起始 1 寸，经虚无仪式最高 5 寸）？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "虚无范围内敌军射击掷攻击骰时",
+      "notes": "原文'命中恶化 1（不与重创叠加）'：引擎把重创恶化（核心规则）与 attacker_hit_worsen 独立相加，属已知程序层缺口。操作口径：本条适用时不传 --flags injured 即等价总恶化 1；同传 --flags attacker_in_null_range,injured 会双计为总恶化 2。实测对照：`--atk kas:gunner --wpn meltagun --def ci:insidiant-censor --flags attacker_in_null_range` 守方＋T1 期望伤 6.51（总恶化 1，正确；裸面板 7.83），加 `--flags injured` 后 5.00（总恶化 2，原文应为 1）。待守方 ignore_injured 词表修复后按 [attacker_hit_worsen 1, ignore_injured] 改登（legionary:quicksilver-speed-slaanesh 同修）。Move 减 2\" 属移动层只列。虚无范围经 nullifying-ritual 提升（本队前置条目）。"
+    },
+    {
+      "id": "celestian-insidiants:nullifying-ritual",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "NULLIFYING RITUAL",
+        "name_zh": "虚无仪式",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/2/abilities/2"
+      },
+      "text_en": "Add 1 to this operative’s null range (to a maximum of 5\"). Nullification tokens in the marker/token guide are numbered, so use the numbered token equal to this operative’s null range. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-censor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行该独特动作时",
+      "notes": "虚无范围+1（最高 5 寸），影响 null-field 的距离判定；不能在敌方控制范围内执行。"
+    },
+    {
+      "id": "celestian-insidiants:inspirational-pyre",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Inspirational Pyre",
+        "name_zh": "圣勉烬火",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Once per turning point, when this operative inflicts damage on an enemy operative with either profile of its hand flamer but doesn’t incapacitate it, you can use this rule. If you do, you can select one friendly CELESTIAN INSIDIANT operative within 6\" of this operative to become INSPIRING.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-cremator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "hand flamer"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "手雷喷火器造伤且未使目标失能时",
+      "notes": "激励来源之一：选 6 寸内一名友军洁天使变为激励（配合 inspiration-severe 与 inspired-strikes）。"
+    },
+    {
+      "id": "celestian-insidiants:spiritual-mentor",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPIRITUAL MENTOR",
+        "name_zh": "灵魂导师",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/0/abilities/1"
+      },
+      "text_en": "SUPPORT. Select one friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. That operative becomes INSPIRING. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-superior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行该支援独特动作时",
+      "notes": "激励来源之一：选 6 寸内可见友军洁天使变为激励。SUPPORT 关键词本身无内置规则（核心 600 行）。不能在敌方控制范围内执行。"
+    },
+    {
+      "id": "celestian-insidiants:devotion",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Devotion",
+        "name_zh": "热忱信徒",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/6/abilities/1"
+      },
+      "text_en": "At the end of each of this operative’s activations, if it’s INSPIRING and it controls an objective marker or one of your mission markers, one friendly CELESTIAN INSIDIANT operative this operative is visible to and within 6\" of becomes INSPIRING.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-reliquarius"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次激活末至多一次）"
+      },
+      "timing": "该特工激活结束、激励且控制标识时",
+      "notes": "激励来源之一：其可见且 6 寸内的一名友军洁天使变为激励。"
+    },
+    {
+      "id": "celestian-insidiants:inspired-strikes",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Inspired Strikes",
+        "name_zh": "圣勉打击",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/operatives/7/abilities/0"
+      },
+      "text_en": "Whenever this operative is INSPIRING, add 1 to the Critical Dmg stat of weapons on its datacard.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "celestian-insidiants:insidiant-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "inspiring",
+          "prompt": "该特工当前是否处于激励（INSPIRING）状态？"
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 0,
+          "crit": 1
+        }
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "激励状态下执行射击动作结算伤害时",
+      "notes": "只加暴击伤害（暴伤+1，普伤+0）。近战分支字面同样适用（数据卡武器），对刀不验收。"
+    },
+    {
+      "id": "celestian-insidiants:suspect-eliminate",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SUSPECT & ELIMINATE",
+        "name_zh": "疑罪与处决",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/ploys/strategy/0"
+      },
+      "text_en": "Select one enemy operative or marker. If you select an enemy operative, that operative and each other enemy operative visible to and within 2\" of it gains one of your Suspicion tokens until the end of the turning point. If you selected a marker, each enemy operative contesting that marker gains one of your Suspicion tokens until the end of the turning point. Whenever a friendly CELESTIAN INSIDIANT operative is shooting against or fighting against an operative that has one of your Suspicion tokens, that friendly operative’s weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "suspicion_token",
+          "prompt": "目标是否带有你的怀疑（Suspicion）指示物？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "怀疑指示物本转折点结束时移除；选敌军时其 2 寸内可见敌军同获指示物、选标识时争夺该标识的敌军同获（标记来源为本计谋本身，问句判定）。惩戒＝保留到暴成时 1 颗失败骰改留普成。近战分支不建模。揭谕者的谴罪祛秽可使本计谋 0CP（费用层，见 not_for_shooting）。"
+    },
+    {
+      "id": "celestian-insidiants:suffering-sacrifice",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SUFFERING & SACRIFICE",
+        "name_zh": "苦难与牺牲",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a wounded friendly CELESTIAN INSIDIANT operative is shooting against, fighting against or retaliating against an enemy operative, its weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "重创射手执行射击动作时",
+      "notes": "近战／反击分支不建模。均衡＝重投一颗攻击骰。"
+    },
+    {
+      "id": "celestian-insidiants:wrathful-determination",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "WRATHFUL DETERMINATION",
+        "name_zh": "怒意决绝",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly CELESTIAN INSIDIANT operative that has an Engage order, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "engage"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "掷防御骰后",
+      "notes": "被射特工须为交战命令。引擎口径只重投失败的防御骰；掩体豁免（直留）不可重投。"
+    },
+    {
+      "id": "celestian-insidiants:fervent-hate",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FERVENT HATE",
+        "name_zh": "炽恨",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly CELESTIAN INSIDIANT operative, if it’s shooting against, fighting against or retaliating against an enemy operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the CHAOS and/or PSYKER keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_not_imperium",
+          "prompt": "目标是否没有帝国（IMPERIUM）关键词？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_keyword_any",
+              "v": [
+                "CHAOS",
+                "PSYKER"
+              ]
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "目标同时有混沌和/或灵能关键词：不懈改为无情"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后，效果至该序列结束",
+      "notes": "条目级前提为目标无 IMPERIUM 关键词（词表无否定谓词，用问句表达）；第一个变体命中（CHAOS 和/或 PSYKER）时改为无情。近战／反击分支不建模。"
+    },
+    {
+      "id": "celestian-insidiants:saintly-relics",
+      "source": {
+        "type": "equipment",
+        "name_en": "SAINTLY RELICS",
+        "name_zh": "圣徒遗物",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/equipment/faction/1"
+      },
+      "text_en": "Whenever an attack dice would inflict damage on a friendly CELESTIAN INSIDIANT operative, you can use this rule. If you do, roll one D6, or two D6 if that operative is INSPIRING: if any result is a 6, ignore the damage inflicted from that attack dice. You cannot ignore more than one attack dice per turning point and two attack dice per battle this way.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "inspiring",
+              "prompt": "该特工当前是否处于激励（INSPIRING）状态？"
+            }
+          ],
+          "effect": {},
+          "note": "激励状态掷两颗 D6 任一 6 免伤——引擎 chance 只支持单骰，只列不算（建议 dmg_reduce.chance 支持 {'dice':2,'any':true}）"
+        },
+        {
+          "when": [],
+          "effect": {
+            "dmg_reduce": [
+              {
+                "when": "any",
+                "min_dmg": 1,
+                "amount": 99,
+                "scope": "first",
+                "chance": "6+"
+              }
+            ]
+          },
+          "note": "非激励：掷一颗 D6，6 则整颗伤害忽略（amount 99 约定）"
+        }
+      ],
+      "choice": {
+        "group": "equipment",
+        "name": "saintly-relics",
+        "prompt": "是否选派了〈圣徒遗物〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每转折点一次、每场至多两次（簿记由调用方处理）"
+      },
+      "timing": "被攻击骰打中结算伤害时（掷骰免伤）",
+      "notes": "免的是'该颗攻击骰造成的伤害'（含暴伤；毁灭即时伤与致命一击骑乘不在'attack dice inflict damage'句内，引擎 dmg_reduce 不作用于毁灭与骑乘，与原文一致）。scope first＝每条射击序列至多免一颗；跨序列的每转折点一次/每场两次簿记由调用方处理。勘误 11 月版末句已并入正文。"
+    },
+    {
+      "id": "celestian-insidiants:auto-flagellator",
+      "source": {
+        "type": "equipment",
+        "name_en": "AUTO-FLAGELLATOR",
+        "name_zh": "自笞鞭",
+        "anchor": "kt_data/teams/celestian-insidiants.json#/equipment/faction/3"
+      },
+      "text_en": "Whenever a friendly CELESTIAN INSIDIANT operative is activated, you can use this rule. If you do, roll one D6 and inflict damage on that operative equal to half the result (rounding up); on a 4+, that operative also becomes INSPIRING. You cannot make more than one friendly operative INSPIRING using this rule per turning point.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "auto-flagellator",
+        "prompt": "是否选派了〈自笞鞭〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每特工激活时可用；每转折点至多使一名特工激励"
+      },
+      "timing": "友军激活时",
+      "notes": "激励来源之一：激活时掷 D6 受'结果一半（向上取整）'直接伤，4+ 该特工变为激励（直接伤非射击序列，只列）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Holy Example",
+      "why": "激励时长执本转折点一次 0CP 用交火计谋（费用层）"
+    },
+    {
+      "name_en": "* Shield",
+      "why": "近战格挡一挡二（对刀不验收）"
+    },
+    {
+      "name_en": "Virge of Admonition Icon Bearer",
+      "why": "标识控制判定按 APL+1（任务层）"
+    },
+    {
+      "name_en": "Accusing Exorcist",
+      "why": "激励时疑罪与处决计谋 0CP（费用层）"
+    },
+    {
+      "name_en": "Zealous Ultimatum",
+      "why": "战略诡计：最后通牒的攻骰加减只作用于祝福巨剑近战与近战反击（对刀不验收）"
+    },
+    {
+      "name_en": "Bladed Stance",
+      "why": "近战/反击提前结算一颗成功（对刀不验收）"
+    },
+    {
+      "name_en": "Simulacrum Nullificatus Icon Bearer",
+      "why": "标识控制判定（任务层）"
+    },
+    {
+      "name_en": "Benedictions — Ardour",
+      "why": "APL+1（APL 不建模；长执不可选）"
+    },
+    {
+      "name_en": "Benedictions — Restoration",
+      "why": "回血 D3+2"
+    },
+    {
+      "name_en": "Benedictions — Exigence",
+      "why": "免费冲锋/冲刺并须靠近失能者（移动层）"
+    },
+    {
+      "name_en": "HOLY RESILIENCE",
+      "why": "只在近战/反击时减 4 伤及以上 1 点（对刀不验收）"
+    },
+    {
+      "name_en": "GLORY TO THE MARTYRS",
+      "why": "近战失能时回砍＋殉道（对刀不验收；其激励授予属近战分支）"
+    },
+    {
+      "name_en": "UNSHAKEABLE PURSUIT",
+      "why": "忽略移动属性改动、激励时移动力+1（移动层）"
+    },
+    {
+      "name_en": "FAITH & FURY",
+      "why": "近战暴击砍杀后对 2 寸内其他敌军各溅 D3（对刀不验收）"
+    },
+    {
+      "name_en": "PSYK-OUT GRENADES",
+      "why": "晕眩测试 3+ 追加直接伤（灵能者按点数）——晕眩测试属 APL 层（引擎不建模），追加伤发生在晕眩测试、不在射击序列；烟雾/晕眩手雷本体走通用装备层"
+    },
+    {
+      "name_en": "VOCIFERA MORTIS",
+      "why": "放宽殉道祷祝的选人距离（每场一次，选派层；见 martyrdom 条目）"
+    },
+    {
+      "name_en": "Hand flamer (deluge) — Torrent 0\" 脚注",
+      "why": "洪流 0\"＝不能选次要目标（手雷喷火器泼洒档脚注）；洪流溅射本不建模，kommandos 同类脚注同口径"
+    }
+  ]
+}

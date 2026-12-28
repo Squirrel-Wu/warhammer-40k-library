@@ -1,0 +1,806 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "exodite-dragon-masters",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无单激活双射条款；MOUNTED 骑手每转折点激活两次属激活次数层（每激活仍单射，见 not_for_shooting），矫龙不能执行射击动作。"
+  },
+  "entries": [
+    {
+      "id": "exodite-dragon-masters:mercurial-speed-defence",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Mercurial Speed",
+        "name_zh": "幻变疾势",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/faction_rules/4"
+      },
+      "text_en": "Controlled breeding and harsh environments have granted drakesteeds powerful muscles. At their master’s command, they can switch from poised stillness to breakneck lunges too fast for the eye to follow.\nEach friendly EXODITE DRAGON MASTER operative has a SPEED that has three levels: SPEED 3-, SPEED 4+ and SPEED 7+. An operative can only have one SPEED level at a time, and it starts the battle with SPEED 3-.\nAn EXODITE DRAGON MASTER MOUNTED operative has SPEED 3- if either of the following are true:\n- It ends the Sprint action and it either moved backwards or less than 4\" forwards.\n- It ends its activation without performing the Sprint action.\nAn EXODITE DRAGON MASTER MOUNTED operative has SPEED 4+ if it ends the Sprint action and moved 4\" or more during that action, or SPEED 7+ instead if it moved 7\" or more during that action.\nWhenever an operative is shooting a friendly EXODITE DRAGON MASTER operative, if that friendly operative has SPEED 4+, you can retain one of your defence dice as a normal success without rolling it; if it has SPEED 7+, you can retain one as a critical success instead.\nEXODITE DRAGON MASTER DRAKOLITHE operatives’ SPEED changes as described on their datacard.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "speed_level",
+          "min": 4,
+          "prompt": "射手／被射特工当前 SPEED 档是多少（3-／4+／7+）？"
+        }
+      ],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "speed_level",
+              "min": 7,
+              "prompt": "射手／被射特工当前是否为 SPEED 7+ 档？"
+            }
+          ],
+          "effect": {},
+          "note": "SPEED 7+：免掷直留一颗防御骰为暴成"
+        },
+        {
+          "when": [],
+          "effect": {},
+          "note": "SPEED 4+：免掷直留一颗防御骰为普成"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷防御骰前",
+      "notes": "引擎无'守方免掷直留防御骰'效果键，只列不算（建议键：def_retain_unrolled，形如 {\"n\":1,\"crit\":false|true}——从防御骰池中免掷直留一颗按普成／暴成保留，其余骰照常掷）。条件谓词用 resource speed_level（3/4/7 三档互斥，variant 先判 7+ 再回退 4+）。矫龙的 SPEED 档由超然躲闪按移动距离决定（见 not_for_shooting），风恩庇佑可提升一档（exodite-dragon-masters:winds-grace）。"
+    },
+    {
+      "id": "exodite-dragon-masters:draconic-cover-obscured",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Draconic Cavalry Tactics",
+        "name_zh": "龙骑兵战术",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/faction_rules/3"
+      },
+      "text_en": "Dragon Master triads send forth their Drakolithes to flush out the prey before surging from ambush. The riders’ drakesteeds possess acute hunting instincts, while from their elevated positions the Exodites can strike down prey who seek to stay out of reach.\nWhen setting up an EXODITE DRAGON MASTER kill team before the battle, the first third of your kill team must be friendly DRAKOLITHE operatives set up as normal. Each friendly EXODITE DRAGON MASTER MOUNTED operative thereafter must be set up in reserve: place it to one side instead of in the killzone.\nIn the first Firefight phase, each friendly EXODITE DRAGON MASTER MOUNTED operative set up in reserve is activated as normal. When it is, set it up in a location it can be placed on the killzone floor with its base touching your killzone edge (it’s no longer in reserve). The operative is treated as performing the Turn action (spend the AP accordingly), then continue its activation as normal.\nEach friendly EXODITE DRAGON MASTER MOUNTED operative is activated twice per turning point (it’s only expended after the second activation). You cannot spend more than 3AP for it per activation, or more than its APL stat per turning point.\nEach friendly EXODITE DRAGON MASTER MOUNTED operative cannot be in cover from or obscured by Light terrain, terrain parts less than 2\" tall or terrain that’s not wholly intervening. Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative would perform the Fight action, the distance requirements of its control range can be changed to 1\" horizontally and 4\" vertically until the end of that action.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-clanblade",
+          "exodite-dragon-masters:dragon-master-leystalker",
+          "exodite-dragon-masters:dragon-master-stonesinger"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mounted_bad_terrain_cover_or_obscured",
+          "prompt": "被射击的骑手是否借不合格地形（轻型地形、不足 2 寸高的地形部位、非完全阻隔的地形）处于掩体或被遮挡？"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击判定掩体与遮挡时",
+      "notes": "骑手不能借轻型地形、不足 2 寸高的地形部位或非完全阻隔地形获得掩体或被遮挡：场景层据此把 in_cover／obscured 记为假，引擎无'取消掩体资格'效果键，只列不算。官方问答（faq）：须单一地形特征完全阻隔，且其完全阻隔部位既为重型又不低于 2 寸高才算掩体或遮挡（掩体部位须在其控制范围内、遮挡部位须在双方控制范围外）；骑手不能完全处于烟雾区域内（故烟雾相关条目对骑手不适用）；骑手不能使用可移动掩体的 Protected 规则。applies 只列 MOUNTED 三名骑手（矫龙非 MOUNTED，不受本条限制）。"
+    },
+    {
+      "id": "exodite-dragon-masters:scaleshield",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Scaleshield",
+        "name_zh": "鳞盾",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/operatives/0/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-clanblade"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_retained_no_crits",
+          "prompt": "攻方该射击序列是否没有保留任何暴击成功？"
+        }
+      ],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算有效穿刺前",
+      "notes": "与 deathwatch:storm-shield 同口径：附录 Piercing 词条（151–152 行）在同一条内定义 Piercing x 与 Piercing Crits x（'If the rule is Piercing Crits x…'），'the Piercing weapon rule' 按家族读法＝穿刺与穿暴一并减 1（attacker_pierce_worsen 引擎行为一致，全库 19 处同句条目同口径）；饱和不受影响（原文只涉 Piercing）。触发条件（攻方未保留任何暴成）取决于序列中的保留结果，交由问句判定。"
+    },
+    {
+      "id": "exodite-dragon-masters:aimed-restriction",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Aimed",
+        "name_zh": "*静瞄",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/operatives/1/abilities/0"
+      },
+      "text_en": "This operative cannot use this weapon during an activation in which it moved more than 3\", and it cannot move more than 3\" during an activation in which it used this weapon. This weapon rule has no effect on preventing the Guard action.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-leystalker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "long rifle (stationary)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "moved_over_3in_this_activation",
+          "prompt": "射手本次激活是否已移动超过 3 寸（是则长狙（架设）档本次激活不可选）？"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "选择武器与执行射击动作时",
+      "notes": "武器档合法性限制：本次激活移动超 3 寸则该档不可用；用后本次激活也不能移动超 3 寸（移动层，只列）。原文写明该武器规则不影响守备动作（即不阻止 Guard）。只列不算。"
+    },
+    {
+      "id": "exodite-dragon-masters:survivalist-spirit",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SURVIVALIST SPIRIT",
+        "name_zh": "生存家之魂",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy during a friendly EXODITE DRAGON MASTER MOUNTED operative’s activation or counteraction, before or after it performs an action. Until the start of its next activation, you can ignore any changes to that operative’s weapon stats from being injured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-clanblade",
+          "exodite-dragon-masters:dragon-master-leystalker",
+          "exodite-dragon-masters:dragon-master-stonesinger"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时（重创恶化改判时不计）",
+      "ambiguity": true,
+      "notes": "受益对象仅 MOUNTED 三名骑手（applies 已列，矫龙非 MOUNTED）。只建模命中值恶化的忽略（ignore_injured）；重创对武器其他属性（如伤害）的改动引擎无键不建模。持续到该特工下次激活开始（duration activation）。两读：骑手每转折点激活两次，'下次激活'可指同转折点的第二次激活（效果只覆盖第一激活）或下一次换新激活（覆盖两次），登记按字面'到下次激活开始'，取哪种由调用方按局况判定。"
+    },
+    {
+      "id": "exodite-dragon-masters:wind-swift-precision",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "WIND-SWIFT PRECISION",
+        "name_zh": "精准疾袭",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly EXODITE DRAGON MASTER operative is shooting, if it has SPEED 4+, its ranged weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "speed_level",
+          "min": 4,
+          "prompt": "射手／被射特工当前 SPEED 档是多少（3-／4+／7+）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "speed_level",
+              "min": 7,
+              "prompt": "射手／被射特工当前是否为 SPEED 7+ 档？"
+            }
+          ],
+          "effect": {},
+          "note": "SPEED 7+ 档：字面不满足'has SPEED 4+'（三档互斥），不给均衡"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "三档互斥（'can only have one SPEED level at a time'），原文'has SPEED 4+'按字面指恰为 4+ 档：SINULOUS FLUX 需要两档都算时原文显式并写'SPEED 4+ or SPEED 7+'，本条未并写，故 SPEED 7+ 档用变体排除（条目级 when resource min 4 为共同前提）。校验器对'条目级 when 与变体 when 共用 resource 名'的提醒是有意分层，可忽略。"
+    },
+    {
+      "id": "exodite-dragon-masters:sinuous-flux",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SINUOUS FLUX",
+        "name_zh": "幻流行影",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an enemy operative is shooting a friendly EXODITE DRAGON MASTER operative more than 6\" from it, if that friendly operative has SPEED 4+ or SPEED 7+, your opponent cannot re-roll their attack dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 6
+        },
+        {
+          "k": "resource",
+          "name": "speed_level",
+          "min": 4,
+          "prompt": "射手／被射特工当前 SPEED 档是多少（3-／4+／7+）？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋，在战略阶段启动）"
+      },
+      "timing": "被 6 寸外射击掷攻击骰前后（禁其重投）",
+      "notes": "原文 'SPEED 4+ or SPEED 7+'：resource speed_level min 4 在 3/4/7 编码下恰好覆盖两档（3- 档不满足）。距离为射手与被射骑手之间（more than 6\" from it），range_gt 严格大于。"
+    },
+    {
+      "id": "exodite-dragon-masters:fated-shot-obscured",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FATED SHOT",
+        "name_zh": "命定一击",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/7"
+      },
+      "text_en": "Once per turning point, when this operative performs the Shoot action and you select a profile of its long rifle, you can use this rule. If you do, select one of the following rules for it to have until the end of that sequence: Enemy operatives cannot be obscured. Having other friendly EXODITE DRAGON MASTER operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected as a valid target.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-leystalker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "long rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "fated_shot_option_obscured",
+          "prompt": "本次射击是否选用'敌军特工不会被遮挡'这一规则？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "choice": {
+        "group": "upgrade",
+        "name": "fated-shot",
+        "prompt": "地脉潜行者是否选派了〈命定一击〉升级？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时（选长狙档后二选一）",
+      "notes": "升级择二闸门见 choice；每次使用再二选一：本条承载'Enemy operatives cannot be obscured'（该序列内目标不会被遮挡），另一选项见 fated-shot-legality（合法性层）。"
+    },
+    {
+      "id": "exodite-dragon-masters:fated-shot-legality",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FATED SHOT",
+        "name_zh": "命定一击",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/7"
+      },
+      "text_en": "Once per turning point, when this operative performs the Shoot action and you select a profile of its long rifle, you can use this rule. If you do, select one of the following rules for it to have until the end of that sequence: Enemy operatives cannot be obscured. Having other friendly EXODITE DRAGON MASTER operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected as a valid target.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-leystalker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "long rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "fated_shot_option_friendly",
+          "prompt": "本次射击是否选用'敌军控制范围内有其他友军驭龙师也不阻止其被选为目标'这一规则？"
+        }
+      ],
+      "choice": {
+        "group": "upgrade",
+        "name": "fated-shot",
+        "prompt": "地脉潜行者是否选派了〈命定一击〉升级？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选可选目标时",
+      "notes": "另一选项：敌方特工控制范围内有其他友军 EXODITE DRAGON MASTER 不再阻止该敌军被选为合法目标（可选目标合法性，只列不算）。"
+    },
+    {
+      "id": "exodite-dragon-masters:nomad-executioner",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "NOMAD EXECUTIONER",
+        "name_zh": "游猎处决者",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/5"
+      },
+      "text_en": "Whenever this operative is performing the Sprint action, it can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Sprint action can be used after it does so). Note that as the Shoot action occurs before the Sprint action ends, for that Shoot action, this operative’s SPEED is whatever it had before beginning the Sprint action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-leystalker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "upgrade",
+        "name": "nomad-executioner",
+        "prompt": "地脉潜行者是否选派了〈游猎处决者〉升级？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（射击动作照常耗 AP）"
+      },
+      "timing": "执行疾驰动作期间",
+      "notes": "允许在疾驰动作中执行射击动作（须在可放置位置，剩余移动距离可在其后继续用）——词表无额外射击时点／次数键，射击次数不建模（每个疾驰可追加一次射击，由调用方按两次独立射击序列计算）。原文注明：该射击动作发生时 SPEED 仍取疾驰前的档，影响精准疾袭（均衡）与幻流行影的判定。"
+    },
+    {
+      "id": "exodite-dragon-masters:gloaming-mantle",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "GLOAMING MANTLE",
+        "name_zh": "暮影斗篷",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/9"
+      },
+      "text_en": "Whenever an operative is shooting this operative from more than 8\" away, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it; if you can retain any cover saves, you can retain one cover save as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-leystalker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 8
+        }
+      ],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "gloaming_cannot_retain_cover",
+              "prompt": "被射时是否不能保留任何掩体豁免（不在掩体中或被剥光）？"
+            }
+          ],
+          "effect": {},
+          "note": "不能保留掩体豁免：免掷直留一颗防御骰为普成——引擎无键，只列不算（建议键 def_retain_unrolled {\"n\":1,\"crit\":false}）"
+        },
+        {
+          "when": [],
+          "effect": {
+            "cover_save_crit": true
+          },
+          "note": "能保留掩体豁免：把一颗掩体豁免留成暴击成功"
+        }
+      ],
+      "choice": {
+        "group": "upgrade",
+        "name": "gloaming-mantle",
+        "prompt": "地脉潜行者是否选派了〈暮影斗篷〉升级？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被 8 寸外射击时",
+      "notes": "两分支互斥穷尽：变体一（不能保留掩体豁免）的免掷直留防御骰无效果键（建议 def_retain_unrolled），变体二走 cover_save_crit（引擎只在目标本来就能保留至少一颗掩体豁免时生效，与原文 'if you can retain any cover saves' 一致）。"
+    },
+    {
+      "id": "exodite-dragon-masters:earthen-wrath",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "EARTHEN WRATH",
+        "name_zh": "大地之怒",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/14"
+      },
+      "text_en": "This operative has the following ranged weapon:\nNAME ATK HIT DMG\nEarthen Wrath 4 3+ 4/3\nWR\nDevastating 2, Saturate, Earthen Wrath*\n*Earthen Wrath: If the target is in cover, this weapon has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-stonesinger"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "earthen wrath"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_in_cover",
+              "v": true
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "lethal",
+                "x": 5
+              }
+            ]
+          },
+          "note": "目标在掩体中：该武器有致命 5+（Earthen Wrath* 脚注）"
+        }
+      ],
+      "choice": {
+        "group": "upgrade",
+        "name": "earthen-wrath",
+        "prompt": "石歌者是否选派了〈大地之怒〉升级？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "用大地之怒武器执行射击动作时",
+      "notes": "升级给石歌者加一件远程武器（A4 3+ 4/3，毁灭 2、饱和）：程序武器表只读特工数据卡与通用装备，该面板不在其中，实际射击须由调用方按面板手动建场景。毁灭 2 为无距离前缀的常规毁灭（每颗保留暴成白给 2 伤）。"
+    },
+    {
+      "id": "exodite-dragon-masters:winds-grace",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "WIND’S GRACE",
+        "name_zh": "风恩庇佑",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/13"
+      },
+      "text_en": "WIND’S GRACE 1AP PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. Until the start of this operative’s first activation in the next turning point, until it’s incapacitated or until it performs this action again (whichever comes first), that selected operative’s SPEED is one higher (i.e. if it would have SPEED 3-, it has SPEED 4+; if it would have SPEED 4+, it has SPEED 7+). This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "upgrade",
+        "name": "winds-grace",
+        "prompt": "石歌者是否选派了〈风恩庇佑〉升级？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行该灵能独特动作时",
+      "notes": "选一名可见友军驭龙师：其 SPEED 提升一档（3-→4+、4+→7+），持续到其在下一转折点的首次激活开始、失能或再次施放（先到者）。这是 speed_level 资源的来源之一，与幻变疾势守方格挡、精准疾袭、幻流行影联动；速度档数值由用户以 --res speed_level 提供。移动／增益层条目，只列不算。"
+    },
+    {
+      "id": "exodite-dragon-masters:dragonscale-mesh",
+      "source": {
+        "type": "equipment",
+        "name_en": "DRAGONSCALE MESH",
+        "name_zh": "龙鳞网甲",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly EXODITE DRAGON MASTER MOUNTED operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-clanblade",
+          "exodite-dragon-masters:dragon-master-leystalker",
+          "exodite-dragon-masters:dragon-master-stonesinger"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "dragonscale-mesh",
+        "prompt": "是否选派了〈龙鳞网甲〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "只列 MOUNTED 三名骑手（矫龙不可装备）。'retain one of your normal successes as a critical success instead' 对应 def_promote_crit（引擎按凡有普成即升，对守方只利不弊）。"
+    },
+    {
+      "id": "exodite-dragon-masters:clan-talismans",
+      "source": {
+        "type": "equipment",
+        "name_en": "CLAN TALISMANS",
+        "name_zh": "氏族护符",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly EXODITE DRAGON MASTER MOUNTED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exodite-dragon-masters:dragon-master-clanblade",
+          "exodite-dragon-masters:dragon-master-leystalker",
+          "exodite-dragon-masters:dragon-master-stonesinger"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "clan-talismans",
+        "prompt": "是否选派了〈氏族护符〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "只列 MOUNTED 三名骑手。触发条件（两个或更多失败）与效果键逐字对应；近战与反击分支不建模（对刀不验收）。"
+    },
+    {
+      "id": "exodite-dragon-masters:lileathan-crystal-matrices",
+      "source": {
+        "type": "equipment",
+        "name_en": "LILEATHAN CRYSTAL MATRICES",
+        "name_zh": "利莱斯安晶阵",
+        "anchor": "kt_data/teams/exodite-dragon-masters.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when a friendly EXODITE DRAGON MASTER operative is performing the Shoot action and you select a solar carbine or a profile of its long rifle, you can use this rule. If you do, until the end of that activation, that weapon has the Piercing 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "solar carbine",
+          "long rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "lileathan-crystal-matrices",
+        "prompt": "是否选派了〈利莱斯安晶阵〉？"
+      },
+      "tier": "T2",
+      "duration": "activation",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作选定武器时",
+      "notes": "原文持续到该激活结束（duration activation），激活内的两次射击（若经游猎处决者等追加）都享受穿刺 1；每转折点一次的启动簿记由调用方处理。同名武器规则不叠加：长狙（架设）档若另有穿刺规则照程序取优。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Drakesteed Agility（含 SPRINT 0AP / TURN 1AP）",
+      "why": "以疾驰／转向替代冲锋、冲刺、撤退、重新部署（移动层）；疾驰按重新部署／冲锋对待只影响对手规则口径"
+    },
+    {
+      "name_en": "Draconic Cavalry Tactics — 战前预备与双激活",
+      "why": "矫龙先部署、骑手预备部署与第一交战阶段入场属部署层；'每转折点激活两次'属激活次数层——每激活仍单射，shoot_count 按每激活 1 次登记，双激活的第二次射击由调用方按独立激活计算（只列）"
+    },
+    {
+      "name_en": "RIDE THEM DOWN",
+      "why": "疾驰结束移动时对控制范围内敌军直接造伤（1 伤或 D3），不在射击序列内"
+    },
+    {
+      "name_en": "LEAP",
+      "why": "跃空：移出杀戮区并在原位 1 寸内重设（移动层）；视为已移动 4 寸且 SPEED 3-，影响速度档判定不入骰"
+    },
+    {
+      "name_en": "FERAL HUNGER",
+      "why": "只在近战（骑枪爪牙类武器打受伤敌军）时重投攻击骰（对刀不验收）"
+    },
+    {
+      "name_en": "RIDING MASTERY",
+      "why": "疾驰动作中执行拾取／放置标识或任务动作（移动与任务层）"
+    },
+    {
+      "name_en": "MOONSONG CULL（氏族之刃升级）",
+      "why": "近战使敌军失能后免费向前疾驰（移动层）"
+    },
+    {
+      "name_en": "SPECTRAL NIMBUS（氏族之刃升级）",
+      "why": "只在近战或反击时禁对手把小于 6 的攻击骰结果留成暴成（致致命／撕裂／严酷失效）；不涉射击序列"
+    },
+    {
+      "name_en": "FOCUSED REFLECTION（氏族之刃升级）",
+      "why": "被 6 寸内射击且用暴成格挡后，行动结束后按颗数反弹 1 伤给攻方——发生在序列之后、不改攻击骰／防御骰／伤害与合法性，反弹伤非本引擎口径"
+    },
+    {
+      "name_en": "SPEARTIP OF THE CLAN（氏族之刃升级）",
+      "why": "只加近战伤害（SPEED 4+ 首砍+1 伤、SPEED 7+ 普伤+1）"
+    },
+    {
+      "name_en": "BLADED STANCE（氏族之刃升级）",
+      "why": "近战／反击提前结算一颗成功（对刀不验收）"
+    },
+    {
+      "name_en": "ELUSIVE PHANTASM（地脉潜行者升级）",
+      "why": "交战阶段结束时免费疾驰或转向（移动层）"
+    },
+    {
+      "name_en": "NEXUS SENTINEL（地脉潜行者升级）",
+      "why": "SPEED 3- 时激活内可执行守备动作＋守备抵近射击命中值不恶化——守备反应射击（point-blank shot）不在引擎建模范围，命中恶化取消无效果键"
+    },
+    {
+      "name_en": "WAILS OF THE WORLD（石歌者升级）",
+      "why": "灵能独特动作：减敌军移动属性并按掷骰差值直接造伤，不在射击序列内"
+    },
+    {
+      "name_en": "CLEANSING OF THE PALE MOON（石歌者升级）",
+      "why": "移除对手施加的一条规则效果或属性改动（驱散层），不改射击骰与伤害"
+    },
+    {
+      "name_en": "SOW THE SEEDS（石歌者升级）",
+      "why": "远端控制目标标识（任务层）"
+    },
+    {
+      "name_en": "Implacable Darkscale",
+      "why": "只忽略重创对骑枪爪牙（近战武器）命中属性的改动（对刀不验收）"
+    },
+    {
+      "name_en": "SONG OF RENEWAL",
+      "why": "回血独特动作，不涉射击"
+    },
+    {
+      "name_en": "Preternatural Evasion（矫龙）",
+      "why": "按移动距离定义矫龙的 SPEED 档（移动层）；SPEED 对射击的守方收益已由 mercurial-speed-defence 承载"
+    },
+    {
+      "name_en": "Beast（矫龙）",
+      "why": "动作白名单不含射击动作（且数据卡无远程武器），本无可影响的射击序列"
+    },
+    {
+      "name_en": "SPIRIT STONES",
+      "why": "骑手失能时得 1CP（费用经济）"
+    },
+    {
+      "name_en": "DRACONIC FURY",
+      "why": "只给近战武器按 SPEED 档加均衡／不懈（对刀不验收）"
+    }
+  ]
+}
