@@ -1,0 +1,20 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "universal",
+  "entries": [
+    {
+      "id": "fx:neg-banned-word",
+      "source": {"type": "universal", "name_en": "FX Negative Banned Word", "name_zh": null,
+                 "anchor": "fixture://handwritten/neg3"},
+      "text_en": "This entry's notes contain a banned Chinese term to make the validator fail.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [],
+      "effect": {"reroll_one": 1},
+      "tier": "T2", "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作时",
+      "notes": "夹具故意触发禁用词检查（乘隙）。"
+    }
+  ]
+}

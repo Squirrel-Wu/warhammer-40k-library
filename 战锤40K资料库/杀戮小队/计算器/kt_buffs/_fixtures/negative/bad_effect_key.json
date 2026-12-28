@@ -1,0 +1,20 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "universal",
+  "entries": [
+    {
+      "id": "fx:neg-bad-effect-key",
+      "source": {"type": "universal", "name_en": "FX Negative Bad Key", "name_zh": null,
+                 "anchor": "fixture://handwritten/neg1"},
+      "text_en": "This entry uses an effect key that is not in the schema vocabulary.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [],
+      "effect": {"no_such_key": 1},
+      "tier": "T2", "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：效果键越词表必须被校验报错，计算时进适用但未算不崩。"
+    }
+  ]
+}

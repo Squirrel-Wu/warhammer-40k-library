@@ -1,0 +1,1217 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "legion-of-the-damned",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "when": [
+      {
+        "k": "tp_min",
+        "v": 2,
+        "prompt": "当前转折点是否为第 2 点及以后（夹具问句）？"
+      }
+    ],
+    "text_en": null,
+    "anchor": null,
+    "note": "夹具基准：全队自转折点 2 起可双射（测 shoot_count.when）；override 优先于本键"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "tp_min",
+          "v": 2,
+          "prompt": "当前转折点是否为第 2 点及以后（夹具问句）？"
+        }
+      ],
+      "text_en": "This operative can perform two Shoot actions during its activation.",
+      "anchor": "fixture://handwritten/shoot-count-override",
+      "note": "夹具：炮手自转折点 2 起可双射，优先于 shoot_count.n=1；weapon_applies 只对热熔枪生效",
+      "weapon_applies": {
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "meltagun"
+        ]
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "fx:lotd-always",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "FX Always-On Crits",
+        "name_zh": "FX 常驻穿暴",
+        "anchor": "fixture://handwritten/always"
+      },
+      "text_en": "Each time this operative shoots with a melta weapon, that weapon has the Piercing Crits 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "meltagun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing_crits",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时"
+    },
+    {
+      "id": "fx:lotd-vantage-seek",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Vantage Seek",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/vantage-seek"
+      },
+      "text_en": "While this operative is on Vantage terrain, ranged weapons it is equipped with have Seek Light.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "on_vantage"
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "选目标时"
+    },
+    {
+      "id": "fx:lotd-acc1",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Accurate Alpha",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/acc1"
+      },
+      "text_en": "This operative's ranged weapons have the Accurate 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时"
+    },
+    {
+      "id": "fx:lotd-promote",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Promote Crit",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/promote"
+      },
+      "text_en": "Once per turning point, when this operative is performing the Shoot action, you can retain one normal success as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "promote_crit": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：增补② promote_crit → 引擎 promote=True。"
+    },
+    {
+      "id": "fx:lotd-scan-action",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Scan Action",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/scan-action"
+      },
+      "text_en": "This operative can perform a unique Scan action; until the end of the turning point, its ranged weapons have one additional single dice re-roll.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "本特工 1AP 独特动作"
+    },
+    {
+      "id": "fx:lotd-scan-target",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Scan Target",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/scan-target"
+      },
+      "text_en": "The first time a scanned enemy operative is selected as a target this turning point, that weapon has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "scanned"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "setup": [
+        "fx:lotd-scan-action"
+      ],
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "目标被选定时"
+    },
+    {
+      "id": "fx:lotd-dev1",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Devastating 1",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/dev1"
+      },
+      "text_en": "The bearer's melta weapons have the Devastating 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "meltagun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时"
+    },
+    {
+      "id": "fx:lotd-dev5",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FX Devastating 5",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/dev5"
+      },
+      "text_en": "While this ploy is active, melta weapons have the Devastating 5 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "meltagun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：与面板毁灭 4、毁灭 1 同名取对攻方更有利的 5。"
+    },
+    {
+      "id": "fx:lotd-acc2",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Accurate Beta",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/acc2"
+      },
+      "text_en": "This operative's ranged weapons have the Accurate 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：与精准类条目叠加按精准 2 封顶。"
+    },
+    {
+      "id": "fx:lotd-reroll1",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Extra Reroll",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/reroll1"
+      },
+      "text_en": "Once per turning point, one attack dice of this operative can be re-rolled.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰后"
+    },
+    {
+      "id": "fx:lotd-materal",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Materialised Rerolls",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/materal"
+      },
+      "text_en": "If this operative materialised during this activation, its ranged weapons have the Relentless weapon rule; otherwise they have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "materialised"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "本次激活入场落位"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时"
+    },
+    {
+      "id": "fx:lotd-tp1",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FX Late Game Assault",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/tp1"
+      },
+      "text_en": "In the third or subsequent turning point, this operative's ranged weapons have one additional attack.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "tp_min",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "attack_add": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时"
+    },
+    {
+      "id": "fx:lotd-torrent",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Torrent Shells",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/torrent"
+      },
+      "text_en": "The bearer's melta weapons have the Torrent 1\" weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "meltagun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "torrent"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：洪流为多目标效果，只列不算（引擎不支持）。"
+    },
+    {
+      "id": "fx:lotd-longshot",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Long Shot",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/longshot"
+      },
+      "text_en": "The bearer's ranged weapons ignore their Range characteristic.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "remove_rules": [
+          "range"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "选目标时",
+      "notes": "夹具用例：remove_rules 含 range → 合法性层忽略武器射程。"
+    },
+    {
+      "id": "fx:lotd-heavy-strip",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Brace And Fire",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/heavy-strip"
+      },
+      "text_en": "This operative's weapons with the Heavy weapon rule lose that rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "heavy"
+        ]
+      },
+      "when": [],
+      "effect": {
+        "remove_rules": [
+          "heavy"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时"
+    },
+    {
+      "id": "fx:lotd-salvage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Salvage",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/salvage"
+      },
+      "text_en": "If you roll two or more fails when this operative shoots, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：增补三 salvage_fail_on_two_fails → 引擎 close_assault=True。"
+    },
+    {
+      "id": "fx:lotd-deny-def-reroll",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FX Deny Def Reroll",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/deny-def-reroll"
+      },
+      "text_en": "While this ploy is active, enemy operatives cannot re-roll defence dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "deny_defence_rerolls": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击方掷防御骰前",
+      "notes": "夹具用例：增补三 deny_defence_rerolls → 守方重投置空（含指挥重掷的守方版）。"
+    },
+    {
+      "id": "fx:lotd-ignore-injured",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Ignore Injured",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/ignore-injured"
+      },
+      "text_en": "This operative's Shoot actions ignore the hit roll worsening from being injured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：增补四 ignore_injured → 已重创也不恶化命中值。"
+    },
+    {
+      "id": "fx:lotd-nob-nearby",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Nob Nearby",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/nob-nearby"
+      },
+      "text_en": "While a friendly NOBZ MOB operative that is not a Grot is within 6 inches of this operative, its ranged weapons have the Piercing 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": null,
+          "keywords_none": [
+            "GROT"
+          ],
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：friendly_within 的 keywords_none 排除带 GROT 关键词的友军。"
+    },
+    {
+      "id": "fx:lotd-blade",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Blazing Blade",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/blade"
+      },
+      "text_en": "This operative's melee weapons have the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "melee",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "melee",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "近战时",
+      "notes": "夹具用例：affects 非 shooting → 适用但未算。"
+    },
+    {
+      "id": "fx:lotd-far-shot",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Far Shot",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-far-shot"
+      },
+      "text_en": "If the distance to the target is more than 8 inches, this operative's ranged weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 8
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "severe"
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：range_gt 严格大于（range_min 含等号）。"
+    },
+    {
+      "id": "fx:lotd-close-shot",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Close Shot",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-close-shot"
+      },
+      "text_en": "If the distance to the target is less than 6 inches, this operative's ranged weapons have one additional attack.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_lt",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "attack_add": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：range_lt 严格小于（range_max 含等号）。"
+    },
+    {
+      "id": "fx:lotd-not-plasma",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Anti-Tank Rounds",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-not-plasma"
+      },
+      "text_en": "The bearer's non-plasma ranged weapons have the Rending weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "plasma"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "rending"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：weapon_name_none 排除名字含 plasma 的武器。"
+    },
+    {
+      "id": "fx:lotd-prefix-dev",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Splash Rounds",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-prefix-dev"
+      },
+      "text_en": "The bearer's ranged weapons with a distance-prefixed Devastating rule gain one single dice re-roll.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "x Devastating"
+        ]
+      },
+      "when": [],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：weapon_rule_any 写 x Devastating 匹配任何带距离前缀的毁灭；普通 devastating 不算。"
+    },
+    {
+      "id": "fx:lotd-stim",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Stim",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-stim"
+      },
+      "text_en": "Until the end of the activation, this operative's ranged weapons have two additional attacks.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attack_add": 2
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每激活一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：duration=activation → 双射两发都算。",
+      "duration": "activation"
+    },
+    {
+      "id": "fx:lotd-ploy-limited",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FX Ploy Limited",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-ploy-limited"
+      },
+      "text_en": "Once per turning point, this operative's ranged weapons have one additional attack.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attack_add": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：strategy_ploy 未填 duration 默认持续到转折点结束 → 双射两发都算（不按限次只算一发）。"
+    },
+    {
+      "id": "fx:lotd-relic",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Relic Crits",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-relic"
+      },
+      "text_en": "The bearer's ranged weapons have the Piercing Crits 1 weapon rule. Select this equipment before the battle.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing_crits",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：choice 战前选派——未点名不进常驻/全部可叠加，--selected 点名后正常处理。",
+      "choice": {
+        "group": "equipment",
+        "name": "fx-relic-crit",
+        "prompt": "是否为该特工选派 FX 穿暴圣物（夹具）？"
+      }
+    },
+    {
+      "id": "fx:lotd-team-nearby",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Team Nearby",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-team-nearby"
+      },
+      "text_en": "While a friendly operative is within 3 inches of the target and visible to it, this operative's ranged weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_near_attacker_team",
+          "v": 3,
+          "keywords_any": [
+            "IMPERIUM"
+          ]
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：target_near_attacker_team 的 keywords_any 只算带这些关键词的攻方队友。"
+    },
+    {
+      "id": "fx:lotd-variant-overlap",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Vantage Ladder",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-variant-overlap"
+      },
+      "text_en": "While this operative is on Vantage terrain, if the target is at least 1 inch lower its weapons have Piercing 1; otherwise they have Relentless.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "on_vantage"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：多个变体同时成立取第一个；条目级 when 与变体共用开关 → validate 提醒。",
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "on_vantage"
+            },
+            {
+              "k": "target_lower_by_min",
+              "v": 1
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "piercing",
+                "x": 1
+              }
+            ]
+          },
+          "note": "目标至少低 1 寸"
+        },
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "on_vantage"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "否则"
+        }
+      ]
+    },
+    {
+      "id": "fx:lotd-setup-list",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Combo Play",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/lotd-setup-list"
+      },
+      "text_en": "If both teammates performed their actions, this operative's ranged weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legion-of-the-damned:gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "scanned"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：setup 为 id 列表，逐个显示需先。",
+      "setup": [
+        "fx:lotd-scan-action",
+        "fx:lotd-reroll1"
+      ]
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "FX Sprinter",
+      "why": "只影响移动"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "universal",
+  "entries": [
+    {
+      "id": "fx:neg-bad-when-key",
+      "source": {"type": "universal", "name_en": "FX Negative Bad When", "name_zh": null,
+                 "anchor": "fixture://handwritten/neg2"},
+      "text_en": "This entry uses a when predicate that is not in the schema vocabulary.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [{"k": "no_such_pred", "v": 1}],
+      "effect": {"reroll_one": 1},
+      "tier": "T2", "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：when.k 越词表必须被校验报错；求值按未知处理不崩。"
+    }
+  ]
+}

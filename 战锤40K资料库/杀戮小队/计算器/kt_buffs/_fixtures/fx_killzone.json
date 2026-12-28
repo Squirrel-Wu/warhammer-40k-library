@@ -1,0 +1,21 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "killzone",
+  "entries": [
+    {
+      "id": "fx:kz-bunker",
+      "source": {"type": "killzone", "name_en": "FX Garrisoning a Bunker", "name_zh": null,
+                 "anchor": "fixture://handwritten/kz-bunker"},
+      "text_en": "Whenever an operative is shooting a friendly operative that's garrisoning a bunker, if you can retain any cover saves, you can retain one additional cover save.",
+      "side": "defender", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [{"k": "flag", "name": "garrisoning_bunker",
+                "prompt": "被射击的特工是否正在驻防碉堡？"}],
+      "effect": {"cover_save_add": 1},
+      "tier": "T1", "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "被射击保留掩体豁免时",
+      "notes": "夹具用例：killzone 文件装载与 flag 待确认分流。"
+    }
+  ]
+}

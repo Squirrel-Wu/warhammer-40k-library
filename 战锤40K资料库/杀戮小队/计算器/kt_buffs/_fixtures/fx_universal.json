@@ -1,0 +1,34 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "universal",
+  "entries": [
+    {
+      "id": "fx:cmd-reroll",
+      "source": {"type": "universal", "name_en": "FX Command Re-roll", "name_zh": null,
+                 "anchor": "fixture://handwritten/cmd-reroll"},
+      "text_en": "Once per turning point, one attack dice of a friendly operative can be re-rolled. Costs 1CP.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [{"k": "resource", "name": "command_points", "min": 1}],
+      "effect": {"reroll_one": 1},
+      "tier": "T3", "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
+      "timing": "掷攻击骰后"
+    },
+    {
+      "id": "fx:uni-frag-dev",
+      "source": {"type": "universal", "name_en": "FX Frag Harvest", "name_zh": null,
+                 "anchor": "fixture://handwritten/uni-frag-dev"},
+      "text_en": "Universal equipment grenade weapons have the Devastating 1 weapon rule.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged",
+                  "weapon_name_any": ["grenade"], "weapon_rule_any": null,
+                  "weapon_source": "universal"},
+      "when": [],
+      "effect": {"add_rules": [{"rule": "devastating", "x": 1}]},
+      "tier": "T2", "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：增补① applies.weapon_source=universal 只匹配通用装备武器。"
+    }
+  ]
+}

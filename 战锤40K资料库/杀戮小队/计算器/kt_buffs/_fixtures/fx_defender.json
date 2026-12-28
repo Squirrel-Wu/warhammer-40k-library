@@ -1,0 +1,811 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "kasrkin",
+  "entries": [
+    {
+      "id": "fx:kas-always",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "FX Kas Always Reroll",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-always"
+      },
+      "text_en": "Each time a friendly KASRKIN operative is shot, the defender can re-roll one failed defence die.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷防御骰后"
+    },
+    {
+      "id": "fx:kas-cover-plus",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Cover Plus",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-cover-plus"
+      },
+      "text_en": "While this operative is in cover, it can retain one additional cover save.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_cover",
+          "v": true,
+          "prompt": "目标是否在掩体中（夹具问句）？"
+        }
+      ],
+      "effect": {
+        "cover_save_add": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击保留掩体豁免时"
+    },
+    {
+      "id": "fx:kas-garrison",
+      "source": {
+        "type": "core",
+        "name_en": "FX Garrison Bunker",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-garrison"
+      },
+      "text_en": "Whenever an operative is shooting a friendly operative that's garrisoning a bunker, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "garrisoning_bunker",
+          "prompt": "被射击的特工是否正在驻防碉堡？"
+        }
+      ],
+      "effect": {
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击保留掩体豁免时",
+      "notes": "夹具用例：cover_improve_choice 两种都算取守方更好的。"
+    },
+    {
+      "id": "fx:kas-save-leader",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Leader Guard",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-save-leader"
+      },
+      "text_en": "Friendly LEADER operatives have an improved save by 1 when shot.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "LEADER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时"
+    },
+    {
+      "id": "fx:kas-pierce-guard",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Pierce Guard",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-pierce-guard"
+      },
+      "text_en": "Attacks against this operative only have their Piercing rules take effect if the attacker retains any critical successes.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "pierce_only_on_crit": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算穿刺时"
+    },
+    {
+      "id": "fx:kas-reduce",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Damage Reduce",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-reduce"
+      },
+      "text_en": "Each time this operative would lose 3 or more wounds, reduce that total by 1, to a minimum of 0. This can only be done once per Shoot action.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次射击动作一次"
+      },
+      "timing": "结算伤害时"
+    },
+    {
+      "id": "fx:kas-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Counts Obscured",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-obscured"
+      },
+      "text_en": "Enemy operatives treat this operative as obscured when targeting it, even if not partially visible.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被选为目标时",
+      "notes": "夹具用例：增补② counts_as_obscured 与 --obscured 取或。"
+    },
+    {
+      "id": "fx:kas-ignore-pierce",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Ignore Pierce",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-ignore-pierce"
+      },
+      "text_en": "Attacks against this operative ignore the Piercing and Piercing Crits weapon rules (Saturate still works as normal).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算穿刺时",
+      "notes": "夹具用例：增补② ignore_pierce → 攻方穿刺与穿暴归零（饱和照常）。"
+    },
+    {
+      "id": "fx:kas-pierce-worsen",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Pierce Worsen",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-pierce-worsen"
+      },
+      "text_en": "While this ploy is active, the Piercing and Piercing Crits rules of weapons targeting this operative are each reduced by 1, to a minimum of 0.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算穿刺时",
+      "notes": "夹具用例：增补② attacker_pierce_worsen 各减该值，最低 0。"
+    },
+    {
+      "id": "fx:kas-deny-rerolls",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Deny Rerolls",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-deny-rerolls"
+      },
+      "text_en": "While this ploy is active, enemy attack dice cannot be re-rolled when targeting this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷攻击骰时",
+      "notes": "夹具用例：增补② deny_attacker_rerolls 清零攻方全部重投。"
+    },
+    {
+      "id": "fx:kas-hit-worse",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Hit Worsen",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-hit-worse"
+      },
+      "text_en": "Enemy operatives worsen their hit roll by 1 when targeting this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷攻击骰时",
+      "notes": "夹具用例：增补② attacker_hit_worsen 命中值加 n。"
+    },
+    {
+      "id": "fx:kas-crit-as-norm",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FX Crit As Normal",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-crit-as-norm"
+      },
+      "text_en": "While this ploy is active, critical successes of attacks targeting this operative are resolved against its normal damage characteristic instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时",
+      "notes": "夹具用例：增补② crit_damage_as_normal 暴伤取普伤。"
+    },
+    {
+      "id": "fx:kas-ignore-saturate",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Ignore Saturate",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-ignore-saturate"
+      },
+      "text_en": "Attacks against this operative ignore the Saturate weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算时",
+      "notes": "夹具用例：增补三 ignore_saturate → 攻方 saturate=False。"
+    },
+    {
+      "id": "fx:kas-def-promote",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FX Def Promote",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-def-promote"
+      },
+      "text_en": "While this ploy is active, the first normal success this operative retains when defending is retained as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰保留时",
+      "notes": "夹具用例：增补三 def_promote_crit → 引擎同名参数。"
+    },
+    {
+      "id": "fx:kas-reroll-one-result",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Reroll One Result",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-reroll-one-result"
+      },
+      "text_en": "While this ploy is active, when this operative defends you can re-roll one defence dice, but only if it did not roll a 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后",
+      "notes": "夹具用例：增补三 def_reroll one_result → 引擎同名取值。"
+    },
+    {
+      "id": "fx:kas-no-rr-face",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX No Reroll Face",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-no-rr-face"
+      },
+      "text_en": "Attack dice that roll a 1 against this operative cannot be re-rolled.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "deny_attacker_reroll_results": [
+          1
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷攻击骰时",
+      "notes": "夹具用例：增补三 deny_attacker_reroll_results → 引擎 no_reroll_faces=(1,)。"
+    },
+    {
+      "id": "fx:kas-force-rr-six",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Force Rr Six",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-force-rr-six"
+      },
+      "text_en": "Attack dice that roll a critical success against this operative must be re-rolled.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_sixes_forced_reroll": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷攻击骰时",
+      "notes": "夹具用例：增补三 attacker_sixes_forced_reroll → 引擎 force_reroll_crits=True。"
+    },
+    {
+      "id": "fx:kas-reduce-chance",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Reduce Chance",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-reduce-chance"
+      },
+      "text_en": "Each time this operative would lose 3 or more wounds, on a 5+ reduce that total by 1, to a minimum of 0.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时",
+      "notes": "夹具用例：增补三 dmg_reduce 项可带 chance，原样传给引擎。"
+    },
+    {
+      "id": "fx:kas-atk-worsen",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX Attack Worsen",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-atk-worsen"
+      },
+      "text_en": "While this ploy is active, attacks against this operative have 1 fewer attack, to a minimum of 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被选为目标时",
+      "notes": "夹具用例：增补四 attacker_attack_worsen → 攻骰减 n（最低 1 颗）。"
+    },
+    {
+      "id": "fx:kas-dmg-cap",
+      "source": {
+        "type": "equipment",
+        "name_en": "FX Dmg Cap",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-dmg-cap"
+      },
+      "text_en": "Each attack against this operative can only lose up to 3 wounds.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_cap": 3
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时",
+      "notes": "夹具用例：增补四 dmg_cap → 引擎同名参数。"
+    },
+    {
+      "id": "fx:kas-def-crit-threshold",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Def Crit Threshold",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-def-crit-threshold"
+      },
+      "text_en": "When this operative defends, a defence dice roll of 5 or higher is a critical success.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_crit_threshold": 5
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰时",
+      "notes": "夹具用例：增补四 def_crit_threshold → 引擎同名参数。"
+    },
+    {
+      "id": "fx:kas-def-salvage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Def Salvage",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-def-salvage"
+      },
+      "text_en": "If you roll two or more fails when this operative defends, you can discard one of them to retain another as a normal success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后",
+      "notes": "夹具用例：增补四 def_salvage_fail_on_two_fails → 引擎 def_salvage=True。"
+    },
+    {
+      "id": "fx:kas-melee",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Bayonet Training",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-melee"
+      },
+      "text_en": "This operative's melee weapons have the Lethal 5+ weapon rule.",
+      "side": "defender",
+      "affects": "melee",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "melee",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "近战时",
+      "notes": "夹具用例：affects 非 shooting → 适用但未算。"
+    },
+    {
+      "id": "fx:kas-counts-cover",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Counts Cover",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-counts-cover"
+      },
+      "text_en": "This operative is considered to be in light cover even when not partially visible.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "counts_as_in_cover": "light"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被选为目标时",
+      "notes": "夹具用例：counts_as_in_cover=light → 视为轻型掩体，一个掩体豁免；被索敌（轻型）反制。"
+    },
+    {
+      "id": "fx:kas-one-crit-norm",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "FX One Crit Norm",
+        "name_zh": null,
+        "anchor": "fixture://handwritten/kas-one-crit-norm"
+      },
+      "text_en": "The first critical success that strikes this operative each time it is shot is resolved against the normal damage characteristic instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "one_crit_as_normal": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时",
+      "notes": "夹具用例：one_crit_as_normal → 引擎 crit_as_normal_once=True（不支持时自动剥除并标注）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "FX First Aid",
+      "why": "只影响 apl 与治疗"
+    }
+  ]
+}
