@@ -1,0 +1,16 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "chaos-cult",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When an operative mutates, what should be done if there isn’t enough space to place the new miniature?", "zh": null},
+        "a": {"en": "First, move any friendly operatives the minimum distance required to place it. Then, if there still isn’t space, that operative cannot be selected to mutate (choose another, and move the other operatives back to their previous locations).", "zh": null}
+      },
+      "source": "kt_data/official/chaos-cult.txt: RAW 546-551（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
+    }
+  ]
+}

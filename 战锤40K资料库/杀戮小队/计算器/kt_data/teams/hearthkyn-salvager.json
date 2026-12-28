@@ -17,7 +17,10 @@
    "sha256_html": "25d1f5dd7f875a20e7dc64350e3ce1ff135c67320ebaf89dd5f5086088bf8e8f",
    "html_bytes": 234495,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "hearthkyn-salvager.json"
+  ]
  },
  "name": {
   "en": "Hearthkyn Salvager",
@@ -1675,9 +1678,21 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If a HEARTHKYN SALVAGER DÔZR operative performing its Knux Smash action moves an enemy operative, and during that move a marker that would ‘end its action’ is within that enemy operative’s control range (e.g. HERNKYN YAEGIR IRONBRAEK Hy-Pex Mines) but not the DÔZR operative’s control range, does the Knux Smash action end?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 5 处分歧。",
-  "两源结构差异：特工 ordinal 两源错位（9 对按英文名重配）"
+  "两源结构差异：特工 ordinal 两源错位（9 对按英文名重配）",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/hearthkyn-salvager.txt: RAW 655-661（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
  ]
 }

@@ -17,7 +17,10 @@
    "sha256_html": "693368a8fc017134910f2b01fce8d06ca6f03f97f0d430745621853b49b766d6",
    "html_bytes": 236554,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "fellgor-ravager.json"
+  ]
  },
  "name": {
   "en": "Fellgor Ravager",
@@ -1331,8 +1334,31 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If an attack dice is a critical success but has a critical damage of 0, can it still be used to incapacitate a FELLGOR RAVAGER operative with a Frenzy token?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If one of my dice is re-rolled or replaced by an opponent’s rule (e.g. HAND OF THE ARCHON Omen, WARPCOVEN Fate Itself Is My Weapon), can I still use the Violent Temperament strategy ploy to re-roll my attack dice?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes, but only the dice that were not re-rolled or replaced.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 1／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 1／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/fellgor-ravager.txt: RAW 565-568（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/2，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/fellgor-ravager.txt: RAW 569-573（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/2。"
  ]
 }

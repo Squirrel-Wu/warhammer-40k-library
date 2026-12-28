@@ -1,0 +1,46 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "hunter-clade",
+  "items": [
+    {
+      "path": "ploys.firefight[3].text.en",
+      "official_text": "Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows:\n• Protector: This operative’s ranged weapons have the Severe weapon rule.\n• Conqueror: Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent).\n• Bulwark: Improve this operative’s Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative’s Save stat is changed immediately (this takes precedence over the core rules).\n• Aggressor: You can ignore the first vertical distance of 2\" this operative moves during one climb up.\n• Neutral: None.\nNote that you can use this ploy after rolling attack or defence dice for this operative, or before or after retaining or re-rolling those dice.",
+      "source": "kt_data/official/hunter-clade.txt: RAW 558-577（主卡）＋RAW 512-525（RULE CONTINUES ON OTHER SIDE 续段）",
+      "note": "核对面：ploys.firefight[3].name.en=OMNISSIAH’S IMPERATIVE。数据集 text.en 为“$19”（转录变量占位符泄漏，非规则文本）；按官方逐字整段替换（含 CONTINUES ON OTHER SIDE 续段四条 bullet 与末段说明）。勘误史（PREVIOUS ERRATAS：曾加又删的“Inflict D3+1 damage on that friendly operative.”句）在现行正文中不存在 ✓。"
+    },
+    {
+      "path": "operatives[7].base",
+      "official_text": "⌀60x35mm",
+      "source": "kt_data/official/hunter-clade.txt: RAW 164-172、LAYOUT 1133-1135（卡面 60x35）；RAW 690-691（RULES COMMENTARY “(60x35mm base)”）",
+      "note": "目标特工 name.en=Skitarii Ranger Gunner。官方卡面底座为 60x35（椭圆，选军 QA 亦明示 60x35mm base）；数据集误作 ⌀25mm。official_text 按数据集底座字段惯例补 ⌀ 前缀与 mm 后缀（同 exodite ⌀75x42mm 款）。"
+    },
+    {
+      "path": "operatives[11].base",
+      "official_text": "⌀60x35mm",
+      "source": "kt_data/official/hunter-clade.txt: RAW 243-251、LAYOUT 1217-1219（卡面 60x35）；RAW 690-691（RULES COMMENTARY “(60x35mm base)”）",
+      "note": "目标特工 name.en=Skitarii Vanguard Gunner。同上，底座 60x35，数据集误作 ⌀25mm。"
+    },
+    {
+      "path": "ploys.strategy[3].fluff.en",
+      "official_text": "Sicarian Ruststalkers are flooded with aggression-inducing binharic code, inciting within them a lust for violence and enabling them to strike with blinding speed and nightmarish force.",
+      "source": "kt_data/official/hunter-clade.txt: RAW 504-507",
+      "note": "核对面：ploys.strategy[3].name.en=ACCELERANT AGENTS。数据集丢连字符作“aggressioninducing”；按官方逐字替换。"
+    },
+    {
+      "path": "ploys.firefight[2].fluff.en",
+      "official_text": "By activating command overrides, the imperatives of individual operatives can be altered in response to ever-shifting mission parameters.",
+      "source": "kt_data/official/hunter-clade.txt: RAW 548-550",
+      "note": "核对面：ploys.firefight[2].name.en=COMMAND OVERRIDE。数据集丢连字符作“evershifting”；按官方逐字替换。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How should the movement for a GUNNER with a transuranic arquebus (60x35mm base) be measured if that operative rotates during a movement?", "zh": null},
+        "a": {"en": "No part of its base can move more than the permitted distance, so if it rotates, include the distance it rotates while measuring. For example, if the operative can move 6” and the front of its base has done so, but the back of the base has rotated 90° in the process, this will have caused the back of the base to move more than 6”, which is more than the permitted distance.", "zh": null}
+      },
+      "source": "kt_data/official/hunter-clade.txt: RAW 690-699（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录（数据集 faq 为空）；答案英寸标记官方原文用弯引号 6”，逐字保留。"
+    }
+  ]
+}

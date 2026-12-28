@@ -1257,3 +1257,12 @@ ELIXICANT                                FLAYER                                 
 
                                                                                                   Shardcarbine
 
+
+===== ARCHSYBARITE 卡面核验（本版 PDF 无卡面） =====
+核验日期：2026-12-28。按 kt_data/official/_index.json 的 source_url 重新下载 eng_28-10_kill_team_team_rules_hand_of_the_archon-1pzipa9jpj-tgfmqz67em.pdf（sha256 3e24de48d90b6971a023fc57e672d57753cd520bf1a504f232ce4eea5f2a15d5，与存档一致，14 页）。
+结论：本版官方 PDF 不含 KABALITE ARCHSYBARITE 数据卡——并非文本层缺失，而是整卡未收录于本版文档：
+- pdftotext（默认与 -layout 两种模式）全文仅 6 处 ARCHSYBARITE：选军名单（两处）、PREVIOUS ERRATAS 两条、特工背景短文（KABALITE ARCHSYBARITE，第 11 页）、选军武器示意图标签（第 13 页）；无任何 APL/MOVE/SAVE/WOUNDS 数据卡块。
+- 数据卡页共 11 个卡面，全部为可抽取文本且归属其余 9 名特工（第 1 页 DISCIPLE×2、AGENT、CRIMSON DUELLIST；第 2 页 ELIXICANT×2、SKYSPLINTER ASSASSIN×2；第 3 页 FLAYER、GUNNER、HEAVY GUNNER），与正文两段（RAW/LAYOUT）的 11 卡完全一致，无富余卡面。
+- pdftoppm 渲染第 1、2、3、4、11、12、14 页人工查验：第 11 页 ARCHSYBARITE 仅有背景故事段落（"Those who wield superiority among their Archon's elite…"），第 12 页为全员合影与背景短文页，第 14 页为封底，均无数据卡图像。
+- 第 13 页选军武器示意图列出 ARCHSYBARITE 的 5 组武器选项（Blast pistol; venom blade／Splinter pistol; venom blade／Splinter pistol; agoniser／Splinter pistol; power weapon／Splinter rifle; array of blades），仅名称无面板。
+即：现行官方文档已不再提供大副数据卡（含属性与武器面板），Cunning／Torturous Vision 亦无现行正文可校。数据集保留两源转录的 Archsybarite 条目，属"官方无现行依据"项。

@@ -1,0 +1,80 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "mandrakes",
+  "items": [
+    {
+      "path": "faction_rules[0].text.en",
+      "official_text": "The balefire hurled by the Mandrakes burns cold and fierce, fed by the tinder of their victim’s life force and animus. Conventional armour offers little protection against this insidious force.\nSome weapons in this team’s rules have the Soulstrike weapon rule below.\n*Soulstrike: Successful defence dice are determined differently. Each result that’s equal to or less than the target’s APL stat is a success and is retained. Each result that’s higher than the target’s APL stat is a fail and is discarded. Each result of 1 is always a critical success. Each other success is a normal success. Each result of 6 is always a fail.\nDesigner’s Note: Many of this kill team’s rules refer to an enemy operative’s APL stat. This would be the APL stat at the time the rule takes effect (i.e. including changes). If the operative doesn’t have an APL stat (e.g. NEMESIS operatives), treat its APL stat as 4 for the purposes of these rules).",
+      "source": "kt_data/official/mandrakes.txt: RAW 225-244（现行正文，含 ERRATA NOVEMBER ’26 新增句 RAW 434-438）、LAYOUT 855-875",
+      "note": "核对面：faction_rules[0].name.en=Soulstrike。数据集设计注末句为旧写法“For these rules, treat operatives without an APL stat, such as NEMESIS operatives, as having APL 4.”；现行正文（即 NOVEMBER ’26 勘误新增句）为“If the operative doesn’t have an APL stat (e.g. NEMESIS operatives), treat its APL stat as 4 for the purposes of these rules).”→ 整段按现行正文逐字替换；另修数据集“* Soulstrike”多余空格（官方“*Soulstrike”）。"
+    },
+    {
+      "path": "operatives[4].abilities[0].text.en",
+      "official_text": "Whenever this operative performs the Reposition action using a SHADOW PASSAGE, you can use this rule.\nIf you do, remove your Shadow Portal markers from the killzone (if any), then place one of your Shadow Portal markers within this operative’s control range before it’s removed and one within its control range after it’s set up.\nEach friendly MANDRAKE operative can use a SHADOW PASSAGE each turning point (this takes precedence over one operative once per turning point) if one of your Shadow Portal markers is within that operative’s control range when it’s removed, and the other is when it’s set up. Note that friendly operatives can do so even if this operative has been incapacitated, and doing so doesn’t prevent one operative from using a SHADOW PASSAGE in the normal manner.",
+      "source": "kt_data/official/mandrakes.txt: RAW 140-146、LAYOUT 786-793",
+      "note": "目标特工 name.en=Mandrake Shadeweaver。数据集第三段括号内作“(taking precedence over one operative once per turning point)”，官方为“(this takes precedence over one operative once per turning point)”（数据集丢词 this）→ 按官方逐字替换整段。"
+    },
+    {
+      "path": "ploys.firefight[3].text.en",
+      "official_text": "Use this firefight ploy when an enemy operative performs the Fight action during an activation in which it performed the Charge action, and selects a friendly MANDRAKE operative WITHIN SHADOW to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+      "source": "kt_data/official/mandrakes.txt: RAW 395-401、LAYOUT 979-982",
+      "note": "核对面：ploys.firefight[3].name.en=SHADOW’S BITE。数据集误作“Use this fire fight ploy”（词中断裂）；官方“firefight”，逐字替换。"
+    },
+    {
+      "path": "equipment.faction[3].text.en",
+      "official_text": "Once per turning point, a friendly MANDRAKE operative can use the following ranged weapon:\nNAME ATK HIT DMG\nBone dart 4 3+ 2/4\nWR\nRange 6\", Rending, Silent",
+      "source": "kt_data/official/mandrakes.txt: RAW 420-425、LAYOUT 1011-1020",
+      "note": "核对面：equipment.faction[3].name.en=BONE DARTS。数据集表格连排时在表头前多插了一个武器名“Bone dart”；按官方逐字替换（含 WR 行）。面板数值两边一致。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a friendly MANDRAKE DIRGEMAW operative attempts to shoot or fight against the specified enemy operative in its Haunting Focus rule, but is prevented from doing so by an opponent’s rule (e.g. SANCTIFIER CONFESSOR Commanding Declamation, NOVITIATE Blinding Aura) is the activation still cancelled?", "zh": null},
+        "a": {"en": "No. Continue its activation as though the requirements of the Haunting Focus rule have been fulfilled.", "zh": null}
+      },
+      "source": "kt_data/official/mandrakes.txt: RAW 488-495（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录（数据集 faq 为空）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If two MANDRAKE DIRGEMAW operatives select each other with their Haunting Focus rule, which operative activates in the following instance: Operative A is selected to activate normally, then Operative B would attempt to activate first as a result of the Haunting Focus rule, then Operative A would attempt to activate first as a result of the same rule?", "zh": null},
+        "a": {"en": "Operative B.", "zh": null}
+      },
+      "source": "kt_data/official/mandrakes.txt: RAW 496-502（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a NIGHTFIEND operative incapacitates an enemy operative, then that enemy operative attempts to inflict damage as a result of being incapacitated (e.g. LEGIONARY Unending Bloodshed) and the NIGHTFIEND operative’s Oubliex rule ignores that damage, does the oubliex become active again when the enemy operative is removed from the killzone?", "zh": null},
+        "a": {"en": "No. The enemy operative is already incapacitated when it attempts to inflict the damage, so the timing required for the oubliex to become active has passed.", "zh": null}
+      },
+      "source": "kt_data/official/mandrakes.txt: RAW 503-512（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How does the Soulstrike weapon rule interact with rules that allow your opponent to retain defence dice results of 5+ as critical successes (e.g. ANGEL OF DEATH Hardy Chapter Tactic), or retain results of a specific number as a success (e.g. ELUCIDIAN STARSTRIDER Armoured Bodysuit)?", "zh": null},
+        "a": {"en": "The Soulstrike weapon rule takes precedence. For example, even with the Hardy Chapter Tactic, a 5 would be a fail not a critical success for that ANGEL OF DEATH operative, as it’s higher than their APL stat (3).", "zh": null}
+      },
+      "source": "kt_data/official/mandrakes.txt: RAW 513-521（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When a MANDRAKE DIRGEMAW is shooting with its horrifying scream ranged weapon and negatively changes the target’s APL as a result of the Stun weapon rule, does that change affect defence dice rolled for the target during that same sequence in relation to the Soulstrike weapon rule?", "zh": null},
+        "a": {"en": "No, as an operative’s stats don’t change during an action.", "zh": null}
+      },
+      "source": "kt_data/official/mandrakes.txt: RAW 522-527（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    }
+  ]
+}

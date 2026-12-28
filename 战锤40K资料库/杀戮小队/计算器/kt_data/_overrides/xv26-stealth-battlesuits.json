@@ -1,0 +1,36 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "xv26-stealth-battlesuits",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Would an operative using the Engage Jetpack firefight ploy still spend an additional 1\" to cross over razorwire equipment terrain during a move?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/xv26-stealth-battlesuits.txt: RAW 552-555（RULES COMMENTARY OCTOBER ’26）",
+      "note": "官方 RULES COMMENTARY 问答 1/3（本 PDF 现行问答节），数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If an operative is on guard, can it perform a point-blank shot before performing a Fall Back action with the Vectored Retro-Thrusters firefight ploy?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/xv26-stealth-battlesuits.txt: RAW 614-617（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 2/3。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Do rules which have an effect when an operative ‘ends a move’ (e.g. NEMESIS CLAW We Have Come For You) still occur before an operative performs a Fall Back action with the Vectored Retro-Thrusters firefight ploy?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/xv26-stealth-battlesuits.txt: RAW 618-622（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 3/3。"
+    }
+  ]
+}

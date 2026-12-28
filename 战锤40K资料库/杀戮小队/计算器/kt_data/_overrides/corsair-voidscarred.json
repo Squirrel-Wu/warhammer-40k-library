@@ -1,0 +1,22 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "corsair-voidscarred",
+  "items": [
+    {
+      "path": "ploys.firefight[0].text.en",
+      "official_text": "Use this firefight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range.",
+      "source": "kt_data/official/corsair-voidscarred.txt: RAW 396-400、LAYOUT 对应 OPPORTUNISTIC FIGHTERS 卡",
+      "note": "核对面：ploys.firefight[0].name.en=OPPORTUNISTIC FIGHTERS。数据集误作“Use this fire fight ploy”（词中断裂）；官方“firefight”，逐字替换。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a STARSTORM DUELLIST is on guard and I interrupt an activation to perform a Shoot action against an enemy operative within its control range, can I use its Quick on the Trigger rule to perform the Shoot action normally, or must it be a point-blank shot?", "zh": null},
+        "a": {"en": "The former – you can perform the Shoot action normally.", "zh": null}
+      },
+      "source": "kt_data/official/corsair-voidscarred.txt: RAW 521-526（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录（数据集 faq 为空）。"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "kommandos",
+  "items": [
+    {
+      "path": "operatives[0].abilities[0].text.en",
+      "official_text": "SUPPORT. Select one other friendly KOMMANDO operative (excluding BOMB SQUIG) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative, or while counteracting.",
+      "source": "kt_data/official/kommandos.txt: RAW 48-51、LAYOUT 614-618",
+      "note": "目标特工 name.en=Kommando Boss Nob。数据集末句误作“while counteract ing.”（转录断词残留）；官方为“while counteracting.”，整段逐字替换修正。"
+    },
+    {
+      "path": "equipment.faction[0].text.en",
+      "official_text": "Friendly KOMMANDO operatives (excluding BOMB SQUIG and GROT) have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version.\nNAME ATK HIT DMG\nChoppa 3 3+ 4/5",
+      "source": "kt_data/official/kommandos.txt: RAW 318-324、LAYOUT 926-938",
+      "note": "数据集把表格连排时在表头前多插了一个武器名“Choppa”（…better version. Choppa NAME ATK HIT DMG…），官方无此冗余；按官方逐字替换（表格按行呈现）。核对面：equipment.faction[0].name.en=CHOPPAS，武器面板 Choppa 3 3+ 4/5 两边一致。"
+    },
+    {
+      "path": "equipment.faction[1].text.en",
+      "official_text": "Once per battle, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following ranged weapon:\nNAME ATK HIT DMG\nDynamite 5 4+ 4/5\nWR\nRange 4\", Blast 1\", Heavy (Reposition only), Saturate",
+      "source": "kt_data/official/kommandos.txt: RAW 362-373、LAYOUT 940-953",
+      "note": "同上：数据集表头前冗余武器名“Dynamite”；按官方逐字替换（含 WR 行）。核对面：equipment.faction[1].name.en=DYNAMITE，面板 Dynamite 5 4+ 4/5、Range 4\", Blast 1\", Heavy (Reposition only), Saturate 两边一致。"
+    },
+    {
+      "path": "equipment.faction[2].text.en",
+      "official_text": "Once per turning point, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following ranged weapon:\nNAME ATK HIT DMG\nHarpoon 4 4+ 4/5\nWR\nRange 8\", Lethal 5+, Stun",
+      "source": "kt_data/official/kommandos.txt: RAW 380-386、LAYOUT 940-953",
+      "note": "同上：数据集表头前冗余武器名“Harpoon”；按官方逐字替换（含 WR 行）。核对面：equipment.faction[2].name.en=HARPOON，面板 Harpoon 4 4+ 4/5、Range 8\", Lethal 5+, Stun 两边一致。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a KOMMANDO BOMB SQUIG is incapacitated during a Door Fight or Hatchway Fight action, or through a door which is ignored when determining visibility for control range, is the other operative in that action a secondary target for a Shoot action caused by the Boom! rule?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/kommandos.txt: RAW 391-399、LAYOUT 975-985（RULES COMMENTARY JUNE ’26）",
+      "note": "官方 RULES COMMENTARY JUNE ’26 唯一问答，数据集 faq 为空，补录。"
+    }
+  ]
+}

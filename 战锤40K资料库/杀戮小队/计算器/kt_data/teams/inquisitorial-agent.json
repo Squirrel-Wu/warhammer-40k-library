@@ -17,7 +17,10 @@
    "sha256_html": "f1b1049469803dc7c9ee873bfaeb1100e3acda6525189288b63fd2f468b937a4",
    "html_bytes": 325292,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "inquisitorial-agent.json"
+  ]
  },
  "name": {
   "en": "Inquisitorial Agent",
@@ -1863,7 +1866,7 @@
     },
     "cp_cost": "1",
     "text": {
-     "en": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. If the opponent uses a strategy ploy, this firefight ploy costs 1 additional CP.",
+     "en": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy.",
      "zh": "在战斗中，当对手使用战略计谋或交战计谋时（不包括指挥重掷或花费 0CP 的计谋），你可以使用此交战计谋。对手的计谋不会生效，花费在其上的 CP 会被退还，且对方在本转折点内不能再次使用该计谋。每场战斗中，此计谋不能用于阻止同一个计谋超过一次。如果对手使用战略计谋，则此交战计谋需额外花费 1CP。",
      "en_wahapedia": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy."
     },
@@ -1945,7 +1948,7 @@
      "zh": "格斗匕首"
     },
     "text": {
-     "en": "Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat. Combat dagger NAME ATK HIT DMG Combat dagger 3 4+ 3/4",
+     "en": "Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat.\nNAME ATK HIT DMG\nCombat dagger 3 4+ 3/4",
      "zh": "友方审判庭特勤特工拥有以下近战武器。每当一名友方寂静修女特工使用该武器时，其攻击属性加 1。格斗匕首 名称 攻击 命中 伤害 格斗匕首 3 4+ 3/4"
     },
     "fluff": {
@@ -2069,8 +2072,55 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When using the Quarry strategy ploy, if my quarry is incapacitated while shooting multiple operatives during an action (e.g. as a result of the Blast or Torrent weapon rules) when do I select a new operative to be my quarry?",
+    "zh": null
+   },
+   "a": {
+    "en": "At the end of that action, after incapacitated operatives are removed.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If I requisition EXACTION SQUAD operatives, can my other INQUISITORIAL AGENT operatives benefit from the permitted Ruthless Efficiency faction rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. Only the requisitioned EXACTION SQUAD operatives can use the Ruthless Efficiency faction rule. Note that this means a requisitioned EXACTION SQUAD operative will not be able to select an enemy operative as the valid target of a Shoot action if one of your other INQUISITORIAL AGENT operatives that aren’t EXACTION SQUAD are within that enemy operative’s control range.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When using the Absolute Authority firefight ploy, can I use it after seeing some of the effects of a ploy the opponent uses? For example, if they must select an operative, can I use it after they select them?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. You must use it when the ploy is declared, but before any of its rules are resolved. Note that we expect players to be sporting and give their opponent the opportunity to use Absolute Authority when they declare a ploy, before resolving its rules.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When using the Intense Scrutiny strategy ploy, if my opponent has a rule that says it cannot be selected as a valid target, taking precedence over all other rules except being within 2\" (e.g. HERNKYN YAEGIR In Position), does this increase the 2\" distance exception to 4\"?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 0 处分歧。",
+  "官方覆盖：ploys.firefight[0].text.en 取自 kt_data/official/inquisitorial-agent.txt: RAW 696-704、LAYOUT 1788-1800；末句亦见 ERRATA NOVEMBER ’26 RAW 828-831；原两源文本为 site＝\"Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. If the opponent uses a strategy ploy, this firefight ploy costs 1 additional CP.\"／wahapedia＝\"Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy.\"；核对面：ploys.firefight[0].name.en=ABSOLUTE AUTHORITY。数据集末句为同义改写“If the opponent uses a strategy ploy, this firefight ploy costs 1 additional CP.”；官方（含 11 月勘误新增句）为“This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy.”，按官方逐字替换整段。",
+  "官方覆盖：equipment.faction[1].text.en 取自 kt_data/official/inquisitorial-agent.txt: RAW 765-770、LAYOUT 1825-1830；原两源文本为 site＝\"Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat. Combat dagger NAME ATK HIT DMG Combat dagger 3 4+ 3/4\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：equipment.faction[1].name.en=COMBAT DAGGERS。数据集表头前冗余武器名“Combat dagger”；按官方逐字替换（面板 Combat dagger 3 4+ 3/4 两边一致）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/inquisitorial-agent.txt: RAW 937-942（PREVIOUS RULES COMMENTARIES）；官方问答补录（数据集 faq 为空）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/inquisitorial-agent.txt: RAW 943-952（PREVIOUS RULES COMMENTARIES）；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/inquisitorial-agent.txt: RAW 953-961（PREVIOUS RULES COMMENTARIES）；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/inquisitorial-agent.txt: RAW 962-967（PREVIOUS RULES COMMENTARIES）；官方问答补录。"
  ]
 }

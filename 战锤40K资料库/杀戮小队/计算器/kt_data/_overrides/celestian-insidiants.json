@@ -1,0 +1,22 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "celestian-insidiants",
+  "items": [
+    {
+      "path": "faction_rules[2].text.en",
+      "official_text": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives.\nFor the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+      "source": "kt_data/official/celestian-insidiants.txt: RAW 246-263、RAW 335-339（RULE CONTINUES ON OTHER SIDE 续段）、LAYOUT 对应两张 FACTION RULE 卡",
+      "note": "核对面：faction_rules[2].name.en=Weapons of the Witch Hunters。数据集连字符断词“Anti- PSYKER”（官方“Anti-PSYKER”）、脚注星号带空格“* Anti-PSYKER”（官方“*Anti-PSYKER”）、bullet 写作“-”（官方“•”）；按官方逐字替换整段（续卡“Some weapons…”段与主卡同属一条规则）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Can an operative within 3” of a CELESTIAN INSIDIANT operative be selected for a PSYCHIC rule or action by another operative outside that distance?", "zh": null},
+        "a": {"en": "No. An operative cannot benefit from, be selected for, or in any way use a PSYCHIC rule while within range of a CELESTIAN INSIDIANT operative. All PSYCHIC rules have absolutely no effect on operatives within the distance specified by the Weapons of the Witch Hunter faction rule.", "zh": null}
+      },
+      "source": "kt_data/official/celestian-insidiants.txt: RAW 553-560（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录（数据集 faq 为空）。官方原文“Witch Hunter”（单数）与规则名 WITCH HUNTERS 不一致，系官方原文如此，逐字保留。"
+    }
+  ]
+}

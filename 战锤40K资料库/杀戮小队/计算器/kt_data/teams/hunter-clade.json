@@ -17,7 +17,10 @@
    "sha256_html": "e226863452a804cf78ba851eb4a78c56cbc432e5f4ed382f441e0f373b732be9",
    "html_bytes": 310909,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "hunter-clade.json"
+  ]
  },
  "name": {
   "en": "Hunter Clade",
@@ -1009,7 +1012,7 @@
    "move_in": 6,
    "save": "4+",
    "wounds": 7,
-   "base": "⌀25mm",
+   "base": "⌀60x35mm",
    "weapons": [
     {
      "name": {
@@ -1433,7 +1436,7 @@
    "move_in": 6,
    "save": "4+",
    "wounds": 7,
-   "base": "⌀25mm",
+   "base": "⌀60x35mm",
    "weapons": [
     {
      "name": {
@@ -1819,7 +1822,7 @@
      "zh": "在每次己方猎手支队锈色追猎者特工的激活期间，它可以执行两次近战行动，其中一次可以是免费的。"
     },
     "fluff": {
-     "en": "Sicarian Ruststalkers are flooded with aggressioninducing binharic code, inciting within them a lust for violence and enabling them to strike with blinding speed and nightmarish force.",
+     "en": "Sicarian Ruststalkers are flooded with aggression-inducing binharic code, inciting within them a lust for violence and enabling them to strike with blinding speed and nightmarish force.",
      "zh": "斯卡里安锈色追猎者被激发攻击性的二进制代码淹没，这些代码激起他们内心对暴力的渴望，使他们能够以令人目眩的速度和噩梦般的力量出击。"
     }
    }
@@ -1866,7 +1869,7 @@
      "zh": "当你激活一名己方猎手支队特工时，使用此交战计谋。为该特工选择一项教义条令，使其在下一个战略阶段的就绪步骤之前拥有该条令，以取代其当前条令（如有）。"
     },
     "fluff": {
-     "en": "By activating command overrides, the imperatives of individual operatives can be altered in response to evershifting mission parameters.",
+     "en": "By activating command overrides, the imperatives of individual operatives can be altered in response to ever-shifting mission parameters.",
      "zh": "通过激活指令超驰，可以针对不断变化的任务参数，改变各个特工的条令。"
     }
    },
@@ -1877,7 +1880,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "$19",
+     "en": "Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows:\n• Protector: This operative’s ranged weapons have the Severe weapon rule.\n• Conqueror: Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent).\n• Bulwark: Improve this operative’s Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative’s Save stat is changed immediately (this takes precedence over the core rules).\n• Aggressor: You can ignore the first vertical distance of 2\" this operative moves during one climb up.\n• Neutral: None.\nNote that you can use this ploy after rolling attack or defence dice for this operative, or before or after retaining or re-rolling those dice.",
      "zh": "在一名属于猎手支队的己方特工激活期间，使用此交战计谋。或者，在一名敌方特工射击一名属于猎手支队的己方特工时，于掷攻击骰步骤结束时使用此计谋。直到下一个战略阶段的就绪步骤为止，该己方特工拥有一项根据其当前 DOCTRINA IMPERATIVE 决定的额外规则，如下所示：保护者：本特工的远程武器具有严重武器规则。征服者：每当本特工进行近战时，在结算该序列中你的第一颗攻击骰后，你可以立即再结算一颗（先于你的对手）。壁垒：本特工的豁免属性提高 1。此外，每当一名特工射击本特工时，你可以收集并掷一颗额外的防御骰。如果你在一次射击行动期间使用此计谋，本特工的豁免属性会立即改变（这具有高于核心规则的规则优先级）。侵略者：在一次向上攀爬期间，你可以忽略本特工移动的前 2\" 垂直距离。中立：无。请注意，你可以在为本特工掷出攻击骰或防御骰之后，或在保留或重掷这些骰子之前或之后使用此计谋。",
      "en_wahapedia": "Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows: Protector: This operative’s ranged weapons have the Severe weapon rule. Conqueror: Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent). Bulwark: Improve this operative’s Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative’s Save stat is changed immediately (this takes precedence over the core rules). Aggressor: You can ignore the first vertical distance of 2\" this operative moves during one climb up. Neutral: None. Note that you can use this ploy after rolling attack or defence dice for this operative, or before or after retaining or re-rolling those dice."
     },
@@ -1953,8 +1956,25 @@
   ]
  },
  "tokens": [],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "How should the movement for a GUNNER with a transuranic arquebus (60x35mm base) be measured if that operative rotates during a movement?",
+    "zh": null
+   },
+   "a": {
+    "en": "No part of its base can move more than the permitted distance, so if it rotates, include the distance it rotates while measuring. For example, if the operative can move 6” and the front of its base has done so, but the back of the base has rotated 90° in the process, this will have caused the back of the base to move more than 6”, which is more than the permitted distance.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。",
+  "官方覆盖：ploys.firefight[3].text.en 取自 kt_data/official/hunter-clade.txt: RAW 558-577（主卡）＋RAW 512-525（RULE CONTINUES ON OTHER SIDE 续段）；原两源文本为 site＝\"$19\"／wahapedia＝\"Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows: Protector: This operative’s ranged weapons have the Severe weapon rule. Conqueror: Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent). Bulwark: Improve this operative’s Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative’s Save stat is changed immediately (this takes precedence over the core rules). Aggressor: You can ignore the first vertical distance of 2\\\" this operative moves during one climb up. Neutral: None. Note that you can use this ploy after rolling attack or defence dice for this operative, or before or after retaining or re-rolling those dice.\"；核对面：ploys.firefight[3].name.en=OMNISSIAH’S IMPERATIVE。数据集 text.en 为“$19”（转录变量占位符泄漏，非规则文本）；按官方逐字整段替换（含 CONTINUES ON OTHER SIDE 续段四条 bullet 与末段说明）。勘误史（PREVIOUS ERRATAS：曾加又删的“Inflict D3+1 damage on that friendly operative.”句）在现行正文中不存在 ✓。",
+  "官方覆盖：operatives[7].base 取自 kt_data/official/hunter-clade.txt: RAW 164-172、LAYOUT 1133-1135（卡面 60x35）；RAW 690-691（RULES COMMENTARY “(60x35mm base)”）；原两源文本为 site＝\"⌀25mm\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；目标特工 name.en=Skitarii Ranger Gunner。官方卡面底座为 60x35（椭圆，选军 QA 亦明示 60x35mm base）；数据集误作 ⌀25mm。official_text 按数据集底座字段惯例补 ⌀ 前缀与 mm 后缀（同 exodite ⌀75x42mm 款）。",
+  "官方覆盖：operatives[11].base 取自 kt_data/official/hunter-clade.txt: RAW 243-251、LAYOUT 1217-1219（卡面 60x35）；RAW 690-691（RULES COMMENTARY “(60x35mm base)”）；原两源文本为 site＝\"⌀25mm\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；目标特工 name.en=Skitarii Vanguard Gunner。同上，底座 60x35，数据集误作 ⌀25mm。",
+  "官方覆盖：ploys.strategy[3].fluff.en 取自 kt_data/official/hunter-clade.txt: RAW 504-507；原两源文本为 site＝\"Sicarian Ruststalkers are flooded with aggressioninducing binharic code, inciting within them a lust for violence and enabling them to strike with blinding speed and nightmarish force.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：ploys.strategy[3].name.en=ACCELERANT AGENTS。数据集丢连字符作“aggressioninducing”；按官方逐字替换。",
+  "官方覆盖：ploys.firefight[2].fluff.en 取自 kt_data/official/hunter-clade.txt: RAW 548-550；原两源文本为 site＝\"By activating command overrides, the imperatives of individual operatives can be altered in response to evershifting mission parameters.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：ploys.firefight[2].name.en=COMMAND OVERRIDE。数据集丢连字符作“evershifting”；按官方逐字替换。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/hunter-clade.txt: RAW 690-699（PREVIOUS RULES COMMENTARIES）；官方问答补录（数据集 faq 为空）；答案英寸标记官方原文用弯引号 6”，逐字保留。"
  ]
 }

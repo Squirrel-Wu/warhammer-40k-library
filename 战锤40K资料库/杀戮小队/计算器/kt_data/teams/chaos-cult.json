@@ -17,7 +17,10 @@
    "sha256_html": "e3f102ec032a31bd0890885504dae3edd324c4124d1e457ec1b5d44dcad18fb7",
    "html_bytes": 179956,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "chaos-cult.json"
+  ]
  },
  "name": {
   "en": "Chaos Cult",
@@ -868,8 +871,20 @@
   ]
  },
  "tokens": [],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When an operative mutates, what should be done if there isn’t enough space to place the new miniature?",
+    "zh": null
+   },
+   "a": {
+    "en": "First, move any friendly operatives the minimum distance required to place it. Then, if there still isn’t space, that operative cannot be selected to mutate (choose another, and move the other operatives back to their previous locations).",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/chaos-cult.txt: RAW 546-551（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
  ]
 }

@@ -17,7 +17,10 @@
    "sha256_html": "aa7a4cb330e0151e289d9aaa0ea49389bb01a1ef434e1ff4ebeea50eb784e0b3",
    "html_bytes": 244063,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "exodite-dragon-masters.json"
+  ]
  },
  "name": {
   "en": "Exodite Dragon Masters",
@@ -146,7 +149,7 @@
      "kind": "ability",
      "ap_cost": null,
      "text": {
-      "en": "When this operative is selected for the battle, select up to two different Clanblade Upgrade rules to be added to its datacard for the battle.",
+      "en": "When this operative is selected for the battle, select up to two different Clanblade Upgrade rules (see Faction Rules) to be added to its datacard for the battle.",
       "zh": "当本特工被选中参加战斗时，选择至多两条不同的氏族之刃升级规则，将其加入本场战斗的数据卡。"
      }
     }
@@ -287,7 +290,7 @@
      "kind": "ability",
      "ap_cost": null,
      "text": {
-      "en": "When this operative is selected for the battle, select up to two different Leystalker Upgrade rules to be added to its datacard for the battle.",
+      "en": "When this operative is selected for the battle, select up to two different Leystalker Upgrade rules (see Faction Rules) to be added to its datacard for the battle.",
       "zh": "当本特工被选中参加战斗时，选择至多两条不同的地脉潜行者升级规则，将其加入本场战斗的数据卡。"
      }
     }
@@ -408,7 +411,7 @@
      "kind": "ability",
      "ap_cost": null,
      "text": {
-      "en": "When this operative is selected for the battle, select up to two different Stonesinger Upgrade rules to be added to its datacard for the battle.",
+      "en": "When this operative is selected for the battle, select up to two different Stonesinger Upgrade rules (see Faction Rules) to be added to its datacard for the battle.",
       "zh": "当本特工被选中参加战斗时，选择至多两条不同的石歌者升级规则，将其加入本场战斗的数据卡。"
      }
     },
@@ -647,7 +650,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\" horizontally of its original location. This distance cannot be measured through terrain feature s more than 2\" tall, and that operative cannot be set up on Vantage terrain higher than 2\" from the killzone floor. That operative is treated as having moved 4\" for the purposes of its movement allowance and has SPEED 3-.",
+     "en": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\" horizontally of its original location. This distance cannot be measured through terrain features more than 2\" tall, and that operative cannot be set up on Vantage terrain higher than 2\" from the killzone floor. That operative is treated as having moved 4\" for the purposes of its movement allowance and has SPEED 3-.",
      "zh": "当一名己方骑乘的流亡驭龙师特工执行冲刺行动时，使用此交战计谋。不移动该特工，而是将其从杀戮区移除，并重新设置在一个与其原位置水平距离不超过 1\"、且可以放置它的位置。测量该距离时不能穿过高度超过 2\" 的地形模型，且该特工不能设置在高出杀戮区地面超过 2\" 的制高点地形上。就移动额度而言，该特工视为已移动 4\"，且速度为 3-。",
      "en_wahapedia": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\" horizontally of its original location. This distance cannot be measured through terrain features more than 2\" tall, and that operative cannot be set up on Vantage terrain higher than 2\" from the killzone floor. That operative is treated as having moved 4\" for the purposes of its movement allowance and has SPEED 3-."
     },
@@ -842,7 +845,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Once per turning point, this operative can perform the Guard action during its activation regardless of the killzone if it has SPEED 3- (see close quarters rules, Kill Team Core Book). Whenever this operative performs a pointblank shot as a result of the Guard action, don’t worsen the Hit stat of its weapons as a result of performing a point-blank shot.",
+     "en": "Once per turning point, this operative can perform the Guard action during its activation regardless of the killzone if it has SPEED 3- (see close quarters rules, Kill Team Core Book).\nWhenever this operative performs a point-blank shot as a result of the Guard action, don’t worsen the Hit stat of its weapons as a result of performing a point-blank shot.",
      "zh": "每个转折点一次，若本特工具备 SPEED 3-，则无论处于哪个杀戮区，它都可以在激活期间执行戒备行动（见《杀戮小队》核心规则书中的近距离战斗规则）。每当本特工因戒备行动而进行抵近射击时，不要因执行抵近射击而使其武器的命中属性恶化。"
     },
     "fluff": {
@@ -950,7 +953,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "This operative has the following ranged weapon: Earthen Wrath NAME ATK HIT DMG Earthen Wrath 4 3+ 4/3 WR Devastating 2, Saturate, Earthen Wrath * * Earthen Wrath: If the target is in cover, this weapon has the Lethal 5+ weapon rule.",
+     "en": "This operative has the following ranged weapon:\nNAME ATK HIT DMG\nEarthen Wrath 4 3+ 4/3\nWR\nDevastating 2, Saturate, Earthen Wrath*\n*Earthen Wrath: If the target is in cover, this weapon has the Lethal 5+ weapon rule.",
      "zh": "此特工拥有以下远程武器：大地之怒 名称 攻击 命中 伤害 大地之怒 4 3+ 4/3 武器规则 毁灭 2，集中，大地之怒 * * 大地之怒：若目标拥有掩护，此武器具有致命 5+ 武器规则。"
     },
     "fluff": {
@@ -1130,10 +1133,292 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When I determine visibility for a MOUNTED operative, should it be from the head of the rider or the mount?",
+    "zh": null
+   },
+   "a": {
+    "en": "Either – you can choose.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can MOUNTED operatives be wholly within areas of smoke (e.g. smoke grenades from universal equipment)?",
+    "zh": null
+   },
+   "a": {
+    "en": "No, even if there are multiple areas of smoke combined.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If a MOUNTED operative moves through razor wire universal equipment, does it count as ‘crossing over’ for that equipment (i.e. do you treat the distance as an additional 1”)?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In Killzone: Tomb World, can MOUNTED operatives use a teleport pad to teleport?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In Killzone: Tomb World, if an operative teleports and a MOUNTED operative is on the teleport pad it would teleport to, what happens?",
+    "zh": null
+   },
+   "a": {
+    "en": "Move the MOUNTED operative the minimum distance possible to allow the other operative to be the only operative on the teleport pad.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In a Descent killzone, can MOUNTED operatives use Entryway markers to move between killzones?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes. In this instance they can climb when performing the Sprint action (taking precedence over the normal rules), using 3” of their movement allowance (although this 3” wouldn’t be counted when determining their SPEED).",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In Killzone: Bheta Decima, can MOUNTED operatives climb gantry and thermometric condenser terrain features?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes, taking precedence over the Drakesteed Agility faction rule, but the EXODITE DRAGON MASTER kill team is not recommended to be used in that killzone.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "How does moving directly forwards or backwards work during the Sprint action?",
+    "zh": null
+   },
+   "a": {
+    "en": "The operative cannot move sideways or diagonally; its base must remain parallel to the direction of movement. Movement templates are provided as a guide and some examples are shown below.\nTo use the 1-3\" sprint template, place it around the front of the operative’s base. Move the operative directly forwards until the front of its base reaches the appropriate distance.\nTo move backwards, use the back of the operative’s base.\nTo use the 4-6\" sprint template, place it around the front of the operative’s base. Move the operative directly forwards until the back of its base reaches the appropriate distance.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "What is the specific point I can pivot a MOUNTED operative from?",
+    "zh": null
+   },
+   "a": {
+    "en": "The front, centre or back of its base. Pivot templates are provided as a guide and some examples are shown below.\nTo use the centre pivot template, place one of its black corners at the very front (or back) of the operative’s base so its straight edge is in line with the centre pivot point. Rotate the operative along the inner curve of the template from the centre pivot point. The very front (or back) of its base cannot rotate past the 45° mark.\nTo use the front/back pivot template, place one of its black corners at the very front (or back) of the operative’s base so its straight edge is in line with the front/back pivot point. Rotate the operative along the inner curve of the template from the front/back pivot point. The very front (or back) of its base cannot rotate past the 45° mark.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "What happens if parts of my model (excluding the base) like the tail or weapons prevent my model from moving?",
+    "zh": null
+   },
+   "a": {
+    "en": "As above, just ignore them during the move. An operative must still end the action in a location it can be placed though, so moving through areas, operatives and terrain in this manner just allows it to manoeuvre, not be placed there as its final location.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When using the Cleansing of the Pale Moon action to remove a rules effect where multiple identical tokens can be given to an operative (e.g. HEARTHKYN SALVAGER Grudge), do I remove all of those tokens or one?",
+    "zh": null
+   },
+   "a": {
+    "en": "All of those tokens.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "How does the Cleansing of the Pale Moon action interact with rules that apply an effect to operatives only while they are within a specific area (e.g. DEATH KORPS Gas Bombardment)?",
+    "zh": null
+   },
+   "a": {
+    "en": "Cleansing of the Pale Moon has no effect in these scenarios.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can an operative move both forwards and backwards during one Sprint action?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can I move 4 or more very small increments to have a higher SPEED while physically moving the model less than 1”?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can a MOUNTED operative use the Protected rule of a Portable Barricade?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "During a Sprint action, is equipment terrain removed during the action, allowing the operative to be placed in the location the equipment terrain occupied?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If an enemy operative makes a MOUNTED operative perform a Dash action (e.g. NEMESIS CLAW VENTRILOKAR Disconcerting Mimicry), what happens?",
+    "zh": null
+   },
+   "a": {
+    "en": "Resolve the Dash as a Turn action (with your opponent specifying how the pivot occurs).",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Is a MOUNTED operative in cover or obscured if it requires multiple pieces of terrain to meet the conditions for Draconic Cavalry Tactics?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. For a MOUNTED operative to be in cover or obscured, there must be one terrain feature that’s wholly intervening, and some part of it that is wholly intervening must be both Heavy and 2” tall or higher. That part must be within its control range for cover, or not within either operative’s control range for obscured.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can an operative be set up on the other side of a Hatchway or Breach as a result of the Leap firefight ploy?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can I set up an operative with any orientation using the Leap firefight ploy?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes, so long as any part of its base is within 1” of the operative’s previous location.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If an opponent uses the XV26 STEALTH BATTLESUIT Vectored Retro-thrusters firefight ploy at the end of my operative’s Sprint action, can I continue the Sprint action after their Fall Back action has been completed?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes, but you cannot end that Sprint action within control range of enemy operatives. Note that a subsequent Turn action might still allow it to end within that enemy operative’s control range later in that activation.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "What happens if terrain or other operatives prevent my model from pivoting?",
+    "zh": null
+   },
+   "a": {
+    "en": "Most things are ignored, allowing you to freely pivot. An operative’s base can pivot through other operatives and hazardous areas. Its base can also pivot through terrain parts no more than 2” tall (excluding Wall terrain). If parts of the model other than its base (e.g. tail, weapons) would prevent it from pivoting by being stopped by terrain around its base (but not above it), ignore them during the pivot. An operative must still end the action in a location it can be placed though, so pivoting through areas, operatives and terrain in this manner just allows it to manoeuvre, not be placed there as its final location.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If a MOUNTED operative is moved by an opponent’s rule (e.g. HEARTHKYN SALVAGERS DÔZR Knux-Smash, GOREMONGERS IMPALER *Drag), does this count as part of the maximum distance it can move each turning point?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can a MOUNTED operative move through Ceiling terrain?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can a MOUNTED operative be rotated by an opponent moving it (e.g. HEARTHKYN SALVAGERS DÔZR Knux-Smash, GOREMONGERS IMPALER *Drag)?",
+    "zh": null
+   },
+   "a": {
+    "en": "No, it must keep its same facing for that move.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 15 处分歧。",
   "ploys.strategic_asset 仅 site 有（15 条），wahapedia 无此类别，未跨源比对。",
-  "两源结构差异：wahapedia 无 ploys.strategic_asset 类别（site 15 条），该类未跨源比对"
+  "两源结构差异：wahapedia 无 ploys.strategic_asset 类别（site 15 条），该类未跨源比对",
+  "官方覆盖：operatives[0].abilities[1].text.en 取自 kt_data/official/exodite-dragon-masters.txt: RAW 49-51、LAYOUT 1079-1082；原两源文本为 site＝\"When this operative is selected for the battle, select up to two different Clanblade Upgrade rules to be added to its datacard for the battle.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；目标特工 name.en=Dragon Master Clanblade。数据集缺括注“(see Faction Rules)”，按官方逐字补正。",
+  "官方覆盖：operatives[1].abilities[2].text.en 取自 kt_data/official/exodite-dragon-masters.txt: RAW 19-21、LAYOUT 1103-1106；原两源文本为 site＝\"When this operative is selected for the battle, select up to two different Leystalker Upgrade rules to be added to its datacard for the battle.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；目标特工 name.en=Dragon Master Leystalker。同上，补“(see Faction Rules)”。",
+  "官方覆盖：operatives[2].abilities[0].text.en 取自 kt_data/official/exodite-dragon-masters.txt: RAW 66-67、LAYOUT 1120-1121；原两源文本为 site＝\"When this operative is selected for the battle, select up to two different Stonesinger Upgrade rules to be added to its datacard for the battle.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；目标特工 name.en=Dragon Master Stonesinger。同上，补“(see Faction Rules)”。",
+  "官方覆盖：ploys.strategic_asset[8].text.en 取自 kt_data/official/exodite-dragon-masters.txt: RAW 417-424、LAYOUT 1410-1417；原两源文本为 site＝\"Once per turning point, this operative can perform the Guard action during its activation regardless of the killzone if it has SPEED 3- (see close quarters rules, Kill Team Core Book). Whenever this operative performs a pointblank shot as a result of the Guard action, don’t worsen the Hit stat of its weapons as a result of performing a point-blank shot.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：ploys.strategic_asset[8].name.en=NEXUS SENTINEL（官方 STONESINGER UPGRADE 卡）。数据集首处误作“pointblank shot”（官方“point-blank shot”，RAW 421-422 跨行连字符），逐字替换整段修正。",
+  "官方覆盖：ploys.strategic_asset[14].text.en 取自 kt_data/official/exodite-dragon-masters.txt: RAW 463-469、LAYOUT 1489-1497；原两源文本为 site＝\"This operative has the following ranged weapon: Earthen Wrath NAME ATK HIT DMG Earthen Wrath 4 3+ 4/3 WR Devastating 2, Saturate, Earthen Wrath * * Earthen Wrath: If the target is in cover, this weapon has the Lethal 5+ weapon rule.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：ploys.strategic_asset[14].name.en=EARTHEN WRATH（官方 STONESINGER UPGRADE 卡，附武器面板 Earthen Wrath 4 3+ 4/3）。数据集表头前冗余武器名“Earthen Wrath”且脚注星号带空格（“Wrath * * Earthen”），按官方逐字替换（表格按行、星号紧贴）。",
+  "官方覆盖：ploys.firefight[1].text.en 取自 kt_data/official/exodite-dragon-masters.txt: RAW 583-594、LAYOUT 1602-1607；原两源文本为 site＝\"Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\\\" horizontally of its original location. This distance cannot be measured through terrain feature s more than 2\\\" tall, and that operative cannot be set up on Vantage terrain higher than 2\\\" from the killzone floor. That operative is treated as having moved 4\\\" for the purposes of its movement allowance and has SPEED 3-.\"／wahapedia＝\"Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\\\" horizontally of its original location. This distance cannot be measured through terrain features more than 2\\\" tall, and that operative cannot be set up on Vantage terrain higher than 2\\\" from the killzone floor. That operative is treated as having moved 4\\\" for the purposes of its movement allowance and has SPEED 3-.\"；核对面：ploys.firefight[1].name.en=LEAP。数据集“terrain feature s more than 2\" tall”词中断裂（官方“features”）；末句已含 ERRATA NOVEMBER ’26 改文 ✓，整段逐字替换。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 728-731（PREVIOUS RULES COMMENTARIES）；官方问答补录（数据集 faq 为空；答案前的 PDF 项目符号字形 \\x07 已剔除）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 732-735；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 736-739；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 740-742；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 743-748；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 749-754；官方问答补录（英寸标记官方原文用弯引号 3”，逐字保留）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 755-759；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 760-772（图注 RAW 773-778“3\" MOVE/6\" MOVE…”为模板插图标注，未收录）；官方问答补录；答案含模板使用说明，插图标注不属问答正文，剔除并记录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 779-794（图注 RAW 829-832“CENTRE/FRONT-BACK PIVOT POINT”为插图标注，未收录）；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 795-801；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 802-806；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 807-810；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 811-813；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 814-816；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 817-819；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 820-823；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 824-828（图注 RAW 829-832 为插图标注，未收录）；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 833-841；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 842-844；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 845-848；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 849-856；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 857-869；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 870-874；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 875-876；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/exodite-dragon-masters.txt: RAW 877-881（其后 RAW 882-886 为对阵图标注）；官方问答补录。"
  ]
 }

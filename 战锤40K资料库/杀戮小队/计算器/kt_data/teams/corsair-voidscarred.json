@@ -17,7 +17,10 @@
    "sha256_html": "6add0c6b405d76dcf5949ba31505802e478290939d6a35a8512c031e44721bf8",
    "html_bytes": 218406,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "corsair-voidscarred.json"
+  ]
  },
  "name": {
   "en": "Corsair Voidscarred",
@@ -1387,7 +1390,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this fire fight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range.",
+     "en": "Use this firefight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range.",
      "zh": "当一名敌方特工执行后撤行动时，使用此交战计谋。在其移动之前，其控制范围内每有一名友方虚空创痕海盗特工，便对该特工造成 2D3 伤害。",
      "en_wahapedia": "Use this firefight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range."
     },
@@ -1551,8 +1554,21 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If a STARSTORM DUELLIST is on guard and I interrupt an activation to perform a Shoot action against an enemy operative within its control range, can I use its Quick on the Trigger rule to perform the Shoot action normally, or must it be a point-blank shot?",
+    "zh": null
+   },
+   "a": {
+    "en": "The former – you can perform the Shoot action normally.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。",
+  "官方覆盖：ploys.firefight[0].text.en 取自 kt_data/official/corsair-voidscarred.txt: RAW 396-400、LAYOUT 对应 OPPORTUNISTIC FIGHTERS 卡；原两源文本为 site＝\"Use this fire fight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range.\"／wahapedia＝\"Use this firefight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range.\"；核对面：ploys.firefight[0].name.en=OPPORTUNISTIC FIGHTERS。数据集误作“Use this fire fight ploy”（词中断裂）；官方“firefight”，逐字替换。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/corsair-voidscarred.txt: RAW 521-526（PREVIOUS RULES COMMENTARIES）；官方问答补录（数据集 faq 为空）。"
  ]
 }

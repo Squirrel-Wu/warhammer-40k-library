@@ -17,7 +17,10 @@
    "sha256_html": "e16dbef889e83eb99efe395bdac0d38a731f040c4b42cd4a0384c80b521c0bbe",
    "html_bytes": 204798,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "farstalker-kinband.json"
+  ]
  },
  "name": {
   "en": "Farstalker Kinband",
@@ -1373,8 +1376,20 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When using the KILL-BROKER operative’s Call the Kill rule, if my mark is incapacitated while shooting multiple operatives during an action (e.g. as a result of the Blast or Torrent weapon rules) when do I select a new operative to be my mark?",
+    "zh": null
+   },
+   "a": {
+    "en": "At the end of that action, after incapacitated operatives are removed.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/farstalker-kinband.txt: RAW 501-506（RULES COMMENTARY JUNE ’26）；官方 RULES COMMENTARY 问答 1/1（本 PDF 现行问答节），数据集 faq 为空。"
  ]
 }

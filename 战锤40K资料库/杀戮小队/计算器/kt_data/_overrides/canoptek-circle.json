@@ -1,0 +1,112 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "canoptek-circle",
+  "items": [
+    {
+      "path": "operatives[0].abilities[3].text.en",
+      "official_text": "SUPPORT. Select one friendly CANOPTEK CIRCLE operative visible to and within 6\" of this operative. Alternatively, you can select one friendly CANOPTEK CIRCLE operative visible to this operative and within your OBELISK NODE MATRIX (SUPPORT doesn’t apply to this selection).\nThe next time the selected operative performs an action in which it moves, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance can be measured over and through Wall terrain and the operative can be set up on the other side). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "source": "kt_data/official/canoptek-circle.txt: RAW 60-80（GEOMANTIC DISTURBANCE 卡之后 MOLECULAR BREACH 卡）、LAYOUT 866-880",
+      "note": "核对面：operatives[0] name.en=Geomancer；目标条目 name.en=MOLECULAR BREACH。数据集该条 text.en 为损坏占位“$19”（解析失败），按官方现行正文整段替换（两段效果＋限制句，段间按官方卡片分段）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "In the example provided in this team’s rules where all three OBELISK NODE markers are within 6\", is the ‘area between’ these markers the entire triangle or just the 20mm wide lines directly between the markers?", "zh": null},
+        "a": {"en": "The 20mm wide lines.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 580-584（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/10，数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When OBELISK NODE markers are moved, are they affected by Accessible terrain, Obstructing terrain, climbing or dropping?", "zh": null},
+        "a": {"en": "No, but note that they cannot move through Wall terrain.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 585-588（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 2/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When determining control from an OBELISK NODE marker using the CANOPTEK CIRCLE GEOMANCER’s Obelisk Node Control rule, do I use the GEOMANCER’s APL stat to determine control?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 589-593（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 3/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How should I resolve it if I attempt to use a strategy ploy using the Nodal Response firefight ploy, but that strategy ploy is cancelled by an opponent’s rule (e.g. INQUISITORIAL AGENT Absolute Authority)?", "zh": null},
+        "a": {"en": "You can either use a different strategy ploy, or have the CP for both that strategy ploy and Nodal Response refunded.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 594-599（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 4/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "In a killzone that uses the close quarters rules, is the OBELISK NODE MATRIX measured through Wall terrain?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 600-602（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 5/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If all three WARRIOR operatives are incapacitated, can I still set one up as a STRATEGIC GAMBIT using the A Ceaseless Scuttling rule?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 603-606（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 6/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If another CANOPTEK CIRCLE WARRIOR operative is set up as a result of the A Ceaseless Scuttling rule, does it count as a new operative for the purposes of other rules (e.g. HAND OF THE ARCHON SKYSPLINTER ASSASSIN Omen)?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 607-611（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 7/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "In killzones that use the close quarters rules, how do I measure the horizontal area between my OBELISK NODE markers to create my OBELISK NODE MATRIX if there is Wall terrain partially intervening between them?", "zh": null},
+        "a": {"en": "You cannot measure between your OBELISK NODE markers if Wall terrain is intervening. This means the OBELISK NODE MATRIX does not curve around walls, it must be a single straight line.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 612-619（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 8/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When using the Matrix Manipulator faction equipment to measure my OBELISK NODE MATRIX, do I measure a 20mm wide line (as with all other markers) straight to the CANOPTEK CIRCLE GEOMANCER’s 50mm base, or do I measure a widening shape to all facing parts of its 50mm base?", "zh": null},
+        "a": {"en": "A widening shape to all facing parts of its base.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 620-625（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 9/10。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a TOMB CRAWLER incapacitates an enemy HIEROTEK CIRCLE operative as a result of the *Dimensional Banishment weapon rule, does that enemy operative have a Reanimation token set up for it?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/canoptek-circle.txt: RAW 628-632（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 10/10。"
+    }
+  ]
+}

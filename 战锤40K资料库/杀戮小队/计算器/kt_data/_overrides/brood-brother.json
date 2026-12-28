@@ -1,0 +1,42 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "brood-brother",
+  "items": [
+    {
+      "path": "operatives[12].abilities[1].text.en",
+      "official_text": "PSYCHIC. Select one enemy operative that’s a valid target for this operative. Until the end of that operative’s next activation, subtract 1 from its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "source": "kt_data/official/brood-brother.txt: RAW 237-242、LAYOUT 1315-1321（TELEPATHIC OVERLOAD 1AP）",
+      "note": "核对面：operatives[12] name.en=Magus；目标条目 name.en=TELEPATHIC OVERLOAD。数据集（两转录源同）作“Until the end of that operative’s activation”，缺“next”；现行正文为“Until the end of that operative’s next activation”。PREVIOUS ERRATAS（RAW 739-743）记录的恰是无“next”的旧版——正文与自身勘误记录矛盾，按红线以现行正文为准，补“next”。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How does the Ruthless Coordination firefight ploy interact with an enemy WOLF SCOUT operative that’s obscured by the RUNE PRIEST SKJALD operative’s Call the Storm action, when the other friendly BROOD BROTHER operative that intervening is determined from is within 3” of that enemy operative?", "zh": null},
+        "a": {"en": "That WOLF SCOUT operative is not obscured by Call the Storm in this scenario.", "zh": null}
+      },
+      "source": "kt_data/official/brood-brother.txt: RAW 784-791（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/3，数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If my operative isn’t injured at the start of the action and then is incapacitated, when rolling a D6 for the Cult Devotion strategy ploy, do I worsen the Hit stat of the weapon by 1 as a result of being injured?", "zh": null},
+        "a": {"en": "No, as an operative’s stats don’t change during an action.", "zh": null}
+      },
+      "source": "kt_data/official/brood-brother.txt: RAW 792-796（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 2/3。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How does the Ruthless Coordination firefight ploy interact with an enemy operative that’s wholly within an area of smoke, when the friendly operative that intervening is determined from is within 2” of that enemy operative?", "zh": null},
+        "a": {"en": "Smoke grenades and similar rules (e.g. MANDRAKE Weave Darkness) have no effect in this scenario.", "zh": null}
+      },
+      "source": "kt_data/official/brood-brother.txt: RAW 797-802（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 3/3。"
+    }
+  ]
+}

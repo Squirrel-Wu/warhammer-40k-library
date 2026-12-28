@@ -17,7 +17,10 @@
    "sha256_html": "22c3c59bb1c46959eb62f603fa3f09f6192051f72c8ef5187293af543be3d3d1",
    "html_bytes": 167923,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "plague-marines.json"
+  ]
  },
  "name": {
   "en": "Plague Marines",
@@ -938,8 +941,20 @@
   ]
  },
  "tokens": [],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When shooting with Blight Grenades with the BOMBARDIER, how should I resolve the *Toxic weapon rule if only certain targets have one of my Poison tokens?",
+    "zh": null
+   },
+   "a": {
+    "en": "Only change the Damage stat when shooting against those operatives. Note that this takes precedence over the usual core rules about weapon stats changing during an action.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/plague-marines.txt: RAW 364-369（RULES COMMENTARY OCTOBER ’26）；官方 RULES COMMENTARY 问答 1/1（本 PDF 现行问答节），数据集 faq 为空。"
  ]
 }

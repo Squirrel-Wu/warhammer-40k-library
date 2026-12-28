@@ -1,0 +1,46 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "hierotek-circle",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How does the Magnify weapon rule interact with an enemy WOLF SCOUT operative that’s obscured by the RUNE PRIEST SKJALD operative’s Call the Storm action, when the other friendly HIEROTEK CIRCLE operative that a valid target is being determined from is within 3” of that enemy operative?", "zh": null},
+        "a": {"en": "The WOLF SCOUT operative is not obscured in this scenario.", "zh": null}
+      },
+      "source": "kt_data/official/hierotek-circle.txt: RAW 767-773（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/4，数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How does the Magnify weapon rule interact with an enemy operative that’s wholly within an area of smoke, when the friendly operative that’s being treated as the active operative for determining a valid target, cover and obscured is within 2\" of that enemy operative?", "zh": null},
+        "a": {"en": "Smoke grenades and similar rules (e.g. MANDRAKE Weave Darkness) have no effect in this scenario.", "zh": null}
+      },
+      "source": "kt_data/official/hierotek-circle.txt: RAW 774-780（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 2/4。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "How does the Steadfast rule interact with rules that treat the total APL stat of enemy operatives as 1 lower, e.g. PHOBOS STRIKE TEAM Terror?", "zh": null},
+        "a": {"en": "The Steadfast rule would treat the relevant operative’s APL stat as 3, but the total APL of those contesting a marker would still be reduced by 1. For example, if one friendly operative that had both the Steadfast rule and was affected by Terror contested a marker, the total APL would be 2; if two friendly operatives with the same conditions contested a marker, the total APL would be 5, etc.", "zh": null}
+      },
+      "source": "kt_data/official/hierotek-circle.txt: RAW 781-790（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 3/4。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Can an operative on guard interrupt and perform a point-blank shot against an enemy operative within control range of another friendly operative using the Magnify weapon rule?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/hierotek-circle.txt: RAW 791-795（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 4/4。"
+    }
+  ]
+}

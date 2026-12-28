@@ -17,7 +17,10 @@
    "sha256_html": "822f269b5e14c0ff4a3507a4ef53303f64a851b2e6338f0baaa08b7f31517db7",
    "html_bytes": 217600,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "novitiates.json"
+  ]
  },
  "name": {
   "en": "Novitiates",
@@ -1448,8 +1451,42 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Can an operative within 6\" of a CONDEMNOR operative be selected for a PSYCHIC rule or action by another operative outside that distance?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. An operative cannot benefit from, be selected for, or in any way use a PSYCHIC rule while within range of a CONDEMNOR operative. All PSYCHIC rules have absolutely no effect on operatives within the distance specified by the Null Rod rule.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When inflicting damage while blocking with the NOVITIATE DUELLIST’s Riposte weapon rule, is this considered to be damage from an attack dice, and can it be reduced or ignored by an opponent’s rules?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If a NOVITIATE PENITENT is affected by the EXACTOR operative’s Whip Into Frenzy action, how many Fight actions can it perform in an activation?",
+    "zh": null
+   },
+   "a": {
+    "en": "Up to four. Two as a result of Whip Into Frenzy and two as a result of Absolution Through Destruction.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 2／文本 2／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 2／文本 2／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/novitiates.txt: RAW 487-494（RULES COMMENTARY OCTOBER ’26）；官方问答补录（数据集 faq 为空）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/novitiates.txt: RAW 548-552（PREVIOUS RULES COMMENTARIES）；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/novitiates.txt: RAW 553-557（PREVIOUS RULES COMMENTARIES）；官方问答补录。"
  ]
 }

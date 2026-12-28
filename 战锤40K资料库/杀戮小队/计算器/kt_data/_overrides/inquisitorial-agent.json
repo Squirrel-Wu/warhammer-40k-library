@@ -1,0 +1,58 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "inquisitorial-agent",
+  "items": [
+    {
+      "path": "ploys.firefight[0].text.en",
+      "official_text": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy.",
+      "source": "kt_data/official/inquisitorial-agent.txt: RAW 696-704、LAYOUT 1788-1800；末句亦见 ERRATA NOVEMBER ’26 RAW 828-831",
+      "note": "核对面：ploys.firefight[0].name.en=ABSOLUTE AUTHORITY。数据集末句为同义改写“If the opponent uses a strategy ploy, this firefight ploy costs 1 additional CP.”；官方（含 11 月勘误新增句）为“This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy.”，按官方逐字替换整段。"
+    },
+    {
+      "path": "equipment.faction[1].text.en",
+      "official_text": "Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat.\nNAME ATK HIT DMG\nCombat dagger 3 4+ 3/4",
+      "source": "kt_data/official/inquisitorial-agent.txt: RAW 765-770、LAYOUT 1825-1830",
+      "note": "核对面：equipment.faction[1].name.en=COMBAT DAGGERS。数据集表头前冗余武器名“Combat dagger”；按官方逐字替换（面板 Combat dagger 3 4+ 3/4 两边一致）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When using the Quarry strategy ploy, if my quarry is incapacitated while shooting multiple operatives during an action (e.g. as a result of the Blast or Torrent weapon rules) when do I select a new operative to be my quarry?", "zh": null},
+        "a": {"en": "At the end of that action, after incapacitated operatives are removed.", "zh": null}
+      },
+      "source": "kt_data/official/inquisitorial-agent.txt: RAW 937-942（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录（数据集 faq 为空）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If I requisition EXACTION SQUAD operatives, can my other INQUISITORIAL AGENT operatives benefit from the permitted Ruthless Efficiency faction rule?", "zh": null},
+        "a": {"en": "No. Only the requisitioned EXACTION SQUAD operatives can use the Ruthless Efficiency faction rule. Note that this means a requisitioned EXACTION SQUAD operative will not be able to select an enemy operative as the valid target of a Shoot action if one of your other INQUISITORIAL AGENT operatives that aren’t EXACTION SQUAD are within that enemy operative’s control range.", "zh": null}
+      },
+      "source": "kt_data/official/inquisitorial-agent.txt: RAW 943-952（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When using the Absolute Authority firefight ploy, can I use it after seeing some of the effects of a ploy the opponent uses? For example, if they must select an operative, can I use it after they select them?", "zh": null},
+        "a": {"en": "No. You must use it when the ploy is declared, but before any of its rules are resolved. Note that we expect players to be sporting and give their opponent the opportunity to use Absolute Authority when they declare a ploy, before resolving its rules.", "zh": null}
+      },
+      "source": "kt_data/official/inquisitorial-agent.txt: RAW 953-961（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When using the Intense Scrutiny strategy ploy, if my opponent has a rule that says it cannot be selected as a valid target, taking precedence over all other rules except being within 2\" (e.g. HERNKYN YAEGIR In Position), does this increase the 2\" distance exception to 4\"?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/inquisitorial-agent.txt: RAW 962-967（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    }
+  ]
+}

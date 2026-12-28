@@ -1,0 +1,12 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "hand-of-the-archon",
+  "items": [
+    {
+      "path": "operatives[4].abilities[0].text.en",
+      "official_text": "At the end of the Select Operatives step, if this operative is selected for deployment, select one of the following COMBAT DRUG rules for friendly HAND OF THE ARCHON operatives to have for the battle:\n• Painbringer: Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 6, subtract 1 from that inflicted damage.\n• Adrenalight: STRATEGIC GAMBIT. Select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens.\n• Hypex: You can ignore any changes to this operative’s Move stat from being injured.",
+      "source": "kt_data/official/hand-of-the-archon.txt: RAW 116-122、LAYOUT 758-765（现行正文）；PREVIOUS ERRATAS RAW 469-473",
+      "note": "目标特工 name.en=Kabalite Elixicant。数据集 Adrenalight 条为 PREVIOUS ERRATAS 所载改文（“Adrenalight: In the Ready step of each Strategy phase, you can select…”）；现行正文为“Adrenalight: STRATEGIC GAMBIT. Select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens.”——正文与勘误记录矛盾，按红线以现行正文为准（触发时机实质不同：旧为每战略阶段就绪步，现行随战略计谋使用）。整段按现行正文逐字替换（bullet 逐字保留）。"
+    }
+  ]
+}

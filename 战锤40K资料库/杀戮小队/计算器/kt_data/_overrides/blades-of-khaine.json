@@ -1,0 +1,36 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "blades-of-khaine",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If I use the Rain of Tears Howling Banshee ASPECT TECHNIQUE but am prevented from performing a free Fall Back action as a result of my opponent’s rules (e.g. NEMESIS CLAW Chain Snare), what happens?", "zh": null},
+        "a": {"en": "The ASPECT TECHNIQUE is still used. The fight sequence ends, but that BLADES OF KHAINE HOWLING BANSHEE operative remains in its current location.", "zh": null}
+      },
+      "source": "kt_data/official/blades-of-khaine.txt: RAW 621-630、LAYOUT 1284-1295（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录（数据集 faq 为空）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If I use the Strike and Fade Striking Scorpion ASPECT TECHNIQUE, could an opponent interrupt my activation (e.g. as a result of the Guard action) before I change that BLADES OF KHAINE STRIKING SCORPION operative’s order to Conceal?", "zh": null},
+        "a": {"en": "No, but they can interrupt before that STRIKING SCORPION operative performs the free Dash action.", "zh": null}
+      },
+      "source": "kt_data/official/blades-of-khaine.txt: RAW 631-637、LAYOUT 1285-1292（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If an operative is able to perform two Shoot actions in an activation and uses the Slicing Hurricane Dire Avenger ASPECT TECHNIQUE, can it perform both Shoot actions during the same Reposition action?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/blades-of-khaine.txt: RAW 638-642、LAYOUT 1294-1299（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方问答补录。"
+    }
+  ]
+}

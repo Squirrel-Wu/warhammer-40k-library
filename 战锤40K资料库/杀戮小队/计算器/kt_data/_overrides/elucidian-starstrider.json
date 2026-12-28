@@ -1,0 +1,48 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "elucidian-starstrider",
+  "items": [
+    {
+      "path": "operatives[1].abilities[1].text.en",
+      "official_text": "Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force them to select this operative to fight against instead. Whenever an enemy operative ends the Charge action within control range of another friendly ELUCIDIAN STARSTRIDER operative within 3\" of this operative, if this operative isn’t within control range of enemy operatives, this operative can immediately perform a free Charge action, but must end that move within control range of that enemy operative.",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 13-21、LAYOUT 745-748（现行正文）；PREVIOUS ERRATAS RAW 506-509",
+      "note": "目标特工 name.en=Canid。数据集含括注“(you can change its order to Engage to do so)”（＝PREVIOUS ERRATAS 改文）；现行正文无此括注——正文与勘误记录矛盾，按红线以现行正文为准，整段替换。"
+    },
+    {
+      "path": "operatives[0].abilities[3].text.en",
+      "official_text": "The first time this operative incapacitates an enemy operative during the battle, you can either gain 1 additional CP or use an additional WARRANT OF TRADE rule (up to four uses per battle, instead of three). Note that you still cannot use the same WARRANT OF TRADE rule more than once per battle.",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 70-75、LAYOUT 723-727（现行正文）；PREVIOUS ERRATAS RAW 510-514",
+      "note": "目标特工 name.en=Elucia Vhane。数据集为“(up to five uses per battle, instead of four)”（＝PREVIOUS ERRATAS 改文）；现行正文为“(up to four uses per battle, instead of three)”——正文与勘误记录矛盾（实质：额外使用次数 4 vs 5），按红线以现行正文为准，整段替换。另核 FR[0] WARRANT OF TRADE 总则“Up to four times per battle”两边一致 ✓。"
+    },
+    {
+      "path": "operatives[5].abilities[0].text.en",
+      "official_text": "SUPPORT. Whenever another friendly ELUCIDIAN STARSTRIDER NAVIS operative is within 3\" of this operative, that friendly operative’s ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 142-148、LAYOUT 859-863",
+      "note": "目标特工 name.en=Voidmaster。数据集“another friendly NAVIS operative”漏“ELUCIDIAN STARSTRIDER”；按官方逐字替换整段。"
+    },
+    {
+      "path": "operatives[6].abilities[0].text.en",
+      "official_text": "Once per turning point, whenever you would counteract, if you haven’t used a PRIVATEER SUPPORT ASSET during this turning point, you can use this rule. If you do, you can counteract with one friendly ELUCIDIAN STARSTRIDER VOIDSMAN operative that has a Conceal order, but during that counteraction you cannot perform any actions other than Shoot, and you must use a PRIVATEER SUPPORT ASSET to do so.",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 196-199、LAYOUT 893-896",
+      "note": "目标特工 name.en=Voidsman。数据集“one friendly VOIDSMAN operative”漏“ELUCIDIAN STARSTRIDER”；按官方逐字替换整段。"
+    },
+    {
+      "path": "faction_rules[0].text.en",
+      "official_text": "The writ of a Rogue Trader allows them incredible access across the Imperium. With more flexibility than almost any other agents of the Imperium, they barter, intimidate and 'borrow' to gain valuable resources that allow them to enter any engagement with the upper hand.\nUp to four times per battle, you can use a WARRANT OF TRADE rule (below). Each one specifies when it can be used, and you cannot use the same WARRANT OF TRADE rule more than once per battle.",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 275-285、LAYOUT 916-921",
+      "note": "核对面：faction_rules[0].name.en=Warrant of Trade。数据集断词“bar ter”（官方“barter”）；按官方逐字替换整段（“'borrow'”引号官方文本流即为直引号，逐字保留）。"
+    },
+    {
+      "path": "faction_rules[8].text.en",
+      "official_text": "The Starstriders never stray too far from the New Dawn. Overhead, its massive batteries of ship-based artillery rain down on enemies, providing invaluable air support.\nOnce per Firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.\nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target’s cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\nNAME ATK HIT DMG\nArcheotech beam 4 3+ 6/7\nWR\nHeavy (Reposition only), Piercing 2, Silent\nNAME ATK HIT DMG\nPlasma battery 5 4+ 5/6\nWR\nHeavy (Reposition only), Lethal 5+, Piercing 1, Silent\nNAME ATK HIT DMG\nMacrocannon 5 4+ 4/5\nWR\nHeavy (Reposition only), Piercing Crits 1, Saturate, Silent, Torrent 2\"\nNAME ATK HIT DMG\nGuided shell 5 4+ 3/4\nWR\nBlast 2\", Heavy (Reposition only), Silent\nNAME ATK HIT DMG\nCluster bomb 5 4+ 2/3\nWR\nBlast 3\", Heavy (Reposition only), Silent",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 322-365、LAYOUT 964-1000",
+      "note": "核对面：faction_rules[8].name.en=Privateer Support Assets。数据集五张武器小面板表头前各多一个武器名（“Archeotech beam NAME ATK HIT DMG Archeotech beam…”等）；按官方逐字替换（面板行含 WR 行逐字）。面板数值两边一致（Archeotech beam 4 3+ 6/7／Plasma battery 5 4+ 5/6／Macrocannon 5 4+ 4/5／Guided shell 5 4+ 3/4／Cluster bomb 5 4+ 2/3）。"
+    },
+    {
+      "path": "ploys.strategy[0].fluff.en",
+      "official_text": "Well-drilled in boarding actions and combat in cramped conditions, the Starstriders truly excel in close-quarters firefights.",
+      "source": "kt_data/official/elucidian-starstrider.txt: RAW 295-297",
+      "note": "核对面：ploys.strategy[0].name.en=LETHAL PROXIMITY。数据集丢连字符作“closequarters”；官方“close-quarters”（RAW 连字符跨行折行），按官方逐字替换。"
+    }
+  ]
+}

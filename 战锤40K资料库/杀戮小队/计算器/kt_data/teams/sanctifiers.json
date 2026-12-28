@@ -1123,6 +1123,18 @@
       "en": "Select one friendly SANCTIFIER operative within this operative’s control range to regain up to 2D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative.",
       "zh": null
      }
+    },
+    {
+     "name": {
+      "en": "Conversion Field",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative more than 6\" from this operative is shooting a friendly SANCTIFIER operative within 6\" of this operative, improve that friendly operative’s Save stat by 1.",
+      "zh": null
+     }
     }
    ],
    "notes": [
@@ -1437,11 +1449,46 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Some rules require an operative to shoot or fight against a specific operative or its activation is cancelled (e.g. MANDRAKE DIRGEMAW Haunting Focus, EXACTION SQUAD Execution Order). If my opponent uses such a rule and I cancel that Shoot or Fight action with my SANCTIFIER CONFESSOR operative’s Commanding Declamation rule, what happens?",
+    "zh": null
+   },
+   "a": {
+    "en": "Do not cancel that enemy operative’s activation. It can continue to perform actions other than the prevented one as normal.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If the CONFESSOR operative’s Commanding Declamation rule prevents an enemy operative on guard from performing the Shoot or Fight action, does that enemy operative remain on guard?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes, assuming all other conditions of remaining on guard are still met.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If my opponent uses a firefight ploy that requires an operative to perform a Shoot or Fight action (e.g. HERNKYN YAEGIR Stalwart Defence) and I cancel that action with my SANCTIFIER CONFESSOR operative’s Commanding Declamation rule, is the CP refunded?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. Similarly, any rules with a restricted number of uses (e.g. CORSAIR VOIDSCARRED FELARCH One Step Ahead) that are prevented would still be considered used.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 2／文本 3／条目 4 处分歧。",
   "官方覆盖：operatives[1].abilities 追加条目 Cherub，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[1].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Cherub（operatives[1]）。Wahapedia 源 operatives[1].abilities[0] 条目为并条产物（837 字符）：把被动 Cherub 与旁边的 INCENTIVISE 1AP 独特动作并成一条（正文中出现大写标题“INCENTIVISE1AP SUPPORT.”）；INCENTIVISE 本体已由 site 源独立条目收进数据集（operatives[1].abilities[1]），故本条只取属于 Cherub 的前段，前段正文逐字取自 Wahapedia 源（仅在并条接缝处去尾随空格）。拆分边界＝“…or perform unique actions other than Incentivise.”｜“INCENTIVISE1AP SUPPORT.”。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“orderandisincoveritcannotbeselectedasava”：无结果；首段40“wheneverdeterminingcontrolofanobjectivem”：无结果；末段40“performuniqueactionsotherthanincentivise”：无结果；判定用片段为中段“orderandisincoveritcannotbeselectedasava”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
   "官方覆盖：operatives[3].abilities 追加条目 TRAINED ASSASSIN，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[3].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Death Cult Assassin（operatives[3]）。Wahapedia 源 operatives[3].abilities[0] 条目单条完整（122 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“erativecannotperformthisactionwhilewithi”：命中（共有套语，不作判定）；首段40“changethisoperativesorderthisoperativeca”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：命中（共有套语，不作判定）；判定用片段为首段“changethisoperativesorderthisoperativeca”（搜索无结果）。条目名 TRAINED ASSASSIN 在数据集中仅见于合并备注，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
-  "官方覆盖：operatives[10].abilities 追加条目 MEDIKIT，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[10].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Salvationist（operatives[10]）。Wahapedia 源 operatives[10].abilities[0] 条目单条完整（203 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ngetoregainupto2d3lostwoundsthisoperativ”：无结果；首段40“selectonefriendlysanctifieroperativewith”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：命中（共有套语，不作判定）；判定用片段为中段“ngetoregainupto2d3lostwoundsthisoperativ”（搜索无结果）。death-korps 队另有同名 MEDIKIT 条目，属另一队数据，不构成本队收录。条目名 MEDIKIT 在本队数据集中仅见于合并备注，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  "官方覆盖：operatives[10].abilities 追加条目 MEDIKIT，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[10].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Salvationist（operatives[10]）。Wahapedia 源 operatives[10].abilities[0] 条目单条完整（203 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ngetoregainupto2d3lostwoundsthisoperativ”：无结果；首段40“selectonefriendlysanctifieroperativewith”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：命中（共有套语，不作判定）；判定用片段为中段“ngetoregainupto2d3lostwoundsthisoperativ”（搜索无结果）。death-korps 队另有同名 MEDIKIT 条目，属另一队数据，不构成本队收录。条目名 MEDIKIT 在本队数据集中仅见于合并备注，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
+  "官方覆盖：operatives[10].abilities 追加条目 Conversion Field，取自 kt_data/official/sanctifiers.txt: RAW 275-278（SALVATIONIST 卡面，现行正文）；PREVIOUS ERRATAS RAW 627-633；官方卡面有而数据集两源均缺的能力（名单缺失）：目标特工 name.en=Sanctifier Salvationist（operatives[10]）。官方现行正文即此一句——PREVIOUS ERRATAS（RAW 627-633）记已删除“…and worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.”一段，正文与新增条目（本条新增后）均不含该段 ✓。ap_cost=null（正文无 AP 字样）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/sanctifiers.txt: RAW 637-646（PREVIOUS RULES COMMENTARIES）；官方问答补录（数据集 faq 为空）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/sanctifiers.txt: RAW 647-652（PREVIOUS RULES COMMENTARIES）；官方问答补录。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/sanctifiers.txt: RAW 653-659（PREVIOUS RULES COMMENTARIES）；官方问答补录。"
  ]
 }

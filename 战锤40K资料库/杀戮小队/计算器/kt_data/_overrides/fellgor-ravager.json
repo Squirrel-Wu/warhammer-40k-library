@@ -1,0 +1,26 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "fellgor-ravager",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If an attack dice is a critical success but has a critical damage of 0, can it still be used to incapacitate a FELLGOR RAVAGER operative with a Frenzy token?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/fellgor-ravager.txt: RAW 565-568（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/2，数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If one of my dice is re-rolled or replaced by an opponent’s rule (e.g. HAND OF THE ARCHON Omen, WARPCOVEN Fate Itself Is My Weapon), can I still use the Violent Temperament strategy ploy to re-roll my attack dice?", "zh": null},
+        "a": {"en": "Yes, but only the dice that were not re-rolled or replaced.", "zh": null}
+      },
+      "source": "kt_data/official/fellgor-ravager.txt: RAW 569-573（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 2/2。"
+    }
+  ]
+}

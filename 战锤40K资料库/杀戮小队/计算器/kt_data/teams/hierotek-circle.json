@@ -17,7 +17,10 @@
    "sha256_html": "ade4bf1df9a38985c4822c1ea1f7a991bf701d86fd24ed2ec148c6315c1bdd2a",
    "html_bytes": 245169,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "hierotek-circle.json"
+  ]
  },
  "name": {
   "en": "Hierotek Circle",
@@ -1340,8 +1343,53 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "How does the Magnify weapon rule interact with an enemy WOLF SCOUT operative that’s obscured by the RUNE PRIEST SKJALD operative’s Call the Storm action, when the other friendly HIEROTEK CIRCLE operative that a valid target is being determined from is within 3” of that enemy operative?",
+    "zh": null
+   },
+   "a": {
+    "en": "The WOLF SCOUT operative is not obscured in this scenario.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "How does the Magnify weapon rule interact with an enemy operative that’s wholly within an area of smoke, when the friendly operative that’s being treated as the active operative for determining a valid target, cover and obscured is within 2\" of that enemy operative?",
+    "zh": null
+   },
+   "a": {
+    "en": "Smoke grenades and similar rules (e.g. MANDRAKE Weave Darkness) have no effect in this scenario.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "How does the Steadfast rule interact with rules that treat the total APL stat of enemy operatives as 1 lower, e.g. PHOBOS STRIKE TEAM Terror?",
+    "zh": null
+   },
+   "a": {
+    "en": "The Steadfast rule would treat the relevant operative’s APL stat as 3, but the total APL of those contesting a marker would still be reduced by 1. For example, if one friendly operative that had both the Steadfast rule and was affected by Terror contested a marker, the total APL would be 2; if two friendly operatives with the same conditions contested a marker, the total APL would be 5, etc.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can an operative on guard interrupt and perform a point-blank shot against an enemy operative within control range of another friendly operative using the Magnify weapon rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/hierotek-circle.txt: RAW 767-773（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/4，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/hierotek-circle.txt: RAW 774-780（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/4。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/hierotek-circle.txt: RAW 781-790（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/4。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/hierotek-circle.txt: RAW 791-795（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 4/4。"
  ]
 }

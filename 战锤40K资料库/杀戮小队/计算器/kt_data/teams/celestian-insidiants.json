@@ -17,7 +17,10 @@
    "sha256_html": "bb3b94c56ae489c79b963c86f6cc07f443b243da25f35d84c40caffd588fd0a0",
    "html_bytes": 226648,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "celestian-insidiants.json"
+  ]
  },
  "name": {
   "en": "Celestian Insidiants",
@@ -873,7 +876,7 @@
     "zh": "猎巫者的武备"
    },
    "text": {
-    "en": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n- That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n- That operative cannot use PSYCHIC ranged weapons.\n- PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti- PSYKER weapon rule below.\n* Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+    "en": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives.\nFor the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
     "zh": "洁天使隐伏者携带着各式玄秘武器、盔甲和装备，用它们保护自己免受巫术侵害，并阻碍其猎物引导邪恶力量的能力。\n灵能远程武器不能对己方洁天使隐伏者特工造成伤害。就灵能行动的效果而言，己方洁天使隐伏者特工不能被选中，且绝不会被视为处于这些行动所要求的距离内。每当一名特工位于一名己方洁天使隐伏者特工 3\" 以内时：\n- 该特工不能执行灵能行动，也不能使用灵能附加规则。\n- 该特工不能使用灵能远程武器。\n- 灵能近战武器没有武器规则，且其 Dmg 属性不能高于 3/4。\n本队的规则中有部分武器具有下文所述的反灵能者武器规则。\n* 反灵能者：每当此武器被用于对抗具有灵能者关键词的特工时，它拥有致命 5+ 武器规则。",
     "en_wahapedia": "PSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\nThat operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\nThat operative cannot use PSYCHIC ranged weapons.\nPSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule."
    },
@@ -1169,8 +1172,21 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Can an operative within 3” of a CELESTIAN INSIDIANT operative be selected for a PSYCHIC rule or action by another operative outside that distance?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. An operative cannot benefit from, be selected for, or in any way use a PSYCHIC rule while within range of a CELESTIAN INSIDIANT operative. All PSYCHIC rules have absolutely no effect on operatives within the distance specified by the Weapons of the Witch Hunter faction rule.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 1 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 1 处分歧。",
+  "官方覆盖：faction_rules[2].text.en 取自 kt_data/official/celestian-insidiants.txt: RAW 246-263、RAW 335-339（RULE CONTINUES ON OTHER SIDE 续段）、LAYOUT 对应两张 FACTION RULE 卡；原两源文本为 site＝\"Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\\\" of a friendly CELESTIAN INSIDIANT operative:\\n- That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\\n- That operative cannot use PSYCHIC ranged weapons.\\n- PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\\nSome weapons in this team’s rules have the Anti- PSYKER weapon rule below.\\n* Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.\"／wahapedia＝\"PSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\\\" of a friendly CELESTIAN INSIDIANT operative:\\nThat operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\\nThat operative cannot use PSYCHIC ranged weapons.\\nPSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.\"；核对面：faction_rules[2].name.en=Weapons of the Witch Hunters。数据集连字符断词“Anti- PSYKER”（官方“Anti-PSYKER”）、脚注星号带空格“* Anti-PSYKER”（官方“*Anti-PSYKER”）、bullet 写作“-”（官方“•”）；按官方逐字替换整段（续卡“Some weapons…”段与主卡同属一条规则）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/celestian-insidiants.txt: RAW 553-560（PREVIOUS RULES COMMENTARIES）；官方问答补录（数据集 faq 为空）。官方原文“Witch Hunter”（单数）与规则名 WITCH HUNTERS 不一致，系官方原文如此，逐字保留。"
  ]
 }

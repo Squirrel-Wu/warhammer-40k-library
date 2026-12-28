@@ -1,0 +1,16 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "hearthkyn-salvager",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a HEARTHKYN SALVAGER DÔZR operative performing its Knux Smash action moves an enemy operative, and during that move a marker that would ‘end its action’ is within that enemy operative’s control range (e.g. HERNKYN YAEGIR IRONBRAEK Hy-Pex Mines) but not the DÔZR operative’s control range, does the Knux Smash action end?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/hearthkyn-salvager.txt: RAW 655-661（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
+    }
+  ]
+}

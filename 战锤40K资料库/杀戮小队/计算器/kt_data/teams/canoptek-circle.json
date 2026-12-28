@@ -17,7 +17,10 @@
    "sha256_html": "c0fd9d8fe9e973db289c6e3963bf8dc180d445f3aa20a6169ab47135400c5d80",
    "html_bytes": 202741,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "canoptek-circle.json"
+  ]
  },
  "name": {
   "en": "Canoptek Circle",
@@ -182,7 +185,7 @@
      "kind": "unique_action",
      "ap_cost": 1,
      "text": {
-      "en": "$19",
+      "en": "SUPPORT. Select one friendly CANOPTEK CIRCLE operative visible to and within 6\" of this operative. Alternatively, you can select one friendly CANOPTEK CIRCLE operative visible to this operative and within your OBELISK NODE MATRIX (SUPPORT doesn’t apply to this selection).\nThe next time the selected operative performs an action in which it moves, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance can be measured over and through Wall terrain and the operative can be set up on the other side). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.\nThis operative cannot perform this action while within control range of an enemy operative.",
       "zh": "支援。选择一名己方冥工之环特工，该特工必须对本特工可见，且位于本特工 6\" 以内。或者，你可以选择一名己方冥工之环特工，该特工对本特工可见，且位于你的方尖碑节点矩阵内（支援不适用于此选择）。该被选中的特工下一次执行会移动的行动时，不要移动它。改为将其从杀戮区移除，并在其原位置水平方向上、完全位于与其移动属性相等的距离内重新布置（若该行动为冲刺，则为 3\"）（在使用近距离战斗规则的杀戮区中，例如杀戮区：墓穴世界，该距离可以越过并穿过墙体地形来测量，且该特工可以布置在另一侧）。注意，它在执行冲锋行动时不会获得额外距离。它必须布置在可以放置的地点，且除非是冲锋行动，否则不能布置在敌方特工的控制范围内。当本特工处于敌方特工的控制范围内时，本特工不能执行此行动。",
       "en_wahapedia": "SUPPORT. Select one friendly CANOPTEK CIRCLE operative visible to and within 6\" of this operative. Alternatively, you can select one friendly CANOPTEK CIRCLE operative visible to this operative and within your OBELISK NODE MATRIX (SUPPORT doesn’t apply to this selection). The next time the selected operative performs an action in which it moves, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance can be measured over and through Wall terrain and the operative can be set up on the other side). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative. This operative cannot perform this action while within control range of an enemy operative."
      },
@@ -920,8 +923,120 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "In the example provided in this team’s rules where all three OBELISK NODE markers are within 6\", is the ‘area between’ these markers the entire triangle or just the 20mm wide lines directly between the markers?",
+    "zh": null
+   },
+   "a": {
+    "en": "The 20mm wide lines.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When OBELISK NODE markers are moved, are they affected by Accessible terrain, Obstructing terrain, climbing or dropping?",
+    "zh": null
+   },
+   "a": {
+    "en": "No, but note that they cannot move through Wall terrain.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When determining control from an OBELISK NODE marker using the CANOPTEK CIRCLE GEOMANCER’s Obelisk Node Control rule, do I use the GEOMANCER’s APL stat to determine control?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "How should I resolve it if I attempt to use a strategy ploy using the Nodal Response firefight ploy, but that strategy ploy is cancelled by an opponent’s rule (e.g. INQUISITORIAL AGENT Absolute Authority)?",
+    "zh": null
+   },
+   "a": {
+    "en": "You can either use a different strategy ploy, or have the CP for both that strategy ploy and Nodal Response refunded.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In a killzone that uses the close quarters rules, is the OBELISK NODE MATRIX measured through Wall terrain?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If all three WARRIOR operatives are incapacitated, can I still set one up as a STRATEGIC GAMBIT using the A Ceaseless Scuttling rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If another CANOPTEK CIRCLE WARRIOR operative is set up as a result of the A Ceaseless Scuttling rule, does it count as a new operative for the purposes of other rules (e.g. HAND OF THE ARCHON SKYSPLINTER ASSASSIN Omen)?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In killzones that use the close quarters rules, how do I measure the horizontal area between my OBELISK NODE markers to create my OBELISK NODE MATRIX if there is Wall terrain partially intervening between them?",
+    "zh": null
+   },
+   "a": {
+    "en": "You cannot measure between your OBELISK NODE markers if Wall terrain is intervening. This means the OBELISK NODE MATRIX does not curve around walls, it must be a single straight line.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When using the Matrix Manipulator faction equipment to measure my OBELISK NODE MATRIX, do I measure a 20mm wide line (as with all other markers) straight to the CANOPTEK CIRCLE GEOMANCER’s 50mm base, or do I measure a widening shape to all facing parts of its 50mm base?",
+    "zh": null
+   },
+   "a": {
+    "en": "A widening shape to all facing parts of its base.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If a TOMB CRAWLER incapacitates an enemy HIEROTEK CIRCLE operative as a result of the *Dimensional Banishment weapon rule, does that enemy operative have a Reanimation token set up for it?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。",
+  "官方覆盖：operatives[0].abilities[3].text.en 取自 kt_data/official/canoptek-circle.txt: RAW 60-80（GEOMANTIC DISTURBANCE 卡之后 MOLECULAR BREACH 卡）、LAYOUT 866-880；原两源文本为 site＝\"$19\"／wahapedia＝\"SUPPORT. Select one friendly CANOPTEK CIRCLE operative visible to and within 6\\\" of this operative. Alternatively, you can select one friendly CANOPTEK CIRCLE operative visible to this operative and within your OBELISK NODE MATRIX (SUPPORT doesn’t apply to this selection). The next time the selected operative performs an action in which it moves, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\\\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance can be measured over and through Wall terrain and the operative can be set up on the other side). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative. This operative cannot perform this action while within control range of an enemy operative.\"；核对面：operatives[0] name.en=Geomancer；目标条目 name.en=MOLECULAR BREACH。数据集该条 text.en 为损坏占位“$19”（解析失败），按官方现行正文整段替换（两段效果＋限制句，段间按官方卡片分段）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 580-584（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/10，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 585-588（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 589-593（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 594-599（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 4/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 600-602（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 5/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 603-606（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 6/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 607-611（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 7/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 612-619（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 8/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 620-625（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 9/10。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/canoptek-circle.txt: RAW 628-632（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 10/10。"
  ]
 }
