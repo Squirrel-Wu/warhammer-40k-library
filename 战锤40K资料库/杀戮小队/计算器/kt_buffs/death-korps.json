@@ -1,0 +1,703 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "death-korps",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则（守卫命令）无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "death-korps:take-aim",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Guardsmen Orders — Take Aim!",
+        "name_zh": "守卫命令：瞄准！",
+        "anchor": "kt_data/teams/death-korps.json#/faction_rules/0"
+      },
+      "text_en": "STRATEGIC GAMBIT and SUPPORT. A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER. Whenever it does, select one GUARDSMAN ORDER for all friendly DEATH KORPS operatives within 6\" of it to receive.\nWhenever a friendly operative receives a GUARDSMAN ORDER, apply its rules until the end of the turning point. Operatives cannot benefit from more than one GUARDSMAN ORDER at once; they only benefit from the most recent order they received during the turning point.\nTake Aim! Outfitted and trained for attritional infantry combat, the soldiers of Krieg have undertaken endless hours of lasgun drills. Ranged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": ["mortar barrage", "remote detonator"],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "order_take_aim",
+          "prompt": "该特工是否已获得〈瞄准！〉守卫命令？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（作为战略诡计免费下达，每个战略诡计每转折点限一次）"
+      },
+      "timing": "执行射击动作时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "guardsman_order",
+        "name": "take-aim",
+        "prompt": "该特工本转折点获得的守卫命令是〈瞄准！〉吗（特工同时只受最近获得的一项命令）？"
+      },
+      "notes": "命令下达渠道：①监军在战略阶段作为战略诡计免费下达（见上原文）；②监军/参谋激活中经〈领袖鼓舞〉交火计谋下达（1CP，见 death-korps:inspirational-leadership，监军本转折点未以战略诡计下达命令时可 0CP，见 not_for_shooting 的 Adaptive Orders）；③老兵激活时可获得一项命令（death-korps:veteran-guardsman）。分配范围默认监军 6 寸内全体；〈通讯器〉装备可改为指定一名（death-korps:comm-beads）；通讯兵可转达给全队（death-korps:relay-orders）。远程武器不含迫击炮轰炸与远程引爆器。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "death-korps:dig-in",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Guardsmen Orders — Dig In!",
+        "name_zh": "守卫命令：掘壕固守！",
+        "anchor": "kt_data/teams/death-korps.json#/faction_rules/0"
+      },
+      "text_en": "Dig In! Obstinate to the last, the soldiers of Krieg establish defensive positions and hold them with grim determination. Whenever an operative is shooting a friendly operative that’s received this order, if you can retain any cover saves, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "order_dig_in",
+          "prompt": "被射击的特工是否已获得〈掘壕固守！〉守卫命令？"
+        },
+        {
+          "k": "custom",
+          "name": "defender_can_retain_cover",
+          "prompt": "被射击的特工是否能保留掩体豁免（处于掩体中）？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（作为战略诡计免费下达，每个战略诡计每转折点限一次）"
+      },
+      "timing": "掷防御骰后",
+      "duration": "turning_point",
+      "choice": {
+        "group": "guardsman_order",
+        "name": "dig-in",
+        "prompt": "该特工本转折点获得的守卫命令是〈掘壕固守！〉吗（特工同时只受最近获得的一项命令）？"
+      },
+      "notes": "同一种结果的重掷任意颗（def_reroll: one_result）；以能保留掩体豁免为前提（custom 问句）。命令下达渠道见 death-korps:take-aim 备注。"
+    },
+    {
+      "id": "death-korps:bring-it-down",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Bring it Down!",
+        "name_zh": "干掉它！",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/0/abilities/1"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative. Whenever a friendly DEATH KORPS operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_is_bring_it_down",
+          "prompt": "目标是否为监军『干掉它！』战略诡计选定的那名敌军特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "射击被指定目标时",
+      "duration": "turning_point",
+      "notes": "监军在杀戮区内时可用；每转折点指定一名敌军。近战/反击分支不建模。惩戒＝普成砍穿时伤害 +1。"
+    },
+    {
+      "id": "death-korps:siege-warfare",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SIEGE WARFARE",
+        "name_zh": "攻城战",
+        "anchor": "kt_data/teams/death-korps.json#/ploys/strategy/0"
+      },
+      "text_en": "Friendly DEATH KORPS operatives’ ranged weapons have the Saturate and Accurate 1 weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate",
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "duration": "turning_point",
+      "notes": "战略计谋：战略阶段启动，持续本转折点（双射两发同享，本队无双射）。精准 1＝最多 1 颗攻骰不掷直留普成。"
+    },
+    {
+      "id": "death-korps:take-cover",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "TAKE COVER",
+        "name_zh": "找掩护",
+        "anchor": "kt_data/teams/death-korps.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly DEATH KORPS operative, if you can retain any cover saves, improve that friendly operative’s Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "defender_can_retain_cover",
+          "prompt": "被射击的死亡军团特工是否能保留掩体豁免（处于掩体中）？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算防御骰时",
+      "duration": "turning_point",
+      "notes": "战略计谋：持续本转折点。豁免改善以能保留掩体豁免为前提（词表无其否定的标准谓词，用 custom 问句）。"
+    },
+    {
+      "id": "death-korps:combined-arms",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COMBINED ARMS",
+        "name_zh": "联合作战",
+        "anchor": "kt_data/teams/death-korps.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly DEATH KORPS operative, if it’s shooting an enemy operative that’s been shot by another friendly DEATH KORPS operative during this turning point. You can re-roll any of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_shot_by_other_this_tp",
+          "prompt": "目标是否在本转折点已被另一名友方死亡军团特工射击过？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "重掷任意攻击骰＝无情。需队友本转折点先射击过同一目标（T4）。"
+    },
+    {
+      "id": "death-korps:in-life-shame",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "IN LIFE, SHAME",
+        "name_zh": "生即为耻辱",
+        "anchor": "kt_data/teams/death-korps.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly DEATH KORPS operative is activated and given an Engage order. It receives every GUARDSMAN ORDER. This takes precedence over the normal rule that operatives cannot benefit from more than one GUARDSMAN ORDER at once.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "特工激活并被授予交战命令时",
+      "notes": "该特工同时获得全部守卫命令。程序无命令联动：需 --selected take-aim,dig-in 并给 order_take_aim／order_dig_in 旗标（上刺刀／移动两条不影响射击数值）。如需一键联动须程序侧支持（交主会话分诊）。命令的射击效果见 death-korps:take-aim、death-korps:dig-in。"
+    },
+    {
+      "id": "death-korps:in-death-atonement",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "IN DEATH, ATONEMENT",
+        "name_zh": "死即为偿罪",
+        "anchor": "kt_data/teams/death-korps.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when a ready friendly DEATH KORPS operative is incapacitated, if it isn’t within control range of enemy operatives. Before it’s removed from the killzone, it can immediately perform one free action and you can change its order to do so. Note that friendly operative is injured for the duration of that action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "待机的友方特工失能而未被移除前",
+      "notes": "免费行动可选射击（可改其命令为交战）；词表无额外射击次数键，射击次数不建模。该行动期间视为重创（重创命中恶化由核心规则处理）。需特工不在敌方控制范围内。"
+    },
+    {
+      "id": "death-korps:inspirational-leadership",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "INSPIRATIONAL LEADERSHIP",
+        "name_zh": "领袖鼓舞",
+        "anchor": "kt_data/teams/death-korps.json#/ploys/firefight/0"
+      },
+      "text_en": "SUPPORT. Use this firefight ploy during a friendly DEATH KORPS WATCHMASTER or DEATH KORPS CONFIDANT operative’s activation, before or after it performs an action. It issues a GUARDSMAN ORDER.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "death-korps:watchmaster",
+          "death-korps:confidant"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（监军本转折点未以战略诡计下达命令时为 0CP）"
+      },
+      "timing": "监军/参谋激活中，行动前后",
+      "notes": "守卫命令的第二条下达通道（支持关键词：可在激活之外使用）；命令本身的射击效果见 death-korps:take-aim、death-korps:dig-in。0CP 条件来自监军的 Adaptive Orders（见 not_for_shooting）。"
+    },
+    {
+      "id": "death-korps:comm-beads",
+      "source": {
+        "type": "equipment",
+        "name_en": "COMM-BEADS",
+        "name_zh": "通讯器",
+        "anchor": "kt_data/teams/death-korps.json#/equipment/faction/1"
+      },
+      "text_en": "Whenever a friendly DEATH KORPS WATCHMASTER or friendly DEATH KORPS CONFIDANT operative issues a GUARDSMAN ORDER, you can use this rule. If you do, instead of each friendly DEATH KORPS operative within 6\" of it receiving that order, you can select one friendly DEATH KORPS operative to receive that order.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随每次下达命令使用）"
+      },
+      "timing": "监军/参谋下达守卫命令时",
+      "choice": {
+        "group": "equipment",
+        "name": "COMM-BEADS",
+        "prompt": "是否选派了〈通讯器〉？"
+      },
+      "notes": "改命令分配：由 6 寸光环改为指定一名友方死亡军团特工获得；使 6 寸外的特工（如老兵、狙击手）也能带命令。命令的射击效果见 death-korps:take-aim、death-korps:dig-in。"
+    },
+    {
+      "id": "death-korps:veteran-guardsman",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Veteran Guardsman",
+        "name_zh": "老兵卫士",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/9/abilities/0"
+      },
+      "text_en": "Whenever this operative is activated, it can receive one GUARDSMAN ORDER.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "death-korps:veteran"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次激活至多一项"
+      },
+      "timing": "老兵激活时",
+      "notes": "老兵激活时可获得一项守卫命令（不依赖监军 6 寸）；命令的射击效果见 death-korps:take-aim、death-korps:dig-in。"
+    },
+    {
+      "id": "death-korps:relay-orders",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Relay Orders",
+        "name_zh": null,
+        "anchor": "kt_data/teams/death-korps.json#/operatives/10/abilities/1"
+      },
+      "text_en": "Once per turning point, when this operative receives a GUARDSMAN ORDER, if it’s not within control range of enemy operatives, it can relay that order. Whenever an order is relayed, all friendly DEATH KORPS operatives in the killzone receive that order, then subtract 1 from this operative’s APL stat until the end of its next activation.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "death-korps:vox-operator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "通讯兵获得守卫命令时（不在敌方控制范围内）",
+      "notes": "转达使杀戮区内全体友方死亡军团特工获得该命令（命令的射击效果见 death-korps:take-aim、death-korps:dig-in）；APL−1 只列不算。"
+    },
+    {
+      "id": "death-korps:spot-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/7/abilities/0"
+      },
+      "text_en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly DEATH KORPS operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "death-korps:spotter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（1AP 支持独特动作，可重复执行；标记持续到转折点结束；不能在敌方控制范围内执行）"
+      },
+      "timing": "观测员执行侦测独特行动时",
+      "notes": "前置动作条目（affects: non_damage）：标记效果由 death-korps:spot-effect 承载（经 setup 关联）；支持动作，不在控制范围内才能执行。"
+    },
+    {
+      "id": "death-korps:spot-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/7/abilities/0"
+      },
+      "text_en": "Until the end of the turning point, whenever a friendly DEATH KORPS operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "spotted",
+          "prompt": "目标是否被观测员侦测标记（本转折点）？"
+        },
+        {
+          "k": "friendly_within",
+          "keywords_any": ["SPOTTER"],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "death-korps:spot-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被侦测的目标时",
+      "duration": "turning_point",
+      "notes": "射手须在观测员 3 寸内；索敌（轻型）＋目标不能被遮挡。"
+    },
+    {
+      "id": "death-korps:emperor-protects",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "The Emperor Protects",
+        "name_zh": "帝皇保佑",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/11/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "death-korps:zealot"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_reroll": "fails"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后",
+      "notes": "狂信徒被射击时重投任意防御骰＝重投全部失败的防御骰（引擎口径）。"
+    },
+    {
+      "id": "death-korps:bionics",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Bionics",
+        "name_zh": "仿生义肢",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/9/abilities/1"
+      },
+      "text_en": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "death-korps:veteran"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算防御骰时",
+      "notes": "每颗普伤≥3 的骰各减 1（scope each，不限次）。近战同享，近战分支不建模。引擎按武器面板普伤≥3 判定触发。"
+    },
+    {
+      "id": "death-korps:uplifting-primer",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Uplifting Primer",
+        "name_zh": "鼓舞启蒙",
+        "anchor": "kt_data/teams/death-korps.json#/operatives/11/abilities/1"
+      },
+      "text_en": "SUPPORT. Whenever a friendly DEATH KORPS operative is within 3\" of this operative, that friendly operative’s weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["ZEALOT"],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "狂信徒 3 寸内光环（原文无可见要求，friendly_within 谓词含可见性、略严）。严酷＝无暴成时 1 颗普成升暴。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Guardsmen Orders — Fix Bayonets!",
+      "why": "只给近战武器不懈（对刀计算器未验收，不建）；命令下达渠道与择一闸门见 death-korps:take-aim 备注。"
+    },
+    {
+      "name_en": "Guardsmen Orders — Move! Move! Move!",
+      "why": "只加重新部署行动的移动值 1 寸（移动层）。"
+    },
+    {
+      "name_en": "Adaptive Orders",
+      "why": "只改〈领袖鼓舞〉费用（本转折点未以战略诡计下达命令时 0CP），费用经济层；已记于 death-korps:inspirational-leadership 的 cost。"
+    },
+    {
+      "name_en": "Second in Command",
+      "why": "选择层：监军阵亡后参谋可代以战略诡计下达命令；命令效果见命令条目。"
+    },
+    {
+      "name_en": "Directive",
+      "why": "只改激活顺序（消耗后另激活一名队友）。"
+    },
+    {
+      "name_en": "Bruiser",
+      "why": "只在近战/反击时忽略伤害与补刀（对刀不验收）。"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "只改激活顺序。"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "免死保 1 血并给免费冲刺，不改射击骰与伤害数值。"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "只回血。"
+    },
+    {
+      "name_en": "Mine Layer",
+      "why": "放置地雷标记与免费冲刺（移动/部署层）。"
+    },
+    {
+      "name_en": "* Detonate",
+      "why": "远程引爆器的无目标选择特殊射击（对工兵地雷标记 2 寸内每名特工逐序列结算、不能在掩体或被遮挡、重型地形完全阻隔则除外）；引擎不支持无目标选择的区域射击，多目标逐序列由场景层处理。"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "限定次数（本场第一次射击动作才能用该武器），引擎不建模使用次数。"
+    },
+    {
+      "name_en": "CLEAR THE LINE",
+      "why": "只给近战武器精准 1 与（己方领土内近战/反击时）严酷（对刀不验收）。"
+    },
+    {
+      "name_en": "REGROUP",
+      "why": "只给免费冲刺行动（移动层）；与计时器战略诡计同转折点互斥。"
+    },
+    {
+      "name_en": "CHRONOMETER",
+      "why": "只给免费冲刺行动（移动层，选派走装备四选）；与重整计谋同转折点互斥。"
+    },
+    {
+      "name_en": "HAND AXES",
+      "why": "只加一把近战武器。"
+    },
+    {
+      "name_en": "GAS BOMBARDMENT",
+      "why": "只减 APL 与造 D3 直接伤害（非射击序列；APL 增减只列不算），选派走装备四选。"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加友军 APL 1（APL 增减只列不算）。官方比对 N1：数据集该动作 ap_cost 记 null，官方为 1AP（覆盖层格式无法修，待数据层工具处理）。"
+    }
+  ]
+}

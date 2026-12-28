@@ -1,0 +1,924 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "pathfinders",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "pathfinders:markerlight-action",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "MARKERLIGHT 1AP",
+        "name_zh": "标记光 1AP",
+        "anchor": "kt_data/teams/pathfinders.json#/faction_rules/1"
+      },
+      "text_en": "Select one enemy operative visible to this operative. That enemy operative gains one of your Markerlight tokens (to a maximum of five).\nAn operative cannot perform this action while within control range of an enemy operative. If an operative (excluding MB3 RECON) would perform the Shoot action (excluding Guard) and this action during the same activation, only the target of that Shoot action can be selected for this action (and vice versa).\nOnce during each of their activations, whenever an enemy operative that has any of your Markerlight tokens performs the Dash, Charge, Fall Back or Reposition action, remove one of those tokens.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "pathfinders:shas-ui-pathfinder",
+          "pathfinders:shas-la-pathfinder",
+          "pathfinders:blooded-pathfinder",
+          "pathfinders:drone-controller-pathfinder",
+          "pathfinders:transpectral-interference-pathfinder",
+          "pathfinders:assault-grenadier-pathfinder",
+          "pathfinders:comms-specialist-pathfinder",
+          "pathfinders:medical-technician-pathfinder",
+          "pathfinders:mb3-recon-drone",
+          "pathfinders:mv7-marker-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（每名带标记光独特行动的特工各自执行）"
+      },
+      "timing": "执行标记光独特行动时",
+      "notes": "前置动作条目（affects: non_damage）：挂光使目标获得我方标记光指示物（最多 5 枚），射击效果由 markerlight-1 至 markerlight-5 各级条目承载（经 setup 关联）。条件与限次：不能在敌方控制范围内执行；同一激活里若已执行射击行动（戒备除外），标记光只能选那次射击的目标（反之亦然；MB3 侦察无人机不受此限）；目标每次激活执行冲刺、冲锋、撤退或重新部署时移除一枚标记光（目标移动会掉光）。挂光数量可被放大：MB3 的 Analyse（对所选目标 3 寸内其他可见敌军也各挂一枚）、MV7 的 High-intensity Markerlight（改挂两枚）、装备〈高强度标记光〉（每转折点两次改挂两枚，不含 MV7）、装备〈轨道观察协助〉（改选杀戮区内任一敌军挂光，与 Analyse、高强度标记光不叠加）——四者均属标记资源层，见 not_for_shooting。"
+    },
+    {
+      "id": "pathfinders:markerlight-1",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Markerlights — 1 token",
+        "name_zh": "标记光——1 枚",
+        "anchor": "kt_data/teams/pathfinders.json#/faction_rules/0"
+      },
+      "text_en": "While only some PATHFINDER operatives can perform the Markerlight action, all PATHFINDER operatives can benefit from its effects. Whenever a friendly PATHFINDER operative is shooting with a weapon from its datacard (excluding ASSAULT GRENADIER’s fusion grenade), it has additional rules determined by the number of your Markerlight tokens the target has. These are cumulative, so if an enemy operative has two of your Markerlight tokens, the friendly operative shooting it has the rules for 1 and 2 tokens during that sequence.\nMARKERLIGHT TOKENS | ADDITIONAL RULES\n1 | Saturate and Balanced weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_name_none": ["fusion grenade"],
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "markerlight_tokens",
+          "min": 1,
+          "prompt": "目标身上有几枚你的标记光指示物？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "saturate",
+          "balanced"
+        ]
+      },
+      "setup": "pathfinders:markerlight-action",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "1 枚标记光：饱和＋均衡。各级累加（2 枚＝1＋2 级效果同享），故按资源阈值逐级立条。仅限数据卡上的武器（突击掷弹兵的融合手雷除外）。"
+    },
+    {
+      "id": "pathfinders:markerlight-2",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Markerlights — 2 tokens",
+        "name_zh": "标记光——2 枚",
+        "anchor": "kt_data/teams/pathfinders.json#/faction_rules/0"
+      },
+      "text_en": "While only some PATHFINDER operatives can perform the Markerlight action, all PATHFINDER operatives can benefit from its effects. Whenever a friendly PATHFINDER operative is shooting with a weapon from its datacard (excluding ASSAULT GRENADIER’s fusion grenade), it has additional rules determined by the number of your Markerlight tokens the target has. These are cumulative, so if an enemy operative has two of your Markerlight tokens, the friendly operative shooting it has the rules for 1 and 2 tokens during that sequence.\nMARKERLIGHT TOKENS | ADDITIONAL RULES\n1 | Saturate and Balanced weapon rules.\n2 | Improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_name_none": ["fusion grenade"],
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "markerlight_tokens",
+          "min": 2,
+          "prompt": "目标身上有几枚你的标记光指示物？"
+        }
+      ],
+      "effect": {
+        "hit_improve": 1
+      },
+      "setup": "pathfinders:markerlight-action",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "2 枚标记光：远程武器命中改善 1（最高 3+）。引擎 hit_improve 直加（下限 2+），3+ 上限未建模：命中已为 3+ 的武器（神射手轨来复枪标准档）会被引擎错误再改善（实测 3+→2+，属高估）；建议引擎为 hit_improve 增补 3+ 上限参数（主会话分诊，已记入扩展清单）。"
+    },
+    {
+      "id": "pathfinders:markerlight-3",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Markerlights — 3 tokens",
+        "name_zh": "标记光——3 枚",
+        "anchor": "kt_data/teams/pathfinders.json#/faction_rules/0"
+      },
+      "text_en": "While only some PATHFINDER operatives can perform the Markerlight action, all PATHFINDER operatives can benefit from its effects. Whenever a friendly PATHFINDER operative is shooting with a weapon from its datacard (excluding ASSAULT GRENADIER’s fusion grenade), it has additional rules determined by the number of your Markerlight tokens the target has. These are cumulative, so if an enemy operative has two of your Markerlight tokens, the friendly operative shooting it has the rules for 1 and 2 tokens during that sequence.\nMARKERLIGHT TOKENS | ADDITIONAL RULES\n1 | Saturate and Balanced weapon rules.\n2 | Improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+).\n3 | The target cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_name_none": ["fusion grenade"],
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "markerlight_tokens",
+          "min": 3,
+          "prompt": "目标身上有几枚你的标记光指示物？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "setup": "pathfinders:markerlight-action",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "3 枚标记光：目标不能被遮挡。"
+    },
+    {
+      "id": "pathfinders:markerlight-4",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Markerlights — 4 tokens",
+        "name_zh": "标记光——4 枚",
+        "anchor": "kt_data/teams/pathfinders.json#/faction_rules/0"
+      },
+      "text_en": "While only some PATHFINDER operatives can perform the Markerlight action, all PATHFINDER operatives can benefit from its effects. Whenever a friendly PATHFINDER operative is shooting with a weapon from its datacard (excluding ASSAULT GRENADIER’s fusion grenade), it has additional rules determined by the number of your Markerlight tokens the target has. These are cumulative, so if an enemy operative has two of your Markerlight tokens, the friendly operative shooting it has the rules for 1 and 2 tokens during that sequence.\nMARKERLIGHT TOKENS | ADDITIONAL RULES\n1 | Saturate and Balanced weapon rules.\n2 | Improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+).\n3 | The target cannot be obscured.\n4 | Seek Light weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_name_none": ["fusion grenade"],
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "markerlight_tokens",
+          "min": 4,
+          "prompt": "目标身上有几枚你的标记光指示物？"
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "setup": "pathfinders:markerlight-action",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "4 枚标记光：索敌（轻型）＝选目标时对方不能借轻型地形作掩体（合法性层，不剥掩体豁免）。"
+    },
+    {
+      "id": "pathfinders:markerlight-5",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Markerlights — 5 tokens",
+        "name_zh": "标记光——5 枚",
+        "anchor": "kt_data/teams/pathfinders.json#/faction_rules/0"
+      },
+      "text_en": "While only some PATHFINDER operatives can perform the Markerlight action, all PATHFINDER operatives can benefit from its effects. Whenever a friendly PATHFINDER operative is shooting with a weapon from its datacard (excluding ASSAULT GRENADIER’s fusion grenade), it has additional rules determined by the number of your Markerlight tokens the target has. These are cumulative, so if an enemy operative has two of your Markerlight tokens, the friendly operative shooting it has the rules for 1 and 2 tokens during that sequence.\nMARKERLIGHT TOKENS | ADDITIONAL RULES\n1 | Saturate and Balanced weapon rules.\n2 | Improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+).\n3 | The target cannot be obscured.\n4 | Seek Light weapon rule.\n5 | Seek weapon rule if the target is within 8\".",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_name_none": ["fusion grenade"],
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "markerlight_tokens",
+          "min": 5,
+          "prompt": "目标身上有几枚你的标记光指示物？"
+        },
+        {
+          "k": "target_within",
+          "v": 8
+        }
+      ],
+      "effect": {
+        "seek": true
+      },
+      "setup": "pathfinders:markerlight-action",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "5 枚标记光：索敌＝选目标时对方不能借地形作掩体，且仅当目标在 8 寸内（第 5 行已含 NOVEMBER ’26 勘误 if the target is within 8\"）。within 含等号。"
+    },
+    {
+      "id": "pathfinders:multi-dimensional-vision",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Multi-Dimensional Vision",
+        "name_zh": "多次元目镜",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Whenever this operative is shooting, enemy operatives cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "pathfinders:transpectral-interference-pathfinder"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "常驻能力：该特工射击时目标不会被遮挡。"
+    },
+    {
+      "id": "pathfinders:grenadier-specialist",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier Specialist",
+        "name_zh": "手雷专家",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/5/abilities/0"
+      },
+      "text_en": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "pathfinders:assault-grenadier-pathfinder"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该特工用破片/穿甲手雷执行射击动作时",
+      "notes": "常驻能力：用通用装备的破片/穿甲手雷射击时命中改善 1；不计入全队手雷限次（使用次数簿记不建模）。"
+    },
+    {
+      "id": "pathfinders:inertial-dampener",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Inertial Dampener",
+        "name_zh": "惯性减缓器",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/9/abilities/0"
+      },
+      "text_en": "You can ignore any changes to the Hit stat of this operative’s marksman rail rifle.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "pathfinders:marksman-pathfinder"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "marksman rail rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "原文为『可忽略其神射手轨来复枪命中值的任意变化』。词表仅 ignore_injured（无视重创恶化）；改善类变化（如标记光 2 级）理性玩家不会放弃，按『只忽略恶化』登记。"
+    },
+    {
+      "id": "pathfinders:shield-generator-pierce",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shield Generator",
+        "name_zh": "护盾生成器",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/12/abilities/1"
+      },
+      "text_en": "This operative ignores the Piercing weapon rule. Once per turning point, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage. You can use the Saviour Protocols firefight ploy for 0CP if this is the specified DRONE operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "pathfinders:mv4-shield-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算时",
+      "ambiguity": true,
+      "notes": "两读：①原文『This operative ignores the Piercing weapon rule』为通用措辞——全库惯例按附录口径把 Piercing Crits 视为 Piercing 词条下的变体，剥 Piercing 即连穿暴一起剥（本登记采此读，effect 用 ignore_pierce）；②按规则名逐字读则只剥穿刺 x、保留穿暴（词表无精确键，attacker_pierce_worsen 同样双压）。待 FAQ/词表增补精确键。同能力另两句拆出：每转折点一次忽略一颗普伤见 pathfinders:shield-generator-dmg；拯救协议 0CP 见 pathfinders:saviour-protocols 备注。"
+    },
+    {
+      "id": "pathfinders:shield-generator-dmg",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shield Generator",
+        "name_zh": "护盾生成器",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/12/abilities/1"
+      },
+      "text_en": "This operative ignores the Piercing weapon rule. Once per turning point, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage. You can use the Saviour Protocols firefight ploy for 0CP if this is the specified DRONE operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "pathfinders:mv4-shield-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "amount 99＝整颗普伤忽略（引擎每颗伤害下限 0 的约定）；scope first＝每条射击序列至多一次。"
+    },
+    {
+      "id": "pathfinders:suppressing-fire",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SUPPRESSING FIRE",
+        "name_zh": "火力压制",
+        "anchor": "kt_data/teams/pathfinders.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an enemy operative is performing the Shoot action, if the target (the primary target if the weapon has the Blast or Torrent weapon rules) isn’t the closest valid target, your opponent cannot re-roll their attack dice. Ignore friendly PATHFINDER operatives that have a Conceal order or are obscured when determining this.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_not_closest",
+          "prompt": "被射目标是否不是最近的合法目标（判定时忽略有隐蔽命令或被遮挡的友方探路者；爆炸/洪流武器按主目标判定）？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "敌方执行射击动作时",
+      "duration": "turning_point",
+      "notes": "战略计谋：战略阶段启动，效果持续本转折点（不限射击次数，禁重投覆盖该计谋活跃期的全部敌方射击）。"
+    },
+    {
+      "id": "pathfinders:bonded",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "BONDED",
+        "name_zh": "团结一致",
+        "anchor": "kt_data/teams/pathfinders.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly PATHFINDER operative (excluding DRONE) is shooting or retaliating with a ranged weapon (see Point-Blank Fusillade firefight ploy), if it’s within 3\" of another friendly PATHFINDER operative (excluding DRONE), that first friendly operative’s ranged weapons have the Accurate 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["PATHFINDER"],
+          "keywords_none": ["DRONE"],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "duration": "turning_point",
+      "notes": "战略计谋：持续本转折点。射手 3 寸内须有另一名非无人机探路者（不含射手自己）。近战反击分支（零距离连射）不建模。精准 1＝最多 1 颗攻骰不掷直留普成。"
+    },
+    {
+      "id": "pathfinders:take-cover",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "TAKE COVER",
+        "name_zh": "找掩护",
+        "anchor": "kt_data/teams/pathfinders.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever an operative is shooting a friendly PATHFINDER operative, if you can retain any cover saves, improve that friendly operative’s Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "defender_can_retain_cover",
+          "prompt": "被射击的探路者是否能保留掩体豁免（处于掩体中）？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算防御骰时",
+      "duration": "turning_point",
+      "notes": "战略计谋：持续本转折点。豁免改善以能保留掩体豁免为前提（词表无其否定的标准谓词，用 custom 问句）。"
+    },
+    {
+      "id": "pathfinders:supporting-fire",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SUPPORTING FIRE",
+        "name_zh": "支援射击",
+        "anchor": "kt_data/teams/pathfinders.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when a friendly PATHFINDER operative is performing the Shoot action and you’re selecting a valid target within 6\" of it. Having other friendly PATHFINDER operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选择可选目标时",
+      "notes": "可选目标合法性：友方探路者在敌控制范围内不再阻止选该敌军（前置为射手 6 寸内有合法目标）。合法性层只列不算。"
+    },
+    {
+      "id": "pathfinders:saviour-protocols",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SAVIOUR PROTOCOLS",
+        "name_zh": "拯救协议",
+        "anchor": "kt_data/teams/pathfinders.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly PATHFINDER operative (excluding DRONE) is selected as the valid target of a Shoot action. Select one friendly PATHFINDER DRONE operative visible to and within 3\" of that first friendly operative to become the valid target instead (even if it wouldn’t normally be valid for this). That friendly DRONE operative is only in cover or obscured if the original target was. This ploy has no effect if the ranged weapon has the Blast or Torrent weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "己方非无人机特工被选为射击目标时",
+      "notes": "改换目标：改为 3 寸内对该特工可见的一架友方无人机成为合法目标（掩体/遮挡状态按原目标承接）；爆炸或洪流武器无效。合法性层只列不算（换目标后的几何由场景层传参）。费用：无人机控制员能力使本计谋 0CP；护盾生成器『若指定的无人机即本特工』也可 0CP。"
+    },
+    {
+      "id": "pathfinders:pulse-accelerator-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PULSE ACCELERATOR",
+        "name_zh": "脉冲加速器",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/14/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever another friendly PATHFINDER operative is shooting with a pulse weapon within 3\" of this operative, that weapon has the Lethal 5+ and Severe weapon rules.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "pathfinders:mv31-pulse-accelerator-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "MV31 无人机执行脉冲加速器独特行动时",
+      "notes": "前置动作条目（affects: non_damage）：启动后至该无人机下次激活开始或失能，效果由 pathfinders:pulse-accelerator 承载（经 setup 关联）。"
+    },
+    {
+      "id": "pathfinders:pulse-accelerator",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PULSE ACCELERATOR",
+        "name_zh": "脉冲加速器",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/14/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever another friendly PATHFINDER operative is shooting with a pulse weapon within 3\" of this operative, that weapon has the Lethal 5+ and Severe weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "burst cannon",
+          "pulse carbine",
+          "suppressed pulse carbine",
+          "twin pulse carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["MV31 PULSE ACCELERATOR"],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          },
+          "severe"
+        ]
+      },
+      "setup": "pathfinders:pulse-accelerator-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "脉冲武器执行射击动作时",
+      "notes": "脉冲武器按官方定义逐字列出（official/pathfinders.txt RAW 912-914：Some PATHFINDER rules refer to a ‘pulse weapon’. The following weapons are pulse weapons: burst cannon, pulse carbine, suppressed pulse carbine, twin pulse carbine.）——含 MB3 侦察无人机的爆矢炮（focused/sweeping 两档）。原文仅要求射手在无人机 3 寸内（无可见要求），friendly_within 谓词含可见性、略严于原文。原文『另一名友方探路者』排除 MV31 自身——MV31 无脉冲武器，applies 不过滤亦无误套。"
+    },
+    {
+      "id": "pathfinders:target-analysis-optic",
+      "source": {
+        "type": "equipment",
+        "name_en": "TARGET ANALYSIS OPTIC",
+        "name_zh": "目标分析镜",
+        "anchor": "kt_data/teams/pathfinders.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly PATHFINDER operative (excluding DRONE) is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of that action, if the target has at least one of your Markerlight tokens, it’s treated as having one more. If the ranged weapon has the Blast or Torrent weapon rule, only the primary target is affected.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": ["fusion grenade"],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "target_analysis_optic_used",
+          "prompt": "本次射击是否用目标分析镜使目标的有效标记光 +1（每转折点限一次）？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "markerlight_tokens",
+              "min": 4,
+              "prompt": "目标身上有几枚你的标记光指示物？"
+            },
+            {
+              "k": "custom",
+              "name": "markerlight_not_full",
+              "prompt": "目标标记光是否未满 5 枚（满 5 枚时 +1 无效果）？"
+            },
+            {
+              "k": "target_within",
+              "v": 8
+            }
+          ],
+          "effect": {
+            "seek": true
+          },
+          "note": "有效 5 级：目标 8 寸内时索敌"
+        },
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "markerlight_tokens",
+              "min": 3,
+              "prompt": "目标身上有几枚你的标记光指示物？"
+            }
+          ],
+          "effect": {
+            "seek_light": true
+          },
+          "note": "有效 4 级：索敌（轻型）"
+        },
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "markerlight_tokens",
+              "min": 2,
+              "prompt": "目标身上有几枚你的标记光指示物？"
+            }
+          ],
+          "effect": {
+            "ignore_obscured": true
+          },
+          "note": "有效 3 级：目标不能被遮挡"
+        },
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "markerlight_tokens",
+              "min": 1,
+              "prompt": "目标身上有几枚你的标记光指示物？"
+            }
+          ],
+          "effect": {
+            "hit_improve": 1
+          },
+          "note": "有效 2 级：命中改善 1（最高 3+）"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选择可选目标时（至该行动结束）",
+      "choice": {
+        "group": "equipment",
+        "name": "TARGET ANALYSIS OPTIC",
+        "prompt": "是否选派了〈目标分析镜〉？"
+      },
+      "notes": "装备条目（阵营装备四选之一）：目标原有 n 枚标记光（n≥1）则按 n+1 枚（上限 5）结算各级效果；n+1 及以下的低级效果由 markerlight-1 至 markerlight-4 按原有阈值先行覆盖，本条只补最高新达的那级（变体取第一个成立者）。边界：已满 5 枚或 4 枚但目标在 8 寸外时变体落到次级变体，重复命中的只是布尔效果（索敌轻型/不能被遮挡，引擎按置真合并、幂等无害）；命中改善（数值累加键）只在最低变体触发且此时基础条目未到 2 级阈值，不会双计。0 枚时本条无效果（原文要求至少一枚）。爆炸/洪流武器只影响主目标（次目标溅射不建模）；融合手雷不适用（applies 已按 markerlight 各级同款排除）。效果词表无『资源 +1』键，以四级变体近似实现。"
+    },
+    {
+      "id": "pathfinders:art-of-war-kauyon",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Art of War — Kauyon",
+        "name_zh": "兵法：卡永",
+        "anchor": "kt_data/teams/pathfinders.json#/operatives/0/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following and apply its rules until the end of the turning point. You cannot select each option more than once per battle: Mont’ka: Add 1\" to the Move stat of friendly PATHFINDER operatives. Kauyon: Friendly PATHFINDER operatives can perform a free Markerlight action during their activation if they have a Conceal order.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "pathfinders:shas-ui-pathfinder"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场每选项各一次；效果持续到转折点结束"
+      },
+      "timing": "战略阶段使用兵法战略诡计时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "art_of_war",
+        "name": "kauyon",
+        "prompt": "本转折点的兵法战略诡计选的是『卡永』（隐蔽命令下的免费标记光行动）吗？"
+      },
+      "notes": "只登记卡永分支（影响挂光资源，进而影响 markerlight 各级条目）：有隐蔽命令的探路者激活时可免费执行一次标记光行动。蒙托卡分支只加移动值，不建模（见 not_for_shooting）。官方比对 R2-1 待定：PREVIOUS ERRATAS 称首句应为 Once per battle STRATEGIC GAMBIT…（每场一次），现行正文无此限——本条按现行正文登记为不限激活次数、但每选项每场各一次。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Group Activation",
+      "why": "只改激活顺序（沙什拉消耗后必须先激活另一名就绪的友方 SHAS'LA）。"
+    },
+    {
+      "name_en": "Art of War — Mont’ka",
+      "why": "只加友方探路者移动值 1 寸（移动层）。待定 R2-1（勘误称每场一次 vs 正文无限次）不影响本队射击数值。"
+    },
+    {
+      "name_en": "Fearless on the Frontline",
+      "why": "只放宽标记光行动的执行条件与后撤行动 AP（资源/移动层）。"
+    },
+    {
+      "name_en": "Veteran",
+      "why": "只允许浴血老兵本激活改用另一分支兵法（兵法选项层，射击效果由标记光资源承载）。"
+    },
+    {
+      "name_en": "Drone Controller",
+      "why": "只加无人机移动与使拯救协议计谋 0CP（费用层，已记于 saviour-protocols 备注）。"
+    },
+    {
+      "name_en": "REMOTE PILOT",
+      "why": "给无人机一次免费行动（移动不超过 2 寸），射击次数不建模。"
+    },
+    {
+      "name_en": "SYSTEM JAM",
+      "why": "只减目标 APL 1（APL 增减只列不算）。"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加友军 APL 1（APL 增减只列不算）。"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "免死保 1 血并给免费冲刺，不改射击骰与伤害数值。"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "只回血。"
+    },
+    {
+      "name_en": "Analyse (MB3 RECON)",
+      "why": "只增加标记光指示物获得量（标记资源层）；选派层数值由 markerlight_tokens 资源直接询问。"
+    },
+    {
+      "name_en": "High-intensity Markerlight (MV7)",
+      "why": "只使标记光行动改挂两枚指示物（标记资源层）。"
+    },
+    {
+      "name_en": "Drone（五种变体）",
+      "why": "限定特工可执行的行动类型与标识控制 APL 视作值，不改射击序列数值。"
+    },
+    {
+      "name_en": "Grav-inhibitor (MV33)",
+      "why": "只改敌军移动距离与近战命中恶化（移动/近战层）。"
+    },
+    {
+      "name_en": "RECON SWEEP",
+      "why": "只给免费冲刺行动（移动层）。"
+    },
+    {
+      "name_en": "A WORTHY CAUSE",
+      "why": "只给免费任务行动。"
+    },
+    {
+      "name_en": "POINT-BLANK FUSILLADE",
+      "why": "近战反击时用远程武器当近战武器（对刀计算器未验收，不建）；其引用的 BONDED 近战分支同样不建。"
+    },
+    {
+      "name_en": "HIGH-INTENSITY MARKERLIGHT（装备）",
+      "why": "只使标记光行动改挂两枚指示物（标记资源层，选派走装备四选）。"
+    },
+    {
+      "name_en": "PHOTON GRENADE（装备）",
+      "why": "命中 3+ 才减目标移动 2 寸（移动层）。待定 R2-2：勘误记录另有『且不能执行冲刺行动』，现行正文无此句。"
+    },
+    {
+      "name_en": "ORBITAL SURVEY UPLINK（装备）",
+      "why": "只改标记光的挂光目标选择（标记资源层，选派走装备四选；与高强度标记光/分析不叠加）。"
+    }
+  ]
+}

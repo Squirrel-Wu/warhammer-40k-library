@@ -1,0 +1,829 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "hunter-clade",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则（教义条令）无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "hunter-clade:protector-optimisation",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Doctrina Imperatives — Protector Optimisation",
+        "name_zh": "教义条令：保护者优化",
+        "anchor": "kt_data/teams/hunter-clade.json#/faction_rules/0"
+      },
+      "text_en": "Protector Imperative Optimisation: Friendly HUNTER CLADE operatives’ ranged weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "执行射击动作时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "doctrina_imperative",
+        "name": "protector",
+        "prompt": "本转折点的教义条令选的是〈保护者〉吗？（其贬抑只恶化近战命中，不影响射击）"
+      },
+      "notes": "教义条令＝战略诡计：效果持续到下一战略阶段就绪步骤，每个战略诡计每转折点限一次。战前还须选一项主模式（每场一次、选择主模式条令时可忽略其贬抑——保护者贬抑只涉近战，与本条无关）。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "hunter-clade:conqueror-deprecation",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Doctrina Imperatives — Conqueror Deprecation",
+        "name_zh": "教义条令：征服者贬抑",
+        "anchor": "kt_data/teams/hunter-clade.json#/faction_rules/0"
+      },
+      "text_en": "Conqueror Imperative Optimisation: Friendly HUNTER CLADE operatives’ melee weapons have the Ceaseless weapon rule. Deprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives’ ranged weapons by 1. This isn’t cumulative with being injured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": -1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "执行射击动作时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "doctrina_imperative",
+        "name": "conqueror",
+        "prompt": "本转折点的教义条令选的是〈征服者〉吗（贬抑：远程武器命中恶化 1；若它是主模式且选择忽略贬抑则本条不适用）？"
+      },
+      "notes": "对己方的减益：远程武器命中恶化 1，登记为 hit_improve 负值（引擎命中值下限 2+）。原文明示不与重创叠加（射手已重创时恶化合计仍为 1）。操作口径：本条适用时不传 --flags injured 即等价不叠加（重创恶化已由核心规则计入）；两旗标同传时引擎会双计（攻方负 hit_improve 无 not_cumulative_with_injured 标志，已知程序层缺口）。其优化只给近战武器不懈（近战不建模）。"
+    },
+    {
+      "id": "hunter-clade:bulwark-optimisation",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Doctrina Imperatives — Bulwark Optimisation",
+        "name_zh": "教义条令：壁垒优化",
+        "anchor": "kt_data/teams/hunter-clade.json#/faction_rules/0"
+      },
+      "text_en": "Bulwark Imperative Optimisation: Normal Dmg of 3 or more inflicts 1 less damage on friendly HUNTER CLADE operatives.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "结算防御骰时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "doctrina_imperative",
+        "name": "bulwark",
+        "prompt": "本转折点的教义条令选的是〈壁垒〉吗？（其贬抑只减移动 1 寸，不影响射击）"
+      },
+      "notes": "每颗普伤≥3 的骰各减 1（scope each，不限次）；近战同享，近战分支不建模。引擎按武器面板普伤≥3 判定触发。"
+    },
+    {
+      "id": "hunter-clade:aggressor-deprecation",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Doctrina Imperatives — Aggressor Deprecation",
+        "name_zh": "教义条令：侵略者贬抑",
+        "anchor": "kt_data/teams/hunter-clade.json#/faction_rules/0"
+      },
+      "text_en": "Aggressor Imperative Optimisation: Add 1\" to the Move stat of friendly HUNTER CLADE operatives. Deprecation: Worsen the Save stat of friendly HUNTER CLADE operatives by 1.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "被射击结算豁免时",
+      "choice": {
+        "group": "doctrina_imperative",
+        "name": "aggressor",
+        "prompt": "本转折点的教义条令选的是〈侵略者〉吗（贬抑：豁免恶化 1）？"
+      },
+      "notes": "对己方的减益：豁免恶化 1——词表守方键 save_add 只取正改善（多条取 max），负值无效，引擎未建模豁免恶化（见回报『词表表达不了的效果』）；affects: non_damage 只列提示。其优化只加移动 1 寸。"
+    },
+    {
+      "id": "hunter-clade:omnissiahs-imperative-protector",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "OMNISSIAH’S IMPERATIVE — Protector",
+        "name_zh": "欧姆尼赛亚条令：保护者",
+        "anchor": "kt_data/teams/hunter-clade.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows:\n• Protector: This operative’s ranged weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（控制规程可 0CP）"
+      },
+      "timing": "该特工激活中，或被射击的掷攻击骰步骤结束时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "omnissiahs_imperative",
+        "name": "protector",
+        "prompt": "本转折点是否对该特工使用〈欧姆尼赛亚条令〉（其当前条令为保护者）？"
+      },
+      "notes": "按该特工当前条令附加规则（全队条令或指令超驰改选的条令）；持续到下一战略阶段就绪步骤。严酷＝无暴成时 1 颗普成升暴。可在掷攻/防骰后、或保留/重掷前后使用（时点宽松）。"
+    },
+    {
+      "id": "hunter-clade:omnissiahs-imperative-bulwark",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "OMNISSIAH’S IMPERATIVE — Bulwark",
+        "name_zh": "欧姆尼赛亚条令：壁垒",
+        "anchor": "kt_data/teams/hunter-clade.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows:\n• Protector: This operative’s ranged weapons have the Severe weapon rule.\n• Conqueror: Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent).\n• Bulwark: Improve this operative’s Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative’s Save stat is changed immediately (this takes precedence over the core rules).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（控制规程可 0CP）"
+      },
+      "timing": "被射击的掷攻击骰步骤结束时",
+      "duration": "turning_point",
+      "choice": {
+        "group": "omnissiahs_imperative",
+        "name": "bulwark",
+        "prompt": "本转折点是否对该特工使用〈欧姆尼赛亚条令〉（其当前条令为壁垒）？"
+      },
+      "notes": "豁免改善 1；另有『收集并掷一颗额外防御骰』——词表无守方加骰键，只列不算。若在本射击行动期间使用，豁免立即改变（先于核心规则）——时点由调用方处理。征服者分支（额外结算一颗攻击骰）只涉近战，不建模。"
+    },
+    {
+      "id": "hunter-clade:debilitating-irradiation",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DEBILITATING IRRADIATION",
+        "name_zh": "致衰辐射",
+        "anchor": "kt_data/teams/hunter-clade.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly HUNTER CLADE VANGUARD operative, if that enemy operative is under the effects of the Rad-Saturation rule (see VANGUARD operatives), subtract 1 from the Normal Dmg stat of its weapons (to a minimum of 3).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["VANGUARD"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_within_2_of_vanguard",
+          "prompt": "射击的敌方特工是否在任一友方先锋（VANGUARD）2 寸内（处于辐射饱和效果下）？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算防御骰时",
+      "duration": "turning_point",
+      "notes": "战略计谋：持续本转折点。『处于辐射饱和规则效果下』＝敌射手在任一友方先锋 2 寸内（原文无可见要求）。普伤属性减 1、下限 3：按面板口径即普伤≥4 的骰各减 1。近战分支不建模。"
+    },
+    {
+      "id": "hunter-clade:neurostatic-interference",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "NEUROSTATIC INTERFERENCE",
+        "name_zh": "神经干扰",
+        "anchor": "kt_data/teams/hunter-clade.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an enemy operative within 6\" of a friendly HUNTER CLADE INFILTRATOR operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_within_6_of_infiltrator",
+          "prompt": "射击的敌方特工是否在任一友方渗透者（SICARIAN INFILTRATOR）6 寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "敌方射击时",
+      "duration": "turning_point",
+      "notes": "战略计谋：持续本转折点（条件按每次射击判定），覆盖该期间敌方全部攻击骰重投。近战/反击分支不建模。"
+    },
+    {
+      "id": "hunter-clade:canticle-elimination",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Canticle of Elimination",
+        "name_zh": "歼灭颂歌",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Whenever a friendly HUNTER CLADE RANGER operative is within 3\" of this operative, that friendly operative’s ranged weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["RANGER"],
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["ALPHA"],
+          "keywords_none": ["VANGUARD"],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "颂歌持有者只有游骑兵阿尔法（官方 RAW 29-32）；数据集带 ALPHA 关键词的还有先锋阿尔法（无此颂歌），friendly_within 谓词只支持关键词、认不出是哪位阿尔法，故以 keywords_none VANGUARD 精确排除（先锋阿尔法是唯一同时带 ALPHA 与 VANGUARD 关键词的特工）。原文无可见要求，friendly_within 谓词含可见性、略严。惩戒＝普成砍穿伤害 +1。"
+    },
+    {
+      "id": "hunter-clade:targeting-protocol",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Targeting Protocol",
+        "name_zh": "照准协议",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/6/abilities/0"
+      },
+      "text_en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hunter-clade:skitarii-ranger-alpha",
+          "hunter-clade:skitarii-ranger-diktat",
+          "hunter-clade:skitarii-ranger-gunner",
+          "hunter-clade:skitarii-ranger-surveyor",
+          "hunter-clade:skitarii-ranger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "did_not_move",
+              "prompt": "该特工本次激活是否没有移动过？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "lethal",
+                "x": 5
+              }
+            ]
+          },
+          "note": "本次激活未移动"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "is_counteraction",
+              "prompt": "这次射击是否为反制行动（如网络反应）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "lethal",
+                "x": 5
+              }
+            ]
+          },
+          "note": "反制行动射击（不受未移动限制）"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "两条件为或（互斥变体，都不成立则无效果）。持有者：游骑兵阿尔法/执政官/枪手/观测员/战士五名。致命 5+＝命中骰掷 5+ 即视同普成（掷前判定）。"
+    },
+    {
+      "id": "hunter-clade:rad-saturation",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Rad-Saturation",
+        "name_zh": "辐射饱和",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_within_2_of_vanguard",
+          "prompt": "射击的敌方特工是否在任一友方先锋（VANGUARD）2 寸内？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方射击时",
+      "notes": "对被该敌军射击的任何己方特工生效（原文无可见要求）。原文明示不与重创叠加（射手已重创时恶化合计仍为 1）。操作口径：本条适用时不传 --flags injured 即等价不叠加（重创恶化已由核心规则计入）；两旗标同传时引擎会双计（守方条目带不了 ignore_injured，已知程序层缺口）。近战同享，近战分支不建模。"
+    },
+    {
+      "id": "hunter-clade:canticle-glow",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Canticle of the Glow",
+        "name_zh": "辐光颂歌",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is within 3\" of this operative, if it’s under the effects of the Rad-Saturation rule, also subtract 1 from the Atk stat of that enemy operative’s weapons.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_within_2_of_vanguard",
+          "prompt": "射击的敌方特工是否在任一友方先锋（VANGUARD）2 寸内（处于辐射饱和效果下）？"
+        },
+        {
+          "k": "custom",
+          "name": "attacker_within_3_of_vanguard_alpha",
+          "prompt": "射击的敌方特工是否在先锋阿尔法（辐光颂歌持有者）3 寸内？"
+        }
+      ],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方射击时",
+      "notes": "减 1 的是武器攻击属性（攻击骰数，最低留 1 颗）；前提即处于辐射饱和效果下（敌射手在任一友方先锋 2 寸内，原文无可见要求）。近战同享，近战分支不建模。"
+    },
+    {
+      "id": "hunter-clade:wasteland-stalker",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Wasteland Stalker",
+        "name_zh": "废土追猎者",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hunter-clade:sicarian-ruststalker-princeps",
+          "hunter-clade:sicarian-ruststalker-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "与制高点的掩体豁免改善不叠加。"
+    },
+    {
+      "id": "hunter-clade:refractor-field",
+      "source": {
+        "type": "equipment",
+        "name_en": "REFRACTOR FIELD",
+        "name_zh": "反射力场",
+        "anchor": "kt_data/teams/hunter-clade.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly HUNTER CLADE operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击的掷防御骰步骤开始时（效果至该序列结束）",
+      "choice": {
+        "group": "equipment",
+        "name": "REFRACTOR FIELD",
+        "prompt": "是否选派了〈反射力场〉？"
+      },
+      "notes": "装备四选之一。原文只压 Piercing 的 x（穿刺 2→1、穿刺 1→无效），不动 Piercing Crits；词表 attacker_pierce_worsen 同时压穿刺与穿暴（最低 0），略宽于原文——对带穿暴的武器行内数值偏守方，待词表增补精确键（同 shield-generator-pierce／auto-ferric-supplication 口径）。"
+    },
+    {
+      "id": "hunter-clade:shroudpsalm",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Canticle of Shroudpsalm",
+        "name_zh": "圣罩颂歌",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever a friendly HUNTER CLADE INFILTRATOR operative is within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["INFILTRATOR"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "within_3_of_shroudpsalm_princeps",
+          "prompt": "被射的渗透者是否在渗透者阿尔法（圣罩颂歌持有者）3 寸内？"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方选择可选目标时",
+      "notes": "可选目标合法性：优先于一切其他规则（含索敌、制高点地形），唯一例外是射手在其 2 寸内仍可选。合法性层只列不算。"
+    },
+    {
+      "id": "hunter-clade:control-protocol",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Control Protocol",
+        "name_zh": "控制规程",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/0/abilities/2"
+      },
+      "text_en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hunter-clade:sicarian-ruststalker-princeps",
+          "hunter-clade:sicarian-infiltrator-princeps",
+          "hunter-clade:skitarii-ranger-alpha",
+          "hunter-clade:skitarii-vanguard-alpha"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随每次指令超驰使用）"
+      },
+      "timing": "使用指令超驰交火计谋时",
+      "notes": "费用层：使〈指令超驰〉对被指定的特工为 0CP（条件：该特工对持规程者可见）；计谋效果见 hunter-clade:command-override。"
+    },
+    {
+      "id": "hunter-clade:command-override",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COMMAND OVERRIDE",
+        "name_zh": "指令超驰",
+        "anchor": "kt_data/teams/hunter-clade.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when you activate a friendly HUNTER CLADE operative. Select a DOCTRINA IMPERATIVE for that operative to have instead of its current one (if any) until the Ready step of the next Strategy phase.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（控制规程可 0CP）"
+      },
+      "timing": "激活一名猎手支队特工时",
+      "notes": "为该特工改选教义条令（持续到下一战略阶段就绪步骤）。程序无按特工维度的选择：全队教义条目只认一组 choice 名；如需为个别特工按指令超驰改判，须分别跑两次（改选前／后）或等程序支持按特工点名（交主会话分诊）。控制规程（4 名王子／阿尔法）可使其 0CP。"
+    },
+    {
+      "id": "hunter-clade:spot-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/8/abilities/1"
+      },
+      "text_en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hunter-clade:skitarii-ranger-surveyor",
+          "hunter-clade:skitarii-vanguard-surveyor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（1AP 支持独特动作，可重复执行；标记持续到转折点结束；不能在敌方控制范围内执行）"
+      },
+      "timing": "观测员执行侦测独特行动时",
+      "notes": "前置动作条目（affects: non_damage）：标记效果由 hunter-clade:spot-effect 承载（经 setup 关联）；支持动作，不在控制范围内才能执行。"
+    },
+    {
+      "id": "hunter-clade:spot-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/hunter-clade.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "spotted",
+          "prompt": "目标是否被观测员侦测标记（本转折点）？"
+        },
+        {
+          "k": "friendly_within",
+          "keywords_any": ["SURVEYOR"],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "hunter-clade:spot-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被侦测的目标时",
+      "duration": "turning_point",
+      "notes": "射手须在观测员 3 寸内；索敌（轻型）＋目标不能被遮挡。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Doctrina Imperatives — Protector Deprecation",
+      "why": "只恶化近战武器命中 1（对刀不验收）。"
+    },
+    {
+      "name_en": "Doctrina Imperatives — Conqueror Optimisation",
+      "why": "只给近战武器不懈（对刀不验收）。"
+    },
+    {
+      "name_en": "Doctrina Imperatives — Bulwark Deprecation",
+      "why": "只减移动 1 寸（移动层）。"
+    },
+    {
+      "name_en": "Doctrina Imperatives — Aggressor Optimisation",
+      "why": "只加移动 1 寸（移动层）。"
+    },
+    {
+      "name_en": "Doctrina Imperatives — Neutral",
+      "why": "优化与贬抑均为无（无效果）。"
+    },
+    {
+      "name_en": "Canticle of Destruction",
+      "why": "只在近战时首砍穿加 1 伤（对刀不验收）。"
+    },
+    {
+      "name_en": "SCOUTING PROTOCOL",
+      "why": "只给免费冲刺行动（移动层）。"
+    },
+    {
+      "name_en": "ACCELERANT AGENTS",
+      "why": "只加近战行动次数（两次近战，对刀不验收）。"
+    },
+    {
+      "name_en": "CONTROL EDICT",
+      "why": "只改激活顺序（双人先后激活）；射击数值不变。"
+    },
+    {
+      "name_en": "SCRAPCODE OVERLOAD",
+      "why": "只改标识控制判定的敌方 APL 视作值（标识层）。"
+    },
+    {
+      "name_en": "EXTREMIS MIND-LINK",
+      "why": "只使控制律令 0CP 并改为同时激活（费用/激活层，选派走装备四选）。"
+    },
+    {
+      "name_en": "RAD BOMBARDMENT",
+      "why": "只减 APL 与造 D3 直接伤害（非射击序列；APL 增减只列不算），选派走装备四选。"
+    },
+    {
+      "name_en": "REDUNDANCY SYSTEMS",
+      "why": "只回血，选派走装备四选。"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加友军 APL 1（APL 增减只列不算）。"
+    },
+    {
+      "name_en": "流电步枪（Galvanic rifle）穿暴 1",
+      "why": "数据卡武器词条（Piercing Crits 1），已在 kt_data 武器面板中，无需登记。"
+    }
+  ]
+}

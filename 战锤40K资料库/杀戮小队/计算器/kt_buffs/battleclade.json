@@ -1,0 +1,482 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "battleclade",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则（智慧圈网络）无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "battleclade:omniscanner-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OMNISCANNER",
+        "name_zh": "全知扫描仪",
+        "anchor": "kt_data/teams/battleclade.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Select one enemy operative visible to or within 8\" of this operative to gain one of your Omniscanner tokens. Whenever a friendly BATTLECLADE operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Omniscanner tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "battleclade:technoarcheologist"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（原文未写每名目标的指示物上限）"
+      },
+      "timing": "考古学家执行全知扫描仪独特行动时",
+      "notes": "前置动作条目（affects: non_damage）：挂全知扫描仪指示物（目标须对其可见或在 8 寸内；不能在敌方控制范围内执行）；射击效果由 battleclade:omniscanner-ceaseless 承载（经 setup 关联，效果只看『有一枚』）。"
+    },
+    {
+      "id": "battleclade:omniscanner-ceaseless",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OMNISCANNER",
+        "name_zh": "全知扫描仪",
+        "anchor": "kt_data/teams/battleclade.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Whenever a friendly BATTLECLADE operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Omniscanner tokens, that friendly operative’s weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "omniscanner",
+          "prompt": "目标身上是否有我方全知扫描仪指示物？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "setup": "battleclade:omniscanner-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击带全知扫描仪指示物的目标时",
+      "notes": "不懈＝重投失败面中计数最大那一面的全部骰。近战/反击分支不建模。"
+    },
+    {
+      "id": "battleclade:achillan-eye",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Achillan Eye",
+        "name_zh": "阿基里安之眼",
+        "anchor": "kt_data/teams/battleclade.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever a friendly BATTLECLADE operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Saturate weapon rule. This rule has no effect if this operative is within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_visible_to_auto_proxy",
+          "prompt": "被射的敌军是否对自动代理奴工（阿基里安之眼持有者）可见？"
+        },
+        {
+          "k": "custom",
+          "name": "auto_proxy_not_in_control_range",
+          "prompt": "自动代理奴工是否不在任何敌方特工的控制范围内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "常驻光环：只要自动代理奴工对该敌军可见且自身不在敌方控制范围内，全队任何人射该敌军都获得饱和（原文无距离限制，仅可见性）。"
+    },
+    {
+      "id": "battleclade:gaze-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "GAZE OF THE OMNISSIAH",
+        "name_zh": "欧姆尼赛亚的注视",
+        "anchor": "kt_data/teams/battleclade.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly BATTLECLADE operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "battleclade:auto-proxy-servitor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（1AP 支持独特动作，可重复执行；标记持续到转折点结束；不能在敌方控制范围内执行）"
+      },
+      "timing": "自动代理奴工执行欧姆尼赛亚的注视独特行动时",
+      "notes": "前置动作条目（affects: non_damage）：标记效果由 battleclade:gaze-effect 承载（经 setup 关联）；不能在敌方控制范围内执行。"
+    },
+    {
+      "id": "battleclade:gaze-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "GAZE OF THE OMNISSIAH",
+        "name_zh": "欧姆尼赛亚的注视",
+        "anchor": "kt_data/teams/battleclade.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Until the end of the turning point, whenever a friendly BATTLECLADE operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "gaze",
+          "prompt": "目标是否被欧姆尼赛亚的注视标记（本转折点）？"
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "battleclade:gaze-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被注视标记的目标时",
+      "duration": "turning_point",
+      "notes": "索敌（轻型）＝选目标时对方不能借轻型地形作掩体（合法性层，不剥掩体豁免）；另加目标不能被遮挡。"
+    },
+    {
+      "id": "battleclade:noospheric-possession",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "NOOSPHERIC POSSESSION",
+        "name_zh": "智慧圈操控",
+        "anchor": "kt_data/teams/battleclade.json#/ploys/strategy/0"
+      },
+      "text_en": "SUPPORT. Whenever a friendly BATTLECLADE SERVITOR operative is within 6\" of a friendly BATTLECLADE AUTO-PROXY or BATTLECLADE SERVITOR UNDERSEER operative, that friendly SERVITOR operative’s weapons have the Accurate 1 weapon rule. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control your Comms Device marker to add 3\" to its distance requirement for this rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["SERVITOR"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["AUTO-PROXY", "SERVITOR UNDERSEER"],
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "duration": "turning_point",
+      "notes": "战略计谋（支持关键词）：持续本转折点。奴工 6 寸内有自动代理或奴工监工时其武器获精准 1（原文无可见要求，friendly_within 谓词含可见性、略严）；通用装备通讯装置只对从其计量距离的一方加 3 寸（距离几何，场景层处理）。精准 1＝最多 1 颗攻骰不掷直留普成。"
+    },
+    {
+      "id": "battleclade:duty-of-reclamation",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DUTY OF RECLAMATION",
+        "name_zh": "回收使命",
+        "anchor": "kt_data/teams/battleclade.json#/ploys/strategy/1"
+      },
+      "text_en": "Once per action, you can use the Command Re-roll firefight ploy for 0CP if the attack or defence dice was rolled for a friendly BATTLECLADE operative that contests an objective marker or one of your mission markers.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "operative_contests_marker",
+          "prompt": "掷骰的战斗支队特工是否正在争夺一个目标标识或你的任务标识？"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（启用后每次行动一次指挥重掷 0CP）"
+      },
+      "timing": "掷攻击/防御骰时",
+      "notes": "本计谋本身按核心规则收 1CP（未写费用计谋一律 1CP，core_rules RAW 655）；其效果是使指挥重掷对争夺标识的特工为 0CP（每次行动一次）；重掷效果本身见 universal:command-reroll-attack／universal:command-reroll-defence。"
+    },
+    {
+      "id": "battleclade:incantation-iron-soul",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "INCANTATION OF THE IRON SOUL",
+        "name_zh": "铁魂咒语",
+        "anchor": "kt_data/teams/battleclade.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on a friendly BATTLECLADE operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "4+"
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算伤害时（每颗符合条件的骰掷一颗 D6）",
+      "duration": "turning_point",
+      "notes": "战略计谋：持续本转折点。普伤或暴伤≥3 的每颗骰各掷 D6、4+ 减 1 伤（chance 4+）。"
+    },
+    {
+      "id": "battleclade:auto-ferric-supplication",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "AUTO-FERRIC SUPPLICATION",
+        "name_zh": "自动钢化祈祷",
+        "anchor": "kt_data/teams/battleclade.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly BATTLECLADE TECH-PRIEST operative, at the start of the Roll Attack Dice step. Until the end of the sequence, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["TECH-PRIEST"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰步骤开始时（效果至该序列结束）",
+      "ambiguity": true,
+      "notes": "两读：①原文『ignore the Piercing weapon rule』为通用措辞——全库惯例按附录口径把 Piercing Crits 视为 Piercing 词条下的变体，剥 Piercing 即连穿暴一起剥（本登记采此读，effect 用 ignore_pierce）；②按规则名逐字读则只剥穿刺 x、保留穿暴（词表无精确键）。待 FAQ/词表增补精确键。"
+    },
+    {
+      "id": "battleclade:servile-surrogacy",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SERVILE SURROGACY",
+        "name_zh": "奴仆盾牌",
+        "anchor": "kt_data/teams/battleclade.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when a friendly BATTLECLADE TECH-PRIEST operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one friendly BATTLECLADE SERVITOR operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that SERVITOR operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that SERVITOR operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "己方技术祭司被选为射击目标时",
+      "notes": "改换目标：改为 3 寸内对该技术祭司可见的一名奴工成为合法目标（掩体/遮挡状态按原目标承接；爆炸或洪流武器无效；近战分支按控制范围视作，对刀不建模）。合法性层只列不算（换目标后的几何由场景层传参）。"
+    },
+    {
+      "id": "battleclade:network-override",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "NETWORK OVERRIDE",
+        "name_zh": "网络覆盖",
+        "anchor": "kt_data/teams/battleclade.json#/operatives/5/abilities/1"
+      },
+      "text_en": "SUPPORT. Select one friendly BATTLECLADE SERVITOR operative within 6\" of either this operative or a friendly BATTLECLADE AUTO-PROXY operative to immediately NETWORK COUNTERACT (you don’t have to TRANSFER POWER to do so) or perform a free Dash action. Continue this operative’s activation after doing so. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker. This operative can perform this action twice during its activation, but it must select a different friendly operative each time and it cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "battleclade:servitor-underseer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每次激活至多两次（每次须选不同友军）"
+      },
+      "timing": "奴工监工激活中执行网络覆盖独特行动时",
+      "notes": "免费行动可为射击（经网络反应：免费 1AP 行动、移动不超过 2 寸；也可直接选免费冲刺）；词表无额外射击次数键，射击次数不建模。支持关键词：可不在监工激活时使用（监工激活中执行本动作、其中断续激活）。"
+    },
+    {
+      "id": "battleclade:network-counteract",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Noospheric Network — NETWORK COUNTERACT",
+        "name_zh": "智慧圈网络：网络反应",
+        "anchor": "kt_data/teams/battleclade.json#/faction_rules/0"
+      },
+      "text_en": "Once during each friendly BATTLECLADE SERVITOR operative’s activation, before or after it performs an action, you can spend 1AP to TRANSFER POWER.\nAfter that activation, you can NETWORK COUNTERACT with one other friendly BATTLECLADE SERVITOR operative before your opponent activates. Whenever you NETWORK COUNTERACT with a friendly operative, first select its order. It can then perform a 1AP action for free, but cannot move more than 2\" during that action. Once it’s done so, your opponent then activates as normal.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["SERVITOR"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每名奴工每次激活限一次传输能量（1AP）；每名奴工每转折点限一次网络反应"
+      },
+      "timing": "奴工激活后、对手激活前",
+      "notes": "网络反应＝免费 1AP 行动（可为射击）＋移动不超过 2 寸＋先选命令；词表无额外射击次数键，射击次数不建模。前提：任一奴工激活中花 1AP 传输能量（网络覆盖可免传输直接网络反应），传输能量的那次激活之后、对手激活前进行。同一奴工网络反应后本转折点不能再网络反应或反击；不同奴工可在不同激活后各反应一次。APL 低于 2 不能传输能量或网络反应。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Seeker of Divine Arcana",
+      "why": "改令＋免费行动（后撤/重新部署/任务等）属移动与命令层；其中的免费全知扫描仪行动属标记资源层（射击效果见 battleclade:omniscanner-ceaseless），首转折点重新部署限一次（与秘密伪装联动）。"
+    },
+    {
+      "name_en": "BREACH",
+      "why": "放置突破标记使薄地形视为通行地形（移动层）。"
+    },
+    {
+      "name_en": "DATACORONAL ACCUMULATOR",
+      "why": "只掷 D3 挣 1CP（费用经济层）。"
+    },
+    {
+      "name_en": "Mechanosuture Array",
+      "why": "免死保 1 血并给免费冲刺，不改射击骰与伤害数值。"
+    },
+    {
+      "name_en": "EXPEDIENT REPAIR",
+      "why": "只回血。"
+    },
+    {
+      "name_en": "SYSTEM EXORCISM",
+      "why": "清除对手施加的规则效果/属性变化（如 −1APL、禁行动），不改射击数值本身（个案由场景层处理）。官方比对 R1 待定：勘误记录末句另有『或移除你对其施加的 −1APL』限制，现行正文无——正文与勘误记录矛盾。数据集 faq 六条官方问答均涉本计谋/网络反应（多重相同指示物全移除、区域光环效果不受影响、可在『即将激活』规则序中打断对手规则等），不涉射击序列数值。"
+    },
+    {
+      "name_en": "REMOTE ACCESS",
+      "why": "只放宽任务行动与舱口行动的标记/入口要求（任务层）。官方问答：不允许在 4 寸内放置标识。"
+    },
+    {
+      "name_en": "PRIORITISED ACQUISITION",
+      "why": "标识控制 APL 视作值与近战武器攻击加值（标识层/近战，对刀不验收）。"
+    },
+    {
+      "name_en": "COVERT GUISES",
+      "why": "只给免费重新部署行动（移动层，选派走装备四选）。"
+    },
+    {
+      "name_en": "ELECTROMANTIC CAPACITORS",
+      "why": "只给近战武器震撼与（反击时）严酷（对刀不验收），选派走装备四选。"
+    },
+    {
+      "name_en": "CONCEALED APPARATUS",
+      "why": "武器选型层（每场一次换用未选的武器选项），不改射击序列数值；所选武器面板见数据卡。"
+    },
+    {
+      "name_en": "NEUROCYCLIC RESERVE CELLS",
+      "why": "只使传输能量 0AP（费用层，选派走装备四选）。官方比对 R2 待定：勘误记录改为『0AP 但该激活不能执行射击或近战行动』且引文首句疑为秘密伪装复制粘贴残留，现行正文无此限制——含义差异（本队火力节奏），如按勘误需在选派该装备时禁传输能量后的射击。"
+    }
+  ]
+}
