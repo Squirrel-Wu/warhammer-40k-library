@@ -465,6 +465,60 @@ class Resolver:
         raise CalcError("查不到队短 ID「%s」。最接近的 5 个：%s"
                         % (q, "、".join(pretty) or "（无）"))
 
+    def resolve_weapon(self, op, q):
+        ws = [w for w in op.get("weapons", []) if w.get("kind") == "ranged"]
+        if not ws:
+            raise CalcError("特工 %s 没有远程武器" % (op.get("id"),))
+        ql = (q or "").strip().lower()
+        if not ql:
+            raise CalcError("武器名为空")
+        if ql.isdigit() and 1 <= int(ql) <= len(ws):
+            return ws[int(ql) - 1]
+
+        def _norm(x):
+            # 空格 / 连字符 / 下划线统一为连字符
+            return re.sub(r"[\s_\-]+", "-", (x or "").lower()).strip("-")
+
+        def _noparen(x):
+            return x.replace("(", "").replace(")", "")
+
+        qn = _norm(ql)
+        qn_np = _noparen(qn)
+        qwords = [t for t in qn_np.split("-") if t]
+        forms = []
+        for w in ws:
+            f_ = _norm(w["name"]["en"])
+            forms.append((f_, _noparen(f_), w))
+        exact = [w for f_, np_, w in forms if f_ == qn or np_ == qn_np]
+        if len(exact) == 1:
+            return exact[0]
+        pref = _uniq([w for f_, np_, w in forms
+                      if f_.startswith(qn) or np_.startswith(qn_np)])
+        if len(pref) == 1:
+            return pref[0]
+        sub = _uniq([w for f_, np_, w in forms
+                     if qn in f_ or qn_np in np_])
+        if len(sub) == 1:
+            return sub[0]
+        # 逐词：查询的每个词都要在武器名的某个词上有前缀/子串命中
+        toks_by_w = []
+        for f_, np_, w in forms:
+            toks_by_w.append((w, [t for t in np_.split("-") if t]))
+        wm = _uniq([w for w, toks in toks_by_w
+                    if qwords and all(any(t.startswith(qw) or qw in t
+                                          for t in toks) for qw in qwords)])
+        if len(wm) == 1:
+            return wm[0]
+        # 回落：通用装备的武器（手雷等），标记 _source=universal
+        uws = _uniq([w for w in universal_weapons()
+                     if qn_np in _noparen(_norm(w["name"]["en"]))])
+        if len(uws) == 1:
+            return uws[0]
+        names = ["%d=%s" % (i + 1, w["name"]["en"]) for i, w in enumerate(ws)]
+        raise CalcError("查不到武器「%s」。短名可用空格、连字符或下划线分隔"
+                        "（如 hot-shot_lasgun ≡ \"hot-shot lasgun\"）。"
+                        "可选（序号=名称）：%s" % (q, "；".join(names)))
+
     def resolve_op(self, team, q):
         ops = team["operatives"]
         ql = (q or "").strip().lower()
@@ -503,51 +557,6 @@ class Resolver:
         raise CalcError("查不到特工短名「%s」。最接近的 5 个：%s"
                         % (q, "、".join(pretty) or "（无）"))
 
-    def resolve_weapon(self, op, q):
-        ws = [w for w in op.get("weapons", []) if w.get("kind") == "ranged"]
-        if not ws:
-            raise CalcError("特工 %s 没有远程武器" % (op.get("id"),))
-        ql = (q or "").strip().lower()
-        if not ql:
-            raise CalcError("武器名为空")
-        if ql.isdigit() and 1 <= int(ql) <= len(ws):
-            return ws[int(ql) - 1]
-        # 分隔符归一：空格 / 连字符 / 下划线可混用（hot-shot_lasgun ≡ "hot-shot lasgun"）
-        qn = re.sub(r"[\s_\-]+", "-", ql).strip("-")
-        nfull = [(re.sub(r"[\s_\-]+", "-", (w["name"]["en"] or "").lower()).strip("-"), w)
-                 for w in ws]
-        exact = [w for nf, w in nfull if nf == qn]
-        if len(exact) == 1:
-            return exact[0]
-        pref = _uniq([w for nf, w in nfull if nf.startswith(qn)])
-        if len(pref) == 1:
-            return pref[0]
-        sub = _uniq([w for nf, w in nfull if qn in nf])
-        if len(sub) == 1:
-            return sub[0]
-        # 逐词前缀/子串（归一后）
-        pair = []
-        for nf, w in nfull:
-            for t in nf.split("-"):
-                if t:
-                    pair.append((t, w))
-        pref = _uniq([w for t, w in pair if t.startswith(ql)])
-        if len(pref) == 1:
-            return pref[0]
-        sub = _uniq([w for t, w in pair if ql in t])
-        if len(sub) == 1:
-            return sub[0]
-        # 回落：通用装备的武器（手雷等），标记 _source=universal
-        uws = _uniq([w for w in universal_weapons()
-                     if qn in re.sub(r"[\s_\-]+", "-", (w["name"]["en"] or "").lower())])
-        if len(uws) == 1:
-            return uws[0]
-        names = ["%d=%s" % (i + 1, w["name"]["en"]) for i, w in enumerate(ws)]
-        raise CalcError("查不到武器「%s」。短名可用空格、连字符或下划线分隔"
-                        "（如 hot-shot_lasgun ≡ \"hot-shot lasgun\"）。"
-                        "可选（序号=名称）：%s" % (q, "；".join(names)))
-
-
 _UNIVERSAL_W_CACHE = []
 
 
@@ -577,11 +586,10 @@ def universal_weapons():
     return out
 
 
-# ==========================================================================
-# 战况上下文（未提供＝None＝未知，不替用户假设）
-# ==========================================================================
 
 class Ctx:
+    """战况上下文。未提供的开关一律 None＝未知，不替用户假设。"""
+
     def __init__(self, a):
         self.atk_q = a.atk
         self.wpn_q = a.wpn
@@ -1379,14 +1387,17 @@ def legality_check(panel, ac, ctx, dc=None):
     caic = (dc or {}).get("counts_as_in_cover") if dc else None
     eff_cover = bool(ic) or caic is not None
     eff_terrain = ctx.cover if ic else caic
+    seek_any = bool(ac["seek"]) or panel.seek
+    seek_light_any = bool(ac["seek_light"]) or panel.seek_light
     if conceal is True and eff_cover:
-        if not (ac["can_shoot_concealed"] or ac["seek"]
-                or (ac["seek_light"] and eff_terrain == "light")
+        if not (ac["can_shoot_concealed"] or seek_any
+                or (seek_light_any and eff_terrain == "light")
                 or (ctx.vantage is True and ctx.lower_by is not None
                     and ctx.lower_by >= 2 and eff_terrain == "light")
                 or (ctx.within is not None and ctx.within <= 2)):
-            how = ("让目标转交战命令或离开掩体；或获得索敌／索敌（轻型）（仅轻型地形）；"
-                   "或攻方在制高点且目标低 2 寸以上（仅轻型地形）；或贴近至 2 寸内")
+            how = ("让目标转交战命令或离开掩体；或武器/条目获得索敌（任意地形）或"
+                   "索敌（轻型）（仅轻型地形）；或攻方在制高点且目标低 2 寸以上"
+                   "（仅轻型地形）；或贴近至 2 寸内")
             return "blocked", "目标是隐蔽命令且视为在掩体中＝不可选", how
         return "ok", "", ""
     if conceal is None or eff_cover is None:
@@ -4002,6 +4013,48 @@ def run_selftest():
     for q_ in ("hot-shot_lasgun", "hot_shot_lasgun", "hot-shot lasgun"):
         w_ = r2.resolve_weapon(op_t, q_)
         ok(w_["name"]["en"] == "Hot-shot lasgun", "--wpn 分隔符混用命中（%s）" % q_)
+
+    # ---- 17. 武器面板自带索敌（Seek / Seek Light）的合法性（本轮返修） ----
+    p_sl = parse_panel(_wpn_of("wyrmblade", "kelermorph", 0), {"save": "4+"})
+    p_sk = parse_panel(_wpn_of("celestian-insidiants", "denuncia", 0), {"save": "4+"})
+    ok(p_sl.seek_light and not p_sl.seek, "autostubs 面板带 Seek Light（数据集 rules 基名匹配）")
+    ok(p_sk.seek and not p_sk.seek_light, "Voice of condemnation 面板带裸 Seek")
+    c_wl = _fixture_ctx(atk="wyrm:kelermorph", wpn="autostubs hypersense",
+                        dfn="vsm:marksman", order="conceal", cover="light")
+    c_wh = _fixture_ctx(atk="wyrm:kelermorph", wpn="autostubs hypersense",
+                        dfn="vsm:marksman", order="conceal", cover="heavy")
+    c_we = _fixture_ctx(atk="wyrm:kelermorph", wpn="autostubs hypersense",
+                        dfn="vsm:marksman", order="engage", cover="light")
+    c_wl.by_id = fentries
+    c_wh.by_id = fentries
+    ac0w = compose_attacker([])
+    leg1, _w1, _h1 = legality_check(p_sl, ac0w, c_wl)
+    ok(leg1 == "ok", "① 武器自带 Seek Light：隐蔽+轻掩 → 可选")
+    leg2, _w2, _h2 = legality_check(p_sl, ac0w, c_wh)
+    ok(leg2 == "blocked", "① 武器自带 Seek Light：隐蔽+重掩 → 仍不可选")
+    p_sk2 = parse_panel(_wpn_of("celestian-insidiants", "denuncia", 0), serg)
+    leg3, _w3, _h3 = legality_check(p_sk2, ac0w, c_wh)
+    ok(leg3 == "ok", "② 武器自带 Seek：隐蔽+重掩 → 可选")
+    leg4, _w4, _h4 = legality_check(p_sk2, ac0w, c_wl)
+    ok(leg4 == "ok", "② 武器自带 Seek：隐蔽+轻掩 → 可选")
+    # ③ 索敌不改变掩体豁免数量：隐蔽+轻掩（可选）与交战+轻掩 的常驻数值逐位一致
+    c_wl2 = _fixture_ctx(atk="wyrm:kelermorph", wpn="autostubs hypersense",
+                         dfn="vsm:marksman", order="conceal", cover="light")
+    c_wl2.by_id = {}
+    c_we2 = _fixture_ctx(atk="wyrm:kelermorph", wpn="autostubs hypersense",
+                         dfn="vsm:marksman", order="engage", cover="light")
+    c_we2.by_id = {}
+    res_wl = compute_table(c_wl2, files)
+    res_we = compute_table(c_we2, files)
+    r1, r0 = res_wl["rows"][1], res_we["rows"][1]
+    ok(r1["kill"] is not None and abs(r1["kill"] - r0["kill"]) <= TOL
+       and abs(r1["edmg"] - r0["edmg"]) <= TOL,
+       "③ 索敌（轻型）可选不剥掩体豁免：常驻数值与交战口径逐位一致")
+    kw_probe = dict(p_sk2.base_kwargs())
+    kw_probe.update(scenario_kwargs(c_wl))
+    ok(kw_probe.get("in_cover") is True and not kw_probe.get("cover_saves")
+       and not kw_probe.get("saturate"),
+       "索敌不在引擎参数里剥掩体豁免：在掩体 → 默认保留 1 个掩体豁免（③）")
 
     # ⑦ 输出三处
     # a) 无数值效果的前置动作条目不进数值表
