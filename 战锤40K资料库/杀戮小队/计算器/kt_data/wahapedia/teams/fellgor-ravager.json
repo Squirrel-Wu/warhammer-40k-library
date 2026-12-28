@@ -1,0 +1,1310 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "fellgor-ravager",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/fellgor-ravager/",
+    "fetched": "2026-12-28",
+    "sha256_html": "693368a8fc017134910f2b01fce8d06ca6f03f97f0d430745621853b49b766d6",
+    "html_bytes": 236554,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Fellgor Ravager",
+    "zh": null
+  },
+  "faction": {
+    "en": "Cultists",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "fellgor-ravager:fellgor-ironhorn",
+      "ordinal": 0,
+      "name": {
+        "en": "Fellgor Ironhorn",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "LEADER",
+        "IRONHORN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 11,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Corrupted pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bludgeon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Corrupted chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Call the Attack",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative doesn’t have one of your Frenzy tokens. Select one friendly FELLGOR RAVAGER operative visible to and within 6\" of this operative. That selected operative, and each other friendly FELLGOR RAVAGER operative visible to and within 2\" of it, can immediately perform a free Dash action in an order of your choice.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-deathknell",
+      "ordinal": 1,
+      "name": {
+        "en": "Fellgor Deathknell",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "DEATHKNELL"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bludgeon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative isn’t affected by the marker control bullet point of the Frenzy faction rule. Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "War Gong",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice would inflict Critical Dmg on a friendly FELLGOR RAVAGER operative within 3\" of this operative, if this operative doesn’t have one of your Frenzy tokens, you can choose for that attack dice to inflict Normal Dmg instead.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "GONG KNELL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until this operative is incapacitated (whichever comes first), whenever an operative is shooting this operative, improve this operative’s Save stat by 1.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-fluxbray",
+      "ordinal": 2,
+      "name": {
+        "en": "Fellgor Fluxbray",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "FLUXBRAY"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Triple cleavers",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Blade Whirl",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, if it doesn’t have one of your Frenzy tokens, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "CLEAVER FLURRY",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 2,
+          "text": {
+            "en": "Perform a free Reposition action with this operative. During that action, it can move an additional 2\", and can move within control range of enemy operatives (it cannot begin or end the move there). Inflict D3+1 damage on each enemy operative it moved within control range of (roll separately for each after it’s moved, in the order it moved within control range of them). This operative cannot perform this action while it has a Conceal order.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-gnarlscar",
+      "ordinal": 3,
+      "name": {
+        "en": "Fellgor Gnarlscar",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "GNARLSCAR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic fist",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sagacious",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of this operative’s activation, you can change its order.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "UNCOMPROMISING ATTACK",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Perform a free Fight action with this operative, then perform a free Shoot action with this operative (or vice versa). This operative can perform that Shoot action while within control range of an enemy operative, but if it does, it can and must target an enemy operative within its control range (even if other friendly operatives are within that enemy operative’s control range). You can only select an autopistol for that Shoot action.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-gorehorn",
+      "ordinal": 4,
+      "name": {
+        "en": "Fellgor Gorehorn",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "GOREHORN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Skullcleaver",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Headtaker*"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Headtaker*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Champion",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Fight actions during its activation.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Headtaker",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an operative with this weapon, roll one D3: This operative regains a number of lost wounds equal to the result (unless it has a Frenzy token). Until the end of the battle, add the result to the Critical Dmg stat of this operative’s skullcleaver (to a maximum of 8).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-herd-goad",
+      "ordinal": 5,
+      "name": {
+        "en": "Fellgor Herd-Goad",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "HERD-GOAD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Crackthorn whip (ranged)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 3,
+          "rules": [
+            "Lethal 4+",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Lethal 4+, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Crackthorn whip (melee)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Whip Control",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is visible to and within 3\" of this operative, if this operative isn’t within control range of any other enemy operatives: Subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 1). Your opponent must spend 1 additional AP for that enemy operative to perform the Fall Back action.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "INCITE FURY",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one other friendly FELLGOR RAVAGER operative (excluding SHAMAN or IRONHORN) visible to and within 3\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-mangler",
+      "ordinal": 6,
+      "name": {
+        "en": "Fellgor Mangler",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "MANGLER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Vicious claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Tactual Hunter*"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Tactual Hunter*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Tactual Hunter",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting with this weapon against an expended operative, the first time you strike with a critical success during that sequence, you can immediately resolve another of your successes as a strike (before your opponent).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Berserker",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform the Shoot action (other than Guard, but cannot then perform a free Shoot action during the interruption). You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Savage",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs the Fight action during each of its activations, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards (you don’t have to select the same enemy operative to fight against). This takes precedence over action restrictions, and you cannot use the Ruthless Rampage firefight ploy between those two Fight actions.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-shaman",
+      "ordinal": 7,
+      "name": {
+        "en": "Fellgor Shaman",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "PSYKER",
+        "SHAMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tech-curse",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 1,
+          "dmg_crit": 3,
+          "damage_raw": "1/3",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Rending",
+            "Saturate",
+            "Seek Light"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Rending, Saturate, Seek Light",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Braystave",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "APOPLECTIC REJUVENATION",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly FELLGOR RAVAGER operative that doesn’t have one of your Frenzy tokens and is visible to and within 6\" of this operative. That friendly operative regains up to 2D3 lost wounds; if that operative has incapacitated an enemy operative while fighting or retaliating during the battle, it regains up to 6 lost wounds instead. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "MANTLE OF DARKNESS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly FELLGOR RAVAGER operative is visible to and within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-toxhorn",
+      "ordinal": 8,
+      "name": {
+        "en": "Fellgor Toxhorn",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "TOXHORN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Cleaver",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Toxic Blessings",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to this operative’s APL stat and it’s not affected by enemy operatives’ Shock weapon rule. Whenever an attack dice inflicts Normal Dmg of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Pox Bomb",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select that grenade from equipment for other operatives). Whenever an enemy operative takes a stun test as a result of this operative performing the Stun Grenade action, if the result is a 3+, also inflict damage on that enemy operative equal to the dice result halved (rounding up).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-vandal",
+      "ordinal": 9,
+      "name": {
+        "en": "Fellgor Vandal",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "VANDAL"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Mancrusher",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 5,
+          "damage_raw": "5/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Vicious Blows*"
+          ],
+          "rules_text": {
+            "en": "Brutal, Vicious Blows*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Vicious Blows",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, this weapon has the Ceaseless weapon rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SWEEPING BLOW",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Inflict D3+1 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each). This operative cannot perform this action while it has a Conceal order.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:fellgor-warrior",
+      "ordinal": 10,
+      "name": {
+        "en": "Fellgor Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bludgeon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Cleaver",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Warrior Frenzy",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative has one of your Frenzy tokens, it cannot be injured. This takes precedence over the normal Frenzy rules.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Frenzy",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly FELLGOR RAVAGER operative that doesn’t have one of your Frenzy tokens would be incapacitated during the battle, it’s not incapacitated and it gains one of your Frenzy tokens. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating). If it has a Conceal order, change it to Engage.\nWhenever a friendly FELLGOR RAVAGER operative has one of your Frenzy tokens:\nIt’s only incapacitated as detailed overleaf.\nIt cannot have a Conceal order.\nIt’s injured.\nIt cannot perform the Pick Up Marker, unique (excluding Sweeping Blow, see VANDAL) or mission actions (excluding Breach and Operate Hatch)\nFor the purpose of determining control of markers and areas of the killzone, treat its APL stat as 1. This takes precedence over any stat changes.\nA friendly FELLGOR RAVAGER operative that has one of your Frenzy tokens is incapacitated when one of the following is met:\nIts activation or counteraction ends.\nAn enemy operative is fighting against or retaliating against it and your opponent strikes with a critical success.\nAn enemy operative is fighting against or retaliating against it and your opponent strikes it for a second time with a normal success. Note this can be strikes from two different Fight actions.\nAn enemy operative is shooting it and Critical Dmg is inflicted on it.\nAn enemy operative is shooting it and Normal Dmg from two or more attack dice is inflicted on it.\nThe battle ends (resolve this before any victory conditions that resolve at the end of the battle).\nYour opponent treats a FELLGOR RAVAGER operative as being incapacitated (instead of when it would be incapacitated normally) when it gains one of your Frenzy tokens for the purposes of scoring VPs (e.g. kill op) and faction rules that require it to be incapacitated (e.g. HAND OF THE ARCHON Power From Pain, CHAOS CULT Mutation, etc.).",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "VIOLENT TEMPERAMENT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FELLGOR RAVAGER operative is fighting or retaliating, after rolling your attack dice, you can use this rule. If you do, you must re-roll all of your attack dice (you cannot only re-roll some).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Fellgor Beastmen are driven by primal savagery, striking at their foes with frenzied blow after frenzied blow.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AMBUSH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FELLGOR RAVAGER operative is activated, if its order is changed from Conceal to Engage, it’s ambushing for that activation. Whenever a friendly FELLGOR RAVAGER operative that’s ambushing is fighting, you can retain one of your normal successes as a critical success instead. Note that an operative that has one of your Frenzy tokens cannot ambush.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Fellgor Ravagers utilise cover and darkness to strike from the shadows and butcher the enemy.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PELTING FIREPOWER",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FELLGOR RAVAGER operative is shooting an enemy operative that’s been shot by another friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative’s ranged weapons have the Ceaseless weapon rule; if the enemy operative has been shot by more than one other friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative’s ranged weapons have the Relentless weapon rule instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Though it may lack accuracy, the combined firepower of a group of Fellgor Ravagers is rendered lethal by its volume.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RECKLESS DETERMINATION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting an expended friendly FELLGOR RAVAGER operative, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Such is their determination to slaughter the enemy that the Fellgor Ravagers will shrug off volleys of incoming fire.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "RUTHLESS RAMPAGE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after a friendly FELLGOR RAVAGER operative performs the Fight action, if it’s no longer within control range of enemy operatives. That friendly operative can immediately perform a free Charge action (even if it’s already performed the Charge action during that activation), but cannot move more than 3\" during that action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "With each kill they make, so are the Fellgor Ravagers driven to new heights of fury with which to chase down their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WILD RAGE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly FELLGOR RAVAGER operative is activated. Until the end of that operative’s activation, add 1\" to its Move stat.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When Fellgor Ravagers find themselves overcome by bestial rage, they are able to move with terrif ying speed.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ANIMALISTIC FURY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly FELLGOR RAVAGER operative is fighting or retaliating and you strike with a critical success. Inflict 1 additional damage with that strike.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When whipped into a frenzy, Fellgor Ravagers strike with terrifying strength and brutality.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BLOODSENSE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly FELLGOR RAVAGER operative’s activation, when it incapacitates an enemy operative within its control range. Select one other ready friendly FELLGOR RAVAGER operative that’s visible to and within 3\" of the incapacitated enemy operative. When that first friendly operative is expended, you can activate that other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "As the blood flows, a contagious battle-frenzy overcomes the Fellgor Ravagers.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "BRASS ADORNMENTS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, you can use the Animalistic Fury and Wild Rage firefight ploys for 0CP each.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Brass-plated hooves, horn caps or welded spikes incite within the Fellgor Ravagers an even greater lust for violence, and provide them with additional weapons with which to mete it out.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GORE MARKS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FELLGOR RAVAGER operative is fighting or retaliating, you can use this rule. If you do, inflict 1 damage on that friendly operative and re-roll one of your attack dice. If the result is a fail, inflict 1 additional damage on that friendly operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Inflicted upon a Fellgor Ravager by their Shamans, these wounds continue to bleed as the battle unfolds, the stench of fresh blood empowering the Beastmen.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CHAOS SIGIL",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly FELLGOR RAVAGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Imbued with warp energies and blessed by a Shaman, this icon offers protection to a dedicated worshipper of the Dark Gods.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WAR PAINT",
+          "zh": null
+        },
+        "text": {
+          "en": "You can ignore any changes to the Move stat of friendly FELLGOR RAVAGER operatives from being injured.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Applied in ritual fashion prior to battle, war paint emboldens the Fellgor Ravagers to shrug off their wounds and hurl themselves into the fight.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Frenzy token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Chaos Sigil token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pelting Firepower token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gong Knell token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Brass Adornments token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mantle of Darkness token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gore Marks token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If one of my dice is re-rolled or replaced by an opponent’s rule (e.g. HAND OF THE ARCHON Omen, WARPCOVEN Fate Itself Is My Weapon), can I still use the Violent Temperament strategy ploy to re-roll my attack dice?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes, but only the dice that were not re-rolled or replaced.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If an attack dice is a critical success but has a critical damage of 0, can it still be used to incapacitate a FELLGOR RAVAGER operative with a Frenzy token?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

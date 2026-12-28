@@ -1,0 +1,968 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "battleclade",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/battleclade/",
+    "fetched": "2026-12-28",
+    "sha256_html": "4fc9e4ba5fee8afb14ba3bdcaa17b4b4f123ab7f237acb8efaea49c6298978ee",
+    "html_bytes": 200729,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Battleclade",
+    "zh": null
+  },
+  "faction": {
+    "en": "Adeptus Mechanicus",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "battleclade:battleclade-technoarcheologist",
+      "ordinal": 0,
+      "name": {
+        "en": "Battleclade Technoarcheologist",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "TECH-PRIEST",
+        "LEADER",
+        "TECHNOARCHEOLOGIST"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Eradication pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 2,
+          "damage_raw": "4/2",
+          "range_in": 8,
+          "rules": [
+            "1\" Devastating 3",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", 1\" Devastating 3, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Servo-arc claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Severe",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Severe, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Seeker of Divine Arcana",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. You can immediately change this operative’s order and/or it can immediately perform a free Omniscanner, Fall Back, Place Marker, Pick Up Marker, Reposition or mission action. If it’s the Fall Back or Reposition action and this operative isn’t carrying a marker, it must end that move either within your drop zone (if this isn’t possible, then as close as possible to it), or with an objective marker or one of your mission markers within its control range.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "OMNISCANNER",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to or within 8\" of this operative to gain one of your Omniscanner tokens. Whenever a friendly BATTLECLADE operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Omniscanner tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "battleclade:battleclade-auto-proxy-servitor",
+      "ordinal": 1,
+      "name": {
+        "en": "Battleclade Auto-Proxy Servitor",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "AUTO-PROXY",
+        "SERVITOR"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Achillan Eye",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly BATTLECLADE operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Saturate weapon rule. This rule has no effect if this operative is within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "GAZE OF THE OMNISSIAH",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly BATTLECLADE operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "battleclade:battleclade-breacher-servitor",
+      "ordinal": 2,
+      "name": {
+        "en": "Battleclade Breacher Servitor",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "BREACHER",
+        "SERVITOR"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lascutter (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 2,
+          "rules": [
+            "Lethal 5+",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 2\", Lethal 5+, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lascutter (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 6,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hydraulic pincer & lascutter",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "BREACH",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Place one of your Breach markers within this operative’s control range as close as possible to a terrain feature within control range of it. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "battleclade:battleclade-combat-servitor",
+      "ordinal": 3,
+      "name": {
+        "en": "Battleclade Combat Servitor",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "COMBAT",
+        "SERVITOR"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Incendine igniter",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Phosphor blaster",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Servo-claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "battleclade:battleclade-gun-servitor",
+      "ordinal": 4,
+      "name": {
+        "en": "Battleclade Gun Servitor",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "GUN",
+        "SERVITOR"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Heavy arc rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing 1, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Augmetic claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "battleclade:battleclade-servitor-underseer",
+      "ordinal": 5,
+      "name": {
+        "en": "Battleclade Servitor Underseer",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "TECH-PRIEST",
+        "SERVITOR UNDERSEER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Master-crafted radium pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Balanced, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Dataspikes",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "DATACORONAL ACCUMULATOR",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Determine the friendly BATTLECLADE operatives within 6\" of this operative and/or a friendly BATTLECLADE AUTO-PROXY operative, then roll one D3. If the result is equal to or less than the number of objective markers those friendly operatives contest, you gain 1CP. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control your Comms Device marker to add 3\" to its distance requirement for this rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "NETWORK OVERRIDE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one friendly BATTLECLADE SERVITOR operative within 6\" of either this operative or a friendly BATTLECLADE AUTO-PROXY operative to immediately NETWORK COUNTERACT (you don’t have to TRANSFER POWER to do so) or perform a free Dash action. Continue this operative’s activation after doing so. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker. This operative can perform this action twice during its activation, but it must select a different friendly operative each time and it cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "battleclade:battleclade-technomedic-servitor",
+      "ordinal": 6,
+      "name": {
+        "en": "Battleclade Technomedic Servitor",
+        "zh": null
+      },
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "MEDIC",
+        "TECHNOMEDIC",
+        "SERVITOR"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Servo-chirurgic claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Mechanosuture Array",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when another friendly BATTLECLADE operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. If this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "EXPEDIENT REPAIR",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly BATTLECLADE operative within this operative’s control range to regain up to D3+3 lost wounds. It cannot be an operative that the Mechanosuture Array rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Noospheric Network",
+        "zh": null
+      },
+      "text": {
+        "en": "Once during each friendly BATTLECLADE SERVITOR operative’s activation, before or after it performs an action, you can spend 1AP to TRANSFER POWER.\nAfter that activation, you can NETWORK COUNTERACT with one other friendly BATTLECLADE SERVITOR operative before your opponent activates. Whenever you NETWORK COUNTERACT with a friendly operative, first select its order. It can then perform a 1AP action for free, but cannot move more than 2\" during that action. Once it’s done so, your opponent then activates as normal.\nAn operative cannot TRANSFER POWER or NETWORK COUNTERACT if it has an APL stat of less than 2 (e.g. if the stat has been changed to less than 2 by a rule). NETWORK COUNTERACT is a counteraction, but the operative doesn’t need to be expended with an Engage order to do it. That means if they’re ready when they NETWORK COUNTERACT, they can still be activated as normal later in the turning point. An operative that does NETWORK COUNTERACT cannot do so again, or counteract, during the same turning point.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "NOOSPHERIC POSSESSION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "SUPPORT. Whenever a friendly BATTLECLADE SERVITOR operative is within 6\" of a friendly BATTLECLADE AUTO-PROXY or BATTLECLADE SERVITOR UNDERSEER operative, that friendly SERVITOR operative’s weapons have the Accurate 1 weapon rule. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control your Comms Device marker to add 3\" to its distance requirement for this rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By broadcasting portions of their neural architecture into their thralls, sometimes via a well-positioned relay, manipulative Servitor Underseers effectively possess their tools to better direct the Omnissiah’s wrath.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DUTY OF RECLAMATION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once per action, you can use the Command Re-roll firefight ploy for 0CP if the attack or defence dice was rolled for a friendly BATTLECLADE operative that contests an objective marker or one of your mission markers.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Embedded in Battleclade operatives are lurking strands of enhanced binharic doctrine. These instructions await the moment to activate, triggered by the proximity of a Tech-Priest’s designated prize.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "INCANTATION OF THE IRON SOUL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an attack dice inflicts damage of 3 or more on a friendly BATTLECLADE operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Through chanted binharic praise from the Tech-Priests, or sparked by holy subroutines, microactuators lock into bracing positions and reserve power cells are brought online. The flesh may be weak, but the sacred invulnerability of the Machine God’s augmetic blessings is evident to all.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PRIORITISED ACQUISITION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one objective marker or one of your mission markers. Whenever determining control of that marker, treat the total APL stat of friendly BATTLECLADE operatives that contest it as 1 higher if at least one friendly BATTLECLADE operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever a friendly BATTLECLADE operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Acquisition is a holy task to a Technoarcheologist, and their zealous fanaticism bleeds into their binharic instructions. Faced with the sacrilege of thieves, aggression protocols are initiated and biochemical stimulants are released in their thralls, endowing all with a measure of their master’s repugnance.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SYSTEM EXORCISM",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you would activate a friendly BATTLECLADE operative. Remove one rules effect or stat change your opponent has applied to it (e.g. Poison token, -1APL, cannot be activated or perform actions, etc.), then activate it. This ploy cannot allow it to regain lost wounds, ignore the effects of being injured or remove mission pack rules.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By redirecting sensory pathways, purging contaminants or unleashing feral machine spirits to consume tainted logic loops, the elite operatives of a Battleclade can exorcise many dangerous afflictions.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "REMOTE ACCESS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly BATTLECLADE TECH-PRIEST operative’s activation. Once during that activation, you can use one of the following rules: That operative doesn’t require a marker to be within its control range to perform a mission action that usually requires this (this takes precedence over that action’s conditions). Instead, the marker must be within 4\" of it and no enemy operatives can contest that marker. However, you can ignore enemy operatives within control range of other friendly BATTLECLADE operatives when determining this. That operative doesn’t require a hatchway’s access point to be within its control range to perform an Operate Hatch action. Instead, that access point must be within 4\" of it.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Projecting a canticle of hexamathic authority, the most worthy Tech-Priests can commune with intransigent machine spirits even without physical contact.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AUTO-FERRIC SUPPLICATION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an operative is shooting a friendly BATTLECLADE TECH-PRIEST operative, at the start of the Roll Attack Dice step. Until the end of the sequence, ignore the Piercing weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "In extremis, the Omnissiah’s faithful channel their zeal into shielding energy projectors and the refractive realignment of their bionic body parts.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SERVILE SURROGACY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly BATTLECLADE TECH-PRIEST operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one friendly BATTLECLADE SERVITOR operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that SERVITOR operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that SERVITOR operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Deeply woven into each thrall’s cybernetic programming is the instinct to bodily shield their masters should they be threatened.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "COVERT GUISES",
+          "zh": null
+        },
+        "text": {
+          "en": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BATTLECLADE operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone. Your TECHNOARCHEOLOGIST operative cannot perform more than one Reposition action in the Strategy phase of the first turning point (i.e. as a result of the Seeker of Divine Arcana rule as well).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Using filthy bodysuits of local design, falsified insignia or emitters that broadcast shrouding static-filled hisses to foil biological senses, this Battleclade can infiltrate into restricted areas undetected.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ELECTROMANTIC CAPACITORS",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly BATTLECLADE operatives’ melee weapons have the Shock weapon rule. Whenever a friendly BATTLECLADE operative is retaliating, its melee weapons also have the Severe weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Wired into an operative’s numerous mechanical components, these devices can charge the bodies of a clandestine team with coruscating arcs of the sacred Motive Force.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CONCEALED APPARATUS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, one COMBAT SERVITOR or GUN SERVITOR operative can use another weapon option on its datacard it didn’t select for the battle.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Seemingly lightly equipped servitors can, at an imperative from their master, swiftly assemble far more deadly apparatus, the components of which were hidden in body cavities or as entirely different mechanisms.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "NEUROCYCLIC RESERVE CELLS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point whenever you TRANSFER POWER, you can use this rule. If you do, you can TRANSFER POWER for 0AP (this takes precedence over the normal Noospheric Network rules).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Battleclades are granted these devices to accelerate servitor capabilities.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Omniscanner token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Prioritised Acquisition token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gaze of the Omnissiah token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mechanosuture Array token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Network Counteract token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Breach marker",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If my opponent uses a rule that would cancel or interrupt when I would activate an operative (e.g. NEMESIS CLAW Vox Scream, MANDRAKE DIRGEMAW Haunting Focus), can I use the System Exorcism firefight ploy to stop my opponent’s rule from taking effect?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes. System Exorcism can be used anywhere within the ‘would activate’ rule resolution order, including before interrupt effects or after firefight ploys, taking precedence over such rules and the player with the initiative deciding.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Remote Access firefight ploy allow the friendly TECH-PRIEST operative to place a marker within 4\", rather than within its control range?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can you NETWORK COUNTERACT if your opponent doesn’t have any ready operatives remaining to activate?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a friendly operative has counteracted as a result of the Noospheric Network faction rule, can it go on guard later in the turning point during its activation?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "How does the System Exorcism firefight ploy interact with rules that apply an effect to operatives only while they are within a specific area (e.g. DEATH KORPS Gas Bombardment)?",
+        "zh": null
+      },
+      "a": {
+        "en": "System Exorcism has no effect in these scenarios.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When using the System Exorcism firefight ploy to remove a rules effect where multiple identical tokens can be given to an operative (e.g. HEARTHKYN SALVAGER Grudge), do I remove all of those tokens or one?",
+        "zh": null
+      },
+      "a": {
+        "en": "All of those tokens.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

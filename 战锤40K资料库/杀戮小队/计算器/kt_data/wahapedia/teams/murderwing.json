@@ -1,0 +1,1326 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "murderwing",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/murderwing/",
+    "fetched": "2026-12-28",
+    "sha256_html": "f0342f472c8503b179f97013ae7e27fb095813d633d31fce5a6ea53a3fdf2427",
+    "html_bytes": 215412,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Murderwing",
+    "zh": null
+  },
+  "faction": {
+    "en": "Chaos Space Marines",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "murderwing:murderwing-chaos-lord",
+      "ordinal": 0,
+      "name": {
+        "en": "Murderwing Chaos Lord",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "LEADER",
+        "LORD"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lightning claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power fist",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Relic lightning claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Path to Damnation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative starts the battle with 1 Damnation point. Once per action, you can attempt to use one Boon of Damnation when it specifies (see right). If you do, roll one D6 and compare the result to the number of Damnation points this operative has; if the result is: Higher: Resolve the rule, then this operative gains 1 Damnation point. Equal: Do not resolve the rule. Less: Inflict damage on this operative equal to its number of Damnation points and do not resolve the rule. If this operative has 6 Damnation points, resolve the rule without rolling. Note that you cannot make an attempt more than once per action, regardless of the D6 result.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boons of Damnation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Boons of Damnation are as follows (resolved with a D6 roll, see opposite): When an attack dice inflicts damage of 3 or more on this operative, you can ignore an amount of damage equal to this operative’s Damnation points. When this operative is fighting or retaliating and you strike with an attack dice, you can inflict an amount of additional damage equal to this operative’s Damnation points.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-champion",
+      "ordinal": 1,
+      "name": {
+        "en": "Murderwing Champion",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "CHAMPION"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power fist",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Chaos Champion",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Remove your Challenge token from the enemy operative that has it (if any), then select one enemy operative to gain your Challenge token. Whenever this operative is fighting against or retaliating against an enemy operative that has your Challenge token, in the Select Weapons step, you can select one of the following weapon rules for this operative’s melee weapons to have until the end of the sequence: Balanced, Brutal, Punishing, Severe, Shock.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Path to Glory",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an enemy operative that has your Challenge token, you gain 1CP.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-curseclaw",
+      "ordinal": 2,
+      "name": {
+        "en": "Murderwing Curseclaw",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "CURSECLAW"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Mutated claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Frenzied Attack",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SNATCH",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "BOOST action. Select one enemy operative within this operative’s BOOST ZONE. Both players roll one D6 and add their respective operative’s Wounds stat to their result. If your result is higher, remove that enemy operative from the killzone and set it back up within this operative’s BOOST ZONE or control range. It must be set up in a location it can be placed and cannot be set up further away from this operative than where it began. If that enemy operative is set up within this operative’s control range, the Fall Back or Reposition action ends (allowing this operative to end that action within control range of enemy operatives). This operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-depredator",
+      "ordinal": 3,
+      "name": {
+        "en": "Murderwing Depredator",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "DEPREDATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Great chainaxe",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Horrifying Dismemberment",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an enemy operative while fighting or retaliating, select one other enemy operative visible to and within 3\" of either this operative or the incapacitated enemy operative. Subtract 1 from that enemy operative’s APL stat until the end of its next activation.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "CARVING BLOW",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Inflict 2D3 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each). This operative cannot perform this action while it has a Conceal order, or during the same activation in which it performed the Slice From Above action (see Bladefins faction equipment), the Clawed Charge action (see Clawed Armour faction equipment) or two Fight actions (and vice versa).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-huntmaster",
+      "ordinal": 4,
+      "name": {
+        "en": "Murderwing Huntmaster",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "HUNTMASTER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Pinned Prey",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, if no other enemy operatives are within this operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than this operative. If any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "STRIKE FROM ABOVE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "BOOST action. Inflict 2D3+1 damage on one enemy operative within this operative’s BOOST ZONE. This operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-raptor",
+      "ordinal": 5,
+      "name": {
+        "en": "Murderwing Raptor",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RAPTOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Thrill of Flight",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative does a BOOST during its activation: You can remove any changes to its APL stat. You can ignore any changes to its stats from being injured (including its weapons’ stats) until the end of the activation",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-shrieker",
+      "ordinal": 6,
+      "name": {
+        "en": "Murderwing Shrieker",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SHRIEKER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Modified Vox-casters",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 3\" of this operative, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SHRIEK",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative that’s visible to and within 6\" of this operative. Alternatively, select one enemy operative within this operative’s BOOST ZONE (at which point this becomes a BOOST action). If enemy operatives are within control range of this operative, you cannot select an enemy operative that isn’t. Inflict D3 damage on the selected operative and subtract 1 from its APL stat until the end of its next activation. This operative cannot perform this action while it has a Conceal order. If you’re selecting an enemy operative within this operative’s BOOST ZONE, this operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:murderwing-skysear",
+      "ordinal": 7,
+      "name": {
+        "en": "Murderwing Skysear",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SKYSEAR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "murderwing:murderwing-warp-talon",
+      "ordinal": 8,
+      "name": {
+        "en": "Murderwing Warp Talon",
+        "zh": null
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "WARP TALON"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lightning claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Slice the Veil",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When setting up this operative before the battle, you can set it up in the warp instead: place it to one side instead of in the killzone. In the first Firefight phase, when this operative is activated, place one of your Warp markers wholly within your territory, then expend this operative. In the second Firefight phase, when this operative is activated, set it up with an order of your choice in a location it can be placed either wholly within your drop zone, or wholly within your territory contesting your Warp marker. Continue its activation as normal, but during that activation you cannot spend more than 2AP for it and it cannot use more than 4\" of move distance. Whenever this operative is in the warp, it cannot be the ready friendly MURDERWING operative for the Malicious Narcissism firefight ploy.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Jump Pack",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly MURDERWING operative is performing the Charge, Fall Back or Reposition action during its activation, at the start of any straight-line increment, as long as no part of its base is underneath Vantage terrain, it can do a BOOST for that increment. If it does, don’t move it for that increment. Instead, remove it from the killzone and set it back up wholly within x\" horizontally of its original location. X is a distance of your choice (rounded up to the nearest inch, as per the Reposition action), but it’s added to the total move distance used for that action (in other words, move plus BOOST cannot exceed the action’s move allowance). If it would BOOST during the Charge action, its move allowance cannot be higher than 7\".\nThat operative must be set up in a location it can be placed and cannot be set up with any part of its base underneath Vantage terrain. In addition, unless it’s the Charge action, it cannot be set up within control range of an enemy operative. It can continue moving after a BOOST if it has any move distance remaining and the action allows it.\nIn a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, the x\" cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point – in other words, it cannot BOOST through an open hatchway\nIn this example, the MURDERWING operative (A) does a BOOST for the second increment of movement. It moves as normal during the first and third increments, as it cannot BOOST from or to a location underneath Vantage terrain.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Boost Actions",
+        "zh": null
+      },
+      "text": {
+        "en": "Some actions are known as BOOST actions. These are actions performed during other actions when a BOOST is used. Each operative cannot perform more than one BOOST action per activation.\nMost BOOST actions affect enemy operatives within a friendly MURDERWING operative’s BOOST ZONE. This is the horizontal area between a friendly MURDERWING operative’s current location and the location from which it used BOOST. A marker the same size as the operative’s base can be temporarily placed to help determine this. Enemy operatives with any part of their base underneath Vantage terrain are not within friendly MURDERWING operatives’ BOOST ZONEs.\nIn this example, the top operative (C) is within the MURDERWING operative’s (A) BOOST ZONE. The bottom operative (B) is not, as its base is underneath Vantage terrain.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Astartes",
+        "zh": null
+      },
+      "text": {
+        "en": "During each friendly MURDERWING operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol must be selected for at least one of them.\nEach friendly MURDERWING operative can counteract regardless of its order.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "PREDATORS ABOVE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MURDERWING operative is at least 2\" higher than the killzone floor, its weapons have the Balanced weapon rule. Whenever a friendly MURDERWING operative does a BOOST, its weapons have the Balanced weapon rule until the end of that activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Murderwings excel when striking from above, using their mobility and jet-assisted might to massacre their enemies",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CULL THE WEAK",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MURDERWING operative is shooting or fighting, its weapons have the Punishing weapon rule if any of the following are true for the operative that friendly operative is shooting or fighting against: It’s at least 2\" lower than that friendly operative. Its APL stat is less than normal. It was wounded at the start of the activation/counteraction.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Opportunistic predators all, the warriors of a Murderwing seek to single out and pick off the most vulnerable prey",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "NIGHTMARE ON HIGH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly MURDERWING operative that’s at least 2\" higher than the killzone floor, or that did a BOOST during this turning point, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "So swift and elusive are the Murderwing, that even the most skilled of sharpshooters struggle to hit them as they soar above.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "INSTIL FEAR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MURDERWING operative is fighting, Normal Dmg of 3 or more inflicts 1 less damage on it",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Such is the savagery and horror of the Murderwing, that even the boldest of combatants find their hearts gripped by paralysing fear.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "MALICIOUS NARCISSISM",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate with a friendly operative, if only one friendly MURDERWING operative is ready. Until the end of the turning point, whenever you have less ready friendly operatives than your opponent, you can skip your activations (in other words, you can delay that friendly MURDERWING operative’s activation until your opponent has only one ready operative). Note that you cannot counteract until that friendly MURDERWING operative is expended.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Murderwing wait until fear is at its zenith before striking.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "MURDEROUS DESCENT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative ends the Charge, Dash, Fall Back or Reposition action within 3\" horizontally and more than 2\" lower than a friendly MURDERWING operative (or in close quarters, within 2\" and that enemy operative must be in a different room to where it started that action). Interrupt that enemy operative’s activation/counteraction and immediately perform a free Charge action with that friendly operative. It must end that action within control range of that enemy operative. If this isn’t possible, the interruption is cancelled and this rule hasn’t been used.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Descending from lofty perches, Murderwings ambush unwary prey",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LONG FORGOTTEN HONOUR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly MURDERWING operative is fighting or retaliating, when you resolve a critical success. Instead of striking or blocking, end that sequence (any remaining attack dice are discarded) and immediately perform a free Fall Back action up to 3\" with that operative (then the Fight action ends). That operative can do so even if it’s performed an action that prevents it from performing the Fall Back action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Debased traitors all, Murderwings retain no codes of martial honour.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WINGS OF DARKNESS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly MURDERWING operative is performing the Fall Back or Reposition action, when it does a BOOST. That operative can be set up an additional 3\" away during that BOOST (adding this to the permitted move distance), but it cannot perform the Shoot, Fight or Carving Blow (see DEPREDATOR operative) action until the next turning point. You cannot use this ploy during the first turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Warp-corrupted jump packs lend their wearers terrifying speed.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "BLADEFINS",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly MURDERWING operatives can perform the following unique action: SLICE FROM ABOVE1AP BOOST action. Inflict D3+1 damage on one enemy operative within this operative’s BOOST ZONE. An operative cannot perform this action normally. Instead it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Corrupted power armour and warp-infused jump packs bristle with metallic spikes and scything blades with which to rend the flesh of unsuspecting prey.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CLAWED ARMOUR",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly MURDERWING operatives can perform the following unique action: CLAWED CHARGE0AP BOOST action. Inflict 1 damage on one enemy operative within this operative’s control range, then the Charge action ends. An operative cannot perform this action normally. Instead, it performs this action during the Charge action after setting up from a BOOST.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Snaring claws and sharpened spurs protrude from the grotesque power armour of these predatory warriors",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WARP FUEL",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when an enemy operative ends the Fall Back action during its activation, if at least one friendly MURDERWING operative was within its control range at the start of that action, you can use this rule. One of those friendly operatives can immediately perform a free Reposition or Charge action, but cannot use more than 3\" of move distance. Note that if the enemy operative doesn’t perform the Fall Back action during its own activation, this has no effect.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Immersion within the warp has mutated this warrior’s body, transforming their blood into high-octane fuel that burns through veins and arteries, powering muscles and jet engines alike.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "VOX-CASTERS",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly MURDERWING operatives can perform the following unique action: VOX-CRY1AP Each enemy operative within 2\" of this operative takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, subtract 1 from its APL stat until the end of its next activation. An operative cannot perform this action while it has a Conceal order.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Vox-speakers wrought into the panels of corrupted power armour enhance the roar of engines and the animal cries of predatory warriors, overwhelming the senses of stunned prey.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Damnation Points",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Warp marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Challenge Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Warp Fuel token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vox-casters token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can I use Wings of Darkness during the activation that a WARP TALON operative is set up from the warp to use more than 4\" of move distance during that activation?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When using the Long Forgotten Honour firefight ploy, if the free Fall Back action is prevented (e.g. MANDRAKES Chain Snares), is the spent CP refunded?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If I’ve used the Malicious Narcissism ploy and my opponent activates their last two ready operatives before I activate an operative (e.g. BROOD BROTHERS Group Activation, HERNKYN YAEGIRS Bonds That Bind) can I activate between those activations?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. In those instances where you are not given a normal opportunity to activate it, the MURDERWING operative will be the last operative to activate during the turning point.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "In the CURSECLAW operative’s Snatch action, what is meant by the stipulation that the enemy operative ‘cannot be set up further away from this operative than where it began’?",
+        "zh": null
+      },
+      "a": {
+        "en": "When the enemy operative in that action is removed, if it is X\" away from the CURSECLAW operative, it must be set up within X\". In other words, if it is set up in the BOOST ZONE, it must be set up in the same location or closer to where the CURSECLAW has ended its BOOST.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

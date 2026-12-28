@@ -1,0 +1,1093 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "gellerpox-infected",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/gellerpox-infected",
+   "fetched": "2026-12-28",
+   "sha256_html": "39fcac3417f9aed9add43305607518b66c405c49000c636ee0ff71e32467507f",
+   "html_bytes": 1399245,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/gellerpox-infected/",
+   "fetched": "2026-12-28",
+   "sha256_html": "e7d53ace543ed14ce23285bba528329eae42594214694e570794c3adc0cf4dec",
+   "html_bytes": 203713,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Gellerpox Infected",
+  "zh": "盖勒痘魔"
+ },
+ "faction": {
+  "en": "Chaos Daemons",
+  "zh": "混沌恶魔"
+ },
+ "grandFaction": {
+  "en": "Chaos",
+  "zh": "混沌"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "gellerpox-infected:vulgrar-thrice-cursed",
+   "site_id": "gellerpox-infected:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Vulgrar Thrice-Cursed",
+    "zh": "沃格尔·三重咒魔"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "NIGHTMARE HULK",
+    "LEADER",
+    "VULGRAR THRICE-CURSED"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "5+",
+   "wounds": 21,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Pyregut (standard)",
+      "zh": "喷火胃炉（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Saturate, Torrent 2\"",
+      "zh": "射程 6\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Pyregut (deluge)",
+      "zh": "喷火胃炉（喷流）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 4,
+     "rules": [
+      "Saturate",
+      "Seek Light"
+     ],
+     "rules_text": {
+      "en": "Range 4\", Saturate, Seek Light",
+      "zh": "射程 4\"，集中，追踪轻型"
+     }
+    },
+    {
+     "name": {
+      "en": "Fleshmelded weapons",
+      "zh": "融合武器"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Engineered *"
+     ],
+     "rules_text": {
+      "en": "Engineered *",
+      "zh": "改造 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Spread the Glorious Gifts",
+      "zh": "散播伟大馈赠"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle STRATEGIC GAMBIT. Select one objective marker this operative controls to gain one of your Techno-curse tokens. It cannot be an objective marker within control range of an enemy operative. Whenever that objective marker is within control range of an enemy operative, that operative is affected by your selected TECHNO - CURSE rule and an additional rule determined by your TECHNO-CURSE, as shown below. You cannot use this STRATEGIC GAMBIT while this operative is within control range of an enemy operative. Barrelwarp: No additional effect. Screaming Rustspikes: This TECHNO-CURSE inflicts 2 damage on that enemy operative (instead of 1). Viral Vox-static: Whenever that enemy operative is activated, subtract 1 from its APL stat until the end of its activation.",
+      "zh": "每场战斗一次，战略计划：选择此特工控制的一个目标标识，以获得你的一枚科技诅咒标记。它不能是位于敌方特工控制范围内的目标标识。每当该目标标识位于敌方特工的控制范围内时，该特工会受到你所选科技诅咒规则以及由你的科技诅咒决定的一项额外规则影响，如下所示。当此特工位于敌方特工的控制范围内时，你不能使用此战略计划。Barrelwarp：无额外效果。Screaming Rustspikes：此科技诅咒对该敌方特工造成2点伤害（而不是1点）。Viral Vox-static：每当该敌方特工被激活时，将其行动点数上限减1，直到其激活结束。",
+      "en_wahapedia": "Once per battle STRATEGIC GAMBIT. Select one objective marker this operative controls to gain one of your Techno-curse tokens. It cannot be an objective marker within control range of an enemy operative. Whenever that objective marker is within control range of an enemy operative, that operative is affected by your selected TECHNO-CURSE rule and an additional rule determined by your TECHNO-CURSE, as shown below. You cannot use this STRATEGIC GAMBIT while this operative is within control range of an enemy operative. Barrelwarp: No additional effect. Screaming Rustspikes: This TECHNO-CURSE inflicts 2 damage on that enemy operative (instead of 1). Viral Vox-static: Whenever that enemy operative is activated, subtract 1 from its APL stat until the end of its activation."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "* Engineered",
+      "zh": "*改造"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following improvements or weapon rules for this weapon to have for the battle: Add 1 to the Normal Dmg stat, add 1 to the Critical Dmg stat, Balanced, Brutal, Lethal 5+, Rending.",
+      "zh": "在选择特工步骤结束时，若此特工被选中部署，则从以下强化或武器规则中最多选择两项，使此武器在本场战斗中拥有：常规伤害属性加1、暴击伤害属性加1、平衡、残暴、致命5+、撕裂。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:bloatspawn",
+   "site_id": "gellerpox-infected:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Bloatspawn",
+    "zh": "臃肿魔物"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "NIGHTMARE HULK",
+    "BLOATSPAWN"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "5+",
+   "wounds": 20,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Mutant tentacles",
+      "zh": "变异触手"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 3,
+     "rules": [
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 3\", Torrent 1\"",
+      "zh": "射程 3\"，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Mutant claw & tentacles (slashing)",
+      "zh": "变异利爪及触手（撕裂）"
+     },
+     "kind": "melee",
+     "attacks": 6,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Mutant claw & tentacles (swiping)",
+      "zh": "变异利爪及触手（横扫）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Swipe *"
+     ],
+     "rules_text": {
+      "en": "Swipe *",
+      "zh": "横扫 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Tentacled Grasp",
+      "zh": "触手抓取"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, adding 1 to the result if that enemy operative has a Wounds stat of 8 or less: on a 4+, that enemy operative cannot perform that action during that activation / counteraction (the AP spent on it isn’t refunded).",
+      "zh": "每当一名敌方特工位于此特工的控制范围内并即将执行后撤行动时，你可以使用此规则。若你这样做，掷一枚D6，若该敌方特工的耐伤为8或更少，则结果加1：结果为4+时，该敌方特工在该次激活/反制期间不能执行该行动（为此花费的AP不予退还）。",
+      "en_wahapedia": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, adding 1 to the result if that enemy operative has a Wounds stat of 8 or less: on a 4+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it isn’t refunded)."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "* Swipe",
+      "zh": "*横扫"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative performs the Fight action and you select this weapon profile, if it isn’t incapacitated, it can immediately perform a free FIGHT action afterwards, but you must select this weapon profile and it can only fight against each enemy operative within its control range once per activation or counteraction using this weapon profile. This takes precedence over action restrictions, and you can continue to perform free FIGHT actions until this operative is incapacitated or has fought against every enemy operative within its control range.",
+      "zh": "每当此特工执行近战行动且你选择此武器配置时，若其未残废，则其之后可以立即执行一次免费近战行动，但你必须选择此武器配置，且它每次激活或反制中使用此武器配置时，只能对其控制范围内的每名敌方特工各近战一次。这具有高于行动限制的规则优先级，你可以继续执行免费近战行动，直到此特工残废，或已与其控制范围内的每名敌方特工都近战过。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:fleshscreamer",
+   "site_id": "gellerpox-infected:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Fleshscreamer",
+    "zh": "血肉尖啸者"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "NIGHTMARE HULK",
+    "FLESHSCREAMER"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "5+",
+   "wounds": 20,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Mutant fist and cleaver (lopping blow)",
+      "zh": "变异重拳及砍刀（切断打击）"
+     },
+     "kind": "melee",
+     "attacks": 1,
+     "hit": "3+",
+     "dmg_normal": 8,
+     "dmg_crit": 9,
+     "damage_raw": "8/9",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Mutant fist and cleaver (slashing)",
+      "zh": "变异重拳及砍刀（横扫）"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Horrifying Shrieking",
+      "zh": "恐惧尖啸"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative is within 3\" of this operative, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+      "zh": "每当一名敌方特工位于此特工 3\" 内时，你的对手必须为该敌方特工执行拾取标识与任务行动额外花费 1 AP。每当判定一个标识的控制权时，若争夺该标识的敌方特工中至少有一名位于此特工 3\" 内，则将这些敌方特工的行动点数上限总和视为低 1。注意，这并非对行动点数上限属性的更改，因此任何更改均与此累计。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:lumberghast",
+   "site_id": "gellerpox-infected:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Lumberghast",
+    "zh": "蹒跚虫魔"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "NIGHTMARE HULK",
+    "LUMBERGHAST"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "5+",
+   "wounds": 20,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Mutant claw",
+      "zh": "变异利爪"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 6,
+     "dmg_crit": 7,
+     "damage_raw": "6/7",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Spiked Charger",
+      "zh": "尖刺冲锋"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative finishes moving during the Charge action, you can inflict D3 damage on each enemy operative within its control range (roll separately for each).",
+      "zh": "每当此特工在执行冲锋行动期间完成移动时，你可以对其控制范围内的每名敌方特工造成 D3 伤害（分别对每名投掷）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:mutant",
+   "site_id": "gellerpox-infected:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Mutant",
+    "zh": "变种人"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "MUTANT"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Frag grenade",
+      "zh": "破片手雷"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": 6,
+     "rules": [
+      "Blast 2\"",
+      "Limited 1",
+      "Saturate"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Blast 2\", Limited 1, Saturate",
+      "zh": "射程 6\"，爆炸 2\"，有限 1，集中"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy axe",
+      "zh": "重斧"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    },
+    {
+     "name": {
+      "en": "Improvised weapon",
+      "zh": "临时武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Ceaseless"
+     ],
+     "rules_text": {
+      "en": "Ceaseless",
+      "zh": "无休"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly GELLERPOX INFECTED MUTANT operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工待机时，你必须在你的对手激活之前，激活另一名就绪的友方盖勒痘魔变种人特工（若能够）。当该另一名特工待机时，你的对手随后照常激活（换言之，你不能凭借此规则连续激活超过两名特工）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Gellercaust Masks",
+      "zh": "盖勒腐蚀面具"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+      "zh": "每当某个攻击骰将对此特工造成关键伤害时，你可以改为选择让该攻击骰造成普通伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:glitchling",
+   "site_id": "gellerpox-infected:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Glitchling",
+    "zh": "故障灵"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "GLITCHLING"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "6+",
+   "wounds": 3,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Diseased effluence",
+      "zh": "瘟疫黏液"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "射程 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Diseased nippers",
+      "zh": "瘟疫叮咬"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 1,
+     "dmg_crit": 2,
+     "damage_raw": "1/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Daemonic",
+      "zh": "恶魔"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "zh": "每当一名特工正在射击此特工时，忽略穿刺武器规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "Small",
+      "zh": "小型"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot use any weapons that aren’t on its datacard, or perform unique actions. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "zh": "此特工不能使用其数据卡上没有列出的任何武器，也不能执行独特行动。每当此特工具有隐匿命令且拥有掩护时，它不能被选为有效目标，此规则在规则优先级上高于所有其他规则（例如追踪、制高点地形），但位于 2\" 内的情况除外。"
+     }
+    },
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly GELLERPOX INFECTED GLITCHLING operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工待机时，你必须在你的对手激活之前，激活另一名就绪的友方盖勒痘魔故障灵特工（若能够）。当该另一名特工待机时，你的对手随后照常激活（换言之，你不能凭借此规则连续激活超过两名特工）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:cursemite",
+   "site_id": "gellerpox-infected:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Cursemite",
+    "zh": "诅咒螨"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "MUTOID VERMIN",
+    "CURSEMITE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "6+",
+   "wounds": 2,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bloodsucking proboscis",
+      "zh": "吸血长喙"
+     },
+     "kind": "melee",
+     "attacks": 2,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Rending",
+      "Feast *"
+     ],
+     "rules_text": {
+      "en": "Rending, Feast *",
+      "zh": "撕裂，进食 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly GELLERPOX INFECTED MUTOID VERMIN operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工待机时，你必须在你的对手激活之前，激活另一名就绪的友方盖勒痘魔变异害虫特工（若能够）。当该另一名特工待机时，你的对手随后照常激活（换言之，你不能凭借此规则连续激活超过两名特工）。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Feast",
+      "zh": "*进食"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is using this weapon against a wounded operative, add 1 to the Atk stat of this weapon and it has the Lethal 5+ weapon rule.",
+      "zh": "每当此特工使用此武器对付一名受伤的特工时，此武器的攻击属性加 1，且其具有致命 5+ 武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:eyestinger-swarm",
+   "site_id": "gellerpox-infected:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Eyestinger Swarm",
+    "zh": "刺眼虫群"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "MUTOID VERMIN",
+    "EYESTINGER SWARM"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "6+",
+   "wounds": 2,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Swarm",
+      "zh": "虫群"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "6+",
+     "dmg_normal": 0,
+     "dmg_crit": 0,
+     "damage_raw": "0/0",
+     "range_in": 6,
+     "rules": [
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Stun",
+      "zh": "射程 6\"，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Sting",
+      "zh": "蛰刺"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 2,
+     "damage_raw": "1/2",
+     "range_in": null,
+     "rules": [
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Shock",
+      "zh": "震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly GELLERPOX INFECTED MUTOID VERMIN operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工待机时，你必须在你的对手激活之前，激活另一名就绪的友方盖勒痘魔变异害虫特工（若能够）。当该另一名特工待机时，你的对手随后照常激活（换言之，你不能凭借此规则连续激活超过两名特工）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gellerpox-infected:sludge-grub",
+   "site_id": "gellerpox-infected:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Sludge-Grub",
+    "zh": "烂泥蛆"
+   },
+   "keywords": [
+    "GELLERPOX INFECTED",
+    "CHAOS",
+    "MUTOID VERMIN",
+    "SLUDGE-GRUB"
+   ],
+   "apl": 2,
+   "move_in": 4,
+   "save": "6+",
+   "wounds": 2,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Acid spit",
+      "zh": "酸液喷吐"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": 6,
+     "rules": [
+      "1\" Devastating 1",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 6\", 1\" Devastating 1, Piercing 1",
+      "zh": "射程 6\"，1\" 毁灭 1，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fanged maw",
+      "zh": "尖牙撕咬"
+     },
+     "kind": "melee",
+     "attacks": 2,
+     "hit": "4+",
+     "dmg_normal": 1,
+     "dmg_crit": 3,
+     "damage_raw": "1/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly GELLERPOX INFECTED MUTOID VERMIN operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工待机时，你必须在你的对手激活之前，激活另一名就绪的友方盖勒痘魔变异害虫特工（若能够）。当该另一名特工待机时，你的对手随后照常激活（换言之，你不能凭借此规则连续激活超过两名特工）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Caustic Demise",
+      "zh": "酸腐之死"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "When this operative is incapacitated, before it’s removed from the killzone, roll one D6 separately for each enemy operative visible to and within 2\" of it: on a 4+, inflict 1 damage on that operative.",
+      "zh": "当此特工残废时，在它被移出杀戮区之前，对每一名对它可见且位于其 2\" 内的敌方特工分别投掷一个 D6：掷出 4+ 时，对该特工造成 1 伤害。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Techno-Curse",
+    "zh": "科技诅咒"
+   },
+   "text": {
+    "en": "The Gellerpox is an insidious techno-curse that wends its way into cogitator systems and mechanical components, spreading its dubious gifts to the unsuspecting.\nAt the end of the Select Operatives step, select one TECHNO-CURSE for friendly GELLERPOX INFECTED operatives to gain for the battle. Whenever an enemy operative is within your selected TECHNO-CURSE ’s infection range, that enemy operative is affected by the symptom of the selected TECHNO-CURSE. Each TECHNO-CURSE, its infection range and its symptom is listed below:\nBarrelwarp As the Gellerpox infects ranged weapons, it warps barrels and corrodes rifling, reducing the effectiveness of such weapons. Infection Range: Within 2\" of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN), or within 3\" of a friendly GELLERPOX INFECTED GLITCHLING operative. Symptom: Subtract 1 from the Atk stat of that enemy operative’s ranged weapons.\nScreaming Rustspikes Blades equipped by the enemy become strange and twisted, with spikes bursting from sword grips to pierce the flesh of the wielder. Infection Range: Within control range of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN). Symptom: Whenever that enemy operative is fighting or retaliating against a friendly GELLERPOX INFECTED operative, if your opponent discards any attack dice as a fail, inflict 1 damage on that enemy operative.\nViral Vox-static Discordant static noise and ear-piercing screams blare over vox-channels, disrupting the enemy’s communications, breaking their chain of command and sowing fear within their ranks. Infection Range: Within 3\" of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN), or within 4\" of a friendly GELLERPOX INFECTED GLITCHLING operative. Symptom: That enemy operative’s APL stat cannot be added to (remove all positive APL stat changes it has).",
+    "zh": "盖勒痘是一种阴险的科技诅咒，它会蜿蜒渗入沉思者系统与机械组件，将其可疑的恩赐散播给毫无防备者。\n在选择特工步骤结束时，选择一项科技诅咒，供友方盖勒痘魔特工在战斗中获取。每当一名敌方特工位于你所选科技诅咒的感染范围之内时，该敌方特工便会受到该科技诅咒的症状影响。每种科技诅咒、其感染范围及其症状均列于下方：\nBarrelwarp 当盖勒痘感染远程武器时，它会令枪管扭曲、膛线腐蚀，从而降低此类武器的效能。感染范围：位于一名友方盖勒痘魔特工（不含变异害虫）的 2\" 以内，或位于一名友方盖勒痘魔故障灵特工的 3\" 以内。症状：该敌方特工的远程武器的攻击值减去 1。\nScreaming Rustspikes 敌人装备的刀刃会变得怪异扭曲，剑柄上迸出的尖刺会刺穿持用者的血肉。感染范围：位于一名友方盖勒痘魔特工的控制范围内（不含变异害虫）。症状：每当该敌方特工对一名友方盖勒痘魔特工进行近战或反击时，若你的对手将任意攻击骰作为失败丢弃，则对该敌方特工造成 1 点伤害。\nViral Vox-static 不和谐的静电噪声与刺耳尖叫在声讯频道中轰鸣，干扰敌人的通讯，打断其指挥链，并在其队伍中散播恐惧。感染范围：位于一名友方盖勒痘魔特工的 3\" 以内（不含变异害虫），或位于一名友方盖勒痘魔故障灵特工的 4\" 以内。症状：该敌方特工的行动点数上限属性无法被增加（移除其拥有的所有正向行动点数上限变化）。",
+    "en_wahapedia": "At the end of the Select Operatives step, select one TECHNO-CURSE for friendly GELLERPOX INFECTED operatives to gain for the battle. Whenever an enemy operative is within your selected TECHNO-CURSE’s infection range, that enemy operative is affected by the symptom of the selected TECHNO-CURSE. Each TECHNO-CURSE, its infection range and its symptom is listed below:\nBarrelwarp\nAs the Gellerpox infects ranged weapons, it warps barrels and corrodes rifling, reducing the effectiveness of such weapons.\nInfection Range: Within 2\" of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN), or within 3\" of a friendly GELLERPOX INFECTED GLITCHLING operative.\nSymptom: Subtract 1 from the Atk stat of that enemy operative’s ranged weapons.\nScreaming Rustspikes\nBlades equipped by the enemy become strange and twisted, with spikes bursting from sword grips to pierce the flesh of the wielder.\nInfection Range: Within control range of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN).\nSymptom: Whenever that enemy operative is fighting or retaliating against a friendly GELLERPOX INFECTED operative, if your opponent discards any attack dice as a fail, inflict 1 damage on that enemy operative.\nViral Vox-static\nDiscordant static noise and ear-piercing screams blare over vox-channels, disrupting the enemy’s communications, breaking their chain of command and sowing fear within their ranks.\nInfection Range: Within 3\" of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN), or within 4\" of a friendly GELLERPOX INFECTED GLITCHLING operative.\nSymptom: That enemy operative’s APL stat cannot be added to (remove all positive APL stat changes it has)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Mutoid Vermin",
+    "zh": "变异害虫"
+   },
+   "text": {
+    "en": "Tiny pests become monstrous threats under the effects of the Gellerpox, but are still grubs that can be ignored by highly trained warriors.\nMUTOID VERMIN operatives cannot perform any actions other than Charge, Dash, Fall Back, Fight, Reposition and Shoot, or use any weapons that aren’t on their datacard. They can perform the Fall Back action for 1 less AP.\nMUTOID VERMIN operatives cannot contest markers or areas of the killzone, and are ignored for your opponent’s kill / elimination op (when they’re incapacitated, and when determining your starting number of operatives). They’re also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if they escape/survive/are incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).\nOperatives can move through MUTOID VERMIN operatives, and enemy operatives can move within control range of them. Having only MUTOID VERMIN operatives within their control range doesn’t prevent enemy operatives from performing the Charge, Dash and Reposition action, and enemy operatives can leave MUTOID VERMIN operatives’ control range when performing the Charge action.",
+    "zh": "在盖勒痘的作用下，微小的害虫会化作巨大的威胁，但它们终究只是蛆虫，可以被训练有素的战士所无视。\n变异害虫特工不能执行除冲锋、冲刺、后撤、近战、转移和射击之外的任何行动，也不能使用其数据卡上没有列出的任何武器。它们执行后撤行动时可以少花 1 点 AP。\n变异害虫特工不能争夺标识或杀戮区中的区域，并且在计算你对手的击杀／消灭行动时会被忽略（当它们残废时，以及确定你的起始特工数量时）。如果胜利条件或获取 VP 要求特工‘逃离’、‘存活’或被敌方特工残废，它们同样会被忽略（如果它们逃离／存活／残废，确定需要多少名特工逃离／存活／残废等）。\n特工可以穿过变异害虫特工，敌方特工也可以在它们的控制范围内移动。如果敌方特工的控制范围内只有变异害虫特工，这不会阻止敌方特工执行冲锋、冲刺和转移行动，并且敌方特工在执行冲锋行动时可以离开变异害虫特工的控制范围。",
+    "en_wahapedia": "MUTOID VERMIN operatives cannot perform any actions other than Charge, Dash, Fall Back, Fight, Reposition and Shoot, or use any weapons that aren’t on their datacard. They can perform the Fall Back action for 1 less AP.\nMUTOID VERMIN operatives cannot contest markers or areas of the killzone, and are ignored for your opponent’s kill/elimination op (when they’re incapacitated, and when determining your starting number of operatives). They’re also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if they escape/survive/are incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).\nOperatives can move through MUTOID VERMIN operatives, and enemy operatives can move within control range of them. Having only MUTOID VERMIN operatives within their control range doesn’t prevent enemy operatives from performing the Charge, Dash and Reposition action, and enemy operatives can leave MUTOID VERMIN operatives’ control range when performing the Charge action."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Nightmare Hulks",
+    "zh": "噩梦巨物"
+   },
+   "text": {
+    "en": "Several among the infected have had their forms bloated and swollen into enormous twisted creatures, blessed with the bounteous gifts of Nurgle. Though made powerful by such mutations, these monstrosities are somewhat clumsy in their movements.\nWhenever your opponent is selecting a valid target, friendly GELLERPOX INFECTED NIGHTMARE HULK operatives cannot use Light terrain for cover. While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any).\nFriendly GELLERPOX INFECTED NIGHTMARE HULK operatives cannot perform unique actions. You must spend 1 additional AP for friendly GELLERPOX INFECTED NIGHTMARE HULK operatives (excluding VULGRAR THRICE-CURSED) to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+    "zh": "感染者中有一些的身躯已经膨胀肿胀，化作巨大而扭曲的生物，蒙受着纳垢丰厚的恩赐。尽管这些怪物因这样的变异而变得强大，但它们的动作颇为笨拙。\n每当你的对手选择有效目标时，友方盖勒痘魔噩梦巨物特工不能利用轻型地形获得掩护。虽然这可能使此类特工可以被选为目标（假设它们可见），但并不会移除它们的掩护豁免（若有）。\n友方盖勒痘魔噩梦巨物特工不能执行独特行动。友方盖勒痘魔噩梦巨物特工（不含沃格尔·三重咒魔）执行拾取标识行动和任务行动（不含破拆和操作舱门）时，你必须额外花费 1 点 AP。",
+    "en_wahapedia": "Whenever your opponent is selecting a valid target, friendly GELLERPOX INFECTED NIGHTMARE HULK operatives cannot use Light terrain for cover. While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any).\nFriendly GELLERPOX INFECTED NIGHTMARE HULK operatives cannot perform unique actions. You must spend 1 additional AP for friendly GELLERPOX INFECTED NIGHTMARE HULK operatives (excluding VULGRAR THRICE-CURSED) to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Revoltingly Resilient",
+    "zh": "恶心坚韧"
+   },
+   "text": {
+    "en": "The monstrous transformations wrought upon these hulking brutes have rendered their aberrant physiologies incredibly resistant to harm.\nWhenever an attack dice inflicts damage of 3 or more on a friendly GELLERPOX INFECTED NIGHTMARE HULK or GELLERPOX INFECTED MUTANT operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+    "zh": "施加在这些庞大蛮兽身上的怪诞变形，使其异常的生理构造对伤害具有难以置信的抗性。\n每当一枚攻击骰对一名友方盖勒痘魔噩梦巨物或盖勒痘魔变种人特工造成 3 点或更多伤害时，掷一枚 D6：若结果为 4+，则从该次造成的伤害中减去 1。",
+    "en_wahapedia": "Whenever an attack dice inflicts damage of 3 or more on a friendly GELLERPOX INFECTED NIGHTMARE HULK or GELLERPOX INFECTED MUTANT operative, roll one D6: on a 4+, subtract 1 from that inflicted damage."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "PLAGUERIDDEN DETERMINATION",
+     "zh": "疫然决然"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN) that has an Engage order, you can re-roll one of your defence dice.",
+     "zh": "每当一名特工射击一名具有交战命令的友方盖勒痘魔特工（不含变异害虫）时，你可以重掷你的一枚防御骰。"
+    },
+    "fluff": {
+     "en": "Nurgle’s blessings cause the body to bloat and fester, bestowing an unnatural resilience upon the recipient.",
+     "zh": "纳垢的赐福使身体肿胀溃烂，并赋予受赐者一种超乎自然的韧性。"
+    }
+   },
+   {
+    "name": {
+     "en": "DRAWN TO THE HUM",
+     "zh": "被震动吸引"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one objective marker. Whenever a friendly GELLERPOX INFECTED operative performs the Reposition or Charge action during its activation, you can use this rule. If you do, add 1\" to its Move stat until the end of that activation, but it must end that move within 2\" of that objective marker.",
+     "zh": "选择一个目标标识。每当一名友方盖勒痘魔特工在其激活期间执行转移或冲锋行动时，你可以使用此规则。若你如此做，则直至该次激活结束，其移动值增加 1\"，但该次移动结束时必须位于该目标标识的 2\" 以内。"
+    },
+    "fluff": {
+     "en": "The gentle thrum of machinery has an irresistible effect upon the infected, pulling them in like insects drawn to a blazing lumen.",
+     "zh": "机械轻柔的嗡鸣声对感染者有着不可抗拒的作用，将他们吸引而来，如同飞虫被炽亮的光源所吸引。"
+    }
+   },
+   {
+    "name": {
+     "en": "BLESSINGS OF INFECTION",
+     "zh": "感染的祝福"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly GELLERPOX INFECTED operative is fighting or retaliating, you can do one of the following: If you roll three or more fails, you can discard one of them to retain another as a normal success instead. If you roll three or more successes, you can discard one of your fails to retain one of your normal successes as a critical success instead.",
+     "zh": "每当一名友方盖勒痘魔特工正在进行近战或反击时，你可以执行以下一项：若你掷出三个或更多失败，你可以丢弃其中一个，改为将另一个保留为普通成功。若你掷出三个或更多成功，你可以丢弃一个你的失败，改为将你的一个普通成功保留为关键成功。"
+    },
+    "fluff": {
+     "en": "The mutagenic properties and corrupting influence of the Gellerpox lend the infected brutal strength and gleeful determination.",
+     "zh": "盖勒痘的诱变特性与腐蚀性影响赋予了感染者残暴的力量与欢欣的决意。"
+    }
+   },
+   {
+    "name": {
+     "en": "RUST EMANATIONS",
+     "zh": "锈化放射"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN) is fighting or retaliating, your opponent cannot retain results of 3 as successes.",
+     "zh": "每当己方盖勒痘魔特工（不包括变异害虫）进行近战或反击时，你的对手不能将结果为3的骰子保留为成功。"
+    },
+    "fluff": {
+     "en": "Bloated Nightmare Hulks are redolent with infection, surrounded by a halo of foetid energy that corrodes and corrupts the weaponry of nearby assailants.",
+     "zh": "臃肿的噩梦巨物散发着感染的气味，周身环绕着一圈腐臭能量的光晕，侵蚀并腐化附近攻击者的武器。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "REVOLTING TECHNOLOGY",
+     "zh": "恶心科技"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative is shooting a friendly GELLERPOX INFECTED operative. That operative’s ranged weapons have the Hot weapon rule until the end of that sequence; if the weapon already has that weapon rule, when your opponent rolls one D6 for that weapon rule, you can add or subtract 1 from the result. Note that for the latter you can see the result of your opponent’s roll for the Hot weapon rule before deciding to use this ploy.",
+     "zh": "当一名敌方特工正在射击一名己方盖勒痘魔特工时，使用此交战计谋。该特工的远程武器具有过热武器规则，直到该序列结束；若该武器已具有该武器规则，当你的对手为该武器规则掷一枚D6时，你可以令结果加或减1。注意，对于后一种情况，你可以在决定是否使用此计谋之前看到你的对手为过热武器规则掷出的结果。"
+    },
+    "fluff": {
+     "en": "The Gellerpox’s infectious tendrils reach out to corrupt the mechanical, rendering weapons and machinery dangerous to their operators.",
+     "zh": "盖勒痘的感染性触须向外探出，腐化机械，使武器和机器对其操作者构成危险。"
+    }
+   },
+   {
+    "name": {
+     "en": "PUTRESCENT DEMISE",
+     "zh": "腐烂之死"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN) is incapacitated, before it’s removed from the killzone. Inflict 1 damage (or D3 damage instead if that friendly operative is a NIGHTMARE HULK) on each enemy operative visible to and within 2\" of that friendly operative.",
+     "zh": "当一名己方盖勒痘魔特工（不包括变异害虫）残废时，在其被移出杀戮区之前，使用此交战计谋。对每名对该己方特工可见且位于其2\"内的敌方特工造成1点伤害（若该己方特工是噩梦巨物，则改为造成D3点伤害）。"
+    },
+    "fluff": {
+     "en": "As a Gellerpox Infected perishes, their body explodes in a shower of acrid disease and hazardous gore that harms all caught in its blast.",
+     "zh": "当一名盖勒痘魔丧命时，其身体会爆炸，喷溅出刺鼻的疾病与危险的血肉，伤害所有被爆炸波及者。"
+    }
+   },
+   {
+    "name": {
+     "en": "BARGE",
+     "zh": "冲撞"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly GELLERPOX INFECTED NIGHTMARE HULK operative’s activation or counteraction, before or after it performs an action. During that activation/counteraction: It can move through enemy operatives and within control range of them. It can perform the Charge and Reposition actions while within control range of an enemy operative, and can leave that operative’s control range to do so (but then normal requirements for that move apply).",
+     "zh": "在友方盖勒痘魔噩梦巨物特工的激活或反制期间，在其执行一项行动之前或之后，使用此交战计谋。在该次激活／反制期间：它可以穿过敌方特工，并可在其控制范围内移动。它可以在位于一名敌方特工的控制范围内时执行冲锋与转移行动，并且可以为此离开该特工的控制范围（但此时该次移动须满足通常要求）。"
+    },
+    "fluff": {
+     "en": "The enormous bodies of the Nightmare Hulks allow them to barge enemies and obstructions aside to achieve their objective.",
+     "zh": "噩梦巨物庞大的身躯使它们能够通过冲撞将敌人和障碍物推到一旁，以达成其目标。"
+    }
+   },
+   {
+    "name": {
+     "en": "FRIGHTENING ONSLAUGHT",
+     "zh": "可怕猛攻"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after a friendly GELLERPOX INFECTED NIGHTMARE HULK operative performs the Fight action, if it isn’t incapacitated. It can immediately perform a free Fight action (you don’t have to select the same enemy operative to fight against). This takes precedence over action restrictions.",
+     "zh": "若一名己方盖勒痘魔噩梦巨物特工未残废，在其执行近战行动后，使用此交战计谋。它可以立即执行一次免费近战行动（你不必选择同一名敌方特工作为近战对象）。这具有高于行动限制的规则优先级。"
+    },
+    "fluff": {
+     "en": "Nightmare Hulks can strike without pause, with terrifying speed.",
+     "zh": "噩梦巨物能够以骇人的速度毫无停顿地出击。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "MUTOID VERMIN",
+     "zh": "变异害虫"
+    },
+    "text": {
+     "en": "After revealing this equipment option, add four GELLERPOX INFECTED MUTOID VERMIN operatives to your kill team for the battle.",
+     "zh": "揭示此装备选项后，将四名盖勒痘魔变异害虫特工加入你的杀戮小队，参加这场战斗。"
+    },
+    "fluff": {
+     "en": "Rats, worms, insectile vermin and other foul creatures blighted by the Gellerpox swarm to fight at the side of their infected masters.",
+     "zh": "鼠、蠕虫、昆虫类害虫以及其他被盖勒痘摧残的污秽生物聚成虫群，在受感染的主人身边参加战斗。"
+    }
+   },
+   {
+    "name": {
+     "en": "MUTATED SYMPTOMS",
+     "zh": "突变病征"
+    },
+    "text": {
+     "en": "Once per battle, when you activate a friendly GELLERPOX INFECTED operative, you can select one additional TECHNO - CURSE for that operative to gain until the end of the turning point (it must be different from your existing TECHNO-CURSE). Note that if a rule refers to an enemy operative being affected by your selected TECHNO-CURSE rule (e.g. VULGRAR THRICE-CURSED operative’s Spread the Glorious Gifts rule), it’s affected by your additional TECHNO-CURSE rule too.",
+     "zh": "每场战斗一次，当你激活一名己方盖勒痘魔特工时，你可以为该特工额外选择一项科技诅咒，使其获得该科技诅咒直到转折点结束（它必须与你现有的科技诅咒不同）。注意，若某项规则提及敌方特工受到你所选科技诅咒规则的影响（例如沃格尔·三重咒魔特工的“散播伟大馈赠”规则），那么该敌方特工也会受到你额外选择的科技诅咒规则的影响。",
+     "en_wahapedia": "Once per battle, when you activate a friendly GELLERPOX INFECTED operative, you can select one additional TECHNO-CURSE for that operative to gain until the end of the turning point (it must be different from your existing TECHNO-CURSE). Note that if a rule refers to an enemy operative being affected by your selected TECHNO-CURSE rule (e.g. VULGRAR THRICE-CURSED operative’s Spread the Glorious Gifts rule), it’s affected by your additional TECHNO-CURSE rule too."
+    },
+    "fluff": {
+     "en": "The effects of the Gellerpox are many and varied; some infected display multiple mutations, each one more grotesque than the last.",
+     "zh": "盖勒痘的影响繁多而多样；一些感染者会显现出多重突变，每一种都比前一种更加怪诞。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "POLLUTED STOCKPILE",
+     "zh": "污损库存"
+    },
+    "text": {
+     "en": "After revealing this equipment option, roll 2D6: on a 7+, remove one of your opponent’s selected equipment options; otherwise, that player removes one of their own selected equipment options. They cannot select that equipment again during the game sequence (e.g. in the Scouting step of Approved Ops). You cannot select this equipment option after the Select Operatives step.",
+     "zh": "揭示此装备选项后，掷2D6：若结果为7+，移除你对手已选的一项装备选项；否则，该玩家移除自己已选的一项装备选项。该玩家在游戏流程中不能再次选择该装备（例如在 Approved Ops 的侦察步骤中）。在选择特工步骤后，你不能选择此装备选项。"
+    },
+    "fluff": {
+     "en": "As defenders prepare to repel the infected, they find their own weapons and equipment degraded by the Gellerpox’s corroding influence.",
+     "zh": "当防御者准备击退感染者时，他们发现自己的武器和装备已被盖勒痘的腐蚀影响所劣化。"
+    }
+   },
+   {
+    "name": {
+     "en": "PLAGUE BELLOWS",
+     "zh": "瘟疫风箱"
+    },
+    "text": {
+     "en": "Whenever an operative is shooting a friendly GELLERPOX INFECTED NIGHTMARE HULK operative that’s more than 6\" from it, you can retain one of your defence dice results of 3 as a normal success instead of discarding it.",
+     "zh": "每当一名特工射击一名与其相距超过6\"的己方盖勒痘魔噩梦巨物特工时，你可以将一颗结果为3的防御骰保留为普通成功，而不是将其丢弃。"
+    },
+    "fluff": {
+     "en": "As fusions of machine and mortal, Nightmare Hulks bristle with rusted flumes, belching exhaust pipes and wheezing bellows, all of which eject clouds of noxious fumes.",
+     "zh": "作为机械与凡人的融合体，噩梦巨物满布生锈的烟道、喷吐废气的排气管和喘息作响的风箱，它们都会喷出阵阵有毒烟雾。"
+    }
+   }
+  ]
+ },
+ "tokens": [],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 7／条目 0 处分歧。"
+ ]
+}

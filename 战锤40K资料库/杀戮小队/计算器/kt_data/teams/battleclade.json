@@ -1,0 +1,953 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "battleclade",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/battleclade",
+   "fetched": "2026-12-28",
+   "sha256_html": "2f7515252b1150acd86147fa3b2ba5e6a7cd95d5bd6da08d115ecb58d9099126",
+   "html_bytes": 1402117,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/battleclade/",
+   "fetched": "2026-12-28",
+   "sha256_html": "4fc9e4ba5fee8afb14ba3bdcaa17b4b4f123ab7f237acb8efaea49c6298978ee",
+   "html_bytes": 200729,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Battleclade",
+  "zh": "战斗支队"
+ },
+ "faction": {
+  "en": "Adeptus Mechanicus",
+  "zh": "机械修会"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "volkus",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "battleclade:technoarcheologist",
+   "site_id": "battleclade:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Battleclade Technoarcheologist",
+    "zh": "战斗支队科技考古学家"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "TECH-PRIEST",
+    "LEADER",
+    "TECHNOARCHEOLOGIST"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Eradication pistol",
+      "zh": "歼灭手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 2,
+     "damage_raw": "4/2",
+     "range_in": 8,
+     "rules": [
+      "1\" Devastating 3",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", 1\" Devastating 3, Lethal 5+",
+      "zh": "射程8\"，1\" 毁灭3，致命5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Servo-arc claw",
+      "zh": "伺服电弧爪"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Severe",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Severe, Shock",
+      "zh": "严重，震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Seeker of Divine Arcana",
+      "zh": "神圣奥秘的寻觅者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT. You can immediately change this operative’s order and/or it can immediately perform a free Omniscanner, Fall Back, Place Marker, Pick Up Marker, Reposition or mission action. If it’s the Fall Back or Reposition action and this operative isn’t carrying a marker, it must end that move either within your drop zone (if this isn’t possible, then as close as possible to it), or with an objective marker or one of your mission markers within its control range.",
+      "zh": "战略计划。你可以立即改变此特工的命令，和/或让它立即免费执行一次全知扫描仪、后撤、放置标识、拾取标识、转移或任务行动。若这是后撤或转移行动，且此特工并未携带标识，则该次移动必须以如下两种方式之一结束：位于你的降落区内（若无法做到，则尽可能靠近它），或使一个目标标识或你的一枚任务标识位于其控制范围内。"
+     }
+    },
+    {
+     "name": {
+      "en": "OMNISCANNER",
+      "zh": "全知扫描仪"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative visible to or within 8\" of this operative to gain one of your Omniscanner tokens. Whenever a friendly BATTLECLADE operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Omniscanner tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于此特工 8\" 内或对其可见的敌方特工，使该敌方特工获得一枚你的全知扫描仪标识。每当一名己方战斗支队特工对具有你的一枚全知扫描仪标识的敌方特工进行射击、近战或反击时，该己方特工的武器具有无休武器规则。此特工处于一名敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battleclade:auto-proxy-servitor",
+   "site_id": "battleclade:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Battleclade Auto-Proxy Servitor",
+    "zh": "战斗支队自动侦测奴工"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "AUTO-PROXY",
+    "SERVITOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Taser goad",
+      "zh": "电击刺棒"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Shock",
+      "zh": "致命 5+，震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Achillan Eye",
+      "zh": "阿基里安之眼"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever a friendly BATTLECLADE operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Saturate weapon rule. This rule has no effect if this operative is within control range of an enemy operative.",
+      "zh": "每当一名己方战斗支队特工射击一名对此特工可见的敌方特工时，该己方特工的远程武器具有集中武器规则。若此特工处于一名敌方特工的控制范围内，此规则无效。"
+     }
+    },
+    {
+     "name": {
+      "en": "GAZE OF THE OMNISSIAH",
+      "zh": "欧姆尼赛亚的注视"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly BATTLECLADE operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名对此特工可见的敌方特工。直到该转折点结束，每当一名己方战斗支队特工射击该敌方特工时，你可以使用此效果。若你使用：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工不能被遮挡。此特工处于一名敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battleclade:breacher-servitor",
+   "site_id": "battleclade:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Battleclade Breacher Servitor",
+    "zh": "战斗支队突破者奴工"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "BREACHER",
+    "SERVITOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lascutter (close range)",
+      "zh": "激光切割器（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 2,
+     "rules": [
+      "Lethal 5+",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 2\", Lethal 5+, Piercing 2",
+      "zh": "射程 2\"，致命 5+，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Lascutter (short range)",
+      "zh": "激光切割器（短距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 6,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Lethal 5+",
+      "zh": "射程 6\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Hydraulic pincer & lascutter",
+      "zh": "液压钳爪与激光切割器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "BREACH",
+      "zh": "突破"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Place one of your Breach markers within this operative’s control range as close as possible to a terrain feature within control range of it. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+      "zh": "在此特工的控制范围内放置一枚你的突破标识，尽量靠近其控制范围内的一个地形模型。每当一名特工处于该标识 1\" 内时，其将该地形模型中厚度不超过 1\" 的部分视为可穿越地形。此特工处于一名敌方特工的控制范围内时，或其控制范围内没有地形模型时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battleclade:combat-servitor",
+   "site_id": "battleclade:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Battleclade Combat Servitor",
+    "zh": "战斗支队战斗奴工"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "COMBAT",
+    "SERVITOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Incendine igniter",
+      "zh": "怒焰点火器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [
+      "Saturate",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Saturate, Torrent 1\"",
+      "zh": "射程 6\"，集中，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Phosphor blaster",
+      "zh": "磷光爆枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Blast 1\"",
+      "Severe"
+     ],
+     "rules_text": {
+      "en": "Blast 1\", Severe",
+      "zh": "爆炸 1\"，严重"
+     }
+    },
+    {
+     "name": {
+      "en": "Servo-claw",
+      "zh": "机械爪"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "battleclade:gun-servitor",
+   "site_id": "battleclade:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Battleclade Gun Servitor",
+    "zh": "战斗支队枪炮奴工"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "GUN",
+    "SERVITOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 11,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Heavy arc rifle",
+      "zh": "重型电弧步枪"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Piercing 1",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Piercing 1, Stun",
+      "zh": "重型(仅限冲刺)，穿刺 1，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (focused)",
+      "zh": "重型爆矢枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Piercing Crits 1",
+      "zh": "重型(仅限冲刺)，关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (sweeping)",
+      "zh": "重型爆矢枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Piercing Crits 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Piercing Crits 1, Torrent 1\"",
+      "zh": "重型(仅限冲刺)，关键穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Augmetic claw",
+      "zh": "强化钳爪"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "battleclade:servitor-underseer",
+   "site_id": "battleclade:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Battleclade Servitor Underseer",
+    "zh": "战斗支队奴工管理员"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "TECH-PRIEST",
+    "SERVITOR UNDERSEER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Master-crafted radium pistol",
+      "zh": "精工辐射手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": 8,
+     "rules": [
+      "Balanced",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Balanced, Rending",
+      "zh": "射程 8\"，平衡，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Dataspikes",
+      "zh": "数据尖刺"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "DATACORONAL ACCUMULATOR",
+      "zh": "数冕通馈仪"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Determine the friendly BATTLECLADE operatives within 6\" of this operative and/or a friendly BATTLECLADE AUTO-PROXY operative, then roll one D3. If the result is equal to or less than the number of objective markers those friendly operatives contest, you gain 1CP. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control your Comms Device marker to add 3\" to its distance requirement for this rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。确定位于此特工和/或一名己方战斗支队自动侦测特工 6\" 内的己方战斗支队特工，然后掷一枚 D3。若结果等于或小于这些己方特工所争夺的目标标识数量，你获得 1CP。就通讯装置通用装备而言，作为距离测量起点的特工必须控制你的通讯装置标识，才能为此规则的距离要求增加 3\"。此特工处于一名敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "NETWORK OVERRIDE",
+      "zh": "网络覆盖"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one friendly BATTLECLADE SERVITOR operative within 6\" of either this operative or a friendly BATTLECLADE AUTO-PROXY operative to immediately NETWORK COUNTERACT (you don’t have to TRANSFER POWER to do so) or perform a free Dash action. Continue this operative’s activation after doing so. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker. This operative can perform this action twice during its activation, but it must select a different friendly operative each time and it cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名位于此特工或一名己方战斗支队自动侦测特工 6\" 内的己方战斗支队奴工特工，使其立即进行网络反应（NETWORK COUNTERACT，你无需为此传输能量（TRANSFER POWER））或执行一次免费的冲刺行动。完成上述操作后，继续此特工的激活。就通讯装置通用装备而言，作为距离测量起点的特工必须控制该标识。此特工在其激活期间可以执行此行动两次，但每次都必须选择一名不同的己方特工，且此特工处于一名敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battleclade:technomedic-servitor",
+   "site_id": "battleclade:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Battleclade Technomedic Servitor",
+    "zh": "战斗支队科技医疗奴工"
+   },
+   "keywords": [
+    "BATTLECLADE",
+    "IMPERIUM",
+    "ADEPTUS MECHANICUS",
+    "MEDIC",
+    "TECHNOMEDIC",
+    "SERVITOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Servo-chirurgic claw",
+      "zh": "伺服手术爪"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Mechanosuture Array",
+      "zh": "机械缝合阵列"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when another friendly BATTLECLADE operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. If this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": "每个转折点一次，当另一名己方战斗支队特工在对此特工可见且位于其 3\" 内时将陷入残废，你可以使用此规则，前提为此特工与该特工均不处于一名敌方特工的控制范围内。若你使用：该己方特工不会残废，剩余 1 点耐伤，且在该行动余下时间内不能陷入残废。该行动结束后，该己方特工可以立即执行一次免费的冲刺行动，但必须在此特工的控制范围内结束该移动。若此规则是在该己方特工的激活期间使用，该激活结束。若此特工已残废，或这是一次射击行动且此特工将成为主要目标或次要目标，则你不能使用此规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "EXPEDIENT REPAIR",
+      "zh": "紧急修理"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly BATTLECLADE operative within this operative’s control range to regain up to D3+3 lost wounds. It cannot be an operative that the Mechanosuture Array rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于此特工控制范围内的己方战斗支队特工，令其恢复至多 D3+3 点已失去的耐伤。该特工不能是在本次转折点期间曾被机械缝合阵列规则选为对象的特工。此特工处于一名敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Noospheric Network",
+    "zh": "智慧圈网络"
+   },
+   "text": {
+    "en": "Servitors are yoked to their Tech-Priest masters by an invisible web of control. This noospheric network enables servitors to be rapidly reorganised, transferring processing power to other thralls who might better serve the Tech-Priests’ immediate wishes. While some are left to conform to their basic programming, others are instructed with key tasks that must be fulfilled for the glory of the Machine God.\nOnce during each friendly BATTLECLADE SERVITOR operative’s activation, before or after it performs an action, you can spend 1AP to TRANSFER POWER.\nAfter that activation, you can NETWORK COUNTERACT with one other friendly BATTLECLADE SERVITOR operative before your opponent activates. Whenever you NETWORK COUNTERACT with a friendly operative, first select its order. It can then perform a 1AP action for free, but cannot move more than 2\" during that action. Once it’s done so, your opponent then activates as normal.\nAn operative cannot TRANSFER POWER or NETWORK COUNTERACT if it has an APL stat of less than 2 (e.g. if the stat has been changed to less than 2 by a rule). NETWORK COUNTERACT is a counteraction, but the operative doesn’t need to be expended with an Engage order to do it. That means if they’re ready when they NETWORK COUNTERACT, they can still be activated as normal later in the turning point. An operative that does NETWORK COUNTERACT cannot do so again, or counteract, during the same turning point.",
+    "zh": "奴工被一张无形的控制之网拴系于他们的技术祭司主人。这一智慧圈网络使奴工能够被迅速重组，将处理能力转移给其他可能更好地服务于技术祭司当下意愿的仆役。有些奴工被允许遵循其基础编程，另一些则被指示承担关键任务，这些任务必须为机械神的荣耀而完成。\n每名己方战斗支队奴工特工每次激活期间限一次，在其执行一项行动之前或之后，你可以花费 1AP 来传输能量（TRANSFER POWER）。\n在该次激活之后，在你的对手激活之前，你可以与另一名己方战斗支队奴工特工一同进行网络反应（NETWORK COUNTERACT）。每当你与一名己方特工一同进行网络反应时，先选择其命令。随后它可以免费执行一项 1AP 行动，但在该行动期间移动不能超过 2\"。一旦它这样做了，你的对手随后照常激活。\n如果特工的行动点数上限低于 2（例如该属性被某条规则改为低于 2），它就不能传输能量（TRANSFER POWER）或进行网络反应（NETWORK COUNTERACT）。网络反应是一种反制行动，但特工无需以交战命令处于待机状态就能这样做。这意味着如果它们在网络反应时处于就绪状态，它们仍可在该转折点稍后照常激活。进行了网络反应的特工不能在同一转折点内再次这样做，也不能进行反应。",
+    "en_wahapedia": "Once during each friendly BATTLECLADE SERVITOR operative’s activation, before or after it performs an action, you can spend 1AP to TRANSFER POWER.\nAfter that activation, you can NETWORK COUNTERACT with one other friendly BATTLECLADE SERVITOR operative before your opponent activates. Whenever you NETWORK COUNTERACT with a friendly operative, first select its order. It can then perform a 1AP action for free, but cannot move more than 2\" during that action. Once it’s done so, your opponent then activates as normal.\nAn operative cannot TRANSFER POWER or NETWORK COUNTERACT if it has an APL stat of less than 2 (e.g. if the stat has been changed to less than 2 by a rule). NETWORK COUNTERACT is a counteraction, but the operative doesn’t need to be expended with an Engage order to do it. That means if they’re ready when they NETWORK COUNTERACT, they can still be activated as normal later in the turning point. An operative that does NETWORK COUNTERACT cannot do so again, or counteract, during the same turning point."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "NOOSPHERIC POSSESSION",
+     "zh": "智慧圈操控"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "SUPPORT. Whenever a friendly BATTLECLADE SERVITOR operative is within 6\" of a friendly BATTLECLADE AUTO-PROXY or BATTLECLADE SERVITOR UNDERSEER operative, that friendly SERVITOR operative’s weapons have the Accurate 1 weapon rule. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control your Comms Device marker to add 3\" to its distance requirement for this rule.",
+     "zh": "支援。每当一名己方战斗支队奴工特工位于一名己方战斗支队自动侦测特工或战斗支队奴工管理员特工 6\" 内时，该己方奴工特工的武器具有精准 1 武器规则。就通讯装置通用装备而言，作为距离测量起点的特工必须控制你的通讯装置标识，才能为此规则的距离要求增加 3\"。"
+    },
+    "fluff": {
+     "en": "By broadcasting portions of their neural architecture into their thralls, sometimes via a well-positioned relay, manipulative Servitor Underseers effectively possess their tools to better direct the Omnissiah’s wrath.",
+     "zh": "通过将他们神经结构的一部分广播到仆役体内，有时经由位置得当的中继器，善于操控的奴工管理员实际上占有了他们的工具，从而更好地引导欧姆尼赛亚的怒火。"
+    }
+   },
+   {
+    "name": {
+     "en": "DUTY OF RECLAMATION",
+     "zh": "回收使命"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Once per action, you can use the Command Re-roll firefight ploy for 0CP if the attack or defence dice was rolled for a friendly BATTLECLADE operative that contests an objective marker or one of your mission markers.",
+     "zh": "每个行动限一次，若攻击骰或防御骰是为一名争夺目标标识或你的任务标识之一的友方战斗支队特工而掷，你可以花费0CP使用指挥重掷交战计谋。"
+    },
+    "fluff": {
+     "en": "Embedded in Battleclade operatives are lurking strands of enhanced binharic doctrine. These instructions await the moment to activate, triggered by the proximity of a Tech-Priest’s designated prize.",
+     "zh": "战斗支队特工体内植入了经过强化的二进制教义脉络，它们潜伏其中。这些指令等待着激活的时刻，由一名技术祭司所指定的战利品靠近而触发。"
+    }
+   },
+   {
+    "name": {
+     "en": "INCANTATION OF THE IRON SOUL",
+     "zh": "铁魂咒语"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an attack dice inflicts damage of 3 or more on a friendly BATTLECLADE operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+     "zh": "每当一枚攻击骰对一名友方战斗支队特工造成3点或更多伤害时，掷一枚D6：若掷出4+，则从该次所造成的伤害中减去1。"
+    },
+    "fluff": {
+     "en": "Through chanted binharic praise from the Tech-Priests, or sparked by holy subroutines, microactuators lock into bracing positions and reserve power cells are brought online. The flesh may be weak, but the sacred invulnerability of the Machine God’s augmetic blessings is evident to all.",
+     "zh": "借由技术祭司吟诵的二进制颂词，或由神圣子程序所激发，微型执行器锁定到支撑姿态，备用能量电池也接入运行。肉体或许脆弱，但机械神祇的义体祝福所带来的神圣不坏性，所有人都有目共睹。"
+    }
+   },
+   {
+    "name": {
+     "en": "PRIORITISED ACQUISITION",
+     "zh": "优先获取"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one objective marker or one of your mission markers. Whenever determining control of that marker, treat the total APL stat of friendly BATTLECLADE operatives that contest it as 1 higher if at least one friendly BATTLECLADE operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever a friendly BATTLECLADE operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4).",
+     "zh": "选择一枚目标标识或一枚你的任务标识。每当判定该标识的控制权时，若至少一名己方战斗支队特工争夺该标识，则将争夺该标识的己方战斗支队特工的行动点数上限属性总和视为高 1。注意这并不是对行动点数上限属性的改变，因此任何改动都与此项累计。每当一名己方战斗支队特工位于该标识 3\" 内时，为其近战武器的攻击属性加 1（至多 4）。"
+    },
+    "fluff": {
+     "en": "Acquisition is a holy task to a Technoarcheologist, and their zealous fanaticism bleeds into their binharic instructions. Faced with the sacrilege of thieves, aggression protocols are initiated and biochemical stimulants are released in their thralls, endowing all with a measure of their master’s repugnance.",
+     "zh": "对科技考古学家而言，获取是一项神圣的使命，他们狂热的偏执也渗入其二进制指令之中。面对窃贼的亵渎，攻击协议被启动，生化兴奋剂被释放到其仆役体内，使所有仆役都沾染上几分其主人的憎恶。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "SYSTEM EXORCISM",
+     "zh": "系统驱邪"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when you would activate a friendly BATTLECLADE operative. Remove one rules effect or stat change your opponent has applied to it (e.g. Poison token, -1APL, cannot be activated or perform actions, etc.), then activate it. This ploy cannot allow it to regain lost wounds, ignore the effects of being injured or remove mission pack rules.",
+     "zh": "当你将要激活一名友方战斗支队特工时，使用此交战计谋。移除你对手对其施加的一项规则效果或属性改变（例如中毒指示物、-1APL、无法被激活或执行行动等），然后激活它。此计谋不能使其恢复已失去的耐伤，不能忽略受创的效果，也不能移除任务包规则。"
+    },
+    "fluff": {
+     "en": "By redirecting sensory pathways, purging contaminants or unleashing feral machine spirits to consume tainted logic loops, the elite operatives of a Battleclade can exorcise many dangerous afflictions.",
+     "zh": "通过重定向感知通路、清除污染物，或释放野性的机魂去吞食受污染的逻辑回路，战斗支队的精英特工能够驱除许多危险的疾患。"
+    }
+   },
+   {
+    "name": {
+     "en": "REMOTE ACCESS",
+     "zh": "远程访问"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly BATTLECLADE TECH-PRIEST operative’s activation. Once during that activation, you can use one of the following rules: That operative doesn’t require a marker to be within its control range to perform a mission action that usually requires this (this takes precedence over that action’s conditions). Instead, the marker must be within 4\" of it and no enemy operatives can contest that marker. However, you can ignore enemy operatives within control range of other friendly BATTLECLADE operatives when determining this. That operative doesn’t require a hatchway ’s access point to be within its control range to perform an Operate Hatch action. Instead, that access point must be within 4\" of it.",
+     "zh": "在一名己方战斗支队技术祭司特工激活期间使用此交战计谋。在该次激活期间一次，你可以使用以下规则之一：该特工不需要标识位于其控制范围内即可执行通常需要满足此条件的任务行动（此规则优先级高于该行动的条件）。改为，该标识必须位于其 4\" 内，且没有敌方特工能争夺该标识。不过，在判定这一点时，你可以忽略位于其他己方战斗支队特工控制范围内的敌方特工。该特工不需要舱门的访问点位于其控制范围内即可执行操作舱门行动。改为，该访问点必须位于其 4\" 内。",
+     "en_wahapedia": "Use this firefight ploy during a friendly BATTLECLADE TECH-PRIEST operative’s activation. Once during that activation, you can use one of the following rules: That operative doesn’t require a marker to be within its control range to perform a mission action that usually requires this (this takes precedence over that action’s conditions). Instead, the marker must be within 4\" of it and no enemy operatives can contest that marker. However, you can ignore enemy operatives within control range of other friendly BATTLECLADE operatives when determining this. That operative doesn’t require a hatchway’s access point to be within its control range to perform an Operate Hatch action. Instead, that access point must be within 4\" of it."
+    },
+    "fluff": {
+     "en": "Projecting a canticle of hexamathic authority, the most worthy Tech-Priests can commune with intransigent machine spirits even without physical contact.",
+     "zh": "投射一首具备十六进制数学权柄的圣歌，最杰出的技术祭司即使在没有身体接触的情况下，也能与顽固的机魂交流。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "AUTO-FERRIC SUPPLICATION",
+     "zh": "自动钢化祈祷"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an operative is shooting a friendly BATTLECLADE TECH-PRIEST operative, at the start of the Roll Attack Dice step. Until the end of the sequence, ignore the Piercing weapon rule.",
+     "zh": "当一名特工射击一名友方战斗支队技术祭司特工时，在掷攻击骰步骤开始时使用此交战计谋。直到该序列结束为止，忽略穿刺武器规则。"
+    },
+    "fluff": {
+     "en": "In extremis, the Omnissiah’s faithful channel their zeal into shielding energy projectors and the refractive realignment of their bionic body parts.",
+     "zh": "在生死关头，欧姆弥赛亚的信徒会将他们的热忱倾注于护盾能量投射器，以及对其仿生身体部件的折射性重新校准。"
+    }
+   },
+   {
+    "name": {
+     "en": "SERVILE SURROGACY",
+     "zh": "奴仆盾牌"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly BATTLECLADE TECH-PRIEST operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one friendly BATTLECLADE SERVITOR operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that SERVITOR operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that SERVITOR operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+     "zh": "当一名己方战斗支队技术祭司特工被选为射击行动的有效目标，或在近战行动期间被选为近战对象时，使用此交战计谋。改为选择一名己方特工作为有效目标或近战对象（视情况而定），该特工须为战斗支队奴工，并且对第一名己方特工可见且位于其 3\" 内（即使它通常不符合此条件）。如果是近战行动，则在该行动期间，将该奴工特工视为位于进行近战的特工的控制范围内。如果是射击行动，则该奴工特工只有在原目标拥有掩护或被遮挡时，才拥有掩护或被遮挡。如果进行的是射击行动，且该远程武器具有 Blast 或 Torrent 武器规则，则此计谋无效。"
+    },
+    "fluff": {
+     "en": "Deeply woven into each thrall’s cybernetic programming is the instinct to bodily shield their masters should they be threatened.",
+     "zh": "每一名奴仆的控制论程序中都深植着一种本能：主人若受到威胁，便会以自己的身体作为盾牌。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "COVERT GUISES",
+     "zh": "秘密伪装"
+    },
+    "text": {
+     "en": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BATTLECLADE operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone. Your TECHNOARCHEOLOGIST operative cannot perform more than one Reposition action in the Strategy phase of the first turning point (i.e. as a result of the Seeker of Divine Arcana rule as well).",
+     "zh": "揭露此装备选项后，掷一枚D3。在第一转折点中，作为一项战略计划，数量等于掷出结果、完全位于你的降落区内的友方战斗支队特工可以立即执行一次免费的转移行动，但该次移动必须以完全位于你的降落区3\"以内的位置结束。你的科技考古学家特工在第一转折点的战略阶段中不能执行多于一次转移行动（也就是说，因神圣奥秘的寻觅者规则而进行的转移行动也算在内）。"
+    },
+    "fluff": {
+     "en": "Using filthy bodysuits of local design, falsified insignia or emitters that broadcast shrouding static-filled hisses to foil biological senses, this Battleclade can infiltrate into restricted areas undetected.",
+     "zh": "利用当地式样的肮脏连体衣、伪造的徽记，或能发出充满静电杂音的嘶嘶声以遮蔽并迷惑生物感官的发射器，这支战斗支队可以不被察觉地潜入禁区。"
+    }
+   },
+   {
+    "name": {
+     "en": "ELECTROMANTIC CAPACITORS",
+     "zh": "电磁电容器"
+    },
+    "text": {
+     "en": "Friendly BATTLECLADE operatives’ melee weapons have the Shock weapon rule. Whenever a friendly BATTLECLADE operative is retaliating, its melee weapons also have the Severe weapon rule.",
+     "zh": "友方战斗支队特工的近战武器具有震荡武器规则。每当一名友方战斗支队特工进行反击时，其近战武器还具有严重武器规则。"
+    },
+    "fluff": {
+     "en": "Wired into an operative’s numerous mechanical components, these devices can charge the bodies of a clandestine team with coruscating arcs of the sacred Motive Force.",
+     "zh": "这些装置接入特工身上的众多机械部件，能以神圣原动之力所迸发的闪耀电弧，为隐秘小队的躯体充能。"
+    }
+   },
+   {
+    "name": {
+     "en": "CONCEALED APPARATUS",
+     "zh": "隐藏装置"
+    },
+    "text": {
+     "en": "Once per battle, one COMBAT SERVITOR or GUN SERVITOR operative can use another weapon option on its datacard it didn’t select for the battle.",
+     "zh": "每场战斗限一次，一名战斗奴工或枪奴工特工可以使用其数据卡上另一项它未为本次战斗选择的武器选项。"
+    },
+    "fluff": {
+     "en": "Seemingly lightly equipped servitors can, at an imperative from their master, swiftly assemble far more deadly apparatus, the components of which were hidden in body cavities or as entirely different mechanisms.",
+     "zh": "看似装备轻便的奴工，在主人一声号令之下，便能迅速组装出致命得多的装置；其部件先前或藏于体腔之中，或伪装成完全不同的机械装置。"
+    }
+   },
+   {
+    "name": {
+     "en": "NEUROCYCLIC RESERVE CELLS",
+     "zh": "神经循环后备电源"
+    },
+    "text": {
+     "en": "Once per turning point whenever you TRANSFER POWER, you can use this rule. If you do, you can TRANSFER POWER for 0AP (this takes precedence over the normal Noospheric Network rules).",
+     "zh": "每个转折点限一次，每当你传输能量时，你可以使用本规则。若你这样做，你可以为0AP进行传输能量（这具有高于常规智慧圈网络规则的规则优先级）。"
+    },
+    "fluff": {
+     "en": "Battleclades are granted these devices to accelerate servitor capabilities.",
+     "zh": "战斗支队获授这些装置，以加速奴工的能力。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Omniscanner token",
+    "zh": "全知扫描仪指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Prioritised Acquisition token",
+    "zh": "优先获取指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Gaze of the Omnissiah token",
+    "zh": "欧姆尼赛亚的注视指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Mechanosuture Array token",
+    "zh": "机械缝合阵列指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Network Counteract token",
+    "zh": "网络反应指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Breach marker",
+    "zh": "突破标记"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+ ]
+}

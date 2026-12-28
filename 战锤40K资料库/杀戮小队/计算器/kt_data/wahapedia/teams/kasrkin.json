@@ -1,0 +1,1230 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "kasrkin",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/kasrkin/",
+    "fetched": "2026-12-28",
+    "sha256_html": "9a8513616df157f76fa853ad8f75a8985ef34b584b982acddcd1415619139ca2",
+    "html_bytes": 200382,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Kasrkin",
+    "zh": null
+  },
+  "faction": {
+    "en": "Astra Militarum",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "kasrkin:kasrkin-sergeant",
+      "ordinal": 0,
+      "name": {
+        "en": "Kasrkin Sergeant",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "SERGEANT"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "TACTICAL COMMAND",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 0,
+          "text": {
+            "en": "Select one friendly KASRKIN operative, then select one SKILL AT ARMS for that operative to have until the Ready step of the next Strategy phase. This can be in addition to any SKILL AT ARMS it already has, but they cannot be the same. Alternatively, instead of resolving the above effect, if your Clearance Sweep marker is in the killzone, you can remove it and place it again. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Veteran Leadership",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is in the killzone and you use the SKILL AT ARMS STRATEGIC GAMBIT, you can select one additional SKILL AT ARMS but they cannot be the same.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:kasrkin-combat-medic",
+      "ordinal": 1,
+      "name": {
+        "en": "Kasrkin Combat Medic",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "MEDIC",
+        "COMBAT MEDIC"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly KASRKIN operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 0,
+          "text": {
+            "en": "Select one friendly KASRKIN operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:kasrkin-demo-trooper",
+      "ordinal": 2,
+      "name": {
+        "en": "Kasrkin Demo-Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "DEMO-TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Melta Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Melta Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action. That marker cannot be placed within an enemy operative’s control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it’s removed with this operative).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Proximity Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time your Melta Mine marker is within another operative’s control range, remove that marker and inflict 2D6+3 damage on that operative; if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Note that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blast Padding",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative with a weapon that has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice. In addition, this operative isn’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:kasrkin-gunner",
+      "ordinal": 3,
+      "name": {
+        "en": "Kasrkin Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot volley gun (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot volley gun (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "kasrkin:kasrkin-recon-trooper",
+      "ordinal": 4,
+      "name": {
+        "en": "Kasrkin Recon-Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "RECON-TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reconnoitre Killzone",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The Relocate strategy ploy costs you 0CP if this operative is the selected friendly KASRKIN operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "AUSPEX SCAN",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever an enemy operative is within 8\" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that’s being scanned, that enemy operative cannot be obscured This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:kasrkin-sharpshooter",
+      "ordinal": 5,
+      "name": {
+        "en": "Kasrkin Sharpshooter",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SHARPSHOOTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot marksman rifle (concealed)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Silent",
+            "Concealed Position*"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Silent, Concealed Position*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot marksman rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot marksman rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Camo Cloak",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Concealed Position",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:kasrkin-trooper",
+      "ordinal": 6,
+      "name": {
+        "en": "Kasrkin Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Equipment",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per turning point: One friendly KASRKIN TROOPER operative can perform the Smoke Grenade action. One friendly KASRKIN TROOPER operative can perform the Stun Grenade action. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:kasrkin-vox-trooper",
+      "ordinal": 7,
+      "name": {
+        "en": "Kasrkin Vox-Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "BATTLE COMMS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one other friendly KASRKIN operative. Until the end of that operative’s next activation, add 1 to its APL stat (to a maximum of 3 after all APL stat changes have been totalled). This operative can perform this action twice during its activation, but cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Skill at Arms",
+        "zh": null
+      },
+      "text": {
+        "en": "STRATEGIC GAMBIT. Select a SKILL AT ARMS for friendly KASRKIN operatives to have until the Ready step of the next Strategy phase.\nLight ’Em Up\nEstablishing overlapping fields of fire as they advance, the Kasrkin react to any enemy movement with a lethal volley of fire.\nFriendly KASRKIN operatives’ ranged weapons have the Severe weapon rule.\nStrike Fast\nKasrkin pride themselves upon their physical fitness and can cover ground swiftly, even when carrying heavy combat gear.\nWhenever a friendly KASRKIN operative is performing the Reposition action, add 1\" to its Move stat.\nIce In Your Veins\nAll Cadians are subjected to a lifetime of war. Those chosen to join the ranks of the elite Kasrkin are amongst the hardiest.\nWhenever a friendly KASRKIN operative is fighting or retaliating, or an operative is shooting it, the first time an attack dice inflicts Normal Dmg of 3 or more on this operative during that sequence, that dice inflicts 1 less damage on it.\nFor Cadia!\nAll Kasrkin strive to uphold the honour of their dead homeworld.\nAdd 1 to the Atk stat of friendly KASRKIN operatives’ melee weapons (to a maximum of 4). Whenever a friendly KASRKIN operative is fighting, the first time you strike during that sequence, inflict 1 additional damage.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Rapid Fire",
+        "zh": null
+      },
+      "text": {
+        "en": "Each friendly KASRKIN operative that doesn’t perform an action in which it moves during its activation can perform two Shoot actions (excluding Guard) during that activation, but a bolt pistol, hot-shot lasgun or hot-shot laspistol must be selected for both of those actions.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "ELIMINATION PATTERN",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly KASRKIN operative is shooting with a hot-shot weapon against an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER), that weapon has the Piercing Crits 1 weapon rule, or Piercing 1 instead if it’s a hot-shot volley gun.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Having already outmanoeuvred the foe, the Kasrkin attempt to fell their target in a single volley.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ENGAGE FROM COVER",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly KASRKIN operative that’s in cover, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kasrkin are used to being outnumbered and outgunned, using cover to avoid incoming fire as they engage.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CLEARANCE SWEEP",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Clearance Sweep marker in the killzone. Whenever a friendly KASRKIN operative within 5\" horizontally of that marker is shooting an operative also within 5\" horizontally of that marker, that friendly operative’s weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Kasrkin advance steadily towards their objectives, clearing the battlefield of enemies quadrant by quadrant.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RELOCATE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one friendly KASRKIN operative that’s more than 3\" from enemy operatives. That operative, and each other friendly KASRKIN operative that’s both within 3\" of that operative and more than 3\" from enemy operatives, can immediately perform a free Dash action in an order of your choice. You cannot use this ploy during the first turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Kasrkin are always on the move, advancing swiftly across the battlefield to take up new firing positions.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SEIZE THE INITIATIVE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the start of the Firefight phase. One friendly KASRKIN operative can immediately perform a 1AP action for free, but it cannot move during that action. You cannot use this ploy if you’re the player with initiative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kasrkin squads are bold and decisive, acting with speed and clarity even in the confusion of battle.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "NEUTRALISE TARGET",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly KASRKIN operative, if it’s shooting an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER). You can re-roll any of your attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Designating an exposed enemy operative as a priority target, this operative levels their weapon and fires a volley of rounds.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COVER RETREAT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly KASRKIN operative performs the Fall Back action while visible to and within 6\" of another friendly KASRKIN operative that’s not within control range of enemy operatives. After that friendly operative has finished moving, but before that Fall Back action ends, that other friendly operative can immediately perform a free Shoot action (you can change its order to Engage to do so).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Should a Kasrkin soldier need to retreat, their allies may lay down a withering barrage of covering fire.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GIVE NO GROUND",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly KASRKIN operative’s activation, or at the end of the Firefight phase. Select one of your mission markers or an objective marker. Until the end of that activation or until the start of the next turning point respectively, if the total APL of friendly KASRKIN operatives that contest that marker is 2, and the total APL of enemy operatives that contest it is the same, friendly KASRKIN operatives control that marker.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Hardened by a lifetime spent defending the Imperium from the horrific denizens of the Eye of Terror, the Kasrkin demonstrate unwavering discipline in the face of the enemy.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "FOREGRIP",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly KASRKIN operative is shooting an operative within 3\" of it, ranged weapons on its datacard (excluding weapons that include ‘pistol’ in their name, e.g. hot-shot laspistol, all profiles of a plasma pistol, etc.) have the Accurate 1 weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Fitted under the barrel of the gun, this foregrip helps stabilise the bearer’s weapon, improving its handling at close range.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RELICS OF CADIA",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly KASRKIN operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Small personal effects remind the Kasrkin of their homeworld, those they have lost, and that which they fight for.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LONG-RANGE SCOPE",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly KASRKIN operative is shooting an operative more than 6\" from it, that friendly operative’s hot-shot weapons have the Saturate weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "This weapon is fitted with a marksman’s scope, enabling great accuracy even at long range.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT DAGGERS",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly KASRKIN operatives have the following melee weapon: Combat dagger NAME ATK HIT DMG Combat dagger 3 4+ 3/4",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When close combat is required, the Kasrkin turn to their combat daggers in order to silence the enemy.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Medic token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tactical Command token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Auspex Scan token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Melta Mine marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Relics of Cadia token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Clearance Sweep marker",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块或区块无条目 -> faq=[]"
+  ]
+}

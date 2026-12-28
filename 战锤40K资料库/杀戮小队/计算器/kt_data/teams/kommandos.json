@@ -1,0 +1,1305 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "kommandos",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/kommandos",
+   "fetched": "2026-12-28",
+   "sha256_html": "3a94024eb474b00311d14b8a056e49477d978e3d34c4c4d118228b16186e8583",
+   "html_bytes": 1392945,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/kommandos/",
+   "fetched": "2026-12-28",
+   "sha256_html": "1d80b9b48c4de9fb367ac582e880be704b6f7cd909f467420aeaa1bc60bab45f",
+   "html_bytes": 208552,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Kommandos",
+  "zh": "特种兵"
+ },
+ "faction": {
+  "en": "Orks",
+  "zh": "欧克蛮人"
+ },
+ "grandFaction": {
+  "en": "Xenos",
+  "zh": "异形"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "kommandos:kommando-boss-nob",
+   "site_id": "kommandos:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Kommando Boss Nob",
+    "zh": "特种兵头目强蛮人"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "LEADER",
+    "BOSS NOB"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Slugga",
+      "zh": "短铳"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Big choppa",
+      "zh": "大砍刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power klaw",
+      "zh": "动力爪"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Brutal, Shock",
+      "zh": "残暴，震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "GET IT DUN!",
+      "zh": "搞定它！"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly KOMMANDO operative (excluding BOMB SQUIG) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative, or while counteract ing.",
+      "zh": "支援。选择另一名友方特种兵特工（不包括炸弹跳跳），其必须对此特工可见且位于此特工 6\" 内。直到该特工的下一次激活结束，使其行动点数上限增加 1。此特工在敌方特工的控制范围内时，或进行反应时，无法执行此行动。",
+      "en_wahapedia": "SUPPORT. Select one other friendly KOMMANDO operative (excluding BOMB SQUIG) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative, or while counteracting."
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。",
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Krumpin’ Time",
+      "zh": "碾压时间"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform two Fight actions during its activation",
+      "zh": "此特工在其激活期间可以执行两次近战行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-bomb-squig",
+   "site_id": "kommandos:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Kommando Bomb Squig",
+    "zh": "特种兵炸弹跳跳"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "BOMB SQUIG"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 5,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Explosives",
+      "zh": "爆炸物"
+     },
+     "kind": "ranged",
+     "attacks": 6,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Blast 1\"",
+      "Limited 1",
+      "Explosive *"
+     ],
+     "rules_text": {
+      "en": "Blast 1\", Limited 1, Explosive *",
+      "zh": "爆炸 1\"，限制 1，爆炸物 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Bite",
+      "zh": "啃咬"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Explosive",
+      "zh": "* 爆炸物"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+      "zh": "此特工在敌方特工的控制范围内时，可以使用此武器执行射击行动。不要选择有效目标。相反，此特工始终是主要目标，并且不能拥有掩护，也不能处于遮挡状态。"
+     }
+    },
+    {
+     "name": {
+      "en": "Boom!",
+      "zh": "嘭！"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If this operative is incapacitated during a battle in which it hasn’t used its explosives, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with its explosives before it’s removed from the killzone.",
+      "zh": "如果此特工在一场尚未使用其爆炸物的战斗中残废，掷一颗 D6；若你愿意，也可掷两颗 D6。如果任一结果为 4+，此特工在移出杀戮区之前，使用其爆炸物执行一次免费射击行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "Stoopid",
+      "zh": "愚笨"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "In the Firefight phase, whenever you determine this operative’s order, you cannot select Conceal. This operative cannot perform any actions other than Charge, Dash, Fight, Reposition and Shoot. It cannot use any weapons that aren’t on its datacard.",
+      "zh": "在交战阶段，每当你确定此特工的命令时，你不能选择隐匿命令。此特工不能执行除冲锋、冲刺、近战、转移和射击之外的任何行动。它不能使用任何不在其数据卡上的武器。"
+     }
+    },
+    {
+     "name": {
+      "en": "Expendable",
+      "zh": "消耗品"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative is ignored for your opponent’s kill/ elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘ escape ’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+      "zh": "对于对手的击杀/消灭行动，此特工会被忽略（无论其残废时，还是确定你的起始特工数量时）。如果胜利条件或胜利点数计分要求特工‘逃离’、‘存活’或被敌方特工残废，那么此特工同样会被忽略（无论其逃离/存活/残废，还是确定必须有多少名特工逃离/存活/残废等时）。",
+      "en_wahapedia": "This operative is ignored for your opponent’s kill/ elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.)."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-boy",
+   "site_id": "kommandos:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Kommando Boy",
+    "zh": "特种兵小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Slugga",
+      "zh": "短铳"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Choppa",
+      "zh": "砍刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Taktical Wot-notz",
+      "zh": "战术抛掷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can do each of the following once per turning point: One friendly KOMMANDO BOY operative can perform the Smoke Grenade action. One friendly KOMMANDO BOY operative can perform the Stun Grenade action. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+      "zh": "每个转折点你可以各执行一次以下各项：一名友方特种兵小子特工可以执行烟雾手雷行动。一名友方特种兵小子特工可以执行震荡手雷行动。这些行动的规则见通用装备。使用此规则执行这些行动不计入其行动上限（即，如果你还从装备中选择了这些手雷）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-breacha-boy",
+   "site_id": "kommandos:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Kommando Breacha Boy",
+    "zh": "特种兵破防小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "BREACHA BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Slugga",
+      "zh": "短铳"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Breacha ram",
+      "zh": "突破撞锤"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 5,
+     "damage_raw": "5/5",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Severe",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Brutal, Severe, Shock",
+      "zh": "残暴，严重，震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "BREACH",
+      "zh": "突破"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Place one of your Breach markers within this operative’s control range as close as possible to a terrain feature within control range of it. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative can perform this action during the Charge or Reposition action, and it can do so for 1 less AP during those actions. Any remaining move distance can be used after it does so. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+      "zh": "将你的一个突破标识放置在此特工的控制范围内，尽可能靠近此特工控制范围内的一个地形模型。每当一名特工位于该标识 1\" 内时，该特工将该地形模型中厚度不超过 1\" 的部分视为可穿越地形。此特工可以在冲锋或转移行动期间执行此行动，并且在那些行动期间执行时可少花 1 AP。这样做之后，它可以使用任何剩余的移动距离。此特工在敌方特工的控制范围内时，或当其控制范围内没有地形模型时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-burna-boy",
+   "site_id": "kommandos:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Kommando Burna Boy",
+    "zh": "特种兵喷火小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "BURNA BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Burna (standard)",
+      "zh": "喷火枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Burna (deluge)",
+      "zh": "喷火枪（汹流）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 4,
+     "rules": [
+      "Saturate",
+      "Seek",
+      "Torrent 0\" *"
+     ],
+     "rules_text": {
+      "en": "Range 4\", Saturate, Seek, Torrent 0\" *",
+      "zh": "射程 4\"，集中，追踪，洪流 0\" *"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "",
+      "zh": null
+     },
+     "kind": "note",
+     "ap_cost": null,
+     "text": {
+      "en": "* Note that Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+      "zh": "* 注意，洪流 0\" 意味着你不能选择次要目标，但此武器出于所有其他规则目的仍具有洪流武器规则，例如拥挤堡垒规则（见《杀戮区：沃库斯》、《杀戮小队核心规则书》）。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-comms-boy",
+   "site_id": "kommandos:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Kommando Comms Boy",
+    "zh": "特种兵通讯小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "COMMS BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Shokka pistol",
+      "zh": "震荡手枪"
+     },
+     "kind": "ranged",
+     "attacks": 6,
+     "hit": "4+",
+     "dmg_normal": 1,
+     "dmg_crit": 0,
+     "damage_raw": "1/0",
+     "range_in": 8,
+     "rules": [
+      "Devastating 2",
+      "Severe",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Devastating 2, Severe, Stun",
+      "zh": "射程 8\"，毁灭 2，严重，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "I Got a Plan, Ladz",
+      "zh": "小子们，我有个计划"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+      "zh": "在此特工的每次激活期间，有一次，它可以少花 1 AP 执行拾取标识、放置标识或任务行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "LISTEN IN",
+      "zh": "监听"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly KOMMANDO operative (excluding BOMB SQUIG) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择另一名友方特种兵特工（不包括炸弹跳跳），该特工须对本特工可见且位于本特工 6\" 内。直到该特工的下一次激活结束，其行动点数上限属性加 1。本特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-dakka-boy",
+   "site_id": "kommandos:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Kommando Dakka Boy",
+    "zh": "特种兵突突小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "DAKKA BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Dakka shoota (short range)",
+      "zh": "突突射枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 9,
+     "rules": [
+      "Ceaseless"
+     ],
+     "rules_text": {
+      "en": "Range 9\", Ceaseless",
+      "zh": "射程 9\"，无休"
+     }
+    },
+    {
+     "name": {
+      "en": "Dakka shoota (long range)",
+      "zh": "突突射枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "DAKKA DASH",
+      "zh": "突突猛冲"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select a dakka shoota for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+      "zh": "此特工可以以任意顺序执行一次免费冲刺行动和一次免费射击行动。该射击行动只能选择突突射枪。此特工拥有隐匿命令时，或位于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-grot",
+   "site_id": "kommandos:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Kommando Grot",
+    "zh": "特种兵地精"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "GROT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 5,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Grot choppa",
+      "zh": "地精砍刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 4,
+     "damage_raw": "1/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Sneaky Zogger",
+      "zh": "鬼祟小玩意"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot have an Engage order. Whenever this operative is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "zh": "此特工不能拥有交战命令。每当此特工拥有掩护时，不能将其选为有效目标，此效果的规则优先级高于所有其他规则（例如追踪、制高点地形），但位于 2\" 以内的情况除外。"
+     }
+    },
+    {
+     "name": {
+      "en": "GRAPPLING HOOK",
+      "zh": "抓钩"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select a visible point on a terrain feature for this operative. Remove this operative from the killzone and set it back up within 1\" horizontally of that point in a location it can be placed, not within control range of enemy operatives, and with that point visible to it. This operative cannot perform the Operate Hatch action during this action. This action is treated as a Reposition action. This operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge or Fall Back action (or vice versa).",
+      "zh": "为此特工在某个地形模型上选择一个可见点。将此特工从杀戮区移除，然后将其重新放置在距该点水平方向 1\" 以内、可放置的位置，该位置不得位于敌方特工的控制范围内，且该点须对其可见。此特工在执行此行动期间不能执行操作舱门行动。此行动视为转移行动。此特工位于敌方特工的控制范围内时，或在执行了冲锋或后撤行动的激活期间（或反之），不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-rokkit-boy",
+   "site_id": "kommandos:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Kommando Rokkit Boy",
+    "zh": "特种兵火箭小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "ROKKIT BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Rokkit launcha (aimed)",
+      "zh": "火箭发射器（瞄准）"
+     },
+     "kind": "ranged",
+     "attacks": 6,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Blast 1\"",
+      "Ceaseless",
+      "Heavy (Dash only)"
+     ],
+     "rules_text": {
+      "en": "Blast 1\", Ceaseless, Heavy (Dash only)",
+      "zh": "爆炸 1\"，无休，重型(仅限冲刺)"
+     }
+    },
+    {
+     "name": {
+      "en": "Rokkit launcha (mobile)",
+      "zh": "火箭发射器（机动）"
+     },
+     "kind": "ranged",
+     "attacks": 6,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Blast 1\""
+     ],
+     "rules_text": {
+      "en": "Blast 1\"",
+      "zh": "爆炸 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "kommandos:kommando-slasha-boy",
+   "site_id": "kommandos:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Kommando Slasha Boy",
+    "zh": "特种兵劈砍小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "SLASHA BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Throwing knives",
+      "zh": "飞刀"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 5,
+     "damage_raw": "2/5",
+     "range_in": 6,
+     "rules": [
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Silent",
+      "zh": "射程 6\"，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Twin choppas",
+      "zh": "双持砍刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Lethal 5+",
+      "zh": "无休，致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Dat All You Got?",
+      "zh": "就这点能耐？"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "After this operative fights or retaliates, if it wasn’t incapacitated, you can inflict D3 damage on the enemy operative in that sequence.",
+      "zh": "在此特工进行近战或反击后，如果它没有陷入残废，你可以对该序列中的敌方特工造成 D3 点伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommandos:kommando-snipa-boy",
+   "site_id": "kommandos:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Kommando Snipa Boy",
+    "zh": "特种兵狙击小子"
+   },
+   "keywords": [
+    "KOMMANDO",
+    "ORK",
+    "SNIPA BOY"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Scoped big shoota (concealed)",
+      "zh": "精准大射枪（隐蔽）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 2",
+      "Heavy",
+      "Silent",
+      "Concealed Position*"
+     ],
+     "rules_text": {
+      "en": "Devastating 2, Heavy, Silent, Concealed Position*",
+      "zh": "毁灭 2，重型，安静，隐匿位置 *",
+      "en_wahapedia": "Devastating 2, Heavy, Silent, Conceal ed Position *"
+     },
+     "notes": [
+      "两源分歧：site＝[\"Devastating 2\", \"Heavy\", \"Silent\", \"Conceal ed Position *\"] ／ wahapedia＝[\"Devastating 2\", \"Heavy\", \"Silent\", \"Concealed Position*\"] ／ 依据＝同上：官方原文规则名 “Concealed Position*” 无内部空格；site 版 “Conceal ed Position *” 为解析断词错误。（裁定：取 wahapedia；采用值来自 wahapedia）",
+      "英文两源不一致（规则裁定取 wahapedia）：text.en 取 wahapedia 版，site 版另存 en_wahapedia。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Scoped big shoota (stationary)",
+      "zh": "精准大射枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 2",
+      "Heavy"
+     ],
+     "rules_text": {
+      "en": "Devastating 2, Heavy",
+      "zh": "毁灭 2，重型"
+     }
+    },
+    {
+     "name": {
+      "en": "Scoped big shoota (sweeping)",
+      "zh": "精准大射枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Torrent 1\"",
+      "zh": "重型(仅限冲刺)，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Concealed Position",
+      "zh": "* 隐匿位置"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+      "zh": "此特工在战斗期间只能在其第一次执行射击行动时使用此武器。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Throat Slittas",
+    "zh": "割喉者"
+   },
+   "text": {
+    "en": "Unusual amongst Orks, Kommandos utilise stealth and misdirection to close in before falling upon the enemy with jagged blades drawn.\nEach friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a Conceal order.",
+    "zh": "特种兵在欧克蛮人中颇为不同寻常，他们会利用潜行和误导拉近距离，然后拔出锯齿状的刀刃，扑向敌人。\n每名友方特种兵特工（不包括炸弹跳跳）在拥有隐匿命令时，都可以执行冲锋行动。",
+    "en_wahapedia": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a Conceal order."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "DAKKA! DAKKA! DAKKA!",
+     "zh": "突！突！突！"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly KOMMANDO operatives’ ranged weapons have the Punishing weapon rule.",
+     "zh": "友方特种兵特工的远程武器具有重击武器规则。"
+    },
+    "fluff": {
+     "en": "Whilst they are more subtle than other Orks, Kommandos hold to the same belief that any target can be overcome by simply applying a greater volume of fire.",
+     "zh": "尽管特种兵比其他欧克蛮人更为狡黠，他们却仍坚守同样的信念：只要倾泻更大规模的火力，任何目标都能被压倒。"
+    }
+   },
+   {
+    "name": {
+     "en": "WAAAGH!",
+     "zh": "WAAAGH!"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly KOMMANDO operatives’ melee weapons have the Balanced weapon rule.",
+     "zh": "友方特种兵特工的近战武器具有平衡武器规则。"
+    },
+    "fluff": {
+     "en": "The infamous and dreaded battle cry of the Orks heralds a tempest of violence and butchery.",
+     "zh": "欧克蛮人那臭名昭著且令人恐惧的战斗口号，预示着暴力与屠杀的风暴。"
+    }
+   },
+   {
+    "name": {
+     "en": "SKULK ABOUT",
+     "zh": "游荡"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an enemy operative is shooting a friendly KOMMANDO operative that has a Conceal order, you can retain one of your defence dice as a normal success without rolling it (in addition to a cover save, if any).",
+     "zh": "每当一名敌方特工射击一名拥有隐匿命令的友方特种兵特工时，你可以无需掷骰，直接将你的一枚防御骰保留为普通成功（若有掩护豁免，则这一普通成功是在掩护豁免之外额外保留的）。"
+    },
+    "fluff": {
+     "en": "Kommandos exploit cover and terrain to confound the enemy and confuse their aim.",
+     "zh": "特种兵利用掩护和地形来迷惑敌人，打乱他们的瞄准。"
+    }
+   },
+   {
+    "name": {
+     "en": "SSSSHHHH!",
+     "zh": "嘘——！"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Each friendly KOMMANDO operative that’s not a valid target for enemy operatives, or has a Conceal order and is more than 6\" from enemy operatives, can immediately perform a free Dash action. You cannot use this ploy during the first turning point.",
+     "zh": "每名友方特种兵特工，只要不是敌方特工的有效目标，或拥有隐匿命令且与敌方特工相距超过 6\"，就可以立即免费执行一次冲刺行动。你不能在第一转折点期间使用此计谋。"
+    },
+    "fluff": {
+     "en": "Despite their colossal bulk, Ork Kommandos are capable of moving surprisingly quietly, should the situation demand it.",
+     "zh": "尽管身躯庞大无比，欧克蛮人特种兵在形势需要时，也能出奇安静地移动。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "JUST A SCRATCH",
+     "zh": "擦伤罢了"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT). Ignore that inflicted damage.",
+     "zh": "当一枚攻击骰对一名友方特种兵特工（不包括炸弹跳跳和地精）造成普通伤害时，使用此交战计谋。忽略此次造成的伤害。"
+    },
+    "fluff": {
+     "en": "rks have a remarkable ability to shrug off grievous damage that would incapacitate most other species.",
+     "zh": "欧克蛮人拥有非凡的能力，能够若无其事地承受足以使大多数其他物种残废的严重伤害。"
+    }
+   },
+   {
+    "name": {
+     "en": "KRUMP ’EM!",
+     "zh": "碾碎他们！"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy at the end of the Firefight phase. Select one friendly KOMMANDO operative. It can immediately perform a free Fight action.",
+     "zh": "在交战阶段结束时使用此交战计谋。选择一名友方特种兵特工。该特工可以立即免费执行一次近战行动。"
+    },
+    "fluff": {
+     "en": "Whilst they are far more crafty than your average Ork, Kommandos are still ultimately driven by a need to fight and kill.",
+     "zh": "尽管特种兵远比普通欧克蛮人狡猾，但他们终究还是被战斗与杀戮的需求所驱使。"
+    }
+   },
+   {
+    "name": {
+     "en": "KUNNIN’ BUT BRUTAL",
+     "zh": "狡诈而残暴"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly KOMMANDO operative that has a Conceal order is fighting during an activation in which it performed the Charge action, you’re resolving the first attack dice, and it’s a strike with a normal success. Treat that normal success as a critical success instead.",
+     "zh": "当一名拥有隐匿命令的友方特种兵特工在其实施过冲锋行动的一次激活中进行近战时，如果你正在结算第一枚攻击骰，且这是一次以普通成功进行的出击，使用此交战计谋。改为将该普通成功视为关键成功。"
+    },
+    "fluff": {
+     "en": "Whilst they may utilise stealth and cunning to get within range of their enemies, Kommandos are no less enthusiastic about meting out brutal violence.",
+     "zh": "尽管特种兵可能利用潜行与狡诈来进入敌人的攻击范围，但他们同样热衷于施展残暴的暴力行径。"
+    }
+   },
+   {
+    "name": {
+     "en": "SHAKE IT OFF",
+     "zh": "轻松摆脱"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly KOMMANDO operative is activated, or when its APL stat is changed. Until the start of the next turning point, you can ignore any changes to its APL stat.",
+     "zh": "当一名友方特种兵特工被激活时，或当其行动点数上限属性发生变化时，使用此交战计谋。直到下一个转折点开始为止，你可以忽略其行动点数上限属性的任何变化。"
+    },
+    "fluff": {
+     "en": "Ork Kommandos bolster their natural resilience with makeshift armour and protective equipment, rendering their advance almost impossible to slow.",
+     "zh": "欧克蛮人特种兵用临时拼凑的护甲和保护装备来增强自身天生的韧性，令他们的推进几乎无法被减缓。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "CHOPPAS",
+     "zh": "砍刀"
+    },
+    "text": {
+     "en": "Friendly KOMMANDO operatives (excluding BOMB SQUIG and GROT) have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version. Choppa NAME ATK HIT DMG Choppa 3 3+ 4/5",
+     "zh": "友方特种兵特工（不包括炸弹跳跳和地精）拥有以下近战武器。注意，一些特工已经拥有此武器，但属性更好；在这种情况下，使用更好的版本。砍刀 名称 攻击 命中 伤害 砍刀 3 3+ 4/5"
+    },
+    "fluff": {
+     "en": "Ork blades may appear crude and rusty, but this is of little comfort to those on the receiving end of a choppa blow.",
+     "zh": "欧克蛮人的刀刃或许看上去粗糙又锈迹斑斑，但对那些挨上一记砍刀的人来说，这并不能带来多少安慰。"
+    }
+   },
+   {
+    "name": {
+     "en": "DYNAMITE",
+     "zh": "炸药"
+    },
+    "text": {
+     "en": "Once per battle, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following ranged weapon: Dynamite NAME ATK HIT DMG Dynamite 5 4+ 4/5 WR Range 4\", Blast 1\", Heavy (Reposition only), Saturate",
+     "zh": "每场战斗一次，一名友方特种兵特工（不包括炸弹跳跳和地精）可以使用以下远程武器：炸药 名称 攻击 命中 伤害 炸药 5 4+ 4/5 武器规则 射程 4\"，爆炸 1\"，重型（仅限转移），集中"
+    },
+    "fluff": {
+     "en": "Kommandos are known to utilise a variety of improvised explosives, the most common of which are bundles of volatile dynamite.",
+     "zh": "特种兵以使用各种临时制作的爆炸物而闻名，其中最常见的是成捆的不稳定炸药。"
+    }
+   },
+   {
+    "name": {
+     "en": "HARPOON",
+     "zh": "鱼叉"
+    },
+    "text": {
+     "en": "Once per turning point, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following ranged weapon: Harpoon NAME ATK HIT DMG Harpoon 4 4+ 4/5 WR Range 8\", Lethal 5+, Stun",
+     "zh": "每个转折点一次，一名友方特种兵特工（不包括炸弹跳跳和地精）可以使用以下远程武器：鱼叉 名称 攻击 命中 伤害 鱼叉 4 4+ 4/5 武器规则 射程 8\"，致命 5+，晕眩"
+    },
+    "fluff": {
+     "en": "This weapon fires a sharp, barbed projectile that snags any foes it doesn’t kill outright, preventing them from moving.",
+     "zh": "这件武器会发射一枚锋利、带倒钩的弹射物，钩住任何未被它直接杀死的敌人，使其无法移动。"
+    }
+   },
+   {
+    "name": {
+     "en": "COLLAPSIBLE STOCKS",
+     "zh": "折叠枪托"
+    },
+    "text": {
+     "en": "Remove the Range weapon rule from the following ranged weapons friendly KOMMANDO operatives have: Shokka pistol Slugga",
+     "zh": "从友方特种兵特工拥有的以下远程武器中移除射程武器规则：震荡手枪 短铳"
+    },
+    "fluff": {
+     "en": "Kommandos often use modified guns with cut down or folding shoulder stocks to enhance the impact of their firepower.",
+     "zh": "特种兵经常使用改装过的枪械，配有截短或折叠的枪托，以增强其火力的冲击效果。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Explosives token",
+    "zh": "爆炸物指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Dynamite token",
+    "zh": "炸药指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Stun Grenade token",
+    "zh": "震荡手雷指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Breach marker",
+    "zh": "突破标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Harpoon token",
+    "zh": "鱼叉指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Smoke Grenade token",
+    "zh": "烟雾手雷指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 1 处分歧。"
+ ]
+}

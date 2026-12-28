@@ -1,0 +1,1053 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "wrecka-krew",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/wrecka-krew/",
+    "fetched": "2026-12-28",
+    "sha256_html": "94c9533ed232a1536464d6925c9fdd6580f06b3814592d76e08879c3ea39e01f",
+    "html_bytes": 191789,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Wrecka Krew",
+    "zh": null
+  },
+  "faction": {
+    "en": "Orks",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "wrecka-krew:wrecka-boss-nob",
+      "ordinal": 0,
+      "name": {
+        "en": "Wrecka Boss Nob",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "LEADER",
+        "BOSS NOB"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 14,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Rokkit pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Two rokkit pistols (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Two rokkit pistols (salvo)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Salvo*"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Salvo*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Choppa",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Smash hammer",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Wrecka Boss",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Shoot or Fight action (excluding Guard), you gain 1 Wrecka point.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Salvo",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both primary targets in an order of your choice, then against all remaining secondary targets in the same manner (roll each sequence separately). Each target (primary and secondary) cannot be shot more than once during the action.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:wrecka-bomb-squig",
+      "ordinal": 1,
+      "name": {
+        "en": "Wrecka Bomb Squig",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BOMB SQUIG"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Explosives",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1",
+            "Explosive*"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Limited 1, Explosive*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bite",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Explosive",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stoopid",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Firefight phase, whenever you determine this operative’s order, you cannot select Conceal. This operative cannot perform any actions other than Charge, Dash, Fight, Reposition and Shoot. It cannot use any weapons that aren’t on its datacard.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boom!",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during a battle in which it hasn’t used its explosives, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with its explosives before it’s removed from the killzone.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:breaka-boy-demolisha",
+      "ordinal": 2,
+      "name": {
+        "en": "Breaka Boy Demolisha",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "DEMOLISHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tankhammer (bash)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tankhammer (detonate)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": null,
+          "dmg_crit": null,
+          "damage_raw": "*",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Limited 1",
+            "Detonate*"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Limited 1, Detonate*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reckless Temperament",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal Dmg of 4 or more inflicts 1 less damage on this operative; if this operative has an Engage order, Critical Dmg of 4 or more also inflicts 1 less damage on this operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Detonate",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time you would inflict damage on an enemy operative with this weapon profile during the battle, inflict D6+6 damage on that enemy operative and each other operative within its control range if it’s a normal success, or 2D6+6 damage if it’s a critical success (roll separately for each). Then the action ends and you gain 1 Wrecka point, plus 1 for each operative that was incapacitated during that action. Damage from this weapon rule cannot be ignored or reduced.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:breaka-boy-fighter",
+      "ordinal": 3,
+      "name": {
+        "en": "Breaka Boy Fighter",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "FIGHTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Smash hammer",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Break Stuff",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select a terrain feature within this operative’s control range. If it’s an equipment terrain feature, remove it. Otherwise, place one of your Breach markers within this operative’s control range as close as possible to that terrain feature. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:breaka-boy-krusha-1",
+      "ordinal": 4,
+      "name": {
+        "en": "Breaka Boy Krusha",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "KRUSHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Knucklebustas",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock",
+            "Smash*"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock, Smash*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Smash",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever you strike, you can move the enemy operative in a straight line increment of up to 1\". If you do, it must end the move further away from this operative and in a location it can be placed. Then move this operative in a straight line increment of up to 1\", but it must end that move within that enemy operative’s control range (if either isn’t possible, you cannot move them).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Armoured Up",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:tankbusta-gunner",
+      "ordinal": 5,
+      "name": {
+        "en": "Tankbusta Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "TANKBUSTA",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "’Eavy rokkit launcha",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Heavy (Dash only)"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Heavy (Dash only)",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Rokkit launcha",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Blast 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Kompetitive Streak",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per Shoot action, if this operative shoots an enemy operative that another friendly operative has already shot during this turning point, you gain 1 Wrecka point. Determine this when you select a valid target, but you can include any secondary targets when doing so (e.g. from the Blast weapon rule).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:tankbusta-rokkiteer",
+      "ordinal": 6,
+      "name": {
+        "en": "Tankbusta Rokkiteer",
+        "zh": null
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "TANKBUSTA",
+        "ROKKITEER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulsa rokkit",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": null,
+          "dmg_crit": null,
+          "damage_raw": "-",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Pulsa*"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Limited 1, Pulsa*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Rokkit launcha",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Blast 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Rokkit rack",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Reposition only), Limited 1, Relentless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Pulsa",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Don’t select a valid target. Instead, place your Pulsa marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. That marker gains 1 Pulsa point, then roll attack dice: it gains 1 additional Pulsa point for each success (to a maximum of 3 additional points). Separately inflict D3 damage on each operative wholly within x\" of that marker, where x is that marker’s Pulsa points. Then the action ends.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shokkwave",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is within x\" of your Pulsa marker (see left), subtract 2\" from its Move stat and worsen the Hit stat of its weapons by 1. This is cumulative with being injured. X is that marker’s Pulsa points. In the Ready step of each Strategy phase, subtract 1 from your Pulsa marker’s points. If a Pulsa marker ever has 0 points, remove it.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Wrecka Rampage",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly WRECKA KREW operative is shooting, fighting or retaliating, in the Roll Attack Dice step:\nFor each attack dice result of 6 you retain, you gain one Wrecka point.\nYou can spend up to 2 of your Wrecka points (unless it’s a BOMB SQUIG, then you cannot spend any). For each point you spend this way, retain one of your fails as a normal success instead of discarding it.\nYou cannot have more than 6 Wrecka points at once. You can gain and spend Wrecka points during the same action and can do so in an order of your choice, unless you started the action with 6, in which case you can only spend them.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Tanked Up",
+        "zh": null
+      },
+      "text": {
+        "en": "The first time a friendly WRECKA KREW operative (excluding BOMB SQUIG) that has an Engage order performs either the Charge, Shoot or Fight action (excluding Guard) during each of its activations/counteractions, add 1 to its APL stat until the start of its next activation.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "WAAAGH!",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly WRECKA KREW operatives’ melee weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When the Wrecka Krew’s violent rampage reaches its crescendo, a rage overcomes them. They bellow the infamous Ork battle cry as they set upon their enemies with hammer and fist.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DESTRUCTION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly WRECKA KREW operatives’ ranged weapons have the Saturate weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "If an enemy takes cover, this just provides Wrecka Krews with the opportunity to blow more stuff up.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TUFF GITZ",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly WRECKA KREW operative that has an Engage order, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Wrecka Krews don’t have time for mukkin’ about. They’ll gladly take a hit if it means they get to land a few of their own.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AMPED UP",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly WRECKA KREW operative that has an Engage order can immediately regain up to D3+1 lost wounds (roll separately for each).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Orks thrive in the chaos and cacophony of battle. The greater the explosions and destruction around them, the more their adrenaline kicks in. When whipped up into such a fury, they can fight on through injuries that would ordinarily lay them low.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "JUST A SCRATCH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Orks have a remarkable ability to shrug off grievous damage that would incapacitate most other creatures.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PROPPA SCRAP",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly BREAKA BOY or BOSS NOB operative’s activation. During that activation, that operative can perform two FIGHT actions.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Orks like nothing better than a good scrap. With fist or hammer, they seek to demonstrate that might is right.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DEMOLITION JOB",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after a friendly WRECKA KREW operative performs the Shoot or Fight action, just before incapacitated operatives are removed (if any). Place one of your Demolition markers within the target’s control range (if it’s using a Blast weapon, the primary target). Whenever a friendly WRECKA KREW operative (excluding BOMB SQUIG) is shooting against, fighting against or retaliating against an operative that’s within 3\" of that marker, you can spend a Wrecka point for free (even if you have none). In the Ready step of the next Strategy phase, remove that marker.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Should a prime target present itself, the Wrecka Krew will unleash their combined destructive might, demolishing anything in the vicinity.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "KABOOM!",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WRECKA KREW operative performs the Shoot action and a weapon with the Blast weapon rule is selected. Until the end of that action, add 1\" to that weapon’s Blast and it has the Severe weapon rule when shooting the primary target. You cannot use this ploy and the Drill Rokkits rule during the same action. Note that Severe doesn’t generate a Wrecka point (as it’s not a 6).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The more intense the dakka and the louder the boom of explosions, the more satisfying the carnage!",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "DRILL ROKKITS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly WRECKA KREW operative is performing the Shoot action and you select a rokkit launcha or ’eavy rokkit launcha, you can use this rule. If you do, until the end of that action, that weapon loses the Blast weapon rule but has the Piercing 1 weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Mek ingenuity knows few bounds. Drill rokkits are designed to strike a target and bore through thick armour before exploding.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ENGINE OIL",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly WRECKA KREW operative (excluding BOMB SQUIG) is activated, you can use this rule. If you do, until the end of that activation, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Wrecka Krews are known to ingest the oils of vehicles they have destroyed. The intoxicating fluid bolsters their natural resilience.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "EXTRA ARMOUR",
+          "zh": null
+        },
+        "text": {
+          "en": "Subtract 1\" from the Move stat of friendly WRECKA KREW operatives and improve their Save stat by 1. This excludes BOMB SQUIG operatives and isn’t cumulative with the Protective rule of a Portable Barricade from universal equipment.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Scrap metal Ork armour may appear haphazard, but it is no less effective for its simple construction.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GLYPHS",
+          "zh": null
+        },
+        "text": {
+          "en": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka points.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Back-banners, crude markings and glyph-scrawled armour proudly display the Wrecka Krew’s favoured method of destruction.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Wrecka Points (Values 1 & 2)",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tankhammer token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rokkit Rack token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulsa Rokkit token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulsa Point token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulsa marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Explosives token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Engine Oil token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Drill Rokkits token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Demolition marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Breach marker",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If a WRECKA KREW KRUSHA operative using its Smash weapon rule moves an enemy operative, and during that move a marker that would ‘end its action’ is within that enemy operative’s control range (e.g. HERNKYN YAEGIR IRONBRAEK Hy-Pex Mines) but not the KRUSHA operative’s control range, does the Fight action end?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a WRECKA KREW BOMB SQUIG is incapacitated during a Door Fight or Hatchway Fight action, or through a door which is ignored when determining visibility for control range, is the other operative in that action a secondary target for a Shoot action caused by the Boom! rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "No, except if the other operative is within 2\" and visible during a Hatchway Fight and you use the Kaboom! firefight ploy.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When do I add to the APL stat of my operative for performing the Charge action as a result of the Tanked Up rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "At the start of that action, before moving.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": [
+    "Breaka Boy Demolisha / Tankhammer (detonate): DMG 含非整数或无暴伤段（原文 '*'）-> dmg_normal/dmg_crit=null",
+    "Tankbusta Rokkiteer / Pulsa rokkit: DMG 含非整数或无暴伤段（原文 '-'）-> dmg_normal/dmg_crit=null"
+  ]
+}

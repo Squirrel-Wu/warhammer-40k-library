@@ -1,0 +1,2053 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "inquisitorial-agent",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/inquisitorial-agent/",
+    "fetched": "2026-12-28",
+    "sha256_html": "f1b1049469803dc7c9ee873bfaeb1100e3acda6525189288b63fd2f468b937a4",
+    "html_bytes": 325292,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Inquisitorial Agent",
+    "zh": null
+  },
+  "faction": {
+    "en": "Agents of the Imperium",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Any",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "inquisitorial-agent:interrogator-agent",
+      "ordinal": 0,
+      "name": {
+        "en": "Interrogator Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "LEADER",
+        "INTERROGATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Extended stock relic autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 12,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Inquisitorial Tomes",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following INQUISITORIAL TOME rules for this operative to have, and one for a friendly INQUISITORIAL AGENT TOME-SKULL operative to have (they cannot be the same, and ignore the rule you didn’t select for each operative): Denunciation: Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against an enemy operative within 2\" of friendly operatives with this rule, add 1 to the Atk stat of that friendly operative’s weapons. Sanctification: Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly INQUISITORIAL AGENT operative within 2\" of friendly operatives with this rule, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 2).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:tome-skull",
+      "ordinal": 1,
+      "name": {
+        "en": "Tome-Skull",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "TOME-SKULL"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [],
+      "abilities": [
+        {
+          "name": {
+            "en": "Consecrated Tome",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can have an INQUISITORIAL TOME rule (see INTERROGATOR). Note it keeps that rule even if that friendly INTERROGATOR operative is removed from the killzone.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Machine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back and Reposition. It cannot retaliate or assist in a fight. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate a ready friendly INQUISITORIAL AGENT INTERROGATOR operative (if able) before your opponent activates. The same is true in reverse (INTERROGATOR followed by TOME-SKULL). When that other operative is expended, your opponent then activates as normal.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:autosavant-agent",
+      "ordinal": 2,
+      "name": {
+        "en": "Autosavant Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "AUTOSAVANT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Mechanical appendages",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Scrivener",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Each subsequent time your opponent uses each ploy during the battle (excluding Command Re-roll), if this operative is in the killzone, you gain 1CP (to a maximum of 2CP per turning point).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Irrefutable Report",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative contests an objective marker or one of your mission markers, it always controls that marker. This takes precedence over all other rules.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lightly Armed",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot use any weapons that aren’t on its datacard, or perform unique actions.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:death-world-veteran-agent",
+      "ordinal": 3,
+      "name": {
+        "en": "Death World Veteran Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "DEATH WORLD VETERAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Knife",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 1,
+          "hit": "2+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Polearm",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Hunter",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Weathered",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:enlightener-agent",
+      "ordinal": 4,
+      "name": {
+        "en": "Enlightener Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "ENLIGHTENER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Paired blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Balanced, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "No Escape",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, subtracting 1 from the result if that enemy operative has a higher Wounds stat than this operative, and adding 1 if that enemy operative is wounded: on a 4+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it isn’t refunded).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Extract Information",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is incapacitated within this operative’s control range, you gain 1CP.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:hexorcist-agent",
+      "ordinal": 5,
+      "name": {
+        "en": "Hexorcist Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "HEXORCIST"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shotgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Hexorcise",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is visible to and within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "CHASTEN",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative that’s a valid target for this operative and within 6\" of it, then select one additional rule (including a unique action) that enemy operative has on its datacard (excluding a weapon rule or a rule that states it is ignored for the kill/elimination op). Until the end of that enemy operative’s next activation, it’s treated as not having that additional rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:mystic-agent",
+      "ordinal": 6,
+      "name": {
+        "en": "Mystic Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "PSYKER",
+        "MYSTIC"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [
+            "Seek"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Seek",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lightly Armed",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot use any weapons that aren’t on its datacard.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SCRY",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one friendly INQUISITORIAL AGENT operative within 6\" of this operative, then select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Guidance: PSYCHIC. Whenever the selected operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. Protection: PSYCHIC. Whenever an operative is shooting the selected operative, in the Roll Defence Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:penal-legionnaire-agent",
+      "ordinal": 7,
+      "name": {
+        "en": "Penal Legionnaire Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "PENAL LEGIONNAIRE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hand flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Chem-mask",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to this operative’s APL stat, and any changes to its stats from being injured. This operative isn’t affected by enemy operatives’ Shock and Stun weapon rules.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Cruel",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative’s weapons have the Relentless weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:pistolier-agent",
+      "ordinal": 8,
+      "name": {
+        "en": "Pistolier Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "PISTOLIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Scoped plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scoped plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Suppressed autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Pistolier",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to the Hit stat of this operative’s ranged weapons.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "PISTOL BARRAGE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select a profile of its scoped plasma pistol for one action and its suppressed autopistol for the other (in any order). This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:questkeeper-agent",
+      "ordinal": 9,
+      "name": {
+        "en": "Questkeeper Agent",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "QUESTKEEPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Eviscerator",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Irrepressible Purpose",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Zealot",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:requisitioned-gun-servitor",
+      "ordinal": 10,
+      "name": {
+        "en": "Requisitioned Gun Servitor",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "GUN SERVITOR"
+      ],
+      "apl": 1,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Heavy bolter (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Multi-melta",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 4",
+            "Heavy (Dash only)",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Devastating 4, Heavy (Dash only), Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma cannon (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Dash only), Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma cannon (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Dash only)",
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Dash only), Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Servo claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Lobotomised",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, if it’s visible to and within 3\" of another friendly INQUISITORIAL AGENT operative (excluding GUN SERVITOR) or vice versa, add 1 to this operative’s APL stat until the end of that activation.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:sister-of-silence-prosecutor",
+      "ordinal": 11,
+      "name": {
+        "en": "Sister of Silence Prosecutor",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ANATHEMA PSYKANA",
+        "SISTER OF SILENCE",
+        "PROSECUTOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 8,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Psychic Null",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:sister-of-silence-vigilator",
+      "ordinal": 12,
+      "name": {
+        "en": "Sister of Silence Vigilator",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ANATHEMA PSYKANA",
+        "SISTER OF SILENCE",
+        "VIGILATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 8,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Executioner greatblade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Psychic Null",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:sister-of-silence-witchseeker",
+      "ordinal": 13,
+      "name": {
+        "en": "Sister of Silence Witchseeker",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ANATHEMA PSYKANA",
+        "SISTER OF SILENCE",
+        "WITCHSEEKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 8,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Psychic Null",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:tempestus-scion-gunner",
+      "ordinal": 14,
+      "name": {
+        "en": "Tempestus Scion Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot volley gun (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot volley gun (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "inquisitorial-agent:tempestus-scion-medic",
+      "ordinal": 15,
+      "name": {
+        "en": "Tempestus Scion Medic",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "MEDIC"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly INQUISITORIAL AGENT operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly INQUISITORIAL AGENT operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:tempestus-scion-trooper",
+      "ordinal": 16,
+      "name": {
+        "en": "Tempestus Scion Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Equipment",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per turning point: One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Smoke Grenadeaction. One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Stun Grenadeaction. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "inquisitorial-agent:tempestus-scion-vox-operator",
+      "ordinal": 17,
+      "name": {
+        "en": "Tempestus Scion Vox-Operator",
+        "zh": null
+      },
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "VOX-OPERATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly INQUISITORIAL AGENT operative in the killzone. Until the end of that operative’s next activation, add 1 to its APL stat. This operative can perform this action twice during its activation, but cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Inquisitorial Requisition",
+        "zh": null
+      },
+      "text": {
+        "en": "REQUISITIONED operatives can be taken from one of the following groups to supplement an INQUISITORIAL AGENT kill team, as specified in this kill team’s selection rules:\nDEATH KORPS\nEXACTION SQUAD\nIMPERIAL NAVY BREACHER\nKASRKIN\nSISTER OF SILENCE\nTEMPESTUS SCION\nThese operatives have their faction keyword replaced in all instances on their datacards with INQUISITORIAL AGENT (unless they already have it). You cannot use ploys and equipment associated with a REQUISITIONED operative’s former faction keyword, and you cannot use a REQUISITIONED operative’s former faction rules unless specified on their Inquisitorial Requisition card (it only applies to those REQUISITIONED operatives). Note that with their new faction keyword, REQUISITIONED operatives can interact with the INQUISITORIAL AGENT rules.\nFor example, a REQUISITIONED VOX-OPERATOR operative from the DEATH KORPS group would have its DEATH KORPS keyword replaced in all instances on its datacard with INQUISITORIAL AGENT. This allows you to select any other friendly INQUISITORIAL AGENT operative for its Signal unique action. However, the Guardsman Orders faction rule isn’t permitted, so its Relay Orders additional rule would be ignored. It would now also be a valid operative for the INQUISITORIAL AGENT MYSTIC operative’s Scry unique action.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DENOUNCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one enemy operative and roll one D3. In the Firefight phase of this turning point, that enemy operative cannot be activated or perform actions until it’s the last enemy operative to be activated, or your opponent has completed the activation of a number of enemy operatives equal to the result of the D3 (whichever comes first). This ploy costs you 1 additional CP for each previous time you’ve used it during the battle (e.g. 1CP the first time you would use it, 2CP the second time, etc.).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "None escape the long arm of the Inquisition. Those denounced and proclaimed guilty quail before its vengeful Agents.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "INTENSE SCRUTINY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever you’re selecting a valid target for a friendly INQUISITORIAL AGENT operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly INQUISITORIAL AGENT operative is within 2\" as normal.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "There is no hiding from the all-seeing eyes of the Inquisition.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "QUARRY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one enemy operative to be your quarry for the turning point. Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against your quarry, that friendly operative’s weapons have the Ceaseless weapon rule. Whenever your quarry is incapacitated, you can select a new enemy operative to be your quarry (and can continue to do so during this turning point).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "For those judged guilty, there is no escape. Once marked for execution, the Inquisition’s quarry is doomed.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "IRREFUTABLE JURISDICTION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative that’s within 3\" of an objective marker, you can re-roll one of your defence dice. If that friendly operative contests that marker, you can re-roll any of your defence dice results of one result instead (e.g. results of 2).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Agents of the Inquisition are emboldened by their near-limitless authority, and will bow before neither traitor nor xenos.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "ABSOLUTE AUTHORITY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "All who know of the Inquisition fear its limitless reach. Those unfortunate enough to draw the ire of its Agents are often stricken by fear.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RELENTLESS IN PURSUIT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative within 2\" of a ready friendly INQUISITORIAL AGENT operative performs an action in which it moves. After it moves, that friendly INQUISITORIAL AGENT operative can either perform a free Reposition action, but must end that move within 2\" of that enemy operative, or a free Charge action, but must end that move within control range of that enemy operative. If neither is possible, that friendly operative cannot perform those actions, this ploy isn’t used and the CP spent on it is refunded.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Inquisition pursues its foes with dogged and relentless determination.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "THE EMPEROR'S WILL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly INQUISITORIAL AGENT operative is activated. Until the end of that operative’s activation, you can ignore any changes to its stats (including its weapons’ stats).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Agents of the Inquisition enforce the Emperor’s will. This authority emboldens them in their duties.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "INTIMIDATING PRESENCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative visible to and within 3\" of a friendly INQUISITORIAL AGENT operative, or visible to and within 6\" of a friendly MYSTIC operative, performs the Pick Up Marker or a mission action (excluding Breach and Operate Hatch). Your opponent must spend 1 additional AP for that enemy operative to perform that action (if they cannot or choose not to, the AP spent on it is refunded).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Those that bear the sigils and authority of the Inquisition are rightly feared, even by the mightiest of foes.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "INQUISITORIAL ROSETTE",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, when a friendly INQUISITORIAL AGENT operative is activated, if you’ve used the Quarry strategy ploy during this turning point, you can use this rule. If you do, you can select a new enemy operative to be your quarry until the end of the turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "A symbol of an Inquisitor’s near-boundless authority, the rosette is feared by all.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT DAGGERS",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat. Combat dagger NAME ATK HIT DMG Combat dagger 3 4+ 3/4",
+          "zh": null
+        },
+        "fluff": {
+          "en": "In the press of melee combat, a simple dagger can be the difference between life and death.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ARMOURED BODYSUITS",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative (excluding TOME-SKULL) that has a 5+ Save stat, you can retain one of your defence dice results of 4 as a normal success.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Lightweight yet tough, these form-fitting bodysuits provide an extra layer of protection to the wearer.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SERVO-SKULL",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, one friendly INQUISITORIAL AGENT operative can perform a mission action for 1 less AP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Servo-skulls are diminutive floating servitors that can be crafted and programmed to assist their operators with a wide range of tasks.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Denounce token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Medic token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Chasten token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Servo-skull token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Denunciation token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Protection token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Quarry token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tome-skull marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sanctification token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Guidance token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Weathered token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Inquisitorial Rosette token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If I requisition EXACTION SQUAD operatives, can my other INQUISITORIAL AGENT operatives benefit from the permitted Ruthless Efficiency faction rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. Only the requisitioned EXACTION SQUAD operatives can use the Ruthless Efficiency faction rule. Note that this means a requisitioned EXACTION SQUAD operative will not be able to select an enemy operative as the valid target of a Shoot action if one of your other INQUISITORIAL AGENT operatives that aren’t EXACTION SQUAD are within that enemy operative’s control range.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When using the Absolute Authority firefight ploy, can I use it after seeing some of the effects of a ploy the opponent uses? For example, if they must select an operative, can I use it after they select them?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. You must use it when the ploy is declared, but before any of its rules are resolved. Note that we expect players to be sporting and give their opponent the opportunity to use Absolute Authority when they declare a ploy, before resolving its rules.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When using the Intense Scrutiny strategy ploy, if my opponent has a rule that says it cannot be selected as a valid target, taking precedence over all other rules except being within 2\" (e.g. HERNKYN YAEGIR In Position), does this increase the 2\" distance exception to 4\"?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When using the Quarry strategy ploy, if my quarry is incapacitated while shooting multiple operatives during an action (e.g. as a result of the Blast or Torrent weapon rules) when do I select a new operative to be my quarry?",
+        "zh": null
+      },
+      "a": {
+        "en": "At the end of that action, after incapacitated operatives are removed",
+        "zh": null
+      }
+    }
+  ],
+  "notes": [
+    "Tome-Skull: 数据卡上未发现武器表 -> weapons 为空"
+  ]
+}

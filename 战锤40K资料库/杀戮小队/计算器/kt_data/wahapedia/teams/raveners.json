@@ -1,0 +1,958 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "raveners",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/raveners/",
+    "fetched": "2026-12-28",
+    "sha256_html": "bf4d4d21f4a36aa57dc2ea6b636beca4ea74e4dd1afbb853ff9612c84dc3bbe9",
+    "html_bytes": 176672,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Raveners",
+    "zh": null
+  },
+  "faction": {
+    "en": "Tyranids",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Infiltration",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "raveners:ravener-prime",
+      "ordinal": 0,
+      "name": {
+        "en": "Ravener Prime",
+        "zh": null
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "LEADER",
+        "PRIME"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 19,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tail blade",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Rending",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Rending, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons & rending claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Neuropredatory Crest",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever an enemy operative is within 3\" of this operative: Your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Your opponent cannot re-roll their attack or defence dice for that operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Synaptic Link",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative isn’t incapacitated. Roll one D6 and compare the result to the number of the current turning point; if the result is: Twice as high or higher, you gain 1CP. Less, inflict damage on this operative equal to the result. Any other result, nothing happens.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:ravener-felltalon",
+      "ordinal": 1,
+      "name": {
+        "en": "Ravener Felltalon",
+        "zh": null
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "FELLTALON"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Toxic glands",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 6,
+          "rules": [
+            "Silent",
+            "Poison*"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Silent, Poison*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Toxic scythes",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock",
+            "Poison*"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock, Poison*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Poison",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "TOXIC LUNGE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to and within 2\" of this operative. If enemy operatives are within control range of this operative, you cannot select an enemy operative that isn’t. Alternatively, if this operative is underground, select one enemy operative on your TUNNEL. Inflict D3+2 damage on that enemy operative and it gains one of your Poison tokens (if it doesn’t already have one). This operative can perform this action while underground (this takes precedence over the normal Burrow rules).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:ravener-tremorscythe",
+      "ordinal": 2,
+      "name": {
+        "en": "Ravener Tremorscythe",
+        "zh": null
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "TREMORSCYTHE"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons & rending claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Subterranean Ambush",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point in the Firefight phase, after an enemy operative performs an action in which it moves more than 2\" and ends within 2\" of your TUNNEL, if this operative is underground and is either ready or hasn’t counteracted during this turning point, you can interrupt to use this rule. If you do, activate or counteract with this operative (as appropriate), but during its activation/counteraction it must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, this operative’s activation/counteraction is cancelled and this rule hasn’t been used). After completing this operative’s activation/counteraction, continue that enemy operative’s activation/counteraction (if possible and relevant).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hypersensory Hunter",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order if it performed the Burrow action during the same activation/counteraction.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:ravener-venomspitter",
+      "ordinal": 3,
+      "name": {
+        "en": "Ravener Venomspitter",
+        "zh": null
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "VENOMSPITTER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Venom bolt (blast)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 2\"",
+            "Poison*"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 2\", Poison*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Venom bolt (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Poison*"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Poison*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Poison",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "DISTEND DORSAL SAC",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until this operative has shot with its venom bolt, until it performs this action again or until it performs the Burrow action (whichever comes first), all profiles of its venom bolt have the Lethal 5+ weapon rule, have 1 added to their Atk stat and the Range 8\" weapon rule removed.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:ravener-warrior",
+      "ordinal": 4,
+      "name": {
+        "en": "Ravener Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Instinctive Behaviour",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, or an enemy operative that performed the Fall Back action during this turning point, this operative’s weapons have the Lethal 5+ weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:ravener-wrecker",
+      "ordinal": 5,
+      "name": {
+        "en": "Ravener Wrecker",
+        "zh": null
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "WRECKER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bone mace",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Piercing 1",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Piercing 1, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons & crushing claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Crush*"
+          ],
+          "rules_text": {
+            "en": "Crush*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reinforced Carapace",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal and Critical Dmg of 4 or more inflicts 1 less damage on this operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Crush",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever you strike, you and your opponent roll-off, adding 1 to your result if the operative this weapon is being used against has a Wounds stat of 9 or less. If you win, inflict additional damage on that operative equal to the difference between the dice results (to a maximum of 3 additional damage).",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Burrow",
+        "zh": null
+      },
+      "text": {
+        "en": "When setting up a RAVENER kill team before the battle, your first two operatives must be set up as normal. Each other friendly RAVENER operative thereafter can be set up underground: place it to one side instead of in the killzone.\nIn the Firefight phase, friendly RAVENER operatives set up underground are activated and can counteract as normal. Whenever a friendly RAVENER operative is underground, it cannot perform any actions other than Burrow. At the end of the battle, each friendly RAVENER operative that’s underground is incapacitated.\nFriendly RAVENER operatives can perform the following unique action:",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "BURROW1AP",
+        "zh": null
+      },
+      "text": {
+        "en": "If this operative is underground, set it up on your TUNNEL in a location it can be placed (it’s no longer underground, and it can be set up within control range of enemy operatives). Until the end of the activation/counteraction, subtract 2\" from its Move stat.\nAlternatively, instead of resolving the above effect, if this operative is in the killzone and on your TUNNEL, remove it from the killzone: it’s now underground.\nAn operative cannot perform this action while carrying a marker, or if it isn’t either underground or on your TUNNEL.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Tunnel",
+        "zh": null
+      },
+      "text": {
+        "en": "At the end of the Set Up Operatives step, place your Tunnel marker numbered ‘0’ on the killzone floor, wholly within your drop zone and touching your killzone edge. As a STRATEGIC GAMBIT in the first four turning points, you can place your next numbered Tunnel marker on the killzone floor wholly within 5\" of your preceding Tunnel marker. This means that, as the battle progresses, you can have a series of sequentially numbered Tunnel markers (0, 1, 2, 3 and 4). Once you have placed five Tunnel markers, don’t place any more (i.e. if your battle lasts more than four turning points).\nYour Tunnel markers and the area between your sequentially numbered markers (i.e. between 0 and 1, 1 and 2, etc.), create your TUNNEL.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), your TUNNEL\nand the distance between your Tunnel markers can be measured through Wall terrain.In a killzone that uses the hazardous areas rules (e.g. Killzone: Bheta Decima), for the purposes of the Restricted Movement rule, parts of a Tunnel marker that are touching a hazardous area are treated as a hazardous area.\nIn this example, operative A is on your TUNNEL as it’s on the area between markers 0 and 1. Operative B is also on your TUNNEL as it’s touching one of your Tunnel markers. Operative C is not on your TUNNEL as markers 1 and 3 are not sequential, so the area between those markers is not part of your TUNNEL.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Predatory Instincts",
+        "zh": null
+      },
+      "text": {
+        "en": "During each friendly RAVENER operative’s activation, it can perform two Fight actions.\nEach friendly RAVENER operative can counteract regardless of its order. Whenever it does:\nYou can change its order first, or change its order instead of performing an action (for the latter, still treat it as having counteracted this turning point).\nDuring that counteraction, if it doesn’t perform a mission action it can perform a free Burrow action.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DEATH FROM BELOW",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is fighting: If it’s performed the Burrow action during that activation/counteraction, its melee weapons have the Balanced weapon rule. If it’s on your TUNNEL, its melee weapons have the Ceaseless weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Spurred by an imperative from the Hive Mind, Raveners will coordinate lunges from the depths of their tunnel network to eviscerate unwary prey that have strayed too close.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WHIPCORD EMERGENCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly RAVENER operative: If that friendly operative has performed the Burrow action during that turning point, you can re-roll one of your defence dice. If that friendly operative is on your TUNNEL, you can re-roll any of your defence dice results of one result..",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Whether lunging from a rubble-strewn entrance to their network of tunnels or bursting forth in a shower of debris to snatch at prey, Raveners can surprise even elite sentinels.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WRITHE OUT OF SIGHT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one friendly RAVENER operative in the killzone. That friendly operative can immediately perform a free Burrow action. If it’s within 2\" of your TUNNEL, it can immediately perform a free Fall Back or Reposition action before it does so.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Few organisms are as capable of slithering away into darkness in the blink of an eye as Raveners. The question then is, where did they go…?",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TUNNEL LURKERS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is on your TUNNEL it’s in cover, unless it’s within 2\" of the active operative. Treat this as cover provided by Light terrain (therefore it’s affected by rules that prevent this, e.g. Seek Light and Vantage terrain).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Raveners are horrifically adept at remaining all but invisible, partially submerged amidst broken terrain, until the moment they lunge.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SLITHERING EVASION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly RAVENER operative’s activation or counteraction, before or after it performs an action. During that activation/ counteraction, that operative can: Perform the Fall Back action for 1 less AP. Perform the Charge action while within control range of an enemy operative, and can leave that operative’s control range to do so (but then normal requirements for that move apply).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The secretion-slick carapace and unholy speed of a Ravener enables them to avoid becoming bogged down against dangerous prey.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SUBTERRANEAN HORROR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative is performing the Fight action and selects a friendly RAVENER operative on your TUNNEL to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Those who think to trap a Ravener by tackling it at its brood burrow invite only their own demise, as the bioform uses hidden tunnels to encircle its prey before striking from an unexpected angle.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BURROWING STRIKE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly RAVENER operative performs the Burrow action. Before that operative is removed from the killzone, or after setting it up on your TUNNEL, inflict D3+1 damage on each enemy operative within its control range (roll separately for each). You cannot use this ploy in the Strategy phase, or during a FELLTALON operative’s activation or counteraction if it performs the Toxic Lunge action (and vice versa).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The last sight for many operatives fighting Raveners is a blur of their own uniform as they disappear into the depths of a xenos burrow.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DEATH FRENZY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly RAVENER operative is incapacitated. Before that operative is removed from the killzone, inflict D3 damage on each enemy operative within its control range (roll separately for each). If that friendly operative is a VENOMSPITTER that’s currently benefitting from the effects of its Distend Dorsal Sac action, inflict 2D3 damage instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Raveners can be compelled by the Hive Mind to fight in a last surge of biostimulated aggression, even as their own bodies fail.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHROMATOSPORE CAMOUFLAGE",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly RAVENER operative, if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Chameleonic adaptations enable these bioforms to virtually disappear.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ACID BLOOD",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is fighting or retaliating, whenever an attack dice inflicts damage on it, roll one D6: on a 5+, inflict 1 damage on the enemy operative in that sequence.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Corrosive viscera and caustic fluids spray from these creatures’ wounds.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "METAMORPHIC FLESH",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is activated, it regains up to D3 lost wounds.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Some Raveners are reported to have recovered from injuries that should have been fatal, their flesh and chitin reknitting in rapid regeneration.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HEIGHTENED SENSES",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, after rolling off to decide initiative, if a friendly RAVENER operative is underground and an enemy operative is within 5\" of your TUNNEL, you can re-roll your dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Even burrowing, Raveners can detect enemy pheromones, esoteric energies and the whirr of servos,enabling them to land sudden ambushes.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Poison token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Distend Dorsal Sac token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Subterranean Ambush token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Heightened Senses token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 0",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 1",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 2",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 3",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 4",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Are RAVENER operatives underground considered ‘in the killzone’ for the second victory points paragraph of the Implant tac op?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes. Note that other tac ops (e.g. Surveillance) would still require those operatives to be in the killzone.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can an expended friendly TREMORSCYTHE operative counteract to interrupt an enemy operative’s activation with the Subterranean Ambush rule if there are still other ready friendly RAVENER operatives?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When my TREMORSCYTHE operative interrupts my opponent’s activation, if the enemy operative is incapacitated (and therefore its activation cannot be continued), who activates next? Equally, if it isn’t incapacitated and then continues its activation, who activates next?",
+        "zh": null
+      },
+      "a": {
+        "en": "Your opponent in both cases, as the TREMORSCYTHE operative has used your activation.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a friendly RAVENER TREMORSCYTHE operative attempts to shoot or fight against the specified enemy operative in its Subterranean Ambush rule, but is prevented from doing so by an opponent’s rule (e.g. SANCTIFIER CONFESSOR Commanding Declamation, NOVITIATE Blinding Aura) is the activation/counteraction still cancelled?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. Continue its activation/counteraction as though the requirements of the Subterranean Ambush rule have been fulfilled.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can a TREMORSCYTHE interrupt using its Subterranean Ambush rule if the enemy operative is removed and set up (e.g. VESPID STINGWING FLY, Killzone: Tomb World Teleport)?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

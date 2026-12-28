@@ -1,0 +1,1036 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "blades-of-khaine",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/blades-of-khaine/",
+    "fetched": "2026-12-28",
+    "sha256_html": "3f6793be3f5bccff940aeb81d4ae95fb8a3f17e9f66b7e0e697e72a0e9ecb283",
+    "html_bytes": 198644,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Blades of Khaine",
+    "zh": null
+  },
+  "faction": {
+    "en": "Craftworlds",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "*",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "blades-of-khaine:dire-avenger-exarch",
+      "ordinal": 0,
+      "name": {
+        "en": "Dire Avenger Exarch",
+        "zh": null
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "DIRE AVENGER",
+        "EXARCH"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken catapult",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Twin shuriken catapult",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Diresword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butts",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Defence Tactics",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it’s shooting an enemy operative that does, this operative’s weapons have the Balanced weapon rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Exarch",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot or two Fight actions during its activation.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shimmershield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting a friendly BLADES OF KHAINE operative that’s visible to and within 2\" of this operative, ignore the Piercing weapon rule. This operative only has this rule if you select the shimmershield weapon option.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:dire-avenger-warrior",
+      "ordinal": 1,
+      "name": {
+        "en": "Dire Avenger Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "DIRE AVENGER",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken catapult",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Defence Tactics",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it’s shooting an enemy operative that does, this operative’s weapons have the Balanced weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:howling-banshee-exarch",
+      "ordinal": 2,
+      "name": {
+        "en": "Howling Banshee Exarch",
+        "zh": null
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "HOWLING BANSHEE",
+        "EXARCH"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Triskele (throw)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [
+            "Rending",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Executioner",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 7,
+          "damage_raw": "3/7",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Mirrorswords",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Triskele (slice)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Banshee Mask",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, worsen the Hit stat of the enemy operative’s melee weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Exarch",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot or two Fight actions during its activation.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:howling-banshee-warrior",
+      "ordinal": 3,
+      "name": {
+        "en": "Howling Banshee Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "HOWLING BANSHEE",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Banshee Mask",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, worsen the Hit stat of the enemy operative’s melee weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:striking-scorpion-exarch",
+      "ordinal": 4,
+      "name": {
+        "en": "Striking Scorpion Exarch",
+        "zh": null
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "STRIKING SCORPION",
+        "EXARCH"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Twin shuriken pistols",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Ceaseless, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Biting blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scorpion's claw and chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Twin chainswords",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Mandiblasters",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 2 damage on the enemy operative in that sequence.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Exarch",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot or two Fight actions during its activation.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:striking-scorpion-warrior",
+      "ordinal": 5,
+      "name": {
+        "en": "Striking Scorpion Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "STRIKING SCORPION",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Mandiblasters",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 2 damage on the enemy operative in that sequence.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Aspect Techniques",
+        "zh": null
+      },
+      "text": {
+        "en": "Each ASPECT TECHNIQUE is in a category: Dire Avenger, Howling Banshee and Striking Scorpion. Each ASPECT TECHNIQUE can only be used with a friendly operative that has the matching Aspect keyword, and each will specify when it can be used and what its effects are. In addition:\nYou cannot use more than one ASPECT TECHNIQUE per activation or counteraction.\nYou cannot use each ASPECT TECHNIQUE more than once per turning point.\nIf every friendly BLADES OF KHAINE operative selected for deployment has the same Aspect keyword (e.g. STRIKING SCORPION), you cannot use each ASPECT TECHNIQUE more than twice per turning point (instead of once).",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "FOREWARNED",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a ready friendly BLADES OF KHAINE operative, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Aspect Warriors go to battle armed with the foresight of their Craftworld’s seers.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RUTHLESS POISE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BLADES OF KHAINE operative is fighting a ready enemy operative, that friendly operative’s melee weapons have the Ceaseless weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Centuries of combat experience coupled with lightning reactions and exceptional grace render Aspect Warriors utterly lethal.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "KHAINE'S VENGEANCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BLADES OF KHAINE operative is shooting an expended enemy operative, that friendly operative’s ranged weapons have the Ceaseless weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Aspect Warriors draw upon the Bloody-Handed God’s merciless example to dispatch their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DANCE OF DEATH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select two friendly BLADES OF KHAINE operatives visible to and within 6\" of each other. Remove them both from the killzone and set them back up in each other’s previous locations (in other words, swap their positions).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Lithe, acrobatic and utterly deadly, Aeldari Aspect Warriors exchange tactical positions with flawless grace.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "BLADEWIND",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation. During that activation, that operative can perform two Fight actions.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Aspect Warriors strike with speed and precision, their shining blades scything through the foe in a storm of steel.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "STARFALL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation. During that activation, that operative can perform two Shoot actions.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "With punishing fusillades of accurate shuriken fire do the Aspect Warriors fell their enemies.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FADING LIGHT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Aspect Warrior slips away into darkness, leaving their foe striking at nothing but shadow.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CONTEMPT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly BLADES OF KHAINE operative is retaliating or an enemy operative is shooting it, after your opponent rolls their attack dice, but before re-rolls. Until the end of the sequence, your opponent cannot re-roll their attack dice (if your opponent declared the use of any firefight ploys during that sequence that would allow them to re-roll, that ploy is cancelled and the CP spent on it is refunded).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The martial superiority of the Aeldari species is expressed by their Aspect Warriors, who dance through incoming fire and heavy strikes with contemptuous ease.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "RUNE OF PROPHECY",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, after rolling off to decide initiative, you can add D3 to, or subtract D3 from, your result.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Affixed to an Aspect Warrior’s armour by a powerful seer, this warp-charged rune provides the bearer with a sliver of its creator’s prophetic vision.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RUNE OF SHIELDING",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly BLADES OF KHAINE operative, you can ignore that inflicted damage.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Shimmering with empyric energy, this rune flares brightly when it suffers impact from an enemy weapon, turning aside bullet, bolt or blade.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RUNE OF FORESIGHT",
+          "zh": null
+        },
+        "text": {
+          "en": "When this equipment is revealed, roll one D3. In the Strategy phase of the turning point equal to the result, you gain 1 additional CP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The bearer foresees the battle to come, anticipating the movements of the foe and positioning their warriors with uncanny guile.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WRAITHBONE TALISMAN",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly BLADES OF KHAINE operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Grown from living wraithbone material, this talisman lends the bearer strength and determination in the midst of battle.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Wraithbone Talisman token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rune of Shielding token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rune of Prophecy token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If an operative is able to perform two Shoot actions in an activation and uses the Slicing Hurricane Dire Avenger ASPECT TECHNIQUE, can it perform both Shoot actions during the same Reposition action?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If I use the Rain of Tears Howling Banshee ASPECT TECHNIQUE but am prevented from performing a free Fall Back action as a result of my opponent’s rules (e.g. NEMESIS CLAW Chain Snare), what happens?",
+        "zh": null
+      },
+      "a": {
+        "en": "The ASPECT TECHNIQUE is still used. The fight sequence ends, but that BLADES OF KHAINE HOWLING BANSHEE operative remains in its current location.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If I use the Strike and Fade Striking Scorpion ASPECT TECHNIQUE, could an opponent interrupt my activation (e.g. as a result of the Guard action) before I change that BLADES OF KHAINE STRIKING SCORPION operative’s order to Conceal?",
+        "zh": null
+      },
+      "a": {
+        "en": "No, but they can interrupt before that STRIKING SCORPION operative performs the free Dash action.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

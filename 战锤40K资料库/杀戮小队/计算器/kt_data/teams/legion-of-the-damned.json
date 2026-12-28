@@ -1,0 +1,896 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "legion-of-the-damned",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/legion-of-the-damned",
+   "fetched": "2026-12-28",
+   "sha256_html": "222ff09333160bb165c5a4e2140d6b3d7c19a7c8a52e0c2f0a1f85750434e48f",
+   "html_bytes": 1378991,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/legion-of-the-damned/",
+   "fetched": "2026-12-28",
+   "sha256_html": "266c9be0aa399dafdcfde006c50f643f04e85e5c48e2c3dd6e03563866d04b14",
+   "html_bytes": 157696,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Legion of the Damned",
+  "zh": "咒缚军团"
+ },
+ "faction": {
+  "en": "Space Marines",
+  "zh": "星际战士"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "armageddon",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "legion-of-the-damned:legionnaire-sergeant",
+   "site_id": "legion-of-the-damned:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Legionnaire Sergeant",
+    "zh": "咒缚军士"
+   },
+   "keywords": [
+    "LEGION OF THE DAMNED",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "LEADER",
+    "SERGEANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Blazing blade",
+      "zh": "焰燃之剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Grasp of Reality",
+      "zh": "紧抓现域"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Increase this operative’s PYROMORTIS level by 1. Whenever this operative counteracts, you can change its order first.",
+      "zh": "使此特工的焚身业火等级提高 1。每当此特工进行反应时，你可以先改变其命令。"
+     }
+    },
+    {
+     "name": {
+      "en": "Iron Halo",
+      "zh": "钢铁光环"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "zh": "每场战斗一次，当一枚攻击骰对此特工造成普通伤害时，你可以忽略该次造成的伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "legion-of-the-damned:legionnaire-gunner",
+   "site_id": "legion-of-the-damned:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Legionnaire Gunner",
+    "zh": "咒缚炮手"
+   },
+   "keywords": [
+    "LEGION OF THE DAMNED",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 12,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Spectral weapons",
+      "zh": "诡影武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "legion-of-the-damned:legionnaire-ancient",
+   "site_id": "legion-of-the-damned:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Legionnaire Ancient",
+    "zh": "咒缚旗手"
+   },
+   "keywords": [
+    "LEGION OF THE DAMNED",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "ANCIENT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 12,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Spectral weapons",
+      "zh": "诡影武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Vexilla Mortis",
+      "zh": "殁亡旌旗"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative visible to and within 6\" of this operative either is activated or materialises, you can use this rule. If you do, until the end of the turning point, increase that friendly operative’s PYROMORTIS level by 1.",
+      "zh": "每个转折点一次，当一名位于此特工 6\" 内且对其可见的咒缚军团的己方特工被激活或显形时，你可以使用此规则。若你如此做，直到该转折点结束，使该己方特工的焚身业火等级提高 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定一枚标识的控制权时，将此特工的行动点数上限属性视为高 1。注意，这并非改变其行动点数上限属性，因此任何变化都与此累加。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "legion-of-the-damned:legionnaire-incinerator",
+   "site_id": "legion-of-the-damned:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Legionnaire Incinerator",
+    "zh": "咒缚灼焰者"
+   },
+   "keywords": [
+    "LEGION OF THE DAMNED",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "INCINERATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 12,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy flamer (standard)",
+      "zh": "重型火焰喷射器（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Heavy (Reposition only), Saturate, Torrent 2\"",
+      "zh": "射程 8\"，重型（仅限转移），集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy flamer (deluge)",
+      "zh": "重型火焰喷射器（炽浪）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 4,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Saturate",
+      "Seek Light",
+      "Torrent 0\" *"
+     ],
+     "rules_text": {
+      "en": "Range 4\", Heavy (Reposition only), Saturate, Seek Light, Torrent 0\" *",
+      "zh": "射程 4\"，重型（仅限转移），集中，追踪轻型，洪流 0\" *"
+     }
+    },
+    {
+     "name": {
+      "en": "Spectral weapons",
+      "zh": "诡影武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Burning Vanguard",
+      "zh": "炽火先锋"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "When this operative materialises, ignore the Heavy weapon rule of weapons on its datacard until the end of that activation.",
+      "zh": "当此特工显形时，忽略其数据卡上武器的重型武器规则，直到该次激活结束。"
+     }
+    },
+    {
+     "name": {
+      "en": "",
+      "zh": null
+     },
+     "kind": "note",
+     "ap_cost": null,
+     "text": {
+      "en": "* Note that Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+      "zh": "* 注意，洪流 0\" 意味着你不能选择次要目标，但此武器在所有其他规则用途上仍具有洪流武器规则，例如拥挤堡垒规则（见《杀戮区：沃库斯》、《杀戮小队》核心规则书）。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legion-of-the-damned:spectral-legionnaire",
+   "site_id": "legion-of-the-damned:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Spectral Legionnaire",
+    "zh": "咒缚诡影"
+   },
+   "keywords": [
+    "LEGION OF THE DAMNED",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPECTRAL"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 12,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Spectral weapons",
+      "zh": "诡影武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Flaming Vengeance",
+      "zh": "复仇烈焰"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "When this operative materialises, you can do one of the following: This operative is treated as performing the Dash action instead of the Reposition action, taking precedence over the normal Arrive in Time of Need rules. Increase this operative’s PYROMORTIS level by 1 until the end of that activation.",
+      "zh": "当此特工显形时，你可以执行以下一项：此特工视为执行冲刺行动而非转移行动，其规则优先级高于正常的应援而至规则；使此特工的焚身业火等级提高 1，直到该次激活结束。",
+      "en_wahapedia": "When this operative materialises, you can do one of the following:This operative is treated as performing the Dash action instead of the Reposition action, taking precedence over the normal Arrive in Time of Need rules. Increase this operative’s PYROMORTIS level by 1 until the end of that activation."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Arrive in Time of Need",
+    "zh": "应援而至"
+   },
+   "text": {
+    "en": "The Legion of the Damned are said to appear as if materialising from thin air when the Imperium’s citizens and soldiers find themselves in greatest peril.\nWhen setting up a LEGION OF THE DAMNED kill team before the battle, one friendly LEGION OF THE DAMNED SERGEANT operative and one other friendly LEGION OF THE DAMNED operative must be set up as normal. All other friendly LEGION OF THE DAMNED operatives must be set up in reserve: place them to one side instead of in the killzone.\nAs a STRATEGIC GAMBIT in the first, second and third turning points, place two of your Manifestation markers wholly within your manifestation range. Your manifestation range is a number of inches horizontally from your drop zone equal to twice the turning point number.\nIn the Firefight phase, friendly LEGION OF THE DAMNED operatives in reserve are activated as normal, but they cannot do so until there are no other friendly operatives in the killzone eligible to be activated. Whenever you activate such an operative in reserve, it materialises. To do so, set it up in the killzone in a location it can be placed as follows (it’s no longer in reserve):\n- Wholly within your manifestation range and contesting one of your Manifestation markers, or wholly within your drop zone.\n- If it’s set up outside your drop zone or within control range of an enemy operative, give it an Engage order; otherwise, give it an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly). Then, remove one of your Manifestation markers (it must be the one within that operative’s control range, unless that operative was set up wholly within your drop zone), then continue its activation as normal.\nYou cannot set up more than two operatives per turning point as a result of this rule, and once you have done so expend all other friendly LEGION OF THE DAMNED operatives in reserve.",
+    "zh": "据说，当帝国的公民与士兵陷入最大危难之时，咒缚军团便会现身，仿佛凭空显现一般。\n在战斗前部署一支咒缚军团杀戮小队时，必须照常部署一名己方咒缚军团军士特工和另一名己方咒缚军团特工。所有其他己方咒缚军团特工必须部署为预备队：将他们放在一旁，而非放在杀戮区中。\n在第一、第二和第三个转折点，作为一个战略计划，放置两枚你的显现标识，使其完全位于你的显现范围内。你的显现范围是从你的降落区水平向外延伸的若干英寸距离，等于转折点编号的两倍。\n在交战阶段，预备队中的己方咒缚军团特工照常激活，但在杀戮区内没有其他可被激活的己方特工之前，他们不能这样做。每当你激活一名这样的预备队特工，它便会显现。为此，将其部署在杀戮区中一个可按以下方式放置的位置（它不再处于预备队）：\n- 完全位于你的显现范围内并争夺着你的一枚显现标识，或完全位于你的降落区内。\n- 如果它被部署在你的降落区之外，或位于一名敌方特工的控制范围内，则赋予它交战命令；否则，赋予它由你选择的命令。\n该特工被视为正在执行转移行动（相应地花费 AP）。然后，移除你的一枚显现标识（它必须是位于该特工控制范围内的那一枚，除非该特工原本部署在完全位于你的降落区内的位置），然后照常继续其激活。\n因本条规则，你每个转折点不能部署超过两名特工；一旦你这样做了，就消耗掉预备队中所有其他己方咒缚军团特工。",
+    "en_wahapedia": "When setting up a LEGION OF THE DAMNED kill team before the battle, one friendly LEGION OF THE DAMNED SERGEANT operative and one other friendly LEGION OF THE DAMNED operative must be set up as normal. All other friendly LEGION OF THE DAMNED operatives must be set up in reserve: place them to one side instead of in the killzone.\nAs a STRATEGIC GAMBIT in the first, second and third turning points, place two of your Manifestation markers wholly within your manifestation range. Your manifestation range is a number of inches horizontally from your drop zone equal to twice the turning point number.\nIn the Firefight phase, friendly LEGION OF THE DAMNED operatives in reserve are activated as normal, but they cannot do so until there are no other friendly operatives in the killzone eligible to be activated. Whenever you activate such an operative in reserve, it materialises. To do so, set it up in the killzone in a location it can be placed as follows (it’s no longer in reserve):\nWholly within your manifestation range and contesting one of your Manifestation markers, or wholly within your drop zone.\nIf it’s set up outside your drop zone or within control range of an enemy operative, give it an Engage order; otherwise, give it an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly). Then, remove one of your Manifestation markers (it must be the one within that operative’s control range, unless that operative was set up wholly within your drop zone), then continue its activation as normal.\nYou cannot set up more than two operatives per turning point as a result of this rule, and once you have done so expend all other friendly LEGION OF THE DAMNED operatives in reserve."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Pyromortis",
+    "zh": "焚身业火"
+   },
+   "text": {
+    "en": "When the Legion of the Damned manifest, they do so wreathed in sulphurous witchfire. For as long as they remain within the bounds of reality, their hatred burns brighter and brighter until they become little more than pillars of hellfire.\nEach friendly LEGION OF THE DAMNED operative has a PYROMORTIS level. The level is equal to the turning point number (to a maximum of 4). Each friendly LEGION OF THE DAMNED operative has additional rules determined by their PYROMORTIS level. These are cumulative, so if a friendly operative has a PYROMORTIS level of 3, it has the additional rules for levels 1 and 2 as well. A friendly LEGION OF THE DAMNED operative’s PYROMORTIS level cannot be higher than 4, and it cannot be increased by more than 1 higher than the turning point number.\nPYROMORTIS LEVEL ADDITIONAL RULES 1 None. 2 This operative’s APL stat becomes 3 (any current and future changes are applied to this new stat). This operative can counteract regardless of its order. 3 During this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol or boltgun must be selected for at least one of them. 4 Add 1 to both Dmg stats of this operative’s weapons. At the end of each activation / counteraction, if this operative incapacitated one or more operatives, it takes a dematerialise test. To do so, roll one D3 for each enemy operative it incapacitated during that activation / counteraction. If any result is a 1, do the following in order: PSYCHIC. Inflict D3 damage on each enemy operative visible to and within 2\" of this operative (roll separately for each). Incapacitate this operative.",
+    "zh": "当咒缚军团显现时，他们周身缠绕着硫磺般的巫火。只要他们仍停留于现实的界限之内，他们的仇恨就会燃烧得愈发炽烈，直到他们几乎化作地狱之火的支柱。\n每名己方咒缚军团特工都有一个焚身业火等级。该等级等于转折点编号（最大为 4）。每名己方咒缚军团特工都拥有由其焚身业火等级决定的额外规则。这些规则是累积的，因此若一名己方特工的焚身业火等级为 3，它也会拥有等级 1 和 2 的额外规则。己方咒缚军团特工的焚身业火等级不能高于 4，且其提升后的等级不能比转折点编号高出 1 以上。\n焚身业火等级 额外规则 1 无。2 该特工的行动点数上限属性变为 3（任何当前及未来的修改都适用于这个新属性）。无论其命令为何，该特工都可以反应。3 在该特工的激活期间，它可以执行两次射击行动或两次近战行动。若为两次射击行动，则其中至少一次必须选择爆矢手枪或爆矢枪。4 该特工武器的两项 Dmg 属性各加 1。每次激活／反应结束时，若该特工曾使一名或多名特工残废，则其进行一次消散测试。为此，对每一个在此次激活／反应期间被其残废的敌方特工各掷一枚 D3。若任一结果为 1，则按顺序执行以下内容：灵能。对该特工可见且位于其 2\" 内的每名敌方特工造成 D3 点伤害（分别掷骰）。使该特工残废。",
+    "en_wahapedia": "Each friendly LEGION OF THE DAMNED operative has a PYROMORTIS level. The level is equal to the turning point number (to a maximum of 4). Each friendly LEGION OF THE DAMNED operative has additional rules determined by their PYROMORTIS level. These are cumulative, so if a friendly operative has a PYROMORTIS level of 3, it has the additional rules for levels 1 and 2 as well. A friendly LEGION OF THE DAMNED operative’s PYROMORTIS level cannot be higher than 4, and it cannot be increased by more than 1 higher than the turning point number.\nPYROMORTIS\nLEVEL\nADDITIONAL RULES\n1\nNone.\n2\nThis operative’s APL stat becomes 3 (any current and future changes are applied to this new stat).\nThis operative can counteract regardless of its order.\n3\nDuring this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol or boltgun must be selected for at least one of them.\n4\nAdd 1 to both Dmg stats of this operative’s weapons.\nAt the end of each activation/counteraction, if this operative incapacitated one or more operatives, it takes a dematerialise test. To do so, roll one D3 for each enemy operative it incapacitated during that activation/counteraction. If any result is a 1, do the following in order:PSYCHIC. Inflict D3 damage on each enemy operative visible to and within 2\" of this operative (roll separately for each).\nIncapacitate this operative."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "DAMNATION BOLTS",
+     "zh": "咒缚爆矢"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly LEGION OF THE DAMNED operative is shooting with a bolt pistol or boltgun, if its PYROMORTIS level is equal to or higher than the target’s APL stat, that friendly operative’s weapons have the Lethal 5+ weapon rule.",
+     "zh": "每当咒缚军团的一名己方特工以爆矢手枪或爆矢枪射击时，若其焚身业火等级等于或高于目标的行动点数上限属性，则该己方特工的武器具有致命 5+ 武器规则。"
+    },
+    "fluff": {
+     "en": "The flaming bolts fired from the Legion’s guns burn through metal, flesh and – according to some Inquisitorial theories – the souls of their mortal targets.",
+     "zh": "军团枪械射出的烈焰爆矢能够烧穿金属、血肉，以及——根据某些审判庭理论——其凡俗目标的灵魂。"
+    }
+   },
+   {
+    "name": {
+     "en": "BURNING MALICE",
+     "zh": "炽热恨意"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "You gain a number of Malice points equal to the turning point number (to a maximum of 4). Whenever a friendly LEGION OF THE DAMNED operative is shooting against or fighting against an enemy operative, after you roll your attack dice, but before re-rolls, if the number of your successes is less than that friendly operative’s PYROMORTIS level, you can spend one of your Malice points to re-roll one of your attack dice. At the end of the turning point, discard your Malice points.",
+     "zh": "你获得与转折点编号相等的恶意点数（至多 4 点）。每当咒缚军团的一名己方特工对一名敌方特工进行射击或近战时，在你掷攻击骰之后、重掷之前，若你的成功结果数量少于该己方特工的焚身业火等级，你可以花费一点恶意点数来重掷一枚攻击骰。在转折点结束时，丢弃你的恶意点数。"
+    },
+    "fluff": {
+     "en": "Each warrior of the Legion is a manifestation of vengeance, driven by white-hot fury and the desire to bring death to the Emperor’s foes.",
+     "zh": "军团的每一名战士都是复仇的化身，受白热化的狂怒以及将死亡带给帝皇之敌的渴望所驱使。"
+    }
+   },
+   {
+    "name": {
+     "en": "UNDYING REVENANTS",
+     "zh": "不灭精魂"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "One friendly LEGION OF THE DAMNED operative can immediately regain up to x lost wounds. X is that operative’s PYROMORTIS level.",
+     "zh": "一名己方咒缚军团特工可以立即恢复至多 x 点已损失的生命值。X 为该特工的焚身业火等级。"
+    },
+    "fluff": {
+     "en": "Simultaneously insubstantial and formidable, the ghostly forms of Legionnaires can absorb terrible punishment, repairing and reconstituting beneath a veil of shadow and flame.",
+     "zh": "军团战士的鬼魅之形既虚无缥缈又令人生畏，能够承受可怕的打击，在阴影与火焰的帷幕之下修复并重组自身。"
+    }
+   },
+   {
+    "name": {
+     "en": "SUPERNATURAL MIGHT",
+     "zh": "超自然伟力"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly LEGION OF THE DAMNED operative is fighting, add 1 to the Atk stat of its melee weapons (to a maximum of 5).",
+     "zh": "每当一名己方咒缚军团特工进行近战时，其近战武器的攻击属性加 1（至多为 5）。"
+    },
+    "fluff": {
+     "en": "The revenant warriors of the Legion of the Damned possess unnatural might, ripping through their enemies with shocking violence.",
+     "zh": "咒缚军团的亡魂战士拥有超乎自然的力量，以骇人的暴力撕裂敌人。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "STRIKE FEAR",
+     "zh": "惊惧突袭"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly LEGION OF THE DAMNED operative incapacitates an enemy operative. Select one other enemy operative visible to and within 3\" of that incapacitated enemy operative (or vice versa). Subtract 1 from that selected enemy operative’s APL stat until the end of its next activation.",
+     "zh": "当一名己方咒缚军团特工使一名敌方特工陷入残废时，使用此交战计谋。选择另一名敌方特工，其须对那名陷入残废的敌方特工可见且位于其 3\" 内（或反过来）。使该被选中的敌方特工的行动点数上限属性减 1，直到其下次激活结束。"
+    },
+    "fluff": {
+     "en": "Horrific spectres from beyond the realm of the living, the Legion of the Damned inspire in their enemies a paralysing fear.",
+     "zh": "咒缚军团是来自生者国度之外的恐怖幽灵，会在敌人心中激起一种令其僵直难动的恐惧。"
+    }
+   },
+   {
+    "name": {
+     "en": "ETERNAL MARTYRS",
+     "zh": "永恒殉道者"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy at the end of a friendly LEGION OF THE DAMNED operative’s activation if it has an Engage order and didn’t fail a dematerialise test (Pyromortis faction rule, take that test first if relevant). Inflict D3 PSYCHIC damage on that friendly operative and each enemy operative visible to and within 2\" of it (roll separately for each).",
+     "zh": "在一名咒缚军团的己方特工激活结束时，若其具有交战命令，且未在一项消散测试中失败（此为焚身业火阵营规则；若相关，先进行该测试），使用此交战计谋。对该己方特工以及对其可见且位于其 2\" 内的每名敌方特工造成 D3 点灵能伤害（分别对每个目标掷骰）。"
+    },
+    "fluff": {
+     "en": "Such is the depth of the Legion’s wrath that they will gladly accelerate their own fiery oblivion to bring death to the Emperor’s foes.",
+     "zh": "军团的怒火如此深沉，以至于他们甘愿加速自身在烈火中的湮灭，只为将死亡带给帝皇的敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "SPECTRAL FORMS",
+     "zh": "诡影形体"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly LEGION OF THE DAMNED operative’s activation, when it performs an action in which it moves. Until the end of that action, subtract 2\" from its Move stat and that operative can move through parts of terrain features as if they weren’t there, but must end those moves in a location it can be placed.",
+     "zh": "在一名己方咒缚军团特工激活期间，当其执行一项包含移动的行动时，使用此交战计谋。直至该行动结束，其移动属性减 2\"，且该特工可以穿过地形特征的某些部分，如同这些部分不存在一般，但这些移动必须结束于其能够被放置的位置。"
+    },
+    "fluff": {
+     "en": "No barrier or blockade can stop the Legion’s advance. Their ghostly forms can even pass through fortress walls to hunt their foes.",
+     "zh": "没有任何屏障或封锁能够阻挡军团的前进。他们幽灵般的身形甚至能穿过要塞的墙壁去追猎敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "THE EMPEROR’S WRATH",
+     "zh": "帝皇之怒"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly LEGION OF THE DAMNED operative, if it’s shooting against, fighting against or retaliating against an enemy operative that’s within your territory. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if it’s an activation during which that friendly operative also materialised, its weapons have the Relentless weapon rule until the end of that sequence instead.",
+     "zh": "在你为一名己方咒缚军团特工掷攻击骰之后，若该特工正向一名位于你的领地内的敌方特工射击、近战或反击，使用此交战计谋。直至该序列结束，该己方特工的武器具有无休武器规则；若那是一次该己方特工也现身的激活，则改为直至该序列结束，其武器具有毫不留情武器规则。"
+    },
+    "fluff": {
+     "en": "Those that despoil the Emperor’s realm must face His wrath.",
+     "zh": "凡蹂躏帝皇疆域者，必将面对祂的怒火。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "GHEIST SHELLS",
+     "zh": "幽魂子弹"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of the action, that weapon has the Saturate and 1\" Devastating 1 weapon rules.",
+     "zh": "每个转折点一次，当一名己方咒缚军团特工执行射击行动并选择一把爆矢手枪或爆矢枪时，你可以使用此规则。若你如此做，直至该行动结束，该武器具有集中和 1\" 毁灭 1 武器规则。"
+    },
+    "fluff": {
+     "en": "The projectiles fired by the Legion are hideously effective, melting through steel and exploding with even greater force than ordinary bolt rounds.",
+     "zh": "军团射出的弹丸效果骇人，能熔穿钢铁，其爆炸威力甚至超过普通的爆矢弹。"
+    }
+   },
+   {
+    "name": {
+     "en": "IMPERIAL TAROT SCRYER",
+     "zh": "帝国塔罗占卜师"
+    },
+    "text": {
+     "en": "In the Ready step of each Strategy phase, roll three D6: if two or more results are the same, you gain 1CP. Then, if three results are the same, or once you’ve gained 2CP from this rule, you cannot use this rule for the rest of the battle.",
+     "zh": "在每个战略阶段的就绪步骤中，掷三枚 D6：若有两枚或更多结果相同，你获得 1CP。然后，若三枚结果相同，或一旦你以此规则获得了 2CP，你在本场战斗的剩余时间内不能使用此规则。"
+    },
+    "fluff": {
+     "en": "The Legion of the Damned appear to be bound closely to the Emperor’s Tarot. Any prediction made with those psychoactive crystal-wafers seems mirrored in the present, past and future of the Legion.",
+     "zh": "咒缚军团似乎与帝皇塔罗紧密相连。用那些具有精神活性的水晶薄片所作出的任何预测，似乎都映照在军团的现在、过去和未来之中。"
+    }
+   },
+   {
+    "name": {
+     "en": "GHOSTLY FLAMES",
+     "zh": "幽火"
+    },
+    "text": {
+     "en": "Once per turning point, when an enemy operative ends the Charge action with friendly LEGION OF THE DAMNED operatives within its control range, you can use this rule. If you do, inflict D3 damage on that enemy operative.",
+     "zh": "每个转折点一次，当一名敌方特工结束冲锋行动时，若其控制范围内有己方咒缚军团特工，你可以使用此规则。若你如此做，对该敌方特工造成 D3 点伤害。"
+    },
+    "fluff": {
+     "en": "The fires wreathing each Legionnaire’s form sear any enemy who strays too close.",
+     "zh": "缠绕每名军团战士身躯的火焰，会灼伤任何靠得太近的敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "SEALS OF EXECRATION",
+     "zh": "憎恶封印"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+     "zh": "每个转折点一次，当一名己方咒缚军团特工进行射击、近战或反击时，若你掷出两个或更多失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+    },
+    "fluff": {
+     "en": "Affixed to the hellish figures of the Legion’s warriors are parchment tokens resembling the purity seals one might find on the living, yet their text reads maddening reminders of inescapable doom.",
+     "zh": "附在军团战士那地狱般身形上的羊皮纸符记，形似生者身上可能见到的纯洁印记，然而其上的文字读来却是令人发狂的提醒，昭示着无法逃避的厄运。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Manifestation marker",
+    "zh": "显现标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Iron Halo token",
+    "zh": "钢铁光环指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Vexilla Mortis token",
+    "zh": "殁亡旌旗指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Malice points",
+    "zh": "恶意点数"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Gheist Shells token",
+    "zh": "幽魂子弹指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Imperial Tarot Scryer token",
+    "zh": "帝国塔罗占卜师指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Ghostly Flames token",
+    "zh": "幽火指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Seals of Execration token",
+    "zh": "憎恶封印指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 1 处分歧。"
+ ]
+}

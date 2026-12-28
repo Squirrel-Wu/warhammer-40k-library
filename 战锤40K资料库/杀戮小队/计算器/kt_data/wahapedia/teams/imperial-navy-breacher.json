@@ -1,0 +1,1444 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "imperial-navy-breacher",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/imperial-navy-breacher/",
+    "fetched": "2026-12-28",
+    "sha256_html": "7ba9ab4a062561e0c219935fc34fbbfaba25a6517b21ec3d2ed40b615be6de0e",
+    "html_bytes": 232355,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Imperial Navy Breacher",
+    "zh": null
+  },
+  "faction": {
+    "en": "Agents of the Imperium",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "imperial-navy-breacher:navis-sergeant-at-arms",
+      "ordinal": 0,
+      "name": {
+        "en": "Navis Sergeant-At-Arms",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "LEADER",
+        "SERGEANT-AT-ARMS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heirloom autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Command Breach",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever you would use the Attack Order or Defence Order strategy ploy, if this operative is in the killzone, it costs you 0CP. Once during each of this operative’s activations, before or after it performs an action, if your Attack Order or Defence Order marker is in the killzone (see relevant strategy ploy), you can either: Remove that marker and place it again. Change the selected ploy to the other (e.g. your Attack Order becomes a Defence Order). You cannot do both, and you don’t need to spend any CP to change the ploy.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-armsman-1",
+      "ordinal": 1,
+      "name": {
+        "en": "Navis Armsman",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "ARMSMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly IMPERIAL NAVY BREACHER ARMSMAN operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule). Ignore this rule when you are using the Breach and Clear faction rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-axejack",
+      "ordinal": 2,
+      "name": {
+        "en": "Navis Axejack",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "AXEJACK"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Emboldened",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice inflicts damage of 3 or more on this operative during a turning point in which it performed the Charge action, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Machine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot be activated or perform actions if it’s within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER SURVEYOR operative has been incapacitated. The turning point can end even if this operative is still ready. This operative cannot perform any actions other than Charge, Dash, Fall Back, Reposition and Spot. It cannot retaliate, assist in a fight, climb or jump. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever determining what’s visible to this operative, draw the line from any part of the miniature.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/ is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the turning point, until that enemy operative is no longer visible to this operative or until this operative performs this action again (whichever comes first), whenever a friendly IMPERIAL NAVY BREACHER operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-endurant",
+      "ordinal": 3,
+      "name": {
+        "en": "Navis Endurant",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "ENDURANT"
+      ],
+      "apl": 2,
+      "move_in": 4,
+      "save": "2+",
+      "wounds": 11,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Navis heavy shotgun (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Relentless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis heavy shotgun (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Relentless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shield bash",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shield*"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shield*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Breachwall",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, they cannot select another friendly IMPERIAL NAVY BREACHER operative whose base is touching this operative’s if this operative has an Engage order and is intervening. This rule has no effect if more than one other friendly operative’s base is touching this operative’s.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Disengage",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Fall Back action for 1 less AP.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-gheistskull",
+      "ordinal": 4,
+      "name": {
+        "en": "Navis Gheistskull",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "GHEISTSKULL"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [],
+      "abilities": [
+        {
+          "name": {
+            "en": "Machine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Boost, Charge, Dash, Fall Back and Reposition. It cannot retaliate or assist in a fight. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "BOOST",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "The next time this operative performs a Charge action during this activation, add 4\" to the distance it can move (instead of 2\"). This operative cannot perform this action more than once per battle, and cannot perform it during the first turning point.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-grenadier",
+      "ordinal": 5,
+      "name": {
+        "en": "Navis Grenadier",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "GRENADIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Demolition charge",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": 3,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Blast 2\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag, krak and stun grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-gunner",
+      "ordinal": 6,
+      "name": {
+        "en": "Navis Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis las-volley (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis las-volley (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Rending",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Rending, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "imperial-navy-breacher:navis-hatchcutter",
+      "ordinal": 7,
+      "name": {
+        "en": "Navis Hatchcutter",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "HATCHCUTTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainfist",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Brutal, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "WELD SHUT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select a closed hatchway (e.g. Killzone: Tomb World) within this operative’s control range. 1 additional AP must be spent for other operatives to perform the Operate Hatch action to open that hatchway. This effect ends when that hatchway is opened. Note this operative isn’t affected by this effect. This operative cannot perform this action while within control range of an enemy operative, or if it isn’t within 1\" of a closed hatchway.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "BREACH POINT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Place one of your Breach markers within this operative’s control range as close as possible to a terrain feature within control range of it. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-surveyor",
+      "ordinal": 8,
+      "name": {
+        "en": "Navis Surveyor",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "SURVEYOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "WAYFIND",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly IMPERIAL NAVY BREACHER operative (excluding C.A.T. UNIT or GHEISTSKULL) visible to and within 6\" of this operative, or visible to and within 6\" of a friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative. Until the end of that operative’s next activation, add 1 to its APL stat. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "REMOTE CONTROL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative. That operative can immediately perform one free action, but it cannot move more than 3\" during that action. This operative cannot perform this action while within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative isn’t in the killzone.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:navis-void-jammer",
+      "ordinal": 9,
+      "name": {
+        "en": "Navis Void-Jammer",
+        "zh": null
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "VOID-JAMMER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Gheistskull detonator",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Lethal 4+",
+            "Limited 1",
+            "Silent",
+            "Stun",
+            "Detonate*"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Lethal 4+, Limited 1, Silent, Stun, Detonate*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Detonate",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Don’t select a valid target. Instead, a friendly IMPERIAL NAVY BREACHER GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn’t in the killzone, you cannot select this weapon.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "INTERFERENCE PULSE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to and within 8\" of a friendly GHEISTSKULL operative. Roll one D6, adding 1 to the result if that enemy operative is a valid target for that friendly GHEISTSKULL operative: on a 3+, subtract 1 from that enemy operative’s APL stat until the end of its next activation. This operative cannot perform this action while within control range of an enemy operative, or if a friendly GHEISTSKULL operative isn’t in the killzone.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Void Armour",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.\nFriendly IMPERIAL NAVY BREACHER operatives aren’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Breach and Clear",
+        "zh": null
+      },
+      "text": {
+        "en": "Once per turning point, when a ready friendly IMPERIAL NAVY BREACHER operative is activated, you can use this rule. If you do, select one other ready friendly IMPERIAL NAVY BREACHER operative visible to and within 3\" of that operative. When that first friendly operative is expended, you can activate that other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "ATTACK ORDER",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Attack Order marker in the killzone. Whenever a friendly IMPERIAL NAVY BREACHER operative within 3\" of that marker is shooting, fighting or retaliating, its weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker. You cannot use this ploy and the Defence Order strategy ploy during the same Strategy phase",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When directed to assault a designated position, Imperial Navy Breachers achieve their goal through coordination and determination.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DEFENCE ORDER",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Defence Order marker in the killzone. Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative that’s within 3\" of that marker, you can re-roll any of your defence dice results of one result (e.g. results of 2). In the Ready step of the next Strategy phase, remove that marker. You cannot use this ploy and the Attack Order strategy ploy during the same Strategy phase.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When called upon to hold a position, Imperial Navy Breachers move into tight formation, creating an impenetrable wall of shields and guns.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CLOSE ASSAULT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly IMPERIAL NAVY BREACHER operative is fighting or shooting an operative within 3\" of it: Add 1 to both Dmg stats of all profiles of its Navis shotguns or Navis heavy shotguns (if any). If you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Breachers are used to fighting in the close confines of a voidship's decks and are devastatingly effective when engaging foes at close range.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BRACE FOR COUNTERATTACK",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting against, fighting against or retaliating against a friendly IMPERIAL NAVY BREACHER operative that’s within your territory or that hasn’t performed the Charge, Fall Back or Reposition action during this turning point, Normal and Critical Dmg of 3 or more inflicts 1 less damage on that friendly operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Taking up a defensive stance, the Breachers prepare to repel the oncoming enemy.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "OVERWHELM TARGET",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you activate either friendly IMPERIAL NAVY BREACHER operative while using the Breach and Clear faction rule. Until the end of that operative’s activation, add 1 to its APL stat.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "As some Breachers lay down pinning fire, others break cover in at attempt to outflank the foe.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BLITZ",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly IMPERIAL NAVY BREACHER operative performs the Shoot or Fight action, and you select an enemy operative within 6\" of it as a valid target or to fight against. If it’s the first friendly operative to perform either of those actions during this turning point, its weapons have the Accurate 1 weapon rule for that action. If it’s the first friendly operative to be activated during this turning point, its weapons also have the Severe weapon rule for that action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The keys to a successful boarding action are speed and violence. Breachers advance quickly, maintaining a rapid rate of fire and cutting down any who block their progress.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LOCK IT DOWN",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly IMPERIAL NAVY BREACHER operative is activated. Select one objective marker. Until the end of the battle or until you use this ploy again (whichever comes first), when determining control of that objective marker, treat that friendly operative’s APL stat as 1 higher. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Heavily armed and armoured, Breachers are adept at holding the positions they seize.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DECK HAND",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly IMPERIAL NAVY BREACHER operative’s activation, before or after it performs an action. That operative can move through one Accessible terrain feature without it counting as an additional 1\" and/or perform a free Operate Hatch action during its activation, and can do so during the Charge or Fall Back action. You cannot use this ploy if the access point has been welded shut (see HATCHCUTTER) unless it’s a friendly HATCHCUTTER operative’s activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Spending the vast majority of their lives aboard voidships, Breachers are used to fighting their way across decks and through cramped hatchways and bulkheads.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "REBREATHERS",
+          "zh": null
+        },
+        "text": {
+          "en": "You can ignore any changes to the APL stat of friendly IMPERIAL NAVY BREACHER operatives, and they aren’t affected by enemy operatives’ Shock weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These masks recycle a supply of oxygen, allowing the bearer to survive for extended periods in poisonous atmospheres, underwater or in the vacuum of space.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SLUGS",
+          "zh": null
+        },
+        "text": {
+          "en": "Up to three times per turning point, whenever a friendly IMPERIAL NAVY BREACHER operative is performing the Shoot action and you select a Navis shotgun (long range), you can use this rule. If you do, until the end of that action, improve the Hit stat of that weapon by 1 and add 1 to both of its Dmg stats, and that weapon has the Accurate 1 weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These heavy projectiles can be fired from a shotgun, trading close-quarters impact for increased range and lethality against a single target.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT STIMMS",
+          "zh": null
+        },
+        "text": {
+          "en": "You can ignore any changes to the Move stat of friendly IMPERIAL NAVY BREACHER operatives from being injured.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Many Imperial soldiers carry combat stimms designed to stave off fatigue, dull pain and enhance concentration.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SYSTEM OVERRIDE DEVICE",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, one friendly IMPERIAL NAVY BREACHER operative can perform the Breach or Operate Hatch action for 1 less AP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "This device, when attached to cogitator panels, reroutes power away from locking mechanisms, allowing Breachers to force entry.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Emboldened token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spot token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Attack Order marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Demolition Charge token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gheistskull Detonator token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Defence Order marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lock it Down token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Weld Shut marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "System Override Device token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Slugs token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Breach marker",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can I select a friendly operative which cannot be activated due to an opponent’s rule (e.g. HEARTHKYN SALVAGERS KINLYNK System Jam) as the second operative of a Breach and Clear in order to use the Overwhelm Target firefight ploy on the first friendly operative, and then not activate the second operative?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes. Note that this would still use your Breach and Clear for the turning point with no other effect.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": [
+    "Navis Gheistskull: 数据卡上未发现武器表 -> weapons 为空"
+  ]
+}

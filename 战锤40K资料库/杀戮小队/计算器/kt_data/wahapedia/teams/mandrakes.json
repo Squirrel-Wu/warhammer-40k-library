@@ -1,0 +1,949 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "mandrakes",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/mandrakes/",
+    "fetched": "2026-12-28",
+    "sha256_html": "e004250522c6601daaea553c5a4111c87aa576bf09cefedcf8afb42ebd47c9a6",
+    "html_bytes": 203156,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Mandrakes",
+    "zh": null
+  },
+  "faction": {
+    "en": "Drukhari",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "mandrakes:mandrake-nightfiend",
+      "ordinal": 0,
+      "name": {
+        "en": "Mandrake Nightfiend",
+        "zh": null
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "LEADER",
+        "NIGHTFIEND"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Huskblade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Harrowing Whispers",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent would activate an enemy operative within 6\" of this operative, you can roll one D6 (you cannot do so if you already interrupted that operative’s activation with this rule or the DIRGEMAW operative’s Haunting Focus additional rule during this turning point): if the result is higher than that enemy operative’s APL stat, your opponent cannot activate it during this activation. If there are no other enemy operatives eligible to be activated, this rule has no effect.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Oubliex",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is readied, or if this operative incapacitates an enemy operative with its huskblade, its oubliex becomes active. Whenever its oubliex is active and an attack dice would inflict damage on this operative, you can roll one D6: on a 5+, ignore the damage inflicted from that attack dice and its oubliex is no longer active.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:mandrake-abyssal",
+      "ordinal": 1,
+      "name": {
+        "en": "Mandrake Abyssal",
+        "zh": null
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "ABYSSAL"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Balesurge (blast)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Balesurge (burn)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Balefire",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly MANDRAKE operative is shooting an enemy operative that has one of your Balefire tokens, add 1 to both Dmg stats of that friendly operative’s ranged weapons, and those weapons have the Saturate weapon rule. Whenever an operative is shooting a friendly MANDRAKE operative that has one of your Balefire tokens, subtract 1 from both Dmg stats of that operative’s ranged weapons (to a minimum of 1).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "WREATHE IN BALEFIRE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one operative visible to this operative that doesn’t have one of your Balefire tokens. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), that selected operative gains one of your Balefire tokens. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:mandrake-chooser-of-the-flesh",
+      "ordinal": 2,
+      "name": {
+        "en": "Mandrake Chooser of The Flesh",
+        "zh": null
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "CHOOSER OF THE FLESH"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Baleblade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Soul Harvest",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is incapacitated as a result of this operative’s Part Collector rule or baleblade, you gain 1 Soul Harvest point, or two if that enemy operative had an APL stat of 3 or more. Whenever a friendly MANDRAKE operative is activated, you can spend 1 of your Soul Harvest points to either add 1 to its APL stat until the end of the battle, or have it regain up to 2D3 lost wounds. Note you can spend your Soul Harvest points even if this operative is incapacitated.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Part Collector",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative performs the Fall Back action while within control range of this operative, you can use this rule. If you do, inflict 2D3 damage on that enemy operative before it moves.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:mandrake-dirgemaw",
+      "ordinal": 3,
+      "name": {
+        "en": "Mandrake Dirgemaw",
+        "zh": null
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "DIRGEMAW"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Horrifying scream",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 6,
+          "rules": [
+            "Devastating 2",
+            "Seek Light",
+            "Stun",
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 2, Seek Light, Stun, Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Haunting Focus",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Select one enemy operative. Until the Ready step of the next Strategy phase, it gains your Haunting Focus token. The next time your opponent would activate an enemy operative that has your Haunting Focus token, if this operative is ready, you can activate this operative first (you cannot do so if you also rolled to prevent that operative’s activation with the NIGHTFIEND operative’s Harrowing Whispers additional rule during this turning point). If you do, during that activation, this operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, this operative’s activation is cancelled). After completing this operative’s activation, your opponent activates that enemy operative (if possible), or activates a different enemy operative if they can’t.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "PAREIDOLIC PROJECTION",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative that’s a valid target for this operative or is WITHIN SHADOW. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 and subtract 2\" from its Move stat (these aren’t cumulative with being injured). This operative cannot perform this action while within control range of an enemy operative, unless the only enemy operative it’s within control range of is selected for this action.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:mandrake-shadeweaver",
+      "ordinal": 4,
+      "name": {
+        "en": "Mandrake Shadeweaver",
+        "zh": null
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "SHADEWEAVER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shadow Portal",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Reposition action using a SHADOW PASSAGE, you can use this rule. If you do, remove your Shadow Portal markers from the killzone (if any), then place one of your Shadow Portal markers within this operative’s control range before it’s removed and one within its control range after it’s set up. Each friendly MANDRAKE operative can use a SHADOW PASSAGE each turning point (this takes precedence over one operative once per turning point) if one of your Shadow Portal markers is within that operative’s control range when it’s removed, and the other is when it’s set up. Note that friendly operatives can do so even if this operative has been incapacitated, and doing so doesn’t prevent one operative from using a SHADOW PASSAGE in the normal manner.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "WEAVE DARKNESS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Remove your Weave Darkness marker from the killzone (if any). Then place your Weave Darkness marker visible to this operative, or on Vantage terrain of a terrain feature visible to this operative. That marker creates an area of smoke with the same size and effects as a smoke grenade (see universal equipment), except you don’t remove it during the following turning point. If this operative is incapacitated, remove your Weave Darkness marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:mandrake-warrior",
+      "ordinal": 5,
+      "name": {
+        "en": "Mandrake Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike*"
+          ],
+          "rules_text": {
+            "en": "Soulstrike*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shadow Warrior",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is WITHIN SHADOW, add 1 to the Critical Dmg stat of its glimmersteel blade.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Soulstrike",
+        "zh": null
+      },
+      "text": {
+        "en": "Some weapons in this team’s rules have the Soulstrike weapon rule below.\n*Soulstrike: Successful defence dice are determined differently. Each result that’s equal to or less than the target’s APL stat is a success and is retained. Each result that’s higher than the target’s APL stat is a fail and is discarded. Each result of 1 is always a critical success. Each other success is a normal success. Each result of 6 is always a fail.\nDesigner’s Note: Many of this kill team’s rules refer to an enemy operative’s APL stat. This would be the APL stat at the time the rule takes effect (i.e. including changes). If the operative doesn’t have an APL stat (e.g. NEMESIS operatives), treat its APL stat as 4 for the purposes of these rules.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Shadow Passage",
+        "zh": null
+      },
+      "text": {
+        "en": "Once per turning point, one friendly MANDRAKE operative WITHIN SHADOW can use a SHADOW PASSAGE when it performs the Reposition action. If it does, don’t move it. Instead, remove it from the killzone and set it back up WITHIN SHADOW in a location it can be placed. When you set it back up, it cannot:\nBe within control range of an enemy operative.\nBe a valid target for an enemy operative.\nPerform the Shoot or Fight action until the start of the next turning point.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Umbral Entities",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever an operative is shooting a friendly MANDRAKE operative, ignore the Piercing weapon rule. Whenever a friendly MANDRAKE operative is WITHIN SHADOW, improve its Save stat by 1.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Within Shadow",
+        "zh": null
+      },
+      "text": {
+        "en": "An operative is WITHIN SHADOW if any of the following are true:\nIt’s within 1\" of Heavy terrain that’s not lower than it.\nAny part of its base is underneath Vantage terrain.\nA Shadow Portal marker is within its control range (see SHADEWEAVER).",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "CREEPING HORROR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "After each enemy operative’s activation, before the next operative is activated, one friendly MANDRAKE operative that has a Conceal order can perform a free Dash action if it starts and ends that action WITHIN SHADOW. You cannot use this ploy during the first turning point, and you cannot select each friendly operative for this ploy more than once per turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Flitting in and out of the shadows, Mandrakes advance with unsettling speed.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GLOAMING SHROUD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly MANDRAKE operative that’s WITHIN SHADOW, you can retain one of your defence dice as a normal success without rolling it (in addition to a cover save, if any).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Cloaked in shadows, a Mandrake’s form is indistinct, rendering it particularly difficult to strike from range.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BLADE IN THE DARK",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly MANDRAKE operative can perform the Charge action while it has a Conceal order if it starts or ends that action WITHIN SHADOW.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Leaping from shadow to shadow, Mandrakes appear beside unsuspecting foes with blades raised to strike.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "INESCAPABLE NIGHTMARE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MANDRAKE operative is shooting, fighting or retaliating, if it’s WITHIN SHADOW, you can re-roll one of your attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The nightmarish appearance of a Mandrake is matched by its terrifying speed and accuracy.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SLITHER OUT OF SIGHT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of any operative’s activation. Select one friendly MANDRAKE operative that has an Engage order and is WITHIN SHADOW. Change that operative’s order to Conceal.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Beings of umbral malice, Mandrakes may slip into shadow to evade the attentions of their confounded foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SOUL FEAST",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly MANDRAKE operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, at the end of the Resolve Attack Dice step. That friendly operative regains a number of lost wounds equal to that enemy operative’s APL stat, multiplied by the number of your attack dice that inflicted damage during that sequence. Excess attack dice are ignored (i.e. if the enemy operative is incapacitated before remaining attack dice are resolved). You cannot use this ploy if that friendly MANDRAKE operative is incapacitated.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Mandrakes subsist on the agonies of their victims, gaining vigour with each torturous blow inflicted upon their prey.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "NOWHERE TO HIDE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly MANDRAKE operative’s activation, when it performs an action in which it moves. Until the end of that activation, that operative can move through parts of terrain features as if they weren’t there, but it cannot move more than its Move stat if it’s the Charge action and must end those moves in a location it can be placed.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Walls and other obstructions are of no concern to Mandrakes, who fade in and out of the physical realm at their own whim.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SHADOW’S BITE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative performs the Fight action during an activation in which it performed the Charge action, and selects a friendly MANDRAKE operative WITHIN SHADOW to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When suffused with shadow, a Mandrake moves with unnatural speed and grace, lashing out preemptively with its glimmersteel blade.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHAIN SNARE",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly MANDRAKE operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Composed of hooked blades attached to a length of chain, this weapon bites into the flesh or armour of the wielder’s target, preventing them from fleeing.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SHADOW GLYPH",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly MANDRAKE operative is activated WITHIN SHADOW, you can use this rule. If you do, until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Etched into the inky skin of the Mandrake, this glyph glows when activated, causing the creature to fade utterly from sight.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SOUL GEM",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly MANDRAKE operative is performing the Shoot action and you select a baleblast, you can use this rule. If you do, until the end of that action, that weapon has the Blast 1\" weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Containing the life force of a tortured victim, this shimmering crystal emits an eerie glow and enhances the supernatural might of the bearer.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BONE DARTS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, a friendly MANDRAKE operative can use the following ranged weapon: Bone dart NAME ATK HIT DMG Bone dart 4 3+ 2/4 WR Range 6\", Rending, Silent",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Delicately carved from the bones of the Mandrakes’ victims, these brittle but sharp projectiles are deadly when hurled accurately.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Shadow Passage Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Haunting Focus Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Shadow Portal Marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Weave Darkness Marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Oubliex Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pareidolic Projection Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Shadow Glyph Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Balefire Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Soul Harvest Points (Values 1 & 2)",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Soul Gem Token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If a NIGHTFIEND operative incapacitates an enemy operative, then that enemy operative attempts to inflict damage as a result of being incapacitated (e.g. LEGIONARY Unending Bloodshed) and the NIGHTFIEND operative’s Oubliex rule ignores that damage, does the oubliex become active again when the enemy operative is removed from the killzone?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. The enemy operative is already incapacitated when it attempts to inflict the damage, so the timing required for the oubliex to become active has passed.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "How does the Soulstrike weapon rule interact with rules that allow your opponent to retain defence dice results of 5+ as critical successes (e.g. ANGEL OF DEATH Hardy Chapter Tactic), or retain results of a specific number as a success (e.g. ELUCIDIAN STARSTRIDER Armoured Bodysuit)?",
+        "zh": null
+      },
+      "a": {
+        "en": "The Soulstrike weapon rule takes precedence. For example, even with the Hardy Chapter Tactic, a 5 would be a fail not a critical success for that ANGEL OF DEATH operative, as it’s higher than their APL stat (3).",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If two MANDRAKE DIRGEMAW operatives select each other with their Haunting Focus rule, which operative activates in the following instance: Operative A is selected to activate normally, then Operative B would attempt to activate first as a result of the Haunting Focus rule, then Operative A would attempt to activate first as a result of the same rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "Operative B",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When a MANDRAKE DIRGEMAW is shooting with its horrifying scream ranged weapon and negatively changes the target’s APL as a result of the Stun weapon rule, does that change affect defence dice rolled for the target during that same sequence in relation to the Soulstrike weapon rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "No, as an operative’s stats don’t change during an action",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a friendly MANDRAKE DIRGEMAW operative attempts to shoot or fight against the specified enemy operative in its Haunting Focus rule, but is prevented from doing so by an opponent’s rule (e.g. SANCTIFIER CONFESSOR Commanding Declamation, NOVITIATE Blinding Aura) is the activation still cancelled?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. Continue its activation as though the requirements of the Haunting Focus rule have been fulfilled.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

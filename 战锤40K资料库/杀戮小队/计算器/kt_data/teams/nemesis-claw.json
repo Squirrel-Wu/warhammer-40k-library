@@ -1,0 +1,1279 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "nemesis-claw",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/nemesis-claw",
+   "fetched": "2026-12-28",
+   "sha256_html": "c15cda5d95d66cfefece8abc1a3c6d94f95be1cc89a2c8a356bec279ce243fa7",
+   "html_bytes": 1396238,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/nemesis-claw/",
+   "fetched": "2026-12-28",
+   "sha256_html": "854995c956a0a057a67adc87689bb48d1b5904361fc7f76afc39c8263bc66d60",
+   "html_bytes": 209897,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Nemesis Claw",
+  "zh": "复仇之爪"
+ },
+ "faction": {
+  "en": "Chaos Space Marines",
+  "zh": "混沌星际战士"
+ },
+ "grandFaction": {
+  "en": "Chaos",
+  "zh": "混沌"
+ },
+ "season": "bheta-decima",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "nemesis-claw:night-lord-visionary",
+   "site_id": "nemesis-claw:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Night Lord Visionary",
+    "zh": "午夜领主卓见者"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "PSYKER",
+    "LEADER",
+    "VISIONARY"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Nostraman chainblade",
+      "zh": "诺斯特拉莫链锯刃"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Power fist",
+      "zh": "动力拳"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    },
+    {
+     "name": {
+      "en": "Power maul",
+      "zh": "动力槌"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Shock",
+      "zh": "震荡"
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [],
+   "notes": [
+    "wahapedia 在此特工卡多出条目（未并入）：能力 PREMONITION。"
+   ]
+  },
+  {
+   "id": "nemesis-claw:night-lord-fearmonger",
+   "site_id": "nemesis-claw:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Night Lord Fearmonger",
+    "zh": "午夜领主布恐者"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "FEARMONGER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Scoped bolt pistol (short range)",
+      "zh": "带瞄准镜的爆矢手枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Scoped bolt pistol (long range)",
+      "zh": "带瞄准镜的爆矢手枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Terrorchem vial",
+      "zh": "恐惧试剂瓶"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 0,
+     "damage_raw": "2/0",
+     "range_in": 6,
+     "rules": [
+      "Blast 2\"",
+      "Devastating 3",
+      "Limited 1",
+      "Saturate",
+      "Terrorchem *"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Blast 2\", Devastating 3, Limited 1, Saturate, Terrorchem *",
+      "zh": "射程 6\"，爆炸 2\"，毁灭 3，限制 1，集中，恐惧试剂 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Tainted blade",
+      "zh": "淬秽匕首"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Terrorchem *"
+     ],
+     "rules_text": {
+      "en": "Terrorchem *",
+      "zh": "恐惧试剂 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Terrorchem",
+      "zh": "* 恐惧试剂"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes (including as a result of the Devastating weapon rule), the operative this weapon is being used against gains one of your Terrorchem tokens (if it doesn’t already have one).",
+      "zh": "在结算攻击骰步骤中，若你以任意暴击成功造成伤害（包括因毁灭武器规则造成的结果），被此武器攻击的特工获得你的一枚恐惧试剂指示物（若其尚未拥有）。"
+     }
+    },
+    {
+     "name": {
+      "en": "POISON OBJECTIVE",
+      "zh": "毒害目标"
+     },
+     "kind": "unique_action",
+     "ap_cost": null,
+     "text": {
+      "en": "Select one objective marker this operative controls to gain one of your Terrorchem tokens. It cannot be an objective marker within control range of an enemy operative, or one that already has one of your Terrorchem tokens. The first time an enemy operative that doesn’t have one of your Terrorchem tokens contests that objective marker, that operative gains that Terrorchem token, then inflict 2D3 damage on it (if it’s during an action, at the end of that action). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一个由本特工控制的目标标识，以获得你的一枚恐惧试剂指示物。该目标标识不能是位于敌方特工控制范围内的目标标识，也不能是已经拥有你的一枚恐惧试剂指示物的目标标识。当一名尚未拥有你的一枚恐惧试剂指示物的敌方特工首次争夺该目标标识时，该敌方特工获得那枚恐惧试剂指示物，然后对其造成 2D3 点伤害（若此时正处于某项行动中，则在该行动结束时造成伤害）。本特工位于敌方特工的控制范围内时，不能执行此行动。",
+      "en_wahapedia": "Whenever an operative that has one of your Terrorchem tokens is activated, inflict D3 damage on it. POISON OBJECTIVE1AP Select one objective marker this operative controls to gain one of your Terrorchem tokens. It cannot be an objective marker within control range of an enemy operative, or one that already has one of your Terrorchem tokens. The first time an enemy operative that doesn’t have one of your Terrorchem tokens contests that objective marker, that operative gains that Terrorchem token, then inflict 2D3 damage on it (if it’s during an action, at the end of that action). This operative cannot perform this action while within control range of an enemy operative."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nemesis-claw:night-lord-gunner",
+   "site_id": "nemesis-claw:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Night Lord Gunner",
+    "zh": "午夜领主炮手"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "GUNNER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Flamer",
+      "zh": "火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程8\"，集中，洪流2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程6\"，毁灭4，穿刺2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命5+，穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "nemesis-claw:night-lord-heavy-gunner",
+   "site_id": "nemesis-claw:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Night Lord Heavy Gunner",
+    "zh": "午夜领主重炮手"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "HEAVY GUNNER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (focused)",
+      "zh": "重型爆矢枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Piercing Crits 1",
+      "zh": "重型（仅限转移），关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (sweeping)",
+      "zh": "重型爆矢枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Piercing Crits 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Piercing Crits 1, Torrent 1\"",
+      "zh": "重型（仅限转移），关键穿刺1，洪流1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Missile launcher (frag)",
+      "zh": "导弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Heavy (Reposition only)"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Heavy (Reposition only)",
+      "zh": "爆炸2\"，重型（仅限转移）"
+     }
+    },
+    {
+     "name": {
+      "en": "Missile launcher (krak)",
+      "zh": "导弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Piercing 1",
+      "zh": "重型（仅限转移），穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "nemesis-claw:night-lord-screecher",
+   "site_id": "nemesis-claw:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Night Lord Screecher",
+    "zh": "午夜领主啸叫者"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "SCREECHER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lightning claws",
+      "zh": "闪电爪"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Lethal 5+",
+      "zh": "无休，致命5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Screecher",
+      "zh": "啸叫者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative within 3\" of this operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+      "zh": "每当距离此特工3\"内的敌方特工进行射击、近战或反击时，你的对手不能重掷其攻击骰。"
+     }
+    },
+    {
+     "name": {
+      "en": "Appetite for Cruelty",
+      "zh": "残暴欲望"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting against a wounded enemy operative, this operative’s lightning claws have the Lethal 4+ weapon rule.",
+      "zh": "每当此特工与受伤的敌方特工进行近战时，此特工的闪电爪具有致命4+武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nemesis-claw:night-lord-skinthief",
+   "site_id": "nemesis-claw:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Night Lord Skinthief",
+    "zh": "午夜领主窃皮者"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "SKINTHIEF"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Nostraman chainglaive",
+      "zh": "诺斯特拉莫链锯长刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Flay Them Alive",
+      "zh": "活剥他们"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when this operative incapacitates an enemy operative within its control range, you can select one other enemy operative visible to and within 6\" of either this operative or the incapacitated enemy operative. Until the start of the next turning point, that other enemy operative cannot control markers or perform the Pick Up Marker or mission actions.",
+      "zh": "每个转折点一次，当此特工使位于其控制范围内的敌方特工残废时，你可以选择另一名敌方特工，该特工须对此特工或被残废的敌方特工可见，且位于此特工或被残废的敌方特工6\"内。直到下一个转折点开始前，该另一名敌方特工不能控制标识，也不能执行拾取标识行动或任务行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "Tyrant of the Skinning Pits",
+      "zh": "剥皮深坑的暴君"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it.",
+      "zh": "每当此特工进行近战或反击时，3或以上的普通伤害和暴击伤害对其造成的伤害减少1点。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nemesis-claw:night-lord-ventrilokar",
+   "site_id": "nemesis-claw:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Night Lord Ventrilokar",
+    "zh": "午夜领主腹语师"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "PSYKER",
+    "VENTRILOKAR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定一个标识的控制权时，将此特工的行动点数上限视为高1。注意，这并非对其行动点数上限的改动，因此任何改动均与此累计。"
+     }
+    },
+    {
+     "name": {
+      "en": "DISCONCERTING MIMICRY",
+      "zh": "不安模仿"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one enemy operative within 6\" of this operative, then select one of the following for that enemy operative (you can only select each option once per battle): Until the end of its next activation, subtract 1 from its APL stat. Change its order. Perform a free Dash action with it (specify the location for your opponent to move it to). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名位于此特工6\"内的敌方特工，然后为该敌方特工选择以下一项（每场战斗中每项只能选择一次）：直到其下次激活结束前，其行动点数上限减少1。改变其命令。以它执行一次免费的冲刺行动（指定位置，让对手将其移动至该处）。此特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nemesis-claw:night-lord-warrior",
+   "site_id": "nemesis-claw:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Night Lord Warrior",
+    "zh": "午夜领主战士"
+   },
+   "keywords": [
+    "NEMESIS CLAW",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "WARRIOR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Cruel Tormenter",
+      "zh": "残暴折磨者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting against, fighting against or retaliating against an injured enemy operative, or an enemy operative that has a Wounds stat of 7 or less, this operative’s weapons have the Lethal 5+ weapon rule.",
+      "zh": "每当此特工对一名受创的敌方特工进行射击、近战或反击时，或对一名耐伤为7或以下的敌方特工进行射击、近战或反击时，此特工的武器具有致命5+武器规则。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Astartes",
+    "zh": "阿斯塔特"
+   },
+   "text": {
+    "en": "These genetically modified superhumans are made for one purpose: war.\nDuring each friendly NEMESIS CLAW operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or scoped bolt pistol must be selected for at least one of them.\nEach friendly NEMESIS CLAW operative can counteract regardless of its order.",
+    "zh": "这些经过基因改造的超级人类只有一个用途：战争。\n在每名己方复仇之爪特工的激活期间，该特工可以执行两次射击行动或两次近战行动。如果是两次射击行动，则其中至少一次必须选择爆矢手枪、爆矢枪或带瞄准镜的爆矢手枪。\n无论其命令为何，每名己方复仇之爪特工都可以反应。",
+    "en_wahapedia": "During each friendly NEMESIS CLAW operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or scoped bolt pistol must be selected for at least one of them.\nEach friendly NEMESIS CLAW operative can counteract regardless of its order."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "In Midnight Clad",
+    "zh": "身披午夜"
+   },
+   "text": {
+    "en": "Night Lords are one with the darkness, employing it as an ally and a weapon.\nWhenever an enemy operative is shooting a friendly NEMESIS CLAW operative, that friendly operative is obscured if both of the following are true:\n- It’s more than 8\" from enemy operatives it’s visible to.\n- It’s within 1\" of Heavy terrain that’s not lower than it, or any part of its base is underneath Vantage terrain.",
+    "zh": "午夜领主与黑暗融为一体，将其作为盟友和武器来运用。\n每当一名敌方特工射击一名己方复仇之爪特工时，若以下两项条件均成立，则该己方特工处于遮挡状态：\n- 它距离任何其可见的敌方特工都超过 8\"。\n- 它距高度不低于它的重型地形不超过 1\"，或它底座的任意部分位于制高点地形下方。",
+    "en_wahapedia": "Whenever an enemy operative is shooting a friendly NEMESIS CLAW operative, that friendly operative is obscured if both of the following are true:\nIt’s more than 8\" from enemy operatives it’s visible to.\nIt’s within 1\" of Heavy terrain that’s not lower than it, or any part of its base is underneath Vantage terrain."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "WE HAVE COME FOR YOU",
+     "zh": "我们为你而来"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly NEMESIS CLAW operative is activated, if the first action it performs during that activation is the Charge action, when it ends its move during that action, you can inflict D3 damage on one enemy operative within its control range.",
+     "zh": "每当一名己方复仇之爪特工被激活时，若其在该次激活期间执行的第一个行动是冲锋行动，则当它在该行动期间结束移动时，你可以对位于其控制范围内的一名敌方特工造成 D3 点伤害。"
+    },
+    "fluff": {
+     "en": "The Night Lords strike their foes swiftly, utilising shock, awe and terror to brutalise the enemy before they can lift a blade in response.",
+     "zh": "午夜领主迅速向敌人出击，运用震荡、敬畏与恐惧，在敌人来得及举刀反击之前将他们残忍地击溃。"
+    }
+   },
+   {
+    "name": {
+     "en": "THE BLACK HUNT",
+     "zh": "黑暗狩猎"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly NEMESIS CLAW operative is shooting against, fighting against or retaliating against an enemy operative that was wounded at the start of the action, you can re-roll one of your attack dice.",
+     "zh": "每当一名己方复仇之爪特工对一名在行动开始时已受伤的敌方特工进行射击、近战或反击时，你可以重掷你的一个攻击骰。"
+    },
+    "fluff": {
+     "en": "A terrible malice burns within the twin hearts of each Night Lord, and they enjoy nothing more than toying with their wounded prey.",
+     "zh": "每个午夜领主的两颗心脏中燃烧着可怕的恶意，他们最喜欢的莫过于戏弄自己受伤的猎物。"
+    }
+   },
+   {
+    "name": {
+     "en": "PREYSIGHT",
+     "zh": "猎杀视觉"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly NEMESIS CLAW operative performs the Shoot action, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Range 6” and Seek Light weapon rules.",
+     "zh": "每当一名己方复仇之爪特工执行射击行动时，你可以使用此规则。若你如此做，直到该行动结束，该己方特工的远程武器具有射程 6” 和追踪轻型武器规则。"
+    },
+    "fluff": {
+     "en": "The Night Lords seem able to sense the fear of cowering prey, hunting down the craven with unerring precision.",
+     "zh": "午夜领主似乎能感知畏缩猎物心中的恐惧，并以精准无误的技艺追猎那些懦夫。"
+    }
+   },
+   {
+    "name": {
+     "en": "RETURN TO DARKNESS",
+     "zh": "归于黑暗"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "One friendly NEMESIS CLAW operative can immediately perform a free Fall Back or Reposition action, but it must end that move with Heavy terrain within its control range, or any part of its base underneath Vantage terrain. In addition, it cannot move more than 4\" during that action and it cannot end that move closer to enemy operatives (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, ignore Wall terrain when determining this).",
+     "zh": "一名己方复仇之爪特工可以立即免费执行一次后撤或转移行动，但它在结束该次移动时，控制范围内必须有重型地形，或其底座的任意部分必须位于制高点地形下方。此外，它在那个行动期间不能移动超过 4\"，并且不能以比移动前更靠近敌方特工的位置结束该次移动（在采用近距离战斗规则的杀戮区中，例如杀戮区：墓穴世界，判定这一点时忽略墙体地形）。",
+     "en_wahapedia": "One friendly NEMESIS CLAW operative can immediately perform a free Fall Back or Reposition action, but it must end that move with Heavy terrain within its control range, or any part of its base underneath Vantage terrain. In addition, it cannot move more than 4\" during that action and it cannot end that move closer to enemy operatives (in a killzone that uses the close quarters rules, e.g. Killzone: Gallowdark, ignore Wall terrain when determining this)."
+    },
+    "fluff": {
+     "en": "The Night Lords move from shadow to shadow with an agility and speed belied by their transhuman bulk.",
+     "zh": "午夜领主以与其超人体魄不相称的敏捷和速度在暗影间穿行。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "VOX SCREAM",
+     "zh": "尖啸音频"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when your opponent would activate an enemy operative that’s visible to a friendly NEMESIS CLAW operative. Roll one D6; if the result is higher than that enemy operative’s APL stat, your opponent cannot activate it during this activation; if the result is less than or equal to that enemy operative’s APL stat, this ploy isn’t used, the CP spent on it is refunded and you cannot use this ploy again during this turning point. If there are no other enemy operatives eligible to be activated, this ploy has no effect.",
+     "zh": "当你的对手将要激活一名对己方复仇之爪特工可见的敌方特工时，使用此交战计谋。掷一个 D6；若结果高于该敌方特工的行动点数上限，则你的对手在这次激活期间不能激活它；若结果小于或等于该敌方特工的行动点数上限，则此计谋未被使用，为其花费的 CP 将返还，并且你在本转折点期间不能再次使用此计谋。如果没有其他有资格被激活的敌方特工，则此计谋没有效果。"
+    },
+    "fluff": {
+     "en": "By modulating the frequency of their helm-mounted vox-units, Night Lord operatives can unleash a terrifying scream with the ability to stun an opponent.",
+     "zh": "通过调制头盔所装声讯单元的频率，午夜领主特工能够发出足以令对手晕眩的恐怖尖啸。"
+    }
+   },
+   {
+    "name": {
+     "en": "DEATH TO THE FALSE EMPEROR",
+     "zh": "诛杀伪帝"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the IMPERIUM ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+     "zh": "在你为一名复仇之爪己方特工掷攻击骰后，若其正对一名拥有帝国关键词的敌方特工进行射击、近战或反击，可使用此交战计谋。该己方特工的武器具有无休武器规则，直到该序列结束；若该敌方特工还拥有帝国阿斯塔特关键词，则该己方特工的武器改为具有毫不留情武器规则，直到该序列结束。"
+    },
+    "fluff": {
+     "en": "The Night Lords, like all Heretic Astartes, bear a particular hatred for the corpse-worshipping soldiers of the Imperium.",
+     "zh": "午夜领主与所有阿斯塔特叛军一样，对帝国那些崇拜尸体的士兵怀有特别的憎恨。"
+    }
+   },
+   {
+    "name": {
+     "en": "PROCLIVITY FOR MURDER",
+     "zh": "杀戮癖"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after a friendly NEMESIS CLAW operative incapacitates an enemy operative within its control range. That friendly operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\"), even if it’s performed an action that prevents it from performing those actions.",
+     "zh": "在一名复仇之爪己方特工使位于其控制范围内的一名敌方特工失去作战能力后，可使用此交战计谋。该己方特工可以立即执行一次免费的冲锋或冲刺行动（若选择前者，其移动距离不能超过 3\"），即使其已经执行过一项会阻止其执行这些行动的行动。"
+    },
+    "fluff": {
+     "en": "Each brutal kill a Night Lord performs serves to feed their bloodlust and drives them to further acts of terrible violence.",
+     "zh": "午夜领主每一次残暴的杀戮都会助长其嗜血欲望，并驱使他们实施更多可怕的暴力行为。"
+    }
+   },
+   {
+    "name": {
+     "en": "DIRTY FIGHTER",
+     "zh": "卑鄙战士"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly NEMESIS CLAW operative is retaliating, at the start of the Resolve Attack Dice step. You can resolve one of your successes before the normal order. If you do, you cannot resolve any other successes during that sequence.",
+     "zh": "当一名复仇之爪己方特工进行反击时，在结算攻击骰步骤开始时，可使用此交战计谋。你可以先于正常顺序结算你的一个成功结果。若你这样做，则在该序列期间不能结算任何其他成功结果。"
+    },
+    "fluff": {
+     "en": "The Night Lords have no respect for the concept of honour and will use whatever underhanded tactics they deem necessary.",
+     "zh": "午夜领主对荣誉这一概念毫无敬意，他们会使用自认为必要的一切阴险手段。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "FLAYED SKIN",
+     "zh": "剥制皮肤"
+    },
+    "text": {
+     "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly NEMESIS CLAW operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+     "zh": "每当一名敌方特工对一名与其相距 2\" 内的复仇之爪己方特工进行射击、近战或反击时，你的对手不能重掷其结果为 1 的攻击骰结果。"
+    },
+    "fluff": {
+     "en": "Bedecked with the bloody hides of butchered victims, the Night Lords inspire abject terror and revulsion in their enemies.",
+     "zh": "午夜领主身上披挂着被屠戮受害者的血淋淋皮囊，令敌人心中充满极度的恐惧与厌恶。"
+    }
+   },
+   {
+    "name": {
+     "en": "CHAIN SNARE",
+     "zh": "链缚陷阱"
+    },
+    "text": {
+     "en": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly NEMESIS CLAW operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation / counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.",
+     "zh": "每当一名敌方特工位于一名复仇之爪己方特工的控制范围内并即将执行后撤行动时，若该己方特工的控制范围内没有其他敌方特工，你可以使用此规则。若你这样做，掷两个 D6；若该敌方特工的耐伤属性高于该己方特工，则改为掷一个 D6。若任一结果为 4+，该敌方特工在该次激活／反制中不能执行该行动（不会为其消耗任何 AP），并且你在该转折点内不能再次使用此规则。",
+     "en_wahapedia": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly NEMESIS CLAW operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it), and you cannot use this rule again during this turning point."
+    },
+    "fluff": {
+     "en": "Composed of hooked blades attached to a length of chain, this weapon bites into the flesh or armour of the wielder’s target, preventing them from fleeing.",
+     "zh": "这件武器由连接在一段链条上的带钩刀刃构成，会咬入使用者目标的皮肉或护甲，使其无法逃脱。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "GRISLY TROPHY",
+     "zh": "惊悚战利品"
+    },
+    "text": {
+     "en": "Once per battle, when a friendly NEMESIS CLAW operative incapacitates an enemy operative within 2\" of it, you can use this rule. If you do, that friendly operative gains one of your Grisly Trophy tokens (if it doesn’t al ready have one). Whenever a friendly NEMESIS CLAW operative that has one of your Grisly Trophy tokens is visible to and within 2\" of an enemy operative, subtract 1 from the Atk stat of that enemy operative’s weapons.",
+     "zh": "每场战斗一次，当一名复仇之爪己方特工使位于其 2\" 内的一名敌方特工失去作战能力时，你可以使用此规则。若你这样做，该己方特工获得你的一枚惊悚战利品指示物（若其尚未拥有）。每当一名拥有你的一枚惊悚战利品指示物的复仇之爪己方特工位于一名敌方特工 2\" 内且对其可见时，该敌方特工武器的攻击属性减 1。",
+     "en_wahapedia": "Once per battle, when a friendly NEMESIS CLAW operative incapacitates an enemy operative within 2\" of it, you can use this rule. If you do, that friendly operative gains one of your Grisly Trophy tokens (if it doesn’t already have one). Whenever a friendly NEMESIS CLAW operative that has one of your Grisly Trophy tokens is visible to and within 2\" of an enemy operative, subtract 1 from the Atk stat of that enemy operative’s weapons."
+    },
+    "fluff": {
+     "en": "Severed hands and limbs, eyeballs plucked from the skulls of screaming victims – these macabre trophies and more cause the Night Lords’ foes to waver.",
+     "zh": "被斩断的手与肢体、从惨叫受害者头骨中摘出的眼球——这些阴森的战利品以及更多此类东西，都会让午夜领主的敌人动摇。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "COMMS JAMMERS",
+     "zh": "通讯干扰器"
+    },
+    "text": {
+     "en": "Whenever an enemy operative is within 3\" of a friendly NEMESIS CLAW operative, that enemy operative’s APL stat cannot be added to. Note that this doesn’t affect APL stats that have already been changed.",
+     "zh": "每当一名敌方特工位于一名复仇之爪己方特工 3\" 内时，该敌方特工的行动点数上限属性不能被增加。请注意，这不会影响已经发生改变的行动点数上限属性。"
+    },
+    "fluff": {
+     "en": "The Night Lords use jamming devices to sow chaos and confusion by preventing their panicked foes from communicating.",
+     "zh": "午夜领主利用干扰装置阻止惊慌失措的敌人相互通信，以此播撒混沌与混乱。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Portent token",
+    "zh": "预兆指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Terrorchem token",
+    "zh": "恐惧化学指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Flay Them Alive token",
+    "zh": "活剥他们指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Disconcerting Mimicry token",
+    "zh": "不安模仿指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Poison Objective token",
+    "zh": "毒害目标指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Grisly Trophy token",
+    "zh": "惊悚战利品指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Prescience points",
+    "zh": "预知点数"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "(Values 1 & 2)",
+    "zh": "（数值 1 与 2）"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 6／条目 1 处分歧。"
+ ]
+}

@@ -1,0 +1,1347 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "hierotek-circle",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/hierotek-circle",
+   "fetched": "2026-12-28",
+   "sha256_html": "1136507188e39ec17a32e2ed8e2590bb8b038c7d8f514e92b98c768cebfd3c66",
+   "html_bytes": 1427275,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/hierotek-circle/",
+   "fetched": "2026-12-28",
+   "sha256_html": "ade4bf1df9a38985c4822c1ea1f7a991bf701d86fd24ed2ec148c6315c1bdd2a",
+   "html_bytes": 245169,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Hierotek Circle",
+  "zh": "神圣技师之环"
+ },
+ "faction": {
+  "en": "Necrons",
+  "zh": "太空死灵"
+ },
+ "grandFaction": {
+  "en": "Xenos",
+  "zh": "异形"
+ },
+ "season": "gallowdark",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "hierotek-circle:chronomancer",
+   "site_id": "hierotek-circle:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Chronomancer",
+    "zh": "时间技师"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "LEADER",
+    "CRYPTEK",
+    "CHRONOMANCER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Aeonstave (ranged)",
+      "zh": "时光法杖（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Lethal 5+",
+      "Stun",
+      "Magnify *"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Lethal 5+, Stun, Magnify *",
+      "zh": "爆炸 2\"，致命 5+，晕眩，增幅 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Entropic lance (ranged)",
+      "zh": "朽灭之矛（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 3,
+     "damage_raw": "5/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Piercing 1",
+      "Magnify *"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Piercing 1, Magnify *",
+      "zh": "毁灭性 3，穿刺 1，增幅 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Aeonstave (melee)",
+      "zh": "时光法杖（近战）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Shock",
+      "zh": "致命 5+，震荡"
+     }
+    },
+    {
+     "name": {
+      "en": "Entropic lance (melee)",
+      "zh": "朽灭之矛（近战）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 6,
+     "damage_raw": "3/6",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "INTERSTITIAL COMMAND",
+      "zh": "植入命令"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly HIEROTEK CIRCLE operative (excluding APPRENTEK and CRYPTEK) visible to and within 6\" of this operative, or visible to and within 6\" of a friendly DESPOTEK operative that’s visible to this operative. That selected operative can immediately perform a 1AP action for free; it cannot move more than or be removed and set up more than 2\" during that action, perform an action it’s already performed during this turning point, or perform that action again during this turning point. This operative cannot perform this action while within control range of an enemy operative, or while counteracting.",
+      "zh": "支援。选择另一名己方神圣技师之环特工（不包括仆从技师和冥工技师）：该特工须对本特工可见且位于本特工 6\" 以内，或对一个对本特工可见的己方君主特工可见且位于其 6\" 以内。该被选中的特工可以立即免费执行一次 1AP 行动；在该行动期间，它不能移动超过 2\"，也不能被移除并重新放置到超过该距离的位置，不能执行本转折点内已经执行过的行动，也不能在本转折点内再次执行该行动。当处于敌方特工的控制范围内或正在反制时，本特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "TIMESPLINTER",
+      "zh": "时间分裂"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one other expended friendly HIEROTEK CIRCLE operative visible to and within 5\" of this operative. Remove it from the killzone and set it back up visible to and within 5\" horizontally of this operative, in a location it can be placed. Note that a Comms Device from universal equipment only affects the first distance of this rule. This operative cannot perform this action while within control range of an enemy operative, during the first turning point, or if a friendly operative has already performed this action during this turning point.",
+      "zh": "选择另一名已待机的己方神圣技师之环特工，其须对本特工可见且位于本特工 5\" 以内。将其从杀戮区移除，并重新放置到对本特工可见、与本特工水平距离 5\" 以内，且其能够被放置的位置。请注意，来自通用装备的通讯装置仅影响本规则的第一个距离。当处于敌方特工的控制范围内、处于第一转折点期间，或若一名己方特工已在本转折点内执行过此行动时，本特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "COUNTERTEMPORAL NANOMINE",
+      "zh": "时反纳米地雷"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Place your Countertemporal Nanomine marker visible to and within 8\" of this operative, or within 8\" of this operative and on Vantage terrain of a terrain feature that’s visible to this operative. Whenever an enemy operative is within 4\" of your Countertemporal Nanomine marker, subtract 2\" from its Move stat. When this operative is next activated, is incapacitated or this action is performed again by a friendly operative (whichever comes first), remove that marker. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "放置你的时反纳米地雷标识，使其对本特工可见且位于本特工 8\" 以内，或位于本特工 8\" 以内且位于对本特工可见的某个地形模型的制高点地形上。每当一名敌方特工位于你的时反纳米地雷标识 4\" 以内时，其移动属性减去 2\"。当本特工下次被激活、残废，或此行动再次被一名己方特工执行时（以先发生者为准），移除该标识。当处于敌方特工的控制范围内时，本特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "CHRONOMETRON",
+      "zh": "精密时计"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until this operative is incapacitated or until this action is performed again by a friendly operative (whichever comes first), subtract 1 from the Atk stat of an operative’s weapons whenever it’s shooting that selected operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名神圣技师之环的己方特工，其须对本特工可见且位于本特工 6\" 以内。直到本特工的下次激活开始、直到本特工残废，或直到此行动再次被一名己方特工执行（以先发生者为准），每当一名特工射击该被选中的特工时，该射击特工的武器攻击属性减 1。当处于敌方特工的控制范围内时，本特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:psychomancer",
+   "site_id": "hierotek-circle:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Psychomancer",
+    "zh": "精神技师"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "LEADER",
+    "CRYPTEK",
+    "PSYCHOMANCER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Abyssal lance (ranged)",
+      "zh": "深渊长枪（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "2\" Devastating 1",
+      "Piercing 2",
+      "Magnify *"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", 2\" Devastating 1, Piercing 2, Magnify *",
+      "zh": "爆炸 2\"，2\" 毁灭 1，穿刺 2，增幅 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Abyssal lance (melee)",
+      "zh": "深渊长枪（近战）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Devastating 1"
+     ],
+     "rules_text": {
+      "en": "Devastating 1",
+      "zh": "毁灭 1"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "INTERSTITIAL COMMAND",
+      "zh": "植入命令"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly HIEROTEK CIRCLE operative (excluding APPRENTEK and CRYPTEK) visible to and within 6\" of this operative, or visible to and within 6\" of a friendly DESPOTEK operative that’s visible to this operative. That selected operative can immediately perform a 1AP action for free; it cannot move more than or be removed and set up more than 2\" during that action, perform an action it’s already performed during this turning point, or perform that action again during this turning point. This operative cannot perform this action while within control range of an enemy operative, or while counteracting.",
+      "zh": "支援。选择另一名己方神圣技师之环特工（不包括仆从技师和冥工技师）：该特工须对本特工可见且位于本特工 6\" 以内，或对一个对本特工可见的己方君主特工可见且位于其 6\" 以内。该被选中的特工可以立即免费执行一次 1AP 行动；在该行动期间，它不能移动超过 2\"，也不能被移除并重新放置到超过该距离的位置，不能执行本转折点内已经执行过的行动，也不能在本转折点内再次执行该行动。当处于敌方特工的控制范围内或正在反制时，本特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "HARBINGER OF DESPAIR",
+      "zh": "绝望预兆"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Place your Despair marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. When this operative is next activated, is incapacitated or this action is performed again by a friendly operative (whichever comes first), remove that marker. Whenever an enemy operative is within 2\" of your Despair marker, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 2\" of your Despair marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "放置你的绝望标识，使其对此特工可见，或将其放置在对此特工可见的地形模型的制高点地形上。当此特工下次被激活时、其残废时，或此行动再次被己方特工执行时（以先发生者为准），移除该标识。每当一名敌方特工处于你的绝望标识 2\" 范围内时，你的对手必须为该敌方特工执行拾取标识行动和任务行动额外花费 1 AP。每当判定一个标识的控制权时，若争夺该标识的敌方特工中至少有一名处于你的绝望标识 2\" 范围内，则将这些争夺的敌方特工的行动点数上限属性总和视为低 1。注意，这并非对行动点数上限属性的改动，因此任何改动都与此累计。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "NIGHTMARE SHROUD",
+      "zh": "梦魇笼罩"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an enemy operative within 4\" of this operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice and cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "直到此特工下次激活开始、直到其残废，或直到此行动再次被己方特工执行时（以先发生者为准），每当一名处于此特工 4\" 范围内的敌方特工进行射击、近战或反击时，你的对手不能重掷其攻击骰，也不能将小于 6 的攻击骰结果保留为关键成功（例如因致命、撕裂或严重武器规则所致）。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "VISION OF MADNESS",
+      "zh": "疯狂幻觉"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), that selected operative gains one of your Madness tokens. Whenever your opponent would activate an enemy operative that has one of your Madness tokens, you can roll one D6: if the result is equal to or higher than that enemy operative’s APL, they cannot activate it during this activation. If that operative is successfully activated, or there are no other enemy operatives eligible to be activated, remove its Madness token. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名对此特工可见的敌方特工。直到此特工下次激活开始、直到其残废，或直到此行动再次被己方特工执行（以先发生者为准），该被选中的特工获得一枚你的疯狂指示物。每当你的对手将要激活一名拥有你的一枚疯狂指示物的敌方特工时，你可以掷一枚 D6：若结果等于或高于该敌方特工的行动点数上限，则对手不能在此次激活中激活它。若该特工成功被激活，或没有其他符合激活条件的敌方特工，则移除其疯狂指示物。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:technomancer",
+   "site_id": "hierotek-circle:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Technomancer",
+    "zh": "机械技师"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "LEADER",
+    "CRYPTEK",
+    "TECHNOMANCER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀50mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Staff of light (ranged)",
+      "zh": "光之杖（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 6,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Rending",
+      "Magnify *"
+     ],
+     "rules_text": {
+      "en": "Rending, Magnify *",
+      "zh": "撕裂，增幅 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Staff of light (melee)",
+      "zh": "光之杖（近战）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "INTERSTITIAL COMMAND",
+      "zh": "植入命令"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly HIEROTEK CIRCLE operative (excluding APPRENTEK and CRYPTEK) visible to and within 6\" of this operative, or visible to and within 6\" of a friendly DESPOTEK operative that’s visible to this operative. That selected operative can immediately perform a 1AP action for free; it cannot move more than or be removed and set up more than 2\" during that action, perform an action it’s already performed during this turning point, or perform that action again during this turning point. This operative cannot perform this action while within control range of an enemy operative, or while counteracting.",
+      "zh": "支援。选择另一名己方神圣技师之环特工（不包括仆从技师和冥工技师）：该特工须对本特工可见且位于本特工 6\" 以内，或对一个对本特工可见的己方君主特工可见且位于其 6\" 以内。该被选中的特工可以立即免费执行一次 1AP 行动；在该行动期间，它不能移动超过 2\"，也不能被移除并重新放置到超过该距离的位置，不能执行本转折点内已经执行过的行动，也不能在本转折点内再次执行该行动。当处于敌方特工的控制范围内或正在反制时，本特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "CANOPTEK REPAIR",
+      "zh": "冥工维修"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative to regain up to D3+3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or if a friendly operative has already performed this action during this turning point.",
+      "zh": "支援。选择一名对此特工可见且处于此特工 6\" 范围内的己方神圣技师之环特工，使其恢复至多 D3+3 点已失去的伤势。此特工处于敌方特工的控制范围内时，或若在此转折点期间已有己方特工执行过此行动，则不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "AUGMENT WEAPON",
+      "zh": "强化武器"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), select two of the following weapon rules for one weapon from that selected operative’s datacard to have: Lethal 5+, Rending, Saturate, Severe. Note that if you select a staff of light or arcane conduit, you only select the additional weapon rules for either the ranged or melee profile of that weapon. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名对此特工可见且处于此特工 6\" 范围内的己方神圣技师之环特工。直到此特工下次激活开始、直到其残废，或直到此行动再次被己方特工执行（以先发生者为准）：从该被选中特工数据卡上的一件武器的以下武器规则中选择两项，使其获得：致命 5+、撕裂、集中、严重。注意，若你选择的是光之杖或奥术导杖，你只能为该武器的远程或近战属性之一选择额外的武器规则。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "REINFORCE METAL",
+      "zh": "加固金属"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an attack dice inflicts damage of 3 or more on that operative, subtract 1 from that inflicted damage. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名对此特工可见且处于此特工 6\" 范围内的己方神圣技师之环特工。直到此特工下次激活开始、直到其残废，或直到此行动再次被己方特工执行（以先发生者为准）：每当一枚攻击骰对该特工造成 3 点或更多伤害时，从该次造成的伤害中减去 1。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:plasmacyte-accelerator",
+   "site_id": "hierotek-circle:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Plasmacyte Accelerator",
+    "zh": "加速等离子虫"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "PLASMACYTE",
+    "ACCELERATOR"
+   ],
+   "apl": 2,
+   "move_in": 7,
+   "save": "5+",
+   "wounds": 5,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Spark",
+      "zh": "火花"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 4,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 4\", Piercing 1",
+      "zh": "射程 4\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Claws",
+      "zh": "利爪"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 2,
+     "damage_raw": "1/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Scuttler",
+      "zh": "爬行者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative can perform the Fall Back action for 1 less AP. This operative cannot use any weapons that aren’t on its datacard, or perform unique actions other than Accelerate.",
+      "zh": "每当此特工拥有隐匿命令且拥有掩护时，其不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但处于 2\" 范围内除外。此特工可以少花 1 AP 执行后撤行动。此特工不能使用任何不在其数据卡上的武器，也不能执行除加速以外的独特行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "ACCELERATE",
+      "zh": "加速"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly DEATHMARK or IMMORTAL operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名对此特工可见且处于此特工 6\" 范围内的己方死印战士或不朽者特工。直到该特工下次激活结束，其行动点数上限加 1。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:plasmacyte-reanimator",
+   "site_id": "hierotek-circle:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Plasmacyte Reanimator",
+    "zh": "重生等离子虫"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "MEDIC",
+    "PLASMACYTE",
+    "REANIMATOR"
+   ],
+   "apl": 2,
+   "move_in": 7,
+   "save": "5+",
+   "wounds": 5,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Atomiser beam",
+      "zh": "解离光束"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 6,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Lethal 5+",
+      "zh": "射程 6\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Claws",
+      "zh": "利爪"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 2,
+     "damage_raw": "1/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Scuttler",
+      "zh": "爬行者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative can perform the Fall Back action for 1 less AP. This operative cannot use any weapons that aren’t on its datacard, or perform unique actions other than Reanimate.",
+      "zh": "每当此特工拥有隐匿命令且拥有掩护时，其不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但处于 2\" 范围内除外。此特工可以少花 1 AP 执行后撤行动。此特工不能使用任何不在其数据卡上的武器，也不能执行除重生以外的独特行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "REANIMATE",
+      "zh": "重生"
+     },
+     "kind": "unique_action",
+     "ap_cost": null,
+     "text": {
+      "en": "Select one of your Reanimation markers visible to and within 6\" of this operative. Roll one D6: on a 3+, a friendly operative is REANIMATED; if you spent 1 additional AP, a friendly operative is automatically REANIMATED (you don’t need to roll one D6). An operative that’s REANIMATED from this unique action is set up expended if it was already expended during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择此特工 6\" 范围内且对此特工可见的一个你的重生标识。掷一枚 D6：若结果为 3+，一名己方特工便重生；若你额外花费了 1 AP，一名己方特工自动重生（你无需掷一枚 D6）。若一名特工已在本转折点待机，则其因此独特行动而重生时，以已待机状态放置。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:apprentek",
+   "site_id": "hierotek-circle:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Apprentek",
+    "zh": "仆从技师"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "APPRENTEK"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 11,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Arcane conduit (ranged)",
+      "zh": "奥术导杖（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1",
+      "Magnify *"
+     ],
+     "rules_text": {
+      "en": "Piercing 1, Magnify *",
+      "zh": "穿刺 1，增幅 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Arcane conduit (melee)",
+      "zh": "奥术导杖（近战）"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Apprentek Assistance",
+      "zh": "仆从技师协助"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative has the same unique actions as your CRYPTEK operative selected for the battle, but can only perform one CRYPTEK unique action per turning point.",
+      "zh": "此特工拥有你为本次战斗选定的冥工技师特工所具有的相同独特行动，但每个转折点只能执行一项冥工技师的独特行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:deathmark",
+   "site_id": "hierotek-circle:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Deathmark",
+    "zh": "死印战士"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "DEATHMARK"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Synaptic disintegrator",
+      "zh": "突触粉碎枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 3,
+     "damage_raw": "4/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 2",
+      "Heavy (Dash only)",
+      "Piercing 1",
+      "Severe"
+     ],
+     "rules_text": {
+      "en": "Devastating 2, Heavy (Dash only), Piercing 1, Severe",
+      "zh": "毁灭 2，重型(仅限冲刺)，穿刺 1，严重"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Deathmarked",
+      "zh": "死亡印记"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative ends the Shoot action, the target gains one of your DEATHMARK ed tokens if it wasn’t incapacitated (the primary target, if relevant). Whenever a friendly HIEROTEK CIRCLE DEATHMARK operative is shooting an enemy operative that has one of your Deathmarked tokens, that friendly operative’s ranged weapons have the Seek weapon rule.",
+      "zh": "每当此特工结束射击行动时，若目标未残废，该目标获得一枚你的死印战士死亡印记标识（若相关，指主要目标）。每当一名友方神圣技师之环死印战士特工射击一名拥有你的一枚死亡印记标识的敌方特工，该己方特工的远程武器具有追踪武器规则。",
+      "en_wahapedia": "Whenever this operative ends the Shoot action, the target gains one of your DEATHMARKed tokens if it wasn’t incapacitated (the primary target, if relevant). Whenever a friendly HIEROTEK CIRCLE DEATHMARK operative is shooting an enemy operative that has one of your Deathmarked tokens, that friendly operative’s ranged weapons have the Seek weapon rule."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "MULTI-DIMENSIONAL VISION",
+      "zh": "多次元视觉"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "直到此特工下次激活开始，每当此特工射击时，敌方特工不能被遮挡。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:immortal-despotek",
+   "site_id": "hierotek-circle:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Immortal Despotek",
+    "zh": "不朽者君主"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "IMMORTAL",
+    "DESPOTEK"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 11,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Gauss blaster",
+      "zh": "高斯爆能枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Tesla carbine",
+      "zh": "特斯拉卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "2\" Devastating 1"
+     ],
+     "rules_text": {
+      "en": "2\" Devastating 1",
+      "zh": "2\" 毁灭 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Steadfast",
+      "zh": "坚定守卫"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, you can treat this operative’s APL stat as 3. If you do, this takes precedence over all other rules, meaning any changes to its APL stat are ignored for this.",
+      "zh": "每当判定一枚标识的控制权时，你可以将此特工的行动点数上限属性视为 3。若你如此做，这具有高于所有其他规则的规则优先级，意味着其行动点数上限属性的任何变化在此均被忽略。"
+     }
+    },
+    {
+     "name": {
+      "en": "INTERSTITIAL COMMAND",
+      "zh": "植入命令"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly HIEROTEK CIRCLE operative (excluding APPRENTEK and CRYPTEK) visible to and within 6\" of this operative. That selected operative can immediately perform a 1AP action for free (excluding Accelerate); it cannot move more than or be removed and set up more than 2\" during that action, perform an action it’s already performed during this turning point, or perform that action again during this turning point. This operative cannot perform this action while within control range of an enemy operative, or while counteracting.",
+      "zh": "支援。选择一名其他对此特工可见且位于其 6\" 范围内的己方神圣技师之环特工（仆从技师和冥工技师除外）。该被选中的特工可以立即免费执行一次 1AP 行动（加速除外）；在该行动期间，它不能移动超过 2\"，也不能被移除并设置到距其原位置超过这一距离的地方，不能执行其在本次转折点中已经执行过的行动，也不能在本次转折点中再次执行该行动。此特工处于敌方特工的控制范围内时，或在反制时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hierotek-circle:immortal-guardian",
+   "site_id": "hierotek-circle:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Immortal Guardian",
+    "zh": "不朽者守卫"
+   },
+   "keywords": [
+    "HIEROTEK CIRCLE",
+    "NECRON",
+    "IMMORTAL",
+    "GUARDIAN"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Gauss blaster",
+      "zh": "高斯爆能枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Tesla carbine",
+      "zh": "特斯拉卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "2\" Devastating 1"
+     ],
+     "rules_text": {
+      "en": "2\" Devastating 1",
+      "zh": "2\" 毁灭 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Steadfast",
+      "zh": "坚定守卫"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, you can treat this operative’s APL stat as 3. If you do, this takes precedence over all other rules, meaning any changes to its APL stat are ignored for this.",
+      "zh": "每当判定一枚标识的控制权时，你可以将此特工的行动点数上限属性视为 3。若你如此做，这具有高于所有其他规则的规则优先级，意味着其行动点数上限属性的任何变化在此均被忽略。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Reanimation Protocols",
+    "zh": "重生规程"
+   },
+   "text": {
+    "en": "The body of a slain Necron becomes wreathed in an eerie glow. Severed limbs reattach and broken bodies reform in a shower of emerald sparks. Eye-lenses flicker once more and the Necron rises again to rejoin the fight.\nThe first time each friendly HIEROTEK CIRCLE operative is incapacitated, before it’s removed from the killzone, place one of your Reanimation markers within its control range. Then remove it as incapacitated, also removing any tokens and rules effects it had (e.g. CHRONOMANCER operative’s Chronometron action, Poison tokens, APL stat changes, being implanted, etc.).\nIn the Ready step of each Strategy phase, select one of your Reanimation markers and roll one D6: on a 1-2, leave that Reanimation marker in the killzone and repeat this process with a different one of your Reanimation markers (if any); on a 3+, an operative is REANIMATED.\nYou can only select each of your Reanimation markers once per turning point, and once you roll a 3+, you don’t select any more for that turning point. Whenever an operative is REANIMATED:\n- Set up the operative that Reanimation marker was placed for (it’s no longer incapacitated). It must be placed within 3\" of that Reanimation marker and not within control range of enemy operatives (if you cannot do so, treat the roll as 1-2 instead).\n- It has 1 wound remaining.\n- It has an order of your choice and is ready.\n- Remove that Reanimation marker.\nAs REANIMATED operatives are no longer incapacitated, for the purposes of the kill op, this means your opponent’s kill grade can go down during the battle (they lose VP accordingly). However, it won’t retroactively change any other VPs your opponent has scored, e.g. from tac ops.",
+    "zh": "被杀的太空死灵的躯体被一层诡异的光芒缠绕。断肢重新接合，破碎的躯体在翠绿火花的洒落中重新成形。目镜再次闪烁，这名太空死灵再度起身，重新投入战斗。\n每个己方神圣技师之环特工首次残废时，在将其移出杀戮区之前，将你的一个重生标识放置在其控制范围内。然后将其作为残废单位移除，同时也移除其具有的所有指示物和规则效果（例如：时间技师特工的精密时计行动、中毒指示物、行动点数上限属性变化、被植入等）。\n在每个战略阶段的就绪步骤中，选择你的一个重生标识并掷一个 D6：若掷出 1-2，则将该重生标识留在杀戮区，并用你的另一个重生标识（若有）重复此流程；若掷出 3+，则一名特工被重生。\n每个转折点中，你的每个重生标识仅可被选择一次；一旦你掷出 3+，便不再为该转折点选择更多标识。每当一名特工被重生：\n- 将当初为其放置该重生标识的特工部署到场上（它不再残废）。该特工必须被放置在距该重生标识 3\" 以内，且不能位于敌方特工的控制范围内（若你无法做到，则改为将该掷骰结果视为 1-2）。\n- 它剩余 1 点耐伤。\n- 它拥有你所选择的一项命令，并已就绪。\n- 移除该重生标识。\n由于被重生的特工不再处于残废状态，就击杀行动而言，这意味着对手的击杀等级可以在战斗期间下降（对手会相应地失去胜利点数）。但是，这不会追溯性地改变对手已经获得的任何其他胜利点数，例如通过战术行动获得的点数。",
+    "en_wahapedia": "The first time each friendly HIEROTEK CIRCLE operative is incapacitated, before it’s removed from the killzone, place one of your Reanimation markers within its control range. Then remove it as incapacitated, also removing any tokens and rules effects it had (e.g. CHRONOMANCER operative’s Chronometron action, Poison tokens, APL stat changes, being implanted, etc.).\nIn the Ready step of each Strategy phase, select one of your Reanimation markers and roll one D6: on a 1-2, leave that Reanimation marker in the killzone and repeat this process with a different one of your Reanimation markers (if any); on a 3+, an operative is REANIMATED.\nYou can only select each of your Reanimation markers once per turning point, and once you roll a 3+, you don’t select any more for that turning point. Whenever an operative is REANIMATED:\nSet up the operative that Reanimation marker was placed for (it’s no longer incapacitated). It must be placed within 3\" of that Reanimation marker and not within control range of enemy operatives (if you cannot do so, treat the roll as 1-2 instead).\nIt has 1 wound remaining.\nIt has an order of your choice and is ready.\nRemove that Reanimation marker.\nAs REANIMATED operatives are no longer incapacitated, for the purposes of the kill op, this means your opponent’s kill grade can go down during the battle (they lose VP accordingly). However, it won’t retroactively change any other VPs your opponent has scored, e.g. from tac ops."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Magnify",
+    "zh": "增幅"
+   },
+   "text": {
+    "en": "Necron Crypteks may impose their will over their thralls and underlings, projecting their consciousness into these lesser beings in order to enhance their combat ability and ensure the obliteration of the enemy.\nSome HIEROTEK CIRCLE APPRENTEK and HIEROTEK CIRCLE CRYPTEK weapons in this team’s rules have the Magnify weapon rule below.\n* Magnify: Whenever this operative is performing the Shoot action with this weapon, if the target is visible to this operative, and another friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative that has an Engage order and isn’t within control range of enemy operatives is visible to this operative, you can use this rule. If you do, treat that operative as the active operative for the purposes of determining a valid target, cover and obscured. If you do, this weapon has the Ceaseless weapon rule until the end of that action.",
+    "zh": "太空死灵的冥工技师可以将意志强加于他们的奴仆和手下，将自己的意识投射到这些低等存在体内，以增强这些低等存在的战斗能力并确保将敌人彻底消灭。\n本队规则中，某些神圣技师之环仆从技师和神圣技师之环冥工技师的武器具有下方的增幅武器规则。\n* 增幅：每当此特工使用此武器执行射击行动时，若目标对此特工可见，且另一名具有交战命令并且不处于敌方特工控制范围内的友方神圣技师之环仆从技师或神圣技师之环冥工技师特工对此特工可见，则你可以使用此规则。若你这样做，在判定有效目标、掩护和遮挡时，将那名特工作为活跃特工对待。若你这样做，直到该行动结束，此武器具有无休武器规则。",
+    "en_wahapedia": "Some HIEROTEK CIRCLE APPRENTEK and HIEROTEK CIRCLE CRYPTEK weapons in this team’s rules have the Magnify weapon rule below.\n*Magnify: Whenever this operative is performing the Shoot action with this weapon, if the target is visible to this operative, and another friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative that has an Engage order and isn’t within control range of enemy operatives is visible to this operative, you can use this rule. If you do, treat that operative as the active operative for the purposes of determining a valid target, cover and obscured. If you do, this weapon has the Ceaseless weapon rule until the end of that action."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Living Metal",
+    "zh": "活体金属"
+   },
+   "text": {
+    "en": "The Necrons’ semi-sentient metal skin enables them to heal devastating damage in the midst of battle.\nIn the Ready step of each Strategy phase, before resolving all other faction rules in this step (e.g. Reanimation Protocols), each friendly HIEROTEK CIRCLE operative regains up to D3+1 lost wounds (roll separately for each).",
+    "zh": "太空死灵半具感知的金属皮肤使它们能够在战斗之中修复毁灭性的伤害。\n在每个战略阶段的就绪步骤中，在结算此步骤中的所有其他阵营规则（例如重生规程）之前，每名己方神圣技师之环特工恢复至多 D3+1 点已损失的耐伤（每名分别掷骰）。",
+    "en_wahapedia": "In the Ready step of each Strategy phase, before resolving all other faction rules in this step (e.g. Reanimation Protocols), each friendly HIEROTEK CIRCLE operative regains up to D3+1 lost wounds (roll separately for each)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "RELENTLESS ONSLAUGHT",
+     "zh": "无情攻势"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly HIEROTEK CIRCLE operative is shooting an operative within 8\" of it, that friendly operative’s ranged weapons have the Balanced weapon rule. Note that when you’re using the Magnify weapon rule, this operative must still be within 8\" of the target to use this rule (not the other friendly operative from which you’re determining a valid target).",
+     "zh": "每当一名神圣技师之环的己方特工射击距其 8\" 以内的一名特工时，该己方特工的远程武器具有平衡武器规则。请注意，当你使用增幅武器规则时，要使用此规则，此特工仍必须位于目标 8\" 以内（而不是你用于判定有效目标的那名其他己方特工）。"
+    },
+    "fluff": {
+     "en": "Necrons are relentless and implacable, making up for their lack of accuracy with unthinking determination.",
+     "zh": "太空死灵冷酷无情、不屈不挠，以不加思索的决心弥补自身精准度的不足。"
+    }
+   },
+   {
+    "name": {
+     "en": "UNDYING ANDROIDS",
+     "zh": "不死机械"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly HIEROTEK CIRCLE operative, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it.",
+     "zh": "每当一名特工射击一名己方神圣技师之环特工时，若你无法保留任何掩护豁免，你可以无需掷骰，将你的一枚防御骰作为普通成功保留。"
+    },
+    "fluff": {
+     "en": "The living metal forms of Necrons are resistant to the majority of weapons wielded by the galaxy’s primitive biological species.",
+     "zh": "太空死灵的活体金属形态对银河系原始生物物种所使用的绝大多数武器具有抗性。"
+    }
+   },
+   {
+    "name": {
+     "en": "METHODICAL ELIMINATION",
+     "zh": "有序歼敌"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly HIEROTEK CIRCLE operatives’ melee weapons have the Accurate 1 weapon rule. Whenever a friendly HIEROTEK CIRCLE operative is fighting during an activation in which it hasn’t moved more than its Move stat, or whenever it’s retaliating, its melee weapons have the Accurate 2 weapon rule instead.",
+     "zh": "己方神圣技师之环特工的近战武器具有精准 1 武器规则。每当一名己方神圣技师之环特工在某次激活中移动的距离未超过其移动属性并进行近战时，或每当它进行反击时，其近战武器改为具有精准 2 武器规则。"
+    },
+    "fluff": {
+     "en": "Necrons often trade speed of movement for steadfast resilience and unrelenting firepower.",
+     "zh": "太空死灵常常以牺牲移动速度来换取坚定守卫般的韧性与毫不松懈的火力。"
+    }
+   },
+   {
+    "name": {
+     "en": "COMMAND UNDERLINGS",
+     "zh": "命令手下"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one of the following: SUPPORT. Each other friendly HIEROTEK CIRCLE operative visible to and within 6\" of a friendly CRYPTEK operative can immediately perform a free Dash action in an order of your choice. SUPPORT. Each other friendly HIEROTEK CIRCLE operative (excluding CRYPTEK) visible to and within 3\" of a friendly APPRENTEK operative can immediately perform a free Dash action in an order of your choice.",
+     "zh": "选择以下一项：支援。其他每名己方神圣技师之环特工，只要对一名己方冥工技师可见且位于其 6\" 范围内，就可以立即以你选择的一项命令执行一次免费的冲刺行动。支援。其他每名己方神圣技师之环特工（冥工技师除外），只要对一名己方仆从技师可见且位于其 3\" 范围内，就可以立即以你选择的一项命令执行一次免费的冲刺行动。"
+    },
+    "fluff": {
+     "en": "Necron Crypteks and Apprenteks wield their underlings like puppets, directing their every movement and action in order to confound the enemy.",
+     "zh": "太空死灵的冥工技师和仆从技师像操纵木偶一样驾驭他们的手下，指挥其每一次移动和行动，以扰乱敌人。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "CORTICAL CONTROL",
+     "zh": "控制脑部"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative performs a SUPPORT unique action. Until the end of that action, for the purposes of selecting another friendly operative, ignore the distance requirement (only visibility is a requirement).",
+     "zh": "当一名友方神圣技师之环仆从技师或神圣技师之环冥工技师特工执行一次支援独特行动时，使用此交战计谋。直到该行动结束，在选择另一名己方特工时，忽略距离要求（仅要求具备视野）。"
+    },
+    "fluff": {
+     "en": "Crypteks and their Apprentek servants may project their will directly into the minds of their Canoptek constructs, even across vast distances.",
+     "zh": "冥工技师及其仆从技师下属可以将自身意志直接投射进其 Canoptek 构造体的心智中，即使相隔极远的距离也不例外。"
+    }
+   },
+   {
+    "name": {
+     "en": "REANIMATED FUNCTION",
+     "zh": "功能重生"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when determining control of a marker. Select one of your Reanimation markers. Until the start of the next turning point, whenever determining control of a marker, treat that Reanimation marker as a friendly HIEROTEK CIRCLE operative that has an APL stat of 1. For the purposes of the Martyrs tac op (Approved Ops 2025), this ploy has no effect.",
+     "zh": "在判定某个标识的控制权时使用此交战计谋。选择你的一个复生标识。直到下一个转折点开始，每当判定某个标识的控制权时，将那个复生标识视为一名行动点数上限为 1 的己方神圣技师之环特工。就殉道者战术行动（认证行动任务包2025）而言，此计谋无效。"
+    },
+    "fluff": {
+     "en": "The continual reanimation of fallen Necrons enables the Hierotek Circle to steadily tighten its grip on its objectives.",
+     "zh": "持续重生倒下的太空死灵，使神圣技师之环能够稳步收紧对目标的掌控。"
+    }
+   },
+   {
+    "name": {
+     "en": "LIVING LIGHTNING",
+     "zh": "活闪电"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly HIEROTEK CIRCLE IMMORTAL operative is performing the Shoot action and you select a tesla carbine. Until the end of that action, that weapon doesn’t have the 2\" from its Devastating weapon rule but has the Blast 2\" weapon rule.",
+     "zh": "当一名己方神圣技师之环不朽者特工正在执行射击行动且你选择一把特斯拉卡宾枪时，使用此交战计谋。直到该行动结束，该武器不具有其毁灭性武器规则中的 2\"，而是具有爆炸 2\" 武器规则。"
+    },
+    "fluff": {
+     "en": "Tesla weapons project living lightning that grows in power, leaping between targets as it drains life from the living.",
+     "zh": "特斯拉武器投射出不断变强的活闪电，它在从生者身上汲取生命的同时，于目标之间跳跃。"
+    }
+   },
+   {
+    "name": {
+     "en": "DIMENSIONAL AMBUSH",
+     "zh": "次元伏击"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly HIEROTEK CIRCLE DEATHMARK operative’s activation, if it has a Conceal order. During that activation, that operative can perform the Guard action regardless of the killzone and while it has a Conceal order (see close quarters rules, Kill Team Core Book), but when you perform the free Shoot or Fight action during the interruption, you must change its order to Engage.",
+     "zh": "当一名己方神圣技师之环死印战士特工具有隐匿命令时，在该特工激活期间使用此交战计谋。在该次激活期间，无论杀戮区如何，且即使其具有隐匿命令，该特工也可以执行戒备行动（见《杀戮小队核心规则书》中的近距离战斗规则）；但在中断期间执行免费的射击或近战行动时，你必须将其命令改为交战命令。"
+    },
+    "fluff": {
+     "en": "Shifting between dimensions, a Deathmark reveals its position only when a kill shot presents itself",
+     "zh": "死印战士在次元之间游移，只有当致命一击的机会出现时才会暴露自己的位置。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "MAGNIFICATION CONDUITS",
+     "zh": "增幅导体"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative is performing the Shoot action, you can use this rule. If you do, select one other friendly HIEROTEK CIRCLE operative (excluding PLASMACYTE) that has an Engage order, isn’t within control range of enemy operatives and is visible to that friendly operative. Until the end of that action, that other friendly operative can be treated as the active operative for the Magnify weapon rule.",
+     "zh": "每个转折点一次，当一名己方特工——神圣技师之环的仆从技师或神圣技师之环的冥工技师——正在执行射击行动时，你可以使用此规则。若如此做，选择另一名神圣技师之环的己方特工（不包括等离子虫）：其须具有交战命令，不在敌方特工的控制范围内，且对那名正在执行射击行动的己方特工可见。直到该行动结束，就增幅武器规则而言，该另一名己方特工可被视为活跃特工。"
+    },
+    "fluff": {
+     "en": "This device allows any Necron well-versed in arcane hypertechnology to peer through the occular lenses of a nearby thrall and channel ranged attacks through the body of their dominated underling.",
+     "zh": "该装置使任何精通奥术超科技的太空死灵都能透过附近一名奴仆的目镜窥视，并通过其被支配属下的身体引导远程攻击。"
+    }
+   },
+   {
+    "name": {
+     "en": "PHASE SHIFTER",
+     "zh": "移相器"
+    },
+    "text": {
+     "en": "Once per turning point, when an operative is shooting a friendly CRYPTEK operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+     "zh": "每个转折点一次，当一名特工正在射击一名己方冥工技师特工时，在掷防御骰步骤开始时，你可以使用此规则。若如此做，直到该序列结束，使穿刺武器规则的 x 变差 1（若有）。注意，因此穿刺 1 将被忽略。"
+    },
+    "fluff": {
+     "en": "At a moment’s notice, a Cryptek can use this device to flit between dimensions to avoid incoming fire.",
+     "zh": "转瞬之间，冥工技师便能使用该装置在次元之间穿梭，以躲避来袭的火力。"
+    }
+   },
+   {
+    "name": {
+     "en": "TESSERACT CUBE",
+     "zh": "超立方体"
+    },
+    "text": {
+     "en": "In the Ready step of each Strategy phase, when you gain CP, if a friendly CRYPTEK operative isn’t incapacitated, isn’t within control range of enemy operatives and hasn’t been REANIMATED this turning point, you can use this rule. If you do, roll one D6: on a 1, you cannot use this rule for the rest of the battle; on a 4+, you gain 1CP. Once you have gained 2CP from this rule, you cannot use it for the rest of the battle.",
+     "zh": "在每个战略阶段的就绪步骤中，当你获得 CP 时，若一名己方冥工技师特工未残废、不在敌方特工的控制范围内，且本转折点内尚未复生，你可以使用此规则。若如此做，掷一枚 D6：若结果为 1，则本场战斗的剩余时间内你不能使用此规则；若结果为 4+，你获得 1CP。一旦你以此规则获得了 2CP，本场战斗的剩余时间内你不能再使用此规则。"
+    },
+    "fluff": {
+     "en": "This device uses dimensional technology to hold considerably more than its size suggests, becoming a vault for all manner of resources, knowledge and artefacts recovered by the Hierotek Circle.",
+     "zh": "该装置利用次元技术，其容量远超其体积所暗示的程度，成为保管神圣技师之环所回收的各类资源、知识与文物的宝库。"
+    }
+   },
+   {
+    "name": {
+     "en": "TESLA WEAVE",
+     "zh": "特斯拉织网"
+    },
+    "text": {
+     "en": "Once per turning point, when an enemy operative ends the Charge action with friendly HIEROTEK CIRCLE operatives within its control range, you can use this rule. If you do, inflict D3+1 damage on that enemy operative.",
+     "zh": "每个转折点一次，当一名敌方特工结束冲锋行动，且己方神圣技师之环特工处于其控制范围内时，你可以使用此规则。若如此做，对那名敌方特工造成 D3+1 点伤害。"
+    },
+    "fluff": {
+     "en": "Upon the Cryptek’s command, an insubstantial web of tesla energy flickers from Necron to Canoptek construct, searing any enemy caught within its leaping arcs.",
+     "zh": "在冥工技师的号令下，一张无形的特斯拉能量网从太空死灵闪烁至卡诺匹克构装体，灼烧任何被其跃动电弧捕获的敌人。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Timesplinter Token",
+    "zh": "时间分裂指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Deathmarked Token",
+    "zh": "死亡印记指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Nightmare Shroud Token",
+    "zh": "梦魇笼罩指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Reanimation Marker",
+    "zh": "重生标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Countertemporal Nanomine Marker",
+    "zh": "时反纳米地雷标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Chronometron Token",
+    "zh": "精密时计指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Reinforce Metal Token",
+    "zh": "加固金属指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Augment Weapon Token",
+    "zh": "强化武器指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Magnification Conduits Token",
+    "zh": "增幅导体指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Multidimensional Vision Token",
+    "zh": "多维视觉指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Madness Token",
+    "zh": "疯狂指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Despair Marker",
+    "zh": "绝望标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Phase Shifter Token",
+    "zh": "移相器指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。"
+ ]
+}

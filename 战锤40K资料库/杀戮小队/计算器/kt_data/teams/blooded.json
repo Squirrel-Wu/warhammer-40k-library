@@ -1,0 +1,1668 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "blooded",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/blooded",
+   "fetched": "2026-12-28",
+   "sha256_html": "993e3f7fec5ed2867c003039b7266b0207ff9fe5c91fff6874337474646d2e33",
+   "html_bytes": 1414098,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/blooded/",
+   "fetched": "2026-12-28",
+   "sha256_html": "095f366e4499455bb34dd59e750863106052da9b8ba7b517e77dcab8ffd6e143",
+   "html_bytes": 227414,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Blooded",
+  "zh": "浴血者"
+ },
+ "faction": {
+  "en": "Cultists",
+  "zh": "邪教徒"
+ },
+ "grandFaction": {
+  "en": "Chaos",
+  "zh": "混沌"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "blooded:traitor-chieftain",
+   "site_id": "blooded:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Traitor Chieftain",
+    "zh": "叛军首领"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "LEADER",
+    "CHIEFTAIN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Laspistol",
+      "zh": "激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Improvised blade",
+      "zh": "土制利刃"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Blooded Icon",
+      "zh": "浴血徽记"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when a friendly BLOODED operative that has one of your Blooded tokens is incapacitated, if this operative is within 6\" of it, you can regain that token.",
+      "zh": "每个转折点一次，当一名拥有你的一枚浴血指示物的己方浴血特工残废时，若此特工位于那名己方浴血特工 6\" 内，你可以收回那枚指示物。"
+     }
+    },
+    {
+     "name": {
+      "en": "Lead With Strength",
+      "zh": "强权领导"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative has one of your Blooded tokens or is wholly within your opponent’s territory, treat it as if it’s under the GAZE OF THE GODS.",
+      "zh": "每当此特工拥有你的一枚浴血指示物，或完全位于你对手的领地内时，将其视为处于 GAZE OF THE GODS 之下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-brimstone-grenadier",
+   "site_id": "blooded:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Traitor Brimstone Grenadier",
+    "zh": "叛军硫磺掷弹兵"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "BRIMSTONE GRENADIER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Diabolyk bomb",
+      "zh": "凶恶炸弹"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 3,
+     "damage_raw": "4/3",
+     "range_in": 6,
+     "rules": [
+      "Blast 2\"",
+      "Devastating 2",
+      "Limited 1",
+      "Heavy (Reposition only)",
+      "Piercing 1",
+      "Saturate"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Blast 2\", Devastating 2, Limited 1, Heavy (Reposition only), Piercing 1, Saturate",
+      "zh": "射程 6\"，爆炸 2\"，毁灭 2，有限 1，重型（仅限转移），穿刺 1，集中"
+     }
+    },
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Grenadier",
+      "zh": "掷弹兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "zh": "此特工可以使用破片手雷和穿甲手雷（见通用装备）。如此使用不会计入你拥有的任何有限使用次数（即如果你还为其他特工从装备中选择那些手雷）。每当其如此使用时，将该武器的命中属性提高 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Explosive Demise",
+      "zh": "自爆毁灭"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If this operative is incapacitated, before it’s removed from the killzone, you can use this rule. If you do, roll two D6, or one D6 if this operative is within control range of an enemy operative. If any result is a 4+, inflict D3+2 damage on each operative visible to and within 2\" of this operative (roll separately for each). If this operative hasn’t used its diabolyk bomb during the battle, inflict D6+2 damage instead.",
+      "zh": "若此特工残废，则在其被移出杀戮区之前，你可以使用此规则。若你如此做，掷两颗 D6；若此特工位于一名敌方特工的控制范围内，则改为掷一颗 D6。若任意结果为 4+，对每名对此特工可见且位于其 2\" 内的特工造成 D3+2 点伤害（对每名分别掷骰）。若此特工在战斗期间尚未使用其凶恶炸弹，则改为造成 D6+2 点伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-butcher",
+   "site_id": "blooded:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Traitor Butcher",
+    "zh": "叛军屠夫"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "BUTCHER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Power weapon & cleaver",
+      "zh": "动力武器和劈刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+",
+      "Blood Offering *"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Lethal 5+, Blood Offering *",
+      "zh": "无休，致命 5+，血祭 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Unholy Sustenance",
+      "zh": "不洁滋养"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating, if it incapacitates the enemy operative in that sequence, it regains up to D3 lost wounds. This is cumulative with the Symbols of Bloody Worship equipment.",
+      "zh": "每当本特工进行近战或反击时，若其在该序列中使敌方特工残废，则其恢复至多 D3 点已失去的伤势。此效果与崇血印记装备叠加。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Blood Offering",
+      "zh": "* 血祭"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating with this weapon, the first time you strike with a critical success during that sequence, you gain one Blooded token.",
+      "zh": "每当本特工使用此武器进行近战或反击时，在该序列中你首次以关键成功出击时，你获得一枚浴血指示物。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-commsman",
+   "site_id": "blooded:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Traitor Commsman",
+    "zh": "叛军通讯兵"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "COMMSMAN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly BLOODED operative (excluding OGRYN) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择另一名友方浴血特工（不包括欧格林），其须对本特工可见且位于本特工 6\" 之内。直到该特工的下一次激活结束为止，其行动点数上限属性加 1。本特工若处于敌方特工的控制范围内，则不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "SACRILEGIOUS ACTUATION",
+      "zh": "渎神激励"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "You gain one Blooded token. This operative cannot perform this action while within control range of an enemy operative, or if it doesn’t have one of your Blooded tokens.",
+      "zh": "你获得一枚浴血指示物。本特工若处于敌方特工的控制范围内，或者没有你的一枚浴血指示物，则不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-corpseman",
+   "site_id": "blooded:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Traitor Corpseman",
+    "zh": "叛军尸人"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "CORPSEMAN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Stimm needle",
+      "zh": "兴奋针"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 4,
+     "damage_raw": "1/4",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "STIMM Rules",
+      "zh": "兴奋剂规则"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Rejuvenated: The operative regains up to 2D3 lost wounds. Enraged: The operative’s melee weapons have the Relentless weapon rule. Fortified: Whenever an attack dice inflicts damage of 3 or more on the operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "zh": "焕活：该特工恢复至多 2D3 点已失去的伤势。狂怒：该特工的近战武器具有毫不留情武器规则。强化：每当一颗攻击骰对该特工造成 3 点或更多的伤害时，掷一颗 D6：若结果为 5+，则从该次造成的伤害中减去 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Regular Dosage",
+      "zh": "常规剂量"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "At the end of the Select Operatives step, if this operative is selected for deployment, you can select one other friendly BLOODED operative to gain one STIMM rule for the battle (excluding Rejuvenated).",
+      "zh": "在选择特工步骤结束时，若本特工被选中部署，你可以选择另一名友方浴血特工，使其在本次战斗中获得一项兴奋剂规则（不包括焕活）。"
+     }
+    },
+    {
+     "name": {
+      "en": "STIMMS",
+      "zh": "兴奋剂"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly BLOODED operative within this operative’s control range, then select the Rejuvenated STIMM rule, or one other STIMM rule for that operative to have for the battle. You cannot select each STIMM rule for each operative more than once per battle. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于本特工控制范围内的友方浴血特工，然后选择焕活兴奋剂规则，或选择一项其他兴奋剂规则让该特工在本次战斗中拥有。每场战斗中，每名特工对每项兴奋剂规则的选择不得超过一次。本特工若处于敌方特工的控制范围内，则不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-enforcer",
+   "site_id": "blooded:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Traitor Enforcer",
+    "zh": "叛军执行者"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "ENFORCER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Power fist",
+      "zh": "动力拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Gruelling Disciplinarian",
+      "zh": "严苛纪律"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever a friendly BLOODED operative is activated within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured until the end of its activation (including its weapons’ stats).",
+      "zh": "每当一名友方浴血特工在本特工 6\" 范围内被激活时，你可以忽略该特工因受创而产生的任何属性变化，直至其激活结束（包括其武器的属性）。"
+     }
+    },
+    {
+     "name": {
+      "en": "ENFORCE",
+      "zh": "强制执行"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one other friendly BLOODED operative visible to and within 3\" of this operative. That operative can immediately perform a 1AP action for free, but it cannot move more than 2\" during that action. If the selected friendly operative is a COMMSMAN, it cannot perform the Sacrilegious Actuation or Signal actions. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择另一名友方浴血特工，其须对本特工可见且位于本特工 3\" 之内。该特工可以立即免费执行一次 1AP 行动，但在该行动期间其移动距离不能超过 2\"。若选中的己方特工是通讯兵，则其不能执行渎神激励或传讯行动。本特工若处于敌方特工的控制范围内，则不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-flenser",
+   "site_id": "blooded:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Traitor Flenser",
+    "zh": "叛军剥皮者"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "FLENSER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Skinning blades",
+      "zh": "剥皮利刃"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Stalk *"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Stalk *",
+      "zh": "无休，追踪 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Stalk",
+      "zh": "* 追踪"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating with this weapon, if Light or Heavy terrain is within its control range, this weapon has the Lethal 5+ weapon rule.",
+      "zh": "每当本特工使用此武器进行近战或反击时，若其控制范围内有轻型或重型地形，则此武器具有致命 5+ 武器规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "Wretched",
+      "zh": "卑鄙"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform the Charge action while it has a Conceal order. If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+      "zh": "本特工在拥有隐匿命令时仍可执行冲锋行动。若本特工在近战行动期间残废，则在本特工被移出杀戮区之前，你可以用你一个尚未结算的成功结果，在该序列中对敌方特工执行出击。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-gunner",
+   "site_id": "blooded:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Traitor Gunner",
+    "zh": "叛军炮手"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Flamer",
+      "zh": "火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (frag)",
+      "zh": "榴弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 2\""
+     ],
+     "rules_text": {
+      "en": "Blast 2\"",
+      "zh": "爆炸 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (krak)",
+      "zh": "榴弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "blooded:traitor-ogryn",
+   "site_id": "blooded:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Traitor Ogryn",
+    "zh": "叛军欧格林"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "OGRYN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 16,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Power maul & mutant claw",
+      "zh": "动力槌和变异利爪"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Rending",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Rending, Shock",
+      "zh": "撕裂、震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Avalanche of Muscle",
+      "zh": "肉山雪崩"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative ends its move during the Charge action, you can inflict D3 damage on one enemy operative within its control range.",
+      "zh": "每当此特工在冲锋行动期间结束其移动时，你可以对其控制范围内的一名敌方特工造成 D3 伤害。"
+     }
+    },
+    {
+     "name": {
+      "en": "Chem-enhanced",
+      "zh": "药剂强化"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can ignore any changes to this operative’s APL stat and it’s not affected by enemy operatives’ Shock and Stun weapon rules.",
+      "zh": "你可以忽略对此特工行动点数上限属性的任何更改，并且它不受敌方特工的震荡和晕眩武器规则影响。"
+     }
+    },
+    {
+     "name": {
+      "en": "Brute",
+      "zh": "粗野"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "zh": "每当你的对手选择有效目标时，若此特工拥有隐匿命令，它不能利用轻型地形获得掩护。虽然这可能使此特工成为可选择的目标（假设它可见），但这不会移除其掩护豁免（若有）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Slow-witted",
+      "zh": "迟钝"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+      "zh": "此特工执行拾取标识行动和任务行动时，必须额外花费 1 AP（不包括破拆和操作舱门）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-sharpshooter",
+   "site_id": "blooded:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Traitor Sharpshooter",
+    "zh": "叛军神射手"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "SHARPSHOOTER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Long-las (mobile)",
+      "zh": "激光长枪（移动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Long-las (stationary)",
+      "zh": "激光长枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 1",
+      "Heavy (Dash only)",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Devastating 1, Heavy (Dash only), Silent",
+      "zh": "Devastating 1，重型(仅限冲刺)，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Camo Cloak",
+      "zh": "迷彩斗篷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "zh": "每当有特工射击此特工时，若你可以保留任何掩护豁免，你可以额外保留一个掩护豁免。此效果不与来自制高点地形的改良掩护豁免累加。"
+     }
+    },
+    {
+     "name": {
+      "en": "A Name Whispered In Blood",
+      "zh": "低语于血中之名"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT in the first turning point. Select one enemy operative. Whenever this operative is shooting that enemy operative, treat this operative as if it has one of your Blooded tokens and is under the GAZE OF THE GODS.",
+      "zh": "第一转折点中的战略计划。选择一名敌方特工。每当此特工射击该敌方特工时，将此特工视为拥有你的一个浴血指示物，并处于 GAZE OF THE GODS 之下。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-thug",
+   "site_id": "blooded:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Traitor Thug",
+    "zh": "叛军暴徒"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "THUG"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Heavy club",
+      "zh": "重棒"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Tough",
+      "zh": "强韧"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating, or an operative is shooting it, Normal Dmg of 3 or more inflicts 1 less damage on it. This isn’t cumulative with the Fortified STIMM rule (see CORPSEMAN).",
+      "zh": "每当此特工进行近战或反击，或有特工射击它时，若普通伤害为 3 或以上，则对其造成的伤害减少 1 点。此效果不与 Fortified STIMM 规则累加（见尸人）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-trench-sweeper",
+   "site_id": "blooded:11",
+   "ordinal": 11,
+   "name": {
+    "en": "Traitor Trench Sweeper",
+    "zh": "叛军战壕清理者"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "TRENCH SWEEPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Shotgun",
+      "zh": "霰弹枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "射程 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet & shield",
+      "zh": "刺刀和护盾"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Shield *"
+     ],
+     "rules_text": {
+      "en": "Shield *",
+      "zh": "护盾 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Shield",
+      "zh": "* 护盾"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "zh": "每当此特工使用此武器进行近战或反击时，你的每个格挡可被分配用来格挡两个未解决的成功（而非一个）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Shielding",
+      "zh": "架盾"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, you can use this rule. If you do, until the start of this operative’s next activation: Subtract 2\" from its Move stat. Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+      "zh": "每当此特工被激活时，你可以使用此规则。若你这样做，直到此特工下次激活开始，其移动属性减去 2\"。每当有特工射击此特工时，你可以重掷你的任意防御骰。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blooded:traitor-trooper",
+   "site_id": "blooded:12",
+   "ordinal": 12,
+   "name": {
+    "en": "Traitor Trooper",
+    "zh": "叛军列兵"
+   },
+   "keywords": [
+    "BLOODED",
+    "CHAOS",
+    "TROOPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly BLOODED TROOPER operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工待机时，若你能够，你必须在对手激活前激活另一名就绪的己方浴血士兵特工。当那名其他特工待机时，你的对手随后照常激活（换言之，你不能用此规则连续激活超过两名特工）。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Blooded",
+    "zh": "浴血者"
+   },
+   "text": {
+    "en": "he Blooded seek to earn the favour of malign warp entities by hurling themselves into combat and slaying the most potent foes. Should they die in the attempt, their souls may serve as acceptable sacrifices.\nYou gain one Blooded token:\n- In the Ready step of each Strategy phase.\n- The first time an enemy operative is incapacitated during each turning point.\n- The first time a friendly operative is incapacitated within 6\" of an enemy operative during each turning point.\nAs a STRATEGIC GAMBIT, you can assign any of your unassigned Blooded tokens to friendly BLOODED operatives. Each operative cannot have more than one of your Blooded tokens. Then, if four or more friendly operatives in the killzone have one of your Blooded tokens, you can select one of them to be under the GAZE OF THE GODS until the end of the turning point.\nWhenever a friendly BLOODED operative has one of your Blooded tokens, its weapons have the Accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE OF THE GODS, you can retain one of your normal successes as a result of the Accurate 1 weapon rule as a critical success instead.",
+    "zh": "浴血者力图通过投身战斗并斩杀最强大的敌人，赢取恶意亚空间实体的恩宠。若他们在尝试中死去，其灵魂或许可作为可接受的祭品。\n你获得一个浴血指示物：\n- 在每个战略阶段的就绪步骤。\n- 在每个转折点期间，首次有敌方特工残废时。\n- 在每个转折点期间，首次有一名己方特工在一名敌方特工 6\" 范围内残废时。\n作为一个战略计划，你可以将你未分配的任意浴血指示物分配给己方浴血特工。每名特工最多只能拥有你的一个浴血指示物。然后，若杀戮区内有四名或更多己方特工拥有你的一个浴血指示物，你可以选择其中一名，使其处于 GAZE OF THE GODS 之下，直到该转折点结束。\n每当一名己方浴血特工拥有你的一个浴血指示物时，其武器具有精准 1 武器规则。若该己方浴血特工处于 GAZE OF THE GODS 之下，作为精准 1 武器规则的结果，你可以改为将你的一个普通成功保留为关键成功。",
+    "en_wahapedia": "You gain one Blooded token:\nIn the Ready step of each Strategy phase.\nThe first time an enemy operative is incapacitated during each turning point.\nThe first time a friendly operative is incapacitated within 6\" of an enemy operative during each turning point.\nAs a STRATEGIC GAMBIT, you can assign any of your unassigned Blooded tokens to friendly BLOODED operatives. Each operative cannot have more than one of your Blooded tokens. Then, if four or more friendly operatives in the killzone have one of your Blooded tokens, you can select one of them to be under the GAZE OF THE GODS until the end of the turning point.\nWhenever a friendly BLOODED operative has one of your Blooded tokens, its weapons have the Accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE OF THE GODS, you can retain one of your normal successes as a result of the Accurate 1 weapon rule as a critical success instead."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "GLORY KILL",
+     "zh": "荣耀击杀"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one enemy operative. Until the end of the turning point, whenever a friendly BLOODED operative is shooting against, fighting against or retaliating against that enemy operative, that shooting, fighting or retaliating operative’s weapons have the Ceaseless weapon rule, or Relentless if it has one of your Blooded tokens.",
+     "zh": "选择一名敌方特工。直到转折点结束，每当一名己方浴血特工对该敌方特工进行射击、近战或反击时，这名进行射击、近战或反击的特工的武器具有“无休”武器规则；若其拥有你的一个浴血指示物，则具有“毫不留情”武器规则。"
+    },
+    "fluff": {
+     "en": "By bringing down the strongest and most capable of enemies, the Blooded may provide a worthy offering to the Ruinous Powers.",
+     "zh": "通过击倒最强大、最有能力的敌人，浴血者或许能向毁灭大能献上一份配得上的祭品。"
+    }
+   },
+   {
+    "name": {
+     "en": "RECKLESS ASPIRANT",
+     "zh": "鲁莽进取"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly BLOODED operative that’s wholly within your opponent’s territory and doesn’t have one of your Blooded tokens is shooting or fighting, its weapons have the Accurate 1 weapon rule. Whenever a friendly BLOODED operative that has one of your Blooded tokens is wholly within your opponent’s territory, its weapons have the Punishing weapon rule.",
+     "zh": "每当一名完全位于你对手领地内且不拥有你的浴血指示物的己方浴血特工进行射击或近战时，其武器具有 Accurate 1 武器规则。每当一名拥有你的浴血指示物的己方浴血特工完全位于你对手的领地内时，其武器具有重击武器规则。"
+    },
+    "fluff": {
+     "en": "No coward can earn glory. The Blooded are willing to risk life and limb in pursuit of malefic warp powers.",
+     "zh": "懦夫无法赢得荣耀。浴血者愿意为追求邪恶的亚空间力量而冒着生命危险。"
+    }
+   },
+   {
+    "name": {
+     "en": "MALEVOLENT GRIT",
+     "zh": "歹毒勇气"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly BLOODED operative that has one of your Blooded tokens or is wholly within your opponent’s territory, you can re-roll one of your defence dice.",
+     "zh": "每当一名特工对一名己方浴血特工进行射击时，若该己方浴血特工拥有你的一个浴血指示物，或完全位于你的对手的领地内，你可以重掷你的一个防御骰。"
+    },
+    "fluff": {
+     "en": "Those that have earned the favour of the Dark Gods of Chaos may draw upon the warp to predict and avoid the bullets of their foes.",
+     "zh": "那些赢得混沌的黑暗诸神恩宠的人，可以汲取亚空间的力量，预判并避开敌人的子弹。"
+    }
+   },
+   {
+    "name": {
+     "en": "BITTER DEMISE",
+     "zh": "苦涩退场"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly BLOODED operative is incapacitated, before it’s removed from the killzone, roll one D3: on a 3 (or 2+ if that friendly operative has one of your Blooded tokens), inflict damage equal to the result on one enemy operative visible to and within 2\" of that friendly operative.",
+     "zh": "每当一名己方特工（浴血）残废时，在其被移出杀戮区之前，掷一个 D3：若掷出 3（若该己方特工拥有你的一个浴血指示物，则为 2+），则对一名对该己方特工可见且位于其 2\" 范围内的敌方特工造成等同于该结果的伤害。"
+    },
+    "fluff": {
+     "en": "Consumed by hatred, the Blooded spit, curse and lash out as they die, screaming aggrieved words of heresy as they land a final strike upon the foe.",
+     "zh": "浴血者被仇恨吞噬，临死时会吐着口水、咒骂并猛烈反扑，在向敌人发起最后一次出击时尖声喊出满含怨愤的异端言辞。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "CALLOUS DISREGARD",
+     "zh": "冷漠无情"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly BLOODED operative performs the Shoot action and you’re selecting a valid target. Having other friendly BLOODED operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected. Until the end of that action, whenever you discard an attack dice as a fail, inflict damage equal to the dice result on one friendly operative of your choice within control range of the target.",
+     "zh": "当一名己方浴血特工执行射击行动且你正在选择有效目标时，使用此交战计谋。即使有其他己方浴血特工位于一名敌方特工的控制范围内，也不会阻止该敌方特工被选择。直到该行动结束，每当你将一颗攻击骰作为失败结果丢弃时，对处于目标控制范围内、由你选择的一名己方特工造成等同于该骰子结果的伤害。"
+    },
+    "fluff": {
+     "en": "Pity is a trait of the weak. The Blooded will gladly turn their guns upon their own kin if doing so will ensure the destruction of an enemy.",
+     "zh": "怜悯是弱者的特质。只要这样做能确保消灭一名敌人，浴血者会欣然把枪口对准自己的同族。"
+    }
+   },
+   {
+    "name": {
+     "en": "MOMENT OF REPUTE",
+     "zh": "名誉时刻"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during the activation of a friendly BLOODED operative that’s under the GAZE OF THE GODS, before or after it performs an action. Until the end of that operative’s activation, add 1 to its APL stat.",
+     "zh": "在一名处于 GAZE OF THE GODS 状态下的己方浴血特工激活期间，于其执行一项行动之前或之后，使用此交战计谋。直至该特工的激活结束，其行动点数上限属性加 1。"
+    },
+    "fluff": {
+     "en": "When infused with a portion of the Dark Gods’ power, the Blooded are lent infernal speed and aggression.",
+     "zh": "当被注入黑暗诸神的一部分力量时，浴血者会被赋予炼狱般的速度与侵略性。"
+    }
+   },
+   {
+    "name": {
+     "en": "REWARD EARNED",
+     "zh": "赢取奖赏"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative is incapacitated by a friendly BLOODED operative within 2\" of it that has one of your Blooded tokens. You gain one Blooded token.",
+     "zh": "当一名敌方特工被一名位于该敌方特工 2\" 内、拥有你的一枚浴血指示物的己方浴血特工残废时，使用此交战计谋。你获得一枚浴血指示物。"
+    },
+    "fluff": {
+     "en": "The surest way to earn the attention of the Ruinous Powers is to draw blood in their name.",
+     "zh": "要赢得毁灭权能的关注，最可靠的方法就是以他们的名义流血。"
+    }
+   },
+   {
+    "name": {
+     "en": "DARK FAVOUR",
+     "zh": "黑暗青睐"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly BLOODED operative that has one of your Blooded tokens is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BLOODED operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+     "zh": "当一名拥有你的浴血指示物的己方浴血特工被选为射击行动的有效目标，或在近战行动中被选为交战对象时，使用此交战计谋。选择一名对那第一名己方特工可见且位于其 3\" 内的其他己方浴血特工，改为由其成为有效目标或成为近战的对象（视情况而定）（即使它通常不具备此资格）。若为近战行动，则在本次行动持续期间，将那名其他特工视为处于进行近战的特工的控制范围内。若为射击行动，则那名其他特工只有在原目标拥有掩护或受到遮挡时才拥有掩护或受到遮挡。若为射击行动且远程武器具有 Blast 或 Torrent 武器规则，则此计谋没有效果。"
+    },
+    "fluff": {
+     "en": "Those who have spilled the blood of the foe and earned the favour of their infernal patron may be spared from death, as long as another pays the price in their stead.",
+     "zh": "那些曾令敌人流血、赢得其炼狱恩主青睐的人，或许可免于一死，只要另有他人代其付出代价。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "CHAOS SIGIL",
+     "zh": "混沌印记"
+    },
+    "text": {
+     "en": "The Reward Earned firefight ploy costs you 0CP.",
+     "zh": "赢取奖赏交战计谋消耗你 0CP。"
+    },
+    "fluff": {
+     "en": "The disquieting sigils carried by the Blooded bend reality and thin the veil between realspace and the ever-shifting tides of the warp.",
+     "zh": "浴血者携带的这些令人不安的印记会扭曲现实，并使现实空间与不断变幻的亚空间潮汐之间的帷幕变薄。"
+    }
+   },
+   {
+    "name": {
+     "en": "SINISTER TROPHIES",
+     "zh": "阴森战利品"
+    },
+    "text": {
+     "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly BLOODED operative that has one of your Blooded tokens and is within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+     "zh": "每当一名敌方特工对一名己方浴血特工进行射击、近战或反击时，若该浴血特工拥有你的一枚浴血指示物且位于该敌方特工 2\" 内，你的对手不能重掷其攻击骰中结果为 1 的骰子。"
+    },
+    "fluff": {
+     "en": "The Blooded adorn their armour with severed heads affixed to rusty spikes, cloaks and tabards of flayed skin, and all manner of other grisly trophies hacked from the corpses of their victims.",
+     "zh": "浴血者用固定在生锈尖刺上的断头、剥皮制成的斗篷与罩袍，以及从受害者尸体上砍下的各种其他骇人战利品来装饰自己的盔甲。"
+    }
+   },
+   {
+    "name": {
+     "en": "SYMBOLS OF BLOODY WORSHIP",
+     "zh": "崇血印记"
+    },
+    "text": {
+     "en": "Whenever a friendly BLOODED operative ends an action, if it wasn’t incapacitated but inflicted damage on any enemy operatives during that action, it regains 1 lost wound.",
+     "zh": "每当一名己方浴血特工结束一项行动时，若其未残废，但在该行动期间对任何敌方特工造成了伤害，则其恢复 1 点已失去的生命值。"
+    },
+    "fluff": {
+     "en": "Desperate to garner the favour of malefic warp entities, the Blooded will daub their armour with bloody runes and take risks to be imbued with malevolent power.",
+     "zh": "为了竭力博取恶毒亚空间实体的青睐，浴血者会用鲜血符文涂抹盔甲，并冒险让自己被注入邪恶力量。"
+    }
+   },
+   {
+    "name": {
+     "en": "WICKED BLADES",
+     "zh": "凶险利刃"
+    },
+    "text": {
+     "en": "Add 1 to both Dmg stats of each friendly BLOODED operative’s bayonet, bayonet & shield and improvised blade for the battle.",
+     "zh": "在本次战斗中，为每名己方浴血特工的刺刀、刺刀和护盾以及土制利刃的两项伤害属性各加 1。"
+    },
+    "fluff": {
+     "en": "The Ruinous Powers respect nothing so much as the lethal arena of close combat, and so the Blooded seek to plunge their wickedly sharp weapons into the flesh of their foes.",
+     "zh": "毁灭权能最尊崇的莫过于近战这一致命竞技场，因此浴血者力图将他们邪恶锋利的武器刺入敌人的血肉之中。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Blooded Token",
+    "zh": "浴血指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Blooded Icon Token",
+    "zh": "浴血徽记指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Enraged Stimm Token",
+    "zh": "Enraged Stimm 指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "A Name Whispered in Blood Token",
+    "zh": "低语于血中之名指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Under The Gaze of The Gods Token",
+    "zh": "Under The Gaze of The Gods 指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Fortified Stimm Token",
+    "zh": "Fortified Stimm 指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Shielding Token",
+    "zh": "架盾指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Diabolyk Bomb Token",
+    "zh": "凶恶炸弹指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Glory Kill Token",
+    "zh": "荣耀击杀指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 1／条目 0 处分歧。"
+ ]
+}

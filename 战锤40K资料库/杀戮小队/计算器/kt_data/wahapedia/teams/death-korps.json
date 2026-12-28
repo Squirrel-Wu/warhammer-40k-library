@@ -1,0 +1,1614 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "death-korps",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/death-korps/",
+    "fetched": "2026-12-28",
+    "sha256_html": "0d05592f60d3303a50fa7d29925dcdcebf9141f5e7de800105f14e5382c54fcc",
+    "html_bytes": 228622,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Death Korps",
+    "zh": null
+  },
+  "faction": {
+    "en": "Astra Militarum",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "death-korps:death-korps-watchmaster",
+      "ordinal": 0,
+      "name": {
+        "en": "Death Korps Watchmaster",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "WATCHMASTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Relic laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Orders",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative doesn’t issue a GUARDSMAN ORDER as a STRATEGIC GAMBIT, you can use the Inspirational Leadership firefight ploy for 0CP during this operative’s activation.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bring it Down!",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative. Whenever a friendly DEATH KORPS operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Punishing weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-bruiser",
+      "ordinal": 1,
+      "name": {
+        "en": "Death Korps Bruiser",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BRUISER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Trench club",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Bruiser",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success. If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-confidant",
+      "ordinal": 2,
+      "name": {
+        "en": "Death Korps Confidant",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "CONFIDANT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Relic laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Second in Command",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If a friendly WATCHMASTER operative is incapacitated and removed from the killzone, you can use this rule. If you do, until the end of the battle, this operative can issue a GUARDSMAN ORDER as a STRATEGIC GAMBIT (even though it’s not a WATCHMASTER operative).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Directive",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, if you haven’t used the Second in Command rule during the battle, you can select one other ready friendly DEATH KORPS operative visible to and within 6\" of it. When this operative is expended, activate that other friendly operative before your opponent activates (if that operative is a TROOPER, ignore its Group Activation rule).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-gunner",
+      "ordinal": 3,
+      "name": {
+        "en": "Death Korps Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "death-korps:death-korps-medic",
+      "ordinal": 4,
+      "name": {
+        "en": "Death Korps Medic",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "MEDIC"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly DEATH KORPS operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly DEATH KORPS operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-sapper",
+      "ordinal": 5,
+      "name": {
+        "en": "Death Korps Sapper",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SAPPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Remote detonator",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Limited 1",
+            "Piercing 1",
+            "Silent",
+            "Detonate*"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Limited 1, Piercing 1, Silent, Detonate*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Mine Layer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Detonate",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Don’t select a valid target. Instead, shoot against each operative within 2\" of your Mine marker, unless Heavy terrain is wholly intervening between that operative and that marker. Each of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice. This weapon cannot be selected if your Mine marker isn’t in the killzone. At the end of the action, remove your Mine marker from the killzone. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-sniper",
+      "ordinal": 6,
+      "name": {
+        "en": "Death Korps Sniper",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNIPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Long-las (concealed)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Silent",
+            "Concealed Position*"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Silent, Concealed Position*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Long-las (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Long-las (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Concealed Position",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-spotter",
+      "ordinal": 7,
+      "name": {
+        "en": "Death Korps Spotter",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SPOTTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Mortar barrage",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Dash only)",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Dash only), Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly DEATH KORPS operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-trooper",
+      "ordinal": 8,
+      "name": {
+        "en": "Death Korps Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly DEATH KORPS TROOPER operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-veteran",
+      "ordinal": 9,
+      "name": {
+        "en": "Death Korps Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VETERAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic arm",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Veteran Guardsman",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, it can receive one GUARDSMAN ORDER.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bionics",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-vox-operator",
+      "ordinal": 10,
+      "name": {
+        "en": "Death Korps Vox-Operator",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-OPERATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Relay Orders",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative receives a GUARDSMAN ORDER, if it’s not within control range of enemy operatives, it can relay that order. Whenever an order is relayed, all friendly DEATH KORPS operatives in the killzone receive that order, then subtract 1 from this operative’s APL stat until the end of its next activation. SIGNAL1AP SUPPORT. Select one other friendly DEATH KORPS operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "death-korps:death-korps-zealot",
+      "ordinal": 11,
+      "name": {
+        "en": "Death Korps Zealot",
+        "zh": null
+      },
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "ZEALOT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "The Emperor Protects",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Uplifting Primer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Whenever a friendly DEATH KORPS operative is within 3\" of this operative, that friendly operative’s weapons have the Severe weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Guardsmen Orders",
+        "zh": null
+      },
+      "text": {
+        "en": "STRATEGIC GAMBIT and SUPPORT. A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER. Whenever it does, select one GUARDSMAN ORDER for all friendly DEATH KORPS operatives within 6\" of it to receive.\nWhenever a friendly operative receives a GUARDSMAN ORDER, apply its rules until the end of the turning point. Operatives cannot benefit from more than one GUARDSMAN ORDER at once; they only benefit from the most recent order they received during the turning point.\nTake Aim!\nOutfitted and trained for attritional infantry combat, the soldiers of Krieg have undertaken endless hours of lasgun drills.\nRanged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule.\nFix Bayonets!\nThe kind of warfare undertaken by the Death Korps of Krieg requires their troopers to be well versed in close-quarters fighting and trench clearance.\nMelee weapons of operatives that received this order have the Ceaseless weapon rule.\nDig In!\nObstinate to the last, the soldiers of Krieg establish defensive positions and hold them with grim determination.\nWhenever an operative is shooting a friendly operative that’s received this order, if you can retain any cover saves, you can re-roll any of your defence dice results of one result (e.g. results of 2).\nMove! Move! Move!\nResponding to a barked order from their Watchmaster, the soldiers of Krieg pick up the pace and hustle towards their next objective.\nWhenever an operative that’s received this order is performing the Reposition action, add 1\" to its Move stat.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "SIEGE WARFARE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly DEATH KORPS operatives’ ranged weapons have the Saturate and Accurate 1 weapon rules.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Death Korps infantry are at home in the dreadful grind of siege warfare, repelling their foes with overlapping fields of withering fire.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TAKE COVER",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly DEATH KORPS operative, if you can retain any cover saves, improve that friendly operative’s Save stat by 1.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Used to fighting in the close confines of trenches and tunnels, Krieg soldiers make excellent use of whatever meagre cover they can find.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CLEAR THE LINE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly DEATH KORPS operatives’ melee weapons have the Accurate 1 weapon rule. Whenever a friendly DEATH KORPS operative is fighting wholly within your territory, or whenever it’s retaliating, its melee weapons also have the Severe weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Should the enemy break through, the soldiers of Krieg are disciplined enough to retain their composure and repel the foe.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "REGROUP",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "SUPPORT. Select one friendly DEATH KORPS operative that’s more than 3\" from enemy operatives. Each other friendly DEATH KORPS operative within 5\" of that operative and not within control range of enemy operatives can immediately perform a free Dash action in an order of your choice, but each that does so must end that move closer to that operative. Note that a Comms Device from universal equipment only affects the second distance of this rule. You cannot use this ploy and the Chronometer faction equipment STRATEGIC GAMBIT during the same turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Even in the confusion of combat, the Death Korps of Krieg retain their focus, returning to formation as they destroy the enemy with accurate las fire.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "INSPIRATIONAL LEADERSHIP",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "SUPPORT. Use this firefight ploy during a friendly DEATH KORPS WATCHMASTER or DEATH KORPS CONFIDANT operative’s activation, before or after it performs an action. It issues a GUARDSMAN ORDER.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The greatest officers lead by example, issuing orders with calm precision even as they cut down their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMBINED ARMS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly DEATH KORPS operative, if it’s shooting an enemy operative that’s been shot by another friendly DEATH KORPS operative during this turning point. You can re-roll any of your attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Precisely coordinated fire is capable of taking down even the most potent of enemies.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "IN LIFE, SHAME",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly DEATH KORPS operative is activated and given an Engage order. It receives every GUARDSMAN ORDER. This takes precedence over the normal rule that operatives cannot benefit from more than one GUARDSMAN ORDER at once.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Cult of Krieg demand sacrifice in the name of the Emperor, so those who are yet to give their lives must atone by achieving ever greater feats upon the battlefield.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "IN DEATH, ATONEMENT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a ready friendly DEATH KORPS operative is incapacitated, if it isn’t within control range of enemy operatives. Before it’s removed from the killzone, it can immediately perform one free action and you can change its order to do so. Note that friendly operative is injured for the duration of that action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "All soldiers of Krieg are destined to die in battle. The Cult of Sacrifice teaches that in death they will earn forgiveness for the sins of their forebears.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHRONOMETER",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle STRATEGIC GAMBIT in the first or second turning point. Each friendly DEATH KORPS operative wholly within your territory can immediately perform a free Dash action in an order of your choice, but each that does so must end that move closer to an opponent’s drop zone or killzone edge. You cannot use this STRATEGIC GAMBIT and the Regroup strategy ploy during the same turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Krieg combat operations are performed to strict schedules. Synchronised chronometers ensure operatives adhere to the time frames laid down by command.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMM-BEADS",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly DEATH KORPS WATCHMASTER or friendly DEATH KORPS CONFIDANT operative issues a GUARDSMAN ORDER, you can use this rule. If you do, instead of each friendly DEATH KORPS operative within 6\" of it receiving that order, you can select one friendly DEATH KORPS operative to receive that order.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Vox-casters and receivers allow Death Korps soldiers to remain in contact even as they are separated in the confusion of battle.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HAND AXES",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly DEATH KORPS operatives have the following melee weapon: Hand axe NAME ATK HIT DMG Hand axe 3 4+ 3/4",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Issued primarily as tools rather than weapons, these sharp-bladed axes can be utilised in melee should close confines prevent the use of bayonets.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GAS BOMBARDMENT",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle STRATEGIC GAMBIT. Place your Gas marker in the killzone; it cannot be placed underneath Vantage terrain. Whenever an operative is within 3\" of that marker, subtract 1 from its APL stat. In the Ready step of the next Strategy phase, remove that marker. Note that an operative’s APL stat is only changed while it’s within 3\" of that marker. If it moves more than 3\" from that marker, its APL stat is no longer changed by this rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Calling for artillery support, the Death Korps request a chemical barrage, knowing full well that even enviro-sealed uniforms will not protect them from the poisonous fumes.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Remote Detonator token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Bruiser token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Move Move Move token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spot token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Take Aim token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Dig In token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Medic token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Fix Bayonets token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mine marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gas marker",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块或区块无条目 -> faq=[]"
+  ]
+}

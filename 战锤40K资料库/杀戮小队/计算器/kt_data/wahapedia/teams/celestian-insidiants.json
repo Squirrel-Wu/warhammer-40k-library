@@ -1,0 +1,1127 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "celestian-insidiants",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/celestian-insidiants/",
+    "fetched": "2026-12-28",
+    "sha256_html": "bb3b94c56ae489c79b963c86f6cc07f443b243da25f35d84c40caffd588fd0a0",
+    "html_bytes": 226648,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Celestian Insidiants",
+    "zh": null
+  },
+  "faction": {
+    "en": "Adepta Sororitas",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "celestian-insidiants:insidiant-superior",
+      "ordinal": 0,
+      "name": {
+        "en": "Insidiant Superior",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "LEADER",
+        "SUPERIOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Inferno pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 2,
+          "damage_raw": "4/2",
+          "range_in": 3,
+          "rules": [
+            "Devastating 3",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Devastating 3, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Relic bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Relic condemnor stakethrower",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Lethal 5+",
+            "Piercing Crits 1",
+            "Silent",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Lethal 5+, Piercing Crits 1, Silent, Anti-PSYKER*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Null mace",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Shock, Anti-PSYKER*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Holy Example",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, if this operative is INSPIRING, you can use a firefight ploy for 0CP if this is the specified CELESTIAN INSIDIANT operative (including Command Re-roll if the attack or defence dice was rolled for this operative).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SPIRITUAL MENTOR",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. That operative becomes INSPIRING. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-abjuror",
+      "ordinal": 1,
+      "name": {
+        "en": "Insidiant Abjuror",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "ABJUROR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "2+",
+      "wounds": 11,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Blessed sword & praesidium protectiva (defensive)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Shield*"
+          ],
+          "rules_text": {
+            "en": "Shield*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blessed sword & praesidium protectiva (offensive)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon profile, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Holy Defender",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a friendly CELESTIAN INSIDIANT operative visible to and within 2\" of this operative is selected as the valid target of a Shoot action or to fight against during the Fight action, you can use this rule. If you do, this operative becomes the valid target or is fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat this operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, this operative is only in cover or obscured if the original target was. This rule has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-censor",
+      "ordinal": 2,
+      "name": {
+        "en": "Insidiant Censor",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "CENSOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Virge of admonition",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 5,
+          "damage_raw": "5/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock, Anti-PSYKER*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Virge of Admonition Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Null Field",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative starts the battle with a null range of 1\". Whenever an enemy operative is within null range of this operative, subtract 2\" from the Move stat of that enemy operative and worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "NULLIFYING RITUAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Add 1 to this operative’s null range (to a maximum of 5\"). Nullification tokens in the marker/token guide are numbered, so use the numbered token equal to this operative’s null range. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-cremator",
+      "ordinal": 3,
+      "name": {
+        "en": "Insidiant Cremator",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "CREMATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hand flamer (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hand flamer (deluge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 4,
+          "rules": [
+            "Saturate",
+            "Seek Light",
+            "Torrent 0\"*"
+          ],
+          "rules_text": {
+            "en": "Range 4\", Saturate, Seek Light, Torrent 0\"*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Null mace",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Shock, Anti-PSYKER*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Inspirational Pyre",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative inflicts damage on an enemy operative with either profile of its hand flamer but doesn’t incapacitate it, you can use this rule. If you do, you can select one friendly CELESTIAN INSIDIANT operative within 6\" of this operative to become INSPIRING.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-denuncia",
+      "ordinal": 4,
+      "name": {
+        "en": "Insidiant Denuncia",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "DENUNCIA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Voice of condemnation",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 1,
+          "dmg_crit": 1,
+          "damage_raw": "1/1",
+          "range_in": 6,
+          "rules": [
+            "Seek",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Seek, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Staff of declamation",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Accusing Exorcist",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is INSPIRING, the Suspect & Eliminate strategy ploy costs you 0CP if the enemy operative or marker you select is visible to or within 6\" of this operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SPEAK OF HER DEEDS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select an INSPIRING friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. That operative is no longer INSPIRING. Then, select another friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. Resolve one BENEDICTION from the Martyrdom faction rule on that operative (excluding Exigence). This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-mortisanctus",
+      "ordinal": 5,
+      "name": {
+        "en": "Insidiant Mortisanctus",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "MORTISANCTUS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Blessed broadsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Zealous Ultimatum",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle STRATEGIC GAMBIT. Select one enemy operative within 8\" of this operative and issue an ultimatum to it. Your opponent must accept or decline that ultimatum (if it’s a non-player operative, roll one D6: on a 4+, the ultimatum is accepted, otherwise it’s declined). If the ultimatum is accepted, whenever this operative is fighting against or retaliating against that enemy operative, add 1 to the Atk stat of this operative’s blessed broadsword. The first time this operative incapacitates that enemy operative while fighting or retaliating during the battle, add 1 to the Atk stat of this operative’s blessed broadsword until the end of the battle. In either case, this is to a maximum of 5. If the ultimatum is declined, whenever that enemy operative is fighting against or retaliating against a friendly CELESTIAN INSIDIANT operative, subtract 1 from the Atk stat of that enemy operative’s weapons.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bladed Stance",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-reliquarius",
+      "ordinal": 6,
+      "name": {
+        "en": "Insidiant Reliquarius",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "RELIQUARIUS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Condemnor stakethrower",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 1",
+            "Piercing Crits 1",
+            "Silent",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Devastating 1, Piercing Crits 1, Silent, Anti-PSYKER*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Simulacrum Nullificatus Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Devotion",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of each of this operative’s activations, if it’s INSPIRING and it controls an objective marker or one of your mission markers, one friendly CELESTIAN INSIDIANT operative this operative is visible to and within 6\" of becomes INSPIRING.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "celestian-insidiants:insidiant-warrior",
+      "ordinal": 7,
+      "name": {
+        "en": "Insidiant Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "CELESTIAN INSIDIANT",
+        "IMPERIUM",
+        "ADEPTA SORORITAS",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Condemnor stakethrower",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 1",
+            "Piercing Crits 1",
+            "Silent",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Devastating 1, Piercing Crits 1, Silent, Anti-PSYKER*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Null mace",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Anti-PSYKER*"
+          ],
+          "rules_text": {
+            "en": "Shock, Anti-PSYKER*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Inspired Strikes",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is INSPIRING, add 1 to the Critical Dmg stat of weapons on its datacard.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Martyrdom",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever an INSPIRING friendly CELESTIAN INSIDIANT operative is incapacitated, before it’s removed from the killzone, select one other friendly CELESTIAN INSIDIANT operative that operative is visible to or within 6\" of.\nThen, that selected operative gains one BENEDICTION (incapacitated operatives cannot be selected for a BENEDICTION).",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Benedictions",
+        "zh": null
+      },
+      "text": {
+        "en": "BENEDICTION\nEFFECT\nArdour\nUntil the end of the battle, add 1 to that operative’s APL stat. You cannot select this BENEDICTION for a SUPERIOR operative.\nWrath\nUntil the end of the battle, weapons on that operative’s datacard have the Ceaseless weapon rule\nRestoration\nThat operative regains up to D3+2 lost wounds.\nExigence\nThat operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\"), but must end that move closer to that incapacitated INSPIRING operative.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Weapons of the Witch Hunters",
+        "zh": null
+      },
+      "text": {
+        "en": "PSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\nThat operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\nThat operative cannot use PSYCHIC ranged weapons.\nPSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Inspiration",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly CELESTIAN INSIDIANT operative:\nIncapacitates an enemy operative that has a Wounds stat of 6 or more, that friendly operative becomes INSPIRING.\nPerforms the Charge action, before it moves, it becomes INSPIRING.\nWhenever a friendly CELESTIAN INSIDIANT operative is INSPIRING, weapons on its datacard have the Severe weapon rule.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "SUSPECT & ELIMINATE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one enemy operative or marker. If you select an enemy operative, that operative and each other enemy operative visible to and within 2\" of it gains one of your Suspicion tokens until the end of the turning point. If you selected a marker, each enemy operative contesting that marker gains one of your Suspicion tokens until the end of the turning point. Whenever a friendly CELESTIAN INSIDIANT operative is shooting against or fighting against an operative that has one of your Suspicion tokens, that friendly operative’s weapons have the Punishing weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Ruthless in their pursuit of the witch, Celestian Insidiants are swift to condemn those they suspect of heresy. Protestations of innocence are treated with the callous disregard they deserve.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SUFFERING & SACRIFICE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a wounded friendly CELESTIAN INSIDIANT operative is shooting against, fighting against or retaliating against an enemy operative, its weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Battlefield veterans all, Celestian Insidiants are inured to pain. Injuries serve only to focus their martial prowess and stoke their zealous rage.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WRATHFUL DETERMINATION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly CELESTIAN INSIDIANT operative that has an Engage order, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Once the Celestian Insidiants have detected the spoor of sorcery, they will pursue their targets through hails of fire.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HOLY RESILIENCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an INSPIRING friendly CELESTIAN INSIDIANT operative is fighting or retaliating, Normal and Critical Dmg of 4 or more inflicts 1 less damage on that friendly operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Faith is the greatest of the Celestian Insidiants’ many weapons. So long as it remains unbroken, they may shrug off even the most crippling of injuries and remain in the fight.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "GLORY TO THE MARTYRS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly CELESTIAN INSIDIANT operative is incapacitated while fighting or retaliating. You can strike the enemy operative in that sequence with one of your unresolved successes before it’s removed from the killzone. If that enemy operative is incapacitated as a result, that friendly operative becomes INSPIRING before it’s removed from the killzone and you can resolve the Martyrdom faction rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "There is no greater inspiration than the glorious death of a martyr.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "UNSHAKEABLE PURSUIT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly CELESTIAN INSIDIANT operative’s activation, before or after it performs an action. Until the end of that operative’s activation, you can ignore any changes to its Move stat. If that operative is INSPIRING, add 1\" to its Move stat until the end of that activation. If that operative becomes INSPIRING by performing the Charge action, you can use this ploy before it moves to gain the additional movement (this takes precedence over stats not changing during an action).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Neither fatigue nor terrain can keep a Celestian Insidiant from their quarry.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FAITH & FURY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly CELESTIAN INSIDIANT operative is fighting and you strike the enemy operative in that sequence with a critical success. After resolving that strike, also inflict D3 damage on each other enemy operative visible to and within 2\" of that friendly operative in an order of your choice (roll separately for each). Note that the friendly operative would become INSPIRING if any enemy operatives with a Wounds stat of 6 or more are incapacitated as a result of this damage.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Divine rage empowers these warriors to cleave through multiple foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FERVENT HATE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly CELESTIAN INSIDIANT operative, if it’s shooting against, fighting against or retaliating against an enemy operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the CHAOS and/or PSYKER keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Celestian Insidiants embody the hatred and paranoia of their creed.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "PSYK-OUT GRENADES",
+          "zh": null
+        },
+        "text": {
+          "en": "This equipment allows you to select two utility grenades from the utility grenades equipment (see universal equipment) and they must all be stun grenades. If you also select that equipment as normal, you cannot select any stun grenades (i.e. to give you more than two). Whenever an operative takes a stun test as a result of a friendly CELESTIAN INSIDIANT operative performing the Stun Grenade action, if the result is a 3+, also inflict damage on it equal to the dice result halved (rounding up). If that first operative has the PSYKER keyword, inflict damage on it equal to the dice result instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Powerful psyk-out grenades are particularly potent against psykers.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SAINTLY RELICS",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an attack dice would inflict damage on a friendly CELESTIAN INSIDIANT operative, you can use this rule. If you do, roll one D6, or two D6 if that operative is INSPIRING: if any result is a 6, ignore the damage inflicted from that attack dice. You cannot ignore more than one attack dice per turning point and two attack dice per battle this way.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The witch hunters carry a variety of devotional esoterica believed to shield them from harm, enabling them to continue their holy duties.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "VOCIFERA MORTIS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, when an INSPIRING friendly CELESTIAN INSIDIANT operative is incapacitated, you can use this rule. If you do, for the Martyrdom faction rule, the other friendly CELESTIAN INSIDIANT operative you select can be one that isn’t visible to or within 6\" of that operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Upon the death of its bearer, this device transmits a sombre requiem across the squad’s vox-channel, broadcasting the sister’s martyrdom.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AUTO-FLAGELLATOR",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly CELESTIAN INSIDIANT operative is activated, you can use this rule. If you do, roll one D6 and inflict damage on that operative equal to half the result (rounding up); on a 4+, that operative also becomes INSPIRING. You cannot make more than one friendly operative INSPIRING using this rule per turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The most devout of Celestian Insidiants may bear beneath their power armour instruments of selfflagellation. At times of great import, these devices inflict agonising pain upon the body, focusing the mind and spirit and driving the recipient to inspirational acts of zealotry.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Psyk-Out Grenades token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vocifera Mortis token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Saintly Relics token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Inspiring token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Suspicion token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Zealous Ultimatum token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Holy Defender token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Ardour Benediction token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Nullification token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Inspirational Pyre token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Holy Example token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wrath Benediction token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can an operative within 3\" of a CELESTIAN INSIDIANT operative be selected for a PSYCHIC rule or action by another operative outside that distance?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. An operative cannot benefit from, be selected for, or in any way use a PSYCHIC rule while within range of a CELESTIAN INSIDIANT operative. All PSYCHIC rules have absolutely no effect on operatives within the distance specified by the Weapons of the Witch Hunter faction rule.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": [
+    "Insidiant Cremator 武器规则脚注: *Note that Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book)."
+  ]
+}

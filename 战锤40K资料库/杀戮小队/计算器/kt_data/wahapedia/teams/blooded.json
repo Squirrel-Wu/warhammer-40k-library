@@ -1,0 +1,1628 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "blooded",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/blooded/",
+    "fetched": "2026-12-28",
+    "sha256_html": "095f366e4499455bb34dd59e750863106052da9b8ba7b517e77dcab8ffd6e143",
+    "html_bytes": 227414,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Blooded",
+    "zh": null
+  },
+  "faction": {
+    "en": "Cultists",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Infiltration",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "blooded:traitor-chieftain",
+      "ordinal": 0,
+      "name": {
+        "en": "Traitor Chieftain",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "LEADER",
+        "CHIEFTAIN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Improvised blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Blooded Icon",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a friendly BLOODED operative that has one of your Blooded tokens is incapacitated, if this operative is within 6\" of it, you can regain that token.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lead With Strength",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative has one of your Blooded tokens or is wholly within your opponent’s territory, treat it as if it’s under the GAZE OF THE GODS.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-brimstone-grenadier",
+      "ordinal": 1,
+      "name": {
+        "en": "Traitor Brimstone Grenadier",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "BRIMSTONE GRENADIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Diabolyk bomb",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": 6,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 2",
+            "Limited 1",
+            "Heavy (Reposition only)",
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Blast 2\", Devastating 2, Limited 1, Heavy (Reposition only), Piercing 1, Saturate",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Explosive Demise",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated, before it’s removed from the killzone, you can use this rule. If you do, roll two D6, or one D6 if this operative is within control range of an enemy operative. If any result is a 4+, inflict D3+2 damage on each operative visible to and within 2\" of this operative (roll separately for each). If this operative hasn’t used its diabolyk bomb during the battle, inflict D6+2 damage instead.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-butcher",
+      "ordinal": 2,
+      "name": {
+        "en": "Traitor Butcher",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "BUTCHER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Power weapon & cleaver",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+",
+            "Blood Offering*"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+, Blood Offering*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Unholy Sustenance",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, if it incapacitates the enemy operative in that sequence, it regains up to D3 lost wounds. This is cumulative with the Symbols of Bloody Worship equipment.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Blood Offering",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, the first time you strike with a critical success during that sequence, you gain one Blooded token.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-commsman",
+      "ordinal": 3,
+      "name": {
+        "en": "Traitor Commsman",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "COMMSMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly BLOODED operative (excluding OGRYN) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SACRILEGIOUS ACTUATION",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "You gain one Blooded token. This operative cannot perform this action while within control range of an enemy operative, or if it doesn’t have one of your Blooded tokens.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-corpseman",
+      "ordinal": 4,
+      "name": {
+        "en": "Traitor Corpseman",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "CORPSEMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stimm needle",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 4,
+          "damage_raw": "1/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "STIMM Rules",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Rejuvenated: The operative regains up to 2D3 lost wounds. Enraged: The operative’s melee weapons have the Relentless weapon rule. Fortified: Whenever an attack dice inflicts damage of 3 or more on the operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Regular Dosage",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of the Select Operatives step, if this operative is selected for deployment, you can select one other friendly BLOODED operative to gain one STIMM rule for the battle (excluding Rejuvenated).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "STIMMS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly BLOODED operative within this operative’s control range, then select the Rejuvenated STIMM rule, or one other STIMM rule for that operative to have for the battle. You cannot select each STIMM rule for each operative more than once per battle. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-enforcer",
+      "ordinal": 5,
+      "name": {
+        "en": "Traitor Enforcer",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "ENFORCER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power fist",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Gruelling Disciplinarian",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly BLOODED operative is activated within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured until the end of its activation (including its weapons’ stats).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "ENFORCE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one other friendly BLOODED operative visible to and within 3\" of this operative. That operative can immediately perform a 1AP action for free, but it cannot move more than 2\" during that action. If the selected friendly operative is a COMMSMAN, it cannot perform the Sacrilegious Actuation or Signal actions. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-flenser",
+      "ordinal": 6,
+      "name": {
+        "en": "Traitor Flenser",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "FLENSER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Skinning blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Stalk*"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Stalk*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Stalk",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, if Light or Heavy terrain is within its control range, this weapon has the Lethal 5+ weapon rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Wretched",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order. If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-gunner",
+      "ordinal": 7,
+      "name": {
+        "en": "Traitor Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "blooded:traitor-ogryn",
+      "ordinal": 8,
+      "name": {
+        "en": "Traitor Ogryn",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "OGRYN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 16,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Power maul & mutant claw",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Rending",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Rending, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Avalanche of Muscle",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative ends its move during the Charge action, you can inflict D3 damage on one enemy operative within its control range.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chem-enhanced",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to this operative’s APL stat and it’s not affected by enemy operatives’ Shock and Stun weapon rules.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Brute",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Slow-witted",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-sharpshooter",
+      "ordinal": 9,
+      "name": {
+        "en": "Traitor Sharpshooter",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "SHARPSHOOTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Long-las (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Long-las (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1",
+            "Heavy (Dash only)",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 1, Heavy (Dash only), Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Camo Cloak",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "A Name Whispered In Blood",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT in the first turning point. Select one enemy operative. Whenever this operative is shooting that enemy operative, treat this operative as if it has one of your Blooded tokens and is under the GAZE OF THE GODS.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-thug",
+      "ordinal": 10,
+      "name": {
+        "en": "Traitor Thug",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "THUG"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Heavy club",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Tough",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, or an operative is shooting it, Normal Dmg of 3 or more inflicts 1 less damage on it. This isn’t cumulative with the Fortified STIMM rule (see CORPSEMAN).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-trench-sweeper",
+      "ordinal": 11,
+      "name": {
+        "en": "Traitor Trench Sweeper",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "TRENCH SWEEPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shotgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet & shield",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Shield*"
+          ],
+          "rules_text": {
+            "en": "Shield*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shielding",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, you can use this rule. If you do, until the start of this operative’s next activation: Subtract 2\" from its Move stat. Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "blooded:traitor-trooper",
+      "ordinal": 12,
+      "name": {
+        "en": "Traitor Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly BLOODED TROOPER operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Blooded",
+        "zh": null
+      },
+      "text": {
+        "en": "You gain one Blooded token:\nIn the Ready step of each Strategy phase.\nThe first time an enemy operative is incapacitated during each turning point.\nThe first time a friendly operative is incapacitated within 6\" of an enemy operative during each turning point.\nAs a STRATEGIC GAMBIT, you can assign any of your unassigned Blooded tokens to friendly BLOODED operatives. Each operative cannot have more than one of your Blooded tokens. Then, if four or more friendly operatives in the killzone have one of your Blooded tokens, you can select one of them to be under the GAZE OF THE GODS until the end of the turning point.\nWhenever a friendly BLOODED operative has one of your Blooded tokens, its weapons have the Accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE OF THE GODS, you can retain one of your normal successes as a result of the Accurate 1 weapon rule as a critical success instead.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "GLORY KILL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one enemy operative. Until the end of the turning point, whenever a friendly BLOODED operative is shooting against, fighting against or retaliating against that enemy operative, that shooting, fighting or retaliating operative’s weapons have the Ceaseless weapon rule, or Relentless if it has one of your Blooded tokens.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By bringing down the strongest and most capable of enemies, the Blooded may provide a worthy offering to the Ruinous Powers.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RECKLESS ASPIRANT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BLOODED operative that’s wholly within your opponent’s territory and doesn’t have one of your Blooded tokens is shooting or fighting, its weapons have the Accurate 1 weapon rule. Whenever a friendly BLOODED operative that has one of your Blooded tokens is wholly within your opponent’s territory, its weapons have the Punishing weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "No coward can earn glory. The Blooded are willing to risk life and limb in pursuit of malefic warp powers.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "MALEVOLENT GRIT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly BLOODED operative that has one of your Blooded tokens or is wholly within your opponent’s territory, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Those that have earned the favour of the Dark Gods of Chaos may draw upon the warp to predict and avoid the bullets of their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BITTER DEMISE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BLOODED operative is incapacitated, before it’s removed from the killzone, roll one D3: on a 3 (or 2+ if that friendly operative has one of your Blooded tokens), inflict damage equal to the result on one enemy operative visible to and within 2\" of that friendly operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Consumed by hatred, the Blooded spit, curse and lash out as they die, screaming aggrieved words of heresy as they land a final strike upon the foe.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "CALLOUS DISREGARD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly BLOODED operative performs the Shoot action and you’re selecting a valid target. Having other friendly BLOODED operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected. Until the end of that action, whenever you discard an attack dice as a fail, inflict damage equal to the dice result on one friendly operative of your choice within control range of the target.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Pity is a trait of the weak. The Blooded will gladly turn their guns upon their own kin if doing so will ensure the destruction of an enemy.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "MOMENT OF REPUTE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during the activation of a friendly BLOODED operative that’s under the GAZE OF THE GODS, before or after it performs an action. Until the end of that operative’s activation, add 1 to its APL stat.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When infused with a portion of the Dark Gods’ power, the Blooded are lent infernal speed and aggression.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "REWARD EARNED",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative is incapacitated by a friendly BLOODED operative within 2\" of it that has one of your Blooded tokens. You gain one Blooded token.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The surest way to earn the attention of the Ruinous Powers is to draw blood in their name.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DARK FAVOUR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly BLOODED operative that has one of your Blooded tokens is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BLOODED operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Those who have spilled the blood of the foe and earned the favour of their infernal patron may be spared from death, as long as another pays the price in their stead.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHAOS SIGIL",
+          "zh": null
+        },
+        "text": {
+          "en": "The Reward Earned firefight ploy costs you 0CP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The disquieting sigils carried by the Blooded bend reality and thin the veil between realspace and the ever-shifting tides of the warp.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SINISTER TROPHIES",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly BLOODED operative that has one of your Blooded tokens and is within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Blooded adorn their armour with severed heads affixed to rusty spikes, cloaks and tabards of flayed skin, and all manner of other grisly trophies hacked from the corpses of their victims.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SYMBOLS OF BLOODY WORSHIP",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly BLOODED operative ends an action, if it wasn’t incapacitated but inflicted damage on any enemy operatives during that action, it regains 1 lost wound.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Desperate to garner the favour of malefic warp entities, the Blooded will daub their armour with bloody runes and take risks to be imbued with malevolent power.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WICKED BLADES",
+          "zh": null
+        },
+        "text": {
+          "en": "Add 1 to both Dmg stats of each friendly BLOODED operative’s bayonet, bayonet & shield and improvised blade for the battle.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Ruinous Powers respect nothing so much as the lethal arena of close combat, and so the Blooded seek to plunge their wickedly sharp weapons into the flesh of their foes.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Blooded Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Blooded Icon Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Enraged Stimm Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "A Name Whispered in Blood Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Under The Gaze of The Gods Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Fortified Stimm Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Shielding Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Diabolyk Bomb Token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Glory Kill Token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块或区块无条目 -> faq=[]"
+  ]
+}

@@ -1,0 +1,1563 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "spectre-squad",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/spectre-squad",
+   "fetched": "2026-12-28",
+   "sha256_html": "d8b8a4b60e421e5258159927107d9ca9e1c936391edb9a1e5b1f9aec7cc14d7c",
+   "html_bytes": 1416212,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/spectre-squad/",
+   "fetched": "2026-12-28",
+   "sha256_html": "756a9a6e7dfdb718176511de307d7a9b3143162893a59f929e00f5f4ec7ddc2e",
+   "html_bytes": 242073,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Spectre Squad",
+  "zh": "魅影小队"
+ },
+ "faction": {
+  "en": "Astra Militarum",
+  "zh": "星界军"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "tomb-world",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "spectre-squad:veteran-sergeant",
+   "site_id": "spectre-squad:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Spectre Veteran Sergeant",
+    "zh": "魅影老兵军士"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "LEADER",
+    "VETERAN SERGEANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 9,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Scoped lascarbine",
+      "zh": "带瞄准镜的激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Rending",
+      "zh": "致命 5+，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Bionic arm",
+      "zh": "仿生臂"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "ISSUE MISSION",
+      "zh": "下达任务"
+     },
+     "kind": "unique_action",
+     "ap_cost": 0,
+     "text": {
+      "en": "Select one expended friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) visible to this operative that hasn’t interrupted an enemy operative’s activation with the Elite Fieldcraft faction rule this turning point. Until the end of the turning point, that friendly operative can do so even though it’s expended (taking precedence over the normal rules). However, if it does, it cannot counteract during the turning point, or perform the Reposition action if it’s already done so this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名本转折点尚未以野战精锐阵营规则打断过敌方特工激活的己方魅影小队待机特工（不包括通讯中继信标），该特工须对本特工可见。直到本转折点结束，该己方特工即使处于待机状态也可以这样做（其规则优先级高于正常规则）。但是，若它这样做，则它在本转折点内不能进行反应；若它本转折点已经执行过转移行动，也不能再执行转移行动。当本特工处于一名敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝0AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:vox-relay-beacon",
+   "site_id": "spectre-squad:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Spectre Vox-Relay Beacon",
+    "zh": "魅影通讯中继信标"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "VOX-RELAY BEACON"
+   ],
+   "apl": 1,
+   "move_in": 0,
+   "save": "5+",
+   "wounds": 3,
+   "base": "⌀25mm",
+   "weapons": [],
+   "abilities": [
+    {
+     "name": {
+      "en": "Pre-Deploy",
+      "zh": "预部署"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "In the Set Up Operatives step, this operative can be set up outside of your drop zone. It must be set up in a location it can be placed, wholly within your territory and more than 2\" from markers and equipment terrain features.",
+      "zh": "在部署特工步骤中，此特工可以部署在你的降落区之外。它必须部署在一个能够放置它的位置，完全位于你的领地内，并且距离标识和装备地形模型超过 2\"。"
+     }
+    },
+    {
+     "name": {
+      "en": "Expendable",
+      "zh": "消耗品"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot perform any actions other than Signal. It cannot counteract, retaliate or assist in a fight. This operative cannot contest markers or areas of the killzone, and is ignored for your opponent’s kill / elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.). Operatives can move through this operative. Your opponent can ignore this operative’s control range at any time. Whenever a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can ignore this operative’s control range. Note that control range wouldn’t be mutual when ignored.",
+      "zh": "此特工不能执行传讯以外的任何行动。它无法进行反应、反击或协助近战。此特工不能争夺标识或杀戮区内的区域，并且在对手的击杀／淘汰行动中会被忽略（当它残废时，以及在确定你的起始特工数量时）。如果胜利条件或计分 VP 要求特工‘逃离’、‘存活’或被敌方特工残废，它也会被忽略（如果它逃离／存活／残废，在确定必须有多少名特工逃离／存活／残废等时）。特工可以穿过此特工移动。对手可以随时忽略此特工的控制范围。每当一名友方魅影小队特工正在执行射击行动且你正在选择有效目标时，你可以忽略此特工的控制范围。注意，控制范围被忽略时不是相互的。",
+      "en_wahapedia": "This operative cannot perform any actions other than Signal. It cannot counteract, retaliate or assist in a fight. This operative cannot contest markers or areas of the killzone, and is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.). Operatives can move through this operative. Your opponent can ignore this operative’s control range at any time. Whenever a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can ignore this operative’s control range. Note that control range wouldn’t be mutual when ignored."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one other friendly SPECTRE SQUAD operative within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择此特工 6\" 范围内的另一名友方魅影小队特工。直到该特工的下一次激活结束为止，其行动点数上限属性加 1。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:field-medicae",
+   "site_id": "spectre-squad:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Spectre Field Medicae",
+    "zh": "魅影战地医师"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "FIELD MEDICAE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lascarbine",
+      "zh": "激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Lasrifle",
+      "zh": "激光步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Lethal 5+",
+      "zh": "重型(仅限转移)，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Medic!",
+      "zh": "医疗兵!"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time during each turning point that another friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": "在每个转折点中，第一次当另一名己方魅影小队特工（不包括通讯中继信标）在对此特工可见且位于其 3\" 范围内时将要残废，你可以使用此规则，前提是此特工与该特工均不处于敌方特工的控制范围内。若你如此做，该己方特工不会残废，剩余 1 点伤势，且在该行动的剩余时间内不能残废。该行动结束后，该己方特工可以立即执行一次免费的冲刺行动，但该次移动必须在此特工的控制范围内结束。此特工与该特工的行动点数上限属性各减 1，直到它们各自的下一次激活结束为止；若此规则是在该己方特工的激活期间使用的，则该次激活结束。若此特工已残废，或若该行动为射击行动且此特工将成为主要目标或次要目标，则你不能使用此规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "MEDIKIT",
+      "zh": "医疗包"
+     },
+     "kind": "unique_action",
+     "ap_cost": 0,
+     "text": {
+      "en": "Select one friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于此特工控制范围内的己方魅影小队特工（不包括通讯中继信标），使其恢复至多 2D3 点已失去的伤势。它不能是在本转折点中已经对其使用过医疗兵!规则的特工。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝0AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:grenadier",
+   "site_id": "spectre-squad:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Spectre Grenadier",
+    "zh": "魅影掷弹手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "GRENADIER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lascarbine",
+      "zh": "激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Lasrifle",
+      "zh": "激光步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Lethal 5+",
+      "zh": "重型(仅限转移)，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Grenadier",
+      "zh": "掷弹兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can use frag, krak, and smoke grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "zh": "此特工可以使用破片手雷、穿甲手雷和烟雾手雷（参见通用装备）。这样做不会计入你拥有的任何有限使用次数（即，若你也从装备中为其他特工选择了这些手雷）。每当此特工使用破片手雷或穿甲手雷时，该武器的命中属性提高 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Melta Mine",
+      "zh": "热熔地雷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative is carrying your Melta Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action. That marker cannot be placed within an enemy operative’s control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it’s removed with this operative).",
+      "zh": "此特工携带着你的热熔地雷标识。它可以对该标识执行拾取标识行动，且每当它对该标识执行放置标识行动时，它可以立即执行一次免费的冲刺行动。该标识不能放置在敌方特工的控制范围内（若此特工在携带该标识时残废，且该标识无法放置，则它会随此特工一同移除）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Proximity Mine",
+      "zh": "感应式地雷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time your Melta Mine marker is within another operative’s control range, remove that marker and inflict 2D6+3 damage on that operative; if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Note that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+      "zh": "当你的热熔地雷标识第一次位于另一名特工的控制范围内时，移除该标识并对该特工造成 2D6+3 点伤害；若它没有残废，则结束它的行动（若有），即使该行动的效果并未达成。若它无法被放置，则将其移动最小距离以使其能够被放置。请注意，此特工在这些效果中被忽略（即它不能引爆该标识，也不能从该标识受到伤害）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:guide",
+   "site_id": "spectre-squad:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Spectre Guide",
+    "zh": "魅影引导手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "GUIDE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lascarbine",
+      "zh": "激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Lasrifle",
+      "zh": "激光步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Lethal 5+",
+      "zh": "重型(仅限转移)，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Prepared Killzone",
+      "zh": "有所准备的杀戮区"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can select one additional equipment option, but it must be an Ammo Cache or an equipment terrain feature (see universal equipment).",
+      "zh": "你可以选择一个额外的装备选项，但它必须是弹药储备或装备地形模型（参见通用装备）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Scout Terrain",
+      "zh": "侦察地形"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Terrain feature s within your territory or within 3\" of this operative are scouted for friendly SPECTRE SQUAD operatives. Once in each of their activations, friendly SPECTRE SQUAD operatives can do one of the following: Ignore the first vertical distance of 2\" it moves during one climb up if the terrain feature is scouted for friendly SPECTRE SQUAD operatives. Perform the Operate Hatch action for 1 less AP if the access point is scouted for friendly SPECTRE SQUAD operatives.",
+      "zh": "位于你的领地内或在此特工 3\" 范围内的地形模型，已为己方魅影小队特工侦察。己方魅影小队特工在各自每次激活中可以做以下其中一项：若该地形模型已为己方魅影小队特工侦察，则忽略其在一次向上攀爬期间移动的第一个 2\" 垂直距离；若该访问点已为己方魅影小队特工侦察，则执行操作舱门行动时少花费 1 AP。",
+      "en_wahapedia": "Terrain features within your territory or within 3\" of this operative are scouted for friendly SPECTRE SQUAD operatives. Once in each of their activations, friendly SPECTRE SQUAD operatives can do one of the following: Ignore the first vertical distance of 2\" it moves during one climb up if the terrain feature is scouted for friendly SPECTRE SQUAD operatives. Perform the Operate Hatch action for 1 less AP if the access point is scouted for friendly SPECTRE SQUAD operatives."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:gunner",
+   "site_id": "spectre-squad:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Spectre Gunner",
+    "zh": "魅影炮手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "范围 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "spectre-squad:heavy-gunner",
+   "site_id": "spectre-squad:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Spectre Heavy Gunner",
+    "zh": "魅影重炮手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "HEAVY GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Laspistol",
+      "zh": "激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "范围 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Missile launcher (frag)",
+      "zh": "导弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Heavy"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Heavy",
+      "zh": "爆炸 2\"，重型"
+     }
+    },
+    {
+     "name": {
+      "en": "Missile launcher (krak)",
+      "zh": "导弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Heavy",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Heavy, Piercing 1",
+      "zh": "重型，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Weapons Team",
+      "zh": "武器小组"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, if a friendly LOADER operative is within its control range, all profiles of its missile launcher have the Heavy (Dash only) weapon rule instead of the Heavy weapon rule until the end of that activation.",
+      "zh": "每当此特工被激活时，若一名己方装填手特工位于其控制范围内，则其导弹发射器的所有配置均具有重型(仅限冲刺)武器规则，而非重型武器规则，直到该次激活结束。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:loader",
+   "site_id": "spectre-squad:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Spectre Loader",
+    "zh": "魅影装填手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "LOADER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Laspistol",
+      "zh": "激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "范围 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Weapon Assist",
+      "zh": "武器助手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever another friendly SPECTRE SQUAD operative within control range of this operative is shooting, you can re-roll one of your attack dice.",
+      "zh": "每当另一名位于此特工控制范围内的己方魅影小队特工正在射击时，你可以重掷你的一颗攻击骰。"
+     }
+    },
+    {
+     "name": {
+      "en": "LOAD WEAPON",
+      "zh": "装填武器"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly SPECTRE SQUAD operative within this operative’s control range and not within 3\" of enemy operatives. That friendly operative can immediately perform a free Shoot action (excluding Guard), and you can change its order to do so. This operative cannot perform this action while within control range of an enemy operative, while counteracting, or during an activation in which it performed the Charge, Dash or Shoot action (or vice versa).",
+      "zh": "选择一名位于此特工控制范围内且不在敌方特工 3\" 范围内的己方魅影小队特工。该己方特工可以立即执行一次免费的射击行动（不包括戒备），并且你可以为此改变它的命令。此特工在敌方特工的控制范围内时、进行反应时，或在其执行了冲锋、冲刺或射击行动的激活期间（反之亦然），不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:sharpshooter",
+   "site_id": "spectre-squad:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Spectre Sharpshooter",
+    "zh": "魅影神射手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "SHARPSHOOTER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Long-las (concealed)",
+      "zh": "激光长枪（隐匿）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy",
+      "Silent",
+      "Concealed Position *"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy, Silent, Concealed Position *",
+      "zh": "毁灭 3，重型，安静，隐匿位置 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Long-las (mobile)",
+      "zh": "激光长枪（移动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Long-las (stationary)",
+      "zh": "激光长枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy",
+      "zh": "毁灭 3，重型"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Concealed Position",
+      "zh": "* 隐匿位置"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+      "zh": "本特工只能在战斗中首次执行射击行动时使用此武器。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:stub-gunner",
+   "site_id": "spectre-squad:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Spectre Stub-Gunner",
+    "zh": "魅影机枪手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "STUB-GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autostubber (focused)",
+      "zh": "自动机枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only)",
+      "zh": "重型(仅限冲刺)"
+     }
+    },
+    {
+     "name": {
+      "en": "Autostubber (suppressive)",
+      "zh": "自动机枪（压制）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "5+",
+     "dmg_normal": 0,
+     "dmg_crit": 0,
+     "damage_raw": "0/0",
+     "range_in": null,
+     "rules": [
+      "Heavy",
+      "Lethal 5+",
+      "Seek Light",
+      "Stun",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy, Lethal 5+, Seek Light, Stun, Torrent 1\"",
+      "zh": "重型，致命 5+，追踪轻型，晕眩，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Autostubber (sweeping)",
+      "zh": "自动机枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Torrent 1\"",
+      "zh": "重型(仅限冲刺)，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Suppressive Fire",
+      "zh": "压制火力"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative is visible to and within 3\" of this operative, if this operative has an Engage order and isn’t within control range of any other enemy operatives, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 1). This rule has no effect if this operative performed the Charge action during this turning point.",
+      "zh": "每当一名敌方特工对本法特工可见且位于本法特工 3\" 范围内时，若本法特工拥有交战命令，且不处于任何其他敌方特工的控制范围内，则该敌方特工武器的攻击属性减 1（最低为 1）。若本法特工在本转折点期间执行过冲锋行动，则此规则无效。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:trooper",
+   "site_id": "spectre-squad:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Spectre Trooper",
+    "zh": "魅影士兵"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "TROOPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lascarbine",
+      "zh": "激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Lasrifle",
+      "zh": "激光步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Lethal 5+",
+      "zh": "重型(仅限转移)，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Cool-Headed",
+      "zh": "头脑冷静"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, one friendly SPECTRE SQUAD operative with this rule can interrupt an enemy operative’s activation with the Elite Fieldcraft faction rule for 0 Fieldcraft points (taking precedence over the normal rules).",
+      "zh": "每转折点一次，一名拥有此规则的己方魅影小队特工可以花费 0 点野战点数，用野战精锐阵营规则打断一名敌方特工的激活（其规则优先级高于正常规则）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spectre-squad:vox-operator",
+   "site_id": "spectre-squad:11",
+   "ordinal": 11,
+   "name": {
+    "en": "Spectre Vox-Operator",
+    "zh": "魅影通讯手"
+   },
+   "keywords": [
+    "SPECTRE SQUAD",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "VOX-OPERATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lascarbine",
+      "zh": "激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Lasrifle",
+      "zh": "激光步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Lethal 5+",
+      "zh": "重型(仅限转移)，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) visible to this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择另一名对本特工可见的己方魅影小队特工（不包括通讯中继信标）。直到该特工的下一次激活结束为止，其行动点数上限加 1。本法特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Elite Fieldcraft",
+    "zh": "野战精锐"
+   },
+   "text": {
+    "en": "Veteran combatants and expert scouts, Spectre Squad operatives are highly skilled in reactive warfare, reading their enemies’ movements and using the terrain to outmanoeuvre and ambush them.\nIn the Ready step of each Strategy phase, you gain 1 Fieldcraft point, or 2 if a friendly SPECTRE SQUAD VOX-OPERATOR operative is in the killzone and isn’t within control range of enemy operatives. At the end of each turning point, discard your Fieldcraft points. After an enemy operative that has an Engage order performs an action during its activation, you can spend 1 of your Fieldcraft points to interrupt that activation. If you do, a ready friendly SPECTRE SQUAD operative that isn’t within control range of any other enemy operatives can perform a free Shoot (excluding Guard), Dash or Reposition action.\nYou cannot interrupt each enemy operative’s activation more than once per activation (including Guard), and each friendly operative cannot perform more than one free action per turning point as a result of this rule.\nIf it’s the Shoot action, you can change that friendly operative’s order to perform this action. You cannot select any other enemy operative as a valid target during that action. Being within that enemy operative’s control range (but no others) doesn’t prevent that friendly operative from performing that action, in which case follow the rules for a point-blank shot from the Guard action.\nIf it’s the Reposition action, that friendly operative cannot perform that action again during the turning point. If it’s the Dash or Reposition action, that friendly operative cannot end this move closer to that enemy operative or your opponent’s drop zone (unless it ends that move wholly within your drop zone). In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), ignore Wall terrain when determining closer and you cannot teleport.",
+    "zh": "作为久经沙场的战士和侦察专家，魅影小队的特工精通反应式作战，能够读懂敌人的动向，并利用地形以智谋胜过敌人、伏击敌人。\n在每个战略阶段的就绪步骤中，你获得 1 点野战点数，若一名己方魅影小队通讯兵特工位于杀戮区且不在敌方特工的控制范围内，则获得 2 点。在每个转折点结束时，丢弃你的野战点数。在具有交战命令的敌方特工于其激活期间执行一个行动后，你可以花费 1 点野战点数来打断该激活。若你这样做，一名处于就绪状态的己方魅影小队特工，若不在任何其他敌方特工的控制范围内，便可以执行一次免费的射击（不含戒备）、冲刺或转移行动。\n对于每名敌方特工，在每次激活中你最多只能打断其激活一次（包括戒备）；且每名己方特工在每个转折点中因本规则最多只能执行一次无消耗行动。\n若该行动是射击行动，你可以改变该己方特工的命令来执行此行动。在该行动期间，你不能选择任何其他敌方特工作为有效目标。身处该敌方特工的控制范围内（但不包括其他敌方特工的控制范围）并不会阻止该己方特工执行该行动；在此情况下，遵循戒备行动中的抵近射击规则。\n若该行动是转移行动，则该己方特工在此转折点内不能再次执行该行动。若该行动是冲刺或转移行动，则该己方特工不能以更靠近该敌方特工或你对手的降落区的位置结束此移动（除非它以完全位于你的降落区内的位置结束此移动）。在使用近距离战斗规则的杀戮区（例如杀戮区：墓穴世界）中，判定是否更近时忽略墙体地形，且你不能传送。",
+    "en_wahapedia": "In the Ready step of each Strategy phase, you gain 1 Fieldcraft point, or 2 if a friendly SPECTRE SQUAD VOX-OPERATOR operative is in the killzone and isn’t within control range of enemy operatives. At the end of each turning point, discard your Fieldcraft points. After an enemy operative that has an Engage order performs an action during its activation, you can spend 1 of your Fieldcraft points to interrupt that activation. If you do, a ready friendly SPECTRE SQUAD operative that isn’t within control range of any other enemy operatives can perform a free Shoot (excluding Guard), Dash or Reposition action.\nYou cannot interrupt each enemy operative’s activation more than once per activation (including Guard), and each friendly operative cannot perform more than one free action per turning point as a result of this rule.\nIf it’s the Shoot action, you can change that friendly operative’s order to perform this action. You cannot select any other enemy operative as a valid target during that action. Being within that enemy operative’s control range (but no others) doesn’t prevent that friendly operative from performing that action, in which case follow the rules for a point-blank shot from the Guard action.\nIf it’s the Reposition action, that friendly operative cannot perform that action again during the turning point. If it’s the Dash or Reposition action, that friendly operative cannot end this move closer to that enemy operative or your opponent’s drop zone (unless it ends that move wholly within your drop zone). In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), ignore Wall terrain when determining closer and you cannot teleport."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Camo Cloaks",
+    "zh": "迷彩斗篷"
+   },
+   "text": {
+    "en": "Though not as advanced as camelioline, the camouflage cloaks issued to Spectre Squads help to conceal them in dense terrain, especially when coupled with the operatives’ veteran skills in evading detection.\nWhenever an operative is shooting a friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON), if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+    "zh": "尽管不如 camelioline 先进，配发给魅影小队的迷彩斗篷仍有助于他们在茂密地形中隐蔽自己，尤其是结合特工们躲避侦测的老练技巧时。\n每当一名特工射击一名己方魅影小队特工（不包括通讯中继信标）时，若你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或者你可以改为将一个掩护豁免作为关键成功来保留。此效果不与来自制高点地形的改良掩护豁免累积。",
+    "en_wahapedia": "Whenever an operative is shooting a friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON), if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "DISAPPEAR",
+     "zh": "消失"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "One friendly SPECTRE SQUAD operative can immediately perform a free Reposition action. It cannot end that move closer to enemy operatives or your opponent’s drop zone (unless it ends that move wholly within your drop zone) and it cannot perform that action again during the turning point. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), ignore Wall terrain when determining closer.",
+     "zh": "一名己方魅影小队特工可以立即执行一次免费的转移行动。它不能以更靠近敌方特工或你对手的降落区的位置结束该移动（除非它以完全位于你的降落区内的位置结束该移动），且它在转折点内不能再次执行该行动。在使用近距离战斗规则的杀戮区（例如杀戮区：墓穴世界）中，判定是否更近时忽略墙体地形。"
+    },
+    "fluff": {
+     "en": "Spectres know many ways to fade out of sight and rapidly reposition.",
+     "zh": "魅影们深知许多从视线中淡出并迅速转移的方法。"
+    }
+   },
+   {
+    "name": {
+     "en": "HIDDEN ENGAGEMENT",
+     "zh": "隐秘交战"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly SPECTRE SQUAD operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Balanced weapon rule. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+     "zh": "每当一名己方魅影小队特工进行射击时，若从目标的角度看该特工拥有掩护，则该己方特工的武器具有平衡武器规则。请注意，你的对手仍负责确定相应的瞄准线（即由他们决定从其特工底座的哪一点引出瞄准线）。"
+    },
+    "fluff": {
+     "en": "Long experience and intensive training aid these operatives in picking off their targets from concealed positions.",
+     "zh": "长期的经验与高强度的训练帮助这些特工从隐蔽位置狙杀目标。"
+    }
+   },
+   {
+    "name": {
+     "en": "AMBUSHING VOLLEY",
+     "zh": "齐射伏击"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly SPECTRE SQUAD operative is activated, if it’s more than 3\" from enemy operatives and isn’t a valid target for enemy operatives before determining its order, its ranged weapons (excluding the suppressive profile of an autostubber) have the Devastating 1 weapon rule until the end of that activation. If that weapon already had the Devastating x weapon rule, add 1 to the x of its Devastating x weapon rule instead.",
+     "zh": "每当一名己方魅影小队特工被激活时，若在确定其命令之前，它与敌方特工的距离超过 3\"，且不是敌方特工的有效目标，则其远程武器（不包括 autostubber 的压制配置）在本次激活结束前具有毁灭 1 武器规则。若该武器已具有毁灭x武器规则，则改为将其毁灭x武器规则的 x 加 1。"
+    },
+    "fluff": {
+     "en": "Having identified their target’s weak points, Spectres burst from ambush with their guns blazing to finish off the foe.",
+     "zh": "在查明目标的弱点后，魅影们从埋伏中猛然杀出，枪火齐鸣，将敌人彻底解决。"
+    }
+   },
+   {
+    "name": {
+     "en": "PATIENCE",
+     "zh": "耐心"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "In the Firefight phase of this turning point, you can do one of the following: Once, when it’s your turn to activate a friendly operative, you can skip that activation. You cannot do this until after your opponent’s first activation. When a friendly SPECTRE SQUAD operative performs the Shoot or Fight action during its activation, if it’s the last friendly operative to be activated during this turning point, its weapons have the Relentless weapon rule for that action.",
+     "zh": "在本转折点的交战阶段，你可以执行以下一项：仅一次，当轮到你激活一名己方特工时，你可以跳过该次激活。在对手首次激活之后，你才能这样做。当一名己方魅影小队特工在其激活期间执行射击或近战行动时，若它是本转折点中最后一个被激活的己方特工，则其武器针对该行动具有毫不留情武器规则。"
+    },
+    "fluff": {
+     "en": "Bloody experience has taught these operatives the merits of patience.",
+     "zh": "浴血的经验教会了这些特工耐心有何等价值。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "DODGE",
+     "zh": "闪避"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly SPECTRE SQUAD operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+     "zh": "在己方魅影小队特工的激活期间，在其执行一项行动之前或之后使用此交战计谋。在该次激活期间，该特工执行后撤行动时少花费 1 AP。"
+    },
+    "fluff": {
+     "en": "No soldier lives to become a Spectre without supreme survival instincts.",
+     "zh": "没有哪个士兵能在没有超凡生存本能的情况下活着成为魅影队员。"
+    }
+   },
+   {
+    "name": {
+     "en": "SILENT KILLERS",
+     "zh": "寂静杀手"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly SPECTRE SQUAD operative’s activation before or after it performs an action, if it has a Conceal order and isn’t a valid target for enemy operatives. Until the end of that activation, it can perform the Charge action while it has a Conceal order, and the first time it strikes you can inflict 3 additional damage, but cannot resolve any other successes during that sequence.",
+     "zh": "若一名己方魅影小队特工具有隐匿命令且不是敌方特工的有效目标，则可在其激活期间、在其执行一项行动之前或之后使用此交战计谋。直到该次激活结束，它在具有隐匿命令时也能够执行冲锋行动，并且它首次进行打击时，你可以造成 3 点额外伤害，但它在该序列中不能结算其他任何成功。"
+    },
+    "fluff": {
+     "en": "These operatives can quietly eliminate foes without raising the alarm.",
+     "zh": "这些特工能够悄无声息地消灭敌人，而不会拉响警报。"
+    }
+   },
+   {
+    "name": {
+     "en": "SHARP REACTIONS",
+     "zh": "敏锐反应"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after an enemy operative that has a Conceal order performs an action during its activation, if it’s within 8\" of a friendly SPECTRE SQUAD operative. You can use the Elite Fieldcraft faction rule to interrupt that activation with that friendly SPECTRE SQUAD operative regardless of that enemy operative’s order (taking precedence over the normal rules).",
+     "zh": "在一名具有隐匿命令的敌方特工于其激活期间执行一项行动后，若它位于一名己方魅影小队特工的 8\" 范围内，你可以使用此交战计谋。你可以使用野战精锐阵营规则，让该己方魅影小队特工打断该次激活，无论该敌方特工的命令为何（其规则优先级高于正常规则）。"
+    },
+    "fluff": {
+     "en": "These veteran operatives fight in a swift and responsive fashion.",
+     "zh": "这些老兵特工以迅捷而灵敏的方式作战。"
+    }
+   },
+   {
+    "name": {
+     "en": "PREPARED DEFENCE",
+     "zh": "预设防务"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly SPECTRE SQUAD operative that has a Conceal order or is ready is retaliating. You can do one of the following: At the start of the Resolve Attack Dice step, you can resolve one of your successes before the normal order. If you do, that success must be used to block. When you block, that block can be allocated to block two unresolved successes (instead of one). You cannot use this ploy during an activation in which you’ve interrupted with the Elite Fieldcraft faction rule.",
+     "zh": "当一名具有隐匿命令或已就绪的己方魅影小队特工进行反击时，使用此交战计谋。你可以执行以下一项：在结算攻击骰步骤开始时，你可以在正常顺序之前结算自己的一个成功。若你这样做，该成功必须用于格挡。当你进行格挡时，该格挡可以分配用于格挡两个未结算的成功（而非一个）。在你已用野战精锐阵营规则打断的激活期间，你不能使用此计谋。"
+    },
+    "fluff": {
+     "en": "Spectres always have an escape route and defensive measures in place.",
+     "zh": "魅影队员总是备好逃生路线和防御措施。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "SNIPER OVERWATCH",
+     "zh": "守望狙击"
+    },
+    "text": {
+     "en": "Once per turning point, a friendly SPECTRE SQUAD operative can use the following ranged weapon: Sniper Overwatch NAME ATK HIT DMG Sniper Overwatch 4 3+ 3/3 WR Devastating 2, Heavy (Dash only), Saturate, Silent",
+     "zh": "每转折点一次，一名己方魅影小队特工可以使用以下远程武器：守望狙击 名称 攻击 命中 伤害 守望狙击 4 3+ 3/3 武器规则 毁灭 2，重型(仅限冲刺)，集中，安静"
+    },
+    "fluff": {
+     "en": "The Spectres coordinate with snipers that have moved up to encircle the battlefield, calling in and spotting shots from flanking positions.",
+     "zh": "魅影队员会与已前出包围战场的狙击手协同，从侧翼阵位呼叫并指引射击。"
+    }
+   },
+   {
+    "name": {
+     "en": "TVID-FEED TRIANGULATION",
+     "zh": "视讯反馈型定位仪"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, that target cannot be obscured if either of the following are true: It’s also a valid target for another friendly SPECTRE SQUAD operative. It’s within 6\" of a friendly VOX-RELAY BEACON operative.",
+     "zh": "每转折点一次，当一名己方魅影小队特工正在执行射击行动且你正在选择有效目标时，你可以使用此规则。若你这样做，只要以下任一情况属实，该目标就不能被遮挡：它同时也是另一名己方魅影小队特工的有效目标。它位于一名己方通讯中继信标特工的 6\" 范围内。"
+    },
+    "fluff": {
+     "en": "By sharing the vid-feed data from their helm cameras, the Spectres are able to triangulate optimal firing solutions on their foes.",
+     "zh": "通过共享来自头盔摄像头的视讯反馈数据，魅影队员能够三角定位出针对敌人的最佳射击解算。"
+    }
+   },
+   {
+    "name": {
+     "en": "STARSHELL FLARE",
+     "zh": "照明弹"
+    },
+    "text": {
+     "en": "STRATEGIC GAMBIT. One friendly SPECTRE SQUAD operative can immediately perform a free Stun Grenade action. Performing this action using this rule doesn’t count towards its action limits (i.e. if you also select that grenade from equipment). When an enemy operative’s APL stat is changed as a result of this STRATEGIC GAMBIT, you cannot use this equipment for the rest of the battle.",
+     "zh": "战略计划。一名己方魅影小队特工可以立即免费执行一次震荡手雷行动。使用此规则执行该行动不计入其行动上限（即，即使你同时从装备中选择了该手雷）。当一名敌方特工的行动点数上限属性因该战略计划而改变时，你在本场战斗的剩余时间内不能使用此装备。"
+    },
+    "fluff": {
+     "en": "While starshells are commonly used by the Imperial Guard for battlefield illumination, these wily veterans employ them to stun and distract.",
+     "zh": "虽然照明弹通常被帝国戒备军用于照亮战场，但这些狡猾的老兵却用它们来使敌人晕眩并分散其注意力。"
+    }
+   },
+   {
+    "name": {
+     "en": "ADVANCED CAMOUFLAGE",
+     "zh": "先进伪装"
+    },
+    "text": {
+     "en": "Friendly SPECTRE SQUAD operatives (excluding VOX-RELAY BEACON) can perform the following unique action: ADVANCED CAMOUFLAGE 1AP Until the start of this operative’s next activation, while it has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot perform this action while visible to and within 3\" of an enemy operative.",
+     "zh": "己方魅影小队特工（不包括通讯中继信标）可以执行以下独特行动：先进伪装1AP 直到本特工的下一次激活开始为止，当它拥有隐匿命令且拥有掩护时，它不能被选为有效目标，其规则优先级高于除处于 2\" 以内之外的所有其他规则（例如追踪、制高点地形）。当本特工对一名敌方特工可见且位于其 3\" 范围内时，本特工不能执行此行动。",
+     "en_wahapedia": "Friendly SPECTRE SQUAD operatives (excluding VOX-RELAY BEACON) can perform the following unique action: ADVANCED CAMOUFLAGE1AP Until the start of this operative’s next activation, while it has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot perform this action while visible to and within 3\" of an enemy operative."
+    },
+    "fluff": {
+     "en": "These Spectres employ cunning means of concealing themselves.",
+     "zh": "这些魅影队员采用狡猾的手段隐藏自己。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Advanced Camouflage token",
+    "zh": "先进伪装指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Medic token",
+    "zh": "医疗指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Coolheaded token",
+    "zh": "冷静指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Issue Mission token",
+    "zh": "下达任务指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Melta Mine marker",
+    "zh": "热熔地雷标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Fieldcraft Points",
+    "zh": "野战点数"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Patience token",
+    "zh": "耐心指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Starshell Flare token",
+    "zh": "照明弹指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Tvid-feed Triangulation token",
+    "zh": "视讯反馈型定位仪指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Sniper Overwatch token",
+    "zh": "守望狙击指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 0 处分歧。"
+ ]
+}

@@ -1,0 +1,1341 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "farstalker-kinband",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/farstalker-kinband/",
+    "fetched": "2026-12-28",
+    "sha256_html": "e16dbef889e83eb99efe395bdac0d38a731f040c4b42cd4a0384c80b521c0bbe",
+    "html_bytes": 204798,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Farstalker Kinband",
+    "zh": null
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "farstalker-kinband:kroot-kill-broker",
+      "ordinal": 0,
+      "name": {
+        "en": "Kroot Kill-Broker",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "LEADER",
+        "KROOT",
+        "KILL-BROKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse weapon",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Ritual blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Call The Kill",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative to be your mark for the turning point. Whenever a friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against your mark, that friendly operative’s weapons have the Balanced weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Victory Shriek",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your mark is incapacitated, you can select one friendly FARSTALKER KINBAND operative within 6\" of this operative. Until the end of the battle, that operative’s weapons have the Balanced weapon rule. Each friendly operative can only be selected for this rule once per battle.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-bow-hunter",
+      "ordinal": 1,
+      "name": {
+        "en": "Kroot Bow-Hunter",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "BOW-HUNTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Accelerator bow (fused arrow)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Accelerator bow (glide arrow)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Accelerator bow (voltaic arrow)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Blast 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "ENERGISE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the end of the turning point or until this operative has shot with its accelerator bow (whichever comes first), all profiles of its accelerator bow have the Lethal 5+ weapon rule. T his operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-cold-blood",
+      "ordinal": 2,
+      "name": {
+        "en": "Kroot Cold-Blood",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "COLD-BLOOD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Hardy",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Cold-blooded",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative’s weapons have the Lethal 5+ weapon rule; if that enemy operative is also injured, this operative’s weapons also have the Rending weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-cut-skin-1",
+      "ordinal": 3,
+      "name": {
+        "en": "Kroot Cut-Skin",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "CUT-SKIN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Cut-skin's blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Vicious Duellist",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, for each attack dice your opponent discards as a fail, inflict 1 damage on the enemy operative in that sequence.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Savage Assault",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs the Fight action during each of its activations, if neither it nor the enemy operative in that sequence is incapacitated, this operative can immediately perform a free FIGHT action afterwards, but you cannot select any other enemy operative to fight against during that action (and only if it’s still valid to fight against). This takes precedence over action restrictions.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-heavy-gunner-1",
+      "ordinal": 4,
+      "name": {
+        "en": "Kroot Heavy Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dvorgite skinner",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing 2",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Heavy (Reposition only), Piercing 2, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Londaxi tribalest",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing 1, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "farstalker-kinband:kroot-hound",
+      "ordinal": 5,
+      "name": {
+        "en": "Kroot Hound",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "HOUND"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ripping fangs",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Beast",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Gather, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren’t on its datacard",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bad-tempered",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force them to select this operative to fight against instead. Whenever an enemy operative ends the Charge action within control range of another friendly FARSTALKER KINBAND operative within 3\" of this operative, if this operative isn’t within control range of enemy operatives, this operative can immediately perform a free Charge action (you can change its order to Engage to do so), but must end that move within control range of that enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "GATHER",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Perform a free Dash or Reposition action with this operative. During that move, it can perform a free Pick Up Marker or Place Marker action (you can determine control during that action to do so), and any remaining move distance it had from the Dash or Reposition action can be used after it does so.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-long-sight",
+      "ordinal": 6,
+      "name": {
+        "en": "Kroot Long-Sight",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "LONG-SIGHT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot hunting rifle (concealed)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Heavy",
+            "Devastating 3",
+            "Silent",
+            "Concealed Position*"
+          ],
+          "rules_text": {
+            "en": "Heavy, Devastating 3, Silent, Concealed Position*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Kroot hunting rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Kroot hunting rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Heavy",
+            "Devastating 3"
+          ],
+          "rules_text": {
+            "en": "Heavy, Devastating 3",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Concealed Position",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "LONG-SIGHT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its Kroot hunting rifle have the Lethal 5+ weapon rule. Whenever it’s shooting with its Kroot hunting rifle, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-pistolier",
+      "ordinal": 7,
+      "name": {
+        "en": "Kroot Pistolier",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "PISTOLIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dual Kroot pistols (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Ceaseless, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Dual Kroot pistols (salvo)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Salvo*"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Salvo*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Quick Draw",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when an enemy operative is performing the Shoot action and this operative is selected as the valid target (or if it will be a secondary target from the Blast weapon rule), if this operative is ready, you can interrupt that action to use this rule. If you do, this operative can immediately perform a free Shoot action with its dual Kroot pistols (focused) against that enemy operative (you can change its order to Engage to do so), but that enemy operative must be a valid target.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Salvo",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-stalker",
+      "ordinal": 8,
+      "name": {
+        "en": "Kroot Stalker",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "STALKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot scattergun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stalker's blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Balanced, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Stalker",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "STEALTH ATTACK",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 2,
+          "text": {
+            "en": "Perform a free Charge action with this operative, but don’t exceed its Move stat (i.e. don’t add 2\"). Then immediately perform a free Fight action with this operative. The first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent). This operative cannot perform this action while it has an Engage order, while within control range of an enemy operative, or if it isn’t within 1\" of Light or Heavy terrain.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-tracker",
+      "ordinal": 9,
+      "name": {
+        "en": "Kroot Tracker",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "TRACKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "MARKED FOR THE HUNT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Remove your Pech’ra marker from the killzone (if any). Then place your Pech’ra marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. Whenever a friendly FARSTALKER KINBAND operative is shooting an enemy operative that has that marker within its control range, that friendly operative’s ranged weapons have the Seek Light weapon rule. At the start of this operative’s next activation or if it’s removed from the killzone (whichever comes first), remove your Pech’ra marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "FROM THE EYE ABOVE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly FARSTALKER KINBAND operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:kroot-warrior",
+      "ordinal": 10,
+      "name": {
+        "en": "Kroot Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Kroot scattergun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Ready for Anything",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, during a friendly WARRIOR operative’s activation, you can use the Meat, Piercing Shot or Toxin Shot rule for that operative. Doing so doesn’t count for its once per turning point limit.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Farstalker",
+        "zh": null
+      },
+      "text": {
+        "en": "In the Ready step of each Strategy phase, you can change the order of up to three friendly FARSTALKER KINBAND operatives that are not within control range of enemy operatives.\nWhenever it’s your turn to counteract, you can change the order of one friendly FARSTALKER KINBAND operative that’s not within control range of enemy operatives instead. This still counts as you counteracting (so activation alternates back to your opponent afterwards), but doesn’t count as that friendly operative’s counteraction for this turning point.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "CUT-THROATS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Add 1 to the Atk stat of friendly FARSTALKER KINBAND operatives’ melee weapons (to a maximum of 5).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kroot warriors are lethal melee combatants. Their bladed weapons are capable of tearing through exposed flesh with ease.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PREY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FARSTALKER KINBAND operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its ranged weapons have the Balanced and Severe weapon rules; if the weapon already has the Balanced weapon rule, it has the Ceaseless and Severe weapon rules instead. Note that operative isn’t restricted from performing those actions after shooting.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When a Kroot Farstalker has selected their target, the hunter’s focus is directed fully towards bringing down their chosen prey.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ROGUE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly FARSTALKER KINBAND operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kroot Farstalkers are naturally gifted hunters, using cover and shadow to their advantage as they close in upon their prey.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BOUND",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "During each friendly FARSTALKER KINBAND operative’s activation, you can ignore the first vertical distance of 2\" they move during one climb up.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The long, muscular legs of the Kroot allow them to cover great distances in a single, bounding leap.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SAVAGE AMBUSH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during the Fight action when a ready friendly FARSTALKER KINBAND operative that has Light or Heavy terrain within its control range is selected to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kroot Farstalkers are ambush predators, relying upon stealth, speed and bursts of savage violence to take down their enemies.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "POACH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly FARSTALKER KINBAND operative’s activation. Until the end of that activation, that operative doesn’t have to control a marker to perform the Pick Up Marker or mission actions that usually require this (this takes precedence over that action’s conditions – it only needs to contest the marker).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Farstalker Kindbands avoid protracted fights, using their speed and dexterity to advance upon and seize their objectives as swiftly as possible.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SLIP AWAY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly FARSTALKER KINBAND operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Lithe and agile, the Kroot melt away from a fight using the same speed with which they strike.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "VENGEANCE FOR THE KINBAND",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly FARSTALKER KINBAND operative is incapacitated by an enemy operative. Until the end of the battle, whenever another friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against that enemy operative, that other friendly operative’s weapons have the Relentless weapon rule. You cannot use this ploy again during the battle until that enemy operative is incapacitated.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Farstalker Kinbands are bonded by blood. The death of an ally awakes within the survivors a vengeful fury.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "PIERCING SHOT",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule. If you do, until the end of that action, that weapon has the Piercing 1 weapon rule. You cannot use the Piercing Shot and Toxin Shot rule during the same action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Kroot make use of many forms of specially craf ted ammunition. Bullets tipped with hardened alloys can punch through cover and armour alike.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "MEAT",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FARSTALKER KINBAND operative (excluding HOUND) is activated, if it’s not within control range of enemy operatives, you can use this rule. If you do, that friendly operative regains up to D3+1 lost wounds.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kroot physiologies are far more resilient than their wiry frames suggest. The ingestion of raw meat only serves to bolster their regenerative abilities.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TOXIN SHOT",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule. If you do, until the end of that action, that weapon has the Lethal 5+ and Stun weapon rules. You cannot use the Piercing Shot and Toxin Shot rule during the same action",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kroot toxin bullets contain reservoirs of venom extracted from various alien fauna, all of which is incredibly lethal.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TROPHY",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, during a friendly FARSTALKER KINBAND operative’s activation (excluding HOUND), before or after it performs an action, if it’s not within control range of enemy operatives, you can use this rule. If you do, add 1 to that friendly operative’s APL stat until the end of its activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Kroot Farstalkers seek to cut down the most powerful of foes. They will aggressively pursue any enemy they judge worthy and harvest trophies from the corpse.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Quick Draw token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Ready for Anything token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Call the Kill token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vengeance for the Kinband token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Victory Shriek token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pech’ra marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Piercing Shot token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Toxin Shot token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Meat token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Trophy token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "When using the KILL-BROKER operative’s Call the Kill rule, if my mark is incapacitated while shooting multiple operatives during an action (e.g. as a result of the Blast or Torrent weapon rules) when do I select a new operative to be my mark?",
+        "zh": null
+      },
+      "a": {
+        "en": "At the end of that action, after incapacitated operatives are removed.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

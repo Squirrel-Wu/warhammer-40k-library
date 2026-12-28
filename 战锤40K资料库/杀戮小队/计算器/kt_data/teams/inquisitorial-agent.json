@@ -1,0 +1,2076 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "inquisitorial-agent",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/inquisitorial-agent",
+   "fetched": "2026-12-28",
+   "sha256_html": "b5eefe9a5e1fa02324a18230728c79ebbc1d76f788ac1ce12f99a1f9cb258721",
+   "html_bytes": 1452978,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/inquisitorial-agent/",
+   "fetched": "2026-12-28",
+   "sha256_html": "f1b1049469803dc7c9ee873bfaeb1100e3acda6525189288b63fd2f468b937a4",
+   "html_bytes": 325292,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Inquisitorial Agent",
+  "zh": "审判庭特勤"
+ },
+ "faction": {
+  "en": "Agents of the Imperium",
+  "zh": "帝国特勤"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "bheta-decima",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Any",
+   "zh": "任意"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "inquisitorial-agent:interrogator-agent",
+   "site_id": "inquisitorial-agent:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Interrogator Agent",
+    "zh": "审讯者特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "LEADER",
+    "INTERROGATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Extended stock relic autopistol",
+      "zh": "加长枪托圣物自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": 12,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 12\", Lethal 5+",
+      "zh": "射程 12\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Inquisitorial Tomes",
+      "zh": "审判书典"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following INQUISITORIAL TOME rules for this operative to have, and one for a friendly INQUISITORIAL AGENT TOME-SKULL operative to have (they cannot be the same, and ignore the rule you didn’t select for each operative): Denunciation: Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against an enemy operative within 2\" of friendly operatives with this rule, add 1 to the Atk stat of that friendly operative’s weapons. Sanctification: Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly INQUISITORIAL AGENT operative within 2\" of friendly operatives with this rule, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 2).",
+      "zh": "战略计划：如果此特工在杀戮区内。为此特工选择以下审判书典规则中的一项，并为一名己方审判庭特勤典籍之颅特工选择一项（两者不能相同，并忽略你未为每名特工选择的那项规则）：谴责：每当一名己方审判庭特勤特工射击、近战或反击一名位于拥有此规则的己方特工 2\" 内的敌方特工时，该己方特工的武器的攻击属性加 1。圣化：每当一名敌方特工射击、近战或反击一名位于拥有此规则的己方特工 2\" 内的己方审判庭特勤特工时，该敌方特工的武器的攻击属性减 1（最低为 2）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:tome-skull",
+   "site_id": "inquisitorial-agent:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Tome-Skull",
+    "zh": "典籍之颅"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "TOME-SKULL"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 5,
+   "base": "⌀25mm",
+   "weapons": [],
+   "abilities": [
+    {
+     "name": {
+      "en": "Consecrated Tome",
+      "zh": "神圣之典"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can have an INQUISITORIAL TOME rule (see INTERROGATOR). Note it keeps that rule even if that friendly INTERROGATOR operative is removed from the killzone.",
+      "zh": "该特工可以拥有一项 INQUISITORIAL TOME 规则（参见审讯者）。注意，即使那名友方审讯者特工被移出杀戮区，它仍保留该规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "Machine",
+      "zh": "机械"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back and Reposition. It cannot retaliate or assist in a fight. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "zh": "该特工不能执行除冲锋、冲刺、后撤和转移之外的任意行动。它不能反击，也不能在近战中协助。每当判定某个标识的控制权时，将该特工的行动点数上限属性视为低 1。注意，这并不是对其行动点数上限属性的改变，因此任何改变都会与此累计。每当该特工拥有隐匿命令且拥有掩护时，它不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但在 2\" 范围内除外。"
+     }
+    },
+    {
+     "name": {
+      "en": "Expendable",
+      "zh": "消耗品"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative is ignored for your opponent’s kill / elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+      "zh": "在对手的击杀／消灭行动中，该特工会被忽略（当它残废时，以及在判定你的初始特工人数时）。如果胜利条件或获取胜利点中的任一项要求特工‘逃脱’、‘存活’或被敌方特工残废，那么该特工同样会被忽略（如果它逃脱／存活／残废，在判定必须有多少名特工逃脱／存活／残废等问题时）。",
+      "en_wahapedia": "This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.)."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate a ready friendly INQUISITORIAL AGENT INTERROGATOR operative (if able) before your opponent activates. The same is true in reverse (INTERROGATOR followed by TOME-SKULL). When that other operative is expended, your opponent then activates as normal.",
+      "zh": "每当该特工待机时，你必须随后在对手激活之前，激活一名就绪的友方审判庭特勤审讯者特工（如果可以）。反之亦然（即审讯者之后接典籍之颅）。当另一名特工待机时，你的对手随后照常激活。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:autosavant-agent",
+   "site_id": "inquisitorial-agent:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Autosavant Agent",
+    "zh": "自动学者特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "AUTOSAVANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Mechanical appendages",
+      "zh": "机械附肢"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 2,
+     "damage_raw": "1/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Scrivener",
+      "zh": "书记员"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Each subsequent time your opponent uses each ploy during the battle (excluding Command Re-roll), if this operative is in the killzone, you gain 1CP (to a maximum of 2CP per turning point).",
+      "zh": "在战斗期间，对手每次再次使用每种计谋时（不包括指挥重掷），如果该特工在杀戮区内，你获得 1CP（每个转折点最多 2CP）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Irrefutable Report",
+      "zh": "权威报告"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative contests an objective marker or one of your mission markers, it always controls that marker. This takes precedence over all other rules.",
+      "zh": "每当该特工争夺某个目标标识或你的某个任务标识时，它总是控制该标识。其规则优先级高于所有其他规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "Lightly Armed",
+      "zh": "轻装上阵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot use any weapons that aren’t on its datacard, or perform unique actions.",
+      "zh": "该特工不能使用不在其数据卡上的任意武器，也不能执行独特行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:death-world-veteran-agent",
+   "site_id": "inquisitorial-agent:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Death World Veteran Agent",
+    "zh": "死亡世界老兵特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "DEATH WORLD VETERAN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Knife",
+      "zh": "匕首"
+     },
+     "kind": "melee",
+     "attacks": 1,
+     "hit": "2+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Polearm",
+      "zh": "长柄武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Hunter",
+      "zh": "猎人"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform the Charge action while it has a Conceal order.",
+      "zh": "该特工在拥有隐匿命令时仍可执行冲锋行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "Weathered",
+      "zh": "硬捱"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success.",
+      "zh": "每个转折点一次，当该特工进行近战或反击时，在结算攻击骰步骤中，你可以忽略其因一个普通成功而受到的伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:enlightener-agent",
+   "site_id": "inquisitorial-agent:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Enlightener Agent",
+    "zh": "教化者特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "ENLIGHTENER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Paired blades",
+      "zh": "双刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Balanced",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Balanced, Rending",
+      "zh": "平衡、撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "No Escape",
+      "zh": "无处可逃"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, subtracting 1 from the result if that enemy operative has a higher Wounds stat than this operative, and adding 1 if that enemy operative is wounded: on a 4+, that enemy operative cannot perform that action during that activation / counteraction (the AP spent on it isn’t refunded).",
+      "zh": "每当一名敌方特工处于该特工的控制范围内并要执行后撤行动时，你可以使用本规则。若你这样做，掷一枚 D6：如果该敌方特工的耐伤高于该特工，则从结果中减去 1；如果该敌方特工已受伤，则加上 1：掷出 4+ 时，该敌方特工在该次激活／反制中不能执行该行动（为此花费的 AP 不会退还）。",
+      "en_wahapedia": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, subtracting 1 from the result if that enemy operative has a higher Wounds stat than this operative, and adding 1 if that enemy operative is wounded: on a 4+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it isn’t refunded)."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Extract Information",
+      "zh": "获取情报"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative is incapacitated within this operative’s control range, you gain 1CP.",
+      "zh": "每当一名敌方特工在该特工的控制范围内残废时，你获得 1CP。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:hexorcist-agent",
+   "site_id": "inquisitorial-agent:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Hexorcist Agent",
+    "zh": "驱巫师特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "HEXORCIST"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Shotgun",
+      "zh": "霰弹枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "射程 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Hexorcise",
+      "zh": "驱巫"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative is visible to and within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+      "zh": "每当一名敌方特工对该特工可见且处于该特工 6\" 范围内时，你的对手不能为该敌方特工重掷其攻击骰或防御骰。"
+     }
+    },
+    {
+     "name": {
+      "en": "CHASTEN",
+      "zh": "惩戒"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative that’s a valid target for this operative and within 6\" of it, then select one additional rule (including a unique action) that enemy operative has on its datacard (excluding a weapon rule or a rule that states it is ignored for the kill/elimination op). Until the end of that enemy operative’s next activation, it’s treated as not having that additional rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名处于该特工 6\" 范围内且是该特工的有效目标的敌方特工，然后选择该敌方特工数据卡上的一项额外规则（包括一项独特行动）（不包括武器规则，或声明其在击杀／消灭行动中被忽略的规则）。直到该敌方特工的下一次激活结束为止，它被视为不具有该额外规则。该特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:mystic-agent",
+   "site_id": "inquisitorial-agent:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Mystic Agent",
+    "zh": "奥术师特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "PSYKER",
+    "MYSTIC"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [
+      "Seek"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Seek",
+      "zh": "射程 8\"，追踪"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定某个标识的控制权时，将该特工的行动点数上限属性视为高 1。注意，这并不是对其行动点数上限属性的改变，因此任意改变都会与此累计。"
+     }
+    },
+    {
+     "name": {
+      "en": "Lightly Armed",
+      "zh": "轻装上阵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot use any weapons that aren’t on its datacard.",
+      "zh": "该特工不能使用不在其数据卡上的任意武器。"
+     }
+    },
+    {
+     "name": {
+      "en": "SCRY",
+      "zh": "预知"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one friendly INQUISITORIAL AGENT operative within 6\" of this operative, then select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Guidance: PSYCHIC. Whenever the selected operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. Protection: PSYCHIC. Whenever an operative is shooting the selected operative, in the Roll Defence Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名处于本特工 6\" 范围内的友方审判庭特勤特工，然后选择以下一种效果，持续至本特工的下一次激活开始、本特工残废或本特工再次执行此行动为止（以先发生者为准）：指引：灵能。每当所选特工进行射击、近战或反击时，在掷攻击骰步骤中，你可以将你的一枚失败骰保留为普通成功而不弃置，或者将你的一枚普通成功保留为关键成功。防护：灵能。每当有特工射击所选特工时，在掷防御骰步骤中，你可以将你的一枚失败骰保留为普通成功而不弃置，或者将你的一枚普通成功保留为关键成功。本特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:penal-legionnaire-agent",
+   "site_id": "inquisitorial-agent:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Penal Legionnaire Agent",
+    "zh": "刑罚兵团士兵特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "PENAL LEGIONNAIRE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hand flamer",
+      "zh": "喷火手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Saturate",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Saturate, Torrent 1\"",
+      "zh": "射程 6\"，集中，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Chem-mask",
+      "zh": "化学面具"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can ignore any changes to this operative’s APL stat, and any changes to its stats from being injured. This operative isn’t affected by enemy operatives’ Shock and Stun weapon rules.",
+      "zh": "你可以忽略本特工行动点数上限属性的任意改变，以及其因受创而产生的属性上的任意改变。本特工不受敌方特工的震荡与晕眩武器规则影响。"
+     }
+    },
+    {
+     "name": {
+      "en": "Cruel",
+      "zh": "心狠手辣"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative’s weapons have the Relentless weapon rule.",
+      "zh": "每当本特工对受伤的敌方特工进行射击、近战或反击时，本特工的武器具有毫不留情武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:pistolier-agent",
+   "site_id": "inquisitorial-agent:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Pistolier Agent",
+    "zh": "手枪兵特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "PISTOLIER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Scoped plasma pistol (standard)",
+      "zh": "瞄准镜等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 12,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 12\", Piercing 1",
+      "zh": "射程 12\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Scoped plasma pistol (supercharge)",
+      "zh": "瞄准镜等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 12,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 12\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 12\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Suppressed autopistol",
+      "zh": "消音自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Silent",
+      "zh": "射程 8\"，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Pistolier",
+      "zh": "手枪兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can ignore any changes to the Hit stat of this operative’s ranged weapons.",
+      "zh": "你可以忽略本特工远程武器命中属性的任意改变。"
+     }
+    },
+    {
+     "name": {
+      "en": "PISTOL BARRAGE",
+      "zh": "双枪齐射"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select a profile of its scoped plasma pistol for one action and its suppressed autopistol for the other (in any order). This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+      "zh": "使用本特工执行两次免费射击行动（这具有高于行动限制的规则优先级）。你必须为其中一次行动选择其瞄准镜等离子手枪的一种武器配置，为另一次行动选择其消音自动手枪（以任意顺序）。本特工具有隐匿命令时，或在已执行射击行动的激活期间，不能执行此行动（反之亦然）。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:questkeeper-agent",
+   "site_id": "inquisitorial-agent:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Questkeeper Agent",
+    "zh": "任务使特勤"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "QUESTKEEPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Eviscerator",
+      "zh": "开膛剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Irrepressible Purpose",
+      "zh": "难抑使命"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+      "zh": "如果本特工在近战行动期间残废，你可以在本特工被移出杀戮区之前，在那一序列中用你一个未解决的成功对敌方特工进行出击。"
+     }
+    },
+    {
+     "name": {
+      "en": "Zealot",
+      "zh": "狂信徒"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "zh": "每当一个攻击骰对本特工造成 3 点或更多伤害时，掷一个 D6：结果为 5+ 时，该次造成的伤害减少 1。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:requisitioned-gun-servitor",
+   "site_id": "inquisitorial-agent:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Requisitioned Gun Servitor",
+    "zh": "被征用枪炮奴工"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "INQUISITION",
+    "GUN SERVITOR"
+   ],
+   "apl": 1,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 11,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Heavy bolter (focused)",
+      "zh": "重型爆矢枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Piercing Crits 1",
+      "zh": "重型(仅限冲刺)，关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (sweeping)",
+      "zh": "重型爆矢枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Piercing Crits 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Piercing Crits 1, Torrent 1\"",
+      "zh": "重型(仅限冲刺)，关键穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Multi-melta",
+      "zh": "多管热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 4",
+      "Heavy (Dash only)",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Devastating 4, Heavy (Dash only), Piercing 2",
+      "zh": "毁灭 4，重型(仅限冲刺)，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma cannon (standard)",
+      "zh": "等离子炮（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Heavy (Dash only)",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Heavy (Dash only), Piercing 1",
+      "zh": "爆炸 2\"，重型(仅限冲刺)，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma cannon (supercharge)",
+      "zh": "等离子炮（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Heavy (Dash only)",
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Heavy (Dash only), Hot, Lethal 5+, Piercing 1",
+      "zh": "爆炸 2\"，重型(仅限冲刺)，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Servo claw",
+      "zh": "机械爪"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Lobotomised",
+      "zh": "迟钝"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, if it’s visible to and within 3\" of another friendly INQUISITORIAL AGENT operative (excluding GUN SERVITOR) or vice versa, add 1 to this operative’s APL stat until the end of that activation.",
+      "zh": "每当本特工被激活时，若另一名己方审判庭特勤特工（不包括枪炮奴工）对本特工可见且位于本特工 3\" 范围内，或反之，则本特工的行动点数上限加 1，直到该次激活结束。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:sister-of-silence-prosecutor",
+   "site_id": "inquisitorial-agent:11",
+   "ordinal": 11,
+   "name": {
+    "en": "Sister of Silence Prosecutor",
+    "zh": "寂静修女判官"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ANATHEMA PSYKANA",
+    "SISTER OF SILENCE",
+    "PROSECUTOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Psychic Null",
+      "zh": "灵能无效化"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+      "zh": "灵能远程武器不能对本特工造成伤害。对于灵能行动的效果，本特工不能被选中，且绝不会被视为处于这些行动所要求的距离内。每当一名特工位于本特工 6\" 范围内时：该特工不能执行灵能行动或使用灵能附加规则。该特工不能使用灵能远程武器。灵能近战武器没有武器规则，且其伤害属性不能高于 3/4。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:sister-of-silence-vigilator",
+   "site_id": "inquisitorial-agent:12",
+   "ordinal": 12,
+   "name": {
+    "en": "Sister of Silence Vigilator",
+    "zh": "寂静修女警戒者"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ANATHEMA PSYKANA",
+    "SISTER OF SILENCE",
+    "VIGILATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Executioner greatblade",
+      "zh": "行刑者巨剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Psychic Null",
+      "zh": "灵能无效化"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+      "zh": "灵能远程武器不能对本特工造成伤害。对于灵能行动的效果，本特工不能被选中，且绝不会被视为处于这些行动所要求的距离内。每当一名特工位于本特工 6\" 范围内时：该特工不能执行灵能行动或使用灵能附加规则。该特工不能使用灵能远程武器。灵能近战武器没有武器规则，且其伤害属性不能高于 3/4。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:sister-of-silence-witchseeker",
+   "site_id": "inquisitorial-agent:13",
+   "ordinal": 13,
+   "name": {
+    "en": "Sister of Silence Witchseeker",
+    "zh": "寂静修女猎巫者"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ANATHEMA PSYKANA",
+    "SISTER OF SILENCE",
+    "WITCHSEEKER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Flamer",
+      "zh": "火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Psychic Null",
+      "zh": "灵能无效化"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+      "zh": "灵能远程武器不能对本特工造成伤害。对于灵能行动的效果，本特工不能被选中，且绝不会被视为处于这些行动所要求的距离内。每当一名特工位于本特工 6\" 范围内时：该特工不能执行灵能行动或使用灵能附加规则。该特工不能使用灵能远程武器。灵能近战武器没有武器规则，且其伤害属性不能高于 3/4。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:tempestus-scion-gunner",
+   "site_id": "inquisitorial-agent:14",
+   "ordinal": 14,
+   "name": {
+    "en": "Tempestus Scion Gunner",
+    "zh": "风暴忠嗣军炮手"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "TEMPESTUS SCION",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Flamer",
+      "zh": "火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (frag)",
+      "zh": "榴弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 2\""
+     ],
+     "rules_text": {
+      "en": "Blast 2\"",
+      "zh": "爆炸 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (krak)",
+      "zh": "榴弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Hot-shot volley gun (focused)",
+      "zh": "高能齐射枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Hot-shot volley gun (sweeping)",
+      "zh": "高能齐射枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1, Torrent 1\"",
+      "zh": "关键穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "inquisitorial-agent:tempestus-scion-medic",
+   "site_id": "inquisitorial-agent:15",
+   "ordinal": 15,
+   "name": {
+    "en": "Tempestus Scion Medic",
+    "zh": "风暴忠嗣军医疗兵"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "TEMPESTUS SCION",
+    "MEDIC"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot-shot lasgun",
+      "zh": "高能激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Medic!",
+      "zh": "医疗兵!"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time during each turning point that another friendly INQUISITORIAL AGENT operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": "每个转折点中，第一次有另一名己方审判庭特勤特工对本特工可见、位于本特工 3\" 范围内且即将残废时，你可以使用此规则，前提是本特工与该特工均不处于敌方特工的控制范围内。若你如此做，该己方特工不会残废，剩余 1 点耐伤，并且在该行动余下的时间内不能残废。在该行动结束后，该己方特工可以立即执行一次免费冲刺行动，但该次移动必须在本特工的控制范围内结束。分别从本特工与该特工的行动点数上限属性中减去 1，直到它们各自的下一次激活结束；若此规则是在该己方特工的激活期间使用的，则该次激活结束。若本特工已残废，或者这是一次射击行动且本特工将成为主要目标或次要目标，则你不能使用此规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "MEDIKIT",
+      "zh": "医疗包"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly INQUISITORIAL AGENT operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于本特工控制范围内的己方审判庭特勤特工，使其恢复至多 2D3 点已失去的耐伤。该特工不能是在本转折点中已被使用过医疗兵!规则的特工。本特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:tempestus-scion-trooper",
+   "site_id": "inquisitorial-agent:16",
+   "ordinal": 16,
+   "name": {
+    "en": "Tempestus Scion Trooper",
+    "zh": "风暴忠嗣军士兵"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "TEMPESTUS SCION",
+    "TROOPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot-shot lasgun",
+      "zh": "高能激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Adaptive Equipment",
+      "zh": "多功能装备"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can do each of the following once per turning point: One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Smoke Grenade action. One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Stun Grenade action. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+      "zh": "你每个转折点可以执行以下每项各一次：一名友方审判庭特勤风暴忠嗣军士兵特工可以执行烟雾手雷行动。一名友方审判庭特勤风暴忠嗣军士兵特工可以执行震荡手雷行动。这些行动的规则见通用装备。使用此规则执行这些行动不计入其行动次数上限（即，如果你还从装备中选择了这些手雷）。",
+      "en_wahapedia": "You can do each of the following once per turning point: One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Smoke Grenadeaction. One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Stun Grenadeaction. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment)."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inquisitorial-agent:tempestus-scion-vox-operator",
+   "site_id": "inquisitorial-agent:17",
+   "ordinal": 17,
+   "name": {
+    "en": "Tempestus Scion Vox-Operator",
+    "zh": "风暴忠嗣军通讯兵"
+   },
+   "keywords": [
+    "INQUISITORIAL AGENT",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "TEMPESTUS SCION",
+    "VOX-OPERATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot-shot lasgun",
+      "zh": "高能激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly INQUISITORIAL AGENT operative in the killzone. Until the end of that operative’s next activation, add 1 to its APL stat. This operative can perform this action twice during its activation, but cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择杀戮区内另一名友方审判庭特勤特工。直到该特工下次激活结束为止，其行动点数上限加 1。此特工在其激活期间可以执行此行动两次，但在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Inquisitorial Requisition",
+    "zh": "审判庭征用命令"
+   },
+   "text": {
+    "en": "Few authorities in the Imperium have greater jurisdiction than the Inquisition. An Inquisitor can, on a whim, requisition forces from virtually any of the Imperium’s military branches.\nREQUISITIONED operatives can be taken from one of the following groups to supplement an INQUISITORIAL AGENT kill team, as specified in this kill team’s selection rules:\n- DEATH KORPS\n- EXACTION SQUAD\n- IMPERIAL NAVY BREACHER\n- KASRKIN\n- SISTER OF SILENCE\n- TEMPESTUS SCION\nThese operatives have their faction keyword replaced in all instances on their datacards with INQUISITORIAL AGENT (unless they already have it). You cannot use ploys and equipment associated with a REQUISITIONED operative’s former faction keyword, and you cannot use a REQUISITIONED operative’s former faction rules unless specified on their Inquisitorial Requisition card (it only applies to those REQUISITIONED operatives). Note that with their new faction keyword, REQUISITIONED operatives can interact with the INQUISITORIAL AGENT rules.\nFor example, a REQUISITIONED VOX-OPERATOR operative from the DEATH KORPS group would have its DEATH KORPS keyword replaced in all instances on its datacard with INQUISITORIAL AGENT. This allows you to select any other friendly INQUISITORIAL AGENT operative for its Signal unique action. However, the Guardsman Orders faction rule isn’t permitted, so its Relay Orders additional rule would be ignored. It would now also be a valid operative for the INQUISITORIAL AGENT MYSTIC operative’s Scry unique action.",
+    "zh": "帝国中很少有当局比审判庭拥有更大的管辖权。审判官可以一时兴起，从帝国几乎任意军种中征用部队。\n征用特工可以从以下群组之一中选取，以补充一支审判庭特勤杀戮小队，具体由本杀戮小队的挑选规则规定：\n- 死亡军团\n- 强征小队\n- 帝国海军跳帮队\n- 卡舍津\n- 寂静修女\n- 风暴忠嗣军\n这些特工的数据卡上，其阵营关键词在所有出现之处均替换为审判庭特勤（除非他们已拥有该关键词）。你不能使用与征用特工的旧阵营关键词相关的计谋和装备，也不能使用征用特工的旧阵营规则，除非其审判庭征用命令卡牌另有说明（该规则仅适用于那些征用特工）。注意，凭借新的阵营关键词，征用特工可以与审判庭特勤规则互动。\n例如，来自死亡军团群组的一名征用通讯兵特工会将其数据卡上所有出现的死亡军团关键词替换为审判庭特勤。这使你能够为它的传讯独特行动选择任意其他友方审判庭特勤特工。然而，Guardsman Orders 阵营规则不被允许，因此其 Relay Orders 附加规则将被忽略。它现在对于审判庭特勤奥术师特工的预知独特行动而言，也是一名有效特工。",
+    "en_wahapedia": "REQUISITIONED operatives can be taken from one of the following groups to supplement an INQUISITORIAL AGENT kill team, as specified in this kill team’s selection rules:\nDEATH KORPS\nEXACTION SQUAD\nIMPERIAL NAVY BREACHER\nKASRKIN\nSISTER OF SILENCE\nTEMPESTUS SCION\nThese operatives have their faction keyword replaced in all instances on their datacards with INQUISITORIAL AGENT (unless they already have it). You cannot use ploys and equipment associated with a REQUISITIONED operative’s former faction keyword, and you cannot use a REQUISITIONED operative’s former faction rules unless specified on their Inquisitorial Requisition card (it only applies to those REQUISITIONED operatives). Note that with their new faction keyword, REQUISITIONED operatives can interact with the INQUISITORIAL AGENT rules.\nFor example, a REQUISITIONED VOX-OPERATOR operative from the DEATH KORPS group would have its DEATH KORPS keyword replaced in all instances on its datacard with INQUISITORIAL AGENT. This allows you to select any other friendly INQUISITORIAL AGENT operative for its Signal unique action. However, the Guardsman Orders faction rule isn’t permitted, so its Relay Orders additional rule would be ignored. It would now also be a valid operative for the INQUISITORIAL AGENT MYSTIC operative’s Scry unique action."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "DENOUNCE",
+     "zh": "定罪"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one enemy operative and roll one D3. In the Firefight phase of this turning point, that enemy operative cannot be activated or perform actions until it’s the last enemy operative to be activated, or your opponent has completed the activation of a number of enemy operatives equal to the result of the D3 (whichever comes first). This ploy costs you 1 additional CP for each previous time you’ve used it during the battle (e.g. 1CP the first time you would use it, 2CP the second time, etc.).",
+     "zh": "选择一名敌方特工并掷一个 D3。在本转折点的交战阶段中，该敌方特工不能被激活或执行行动，直到它成为最后一名被激活的敌方特工，或你的对手完成激活的敌方特工数量等于该 D3 的结果（以先发生者为准）。你在本次战斗中此前每使用过该计谋一次，使用它便多花费 1CP（例如，第一次使用需 1CP，第二次需 2CP，依此类推）。"
+    },
+    "fluff": {
+     "en": "None escape the long arm of the Inquisition. Those denounced and proclaimed guilty quail before its vengeful Agents.",
+     "zh": "无人能逃脱审判庭的长臂。那些被揭发并被宣告有罪的人，会在其复仇的特工面前畏缩。"
+    }
+   },
+   {
+    "name": {
+     "en": "INTENSE SCRUTINY",
+     "zh": "严密检查"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever you’re selecting a valid target for a friendly INQUISITORIAL AGENT operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly INQUISITORIAL AGENT operative is within 2\" as normal.",
+     "zh": "每当你为己方审判庭特勤特工选择有效目标时，位于其 4\" 内的敌方特工不能拥有掩护（而非 2\"）。虽然这可能使这些特工成为目标（前提是它们可见），但这不会移除其掩护豁免（若有任意掩护豁免），除非该己方审判庭特勤特工像通常一样位于 2\" 内。"
+    },
+    "fluff": {
+     "en": "There is no hiding from the all-seeing eyes of the Inquisition.",
+     "zh": "在审判庭全知之眼的注视下，无处可藏。"
+    }
+   },
+   {
+    "name": {
+     "en": "QUARRY",
+     "zh": "猎物"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one enemy operative to be your quarry for the turning point. Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against your quarry, that friendly operative’s weapons have the Ceaseless weapon rule. Whenever your quarry is incapacitated, you can select a new enemy operative to be your quarry (and can continue to do so during this turning point).",
+     "zh": "选择一名敌方特工，使其在本转折点成为你的猎物。每当己方审判庭特勤特工射击、近战或反击你的猎物时，该己方特工的武器具有无休武器规则。每当你的猎物陷入残废，你可以选择一名新的敌方特工成为你的猎物（并且可以在本转折点内继续如此选择）。"
+    },
+    "fluff": {
+     "en": "For those judged guilty, there is no escape. Once marked for execution, the Inquisition’s quarry is doomed.",
+     "zh": "对于那些被判定有罪之人，无处可逃。一旦被标记处决，审判庭的猎物便注定在劫难逃。"
+    }
+   },
+   {
+    "name": {
+     "en": "IRREFUTABLE JURISDICTION",
+     "zh": "绝对审判"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative that’s within 3\" of an objective marker, you can re-roll one of your defence dice. If that friendly operative contests that marker, you can re-roll any of your defence dice results of one result instead (e.g. results of 2).",
+     "zh": "每当一名特工射击位于目标标识 3\" 内的己方审判庭特勤特工时，你可以重掷你的一枚防御骰。如果该己方特工争夺该标识，则你可以改为重掷你任意数量的防御骰，但这些骰子的结果必须相同（例如结果为 2 的骰子）。"
+    },
+    "fluff": {
+     "en": "The Agents of the Inquisition are emboldened by their near-limitless authority, and will bow before neither traitor nor xenos.",
+     "zh": "审判庭的特工因其近乎无限的权力而备受鼓舞，他们既不会向叛徒低头，也不会向异形屈服。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "ABSOLUTE AUTHORITY",
+     "zh": "绝对权威"
+    },
+    "cp_cost": "1",
+    "text": {
+     "en": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. If the opponent uses a strategy ploy, this firefight ploy costs 1 additional CP.",
+     "zh": "在战斗中，当对手使用战略计谋或交战计谋时（不包括指挥重掷或花费 0CP 的计谋），你可以使用此交战计谋。对手的计谋不会生效，花费在其上的 CP 会被退还，且对方在本转折点内不能再次使用该计谋。每场战斗中，此计谋不能用于阻止同一个计谋超过一次。如果对手使用战略计谋，则此交战计谋需额外花费 1CP。",
+     "en_wahapedia": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP). Their ploy isn’t used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent’s ploy is a strategy ploy."
+    },
+    "fluff": {
+     "en": "All who know of the Inquisition fear its limitless reach. Those unfortunate enough to draw the ire of its Agents are often stricken by fear.",
+     "zh": "所有知晓审判庭的人，都畏惧其无所不及的权势。那些不幸招致其特工怒火的人，常常会陷入恐惧。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "RELENTLESS IN PURSUIT",
+     "zh": "不懈追击"
+    },
+    "cp_cost": "1",
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative within 2\" of a ready friendly INQUISITORIAL AGENT operative performs an action in which it moves. After it moves, that friendly INQUISITORIAL AGENT operative can either perform a free Reposition action, but must end that move within 2\" of that enemy operative, or a free Charge action, but must end that move within control range of that enemy operative. If neither is possible, that friendly operative cannot perform those actions, this ploy isn’t used and the CP spent on it is refunded.",
+     "zh": "当一名位于就绪的己方审判庭特勤特工 2\" 内的敌方特工执行一项使其移动的行动时，使用此交战计谋。在其移动后，该己方审判庭特勤特工可以执行一次免费的转移行动（但该次移动必须结束于该敌方特工 2\" 内），或执行一次免费的冲锋行动（但该次移动必须结束于该敌方特工的控制范围内）。如果两者都无法做到，则该己方特工不能执行这些行动，此计谋不会被使用，且花费在其上的 CP 会被退还。"
+    },
+    "fluff": {
+     "en": "The Inquisition pursues its foes with dogged and relentless determination.",
+     "zh": "审判庭以顽强而不懈的决心追击其敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "THE EMPEROR'S WILL",
+     "zh": "帝皇的意志"
+    },
+    "cp_cost": "1",
+    "text": {
+     "en": "Use this firefight ploy when a friendly INQUISITORIAL AGENT operative is activated. Until the end of that operative’s activation, you can ignore any changes to its stats (including its weapons’ stats).",
+     "zh": "当一名己方审判庭特勤特工被激活时，使用此交战计谋。直到该特工的激活结束，你可以忽略其属性（包括其武器的属性）的任意变化。"
+    },
+    "fluff": {
+     "en": "The Agents of the Inquisition enforce the Emperor’s will. This authority emboldens them in their duties.",
+     "zh": "审判庭的特工执行帝皇的意志。这份权威使他们在履行职责时更加果敢。"
+    }
+   },
+   {
+    "name": {
+     "en": "INTIMIDATING PRESENCE",
+     "zh": "可怕存在"
+    },
+    "cp_cost": "1",
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative visible to and within 3\" of a friendly INQUISITORIAL AGENT operative, or visible to and within 6\" of a friendly MYSTIC operative, performs the Pick Up Marker or a mission action (excluding Breach and Operate Hatch). Your opponent must spend 1 additional AP for that enemy operative to perform that action (if they cannot or choose not to, the AP spent on it is refunded).",
+     "zh": "当一名对己方审判庭特勤特工可见且位于其 3\" 内的敌方特工，或对己方奥术师特工可见且位于其 6\" 内的敌方特工，执行拾取标识或一项任务行动（不包括破拆和操作舱门）时，使用此交战计谋。你的对手必须为该敌方特工执行该行动额外花费 1AP（如果对方不能或选择不这么做，则花费在其上的 AP 会被退还）。"
+    },
+    "fluff": {
+     "en": "Those that bear the sigils and authority of the Inquisition are rightly feared, even by the mightiest of foes.",
+     "zh": "那些身负审判庭印记与权威之人，理应受到畏惧，哪怕是最强大的敌人也不例外。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "INQUISITORIAL ROSETTE",
+     "zh": "审判圣徽"
+    },
+    "text": {
+     "en": "Once per battle, when a friendly INQUISITORIAL AGENT operative is activated, if you’ve used the Quarry strategy ploy during this turning point, you can use this rule. If you do, you can select a new enemy operative to be your quarry until the end of the turning point.",
+     "zh": "每场战斗一次，当一名己方审判庭特勤特工被激活时，如果你在本转折点内使用过猎物战略计谋，你可以使用此规则。如果你这样做，你可以选择一名新的敌方特工作为你的猎物，直到本转折点结束。"
+    },
+    "fluff": {
+     "en": "A symbol of an Inquisitor’s near-boundless authority, the rosette is feared by all.",
+     "zh": "作为审判官近乎无边权威的象征，这枚审判圣徽令所有人畏惧。"
+    }
+   },
+   {
+    "name": {
+     "en": "COMBAT DAGGERS",
+     "zh": "格斗匕首"
+    },
+    "text": {
+     "en": "Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat. Combat dagger NAME ATK HIT DMG Combat dagger 3 4+ 3/4",
+     "zh": "友方审判庭特勤特工拥有以下近战武器。每当一名友方寂静修女特工使用该武器时，其攻击属性加 1。格斗匕首 名称 攻击 命中 伤害 格斗匕首 3 4+ 3/4"
+    },
+    "fluff": {
+     "en": "In the press of melee combat, a simple dagger can be the difference between life and death.",
+     "zh": "在近身混战的紧要关头，一把普通的匕首便可能决定生死。"
+    }
+   },
+   {
+    "name": {
+     "en": "ARMOURED BODYSUITS",
+     "zh": "装甲紧身衣"
+    },
+    "text": {
+     "en": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative (excluding TOME-SKULL) that has a 5+ Save stat, you can retain one of your defence dice results of 4 as a normal success.",
+     "zh": "每当一名特工射击一名豁免为 5+ 的己方审判庭特勤特工（不包括典籍之颅）时，你可以将你的一枚结果为 4 的防御骰保留为普通成功。"
+    },
+    "fluff": {
+     "en": "Lightweight yet tough, these form-fitting bodysuits provide an extra layer of protection to the wearer.",
+     "zh": "这些贴身紧身衣既轻便又坚韧，能为穿着者提供额外一层防护。"
+    }
+   },
+   {
+    "name": {
+     "en": "SERVO-SKULL",
+     "zh": "伺服颅骨"
+    },
+    "text": {
+     "en": "Once per battle, one friendly INQUISITORIAL AGENT operative can perform a mission action for 1 less AP.",
+     "zh": "每场战斗一次，一名己方审判庭特勤特工可以少花费 1AP 执行一项任务行动。"
+    },
+    "fluff": {
+     "en": "Servo-skulls are diminutive floating servitors that can be crafted and programmed to assist their operators with a wide range of tasks.",
+     "zh": "伺服颅骨是微小的悬浮机仆，可被制作并编程，以协助其操作者处理各种各样的任务。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Denounce token",
+    "zh": "定罪指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Medic token",
+    "zh": "医疗指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Chasten token",
+    "zh": "惩戒指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Servo-skull token",
+    "zh": "伺服颅骨指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Denunciation token",
+    "zh": "告发指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Protection token",
+    "zh": "保护指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Quarry token",
+    "zh": "猎物指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Tome-skull marker",
+    "zh": "典籍之颅标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Sanctification token",
+    "zh": "圣化指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Guidance token",
+    "zh": "指引指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Weathered token",
+    "zh": "硬捱指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Inquisitorial Rosette token",
+    "zh": "审判圣徽指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 0 处分歧。"
+ ]
+}

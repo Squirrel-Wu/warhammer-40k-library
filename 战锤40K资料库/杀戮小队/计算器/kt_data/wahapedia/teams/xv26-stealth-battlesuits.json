@@ -1,0 +1,1380 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "xv26-stealth-battlesuits",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/xv26-stealth-battlesuits/",
+    "fetched": "2026-12-28",
+    "sha256_html": "db3ec2bbad6012649b1d35c3b94d3c17b671aaa120e0de60d8f78b5e5f001f4a",
+    "html_bytes": 237863,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "XV26 Stealth Battlesuits",
+    "zh": null
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "xv26-stealth-battlesuits:xv26-shas-vre",
+      "ordinal": 0,
+      "name": {
+        "en": "XV26 Shas’Vre",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "LEADER",
+        "SHAS’VRE"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse pistol (ranged)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse pistol (point-blank)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Accurate 1"
+          ],
+          "rules_text": {
+            "en": "Accurate 1",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "XV26 Drone Controller",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT whenever this operative is in the killzone. Select one friendly DRONE operative in the killzone. Until the end of that operative’s next activation, ignore the first two bullet points of its Drone rule (this takes precedence over that rule).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "For the Greater Good",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining the value of Accurate X for the Kauyon faction rule, if this operative is in the killzone, add 1 to the result if 2 or more friendly XV26 STEALTH BATTLESUIT operatives (excluding DRONE) are incapacitated (to a maximum of Accurate 3). Note that you must have a minimum of Accurate 1 to use this rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:xv26-designator",
+      "ordinal": 1,
+      "name": {
+        "en": "XV26 Designator",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "DESIGNATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Markerlight",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is a valid target for this operative, or is visible to this operative and within 2\" of your Ambush marker (see Prepare Ambush strategy ploy), it’s marked. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s marked, that friendly operative’s ranged weapons have the Severe weapon rule. Note that an operative can be a valid target for this operative even if this operative isn’t the active operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "FOCUSED MARKERLIGHT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Once during this turning point, when a friendly XV26 STEALTH BATTLESUIT operative is shooting that enemy operative, you can use this effect. If you do, improve the Hit stat of ranged weapons on that friendly operative’s datacard by 1 until the end of that action. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:xv26-infiltrator",
+      "ordinal": 2,
+      "name": {
+        "en": "XV26 Infiltrator",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "INFILTRATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Covert Protocols",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can counteract regardless of its order, but if it has a Conceal order during that counteraction, it cannot perform any actions other than Pick Up Marker, Place Marker or mission actions.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:xv26-liberator",
+      "ordinal": 3,
+      "name": {
+        "en": "XV26 Liberator",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "LIBERATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "EMP bomb",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 4,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 1",
+            "Heavy (Reposition only)",
+            "Lethal 4+",
+            "Limited 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 4\", Blast 2\", Devastating 1, Heavy (Reposition only), Lethal 4+, Limited 1, Saturate",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag, krak, smoke and stun grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:xv26-lodestar",
+      "ordinal": 4,
+      "name": {
+        "en": "XV26 Lodestar",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "LODESTAR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Electrochaff Launcher",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when an enemy operative is performing the Shoot action and your opponent selects a valid target (excluding DRONE), you can use this rule, providing this operative isn’t within control range of enemy operatives. If you do, until the end of that action, whenever an enemy operative is shooting a friendly XV26 STEALTH BATTLESUIT operative that’s both visible to and within 3\" of this operative and more than 2\" from that enemy operative: Ignore the Piercing weapon rule. That friendly operative is obscured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Homing Beacon",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Homing Beacon marker. Operatives (excluding DRONE) can perform the Pick Up Marker action on that marker. The first time an enemy operative performs the Pick Up Marker action on your Homing Beacon marker, discard that marker (remove it from the battle). In the Ready step of each Strategy phase, when you gain CP, if your Homing Beacon marker is placed in the killzone, roll one D6, adding 1 to the result for each objective marker your Homing Beacon marker is within 6\" of. If the result is 5+, you gain 1CP.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:xv26-neutraliser",
+      "ordinal": 5,
+      "name": {
+        "en": "XV26 Neutraliser",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "NEUTRALISER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Multispectrum Sensor Package",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Once per turning point, when your opponent would activate an enemy operative within 8\" of this operative, you can use this rule. If you do, each friendly XV26 STEALTH BATTLESUIT operative within 3\" of this operative can immediately do one of the following: Perform a free Dash action (in an order of your choice). Change its order. Each friendly operative that performs the Dash action cannot end that move within 3\" of an enemy operative. Note that a Comms Device from universal equipment only affects the second distance of this rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SYSTEM JAM",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of that operative’s next activation, subtract 1 from its APL stat. Whenever this operative has a Conceal order, you must spend 1 additional AP to perform this action. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:mv15-gun-drone",
+      "ordinal": 6,
+      "name": {
+        "en": "MV15 Gun Drone",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "MV15 GUN",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Twin pulse carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Ram",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "PHOTON GRENADE LAUNCHER",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to this operative and roll one D6: on a 3+, until the end of that operative’s next activation, subtract 2\" from its Move stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Drone",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Photon Grenade Launcher, Reposition and Shoot. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot use any weapons that aren’t on its datacard. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:mv75-marker-drone",
+      "ordinal": 7,
+      "name": {
+        "en": "MV75 Marker Drone",
+        "zh": null
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "MV75 MARKER",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Reposition and Shoot. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot use any weapons that aren’t on its datacard. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. This operative is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Markerlight",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is a valid target for this operative, or is visible to this operative and within 2\" of your Ambush marker (see Prepare Ambush strategy ploy), it’s marked. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s marked, that friendly operative’s ranged weapons have the Severe weapon rule. Note that an operative can be a valid target for this operative even if this operative isn’t the active operative.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Kauyon",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an enemy operative, its ranged weapons have the Accurate X weapon rule. X is determined by that enemy operative’s location.\nENEMY OPERATIVE LOCATION\nACCURATE X\nWithin 3\" of your territory\nAccurate 1\nWithin your territory\nAccurate 2\nWithin 3\" of your drop zone\nAccurate 3",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Stealth Fields",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative has a Conceal order, it cannot be visible to enemy operatives more than 3\" from it (this takes precedence over all other rules).\nWhenever a friendly XV26 STEALTH BATTLESUIT operative has a Conceal order, it can perform the Fall Back action for 1 less AP.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "PATIENT HUNTERS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting against or fighting against an expended enemy operative, that friendly operative’s weapons have the Balanced weapon rule and its ranged weapons have the Saturate weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By allowing the enemy to recklessly show their hand or exhaust themselves, the wise can exploit the foolhardy aggression of the foe.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PREPARE AMBUSH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place one of your Ambush markers wholly within your territory and more than 2\" from enemy operatives. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an enemy operative that’s within 2\" of that marker, you can use this rule. If you do, that friendly operative’s ranged weapons have the Seek weapon rule until the end of the action. Remove that Ambush marker at the end of that action or in the Ready step of the next turning point (whichever comes first).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The T'au precalculate firing solutions and establish kill field parameters, awaiting their unknowing opponents to enter perfect strike range.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BONDS OF UNITY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is activated (excluding DRONE), if it’s visible to and within 6\" of another friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE), you can ignore any changes to that first friendly operative’s APL stat and select one of the following: Ignore any changes to that first friendly operative’s Move stat from being injured until the end of that activation. Ignore any changes to the Hit stat of that first friendly operative’s weapons from being injured until the end of that activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Stealth battlesuit pilots can draw strength and resolve from comrades.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HOLOWAVE COUNTERMEASURES",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly XV26 STEALTH BATTLESUIT operative more than 6\" from it, in the Roll Attack Dice step, the attacker must discard one of their unresolved normal successes (or one of their critical successes if there are none). This isn’t cumulative with being obscured.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Temporary bursts of experimental image-projection technology can throw off advanced targeters and even the aim of experienced snipers.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "VECTORED RETRO-THRUSTERS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative ends the Charge action within control range of a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE). Interrupt that action to use this rule. If you do, that friendly operative can immediately perform a free Fall Back action, but it cannot move more than 3\" during that action. This action cannot be prevented by your opponent’s rules (taking precedence over all such rules). Then, that enemy operative can immediately perform a free Reposition action using any remaining move distance it had from that first Charge action, and can do so even if it’s performed an action that prevents it from performing the Reposition action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "XV26 battlesuit pilots are expert at firing unconventional bursts from their multidirectional thrusters to rapidly disengage from aggressive enemies, leaving their foe vulnerable to the rest of the team.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ENGAGE JET PACK",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE) is activated or counteracts. Until the end of that activation/counteraction, you can ignore the vertical distance it moves during one climb and one drop.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The potent jet packs built into each XV26 battlesuit provide exceptional mobility, allowing their veteran pilots to secure advantageous positions.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GHOSTSHROUD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of a friendly XV26 STEALTH BATTLESUIT operative’s activation. If that operative has an Engage order, change it to Conceal. You cannot use this ploy for each friendly operative more than once per battle.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Readily rerouting power from their weapons to their stealth fields, these operatives appear to vanish after sowing sudden death.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SAVIOUR PROTOCOLS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE) is selected as the valid target of a Shoot action. Select one friendly DRONE operative visible to and within 3\" of that first friendly operative to become the valid target instead (even if it wouldn’t normally be valid for this). That friendly DRONE operative is only in cover or obscured if the original target was. This ploy has no effect if the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The drones of this kill team are hard-coded to prioritise the safety of their comrades, even at the cost of their own existence.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "XV26 MULTITRACKERS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly XV26 STEALTH BATTLESUIT operative is performing the Shoot action and you select a burst cannon (sweeping), you can use this rule. If you do, select one of the following: Until the end of that action, that weapon has the Torrent 2\" weapon rule. Until the end of that action, that weapon has the Torrent 3\" weapon rule, but you cannot select more than one secondary target.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These support systems rapidly generate targeting solutions, enabling warriors to engage multiple targets with their rapid-firing burst cannons.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ADVANCED BLACKSUN FILTERS",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s obscured, you don’t have to discard one success as a result of that rule. All other effects of obscured apply as normal.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Battlesuit and drone bodies augmented with these advanced optical systems are granted incredible target identification clarity, even if confronted by the most unnatural and blinding of conditions.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COUNTER-NETWORK JAMMERS",
+          "zh": null
+        },
+        "text": {
+          "en": "STRATEGIC GAMBIT. Select one objective marker or mission marker. Until the end of the turning point, whenever determining control of that marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of friendly XV26 STEALTH BATTLESUIT operatives. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Closely packed enemies can be thrown into disarray with a burst of multiwave infrasound from these devices. With the foe's senses and communications equipment disrupted, even outnumbered battlesuit pilots can exploit the resultant confusion to devastating effect.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HARDWIRED TARGET LOCKS",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever you would counteract, you can do so with one friendly XV26 STEALTH BATTLESUIT operative that has a Conceal order and is more than 3\" from enemy operatives, but before it counteracts, you must change its order to Engage and it cannot perform any actions other than Shoot during that counteraction.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These target-acquisition systems prioritise the parameters of enemy threats and provide their user with automatic locks. They may be embedded into neural interfaces or implanted into pilots' bodies.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Photon Grenade Launcher token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Electrochaff Launcher token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "EMP Bomb token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Multitracker token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Ambush marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Multispectrum Sensor Package token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Homing Beacon marker",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do rules which have an effect when an operative ‘ends a move’ (e.g. NEMESIS CLAW We Have Come For You) still occur before an operative performs a Fall Back action with the Vectored Retro-Thrusters firefight ploy?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If an operative is on guard, can it perform a point-blank shot before performing a Fall Back action with the Vectored Retro-Thrusters firefight ploy?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Would an operative using the Engage Jetpack firefight ploy still spend an additional 1\" to cross over razorwire equipment terrain during a move?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": [
+    "XV26 Neutraliser / SYSTEM JAM: AP 标记非单值（原文 '1/2AP'）-> ap_cost=null"
+  ]
+}

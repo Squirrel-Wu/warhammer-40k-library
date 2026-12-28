@@ -1,0 +1,1361 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "warpcoven",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/warpcoven/",
+    "fetched": "2026-12-28",
+    "sha256_html": "ab173a12b63716fb4a7b5999deb01dc2604c06d7d08d42930cee69212d9febaf",
+    "html_bytes": 244865,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Warpcoven",
+    "zh": null
+  },
+  "faction": {
+    "en": "Thousand Sons",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Security",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "warpcoven:sorcerer-of-destiny",
+      "ordinal": 0,
+      "name": {
+        "en": "Sorcerer of Destiny",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "SORCERER",
+        "DESTINY"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Doombolt",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 2,
+          "damage_raw": "4/2",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Devastating 2",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Devastating 2, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Inferno bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Warpflame pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Piercing 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Piercing 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Force stave",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Prosperine khopesh",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "PROTECTED BY FATE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an operative is shooting that selected operative, you can re-roll any of your defence dice. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "RAVAGE DESTINY",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one enemy operative visible to and within 9\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever that enemy operative is shooting, fighting or retaliating, your opponent must re-roll their attack dice results of 6, and whenever determining control of a marker, treat that enemy operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:sorcerer-of-tempyrion",
+      "ordinal": 1,
+      "name": {
+        "en": "Sorcerer of Tempyrion",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "SORCERER",
+        "TEMPYRION"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Fluxblast",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Blast 2\"",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Blast 2\", Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Inferno bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Warpflame pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Piercing 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Piercing 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Force stave",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Prosperine khopesh",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "RECONSTITUTION RITUAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to and within 6\" of this operative. That operative regains up to 2D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or if a friendly operative has already performed this action during this turning point.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "TEMPORAL FLUX",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to and within 6\" of this operative and place your Temporal Flux marker within that operative’s control range. At the end of that operative’s next activation, if it hasn’t been incapacitated and is still wholly within 6\" of your Temporal Flux marker, remove that operative from the killzone and set it back up in a location it can be placed; when it's set back up, it must have your Temporal Flux marker within its control range (or as close as possible). Then remove your Temporal Flux marker from the killzone. If that operative isn't wholly within 6\" of your Temporal Flux marker (including if it’s incapacitated), remove that marker from the killzone. This operative cannot perform this action while within control range of an enemy operative, or if your Temporal Flux marker is currently in the killzone.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:sorcerer-of-warpfire",
+      "ordinal": 2,
+      "name": {
+        "en": "Sorcerer of Warpfire",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "SORCERER",
+        "WARPFIRE"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Firestorm",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Saturate",
+            "Seek Light",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Saturate, Seek Light, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Inferno bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Mindburn",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 1,
+          "dmg_crit": 1,
+          "damage_raw": "1/1",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Lethal 5+",
+            "Saturate",
+            "Seek Light",
+            "Mindburn*"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Lethal 5+, Saturate, Seek Light, Mindburn*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Warpflame pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Piercing 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Piercing 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Force stave",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Prosperine khopesh",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Mindburn",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Mindburn tokens (if it doesn’t already have one) until the end of its next activation, until it’s incapacitated or until a friendly operative uses this weapon again (whichever comes first). Whenever an operative has one of your Mindburn tokens, worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "ALIGHT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Alight tokens (if it doesn’t already have one). Whenever a friendly WARPCOVEN operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Alight tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:rubric-marine-gunner",
+      "ordinal": 3,
+      "name": {
+        "en": "Rubric Marine Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RUBRIC MARINE",
+        "GUNNER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "2+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Soulreaper cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Soulreaper cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Warpflamer",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Piercing 1",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Piercing 1, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sorcerous Automata",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:rubric-marine-icon-bearer",
+      "ordinal": 4,
+      "name": {
+        "en": "Rubric Marine Icon Bearer",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RUBRIC MARINE",
+        "ICON BEARER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "2+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Inferno boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sorcerous Automata",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:rubric-marine-warrior",
+      "ordinal": 5,
+      "name": {
+        "en": "Rubric Marine Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RUBRIC MARINE",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "2+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Inferno boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sorcerous Automata",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Slow and Purposeful",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t performed the Charge or Reposition action during the activation, or if it’s a counteraction, its ranged weapons have the Ceaseless weapon rule. Note this operative isn’t restricted from performing these actions after shooting.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:tzaangor-champion",
+      "ordinal": 6,
+      "name": {
+        "en": "Tzaangor Champion",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "CHAMPION"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Greataxe",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Greatblade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Savage Brutality",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs the Fight action during each of its activations, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards (you don’t have to select the same enemy operative to fight against). This takes precedence over action restrictions.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:tzaangor-horn-bearer",
+      "ordinal": 7,
+      "name": {
+        "en": "Tzaangor Horn Bearer",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "HORN BEARER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dagger",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "BRAYHORN",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 0,
+          "text": {
+            "en": "Until the Ready step of the next Strategy phase, add 1\" to the Move stat of friendly WARPCOVEN TZAANGOR operatives. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:tzaangor-icon-bearer",
+      "ordinal": 8,
+      "name": {
+        "en": "Tzaangor Icon Bearer",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "ICON BEARER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dagger",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Herd Banner",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice inflicts Normal Dmg of 3 or more on a friendly WARPCOVEN TZAANGOR operative that’s visible to and within 3\" of this operative, subtract 1 from that inflicted damage.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "warpcoven:tzaangor-warrior",
+      "ordinal": 9,
+      "name": {
+        "en": "Tzaangor Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tzaangor blade & shield",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Shield*"
+          ],
+          "rules_text": {
+            "en": "Shield*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tzaangor blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Relic Hunters",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle, one friendly WARPCOVEN TZAANGOR WARRIOR can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP if that friendly operative is within your opponent’s territory.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative has a 4+ Save stat, and whenever it’s fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Boons of Tzeentch",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever you select a SORCERER operative for the battle, you must select a BOON OF TZEENTCH (below) for it to have for the battle. You cannot select each BOON OF TZEENTCH more than once per battle.\nIncorporeal Sight\nThe empyric energies given off by living creatures can be sensed by the Sorcerers of the Thousand Sons.\nThis operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is shooting, enemy operatives cannot be obscured.\nTime-Walk\nThere are few greater boons than mastery over time itself.\nAdd 1\" to this operative’s Move stat.\nEchoes from the Warp\nAn ability to predict the future allows for stronger responses to enemy movement.\nWhenever you counteract with this operative, you can change its order first.\nWarp Swell\nAn influx of warp power grants impetus to melee strikes.\nAdd 1 to the Normal Dmg stat of this operative’s melee weapons.\nMutant Appendage\nHorrific though they may appear, additional limbs are useful indeed.\nHaving an enemy operative within this operative’s control range doesn’t prevent it from performing the Pick Up Marker or mission actions. Once per activation, this operative can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.\nImmaterial Flight\nThe power of flight renders the recipient highly elusive.\nOnce per turning point, when this operative is performing the Charge or Reposition action during its activation, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat horizontally of its original location. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point (in other words, it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.\nTwist of Fate\nWhat greater boon than the ability to bend fate to one’s own will.\nThis operative’s PSYCHIC ranged weapons have the Piercing Crits 1 weapon rule.\nAstral Bombardment\nThe truly blessed drink deeply of the Warp’s entropic power, wielding its destructive energies with abandon.\nSelect one of this operative’s PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2. If you select firestorm or mindburn (SORCERER WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both).\nMaster of the Immaterium\nThe gift of forbidden arcane knowledge grants the recipient terrible psychic power.\nAdd 3\" to the distance requirements of this operative’s PSYCHIC actions that have a distance requirement. Note that for the SORCERER TEMPYRION’s Temporal Flux action, this boon only affects the distance in the first effect of that rule.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Astartes",
+        "zh": null
+      },
+      "text": {
+        "en": "During each friendly HERETIC ASTARTES operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action. You cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "AETHERIAL WARDING",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly WARPCOVEN operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Sorcerers of the Thousand Sons ward their warriors with spells, shielding them with a barrier of empyric force.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FATE ITSELF IS MY WEAPON",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Roll two D6 and reserve them (put them to one side). In the Firefight phase of this turning point, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls, you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's); that replacement dice cannot be re-rolled or retained as a success or critical success if it’s not, and is discarded at the end of that sequence. Then, if the combined result of both reserved dice was less than 9, discard the other dice. You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By manipulating the skeins of fate, a Sorcerer may stay the blade of a foe, or ensure their own warriors land a killing strike.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BROTHERHOOD OF SORCERERS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly WARPCOVEN SORCERER operatives’ PSYCHIC weapons have the Balanced weapon rule, or Ceaseless instead if another friendly WARPCOVEN SORCERER operative is within 9\" of that operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By forming covens bound by blood and magick, the Sorcerers of the Thousand Sons greatly increase the potency of their psychic powers.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SAVAGE HERD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly WARPCOVEN TZAANGOR operatives’ melee weapons have the Accurate 1 weapon rule. Whenever a friendly WARPCOVEN TZAANGOR operative is assisted by a friendly WARPCOVEN operative, or is fighting while visible to and within 6\" of a friendly WARPCOVEN SORCERER operative, that friendly WARPCOVEN TZAANGOR operative’s melee weapons also have the Severe weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Though bestial of form, the Tzaangor possess great cunning to match their savagery, particularly when fighting in the presence of a powerful Sorcerer.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "ALL IS DUST",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WARPCOVEN RUBRIC MARINE operative. That attack dice inflicts 1 damage instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "No longer warriors of flesh and blood, the Rubricae are possessed of an unnatural resilience.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CAPRICIOUS PLAN",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of a friendly WARPCOVEN SORCERER operative’s activation. That friendly operative can immediately perform a free Dash action (even if it’s performed an action that prevents it from performing the Dash action), or you can change its order instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Sorcerers dart from skirmish to firefight in the furtherance of their unknowable schemes, their goals and ambitions indecipherable to even the most insightful of foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PSYCHIC CABAL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WARPCOVEN SORCERER operative is activated. Select one other friendly WARPCOVEN SORCERER operative visible to and within 9\" of that operative, then select one of that other friendly operative’s PSYCHIC unique actions or PSYCHIC ranged weapons for that first friendly operative to have until the end of its activation. You cannot select a PSYCHIC ranged weapon that has been used by that other friendly operative during this turning point, and that other friendly operative cannot use the selected weapon during this turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Pooling their power, a coven of Sorcerers may share their learnings, rendering their psychic powers even more deadly.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "MUTANT HERD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WARPCOVEN TZAANGOR operative is activated. Select one other ready friendly WARPCOVEN TZAANGOR operative visible to and within 2\" of it to activate at the same time. Complete their activations action by action in any order.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Tzaangor herds share an instinctive understanding, coordinating their attacks with eerie precision.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "ENSORCELLED ROUNDS",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly WARPCOVEN operatives’ inferno boltguns, inferno bolt pistols and autopistols have the Devastating 1 weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The placing of hexes and casting of dark magicks enhance the lethality of autopistol and bolt rounds.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DAEMONMAW WEAPONS",
+          "zh": null
+        },
+        "text": {
+          "en": "Add 1 to the Atk stat of friendly WARPCOVEN RUBRIC MARINE operatives’ melee weapons. Whenever a friendly WARPCOVEN RUBRIC MARINE operative is retaliating, its melee weapons have the Accurate 1 weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The weapons of the Rubricae have been warped by millennia spent immersed in the immaterium. Daemonic maws erupt around gun muzzles, their razor beaks serving as effective melee weapons.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ARCANE ROBES",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, whenever an attack dice would inflict Critical Dmg on a friendly WARPCOVEN SORCERER operative, you can use this rule. If you do, that attack dice inflicts Normal Dmg instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Powerful defensive wards in the Sorcerer’s cloaks allow them to deflect attacks, absorbing the force of the most powerful strikes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SORCEROUS SCROLLS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, when a friendly WARPCOVEN SORCERER operative is activated or counteracts, you can select a different BOON OF TZEENTCH for it to have until the end of the battle (it loses any it previously had). It cannot be the same BOON OF TZEENTCH any other friendly operative has. Note that if you use this rule when a friendly operative counteracts and you select Echoes from the Warp, it can be used immediately to change the operative’s order.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Rare and dangerous scrolls from the vaults of Prospero allow the Sorcerers to beseech Tzeentch for even greater power.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [],
+  "faq": [
+    {
+      "q": {
+        "en": "For the Psychic Cabal firefight ploy, does the SORCERER operative also gain any benefits the other SORCERER operative has from the BOONS OF TZEENTCH faction rule (e.g. Twist of Fate)?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a friendly operative selected for the Temporal Flux rule is activated within, or ends its activation within, an area in which it cannot use PSYCHIC additional rules (e.g. NOVITIATE CONDEMNOR Null Rod), can that operative be removed and set back up as a result of the Temporal Flux rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "No to both.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

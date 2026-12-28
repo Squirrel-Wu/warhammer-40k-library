@@ -1,0 +1,880 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "void-dancer-troupe",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/void-dancer-troupe",
+   "fetched": "2026-12-28",
+   "sha256_html": "a85617afb919094439d140276aaffa0c8126096190421a7b950ab99db102443c",
+   "html_bytes": 1377989,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/void-dancer-troupe/",
+   "fetched": "2026-12-28",
+   "sha256_html": "12dcccde5b883bd689d4270efde9611d5e30f66769461ebfeb39946aa84e1f5d",
+   "html_bytes": 163061,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Void-dancer Troupe",
+  "zh": "虚空舞者剧团"
+ },
+ "faction": {
+  "en": "Harlequins",
+  "zh": "丑角"
+ },
+ "grandFaction": {
+  "en": "Aeldari",
+  "zh": "艾达灵族"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "void-dancer-troupe:lead-player",
+   "site_id": "void-dancer-troupe:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Lead Player",
+    "zh": "主演"
+   },
+   "keywords": [
+    "VOID-DANCER TROUPE",
+    "AELDARI",
+    "HARLEQUIN",
+    "LEADER",
+    "LEAD PLAYER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Fusion pistol",
+      "zh": "熔融手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 3,
+     "damage_raw": "5/3",
+     "range_in": 3,
+     "rules": [
+      "Devastating 3",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 3\", Devastating 3, Piercing 2",
+      "zh": "射程 3\"，毁灭性 3，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Neuro disruptor",
+      "zh": "神经干扰枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1, Stun",
+      "zh": "射程 8\"，穿刺 1，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Shuriken pistol",
+      "zh": "星镖手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Rending",
+      "zh": "射程 8\"，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Blade",
+      "zh": "利刃"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Caress",
+      "zh": "丑角之抚"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Embrace",
+      "zh": "丑角之拥"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    },
+    {
+     "name": {
+      "en": "Kiss",
+      "zh": "丑角之吻"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 7,
+     "damage_raw": "3/7",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Lead the Performance",
+      "zh": "领衔主演"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle STRATEGIC GAMBIT. If this operative is in the killzone, change the ALLEGORY you selected for your kill team. Note that the ACCOLADE rule friendly operatives have will also change.",
+      "zh": "每场战斗一次，战略计划。若此特工位于杀戮区内，更改你为杀戮小队所选的 ALLEGORY。注意，己方特工拥有的 ACCOLADE 规则也会改变。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "void-dancer-troupe:death-jester",
+   "site_id": "void-dancer-troupe:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Death Jester",
+    "zh": "死亡小丑"
+   },
+   "keywords": [
+    "VOID-DANCER TROUPE",
+    "AELDARI",
+    "HARLEQUIN",
+    "DEATH JESTER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Shrieker cannon (focused)",
+      "zh": "尖啸者加农炮（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Rending",
+      "Heavy (Reposition only)",
+      "Humbling Cruelty *"
+     ],
+     "rules_text": {
+      "en": "Rending, Heavy (Reposition only), Humbling Cruelty *",
+      "zh": "撕裂，重型（仅限转移），残忍贬低 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Shrieker cannon (sweeping)",
+      "zh": "尖啸者加农炮（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Rending",
+      "Heavy (Dash only)",
+      "Torrent 2\"",
+      "Humbling Cruelty *"
+     ],
+     "rules_text": {
+      "en": "Rending, Heavy (Dash only), Torrent 2\", Humbling Cruelty *",
+      "zh": "撕裂，重型(仅限冲刺)，洪流 2\"，残忍贬低 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Shrieker blade",
+      "zh": "尖啸者刀刃"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Humbling Cruelty",
+      "zh": "* 残忍贬低"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If the target of this weapon isn’t incapacitated but any of your attack dice inflict damage, the target gains one of your Humbling Cruelty tokens (if it doesn’t already have one). Whenever an enemy operative has one of your Humbling Cruelty tokens, subtract 2\" from its Move stat and worsen the Hit stat of its weapons by 1. This isn’t cumulative with being injured. At the end of that enemy operative’s next activation, remove its Humbling Cruelty token.",
+      "zh": "若此武器的目标并未残废，但你的任意攻击骰造成了伤害，则目标获得一枚你的残忍贬低指示物（若其尚未拥有）。每当一名敌方特工拥有一枚你的残忍贬低指示物时，其移动属性减少 2\"，其武器的命中属性恶化 1。此效果不与受创叠加。在该敌方特工的下一次激活结束时，移除其残忍贬低指示物。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "void-dancer-troupe:player",
+   "site_id": "void-dancer-troupe:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Player",
+    "zh": "演员"
+   },
+   "keywords": [
+    "VOID-DANCER TROUPE",
+    "AELDARI",
+    "HARLEQUIN",
+    "PLAYER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Fusion pistol",
+      "zh": "熔融手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 3,
+     "damage_raw": "5/3",
+     "range_in": 3,
+     "rules": [
+      "Devastating 3",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 3\", Devastating 3, Piercing 2",
+      "zh": "射程 3\"，毁灭性 3，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Neuro disruptor",
+      "zh": "神经干扰枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1, Stun",
+      "zh": "射程 8\"，穿刺 1，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Shuriken pistol",
+      "zh": "星镖手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Rending",
+      "zh": "射程 8\"，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Blade",
+      "zh": "利刃"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Caress",
+      "zh": "丑角之抚"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Embrace",
+      "zh": "丑角之拥"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    },
+    {
+     "name": {
+      "en": "Kiss",
+      "zh": "丑角之吻"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 7,
+     "damage_raw": "3/7",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Luck of the Laughing God",
+      "zh": "笑神好运"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, you can use this rule. If you do, you can use a firefight ploy for 0CP if this is the specified VOID-DANCER TROUPE operative (including Command Re-roll if the attack or defence dice was rolled for this operative). You cannot select the same firefight ploy for this rule more than once per battle.",
+      "zh": "每个转折点一次，你可以使用此规则。若你如此做，且本特工是指定的虚空舞者剧团特工，你可以以0CP使用一项交战计谋（若攻击骰或防御骰是为该特工掷出的，则包括指挥重掷）。每场战斗中，你不能为这条规则选择同一项交战计谋超过一次。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "void-dancer-troupe:shadowseer",
+   "site_id": "void-dancer-troupe:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Shadowseer",
+    "zh": "暗影先知"
+   },
+   "keywords": [
+    "VOID-DANCER TROUPE",
+    "AELDARI",
+    "HARLEQUIN",
+    "PSYKER",
+    "SHADOWSEER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hallucinogen grenade",
+      "zh": "迷幻毒气榴弹"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 1,
+     "dmg_crit": 1,
+     "damage_raw": "1/1",
+     "range_in": 6,
+     "rules": [
+      "Blast 2\"",
+      "Lethal 5+",
+      "Seek Light",
+      "Silent",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Blast 2\", Lethal 5+, Seek Light, Silent, Stun",
+      "zh": "射程 6\"，爆炸 2\"，致命 5+，追踪轻型，安静，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Neuro disruptor",
+      "zh": "神经干扰枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1, Stun",
+      "zh": "射程 8\"，穿刺 1，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Shuriken pistol",
+      "zh": "星镖手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Rending",
+      "zh": "射程 8\"，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Miststave",
+      "zh": "迷雾法杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Shock",
+      "zh": "震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "FOG OF DREAMS",
+      "zh": "梦境之雾"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one ready enemy operative visible to this operative and roll one D6. Until the end of the turning point, that enemy operative cannot be activated or perform actions until it’s the last enemy operative to be activated, or until your opponent has completed the activation of a number of enemy operatives after this action equal to the result of the D6 (whichever comes first). This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "zh": "灵能。选择一名就绪且对本特工可见的敌方特工，并掷一枚D6。直到该转折点结束，该敌方特工不能被激活或执行行动，直到以下情况之一先发生为止：它成为最后一个被激活的敌方特工，或你的对手在此行动之后已完成激活的敌方特工数量等于该D6的结果。本特工不能在敌方特工的控制范围内执行此行动，也不能在每个转折点执行此行动超过一次。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "MIRROR OF MINDS",
+      "zh": "思维之镜"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one enemy operative that’s a valid target for and within 8\" of this operative. Both players roll five D6. Pair your dice with your opponent’s dice based on matching results. For each matching pair, inflict D3 damage on that enemy operative (to a maximum of 8). For example, if you rolled 6, 5, 5, 2, 1 and your opponent rolled 6, 5, 4, 3, 1, you would inflict 3D3 damage on that enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名位于本特工8\"范围内且是本特工的有效目标的敌方特工。双方玩家各掷五枚D6。根据点数相同的结果，将你的骰子与对手的骰子配对。每有一对匹配的结果，便对该敌方特工造成D3点伤害（最大为8）。例如，若你掷出6、5、5、2、1，而你的对手掷出6、5、4、3、1，则你将对该敌方特工造成3D3点伤害。本特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Saedath",
+    "zh": "剧目"
+   },
+   "text": {
+    "en": "Void-dancer Troupes put on a performance as they attack from the Webway. A single player begins in the pivotal role, then the rest of the troupe progressively join in.\nAs a STRATEGIC GAMBIT in the first turning point, you must select an ALLEGORY (Epic or Melodrama below) for your kill team for the battle, and one friendly VOID-DANCER TROUPE operative to have the PIVOTAL ROLE for the battle. Whenever a friendly operative has the PIVOTAL ROLE, it has the ACCOLADE rule of your ALLEGORY for the battle.\nAs a STRATEGIC GAMBIT in each subsequent turning point, you can select one friendly VOID-DANCER TROUPE operative to gain the ACCOLADE rule of your ALLEGORY for the battle.\nOnce per turning point, when a friendly operative that has the PIVOTAL ROLE completes the performance of your ALLEGORY, you can select one friendly VOID-DANCER TROUPE operative to gain the ACCOLADE rule of your ALLEGORY for the battle.\nEpic Performance: The operative incapacitates an enemy operative while fighting. Accolade: Whenever this operative is fighting, its melee weapons have the Balanced weapon rule.\nMelodrama Performance: The operative incapacitates an enemy operative while shooting. Accolade: The operative’s ranged weapons have the Balanced weapon rule.",
+    "zh": "虚空舞者剧团从网道（Webway）发起进攻时，会上演一场表演。一名演员先担任核心角色，随后剧团其他成员逐渐加入。\n在第一转折点，作为战略计划，你必须为你的杀戮小队选择一项寓言（即下方的史诗或情节剧）用于本场战斗，并选择一名己方的虚空舞者剧团特工在战斗中担任核心角色。每当一名己方特工拥有核心角色时，该特工在战斗中便拥有你的寓言的嘉奖规则。\n在之后的每个转折点，作为战略计划，你可以选择一名己方的虚空舞者剧团特工，使其在战斗中拥有你的寓言的嘉奖规则。\n每个转折点一次，当一名拥有核心角色的己方特工完成你的寓言的表演时，你可以选择一名己方的虚空舞者剧团特工，使其在战斗中拥有你的寓言的嘉奖规则。\n史诗表演：该特工在近战时使一名敌方特工失去战斗力。嘉奖：每当该特工进行近战时，其近战武器拥有平衡武器规则。\n情节剧表演：该特工在射击时使一名敌方特工失去战斗力。嘉奖：该特工的远程武器拥有平衡武器规则。",
+    "en_wahapedia": "As a STRATEGIC GAMBIT in the first turning point, you must select an ALLEGORY (Epic or Melodrama below) for your kill team for the battle, and one friendly VOID-DANCER TROUPE operative to have the PIVOTAL ROLE for the battle. Whenever a friendly operative has the PIVOTAL ROLE, it has the ACCOLADE rule of your ALLEGORY for the battle.\nAs a STRATEGIC GAMBIT in each subsequent turning point, you can select one friendly VOID-DANCER TROUPE operative to gain the ACCOLADE rule of your ALLEGORY for the battle.\nOnce per turning point, when a friendly operative that has the PIVOTAL ROLE completes the performance of your ALLEGORY, you can select one friendly VOID-DANCER TROUPE operative to gain the ACCOLADE rule of your ALLEGORY for the battle.\nEpic\nPerformance: The operative incapacitates an enemy operative while fighting.\nAccolade: Whenever this operative is fighting, its melee weapons have the Balanced weapon rule.\nMelodrama\nPerformance: The operative incapacitates an enemy operative while shooting.\nAccolade: The operative’s ranged weapons have the Balanced weapon rule."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Harlequin’s Panoply",
+    "zh": "盛装丑角"
+   },
+   "text": {
+    "en": "The tools of the Harlequins’ trade afford them additional mobility and make them highly difficult to target, enabling them to dodge away from piercing shots of plasma and melta fire.\nWhenever an operative is shooting a friendly VOID-DANCER TROUPE operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.\nWhenever a friendly VOID-DANCER TROUPE operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).\nFriendly VOID-DANCER TROUPE operatives can move within control range of enemy operatives (they must still start and end the move following all requirements for that move).",
+    "zh": "丑角这门行当的工具赋予了他们额外的机动性，并使他们极难成为目标，从而能够躲开等离子与热熔火力的穿透射击。\n每当一名特工射击一名己方的虚空舞者剧团特工时，若没有攻击骰被保留为暴击成功，则将穿刺武器规则的 x 恶化 1（若有）。请注意，因此穿刺 1 将被忽略。\n每当一名己方的虚空舞者剧团特工向上攀爬时，你可以将垂直距离视为 2\"（无论该特工实际垂直移动了多远）。\n己方的虚空舞者剧团特工可以在敌方特工的控制范围内移动（他们仍必须按照该次移动的所有要求开始和结束移动）。",
+    "en_wahapedia": "Whenever an operative is shooting a friendly VOID-DANCER TROUPE operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.\nWhenever a friendly VOID-DANCER TROUPE operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).\nFriendly VOID-DANCER TROUPE operatives can move within control range of enemy operatives (they must still start and end the move following all requirements for that move)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "DARTING SALVO",
+     "zh": "疾速突袭"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly VOID-DANCER TROUPE operative performs the Reposition action during its activation, it can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Reposition action can be used after it does so).",
+     "zh": "每当一名己方的虚空舞者剧团特工在其激活期间执行转移行动时，它可以在该行动中执行射击行动（它必须在能够被放置的位置进行射击，并在射击后可以使用该次转移行动剩余的移动距离）。"
+    },
+    "fluff": {
+     "en": "Advancing in a dazzling blurr of vibrant colour, Harlequins fire on the move, leaping away before their opponents can return fire.",
+     "zh": "丑角在令人眼花缭乱的绚丽色彩中疾速推进，一边移动一边开火，在对手来得及还击之前便纵身跃开。"
+    }
+   },
+   {
+    "name": {
+     "en": "RISING CRESCENDO",
+     "zh": "渐入佳境"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly VOID-DANCER TROUPE operatives can perform the Dash action during the same activation in which they performed the Charge action, but not vice versa (i.e. not DASH then CHARGE).",
+     "zh": "己方的虚空舞者剧团特工可以在执行冲锋行动的同一激活中执行冲刺行动，但反之不行（即不能先冲刺后冲锋）。"
+    },
+    "fluff": {
+     "en": "With each darting advance and lethal flourish, the tempo of the troupe’s performance increases, building towards a violent crescendo.",
+     "zh": "随着每一次迅猛的突进与致命的挥洒，剧团表演的节奏不断加快，逐步推向狂暴的渐强高潮。"
+    }
+   },
+   {
+    "name": {
+     "en": "PRISMATIC BLUR",
+     "zh": "棱镜模糊"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly VOID-DANCER TROUPE operative that performed an action in which it moved during this turning point, you can re-roll one of your defence dice.",
+     "zh": "每当一名特工射击一名己方的虚空舞者剧团特工时，若后者在本转折点期间执行过一项使其移动的行动，你可以重掷你的一枚防御骰。"
+    },
+    "fluff": {
+     "en": "So swift and dazzling are the Harlequins that even veteran marksmen struggle to draw a bead upon their lithe forms.",
+     "zh": "丑角如此迅捷而耀眼，就连老练的射手也难以瞄准他们灵活的身形。"
+    }
+   },
+   {
+    "name": {
+     "en": "CEGORACH’S JEST",
+     "zh": "乔高奇的玩笑"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly VOID-DANCER TROUPE operative is fighting or retaliating and your opponent strikes with a normal success, you can roll one D6: if the result is less than the Hit stat of your opponent’s selected weapon, that strike is allocated to block one of your dice instead (ignore the Brutal weapon rule, if relevant) and you cannot use this rule for the rest of the sequence.",
+     "zh": "每当一名己方的虚空舞者剧团特工正在近战或反击，且你的对手以普通成功出击时，你可以掷一枚 D6：若结果小于对手所选武器的命中属性，则该次出击改为被分配用于格挡你的一枚骰子（若相关，忽略残暴武器规则），并且在本序列余下的时间里，你不能使用此规则。"
+    },
+    "fluff": {
+     "en": "Attempts to engage the troupe in melee combat meet with little success. Luckless assailants find their wellaimed strikes meeting only thin air.",
+     "zh": "试图与剧团展开近身格斗的尝试很少能够成功。倒霉的袭击者发现，他们瞄准精准的出击只打中了空气。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "MURDEROUS ENTRANCE",
+     "zh": "致命登场"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly VOID-DANCER TROUPE operative is fighting during an activation in which it performed the Charge action, after you strike. You can immediately resolve another of your normal successes as a strike (before your opponent), or one of your critical successes if there are none.",
+     "zh": "当一名己方虚空舞者剧团特工在其实施了冲锋行动的激活中进行近战，且在你出击之后，使用此交战计谋。你可以立即将你的另一个普通成功作为一次出击进行结算（先于你的对手）；若没有普通成功，则可改为将一个关键成功如此结算。"
+    },
+    "fluff": {
+     "en": "The Harlequin assault materialises with terrifying speed, a flurry of deadly blows landing before the foe can raise a blade in response.",
+     "zh": "丑角的攻势以骇人的速度骤然显现，一连串致命打击在敌人来得及举起利刃回应之前纷纷落下。"
+    }
+   },
+   {
+    "name": {
+     "en": "THE CURTAIN FALLS",
+     "zh": "闭幕"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly VOID-DANCER TROUPE operative is fighting, after you strike with a critical success, if the enemy operative isn’t incapacitated. End that sequence (any remaining attack dice are discarded) and immediately perform a free Fall Back action up to 3\" with that operative (then the Fight action ends). That operative can do so even if it’s performed an action that prevents it from performing the Fall Back action.",
+     "zh": "当一名己方虚空舞者剧团特工正在进行近战，在你以关键成功出击之后，若该敌方特工并未残废，使用此交战计谋。结束该序列（任何剩余的攻击骰均被丢弃），并立即让该特工执行一次免费的后撤行动，最多 3\"（随后近战行动结束）。即使该特工已执行过会阻止其执行后撤行动的行动，它仍可这样做。"
+    },
+    "fluff": {
+     "en": "Upon landing a devastating blow, the Harlequin disengages, leaving their wounded opponent flailing desperately in response.",
+     "zh": "丑角在打出毁灭性的一击后抽身而退，只留下受伤的对手绝望地挥舞手臂回应。"
+    }
+   },
+   {
+    "name": {
+     "en": "ELUSIVE TARGET",
+     "zh": "灵活目标"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly VOID-DANCER TROUPE operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+     "zh": "在己方虚空舞者剧团特工的激活期间使用此交战计谋。直到其下次激活开始前，当该特工拥有隐匿命令且拥有掩护时，它不能被选为有效目标；此规则优先级高于所有其他规则（例如追踪、制高点地形），但位于 2\" 范围内的情况除外。"
+    },
+    "fluff": {
+     "en": "Swift, agile and graceful, Harlequins dart from cover to cover, evading their opponents with contemptuous ease.",
+     "zh": "丑角迅捷、灵敏而优雅，从一处掩护窜向另一处掩护，以轻蔑的从容避开对手。"
+    }
+   },
+   {
+    "name": {
+     "en": "DOMINO FIELD",
+     "zh": "多米诺力场"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an operative is shooting a friendly VOID-DANCER TROUPE operative, during the Resolve Defence Dice step. You can allocate one of your rolled successful dice to block all of your opponent’s attack dice with matching results (e.g. one of your successful defence dice results of 5 can be used to block all successful attack dice results of 5).",
+     "zh": "当一名特工正在射击己方虚空舞者剧团特工时，于结算防御骰步骤期间使用此交战计谋。你可以分配一颗你掷出的成功骰子，来格挡你对手所有结果相同的攻击骰（例如，你的一颗结果为 5 的成功防御骰可用于格挡所有结果为 5 的成功攻击骰）。"
+    },
+    "fluff": {
+     "en": "Harlequins bear a variety of esoteric equipment, including the ubiquitous Domino Field, which breaks up their outline and renders them difficult to target.",
+     "zh": "丑角携带着各种秘传装备，包括无处不在的多米诺力场，它能打散他们的轮廓，使他们难以被瞄准。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "WRAITHBONE TALISMAN",
+     "zh": "灵骨护符"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly VOID-DANCER TROUPE operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+     "zh": "每个转折点一次，当己方虚空舞者剧团特工正在进行射击、近战或反击时，若你掷出两个或更多失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+    },
+    "fluff": {
+     "en": "Charged with psychic power, this item provides fleeting insight to the bearer, enabling them to strike their opponents with unerring accuracy.",
+     "zh": "这件物品充溢着灵能，为持有者带来转瞬即逝的洞见，使其出击时能以分毫不差的准头击中对手。"
+    }
+   },
+   {
+    "name": {
+     "en": "SHRIEKER TOXIN ROUNDS",
+     "zh": "尖啸者毒素弹"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly VOID-DANCER TROUPE operative is performing the Shoot action and you select a shuriken pistol or shrieker cannon (focused), you can use this rule. If you do, until the end of that action, that weapon has the Devastating 1 weapon rule.",
+     "zh": "每个转折点一次，当己方虚空舞者剧团特工正在执行射击行动，且你选择一把星镖手枪或尖啸者加农炮（集中）时，你可以使用此规则。若你如此做，则直到该行动结束，该武器获得毁灭性 1 武器规则。"
+    },
+    "fluff": {
+     "en": "Coated with virulent genetic toxins, these rounds cause the flesh of the target to twist, distort and rupture to devastating effect.",
+     "zh": "这些弹头涂有剧毒的基因毒素，会使目标的血肉扭曲、变形并崩裂，产生毁灭性的效果。"
+    }
+   },
+   {
+    "name": {
+     "en": "DEATH MASK",
+     "zh": "死亡面具"
+    },
+    "text": {
+     "en": "Keep a Tragedy tally. Whenever a friendly VOID-DANCER TROUPE operative that has an ACCOLADE rule is incapacitated, add 1 to your Tragedy tally. When your Tragedy tally reaches 3, you gain 1CP and stop that tally.",
+     "zh": "记录一个悲剧计数。每当一名拥有 ACCOLADE 规则的己方虚空舞者剧团特工残废时，在你的悲剧计数上加 1。当你的悲剧计数达到 3 时，你获得 1CP，并停止该计数。"
+    },
+    "fluff": {
+     "en": "On occasion, a Harlequin must perish in order to fulfil their role in the saedath. Such dedication emboldens those in their troupe that survive.",
+     "zh": "有时，丑角必须牺牲，以履行自己在剧目中的角色。这种奉献精神会鼓舞剧团中幸存下来的人。"
+    }
+   },
+   {
+    "name": {
+     "en": "UNDERSTUDY’S MASK",
+     "zh": "候补面具"
+    },
+    "text": {
+     "en": "Once per battle, when you activate a friendly VOID-DANCER TROUPE operative, if the friendly operative that has the PIVOTAL ROLE has been incapacitated, you can use this rule. If you do, that activated operative has the PIVOTAL ROLE for the battle.",
+     "zh": "每场战斗一次，当你激活一名己方虚空舞者剧团特工时，若拥有 PIVOTAL ROLE 的己方特工已残废，你可以使用此规则。若你如此做，则该被激活的特工在本次战斗中拥有 PIVOTAL ROLE。"
+    },
+    "fluff": {
+     "en": "This item allows Harlequins to change roles during the saedath. Should one who holds a pivotal role be slain, another will swiftly take their place.",
+     "zh": "这件物品让丑角能在剧目演出期间变换角色。若担任关键角色者被杀，另一位将迅速接替其位置。"
+    }
+   }
+  ]
+ },
+ "tokens": [],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+ ]
+}

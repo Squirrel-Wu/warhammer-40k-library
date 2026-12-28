@@ -1,0 +1,1516 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "spectre-squad",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/spectre-squad/",
+    "fetched": "2026-12-28",
+    "sha256_html": "756a9a6e7dfdb718176511de307d7a9b3143162893a59f929e00f5f4ec7ddc2e",
+    "html_bytes": 242073,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Spectre Squad",
+    "zh": null
+  },
+  "faction": {
+    "en": "Astra Militarum",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "spectre-squad:spectre-veteran-sergeant",
+      "ordinal": 0,
+      "name": {
+        "en": "Spectre Veteran Sergeant",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "VETERAN SERGEANT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Scoped lascarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic arm",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "ISSUE MISSION",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 0,
+          "text": {
+            "en": "Select one expended friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) visible to this operative that hasn’t interrupted an enemy operative’s activation with the Elite Fieldcraft faction rule this turning point. Until the end of the turning point, that friendly operative can do so even though it’s expended (taking precedence over the normal rules). However, if it does, it cannot counteract during the turning point, or perform the Reposition action if it’s already done so this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-vox-relay-beacon",
+      "ordinal": 1,
+      "name": {
+        "en": "Spectre Vox-Relay Beacon",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-RELAY BEACON"
+      ],
+      "apl": 1,
+      "move_in": 0,
+      "save": "5+",
+      "wounds": 3,
+      "base": "⌀25mm",
+      "weapons": [],
+      "abilities": [
+        {
+          "name": {
+            "en": "Pre-Deploy",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Set Up Operatives step, this operative can be set up outside of your drop zone. It must be set up in a location it can be placed, wholly within your territory and more than 2\" from markers and equipment terrain features.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Signal. It cannot counteract, retaliate or assist in a fight. This operative cannot contest markers or areas of the killzone, and is ignored for your opponent’s kill/elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.). Operatives can move through this operative. Your opponent can ignore this operative’s control range at any time. Whenever a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can ignore this operative’s control range. Note that control range wouldn’t be mutual when ignored.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one other friendly SPECTRE SQUAD operative within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-field-medicae",
+      "ordinal": 2,
+      "name": {
+        "en": "Spectre Field Medicae",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "FIELD MEDICAE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lascarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasrifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 0,
+          "text": {
+            "en": "Select one friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-grenadier",
+      "ordinal": 3,
+      "name": {
+        "en": "Spectre Grenadier",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GRENADIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lascarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasrifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag, krak, and smoke grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Melta Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Melta Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action. That marker cannot be placed within an enemy operative’s control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it’s removed with this operative).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Proximity Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time your Melta Mine marker is within another operative’s control range, remove that marker and inflict 2D6+3 damage on that operative; if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Note that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-guide",
+      "ordinal": 4,
+      "name": {
+        "en": "Spectre Guide",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUIDE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lascarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasrifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Prepared Killzone",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can select one additional equipment option, but it must be an Ammo Cache or an equipment terrain feature (see universal equipment).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Scout Terrain",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Terrain features within your territory or within 3\" of this operative are scouted for friendly SPECTRE SQUAD operatives. Once in each of their activations, friendly SPECTRE SQUAD operatives can do one of the following: Ignore the first vertical distance of 2\" it moves during one climb up if the terrain feature is scouted for friendly SPECTRE SQUAD operatives. Perform the Operate Hatch action for 1 less AP if the access point is scouted for friendly SPECTRE SQUAD operatives.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-gunner",
+      "ordinal": 5,
+      "name": {
+        "en": "Spectre Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "spectre-squad:spectre-heavy-gunner",
+      "ordinal": 6,
+      "name": {
+        "en": "Spectre Heavy Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Missile launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Missile launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Heavy",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Heavy, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Weapons Team",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is activated, if a friendly LOADER operative is within its control range, all profiles of its missile launcher have the Heavy (Dash only) weapon rule instead of the Heavy weapon rule until the end of that activation.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-loader",
+      "ordinal": 7,
+      "name": {
+        "en": "Spectre Loader",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LOADER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Laspistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Weapon Assist",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever another friendly SPECTRE SQUAD operative within control range of this operative is shooting, you can re-roll one of your attack dice.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "LOAD WEAPON",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly SPECTRE SQUAD operative within this operative’s control range and not within 3\" of enemy operatives. That friendly operative can immediately perform a free Shoot action (excluding Guard), and you can change its order to do so. This operative cannot perform this action while within control range of an enemy operative, while counteracting, or during an activation in which it performed the Charge, Dash or Shoot action (or vice versa).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-sharpshooter",
+      "ordinal": 8,
+      "name": {
+        "en": "Spectre Sharpshooter",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SHARPSHOOTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Long-las (concealed)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Silent",
+            "Concealed Position*"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Silent, Concealed Position*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Long-las (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Long-las (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Concealed Position",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-stub-gunner",
+      "ordinal": 9,
+      "name": {
+        "en": "Spectre Stub-Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "STUB-GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autostubber (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only)",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Autostubber (suppressive)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 0,
+          "dmg_crit": 0,
+          "damage_raw": "0/0",
+          "range_in": null,
+          "rules": [
+            "Heavy",
+            "Lethal 5+",
+            "Seek Light",
+            "Stun",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy, Lethal 5+, Seek Light, Stun, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Autostubber (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Suppressive Fire",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is visible to and within 3\" of this operative, if this operative has an Engage order and isn’t within control range of any other enemy operatives, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 1). This rule has no effect if this operative performed the Charge action during this turning point.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-trooper",
+      "ordinal": 10,
+      "name": {
+        "en": "Spectre Trooper",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lascarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasrifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Cool-Headed",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, one friendly SPECTRE SQUAD operative with this rule can interrupt an enemy operative’s activation with the Elite Fieldcraft faction rule for 0 Fieldcraft points (taking precedence over the normal rules).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectre-squad:spectre-vox-operator",
+      "ordinal": 11,
+      "name": {
+        "en": "Spectre Vox-Operator",
+        "zh": null
+      },
+      "keywords": [
+        "SPECTRE SQUAD",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-OPERATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lascarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lasrifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON) visible to this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Elite Fieldcraft",
+        "zh": null
+      },
+      "text": {
+        "en": "In the Ready step of each Strategy phase, you gain 1 Fieldcraft point, or 2 if a friendly SPECTRE SQUAD VOX-OPERATOR operative is in the killzone and isn’t within control range of enemy operatives. At the end of each turning point, discard your Fieldcraft points. After an enemy operative that has an Engage order performs an action during its activation, you can spend 1 of your Fieldcraft points to interrupt that activation. If you do, a ready friendly SPECTRE SQUAD operative that isn’t within control range of any other enemy operatives can perform a free Shoot (excluding Guard), Dash or Reposition action.\nYou cannot interrupt each enemy operative’s activation more than once per activation (including Guard), and each friendly operative cannot perform more than one free action per turning point as a result of this rule.\nIf it’s the Shoot action, you can change that friendly operative’s order to perform this action. You cannot select any other enemy operative as a valid target during that action. Being within that enemy operative’s control range (but no others) doesn’t prevent that friendly operative from performing that action, in which case follow the rules for a point-blank shot from the Guard action.\nIf it’s the Reposition action, that friendly operative cannot perform that action again during the turning point. If it’s the Dash or Reposition action, that friendly operative cannot end this move closer to that enemy operative or your opponent’s drop zone (unless it ends that move wholly within your drop zone). In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), ignore Wall terrain when determining closer and you cannot teleport.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Camo Cloaks",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever an operative is shooting a friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON), if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DISAPPEAR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "One friendly SPECTRE SQUAD operative can immediately perform a free Reposition action. It cannot end that move closer to enemy operatives or your opponent’s drop zone (unless it ends that move wholly within your drop zone) and it cannot perform that action again during the turning point. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), ignore Wall terrain when determining closer.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Spectres know many ways to fade out of sight and rapidly reposition.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HIDDEN ENGAGEMENT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly SPECTRE SQUAD operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Balanced weapon rule. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Long experience and intensive training aid these operatives in picking off their targets from concealed positions.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AMBUSHING VOLLEY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly SPECTRE SQUAD operative is activated, if it’s more than 3\" from enemy operatives and isn’t a valid target for enemy operatives before determining its order, its ranged weapons (excluding the suppressive profile of an autostubber) have the Devastating 1 weapon rule until the end of that activation. If that weapon already had the Devastating x weapon rule, add 1 to the x of its Devastating x weapon rule instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Having identified their target’s weak points, Spectres burst from ambush with their guns blazing to finish off the foe.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PATIENCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "In the Firefight phase of this turning point, you can do one of the following: Once, when it’s your turn to activate a friendly operative, you can skip that activation. You cannot do this until after your opponent’s first activation. When a friendly SPECTRE SQUAD operative performs the Shoot or Fight action during its activation, if it’s the last friendly operative to be activated during this turning point, its weapons have the Relentless weapon rule for that action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Bloody experience has taught these operatives the merits of patience.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "DODGE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SPECTRE SQUAD operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "No soldier lives to become a Spectre without supreme survival instincts.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SILENT KILLERS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SPECTRE SQUAD operative’s activation before or after it performs an action, if it has a Conceal order and isn’t a valid target for enemy operatives. Until the end of that activation, it can perform the Charge action while it has a Conceal order, and the first time it strikes you can inflict 3 additional damage, but cannot resolve any other successes during that sequence.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These operatives can quietly eliminate foes without raising the alarm.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SHARP REACTIONS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after an enemy operative that has a Conceal order performs an action during its activation, if it’s within 8\" of a friendly SPECTRE SQUAD operative. You can use the Elite Fieldcraft faction rule to interrupt that activation with that friendly SPECTRE SQUAD operative regardless of that enemy operative’s order (taking precedence over the normal rules).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These veteran operatives fight in a swift and responsive fashion.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PREPARED DEFENCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly SPECTRE SQUAD operative that has a Conceal order or is ready is retaliating. You can do one of the following: At the start of the Resolve Attack Dice step, you can resolve one of your successes before the normal order. If you do, that success must be used to block. When you block, that block can be allocated to block two unresolved successes (instead of one). You cannot use this ploy during an activation in which you’ve interrupted with the Elite Fieldcraft faction rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Spectres always have an escape route and defensive measures in place.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "SNIPER OVERWATCH",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, a friendly SPECTRE SQUAD operative can use the following ranged weapon: Sniper Overwatch NAME ATK HIT DMG Sniper Overwatch 4 3+ 3/3 WR Devastating 2, Heavy (Dash only), Saturate, Silent",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Spectres coordinate with snipers that have moved up to encircle the battlefield, calling in and spotting shots from flanking positions.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TVID-FEED TRIANGULATION",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, that target cannot be obscured if either of the following are true: It’s also a valid target for another friendly SPECTRE SQUAD operative. It’s within 6\" of a friendly VOX-RELAY BEACON operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By sharing the vid-feed data from their helm cameras, the Spectres are able to triangulate optimal firing solutions on their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "STARSHELL FLARE",
+          "zh": null
+        },
+        "text": {
+          "en": "STRATEGIC GAMBIT. One friendly SPECTRE SQUAD operative can immediately perform a free Stun Grenade action. Performing this action using this rule doesn’t count towards its action limits (i.e. if you also select that grenade from equipment). When an enemy operative’s APL stat is changed as a result of this STRATEGIC GAMBIT, you cannot use this equipment for the rest of the battle.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "While starshells are commonly used by the Imperial Guard for battlefield illumination, these wily veterans employ them to stun and distract.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ADVANCED CAMOUFLAGE",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly SPECTRE SQUAD operatives (excluding VOX-RELAY BEACON) can perform the following unique action: ADVANCED CAMOUFLAGE1AP Until the start of this operative’s next activation, while it has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot perform this action while visible to and within 3\" of an enemy operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These Spectres employ cunning means of concealing themselves.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Advanced Camouflage token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Medic token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Cool-headed token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Issue Mission token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Melta Mine marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Fieldcraft Points",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Patience token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Starshell Flare token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tvid-feed Triangulation token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sniper Overwatch token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do terrain features within my territory remain scouted even if my GUIDE operative is incapacitated?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": [
+    "Spectre Vox-Relay Beacon: 数据卡上未发现武器表 -> weapons 为空"
+  ]
+}

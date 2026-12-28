@@ -1,0 +1,1096 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "scout-squad",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/scout-squad/",
+    "fetched": "2026-12-28",
+    "sha256_html": "e5566b0dc6d2b146443ee8ee9add39078b6c73a62e68c6cc67f1db8002486e09",
+    "html_bytes": 184702,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Scout Squad",
+    "zh": null
+  },
+  "faction": {
+    "en": "Space Marines",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "scout-squad:scout-sergeant",
+      "ordinal": 0,
+      "name": {
+        "en": "Scout Sergeant",
+        "zh": null
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "SERGEANT"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Astartes shotgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Guidance and Experience",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, you can select one other friendly SCOUT SQUAD operative in the killzone. Until the end of that operative’s next activation, add 1 to its APL stat.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Astartes",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "During this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, an Astartes shotgun, bolt pistol or boltgun must be selected for at least one of them. This operative can counteract regardless of its order.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:scout-heavy-gunner",
+      "ordinal": 1,
+      "name": {
+        "en": "Scout Heavy Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Missile launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Dash only)"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Dash only)",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Missile launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Heavy Weapon Bipod",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Ambush strategy ploy), it has the Relentless weapon rule instead. Note that this operative isn’t restricted from moving after shooting.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:scout-hunter",
+      "ordinal": 2,
+      "name": {
+        "en": "Scout Hunter",
+        "zh": null
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HUNTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grapnel Launcher",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grapnel Assault",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Charge action during its activation, if it climbs, drops, jumps or its base moves underneath Vantage terrain during that action, its melee weapons have the Lethal 3+ weapon rule until the end of that activation.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:scout-sniper",
+      "ordinal": 3,
+      "name": {
+        "en": "Scout Sniper",
+        "zh": null
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SNIPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy (Dash only)",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy (Dash only), Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Camo Cloak",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "OPTICS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:scout-tracker",
+      "ordinal": 4,
+      "name": {
+        "en": "Scout Tracker",
+        "zh": null
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "TRACKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "TRACK ENEMY",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative within 8\" of this operative. Until the end of the turning point, whenever a friendly SCOUT SQUAD operative is shooting that enemy operative, that friendly operative’s ranged weapons have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "AUSPEX SCAN",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly SCOUT SQUAD operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is a SNIPER that’s currently benefitting from the effects of its Optics action, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:scout-warrior",
+      "ordinal": 5,
+      "name": {
+        "en": "Scout Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Astartes shotgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Equipment",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per turning point: One friendly SCOUT SQUAD WARRIOR operative can perform the Smoke Grenade action. One friendly SCOUT SQUAD WARRIOR operative can perform the Stun Grenade action. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Forward Scouting",
+        "zh": null
+      },
+      "text": {
+        "en": "At the end of the Set Up Operatives step, you can select and resolve up to six Forward Scouting options. Each option has a number in brackets, which is the maximum number of times you can select and resolve it for the battle. For example, your six selections could be Reposition (2), Trip Alarm (2), Booby Trap (1) and Diversion (1). If both players have this rule, alternate resolving selection by selection, starting with the player with initiative.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Redeploy(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "Change the set up of one third of your operatives (rounding up).",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Reposition(2)",
+        "zh": null
+      },
+      "text": {
+        "en": "Perform a free Reposition action with one friendly operative that’s wholly within your drop zone. It must end that move wholly within 3\" of your drop zone.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Trip Alarm(2)",
+        "zh": null
+      },
+      "text": {
+        "en": "Place one of your Trip Alarm markers more than 6\" from your opponent’s drop zone. During the first and second turning point, whenever a friendly SCOUT SQUAD operative is shooting an enemy operative that’s within 2\" of that marker, that friendly operative’s ranged weapons have the Seek weapon rule. In the Ready step of the third Strategy phase, remove that marker.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Booby Trap(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "Place one of your Booby Trap markers more than 6\" from your opponent’s drop zone and more than 2\" from other markers, access points and Accessible terrain. The first time your Booby Trap marker is within an enemy operative’s control range, remove that marker and inflict 2D3 damage on that operative; if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Tactical Manoeuvre(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "Twice per battle STRATEGIC GAMBIT. Select one friendly operative. Until the end of that operative’s next activation, add 1 to its APL stat.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Diversion(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "Once per battle STRATEGIC GAMBIT. Select one enemy operative within 6\" of a killzone edge. Until the end of that operative’s next activation, subtract 1 from its APL stat.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Devise Plan(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "You gain 1CP.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Designate Target(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "Select one enemy operative to gain one of your Target tokens. Whenever a friendly SCOUT SQUAD operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Target tokens, you can re-roll one of your attack dice.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Spy(1)",
+        "zh": null
+      },
+      "text": {
+        "en": "Approved Ops only. Your opponent must reveal their selected tac op.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "GUERRILLA ENGAGEMENT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly SCOUT SQUAD operative, if that friendly operative is in cover and more than 6\" from enemy operatives it’s visible to, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marine Scouts learn to use terrain to their advantage, preventing the enemy from getting a bead on them as they move within killing range.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AMBUSH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly SCOUT SQUAD operative is shooting or fighting during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn’t visible to enemy operatives at the start of that activation: That friendly operative’s weapons have the Balanced weapon rule. If the target is expended, that friendly operative’s weapons have the Ceaseless weapon rule instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Scout Squads utilise stealth to close within range of their foes, carefully selecting their targets before unleashing a devastating assault.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ADAPTABLE TRAINING",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "You can change the order of up to D3 friendly SCOUT SQUAD operatives that are more than 4\" from enemy operatives.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marine Neophytes and their experienced Sergeants draw upon a host of versatile tactics embedded through hypno-indoctrination. Coupled with their stealth training, this enables them to outmanoeuvre their foes while remaining out of reach.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "STEALTH RELOCATION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Up to D3 friendly SCOUT SQUAD operatives that have a Conceal order and are more than 4\" from enemy operatives can immediately perform a free Dash action. You cannot use this ploy during the first turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marine Scout Squads are highly mobile units, shifting swiftly from cover to cover in order to outmanoeuvre the foe.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "ASTARTES TRAINING",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the end of that activation, that operative can do one of the following: Perform two Fight actions. Perform two Shoot actions if an Astartes shotgun, bolt pistol or boltgun is selected for at least one of them. Perform two Shoot actions with a heavy bolter, missile launcher or sniper rifle, but 1 additional AP must be spent for the second action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marine Chapters are amongst the galaxy’s most elite fighting forces. Even their Neophytes wield their weapons with peerless skill.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RAW PHYSIOLOGY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation, before or after it performs an action. Until the start of its next activation, add 1\" to its Move stat and you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Though their training may not yet be complete, Space Marine Scouts possess the same genetically augmented resilience as their fully fledged battle-brothers.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "EMBOLDENED ASPIRANT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly SCOUT SQUAD operative performs the Shoot or Fight action, after any re-rolls. If it’s the first friendly operative to perform either of those actions during this turning point, or if the enemy operative in that action (primary target, if relevant) has a higher Wounds stat than that friendly SCOUT SQUAD operative, you can retain one of your normal successes as a critical success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Surgical enhancement, indoctrination and brutal training instil within a Space Marine Neophyte the confidence and determination to battle powerful foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COVERT POSITION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marine Scouts excel at camouflaging themselves, laying in wait for hours or even days at a time until they identify the perfect moment to strike.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CAMO CLOAK",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly SCOUT SQUAD operative (excluding SNIPER), if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Crafted from light-manipulating materials such as cameleoline, camo cloaks help the bearer blend into surrounding terrain.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TARGETING OCULARS",
+          "zh": null
+        },
+        "text": {
+          "en": "Up to twice per turning point, when a friendly SCOUT SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These highly sensitive multispectral targeting visors serve to aid the bearer’s aim, rendering their weapons even more lethal.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT BLADE",
+          "zh": null
+        },
+        "text": {
+          "en": "Friendly SCOUT SQUAD operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version. Combat blade NAME ATK HIT DMG Combat blade 3 3+ 4/5",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marine Neophytes wield a variety of short-bladed melee weapons, demonstrating lethal proficiency with them all.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TACTICAL VOX-LINK",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, you can use the Astartes Training or Emboldened Aspirant firefight ploy for 0CP if a friendly SERGEANT operative is in the killzone.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Scout Sergeant maintains a constant vox-link with the aspirants in his charge, directing their aggression with deadly precision.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Designate Target token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Track Enemy token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Auspex Scan token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Trip Alarm marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Optics token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Booby Trap marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Smoke Grenade token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Stun Grenade token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块或区块无条目 -> faq=[]"
+  ]
+}

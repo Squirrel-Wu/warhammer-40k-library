@@ -1,0 +1,1137 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "wolf-scouts",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/wolf-scouts/",
+    "fetched": "2026-12-28",
+    "sha256_html": "8da6eaa8fd8dc8472d1b2da5a054f350406940c115487521f9e545599aea1c04",
+    "html_bytes": 196341,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Wolf Scouts",
+    "zh": null
+  },
+  "faction": {
+    "en": "Space Marines",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "wolf-scouts:wolf-scout-pack-leader",
+      "ordinal": 0,
+      "name": {
+        "en": "Wolf Scout Pack Leader",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "PACK",
+        "LEADER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Lupine Guile",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle, after rolling off to decide initiative, if this operative is in the killzone, you can re-roll your dice.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grizzled Veteran",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative would be incapacitated during the battle, it’s not incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating). You cannot use the Counterattack firefight ploy or inflict damage as a result of the Savage Fighters strategy ploy at the end of that action.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-fangbearer",
+      "ordinal": 1,
+      "name": {
+        "en": "Wolf Scout Fangbearer",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "FANGBEARER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Absolvor bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Spiritual Chirurgy",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to the stats of friendly WOLF SCOUT operatives (excluding FENRISIAN WOLF) from being injured (including their weapons’ stats). Note that friendly operatives have this rule if you select this operative for the battle (even if it’s incapacitated later).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "HEALING BALMS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly WOLF SCOUT operative within this operative’s control range to regain up to D3+3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-frosteye",
+      "ordinal": 2,
+      "name": {
+        "en": "Wolf Scout Frosteye",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "FROSTEYE"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Instigator bolt carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Storm-veiled Execution",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is wholly within your STORM: It can perform the Guard action regardless of the killzone (see close quarters rules). It can perform the Guard action while it has a Conceal order.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "HUNTER’S SENSES",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one of the following rules for this operative’s instigator bolt carbine to have until the start of its next activation: Severe. Saturate, and whenever this operative is shooting with that weapon, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-gunner",
+      "ordinal": 3,
+      "name": {
+        "en": "Wolf Scout Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "GUNNER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Tempest’s Fury",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is wholly within your STORM: All profiles of its plasma gun have the Punishing weapon rule. Its plasma gun (supercharge) doesn’t have the Hot weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-hunter",
+      "ordinal": 4,
+      "name": {
+        "en": "Wolf Scout Hunter",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "HUNTER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Fierce Temperament",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is wholly within your STORM, its weapons have the Severe weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-rune-priest-skjald",
+      "ordinal": 5,
+      "name": {
+        "en": "Wolf Scout Rune Priest Skjald",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "PSYKER",
+        "RUNE PRIEST SKJALD"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Jaws of the World Wolf",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Blast 2\"",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Blast 2\", Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Thunderclap",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 6,
+          "rules": [
+            "PSYCHIC",
+            "Saturate",
+            "Seek Light",
+            "Stun",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Range 6\", Saturate, Seek Light, Stun, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Runic stave",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Cast the Runes",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "After selecting this operative, before the battle, roll three D6 and put them to one side. For each result of 1-4, you can use the Command Re-roll firefight ploy for 0CP once during the turning point that matches the result. If one or more results are 5-6, you gain 1CP. For example, if you roll 2, 2 and 5, you gain 1CP and twice during the second turning point you can use Command Re-roll for 0CP.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "CALL THE STORM",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Remove your Storm marker from the killzone (if any), then place it in the killzone. PSYCHIC. Alternatively, instead of resolving the above effect, select one friendly WOLF SCOUT operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever that friendly operative is wholly within your STORM and more than 3\" from the active operative, it’s obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-trapmaster",
+      "ordinal": 6,
+      "name": {
+        "en": "Wolf Scout Trapmaster",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "TRAPMASTER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Haywire Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Haywire Mine marker. It can perform the Pick Up Marker action on that marker, but that marker cannot be placed within another operative’s control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it’s removed with this operative).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Proximity Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time your Haywire Mine marker is within another operative’s control range, remove that marker, subtract 1 from that operative’s APL stat until the end of its next activation, and inflict 2D3+3 damage on it (or D3+6 if that marker is wholly within 6\" horizontally of your Storm marker); if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Note that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "wolf-scouts:wolf-scout-fenrisian-wolf",
+      "ordinal": 7,
+      "name": {
+        "en": "Wolf Scout Fenrisian Wolf",
+        "zh": null
+      },
+      "keywords": [
+        "WOLF SCOUT",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPACE WOLVES",
+        "FENRISIAN WOLF"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀60x35mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Fangs",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Instinctive Predator",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Guard and Reposition. It cannot use any weapons that aren’t on its datacard. This operative can perform the Charge action while it has a Conceal order.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Pounce",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle STRATEGIC GAMBIT. If this operative’s APL stat is 2 or more, this operative can perform a free Charge, Fall Back or Reposition action. If it does, until the end of its next activation, subtract 1 from its APL stat and it cannot perform any of the aforementioned actions.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Elemental Storm",
+        "zh": null
+      },
+      "text": {
+        "en": "STRATEGIC GAMBIT. Remove your Storm marker from the killzone (if any), then place it in the killzone. Whenever an operative is wholly within 6\" horizontally of your Storm marker, it’s wholly within your STORM.\nEach friendly WOLF SCOUT operative can perform the Charge action while it has a Conceal order if it ends that action wholly within your STORM.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Hunting Astartes",
+        "zh": null
+      },
+      "text": {
+        "en": "During each friendly WOLF SCOUT operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions:\n1 additional AP must be spent for the second action if both actions are using a plasma gun or plasma pistol.\nYou cannot select two PSYCHIC ranged weapons.\nEach friendly WOLF SCOUT operative can counteract regardless of its order. Whenever it does so wholly within your STORM, you can change its order first, or change its order instead of performing an action (for the latter, still treat it as having counteracted this turning point).",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "CLOAKED BY THE STORM",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly WOLF SCOUT operative that’s wholly within your STORM, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Wolf Scouts are expert in using the uncanny tempests around them to their advantage, ensuring their desperate prey rarely get a clean shot.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "STORM’S BITE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s wholly within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Subjected to numbing temperatures, flying debris or the empyric lash of a Rune Priest Skjald, the Wolf Scouts’ enemies struggle to focus their wrath and skill.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TEMPESTUOUS WRATH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly WOLF SCOUT operative is fighting or retaliating, if it’s wholly within your STORM or was wholly within your STORM at the start of the activation, its melee weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "When roused, the elemental fury of Wolf Scouts is as ferocious as that of Fenris’ winter storms or the crackling lightning of its Season of Fire.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SAVAGE FIGHTERS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly WOLF SCOUT operative finishes retaliating, if it wasn’t incapacitated and is still within control range of the enemy operative in that sequence, you can inflict D3+1 damage on that enemy operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Once their prey have been cornered, the Wolf Scouts savagely sustain the pressure, ensuring no opportunity is missed to weaken their quarry.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "ACUTE SENSES",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WOLF SCOUT operative performs the Shoot action and you’re selecting a valid target. Until the end of that action, that friendly operative’s ranged weapons have the Range 6\" and Seek Light weapon rules and enemy operatives cannot be obscured.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The heightened acuity of the sons of Russ coupled with the keen hunter’s instincts of an experienced Wolf Scout enable these operatives to pick out their prey no matter where they hide.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TOUCHED BY LOKYAR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF), if it’s fighting more than 5\" from other friendly operatives. You can re-roll any of your attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Independence of spirit is exceptionally strong amongst Wolf Scouts. Enemies who believe them vulnerably isolated soon regret tackling these vicious survivalists.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COUNTERATTACK",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of an enemy operative’s activation, or after an enemy operative performs the Fight action. One friendly WOLF SCOUT operative can immediately perform a free Fight action, but you cannot select any other enemy operative to fight against during that action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The greatest hunters know never to waste the chance to make an unexpected lunge, their prey at its most vulnerable just as they strike.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TRANSHUMAN PHYSIOLOGY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an operative is shooting a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF), in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The genetically modified physiology of the Space Wolves is capable of resisting wounds that would kill alesser being.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "FROST WEAPONS",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly WOLF SCOUT operative is wholly within your STORM, its combat blade (if any) has the Lethal 5+ weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These blisteringly cold weapons are crafted by a master Iron Priest and boast lethal edges. Some incorporate ice kraken fangs while others are shards of energised diamond, appearing as if forged from purest ice.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WOLFTEETH NECKLACES",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The right to wear one of these fetishes may be earned in the contests of might held in the Chapter’s fortress monastery: the Fang. They recognise the bearer’s martial skill, and their capacity to draw upon great reserves of genetically augmented strength and perseverance.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RUNIC CHARMS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) that’s wholly within your STORM, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Many pieces of a warrior’s wargear are artfully inscribed with runes, but only the enigmatic Rune Priests know the secrets of etching these more potent charms, which the Space Wolves believe can ward their very souls.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TALISMANIC TROPHIES",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) that’s wholly within your STORM is fighting or retaliating, you can subtract 1 from the damage inflicted on it from one normal success.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Thick pelts, skulls and tails adorn these sons of Russ.These trophies – taken from huge lupine beasts they have tracked and killed on Fenris – are seen as potent tokens of luck and protection against malign attacks.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Runic Charms token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wolfteeth Necklaces token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Storm marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Cast the Runes token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Haywire Mine marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Call the Storm token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Hunter’s Senses token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pounce token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lupine Guile token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Guard token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "How should movement for the FENRISIAN WOLF (60x35mm base) be measured if that operative rotates during a movement?",
+        "zh": null
+      },
+      "a": {
+        "en": "No part of its base can move more than the permitted distance, so if it rotates, include the distance it rotates while measuring. For example, if the operative can move 8\" and the front of its base has done so, but the back of the base has rotated 90° in the process, this will have caused the back of the base to move more than 8\", which is more than the permitted distance.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can my STORM be measured through Wall Terrain in Close Quarters?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If the free Fight action from the Counterattack firefight ploy causes a FELLGOR RAVAGER operative to Frenzy at the end of its activation, are they incapacitated immediately, or at the end of their next activation?",
+        "zh": null
+      },
+      "a": {
+        "en": "At the end of their next activation.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

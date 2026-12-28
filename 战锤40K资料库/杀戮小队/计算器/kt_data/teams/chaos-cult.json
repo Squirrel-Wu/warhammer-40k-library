@@ -1,0 +1,875 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "chaos-cult",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/chaos-cult",
+   "fetched": "2026-12-28",
+   "sha256_html": "f457b1c975ef331cbefd079a740c696a9d301530c07e5a77ad9223ddcd5ba1e9",
+   "html_bytes": 1393472,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/chaos-cult/",
+   "fetched": "2026-12-28",
+   "sha256_html": "e3f102ec032a31bd0890885504dae3edd324c4124d1e457ec1b5d44dcad18fb7",
+   "html_bytes": 179956,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Chaos Cult",
+  "zh": "混沌教派"
+ },
+ "faction": {
+  "en": "Cultists",
+  "zh": "邪教徒"
+ },
+ "grandFaction": {
+  "en": "Chaos",
+  "zh": "混沌"
+ },
+ "season": "bheta-decima",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "chaos-cult:cult-demagogue",
+   "site_id": "chaos-cult:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Cult Demagogue",
+    "zh": "教派煽动家"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "LEADER",
+    "DARK COMMUNE",
+    "CULT DEMAGOGUE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Diabolical stave (ranged)",
+      "zh": "恶毒杖（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 6,
+     "damage_raw": "3/6",
+     "range_in": 2,
+     "rules": [
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 2\", Stun",
+      "zh": "射程 2\"，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Pistol",
+      "zh": "手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Diabolical stave (melee)",
+      "zh": "恶毒杖（近战）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 6,
+     "damage_raw": "3/6",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Shock, Stun",
+      "zh": "震荡，晕眩"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "INCITE SLAUGHTER",
+      "zh": "诱使杀戮"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. One other friendly CHAOS CULT operative visible to and within 9\" of this operative can immediately perform a free Fight action. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。另一名对本特工可见且位于其 9\" 之内的己方混沌教派特工可以立即执行一次免费的近战行动。本特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "INCITE URGENCY",
+      "zh": "煽动紧迫性"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. One other friendly CHAOS CULT operative visible to and within 9\" of this operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\"). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。另一名对此特工可见且位于其 9\" 内的己方混沌教派特工可以立即执行一次免费的冲锋或冲刺行动（对于前者，其移动距离不能超过 3\"）。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chaos-cult:blessed-blade",
+   "site_id": "chaos-cult:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Blessed Blade",
+    "zh": "祝福战刃"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "DARK COMMUNE",
+    "BLESSED BLADE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Commune blade",
+      "zh": "秘社之刃"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Cut Them Down",
+      "zh": "斩杀敌人"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative performs the Fall Back action while within control range of this operative, you can use this rule. If you do, inflict D3+1 damage on that enemy operative before it moves. If that enemy operative is within control range of two of these operatives, inflict 2D3+2 damage instead.",
+      "zh": "每当一名敌方特工位于此特工的控制范围内执行后撤行动时，你可以使用此规则。若你如此做，在该敌方特工移动前对其造成 D3+1 点伤害。若该敌方特工位于两名此类特工的控制范围内，则改为造成 2D3+2 点伤害。"
+     }
+    },
+    {
+     "name": {
+      "en": "Attuned In Purpose",
+      "zh": "同步执行"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, you can activate another ready friendly BLESSED BLADE operative within 6\" of it at the same time. Complete their activations action by action in any order.",
+      "zh": "每当此特工被激活时，你可以同时激活另一名位于其 6\" 内的已就绪的己方祝福战刃特工。以任意顺序逐个行动完成他们的激活。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chaos-cult:iconarch",
+   "site_id": "chaos-cult:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Iconarch",
+    "zh": "徽记头领"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "DARK COMMUNE",
+    "PSYKER",
+    "ICONARCH"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Burning censer",
+      "zh": "燃烧香炉"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 5,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 5\", Saturate, Torrent 2\"",
+      "zh": "射程 5\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Pistol",
+      "zh": "手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Crude melee weapon",
+      "zh": "粗制近战武器"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定一个标识的控制权时，将此外特工的行动点数上限属性视为高 1。请注意，这并不是对其行动点数上限属性的更改，因此任何变化都与此累计。"
+     }
+    },
+    {
+     "name": {
+      "en": "RUINOUS ICON",
+      "zh": "毁灭徽记"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Invigoration: PSYCHIC. Whenever a friendly CHAOS CULT operative is within 4\" of this operative, Normal and Critical Dmg of 4 or more inflicts 1 less damage on that operative. Deterioration: PSYCHIC. Whenever an enemy operative is within 4\" of this operative, Normal and Critical Dmg inflicts 1 more damage on that operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择以下效果之一，使其持续至此外特工下次激活开始、其陷入残废或再次执行此行动时（以先发生者为准）：振奋：灵能。每当一名己方混沌教派特工位于此外特工 4\" 内时，若普通和暴击伤害为 4 或以上，则对该特工造成的伤害减少 1。恶化：灵能。每当一名敌方特工位于此外特工 4\" 内时，普通和暴击伤害对该特工造成的伤害增加 1。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chaos-cult:mindwitch",
+   "site_id": "chaos-cult:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Mindwitch",
+    "zh": "头脑巫师"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "DARK COMMUNE",
+    "PSYKER",
+    "MINDWITCH"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Infernal gaze",
+      "zh": "地狱凝视"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 0,
+     "dmg_crit": 0,
+     "damage_raw": "0/0",
+     "range_in": 6,
+     "rules": [
+      "PSYCHIC",
+      "Devastating 2",
+      "Lethal 3+"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Range 6\", Devastating 2, Lethal 3+",
+      "zh": "灵能，射程 6\"，毁灭 2，致命 3+"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "5+",
+     "dmg_normal": 1,
+     "dmg_crit": 2,
+     "damage_raw": "1/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "HEINOUS DELUGE",
+      "zh": "恶毒之洪"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one enemy operative that’s a valid target for this operative. Until the end of that operative’s next activation, subtract 1 from its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名对此特工而言为有效目标的敌方特工。直至该特工下次激活结束，其行动点数上限减少 1。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "MALEFIC VORTEX",
+      "zh": "凶恶漩涡"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Remove your Malefic Vortex marker from the killzone (if any). Then place your Malefic Vortex marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. Inflict 1 damage on each enemy operative with that marker within its control range. In addition, in the Ready step of each Strategy phase, inflict 1 damage on each enemy operative with that marker within its control range. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。将你的凶恶漩涡标识从杀戮区移除（若有）。然后，将你的凶恶漩涡标识放置在此特工可见之处，或放置在此特工可见的某个地形模型的制高点地形上。对控制范围内包含该标识的每名敌方特工造成 1 点伤害。此外，在每个战略阶段的就绪步骤中，对控制范围内包含该标识的每名敌方特工造成 1 点伤害。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chaos-cult:devotee",
+   "site_id": "chaos-cult:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Chaos Devotee",
+    "zh": "混沌虔信者"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "DEVOTEE"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Pistol",
+      "zh": "手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Crude melee weapon",
+      "zh": "粗制近战武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly CHAOS CULT DEVOTEE operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当此特工进入待机状态时，你随后必须在对手激活之前，激活另一名已就绪的己方混沌教派虔信者特工（若能够）。当该另一名特工进入待机状态时，你的对手随后照常激活（换言之，你不能用此规则连续激活超过两名特工）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chaos-cult:mutant",
+   "site_id": "chaos-cult:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Chaos Mutant",
+    "zh": "混沌变异者"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "MUTANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Blasphemous appendages",
+      "zh": "渎神附肢"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Rending",
+      "zh": "无休，撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Accursed Mutant",
+      "zh": "被诅咒的变异者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot perform unique actions. You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+      "zh": "此特工不能执行独特行动。此特工执行拾取标识行动和任务行动（不包括破拆和操作舱门）时，你必须额外花费 1 点 AP。"
+     }
+    },
+    {
+     "name": {
+      "en": "Unnatural Regeneration",
+      "zh": "超自然再生"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "zh": "每当一枚攻击骰对此外特工造成 3 点或更多伤害时，掷一枚 D6：掷出 5+ 时，将该次造成的伤害减去 1。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chaos-cult:torment",
+   "site_id": "chaos-cult:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Chaos Torment",
+    "zh": "混沌受难者"
+   },
+   "keywords": [
+    "CHAOS CULT",
+    "CHAOS",
+    "TORMENT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 13,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hideous mutations",
+      "zh": "骇人变异"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Rending",
+      "zh": "无休，撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Accursed Torment",
+      "zh": "被诅咒的受难者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot use any weapons that aren’t on its datacard, or perform the Pick Up Marker, unique or mission actions (excluding Breach and Operate Hatch).",
+      "zh": "此特工不能使用其数据卡上没有列出的任何武器，也不能执行拾取标识行动、独特行动或任务行动（不包括破拆和操作舱门）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Brute",
+      "zh": "粗野"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "zh": "每当你的对手选择有效目标时，若此特工拥有隐匿命令，它不能利用轻型地形获得掩护。虽然这可能使此特工成为可选择的目标（假设它可见），但这不会移除其掩护豁免（若有）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Unnatural Regeneration",
+      "zh": "超自然再生"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "zh": "每当一枚攻击骰对此外特工造成 3 点或更多伤害时，掷一枚 D6：掷出 5+ 时，将该次造成的伤害减去 1。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Accursed Gifts",
+    "zh": "诅咒之礼"
+   },
+   "text": {
+    "en": "Accursed followers of Chaos are blessed by the gods with a horrifying array of mutations. Chiropteran wings, rigid horns, wicked claws and dextrous tentacles: all of these diabolical gifts are used to devastating effect.\nACCURSED GIFTS are rules that friendly CHAOS CULT operatives gain when they turn into another operative type (see Mutation faction rule). The first time a friendly DEVOTEE operative turns into a MUTANT operative during the battle, select your primary ACCURSED GIFT. The first time a friendly MUTANT operative turns into a TORMENT operative during the battle, select your secondary ACCURSED GIFT.\nAll friendly MUTANT operatives have your primary ACCURSED GIFT, and all friendly TORMENT operatives have your primary and secondary ACCURSED GIFTS. You cannot select the same ACCURSED GIFT more than once per battle.\n1. Deformed Wings Tattered, leathery wings burst from heaving folds of flesh. These infernal mutations allow their wretched bearer to ascend and drop into the fray with terrifying agility. Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.\n2. Fleet Muscular, misshapen limbs, undulating tentacles and slime-slick extrusions propel mutant Cultists across the battlefield with a speed that is as shocking as it is horrific. Add 1\" to this operative’s Move stat.\n3. Chitinous Hardened plates formed of chitinous, daemonic material erupt from angry, swollen flesh, lending the accursed unholy resilience and turning lasbolts, bullets and blades aside. Improve this operative’s Save stat by 1.\n4. Horned Pairs of sharp, curved horns protrude from the foreheads of some mutant Cultists, used to charge, gore and impale their victims. Whenever this operative ends its move during the Charge action, you can inflict 1 damage on one enemy operative within its control range, or D3 damage instead if this operative is a TORMENT.\n5. Sinewed Within this Cultist’s twisted form, hardened sinews and tendons bind muscle, lending monstrous strength to each and every strike they make. You can ignore any changes to the Hit stat of this operative’s melee weapons from being injured. This operative’s melee weapons have the Brutal weapon rule.\n6. Barbed This Cultist’s body and weapons are coated with sharp barbs that bite into those nearby, ripping flesh and spilling blood. Whenever this operative is fighting or retaliating: Enemy operatives cannot assist. The first time you strike during that sequence, also inflict 1 damage on each other enemy operative within this operative’s control range, or D3 damage instead if this operative is a TORMENT (roll separately for each).",
+    "zh": "受诅咒的混沌追随者蒙诸神赐福，获得了可怖的诸多变异。蝙蝠般的双翼、坚硬的双角、邪恶的利爪和灵巧的触手：所有这些恶魔般的恩赐都被用来制造毁灭性的效果。\n诅咒之礼是己方混沌教派特工在转变为另一种特工类型时获得的规则（见变异阵营规则）。战斗中，己方虔信者特工首次转变为变种人特工时，选择你的主诅咒之礼。战斗中，己方变种人特工首次转变为受难者特工时，选择你的副诅咒之礼。\n所有己方变种人特工都拥有你的主诅咒之礼，所有己方受难者特工都拥有你的主诅咒之礼与副诅咒之礼。每场战斗中，你不能选择同一个诅咒之礼超过一次。\n1. 畸形双翼 破烂的皮革双翼从剧烈起伏的肉褶中猛然迸出。这些地狱般的变异让凄惨的持有者能以骇人的敏捷腾空而起、跃入战团。每当此特工向上攀爬时，你可以将垂直距离视为 2\"（无论该特工实际垂直移动了多远）。每当此特工跳落时，忽略垂直距离。\n2. 迅捷 肌肉隆起而畸形的肢体、起伏摆动的触手和滑腻黏稠的黏液挤出物，以既令人震惊又恐怖的速度推动变种人邪教徒掠过战场。此特工的移动属性增加 1\"。\n3. 几丁质 由几丁质的恶魔质料形成的坚硬甲片从肿胀发怒的血肉中迸出，赋予受诅咒者不洁的韧性，将激光弹、子弹和刀刃挡开。此特工的豁免属性提高 1。\n4. 有角 某些变种人邪教徒的额头上长出成对的尖锐弯角，用来冲撞、顶刺并刺穿受害者。每当此特工在冲锋行动期间结束其移动时，你可以对位于其控制范围内的一个敌方特工造成 1 点伤害，或者若此特工是受难者，则改为造成 D3 点伤害。\n5. 筋腱 在这名邪教徒扭曲的形体中，硬化的筋腱与肌腱紧束着肌肉，让他每一次出击都爆发出巨大的力量。你可以忽略此特工的近战武器因受创而产生的任何命中属性变化。此特工的近战武器具有残暴武器规则。\n6. 倒刺 这名邪教徒的身体与武器上覆满尖锐的倒刺，刺入附近之人的身体，撕裂皮肉、溅出鲜血。每当此特工进行近战或反击时：敌方特工不能协助。你在该序列中首次出击时，还对此特工控制范围内的每名其他敌方特工造成 1 点伤害；若此特工是受难者，则改为造成 D3 点伤害（分别为每个目标掷骰）。",
+    "en_wahapedia": "ACCURSED GIFTS are rules that friendly CHAOS CULT operatives gain when they turn into another operative type (see Mutation faction rule). The first time a friendly DEVOTEE operative turns into a MUTANT operative during the battle, select your primary ACCURSED GIFT. The first time a friendly MUTANT operative turns into a TORMENT operative during the battle, select your secondary ACCURSED GIFT.\nAll friendly MUTANT operatives have your primary ACCURSED GIFT, and all friendly TORMENT operatives have your primary and secondary ACCURSED GIFTS. You cannot select the same ACCURSED GIFT more than once per battle.\n1. Deformed Wings\nTattered, leathery wings burst from heaving folds of flesh. These infernal mutations allow their wretched bearer to ascend and drop into the fray with terrifying agility.\nWhenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.\n2. Fleet\nMuscular, misshapen limbs, undulating tentacles and slime-slick extrusions propel mutant Cultists across the battlefield with a speed that is as shocking as it is horrific.\nAdd 1\" to this operative’s Move stat.\n3. Chitinous\nHardened plates formed of chitinous, daemonic material erupt from angry, swollen flesh, lending the accursed unholy resilience and turning lasbolts, bullets and blades aside.\nImprove this operative’s Save stat by 1.\n4. Horned\nPairs of sharp, curved horns protrude from the foreheads of some mutant Cultists, used to charge, gore and impale their victims.\nWhenever this operative ends its move during the Charge action, you can inflict 1 damage on one enemy operative within its control range, or D3 damage instead if this operative is a TORMENT.\n5. Sinewed\nWithin this Cultist’s twisted form, hardened sinews and tendons bind muscle, lending monstrous strength to each and every strike they make.\nYou can ignore any changes to the Hit stat of this operative’s melee weapons from being injured. This operative’s melee weapons have the Brutal weapon rule.\n6. Barbed\nThis Cultist’s body and weapons are coated with sharp barbs that bite into those nearby, ripping flesh and spilling blood.\nWhenever this operative is fighting or retaliating:\nEnemy operatives cannot assist.\nThe first time you strike during that sequence, also inflict 1 damage on each other enemy operative within this operative’s control range, or D3 damage instead if this operative is a TORMENT (roll separately for each)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Mutation",
+    "zh": "变异"
+   },
+   "text": {
+    "en": "Through arcane ritual, the most devoted among a Chaos Cult have profane symbols carved into their flesh or tattooed onto their skin. Should the correct words of invocation be uttered, these icons appear to draw empyric power, mutating the form of the devotee. This doesn’t satisfy the dark cravings and power lust of some; depraved prayers are written upon flayed skin and nailed into tormented flesh, and daemons are summoned and bound into mortal bodies.\nDuring the battle, friendly CHAOS CULT operatives can MUTATE as follows:\n- As a STRATEGIC GAMBIT, you can MUTATE a number of friendly CHAOS CULT operatives based on the turning point as follows: TP1 = 2, TP2 = 2, TP3 = 3, TP4+ = 4.\n- Whenever a friendly DEVOTEE operative incapacitates an enemy operative within its control range, it can MUTATE.\n- Each operative cannot MUTATE more than once per turning point.\nWhenever a friendly operative MUTATES, select one of the following:\n- If it’s a DEVOTEE operative, turn it into a MUTANT operative.\n- If it’s a MUTANT operative, turn it into a TORMENT operative (max twice per turning point).\n- It can regain up to D3+1 lost wounds.\nYou cannot have more than five MUTANT operatives and three TORMENT operatives at once. Whenever a friendly operative turns into a new operative:\n- Swap the miniatures, ensuring the centre of the new miniature’s base is as close as possible to where the centre of the old miniature’s base was. This can put it within control range of enemy operatives, and if the old miniature was, the new miniature must be if possible.\n- The new operative type loses a number of wounds equal to the lost wounds of its preceding operative type.\n- It’s still the same operative for any rules it’s already been selected for. The operative is simply a new operative type and will use that new type’s miniature and datacard rules.",
+    "zh": "通过奥术仪式，混沌教派中最虔诚者的血肉被刻上亵渎的符号，或在皮肤上文上这些符号。只要念出正确的请神咒语，这些圣像似乎便能汲取以太之力，令虔信者的形体发生变异。这并不能满足某些人黑暗的渴求与对力量的贪欲；堕落的祷文被写在剥下的皮上，钉入饱受折磨的肉体，恶魔被召唤而来，束缚进凡人的躯体。\n在战斗期间，己方混沌教派特工可以按如下方式变异：\n- 作为一项战略计划，你可以根据转折点变异相应数量的己方混沌教派特工，具体如下：TP1 = 2，TP2 = 2，TP3 = 3，TP4+ = 4。\n- 每当己方虔信者特工击倒一名位于其控制范围内的敌方特工时，它可以变异。\n- 每名特工在每个转折点中变异不能超过一次。\n每当己方特工发生变异时，选择以下一项：\n- 如果它是虔信者特工，就将其转变为变种人特工。\n- 如果它是变种人特工，就将其转变为受难者特工（每个转折点最多两次）。\n- 它可以恢复至多 D3+1 点已损失的生命值。\n同一时间，你最多只能拥有五名变种人特工和三名受难者特工。每当一名己方特工变为一名新特工时：\n- 交换模型，确保新模型底座的圆心尽可能接近旧模型底座的圆心原先所在的位置。这可能使新模型处于敌方特工的控制范围内；如果旧模型处于该范围内，那么新模型在可能的情况下也必须处于该范围内。\n- 新特工类型失去的生命值数量，等于其前一个特工类型已失去的生命值数量。\n- 对于它已经被选中的任何规则而言，它仍然是同一名特工。该特工只是一个新的特工类型，并将使用该新类型的模型和数据卡规则。",
+    "en_wahapedia": "During the battle, friendly CHAOS CULT operatives can MUTATE as follows:\nAs a STRATEGIC GAMBIT, you can MUTATE a number of friendly CHAOS CULT operatives based on the turning point as follows: TP1 = 2, TP2 = 2, TP3 = 3, TP4+ = 4.\nWhenever a friendly DEVOTEE operative incapacitates an enemy operative within its control range, it can MUTATE.\nEach operative cannot MUTATE more than once per turning point.\nWhenever a friendly operative MUTATES, select one of the following:\nIf it’s a DEVOTEE operative, turn it into a MUTANT operative.\nIf it’s a MUTANT operative, turn it into a TORMENT operative (max twice per turning point).\nIt can regain up to D3+1 lost wounds.\nYou cannot have more than five MUTANT operatives and three TORMENT operatives at once. Whenever a friendly operative turns into a new operative:\nSwap the miniatures, ensuring the centre of the new miniature’s base is as close as possible to where the centre of the old miniature’s base was. This can put it within control range of enemy operatives, and if the old miniature was, the new miniature must be if possible.\nThe new operative type loses a number of wounds equal to the lost wounds of its preceding operative type.\nIt’s still the same operative for any rules it’s already been selected for. The operative is simply a new operative type and will use that new type’s miniature and datacard rules."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "EXALTATION IN PAIN",
+     "zh": "痛苦之乐"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "You can ignore any changes to the Hit stat of friendly CHAOS CULT operatives' weapons from being injured. Whenever an operative is shooting a friendly CHAOS CULT operative that’s wounded, you can re-roll one of your defence dice.",
+     "zh": "你可以忽略己方混沌教派特工的武器因受创而产生的任何命中属性变化。每当一名特工正在射击一名受伤的己方混沌教派特工时，你可以重掷你的一颗防御骰。"
+    },
+    "fluff": {
+     "en": "Spurred on by their fervour, Cultists embrace the exquisite agony of wounds upon their mutant flesh with maniacal delight.",
+     "zh": "在狂热的驱使下，邪教徒以癫狂的喜悦拥抱其变种人血肉上伤口所带来的极致痛苦。"
+    }
+   },
+   {
+    "name": {
+     "en": "FERVENT ONSLAUGHT",
+     "zh": "狂热猛攻"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly CHAOS CULT operatives’ melee weapons have the Accurate 1 weapon rule, or the Accurate 2 weapon rule if that friendly operative is a MUTANT or TORMENT operative.",
+     "zh": "己方混沌教派特工的近战武器具有精准 1 武器规则；若该己方特工是变种人特工或受难者特工，则具有精准 2 武器规则。"
+    },
+    "fluff": {
+     "en": "The lost and the damned fight with a zealous desperation to earn the fickle favour of their uncaring patrons.",
+     "zh": "失落者与受诅咒者怀着狂热的绝望而战，只为赢得他们冷漠的庇护者那反复无常的恩宠。"
+    }
+   },
+   {
+    "name": {
+     "en": "CREATURES OF NIGHTMARE",
+     "zh": "噩梦生物"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 2\" of friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operatives. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+     "zh": "每当判定一个标记物的控制权时，若争夺该标记物的敌方特工中至少有一名位于己方混沌教派变种人或混沌教派受难者特工的 2\" 之内，则将这些争夺它的敌方特工的行动点数上限总和视为低 1。注意，这并不是对行动点数上限的更改，因此任何更改都与此累计。"
+    },
+    "fluff": {
+     "en": "The twisted and unnatural forms of these accursed monstrosities inspire abject terror.",
+     "zh": "这些可憎怪物的扭曲而反常的形态令人产生极度的恐惧。"
+    }
+   },
+   {
+    "name": {
+     "en": "SICKENING AURA",
+     "zh": "恶心气场"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an enemy operative is within control range of friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+     "zh": "每当一名敌方特工位于己方混沌教派变种人或混沌教派受难者特工的控制范围内时，使该敌方特工武器的命中属性恶化 1。此效果不与受创累计。"
+    },
+    "fluff": {
+     "en": "Sickening corruption flows from the hideous form of Mutant and Torment, eroding the sanity and strength of those who gaze upon them.",
+     "zh": "恶心的腐蚀从变种人与受难者的丑陋形态中流出，侵蚀着凝视它们之人的理智与力量。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "FAITHFUL FOLLOWER",
+     "zh": "忠诚追随者"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly CHAOS CULT DARK COMMUNE operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly CHAOS CULT operative (excluding DARK COMMUNE) visible to and within 3\" of that DARK COMMUNE operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+     "zh": "当一名己方混沌教派黑暗秘社特工被选为射击行动的有效目标，或在近战行动中被选为近战对象时，使用此交战计谋。选择另一名对此黑暗秘社特工可见且位于其 3\" 内的己方混沌教派特工（不包括黑暗秘社），改为让其成为有效目标或近战对象（视情况而定），即使它通常并不具备此资格。若这是近战行动，则在该行动持续期间，将那名其他特工视为处于近战特工的控制范围内。若这是射击行动，则只有当原目标拥有掩护或被遮挡时，那名其他特工才拥有掩护或被遮挡。若这是射击行动且该远程武器具有爆炸或洪流武器规则，则此计谋无效。"
+    },
+    "fluff": {
+     "en": "The teeming masses of a Chaos Cult will gladly sacrifice their own wretched lives to preserve their unholy superiors.",
+     "zh": "混沌教派蜂拥的信众会欣然牺牲自己悲惨的性命，以保全他们邪恶的上司。"
+    }
+   },
+   {
+    "name": {
+     "en": "ABHORRENT MUTATION",
+     "zh": "憎恶突变"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly CHAOS CULT operative (excluding DARK COMMUNE) is activated. Select an ACCURSED GIFT for that operative to gain. This is in addition to any ACCURSED GIFTS it already has. Each friendly operative cannot be selected for this ploy more than once per battle, and if that operative turns into a different one (see Mutation faction rule), it still has that ACCURSED GIFT.",
+     "zh": "当一名己方混沌教派特工（不包括黑暗秘社）被激活时，使用此交战计谋。为该特工选择一项诅咒之礼令其获得。这是在它已有的任何诅咒之礼之外的额外获得。每名己方特工每场战斗不能被选为此计谋的对象超过一次；如果该特工变成另一名特工（见变异阵营规则），它仍然拥有该诅咒之礼。"
+    },
+    "fluff": {
+     "en": "In the midst of battle, when violence and emotion run rampant, the Ruinous Powers bestow upon their underlings their accursed gifts.",
+     "zh": "在战斗之中，当暴力与情感肆虐时，毁灭诸神会将他们的诅咒之礼赐予他们的下属。"
+    }
+   },
+   {
+    "name": {
+     "en": "FRENZIED DEMISE",
+     "zh": "狂热死亡"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operative is incapacitated, before it’s removed from the killzone. Inflict D3 damage (or D6 damage instead if that friendly operative is a TORMENT) on one enemy operative visible to and within 2\" of that friendly operative.",
+     "zh": "当一名己方混沌教派变种人或混沌教派受难者特工陷入残废状态时，在它被移出杀戮区之前，使用此交战计谋。对一名对该己方特工可见且位于其 2\" 之内的敌方特工造成 D3 点伤害（若该己方特工是受难者，则改为造成 D6 点伤害）。"
+    },
+    "fluff": {
+     "en": "Even in their death throes, the devotees of the Dark Gods seek to inflict agony and destruction.",
+     "zh": "即使在濒死挣扎之际，黑暗诸神的信徒仍力图施加痛苦与毁灭。"
+    }
+   },
+   {
+    "name": {
+     "en": "UNLEASH THE DAEMON",
+     "zh": "释放恶魔"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operative’s activation, before or after it performs an action. During that activation, that operative can perform two Fight actions, and one of them can be free.",
+     "zh": "在一名己方混沌教派变种人或混沌教派受难者特工的激活期间，在它执行一项行动之前或之后，使用此交战计谋。在该次激活期间，该特工可以执行两次近战行动，其中一次可以是免费的。"
+    },
+    "fluff": {
+     "en": "Amidst escalating violence, the veil of reality is torn asunder and the influence of the daemonic strengthens.",
+     "zh": "在愈演愈烈的暴力之中，现实的帷幕被撕裂，恶魔的影响随之增强。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "BALEFUL SCRIPT",
+     "zh": "邪恶魔典"
+    },
+    "text": {
+     "en": "Once per battle STRATEGIC GAMBIT. Change one of your ACCURSED GIFTS. Note that if it’s an ACCURSED GIFT an operative has from the Abhorrent Mutation firefight ploy, only that operative benefits from this.",
+     "zh": "每场战斗一次，战略计划：更改你的一项诅咒之礼。注意，如果它是某名特工通过憎恶突变交战计谋获得的诅咒之礼，则只有该特工从中受益。"
+    },
+    "fluff": {
+     "en": "These infernal scrawlings, inscribed upon pages wrought from Human flesh, may bestow malefic gifts upon the reader when recited in the dark tongue.",
+     "zh": "这些刻写于以人类血肉制成的书页上的邪恶涂鸦，若以黑暗之语诵读，便可能将恶毒的馈赠赐予诵读者。"
+    }
+   },
+   {
+    "name": {
+     "en": "COVERT GUISES",
+     "zh": "秘密伪装"
+    },
+    "text": {
+     "en": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly CHAOS CULT DEVOTEE operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.",
+     "zh": "揭示此装备选项后，掷一个 D3。作为第一转折点的一个战略计划，数量等于该结果且完全位于你的降落区内的己方混沌教派虔信者特工可以立即执行一次免费的转移行动，但该移动结束时必须完全位于你的降落区 3\" 之内。"
+    },
+    "fluff": {
+     "en": "The most insidious of Chaos Cults are masters of infiltration, disguise and betrayal.",
+     "zh": "最阴险的混沌教派都是渗透、伪装与背叛的大师。"
+    }
+   },
+   {
+    "name": {
+     "en": "UNHOLY TALISMAN",
+     "zh": "不洁护身符"
+    },
+    "text": {
+     "en": "Once per turning point, when an operative is shooting a friendly CHAOS CULT operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+     "zh": "每个转折点一次，当一名特工射击一名己方混沌教派特工时，在掷防御骰步骤中，你可以改为将你的一次普通成功作为关键成功保留。"
+    },
+    "fluff": {
+     "en": "Whether held aloft on ragged banners, carved into puckered flesh or hanging from spiked chains, these Cultists display talismans in the belief that the Dark Gods will look favourably upon them.",
+     "zh": "无论是高举在破烂的旗帜上，雕刻在起皱的皮肉中，还是悬挂在带刺的锁链上，这些邪教徒展示着护身符，坚信黑暗诸神会眷顾他们。"
+    }
+   },
+   {
+    "name": {
+     "en": "VILE BLESSING",
+     "zh": "污秽祝福"
+    },
+    "text": {
+     "en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly CHAOS CULT operative (excluding DEVOTEE), you can ignore that inflicted damage. If that friendly operative is a MUTANT or TORMENT operative, you cannot roll for the Unnatural Regeneration rule for that attack dice then decide to use this rule on the same dice – you must use one or the other.",
+     "zh": "每场战斗一次，当一枚攻击骰对一名己方混沌教派特工（不包括虔信者）造成普通伤害时，你可以忽略该次造成的伤害。若该己方特工是变种人或受难者特工，则你不能先为那枚攻击骰按超自然再生规则掷骰、再决定对同一枚骰子使用此规则——你必须二者择一。"
+    },
+    "fluff": {
+     "en": "Though hideous, disturbing and often painful, the Dark Gods’ gifts of mutation bestow upon their recipientsincredible resilience.",
+     "zh": "虽然丑陋、令人不安且常常痛苦，但黑暗诸神的变异恩赐仍赋予了接受者惊人的韧性。"
+    }
+   }
+  ]
+ },
+ "tokens": [],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+ ]
+}

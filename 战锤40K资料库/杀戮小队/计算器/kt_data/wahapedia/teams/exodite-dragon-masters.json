@@ -1,0 +1,1074 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "exodite-dragon-masters",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/exodite-dragon-masters/",
+    "fetched": "2026-12-28",
+    "sha256_html": "aa7a4cb330e0151e289d9aaa0ea49389bb01a1ef434e1ff4ebeea50eb784e0b3",
+    "html_bytes": 244063,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Exodite Dragon Masters",
+    "zh": null
+  },
+  "faction": {
+    "en": "Exodites",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "exodite-dragon-masters:dragon-master-clanblade",
+      "ordinal": 0,
+      "name": {
+        "en": "Dragon Master Clanblade",
+        "zh": null
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "MOUNTED",
+        "CLANBLADE"
+      ],
+      "apl": 4,
+      "move_in": 12,
+      "save": "3+",
+      "wounds": 24,
+      "base": "⌀75x42mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Solar carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Drakesteed fangs & talons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Moonblades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Scaleshield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Clanblade Upgrades",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative is selected for the battle, select up to two different Clanblade Upgrade rules to be added to its datacard for the battle.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "exodite-dragon-masters:dragon-master-leystalker",
+      "ordinal": 1,
+      "name": {
+        "en": "Dragon Master Leystalker",
+        "zh": null
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "MOUNTED",
+        "LEYSTALKER"
+      ],
+      "apl": 4,
+      "move_in": 12,
+      "save": "3+",
+      "wounds": 24,
+      "base": "⌀75x42mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Long rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Long rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Aimed*"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Aimed*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Drakesteed fangs & talons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hunting blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Aimed",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot use this weapon during an activation in which it moved more than 3\", and it cannot move more than 3\" during an activation in which it used this weapon. This weapon rule has no effect on preventing the Guard action.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Implacable Darkscale",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to this operative’s drakesteed fangs & talons weapon’s Hit stat from being injured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Leystalker Upgrades",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative is selected for the battle, select up to two different Leystalker Upgrade rules to be added to its datacard for the battle.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "exodite-dragon-masters:dragon-master-stonesinger",
+      "ordinal": 2,
+      "name": {
+        "en": "Dragon Master Stonesinger",
+        "zh": null
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "MOUNTED",
+        "PSYKER",
+        "STONESINGER"
+      ],
+      "apl": 4,
+      "move_in": 12,
+      "save": "3+",
+      "wounds": 24,
+      "base": "⌀75x42mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Solar carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Venomcrest spit",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Severe",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Severe, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Drakesteed fangs & talons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stone stave",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Lethal 5+",
+            "Shock",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Lethal 5+, Shock, Stun",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Stonesinger Upgrades",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative is selected for the battle, select up to two different Stonesinger Upgrade rules to be added to its datacard for the battle.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SONG OF RENEWAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. That operative regains up to 2D3 lost wounds. PSYCHIC. Alternatively, each friendly EXODITE DRAGON MASTER operative can regain up to D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "exodite-dragon-masters:drakolithe",
+      "ordinal": 3,
+      "name": {
+        "en": "Drakolithe",
+        "zh": null
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "DRAKOLITHE"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Fangs & talons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Preternatural Evasion",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Charge, Fall Back or Reposition action, if it ends that action more than 2\" from its previous location, it has SPEED 4+; if it ends more than 5\" from its previous location, it has SPEED 7+ instead. Whenever this operative ends its activation, if it didn’t gain SPEED 4+ or SPEED 7+ during that activation, it has SPEED 3-. Note that it’s the distance from the previous location, not the distance moved (in other words it cannot just circle back to its previous location and gain high SPEED).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Beast",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Guard, Pick Up Marker, Place Marker, Reposition and mission actions. This operative cannot perform the Pick Up Marker, Place Marker or mission actions unless there’s a friendly LEYSTALKER operative that isn’t incapacitated. It cannot use any weapons that aren’t on its datacard.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Drakesteed Agility",
+        "zh": null
+      },
+      "text": {
+        "en": "EXODITE DRAGON MASTER MOUNTED operatives cannot perform the Charge, Dash, Fall Back or Reposition actions; instead they can perform the Sprint and Turn unique actions.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "SPRINT0AP",
+        "zh": null
+      },
+      "text": {
+        "en": "Move the active operative to a location it can be placed. This must be directly forwards or backwards in one or more straight-line increments, and increments are always rounded up to the nearest inch. It cannot move more than 9\" forwards or 3\" backwards per activation, and it cannot move more than 12\" per turning point.\nBefore or after one of the increments, you can pivot the active operative up to 45°. This doesn’t use any of its movement allowance, and it can then continue its movement with any remaining move distance.\nThe active operative cannot climb or finish the move on Vantage terrain higher than 2\" from the killzone floor. It can move through operatives and it treats terrain parts less than 2\" tall as Accessible terrain. Whenever it moves through an equipment terrain feature, remove that terrain feature from the battle.\nAn operative cannot perform this action while counteracting. For the purposes of your opponent’s rules, mission rules and killzone rules, this action is treated as the Reposition action, or the Charge action if the active operative ends the action within control range of an enemy operative. An operative cannot perform this action while it has a Conceal order if it would end the action within control range of an enemy operative.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "TURN1AP",
+        "zh": null
+      },
+      "text": {
+        "en": "Pivot the active operative up to 45°. This doesn’t use any of its movement allowance.\nAn operative cannot perform this action while counteracting. For the purposes of your opponent’s rules, mission rules and killzone rules, this action is treated as the Dash action, or the Charge action if the active operative ends the action within control range of an enemy operative. An operative cannot perform this action while it has a Conceal order if it would end the action within control range of an enemy operative.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Draconic Cavalry Tactics",
+        "zh": null
+      },
+      "text": {
+        "en": "When setting up an EXODITE DRAGON MASTER kill team before the battle, the first third of your kill team must be friendly DRAKOLITHE operatives set up as normal. Each friendly EXODITE DRAGON MASTER MOUNTED operative thereafter must be set up in reserve: place it to one side instead of in the killzone.\nIn the first Firefight phase, each friendly EXODITE DRAGON MASTER MOUNTED operative set up in reserve is activated as normal. When it is, set it up in a location it can be placed on the killzone floor with its base touching your killzone edge (it’s no longer in reserve). The operative is treated as performing the Turn action (spend the AP accordingly), then continue its activation as normal.\nEach friendly EXODITE DRAGON MASTER MOUNTED operative is activated twice per turning point (it’s only expended after the second activation). You cannot spend more than 3AP for it per activation, or more than its APL stat per turning point.\nEach friendly EXODITE DRAGON MASTER MOUNTED operative cannot be in cover from or obscured by Light terrain, terrain parts less than 2\" tall or terrain that’s not wholly intervening. Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative would perform the Fight action, the distance requirements of its control range can be changed to 1\" horizontally and 4\" vertically until the end of that action.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Mercurial Speed",
+        "zh": null
+      },
+      "text": {
+        "en": "Each friendly EXODITE DRAGON MASTER operative has a SPEED that has three levels: SPEED 3-, SPEED 4+ and SPEED 7+. An operative can only have one SPEED level at a time, and it starts the battle with SPEED 3-.\nAn EXODITE DRAGON MASTER MOUNTED operative has SPEED 3- if either of the following are true:\nIt ends the Sprint action and it either moved backwards or less than 4\" forwards.\nIt ends its activation without performing the Sprint action.\nAn EXODITE DRAGON MASTER MOUNTED operative has SPEED 4+ if it ends the Sprint action and moved 4\" or more during that action, or SPEED 7+ instead if it moved 7\" or more during that action.\nWhenever an operative is shooting a friendly EXODITE DRAGON MASTER operative, if that friendly operative has SPEED 4+, you can retain one of your defence dice as a normal success without rolling it; if it has SPEED 7+, you can retain one as a critical success instead.\nEXODITE DRAGON MASTER DRAKOLITHE operatives’ SPEED changes as described on their datacard.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "WIND-SWIFT PRECISION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly EXODITE DRAGON MASTER operative is shooting, if it has SPEED 4+, its ranged weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Dragon Masters are superior mounted marksmen. At high speed, they intuitively exploit slivers of calm amidst their drakesteeds’ gait to deliver pinpoint shots into stunned foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DRACONIC FURY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly EXODITE DRAGON MASTER operative is fighting: If it has SPEED 4+, its melee weapons have the Balanced weapon rule. If it has SPEED 7+, its melee weapons have the Ceaseless weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "In rapid hit-and-run lunges or daring thrusts through enemy lines, the poise and balance of Exodites and their dragons at speed are legendary.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SINUOUS FLUX",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly EXODITE DRAGON MASTER operative more than 6\" from it, if that friendly operative has SPEED 4+ or SPEED 7+, your opponent cannot re-roll their attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Dragon Masters on the hunt are frighteningly evasive predators. The expert riders, as well as their reptilian mounts and hunting beasts, weave and coil to elude the foe’s attacks.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RIDE THEM DOWN",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once during each friendly EXODITE DRAGON MASTER MOUNTED operative’s activation, whenever it ends its move during the Sprint action: If it moved 4\" or more during that action, you can inflict 1 damage on one enemy operative within its control range. If it moved 7\" or more during that action, or it’s a CLANBLADE operative, you can inflict D3 damage on one enemy operative within its control range instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Drakesteeds are large and ferocious beasts, utterly deadly when their slashing talons and rending fangs are magnified by crushing impact.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SURVIVALIST SPIRIT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly EXODITE DRAGON MASTER MOUNTED operative’s activation or counteraction, before or after it performs an action. Until the start of its next activation, you can ignore any changes to that operative’s weapon stats from being injured.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Dragon Masters have endured long lives of gruelling trials. Their deep reserves of spiritual resilience harden them against many hurts.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LEAP",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\" horizontally of its original location. This distance cannot be measured through terrain features more than 2\" tall, and that operative cannot be set up on Vantage terrain higher than 2\" from the killzone floor. That operative is treated as having moved 4\" for the purposes of its movement allowance and has SPEED 3-.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The preternatural agility and corded muscles of drakesteeds enable them to rapidly reposition in a single, nimble motion.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FERAL HUNGER",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly EXODITE DRAGON MASTER operative, if it’s fighting against a wounded enemy operative with its Drakesteed fangs & talons or fangs & talons. You can re-roll any of your attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "With the scent of blood and fear in the air, the Exodites will willingly unleash their carnivorous dragons’ most vicious and feral instincts.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "RIDING MASTERY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action during its activation. During that action, that operative can perform the Pick Up Marker, Place Marker or a mission action (you can determine control during that action to do so), and any remaining move distance it had from that Sprint action can be used after it does so.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Dragon Masters’ command of their drakesteeds is paired with the exceptional dexterity and athleticism of their own species. In defence of their clan’s future, Dragon Masters can perform incredible feats of manoeuvre while surging through hostile territory.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "DRAGONSCALE MESH",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly EXODITE DRAGON MASTER MOUNTED operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "These unique suits of mesh armour incorporate the glittering, crystalline scales of elder dragons and can withstand even esoteric assaults.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CLAN TALISMANS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly EXODITE DRAGON MASTER MOUNTED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Potent talismans may invoke celestial myths, bear the blessings of clan lords, or carry arcane technology and psychic sigils. Such tokens instil a resolve to fight for the clan with exquisite grace and finesse.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LILEATHAN CRYSTAL MATRICES",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly EXODITE DRAGON MASTER operative is performing the Shoot action and you select a solar carbine or a profile of its long rifle, you can use this rule. If you do, until the end of that activation, that weapon has the Piercing 1 weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Exceptionally rare crystals from the hardest to reach maiden worlds focus the shots of the Exodites’ laser weaponry into searing beams.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SPIRIT STONES",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative is incapacitated, you gain 1CP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Spirit stones carrying the souls of a former triad are priceless artefacts whose occupants provide wisdom to their living peers. Should the bearer of such treasures fall in battle, their comrades fight all the harder to recover their stone and those of the long departed. Such a collection of the clan’s most powerful souls cannot be allowed to slip into the enemy’s profane clutches.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Remaining Actions",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sow the Seeds",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spectral Nimbus",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wails of the World",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wind’s Grace",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Song of Renewal",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Fated Shot",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Nexus Sentinel",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Dragonscale Mesh",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Clan Talismans",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lileathan Crystal Matrices",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sprint template",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Front/Back Pivot Template",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Centre Pivot Template",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "When I determine visibility for a MOUNTED operative, should it be from the head of the rider or the mount?",
+        "zh": null
+      },
+      "a": {
+        "en": "Either – you can choose.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can MOUNTED operatives be wholly within areas of smoke (e.g. smoke grenades from universal equipment)?",
+        "zh": null
+      },
+      "a": {
+        "en": "No, even if there are multiple areas of smoke combined.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a MOUNTED operative moves through razor wire universal equipment, does it count as ‘crossing over’ for that equipment (i.e. do you treat the distance as an additional 1\")?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "In Killzone: Tomb World, can MOUNTED operatives use a teleport pad to teleport?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "In Killzone: Tomb World, if an operative teleports and a MOUNTED operative is on the teleport pad it would teleport to, what happens?",
+        "zh": null
+      },
+      "a": {
+        "en": "Move the MOUNTED operative the minimum distance possible to allow the other operative to be the only operative on the teleport pad.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "In a Descent killzone, can MOUNTED operatives use Entryway markers to move between killzones?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes. In this instance they can climb when performing the Sprint action (taking precedence over the normal rules), using 3\" of their movement allowance (although this 3\" wouldn’t be counted when determining their SPEED).",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "In Killzone: Bheta Decima, can MOUNTED operatives climb gantry and thermometric condenser terrain features?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes, taking precedence over the Drakesteed Agility faction rule, but the EXODITE DRAGON MASTER kill team is not recommended to be used in that killzone.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "How does moving directly forwards or backwards work during the Sprint action?",
+        "zh": null
+      },
+      "a": {
+        "en": "The operative cannot move sideways or diagonally; its base must remain parallel to the direction of movement. Movement templates are provided as a guide and some examples are shown below. To use the 1-3\" sprint template, place it around the front of the operative’s base. Move the operative directly forwards until the front of its base reaches the appropriate distance. To move backwards, use the back of the operative’s base. To use the 4-6\" sprint template, place it around the front of the operative’s base. Move the operative directly forwards until the back of its base reaches the appropriate distance.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "What is the specific point I can pivot a MOUNTED operative from?",
+        "zh": null
+      },
+      "a": {
+        "en": "The front, centre or back of its base. Pivot templates are provided as a guide and some examples are shown below. To use the centre pivot template, place one of its black corners at the very front (or back) of the operative’s base so its straight edge is in line with the centre pivot point. Rotate the operative along the inner curve of the template from the centre pivot point. The very front (or back) of its base cannot rotate past the 45° mark. To use the front/back pivot template, place one of its black corners at the very front (or back) of the operative’s base so its straight edge is in line with the front/back pivot point. Rotate the operative along the inner curve of the template from the front/back pivot point. The very front (or back) of its base cannot rotate past the 45° mark.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can a MOUNTED operative be rotated by an opponent moving it (e.g. HEARTHKYN SALVAGERS DÔZR Knux-Smash, GOREMONGERS IMPALER *Drag)?",
+        "zh": null
+      },
+      "a": {
+        "en": "No, it must keep its same facing for that move.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If a MOUNTED operative is moved by an opponent’s rule (e.g. HEARTHKYN SALVAGERS DÔZR Knux-Smash, GOREMONGERS IMPALER *Drag), does this count as part of the maximum distance it can move each turning point?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can a MOUNTED operative move through Ceiling terrain?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "What happens if terrain or other operatives prevent my model from pivoting?",
+        "zh": null
+      },
+      "a": {
+        "en": "Most things are ignored, allowing you to freely pivot. An operative’s base can pivot through other operatives and hazardous areas. Its base can also pivot through terrain parts no more than 2\" tall (excluding Wall terrain). If parts of the model other than its base (e.g. tail, weapons) would prevent it from pivoting by being stopped by terrain around its base (but not above it), ignore them during the pivot. An operative must still end the action in a location it can be placed though, so pivoting through areas, operatives and terrain in this manner just allows it to manoeuvre, not be placed there as its final location.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "What happens if parts of my model (excluding the base) like the tail or weapons prevent my model from moving?",
+        "zh": null
+      },
+      "a": {
+        "en": "As above, just ignore them during the move. An operative must still end the action in a location it can be placed though, so moving through areas, operatives and terrain in this manner just allows it to manoeuvre, not be placed there as its final location.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "When using the Cleansing of the Pale Moon action to remove a rules effect where multiple identical tokens can be given to an operative (e.g. HEARTHKYN SALVAGER Grudge), do I remove all of those tokens or one?",
+        "zh": null
+      },
+      "a": {
+        "en": "All of those tokens.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "How does the Cleansing of the Pale Moon action interact with rules that apply an effect to operatives only while they are within a specific area (e.g. DEATH KORPS Gas Bombardment)?",
+        "zh": null
+      },
+      "a": {
+        "en": "Cleansing of the Pale Moon has no effect in these scenarios.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can an operative move both forwards and backwards during one Sprint action?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can I move 4 or more very small increments to have a higher SPEED while physically moving the model less than 1\"?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can a MOUNTED operative use the Protected rule of a Portable Barricade?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "During a Sprint action, is equipment terrain removed during the action, allowing the operative to be placed in the location the equipment terrain occupied?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If an enemy operative makes a MOUNTED operative perform a Dash action (e.g. NEMESIS CLAW VENTRILOKAR Disconcerting Mimicry), what happens?",
+        "zh": null
+      },
+      "a": {
+        "en": "Resolve the Dash as a Turn action (with your opponent specifying how the pivot occurs).",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Is a MOUNTED operative in cover or obscured if it requires multiple pieces of terrain to meet the conditions for Draconic Cavalry Tactics?",
+        "zh": null
+      },
+      "a": {
+        "en": "No. For a MOUNTED operative to be in cover or obscured, there must be one terrain feature that’s wholly intervening, and some part of it that is wholly intervening must be both Heavy and 2\" tall or higher. That part must be within its control range for cover, or not within either operative’s control range for obscured.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can an operative be set up on the other side of a Hatchway or Breach as a result of the Leap firefight ploy?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Can I set up an operative with any orientation using the Leap firefight ploy?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes, so long as any part of its base is within 1\" of the operative’s previous location.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If an opponent uses the XV26 STEALTH BATTLESUIT Vectored Retro-thrusters firefight ploy at the end of my operative’s Sprint action, can I continue the Sprint action after their Fall Back action has been completed?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes, but you cannot end that Sprint action within control range of enemy operatives. Note that a subsequent Turn action might still allow it to end within that enemy operative’s control range later in that activation.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

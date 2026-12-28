@@ -1,0 +1,854 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "legion-of-the-damned",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/legion-of-the-damned/",
+    "fetched": "2026-12-28",
+    "sha256_html": "266c9be0aa399dafdcfde006c50f643f04e85e5c48e2c3dd6e03563866d04b14",
+    "html_bytes": 157696,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Legion of the Damned",
+    "zh": null
+  },
+  "faction": {
+    "en": "Space Marines",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "legion-of-the-damned:legionnaire-sergeant",
+      "ordinal": 0,
+      "name": {
+        "en": "Legionnaire Sergeant",
+        "zh": null
+      },
+      "keywords": [
+        "LEGION OF THE DAMNED",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "SERGEANT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blazing blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grasp of Reality",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Increase this operative’s PYROMORTIS level by 1. Whenever this operative counteracts, you can change its order first.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Iron Halo",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "legion-of-the-damned:legionnaire-gunner",
+      "ordinal": 1,
+      "name": {
+        "en": "Legionnaire Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "LEGION OF THE DAMNED",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Spectral weapons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "legion-of-the-damned:legionnaire-ancient",
+      "ordinal": 2,
+      "name": {
+        "en": "Legionnaire Ancient",
+        "zh": null
+      },
+      "keywords": [
+        "LEGION OF THE DAMNED",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "ANCIENT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Spectral weapons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Vexilla Mortis",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative visible to and within 6\" of this operative either is activated or materialises, you can use this rule. If you do, until the end of the turning point, increase that friendly operative’s PYROMORTIS level by 1.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "legion-of-the-damned:legionnaire-incinerator",
+      "ordinal": 3,
+      "name": {
+        "en": "Legionnaire Incinerator",
+        "zh": null
+      },
+      "keywords": [
+        "LEGION OF THE DAMNED",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INCINERATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy flamer (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Heavy (Reposition only), Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy flamer (deluge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 4,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Saturate",
+            "Seek Light",
+            "Torrent 0\"*"
+          ],
+          "rules_text": {
+            "en": "Range 4\", Heavy (Reposition only), Saturate, Seek Light, Torrent 0\"*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Spectral weapons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Burning Vanguard",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative materialises, ignore the Heavy weapon rule of weapons on its datacard until the end of that activation.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "legion-of-the-damned:spectral-legionnaire",
+      "ordinal": 4,
+      "name": {
+        "en": "Spectral Legionnaire",
+        "zh": null
+      },
+      "keywords": [
+        "LEGION OF THE DAMNED",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SPECTRAL"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Spectral weapons",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Flaming Vengeance",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative materialises, you can do one of the following:This operative is treated as performing the Dash action instead of the Reposition action, taking precedence over the normal Arrive in Time of Need rules. Increase this operative’s PYROMORTIS level by 1 until the end of that activation.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Arrive in Time of Need",
+        "zh": null
+      },
+      "text": {
+        "en": "When setting up a LEGION OF THE DAMNED kill team before the battle, one friendly LEGION OF THE DAMNED SERGEANT operative and one other friendly LEGION OF THE DAMNED operative must be set up as normal. All other friendly LEGION OF THE DAMNED operatives must be set up in reserve: place them to one side instead of in the killzone.\nAs a STRATEGIC GAMBIT in the first, second and third turning points, place two of your Manifestation markers wholly within your manifestation range. Your manifestation range is a number of inches horizontally from your drop zone equal to twice the turning point number.\nIn the Firefight phase, friendly LEGION OF THE DAMNED operatives in reserve are activated as normal, but they cannot do so until there are no other friendly operatives in the killzone eligible to be activated. Whenever you activate such an operative in reserve, it materialises. To do so, set it up in the killzone in a location it can be placed as follows (it’s no longer in reserve):\nWholly within your manifestation range and contesting one of your Manifestation markers, or wholly within your drop zone.\nIf it’s set up outside your drop zone or within control range of an enemy operative, give it an Engage order; otherwise, give it an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly). Then, remove one of your Manifestation markers (it must be the one within that operative’s control range, unless that operative was set up wholly within your drop zone), then continue its activation as normal.\nYou cannot set up more than two operatives per turning point as a result of this rule, and once you have done so expend all other friendly LEGION OF THE DAMNED operatives in reserve.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Pyromortis",
+        "zh": null
+      },
+      "text": {
+        "en": "Each friendly LEGION OF THE DAMNED operative has a PYROMORTIS level. The level is equal to the turning point number (to a maximum of 4). Each friendly LEGION OF THE DAMNED operative has additional rules determined by their PYROMORTIS level. These are cumulative, so if a friendly operative has a PYROMORTIS level of 3, it has the additional rules for levels 1 and 2 as well. A friendly LEGION OF THE DAMNED operative’s PYROMORTIS level cannot be higher than 4, and it cannot be increased by more than 1 higher than the turning point number.\nPYROMORTIS\nLEVEL\nADDITIONAL RULES\n1\nNone.\n2\nThis operative’s APL stat becomes 3 (any current and future changes are applied to this new stat).\nThis operative can counteract regardless of its order.\n3\nDuring this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol or boltgun must be selected for at least one of them.\n4\nAdd 1 to both Dmg stats of this operative’s weapons.\nAt the end of each activation/counteraction, if this operative incapacitated one or more operatives, it takes a dematerialise test. To do so, roll one D3 for each enemy operative it incapacitated during that activation/counteraction. If any result is a 1, do the following in order:PSYCHIC. Inflict D3 damage on each enemy operative visible to and within 2\" of this operative (roll separately for each).\nIncapacitate this operative.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DAMNATION BOLTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly LEGION OF THE DAMNED operative is shooting with a bolt pistol or boltgun, if its PYROMORTIS level is equal to or higher than the target’s APL stat, that friendly operative’s weapons have the Lethal 5+ weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The flaming bolts fired from the Legion’s guns burn through metal, flesh and – according to some Inquisitorial theories – the souls of their mortal targets.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "BURNING MALICE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "You gain a number of Malice points equal to the turning point number (to a maximum of 4). Whenever a friendly LEGION OF THE DAMNED operative is shooting against or fighting against an enemy operative, after you roll your attack dice, but before re-rolls, if the number of your successes is less than that friendly operative’s PYROMORTIS level, you can spend one of your Malice points to re-roll one of your attack dice. At the end of the turning point, discard your Malice points.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Each warrior of the Legion is a manifestation of vengeance, driven by white-hot fury and the desire to bring death to the Emperor’s foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "UNDYING REVENANTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "One friendly LEGION OF THE DAMNED operative can immediately regain up to x lost wounds. X is that operative’s PYROMORTIS level.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Simultaneously insubstantial and formidable, the ghostly forms of Legionnaires can absorb terrible punishment, repairing and reconstituting beneath a veil of shadow and flame.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SUPERNATURAL MIGHT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly LEGION OF THE DAMNED operative is fighting, add 1 to the Atk stat of its melee weapons (to a maximum of 5).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The revenant warriors of the Legion of the Damned possess unnatural might, ripping through their enemies with shocking violence.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "STRIKE FEAR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly LEGION OF THE DAMNED operative incapacitates an enemy operative. Select one other enemy operative visible to and within 3\" of that incapacitated enemy operative (or vice versa). Subtract 1 from that selected enemy operative’s APL stat until the end of its next activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Horrific spectres from beyond the realm of the living, the Legion of the Damned inspire in their enemies a paralysing fear.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ETERNAL MARTYRS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of a friendly LEGION OF THE DAMNED operative’s activation if it has an Engage order and didn’t fail a dematerialise test (Pyromortis faction rule, take that test first if relevant). Inflict D3 PSYCHIC damage on that friendly operative and each enemy operative visible to and within 2\" of it (roll separately for each).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Such is the depth of the Legion’s wrath that they will gladly accelerate their own fiery oblivion to bring death to the Emperor’s foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SPECTRAL FORMS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly LEGION OF THE DAMNED operative’s activation, when it performs an action in which it moves. Until the end of that action, subtract 2\" from its Move stat and that operative can move through parts of terrain features as if they weren’t there, but must end those moves in a location it can be placed.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "No barrier or blockade can stop the Legion’s advance. Their ghostly forms can even pass through fortress walls to hunt their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "THE EMPEROR’S WRATH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly LEGION OF THE DAMNED operative, if it’s shooting against, fighting against or retaliating against an enemy operative that’s within your territory. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if it’s an activation during which that friendly operative also materialised, its weapons have the Relentless weapon rule until the end of that sequence instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Those that despoil the Emperor’s realm must face His wrath.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "GHEIST SHELLS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of the action, that weapon has the Saturate and 1\" Devastating 1 weapon rules.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The projectiles fired by the Legion are hideously effective, melting through steel and exploding with even greater force than ordinary bolt rounds.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "IMPERIAL TAROT SCRYER",
+          "zh": null
+        },
+        "text": {
+          "en": "In the Ready step of each Strategy phase, roll three D6: if two or more results are the same, you gain 1CP. Then, if three results are the same, or once you’ve gained 2CP from this rule, you cannot use this rule for the rest of the battle.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Legion of the Damned appear to be bound closely to the Emperor’s Tarot. Any prediction made with those psychoactive crystal-wafers seems mirrored in the present, past and future of the Legion.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "GHOSTLY FLAMES",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when an enemy operative ends the Charge action with friendly LEGION OF THE DAMNED operatives within its control range, you can use this rule. If you do, inflict D3 damage on that enemy operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The fires wreathing each Legionnaire’s form sear any enemy who strays too close.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SEALS OF EXECRATION",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Affixed to the hellish figures of the Legion’s warriors are parchment tokens resembling the purity seals one might find on the living, yet their text reads maddening reminders of inescapable doom.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Manifestation marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Iron Halo token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vexilla Mortis token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Malice points",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gheist Shells token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Imperial Tarot Scryer token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Ghostly Flames token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Seals of Execration token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块或区块无条目 -> faq=[]",
+    "Legionnaire Incinerator 武器规则脚注: * Note that Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book)."
+  ]
+}

@@ -1,0 +1,1455 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "novitiates",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/novitiates",
+   "fetched": "2026-12-28",
+   "sha256_html": "4fd00c6e4883897bb15a831b56d105fdfcd85bb4628045a0ab0fc77f662f5df3",
+   "html_bytes": 1409622,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/novitiates/",
+   "fetched": "2026-12-28",
+   "sha256_html": "822f269b5e14c0ff4a3507a4ef53303f64a851b2e6338f0baaa08b7f31517db7",
+   "html_bytes": 217600,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Novitiates",
+  "zh": "见习修女"
+ },
+ "faction": {
+  "en": "Adepta Sororitas",
+  "zh": "修女会"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "novitiates:novitiate-superior",
+   "site_id": "novitiates:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Novitiate Superior",
+    "zh": "见习队长"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "LEADER",
+    "SUPERIOR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Relic bolt pistol",
+      "zh": "圣物爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Relic boltgun",
+      "zh": "圣物爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Inspirational Example",
+      "zh": "鼓舞人心的模范"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative incapacitates an enemy operative, you gain 1 Faith point, or 2 Faith points if that enemy operative had a Wounds stat of 12 or more. This rule has no effect when using the Glorious Martyrdom firefight ploy.",
+      "zh": "每当此特工使一名敌方特工残废时，你获得 1 点信仰点，或 2 点信仰点（若该敌方特工的耐伤为 12 或更高）。使用光荣殉教交战计谋时，此规则不生效。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-condemnor",
+   "site_id": "novitiates:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Novitiate Condemnor",
+    "zh": "见习降罪者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "CONDEMNOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Condemnor stakethrower",
+      "zh": "降罪者掷桩器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 2",
+      "Piercing Crits 1",
+      "Silent",
+      "Anti-PSYKER*"
+     ],
+     "rules_text": {
+      "en": "Devastating 2, Piercing Crits 1, Silent, Anti-PSYKER*",
+      "zh": "毁灭 2，穿刺暴击 1，安静，针对灵能者 *",
+      "en_wahapedia": "Devastating 2, Piercing Crits 1, Silent, Anti- PSYKER *"
+     },
+     "notes": [
+      "两源分歧：site＝[\"Devastating 2\", \"Piercing Crits 1\", \"Silent\", \"Anti- PSYKER *\"] ／ wahapedia＝[\"Devastating 2\", \"Piercing Crits 1\", \"Silent\", \"Anti-PSYKER*\"] ／ 依据＝site “Anti- PSYKER *” 是把脚注星号拆成了 “ *”（词中多空格＋星号脱离词尾），该规则不存在带数值的 “Anti-PSYKER 1” 写法，星号为脚注标记；wahapedia “Anti-PSYKER*” 保留了星号。与官方原文已核实的同类 site 星号错误（Concealed Position*、Torrent 0”*）同构。（裁定：取 wahapedia（主会话裁定）；采用值来自 wahapedia）",
+      "英文两源不一致（规则裁定取 wahapedia）：text.en 取 wahapedia 版，site 版另存 en_wahapedia。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Null rod",
+      "zh": "虚无权杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Anti-PSYKER*"
+     ],
+     "rules_text": {
+      "en": "Shock, Anti-PSYKER*",
+      "zh": "震荡，针对灵能者 *",
+      "en_wahapedia": "Shock, Anti- PSYKER *"
+     },
+     "notes": [
+      "两源分歧：site＝[\"Shock\", \"Anti- PSYKER *\"] ／ wahapedia＝[\"Shock\", \"Anti-PSYKER*\"] ／ 依据＝同上：site “Anti- PSYKER *” 为脚注星号拆分（“ *”），不存在数值型 “Anti-PSYKER 1” 写法；取 wahapedia “Anti-PSYKER*”。（裁定：取 wahapedia（主会话裁定）；采用值来自 wahapedia）",
+      "英文两源不一致（规则裁定取 wahapedia）：text.en 取 wahapedia 版，site 版另存 en_wahapedia。"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Null Rod",
+      "zh": "虚无权杖"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative: That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules. That operative cannot use PSYCHIC ranged weapons. PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
+      "zh": "灵能远程武器不能对这名特工造成伤害。对于灵能行动的效果，这名特工不能被选择，也绝不会被视为处于那些行动所需的距离之内。每当有一名特工处于这名特工 6\" 之内时：该特工不能执行灵能行动，也不能使用灵能附加规则。该特工不能使用灵能远程武器。灵能近战武器没有武器规则，且其 Dmg 属性不能高于 3/4。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Anti-PSYKER",
+      "zh": "* 针对灵能者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this weapon is being used against an operative that has the PSYKER keyword, add 1 to both Dmg stats of this weapon and it has the Lethal 5+ weapon rule.",
+      "zh": "每当此武器被用于对抗一名拥有灵能者关键词的特工时，此武器的两项 Dmg 属性均加 1，并且它具有致命 5+ 武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-dialogus",
+   "site_id": "novitiates:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Novitiate Dialogus",
+    "zh": "见习书记官"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "DIALOGUS"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Dialogus stave",
+      "zh": "书记官手杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Shock",
+      "zh": "震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "STIRRING RHETORIC",
+      "zh": "激励措辞"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly NOVITIATE operative visible to and within 6\" of this operative, or within 6\" of your Auto-broadcaster marker. Until the end of that operative’s next activation, add 1 to its APL stat (to a maximum of 3 after all APL stat changes have been totalled). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择另一名己方见习修女特工，该特工须对这名特工可见且位于其 6\" 之内，或位于你的自动广播器标记的 6\" 之内。直到该特工的下一次激活结束为止，其行动点数上限加 1（在所有行动点数上限变动结算完毕后，最大为 3）。只要处于一名敌方特工的控制范围内，这名特工便不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "AUTO-BROADCASTER",
+      "zh": "自动广播器"
+     },
+     "kind": "unique_action",
+     "ap_cost": 0,
+     "text": {
+      "en": "If your Auto-broadcaster marker isn’t in the killzone, place it within 8\" horizontally of this operative; otherwise, move your Auto-broadcaster marker up to 8\" horizontally. If this operative is removed from the killzone, remove your Auto-broadcaster marker from the killzone. Whenever an enemy operative within 3\" of your Auto-broadcaster marker is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "如果你的自动广播器标记不在杀戮区内，则将其放置在这名特工水平方向 8\" 以内的位置；否则，将你的自动广播器标记水平移动至多 8\"。如果这名特工被移出杀戮区，也将你的自动广播器标记从杀戮区移除。每当一名位于你的自动广播器标记 3\" 内的敌方特工正在射击、近战或反击时，你的对手不能重掷其攻击骰。只要处于一名敌方特工的控制范围内，这名特工便不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝0AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-duellist",
+   "site_id": "novitiates:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Novitiate Duellist",
+    "zh": "见习决斗者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "DUELLIST"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Duelling blades",
+      "zh": "决斗对剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Riposte *"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Riposte *",
+      "zh": "无休，反击 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Riposte",
+      "zh": "* 反击"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever you block with a critical success, you can also inflict damage equal to the weapon’s Critical Dmg stat on the enemy operative in that sequence.",
+      "zh": "每当你以关键成功进行格挡时，你还可以在该序列中对那名敌方特工造成等同于该武器暴击伤害的伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-exactor",
+   "site_id": "novitiates:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Novitiate Exactor",
+    "zh": "见习征收者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "EXACTOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Neural whips (ranged)",
+      "zh": "神经鞭（远程）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 3,
+     "rules": [
+      "Lethal 5+",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 3\", Lethal 5+, Stun",
+      "zh": "射程 3\"，致命 5+，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Neural whips (melee)",
+      "zh": "神经鞭（近战）"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Shock",
+      "zh": "致命 5+，震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "WHIP INTO FRENZY",
+      "zh": "鞭挞狂暴"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one other friendly NOVITIATE operative (excluding SUPERIOR) visible to and within 3\" of this operative that isn’t currently benefitting from the effects of this action. Until the end of that operative’s next activation, add 1 to its APL stat, add 1\" to its Move stat, and it can perform two Fight actions during its next activation. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择另一名己方见习修女特工（不包括长执）：该特工须对这名特工可见，位于其 3\" 之内，且当前并未受益于此行动的效果。直到该特工的下一次激活结束为止，其行动点数上限加 1，其移动加 1\"，并且它可以在下一次激活期间执行两次近战行动。只要处于一名敌方特工的控制范围内，这名特工便不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-hospitaller",
+   "site_id": "novitiates:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Novitiate Hospitaller",
+    "zh": "见习医疗官"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "MEDIC",
+    "HOSPITALLER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Surgical saw",
+      "zh": "手术工具"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Rending",
+      "zh": "致命 5+，撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Medic!",
+      "zh": "医疗兵!"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time during each turning point that another friendly NOVITIATE operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": "在每个转折点中，第一次有另一名己方见习修女特工将要残废，而该特工对这名特工可见且位于其 3\" 之内时，你可以使用此规则，前提是这名特工和那名特工均不处于敌方特工的控制范围内。若你这样做，那名己方特工不会残废，剩余 1 点耐伤，并且在该行动余下的时间内不能残废。该行动结束后，那名己方特工可以立即执行一次免费的冲刺行动，但其移动必须结束于这名特工的控制范围内。这名特工和那名特工的行动点数上限这一属性各减 1，直至它们各自的下一次激活结束；如果此规则是在那名己方特工的激活期间使用的，该激活结束。若这名特工已残废，或者该行动是射击行动且这名特工将成为主要目标或次要目标，则你不能使用此规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "CHIRURGEON’S TOOLS",
+      "zh": "手术工具"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly NOVITIATE operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于这名特工控制范围内的己方见习修女特工，使其恢复至多 2D3 点已失去的耐伤。该特工不能是此转折点期间曾被使用过医疗兵!规则的特工。只要处于一名敌方特工的控制范围内，这名特工便不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-militant",
+   "site_id": "novitiates:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Novitiate Militant",
+    "zh": "见习武装者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "MILITANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autogun",
+      "zh": "自动枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Novitiate blade",
+      "zh": "见习修女剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Militant Faith",
+      "zh": "武装信徒"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting, fighting or retaliating, if you use an ACT OF FAITH during that sequence and an enemy operative is incapacitated, the Faith points spent on that ACT OF FAITH are refunded. If you use the Icon of Faith equipment, Faith points are only refunded for one of those ACTS OF FAITH (your choice).",
+      "zh": "每当这名特工正在射击、近战或反击时，如果你在该序列中使用了一次信仰之举，且有一名敌方特工被残废，则用于该次信仰之举的信仰点数将会退还。如果你使用了信仰圣徽装备，则这些信仰之举中只有一项的信仰点数会被退还（由你选择）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-penitent",
+   "site_id": "novitiates:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Novitiate Penitent",
+    "zh": "见习赎罪者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "PENITENT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Penitent eviscerator",
+      "zh": "忏悔者开膛剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Zealous Rage *"
+     ],
+     "rules_text": {
+      "en": "Brutal, Zealous Rage *",
+      "zh": "残暴，热诚狂怒 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Zealous Rage",
+      "zh": "* 热诚狂怒"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting with this weapon, it has the Ceaseless weapon rule.",
+      "zh": "每当这名特工使用此武器进行近战时，此武器具有无休武器规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "Absolution Through Destruction",
+      "zh": "以毁灭换取赦免"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative performs the Fight action, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards. This takes precedence over action restrictions, and you cannot perform more than two Fight actions in succession as a result of this rule. If this operative is benefitting from the effects of the Whip Into Frenzy action (see EXACTOR), this applies to each of the Fight actions from those effects.",
+      "zh": "每当这名特工执行近战行动时，若其并未残废，则其可以在该行动结束后立即执行一次免费的近战行动。此规则优先级高于行动限制，并且作为此规则的结果，你不能连续执行超过两次近战行动。如果这名特工正受益于鞭挞狂暴行动的效果（见征收者），则此规则适用于这些效果中的每一次近战行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-preceptor",
+   "site_id": "novitiates:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Novitiate Preceptor",
+    "zh": "见习训导者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "PRECEPTOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Mace of the Righteous",
+      "zh": "正义钉头槌"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 5,
+     "damage_raw": "5/5",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Severe"
+     ],
+     "rules_text": {
+      "en": "Brutal, Severe",
+      "zh": "残暴，严重"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Unflinching Example",
+      "zh": "坚定楷模"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative incapacitates a ready enemy operative within its control range, you gain 1 Faith point, or 2 Faith points if that enemy operative had a Wounds stat of 12 or more.",
+      "zh": "每当这名特工在其控制范围内使一名就绪的敌方特工残废时，你获得 1 点信仰点数；如果那名敌方特工的耐伤为 12 或更高，则改为获得 2 点信仰点数。"
+     }
+    },
+    {
+     "name": {
+      "en": "Glorious Hymnal",
+      "zh": "光辉赞美诗"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "SUPPORT. Whenever a friendly NOVITIATE operative is within 3\" of this operative, that friendly operative’s weapons have the Severe weapon rule.",
+      "zh": "支援。每当一名己方见习修女特工位于这名特工 3\" 之内时，该己方特工的武器具有严重武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-pronatus",
+   "site_id": "novitiates:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Novitiate Pronatus",
+    "zh": "见习维控者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "PRONATUS"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Relic Seeker",
+      "zh": "圣物搜寻者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+      "zh": "此特工每次激活期间限一次，在执行拾取标识、放置标识或任务行动时，可少花 1 AP。"
+     }
+    },
+    {
+     "name": {
+      "en": "Divine Acquisition",
+      "zh": "获取圣物"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when this operative performs a mission action that requires it to control an objective or mission marker, you gain a number of Faith points equal to the turning point number.",
+      "zh": "每转折点一次，当此特工执行一项需要其控制目标标识或任务标识的任务行动时，你获得的信仰点数等同于转折点数值。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-purgatus",
+   "site_id": "novitiates:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Novitiate Purgatus",
+    "zh": "见习净化者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "PURGATUS"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Ministorum flamer",
+      "zh": "教廷火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Purge with Flame",
+      "zh": "火焰净化"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, you can use the inferno firefight ploy for 0CP if this is the specified friendly NOVITIATE operative.",
+      "zh": "每转折点一次，若此特工是指定的己方见习修女特工，你可以以 0CP 使用炼狱（inferno）交战计谋。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "novitiates:novitiate-reliquarius",
+   "site_id": "novitiates:11",
+   "ordinal": 11,
+   "name": {
+    "en": "Novitiate Reliquarius",
+    "zh": "见习掌圣者"
+   },
+   "keywords": [
+    "NOVITIATE",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "RELIQUARIUS"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 7,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定标识的控制权时，将此特工的行动点数上限视为高 1。注意，这并不是对此特工行动点数上限的改动，因此任何改动均与此累计。"
+     }
+    },
+    {
+     "name": {
+      "en": "RAISE ICON",
+      "zh": "高举圣徽"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "You gain 1 Faith point. If this operative controls an objective marker, you also gain a number of Faith points equal to the turning point number. This operative cannot perform this action more than once per turning point, and cannot perform it while within control range of an enemy operative.",
+      "zh": "你获得 1 点信仰点数。若此特工控制一个目标标识，你还获得等同于转折点数值的信仰点数。此特工在每个转折点不能执行此行动超过一次，且位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Acts of Faith",
+    "zh": "信仰之举"
+   },
+   "text": {
+    "en": "Such is the zeal of the Adepta Sororitas that in their presence the Emperor’s divine will is made manifest.\nIn the Ready step of each Strategy phase, you gain a number of Faith points equal to half the number of friendly NOVITIATE operatives that haven’t been incapacitated (rounding up). Whenever a friendly NOVITIATE operative is shooting, fighting or retaliating, or an operative is shooting it, in the Roll Attack Dice (or Roll Defence Dice step if an operative is shooting it), you can spend your Faith points to use one ACT OF FAITH. You cannot use more than one ACT OF FAITH per sequence, and their costs and effects are as follows:",
+    "zh": "修女会的热忱如此炽烈，以至于在她们面前，帝皇的神圣意志得以显现。\n在每个战略阶段的就绪步骤中，你获得等同于尚未残废的己方见习修女特工数量一半的信仰点数（向上取整）。每当一名己方见习修女特工正在射击、进行近战或反击，或一名特工正在射击它时，在掷攻击骰步骤（或者，若一名特工正在射击它，则为掷防御骰步骤）中，你可以花费信仰点数来使用一次信仰之举。每个序列中你不能使用超过一次信仰之举，其花费与效果如下：",
+    "en_wahapedia": "In the Ready step of each Strategy phase, you gain a number of Faith points equal to half the number of friendly NOVITIATE operatives that haven’t been incapacitated (rounding up). Whenever a friendly NOVITIATE operative is shooting, fighting or retaliating, or an operative is shooting it, in the Roll Attack Dice (or Roll Defence Dice step if an operative is shooting it), you can spend your Faith points to use one ACT OF FAITH. You cannot use more than one ACT OF FAITH per sequence, and their costs and effects are as follows:"
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "GUIDANCE 1 FAITH POINT",
+    "zh": "指引1点信仰点数"
+   },
+   "text": {
+    "en": "You can re-roll one of your dice.",
+    "zh": "你可以重掷你的一颗骰子。"
+   }
+  },
+  {
+   "name": {
+    "en": "BLESSING 2 FAITH POINTS",
+    "zh": "祝福2点信仰点数"
+   },
+   "text": {
+    "en": "You can retain one of your normal successes as a critical success instead.",
+    "zh": "你可以改为将一个普通成功保留为关键成功。"
+   }
+  },
+  {
+   "name": {
+    "en": "INTERVENTION 3 FAITH POINTS",
+    "zh": "干预3点信仰点数"
+   },
+   "text": {
+    "en": "You can retain one of your fails as a normal success instead of discarding it.",
+    "zh": "你可以将一个失败保留为普通成功，而不是将其弃置。"
+   }
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "ARDENT VENGEANCE",
+     "zh": "热诚复仇"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly NOVITIATE operative is shooting against, fighting against or retaliating against an expended enemy operative, that friendly operative’s weapons have the Punishing weapon rule.",
+     "zh": "每当一名己方见习修女特工对一名待机的敌方特工进行射击、近战或反击时，该己方特工的武器具有重击武器规则。"
+    },
+    "fluff": {
+     "en": "The heretic, the mutant, the alien: the Adepta Sororitas purge all with equal fervour.",
+     "zh": "异端、变种人、异形：修女会以同样的热忱净化这一切。"
+    }
+   },
+   {
+    "name": {
+     "en": "DEFENDERS OF THE FAITH",
+     "zh": "信仰守护者"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting against, fighting against or retaliating against a friendly NOVITIATE operative that contests an objective marker, in the Resolve Attack Dice step of that sequence, you can halve the damage inflicted (rounding up and to a minimum of 2) on that friendly operative from one success.",
+     "zh": "每当一名特工对一名正在争夺目标标识的己方见习修女特工进行射击、近战或反击时，在该序列的结算攻击骰步骤中，你可以使一次成功对该己方特工造成的伤害减半（向上取整，且最少为 2）。"
+    },
+    "fluff": {
+     "en": "All who aspire to join the ranks of the Orders Militant must endure trials of suffering. Faith lends these warriors great resilience.",
+     "zh": "所有渴望加入武装者修会行列的人，都必须经受苦难的考验。信仰赋予这些战士极大的坚韧。"
+    }
+   },
+   {
+    "name": {
+     "en": "BLESSED REJUVENATION",
+     "zh": "祝福治疗"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever you spend Faith points, at the end of that action, the friendly operative you spent them on can regain up to D3 lost wounds. Note this ploy has no effect if that friendly operative was incapacitated during that action, or if the ACT OF FAITH doesn’t cost any Faith points, e.g. Auto-chastisers equipment.",
+     "zh": "每当你花费信仰点数时，在该行动结束时，你为其花费这些点数的己方特工可以恢复至多 D3 点失去的伤势。注意，若该己方特工在该行动期间残废，或若该信仰之举不花费任何信仰点数，例如自动儆戒器装备，则此计谋没有效果。"
+    },
+    "fluff": {
+     "en": "A devout Sister Novitiate may draw upon the wellspring of her faith to salve mind, body and spirit.",
+     "zh": "虔诚的见习修女姐妹可以汲取其信仰的源泉，来抚慰心灵、肉体与灵魂。"
+    }
+   },
+   {
+    "name": {
+     "en": "RIGHTEOUS ADVANCE",
+     "zh": "正义前行"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Up to one third of the friendly NOVITIATE operatives in the killzone (rounding down, to a minimum of 1) can immediately perform a free Dash action in an order of your choice, but each that does so must end that move closer to its closest enemy operative, its closest objective marker or your opponent’s drop zone (you can choose separately for each). You cannot use this ploy during the first turning point.",
+     "zh": "在杀戮区中，至多三分之一的己方见习修女特工（向下取整，最少 1 名）可以立即各以你选择的命令执行一次免费的冲刺行动；但每名如此行动的特工都必须在该次移动结束时，更靠近其最近的敌方特工、其最近的目标标识或你对手的降落区（你可以为每名特工分别选择）。你不能在第一转折点期间使用此计谋。"
+    },
+    "fluff": {
+     "en": "Eager to prove themselves worthy, Sisters Novitiate hurl themselves into combat with scant regard for their own lives.",
+     "zh": "见习修女姐妹急于证明自己的价值，几乎不顾自身性命地投身战斗。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "GLORIOUS MARTYRDOM",
+     "zh": "光荣殉教"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly NOVITIATE operative is incapacitated, before it’s removed from the killzone. For each enemy operative visible to and within 2\" of it, you gain 1 Faith point and inflict D3 damage on that enemy operative (roll separately for each).",
+     "zh": "当一名己方见习修女特工陷入残废时，在其被移出杀戮区之前使用此交战计谋。对于每一个对其可见且位于其 2\" 以内的敌方特工，你获得 1 点信仰点，并对该敌方特工造成 D3 伤害（各次分别掷骰）。"
+    },
+    "fluff": {
+     "en": "There is no greater honour than to die in service of the Emperor. Such a glorious end provides inspiration to those who witness it.",
+     "zh": "没有什么荣誉能高于为帝皇效力而死。这般光荣的结局会鼓舞所有目睹它的人。"
+    }
+   },
+   {
+    "name": {
+     "en": "BLAZING INFERNO",
+     "zh": "燃烧地狱火"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly NOVITIATE operative is shooting with a Ministorum flamer and you inflict damage with any critical successes. The target gains one of your Blaze tokens (if it doesn’t already have one). Whenever an operative that has one of your Blaze tokens is activated: Inflict D3 damage on it. Its controlling player can subtract 1 from that operative’s APL stat until the end of that activation to remove that token. Note that this must be done before that operative performs any actions during that activation.",
+     "zh": "当一名己方见习修女特工使用教廷火焰喷射器射击，且你以任意关键成功造成伤害时，使用此交战计谋。目标获得一个你的烈焰指示物（若其尚未拥有）。每当拥有一个你的烈焰指示物的特工被激活时：对其造成 D3 点伤害。其控制玩家可以从该特工的行动点数上限中减去 1，直到该次激活结束，以移除该指示物。注意，这必须在该特工于该次激活中执行任何行动之前完成。"
+    },
+    "fluff": {
+     "en": "The holy flamer is a potent instrument of the Emperor’s divine wrath. Heretic, witch, mutant or alien: none may hide from its searing wrath.",
+     "zh": "神圣的火焰喷射器是帝皇神圣怒火的有力工具。异端、女巫、变种人或异形：无人能躲过它灼热的怒火。"
+    }
+   },
+   {
+    "name": {
+     "en": "BLINDING AURA",
+     "zh": "耀眼光环"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative is performing the Shoot action and selects a friendly NOVITIATE operative as the valid target. Until the end of that activation / counteraction, while that friendly operative is more than 2\" from that enemy operative, your opponent cannot select it as a valid target. If there are no other valid targets that your opponent can select, that action ends (it’s not cancelled, so that operative has still performed it). Note this ploy has no effect if it’s not the selected operative, e.g. if it’s a secondary target from the Blast weapon rule.",
+     "zh": "当一名敌方特工正在执行射击行动并选择一名己方见习修女特工作为有效目标时，使用此交战计谋。直到该次激活／反制结束，只要该己方特工距该敌方特工超过 2\"，你的对手就不能将其选为有效目标。若你的对手没有其他可选的有效目标，该行动便会结束（它并未被取消，因此该特工仍已执行了此行动）。注意，若其并非被选中的特工，此计谋便无效，例如它是爆炸武器规则产生的次要目标时。",
+     "en_wahapedia": "Use this firefight ploy when an enemy operative is performing the Shoot action and selects a friendly NOVITIATE operative as the valid target. Until the end of that activation/counteraction, while that friendly operative is more than 2\" from that enemy operative, your opponent cannot select it as a valid target. If there are no other valid targets that your opponent can select, that action ends (it’s not cancelled, so that operative has still performed it). Note this ploy has no effect if it’s not the selected operative, e.g. if it’s a secondary target from the Blast weapon rule."
+    },
+    "fluff": {
+     "en": "Faith defies explanation. The most devout and righteous Sisters are said to manifest dazzling halos of light that blind the faithless.",
+     "zh": "信仰无法用常理解释。据说，最虔诚、最正直的修女会显现出耀眼的光环，使不信者目眩。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "GUIDED BY FAITH",
+     "zh": "信仰指引"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly NOVITIATE operative is performing the Shoot action and you’re selecting a ranged weapon. Until the end of that action, whenever that operative is shooting an operative within 6\" of it, that weapon has the Seek Light weapon rule.",
+     "zh": "当一名己方见习修女特工正在执行射击行动且你正在选择远程武器时，使用此交战计谋。直到该行动结束，每当该特工射击距其 6\" 以内的特工时，该武器便具有追踪轻型武器规则。"
+    },
+    "fluff": {
+     "en": "Whispering a prayer, a Sister Novitiate beseeches the God-Emperor to guide her aim that she may swiftly slay her foe.",
+     "zh": "一名见习修女低声祈祷，恳求神皇指引她的瞄准，使她能够迅速斩杀她的敌人。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "ICON OF FAITH",
+     "zh": "信仰圣徽"
+    },
+    "text": {
+     "en": "Once per turning point, you can use up to two ACTS OF FAITH during a sequence, but each one must be different. This takes precedence over the normal ACTS OF FAITH rules.",
+     "zh": "每个转折点一次，你在一个序列中最多可以使用两次信仰之举，但每次必须不同。本效果在规则优先级上优先于正常的信仰之举规则。"
+    },
+    "fluff": {
+     "en": "Holy icons of the Ecclesiarchy hold great significance to the Sisters who bear them, reinforcing their faith in the heart of battle.",
+     "zh": "教廷的圣徽对佩戴它们的修女而言意义重大，能在战斗正酣时坚定她们的信仰。"
+    }
+   },
+   {
+    "name": {
+     "en": "SANCTIFIED ROUNDS",
+     "zh": "圣化弹药"
+    },
+    "text": {
+     "en": "Whenever a friendly NOVITIATE operative is shooting with an autogun, autopistol, relic bolt pistol or relic boltgun, if you spend a Faith point, that weapon has the Piercing Crits 1 weapon rule until the end of that sequence.",
+     "zh": "每当一名己方见习修女特工使用自动枪、自动手枪、圣物爆矢手枪或圣物爆矢枪射击时，若你花费一点信仰点，该武器便具有关键穿刺 1 武器规则，直到该序列结束。"
+    },
+    "fluff": {
+     "en": "Anointed with the blood and tears of saints and blessed by high-ranking members of the clergy, this ammunition is anathema to the unholy.",
+     "zh": "这种弹药以圣人的鲜血与泪水涂圣，并蒙教会高阶神职人员的祝福，对不洁者而言乃是克星。"
+    }
+   },
+   {
+    "name": {
+     "en": "AUTO-CHASTISERS",
+     "zh": "自动儆戒器"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly NOVITIATE operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can inflict 1-3 damage on that friendly operative (but not enough to incapacitate it). If you do, you can use one ACT OF FAITH for free during that sequence with a Faith points cost no more than the damage you inflicted from this rule.",
+     "zh": "每个转折点一次，当一名己方见习修女特工正在射击、近战或反击时，在掷攻击骰步骤中，你可以对该己方特工造成 1-3 伤害（但不足以使其残废）。若你如此做，你可以在该序列中免费使用一次信仰之举，其信仰点数花费不得超过你以此规则造成的伤害。"
+    },
+    "fluff": {
+     "en": "These instruments of self-flagellation inflict blessed agonies upon the bearer, fanning the flames of their blazing zeal.",
+     "zh": "这些用于自我鞭笞的器具会给持有者带来蒙福的痛苦，煽旺其炽热虔诚的火焰。"
+    }
+   },
+   {
+    "name": {
+     "en": "HOLY EMBROCATIONS",
+     "zh": "神圣药膏"
+    },
+    "text": {
+     "en": "You can ignore any changes to the Move stat of friendly NOVITIATE operatives from being injured.",
+     "zh": "你可以无视己方见习修女特工因处于受创状态而对移动属性造成的任何变化。"
+    },
+    "fluff": {
+     "en": "Holy oils and salves dull the pain and focus the mind, enabling a Novitiate to shrug off wounds that would otherwise hobble them.",
+     "zh": "圣油与药膏能减轻痛楚、集中精神，使见习修女能够对原本会令她行动不便的伤痛置之不理。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Blaze Token",
+    "zh": "烈焰指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Divine Acquisition Token",
+    "zh": "获取圣物指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Whip Into Frenzy Token",
+    "zh": "鞭挞狂暴指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Icon of Faith Token",
+    "zh": "信仰圣徽指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Medic Token",
+    "zh": "医疗指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Auto-Chastisers Token",
+    "zh": "自动儆戒器指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Faith Points (Values 1 & 2)",
+    "zh": "信仰点数（数值 1 与 2）"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Auto-Broadcaster Marker",
+    "zh": "自动广播器标记"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 2／文本 2／条目 0 处分歧。"
+ ]
+}

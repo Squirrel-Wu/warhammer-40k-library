@@ -1,0 +1,1209 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "hernkyn-yaegir",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/hernkyn-yaegir",
+   "fetched": "2026-12-28",
+   "sha256_html": "53ea6ec6035c5abefbc04230d3006fd49d31dd023836efb36a7c17ef1fe813c7",
+   "html_bytes": 1397798,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/hernkyn-yaegir/",
+   "fetched": "2026-12-28",
+   "sha256_html": "8175d5e87875df1f1c70f7e9261c7454689453154c8371856181352d8e1b037e",
+   "html_bytes": 186401,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Hernkyn Yaegir",
+  "zh": "远行者猎手"
+ },
+ "faction": {
+  "en": "Leagues of Votann",
+  "zh": "沃坦联盟"
+ },
+ "grandFaction": {
+  "en": "Xenos",
+  "zh": "异形"
+ },
+ "season": "bheta-decima",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Infiltration",
+   "zh": "渗透"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "hernkyn-yaegir:yaegir-theyn",
+   "site_id": "hernkyn-yaegir:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Yaegir Theyn",
+    "zh": "猎手头领"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "LEADER",
+    "THEYN"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt revolver",
+      "zh": "爆矢左轮手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt shotgun (short range)",
+      "zh": "爆矢霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "射程 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt shotgun (long range)",
+      "zh": "爆矢霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma Knife",
+      "zh": "等离子匕首"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Veteran Adventurer",
+      "zh": "老练冒险家"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "In the Ready step of each Strategy phase after the first, if this operative is in the killzone and isn’t within control range of enemy operatives, you gain 1 Resourceful point.",
+      "zh": "在首个战略阶段之后的每个战略阶段的就绪步骤中，若此特工位于杀戮区内且不在敌方特工的控制范围内，你获得 1 点机敏点数。"
+     }
+    },
+    {
+     "name": {
+      "en": "Outright Conviction",
+      "zh": "坚定决心"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time this operative would be incapacitated during the battle, it’s not incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating).",
+      "zh": "在本场战斗中，此特工首次将要陷入残废时，它不会陷入残废，而是还剩 1 点生命值，并且在该行动的剩余时间内不能陷入残废。所有剩余的攻击骰均被弃掉（若此特工正在进行近战或反击，也包括你的攻击骰）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-bladekyn",
+   "site_id": "hernkyn-yaegir:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Yaegir Bladekyn",
+    "zh": "猎手尖刀士"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "BLADEKYN"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Throwing plasma knife",
+      "zh": "等离子飞刀"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 6,
+     "rules": [
+      "Lethal 5+",
+      "Limited 1",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Lethal 5+, Limited 1, Silent",
+      "zh": "射程 6\"，致命 5+，限量 1，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Dual plasma knives",
+      "zh": "等离子双刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Lethal 5+",
+      "zh": "无休，致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Stalker",
+      "zh": "潜行者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform the Charge action while it has a Conceal order.",
+      "zh": "此特工在拥有隐匿命令时可以执行冲锋行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "Irrepressible Hardiness",
+      "zh": "不屈不挠"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+      "zh": "若此特工在近战行动期间陷入残废，你可以在此特工被移出杀戮区之前，用你一个尚未结算的成功结果，对该序列中的敌方特工出击。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-bombast",
+   "site_id": "hernkyn-yaegir:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Yaegir Bombast",
+    "zh": "猎手噪枪士"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "BOMBAST"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Wroughtlock revolvers",
+      "zh": "撞锤左轮手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 9,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 9\", Ceaseless, Lethal 5+",
+      "zh": "射程 9\"，无休，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Wroughtlock Negotiation",
+      "zh": "撞锤交涉"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT. This operative can immediately perform a free Shoot action (you can change its order to Engage to do so).",
+      "zh": "战略计划。此特工可以立即执行一次免费的射击行动（为此你可以将其命令改为交战命令）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Brazen Killer",
+      "zh": "无耻杀手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative incapacitates an enemy operative with its wroughtlock revolvers, roll one D6 separately for each other enemy operative visible to and within 2\" of that enemy operative: if the result is higher than that other enemy operative’s APL stat, subtract 1 from its APL stat until the end of its next activation.",
+      "zh": "每当此特工用其撞锤左轮手枪使一名敌方特工陷入残废时，对每名对该敌方特工可见且位于其 2\" 内的其他敌方特工分别掷一颗 D6：若结果高于该另一名敌方特工的行动点数上限，则将其行动点数上限减 1，直到其下次激活结束。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-gunner",
+   "site_id": "hernkyn-yaegir:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Yaegir Gunner",
+    "zh": "猎手炮手"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "APM launcher (armour piercing)",
+      "zh": "APM发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Piercing 1",
+      "Bipod *"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Piercing 1, Bipod *",
+      "zh": "重型（仅限转移），穿刺 1，脚架 *"
+     }
+    },
+    {
+     "name": {
+      "en": "APM launcher (breaching)",
+      "zh": "APM发射器（破防）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Heavy (Reposition only)",
+      "Bipod *"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Heavy (Reposition only), Bipod *",
+      "zh": "爆破 2\"，重型（仅限转移），脚架 *"
+     }
+    },
+    {
+     "name": {
+      "en": "APM launcher (high explosive)",
+      "zh": "APM发射器（高爆）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 3\"",
+      "Heavy (Reposition only)",
+      "Bipod *"
+     ],
+     "rules_text": {
+      "en": "Blast 3\", Heavy (Reposition only), Bipod *",
+      "zh": "爆破 3\"，重型（仅限转移），脚架 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Bipod",
+      "zh": "*脚架"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting with this weapon, if it hasn’t moved during the activation, or if it’s a counteraction, this weapon has the Ceaseless weapon rule. Note this operative isn’t restricted from moving after shooting.",
+      "zh": "每当此特工使用此武器射击时，若其在本次激活期间没有移动，或者这是一次反制行动，则该武器具有无休武器规则。注意，此特工在射击后不受移动限制。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-ironbraek",
+   "site_id": "hernkyn-yaegir:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Yaegir Ironbraek",
+    "zh": "猎手碎铁者"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "IRONBRAEK"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt revolver",
+      "zh": "爆矢左轮手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Entrencher",
+      "zh": "建壕工具"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Minefield",
+      "zh": "地雷区"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You have five Minefield markers for the battle. On the reverse side, three of them are HY-Pex mines (see right) and two are blank. Set up all your Minefield markers as if they were one item of equipment. Each must be set up reverse-side down (their specifics aren’t revealed), more than 2\" from other markers, access points and Accessible terrain, and more than 6\" from your opponent’s drop zone and your other Minefield markers. Whenever this operative is readied, if it’s not within control range of enemy operatives, you can reset one of your flipped Minefield markers that’s within its control range (flip the marker back over again).",
+      "zh": "本场战斗中，你有五个地雷区标识。在背面，其中三个是海佩克斯地雷（见右侧），两个是空白。像布置一件装备那样布置你的所有地雷区标识。每个都必须背面朝下布置（其具体内容不会被揭示），与其他标识、出入口以及可穿越地形相距超过 2\"，且与对手的降落区及你的其他地雷区标识相距超过 6\"。每当该特工进入就绪状态时，若其不在敌方特工的控制范围内，你可以重置一个位于其控制范围内的已翻面的地雷区标识（将该标识重新翻回正面）。"
+     }
+    },
+    {
+     "name": {
+      "en": "HY-Pex Mines",
+      "zh": "海佩克斯地雷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever one of your reverse-side down Minefield markers is both within an enemy operative’s control range and not within a friendly HERNKYN YAEGIR operative’s control range, flip the marker over. If it’s a blank, there’s no effect. If it’s a HY-Pex mine, inflict 3 damage on that enemy operative and roll one D6: if the result is less than that enemy operative’s Save stat, inflict additional damage on it equal to the dice result; regardless of the result, if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Regardless, that marker isn’t removed.",
+      "zh": "每当你有一个背面朝下的地雷区标识同时位于敌方特工的控制范围内，且不在己方远行者猎手特工的控制范围内时，将该标识翻面。若它是空白，则没有效果。若它是海佩克斯地雷，则对该敌方特工造成 3 点伤害，并掷一枚 D6：若结果小于该敌方特工的豁免属性，则对其造成等同于骰子结果的额外伤害；无论结果如何，若其尚未残废，则结束其行动（若有），即使该行动的效应尚未执行完毕。若它无法放置，则将其移动最小距离以完成放置。无论如何，该标识都不会被移除。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-riflekyn",
+   "site_id": "hernkyn-yaegir:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Yaegir Riflekyn",
+    "zh": "猎手步枪士"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "RIFLEKYN"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Magna-coil rifle (concealed)",
+      "zh": "磁轨步枪（隐蔽）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy",
+      "Piercing 1",
+      "Silent",
+      "Concealed Position*"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy, Piercing 1, Silent, Concealed Position*",
+      "zh": "毁灭 3，重型，穿刺 1，安静，隐匿位置 *",
+      "en_wahapedia": "Devastating 3, Heavy, Piercing 1, Silent, Conceal ed Position *"
+     },
+     "notes": [
+      "两源分歧：site＝[\"Devastating 3\", \"Heavy\", \"Piercing 1\", \"Silent\", \"Conceal ed Position *\"] ／ wahapedia＝[\"Devastating 3\", \"Heavy\", \"Piercing 1\", \"Silent\", \"Concealed Position*\"] ／ 依据＝同上：官方原文规则名 “Concealed Position*” 无内部空格；site 版 “Conceal ed Position *” 为解析断词错误。（裁定：取 wahapedia；采用值来自 wahapedia）",
+      "英文两源不一致（规则裁定取 wahapedia）：text.en 取 wahapedia 版，site 版另存 en_wahapedia。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Magna-coil rifle (mobile)",
+      "zh": "磁轨步枪（机动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Heavy (Reposition only)",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Reposition only), Piercing 1",
+      "zh": "重型（仅限转移），穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Magna-coil rifle (stationary)",
+      "zh": "磁轨步枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy, Piercing 1",
+      "zh": "毁灭 3，重型，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Concealed Position",
+      "zh": "* 隐匿位置"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+      "zh": "该特工只能在战斗中首次执行射击行动时使用此武器。"
+     }
+    },
+    {
+     "name": {
+      "en": "Weavewërke Cloak",
+      "zh": "织锦披风"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "zh": "每当一名特工射击该特工时：忽略集中武器规则。若你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或改为将一个掩护豁免作为关键成功保留。此效果不与来自制高点地形的改良掩护豁免叠加。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-tracker",
+   "site_id": "hernkyn-yaegir:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Yaegir Tracker",
+    "zh": "猎手追踪士"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "TRACKER"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "SiNR handbow",
+      "zh": "SiNR手弩"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Silent",
+      "zh": "安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Throwing hatchet",
+      "zh": "飞斧"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 6,
+     "rules": [
+      "Limited 1",
+      "Rending",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Limited 1, Rending, Silent",
+      "zh": "射程 6\"，有限 1，撕裂，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Hatchet",
+      "zh": "手斧"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Pan Spectral Visor",
+      "zh": "多光谱目镜"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting an operative within 6\" of it: This operative’s weapons have the Seek Light weapon rule. That operative cannot be obscured.",
+      "zh": "每当此特工射击一名位于其 6\" 内的特工时：此特工的武器具有追踪轻型武器规则。被射击的那名特工无法被遮挡。"
+     }
+    },
+    {
+     "name": {
+      "en": "Tracker",
+      "zh": "追踪者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting against or fighting against an expended operative within 6\" of it, this operative’s weapons have the Punishing weapon rule.",
+      "zh": "每当该特工对位于其 6\" 内的一个待机特工进行射击或近战时，该特工的武器具有重击武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hernkyn-yaegir:yaegir-warrior",
+   "site_id": "hernkyn-yaegir:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Yaegir Warrior",
+    "zh": "猎手战士"
+   },
+   "keywords": [
+    "HERNKYN YAEGIR",
+    "LEAGUES OF VOTANN",
+    "WARRIOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt revolver",
+      "zh": "爆矢左轮手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt shotgun (short range)",
+      "zh": "爆矢霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "射程 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt shotgun (long range)",
+      "zh": "爆矢霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma Knife",
+      "zh": "等离子匕首"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Intrepid",
+      "zh": "无所畏惧"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever you spend a Resourceful point for this operative, the following take precedence: If you add 1 to its APL stat, it lasts until the start of its next activation instead. If it regains lost wounds, it regains up to 4 instead.",
+      "zh": "每当你为该特工花费一点机敏点数时，适用以下规则优先级：若你将其行动点数上限加 1，则该加值改为持续到其下次激活开始。若其恢复失去的伤势，则改为最多恢复 4 点。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Resourceful",
+    "zh": "机敏"
+   },
+   "text": {
+    "en": "Hernkyn Yaegirs are self-sufficiency specialists. They are also skilled warriors who, usually unsupported, embark upon missions equipped for countless contingencies. This allows them to adapt to hazardous environments and enemy actions with decisive speed.\nIn the Ready step of each Strategy phase after the first, you gain Resourceful points determined by the number of friendly HERNKYN YAEGIR operatives in the killzone that aren’t within control range of enemy operatives. At the end of each turning point, discard your Resourceful points.\nOPERATIVES RESOURCEFUL POINTS 5+ 2 1-4 1\nYou can spend 1 of your Resourceful points during each activation of each friendly HERNKYN YAEGIR operative to do one of the following:\n- Before or after it performs an action, if it’s not within control range of enemy operatives, you can use this rule. If you do, add 1 to that friendly operative’s APL stat until the end of its activation.\n- When it’s activated, if it’s not within control range of enemy operatives, it regains up to D3+1 lost wounds.",
+    "zh": "远行者猎手是自给自足方面的专家。他们也是技艺娴熟的战士，通常在无支援的情况下踏上任务，装备足以应对无数突发情况。这使他们能以果断的速度适应危险的环境和敌方的行动。\n在第一个战略阶段之后的每个战略阶段的就绪步骤中，你获得机敏点数，其数量由杀戮区内不在敌方特工控制范围内的己方远行者猎手特工数量决定。在每个转折点结束时，丢弃你的机敏点数。\n特工 机敏点数 5+ 2 1-4 1\n在每名己方远行者猎手特工的每次激活期间，你可以花费你的 1 点机敏点数，以执行以下一项：\n- 在其执行行动之前或之后，若其不在敌方特工的控制范围内，你可以使用此规则。若如此做，则该己方特工的行动点数上限加 1，直到其激活结束。\n- 当其被激活时，若其不在敌方特工的控制范围内，则其恢复至多 D3+1 点已失去的伤口。",
+    "en_wahapedia": "In the Ready step of each Strategy phase after the first, you gain Resourceful points determined by the number of friendly HERNKYN YAEGIR operatives in the killzone that aren’t within control range of enemy operatives. At the end of each turning point, discard your Resourceful points.\nOPERATIVES\nRESOURCEFUL POINTS\n5+\n2\n1-4\n1\nYou can spend 1 of your Resourceful points during each activation of each friendly HERNKYN YAEGIR operative to do one of the following:\nBefore or after it performs an action, if it’s not within control range of enemy operatives, you can use this rule. If you do, add 1 to that friendly operative’s APL stat until the end of its activation.\nWhen it’s activated, if it’s not within control range of enemy operatives, it regains up to D3+1 lost wounds."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Dauntless Explorers",
+    "zh": "无畏探险家"
+   },
+   "text": {
+    "en": "The first of their kindred to set foot on new worlds, Yaegirs are frequently deployed for extended periods and are experts in swiftly evaluating and exploiting their area of operations.\nSTRATEGIC GAMBIT in the first turning point. Each friendly HERNKYN YAEGIR operative wholly within your drop zone can immediately perform a free Reposition action. Each that does so must end that move wholly within 4\" of your drop zone.",
+    "zh": "远行者猎手是同族中首批踏上新世界的人，他们经常被长期派驻，并且是迅速评估和利用其作战区域的专家。\n在第一转折点使用战略计划。每名完全位于你的降落区内的己方远行者猎手特工都可以立即执行一次免费的转移行动。每名如此做的特工都必须在结束该次移动时完全位于你的降落区 4\" 以内。",
+    "en_wahapedia": "STRATEGIC GAMBIT in the first turning point. Each friendly HERNKYN YAEGIR operative wholly within your drop zone can immediately perform a free Reposition action. Each that does so must end that move wholly within 4\" of your drop zone."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "HIDDEN ENGAGEMENT",
+     "zh": "隐秘交战"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule. If one of its weapons already has Ceaseless, it has both Ceaseless and Balanced. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+     "zh": "每当一名己方远行者猎手特工进行射击时，若从目标的视角来看其拥有掩护，该己方特工的武器便具有无休武器规则。若其武器之一已经具有无休，则该武器同时具有无休与平衡。请注意，你的对手仍然决定此事的瞄准线（即，由其决定从其特工的底座上的哪一点引出瞄准线）。",
+     "en_wahapedia": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from)."
+    },
+    "fluff": {
+     "en": "Being experienced survivalists, Hernkyn Yaegirs are skilled hunters, well used to stalking and engaging their prey from the shadows.",
+     "zh": "作为经验丰富的求生专家，远行者猎手是技艺娴熟的猎手，惯于从阴影中潜行接近猎物并发起攻击。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "MASTERFUL BLADEWORK",
+     "zh": "娴熟刀法"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly HERNKYN YAEGIR operative is fighting, or has a Conceal order and is retaliating, add 1 to the Atk stat of its melee weapons (to a maximum of 4) and they have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+     "zh": "每当一名己方远行者猎手特工进行近战，或具有隐匿命令并正在反击时，使其近战武器的攻击属性加 1（上限为 4），并使这些武器具有平衡武器规则；若该武器已经具有该武器规则，则改为具有无休武器规则，而非平衡。"
+    },
+    "fluff": {
+     "en": "Yaegirs are extensively trained in the use of plasma knives and other close combat weapons, wielding them with ruthless precision.",
+     "zh": "远行者猎手接受过使用等离子匕首和其他近战武器的广泛训练，能以无情的精准度挥舞这些武器。"
+    }
+   },
+   {
+    "name": {
+     "en": "TOUGH SURVIVALISTS",
+     "zh": "坚毅求生家"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "The first time an attack dice inflicts damage on each friendly HERNKYN YAEGIR operative during the turning point in the Resolve Attack Dice step, you can halve that inflicted damage (rounding up, to a minimum of 2).",
+     "zh": "在每个转折点中，每名己方远行者猎手特工在结算攻击骰步骤首次受到攻击骰造成的伤害时，你可以将此次受到的伤害减半（向上取整，最低为 2）。"
+    },
+    "fluff": {
+     "en": "A lifetime of frontier exploration coupled with their kind’s natural fortitude renders Hernkyn Yaegirs highly resistant to injury.",
+     "zh": "一生的边疆探索经历，加上其种族与生俱来的坚毅，使远行者猎手对伤痛具有极强的抵抗力。"
+    }
+   },
+   {
+    "name": {
+     "en": "IN POSITION",
+     "zh": "各就各位"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly HERNKYN YAEGIR operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+     "zh": "每当一名己方远行者猎手特工具有隐匿命令并拥有掩护时，其不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但处于 2\" 以内的情况除外。"
+    },
+    "fluff": {
+     "en": "Hernkyn Yaegirs stalk their enemies with great patience, using the surrounding terrain to conceal themselves from prying eyes.",
+     "zh": "远行者猎手以极大的耐心潜行追踪敌人，利用周围的地形隐藏自己，避开窥探的目光。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "STURDY",
+     "zh": "坚韧"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an operative is shooting a friendly HERNKYN YAEGIR operative, when you collect your defence dice. Change the attacker’s retained critical successes to normal successes (any weapon rules they’ve already resolved aren’t affected, e.g. Piercing Crits).",
+     "zh": "当一名特工正在射击一名己方远行者猎手特工时，在你收集防御骰时使用此交战计谋。将攻击方保留的暴击成功改为普通成功（其已结算的任何武器规则不受影响，例如 Piercing Crits）。"
+    },
+    "fluff": {
+     "en": "Stocky and stalwart, Hernkyn Yaegirs grit their teeth and shrug off wounds that would fell other species.",
+     "zh": "远行者猎手身材敦实、性情坚毅，他们咬紧牙关，对足以放倒其他种族的伤痛也能泰然承受。"
+    }
+   },
+   {
+    "name": {
+     "en": "BONDS THAT BIND",
+     "zh": "羁绊稳固"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly HERNKYN YAEGIR operative is activated. Select one other ready friendly HERNKYN YAEGIR operative visible to and within 3\" of that operative. When that first friendly operative is expended, you can activate that other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal. Neither operative can be a BOMBAST operative if its Wroughtlock Negotiation STRATEGIC GAMBIT has been used this turning point.",
+     "zh": "当一名己方远行者猎手特工被激活时，使用此交战计谋。选择另一名就绪的己方远行者猎手特工，其必须对该特工可见且位于其 3\" 内。当那第一名己方特工待机时，你可以在对手激活之前激活那另一名己方特工。当那另一名特工待机时，对手随后照常激活。若其撞锤交涉战略计划在本转折点已被使用，则两名特工都不能是噪枪士特工。"
+    },
+    "fluff": {
+     "en": "Squads of Hernkyn Yaegirs are exceptionally close-knit and operate with instinctive coordination.",
+     "zh": "远行者猎手小队异常亲密团结，能以本能的默契协调行动。"
+    }
+   },
+   {
+    "name": {
+     "en": "NO KIN LEFT BEHIND",
+     "zh": "绝不抛弃"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly HERNKYN YAEGIR operative is incapacitated. Before that operative is removed from the killzone, remove your Fallen Kin marker from the killzone (if any), then place it within that operative’s control range. That operative is then removed from the killzone as normal. Whenever a friendly HERNKYN YAEGIR operative within 3\" of your Fallen Kin marker is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.",
+     "zh": "当一名己方远行者猎手特工残废时，使用此交战计谋。在该特工被移出杀戮区之前，将你的 Fallen Kin 标识从杀戮区中移除（若有），然后将其放置在该特工的控制范围内。随后该特工照常被移出杀戮区。每当一名位于你的 Fallen Kin 标识 3\" 内的己方远行者猎手特工进行射击、近战或反击时，在掷攻击骰步骤中，你可以保留一个自己的失败结果作为普通成功，而非将其丢弃；或者改为保留一个自己的普通成功作为关键成功。"
+    },
+    "fluff": {
+     "en": "All Kin desire to return to their Hold’s Ancestor Core upon their death. Hernkyn will fight tooth and nail to ensure that none of their fallen are left behind.",
+     "zh": "所有 Kin 都渴望在死后回归其 Hold 的 Ancestor Core。Hernkyn 会竭尽全力，确保绝不抛下任何一名阵亡的同胞。"
+    }
+   },
+   {
+    "name": {
+     "en": "STALWART DEFENCE",
+     "zh": "严密防御"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative ends the Charge action within control range of a friendly HERNKYN YAEGIR operative. Select one other friendly HERNKYN YAEGIR operative visible to and within 6\" of that friendly operative, but that isn’t itself within control range of enemy operatives. The selected operative can perform a free Shoot action. During that action: It can target that enemy operative even though it’s within control range of a friendly operative. You cannot select any other enemy operative as a valid target. You cannot select a frag or krak grenade, or a weapon with the Blast or x\" Devastating x weapon rule (i.e. Devastating with a distance). You cannot use this ploy during an activation in which you’ve interrupted with the Guard action (or vice versa).",
+     "zh": "当一名敌方特工在一名己方远行者猎手特工的控制范围内结束冲锋行动时，使用此交战计谋。选择另一名己方远行者猎手特工，其必须对该己方特工可见且位于其 6\" 内，但其本身不在敌方特工的控制范围内。被选中的特工可以执行一次免费的射击行动。在该行动期间：它可以选中那名敌方特工作为目标，即使该敌方特工位于一名己方特工的控制范围内。你不能选择任何其他敌方特工作为有效目标。你不能选择破片手雷或穿甲手雷，也不能选择具有爆炸或 x\" 毁灭x 武器规则的武器（即带有距离的毁灭）。在你曾以戒备行动进行打断的激活中，你不能使用此计谋（反之亦然）。"
+    },
+    "fluff": {
+     "en": "The Kin are steadfast and determined in defence. They maintain accurate and punishing fire even as their enemies close in.",
+     "zh": "Kin 在防御中坚定不移、决心十足。即使敌人逼近，他们仍能保持精准而猛烈的火力。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "PLASMA KNIVES",
+     "zh": "等离子匕首"
+    },
+    "text": {
+     "en": "Friendly HERNKYN YAEGIR operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version, and that weapon has the Balanced weapon rule for the battle. Plasma Knife NAME ATK HIT DMG Plasma Knife 3 4+ 3/5 WR Lethal 5+",
+     "zh": "己方远行者猎手特工拥有以下近战武器。注意，有些特工已经拥有此武器，但属性更好；在这种情况下，使用更好的版本，且该武器在本场战斗中具有平衡武器规则。等离子匕首 名称 攻击 命中 伤害 等离子匕首 3 4+ 3/5 武器规则 致命 5+"
+    },
+    "fluff": {
+     "en": "The superheated edge of a plasma knife can slice through several inches of solid metal. Armour and bone are no match for such a cutting edge.",
+     "zh": "等离子匕首过热的刃口能够切开数英寸厚的实心金属。无论是铠甲还是骨骼，都挡不住这样锋利的刃口。"
+    }
+   },
+   {
+    "name": {
+     "en": "STABILISED BOLT SHELLS",
+     "zh": "精准爆矢弹药"
+    },
+    "text": {
+     "en": "Up to twice per turning point, whenever a friendly HERNKYN YAEGIR operative is performing the Shoot action and you select a bolt shotgun (long range), you can use this rule. If you do, until the end of that action, improve the Hit stat of that weapon by 1 and add 1 to both of its Dmg stats, and that weapon has the Accurate 1 weapon rule.",
+     "zh": "每个转折点至多两次，每当一名己方远行者猎手特工执行射击行动且你选择爆矢霰弹枪（远距离）时，你可以使用此规则。若你如此做，则直到该行动结束，该武器的命中属性提升 1，且其两项伤害属性各加 1，该武器具有精准 1 武器规则。"
+    },
+    "fluff": {
+     "en": "Fitted with fin stabilisers, these specially crafted bolt shells are designed to enhance accuracy and lethality at extreme range.",
+     "zh": "这些特制的爆矢弹装有尾翼稳定器，旨在提升极远距离上的精准度与致命性。"
+    }
+   },
+   {
+    "name": {
+     "en": "FIRESTORM BOLT SHELLS",
+     "zh": "烈焰爆矢弹药"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly HERNKYN YAEGIR operative is performing the Shoot action and you select a bolt shotgun (short range), you can use this rule. If you do, until the end of that action, that weapon has the Blast 1\" weapon rule.",
+     "zh": "每个转折点一次，当一名己方远行者猎手特工执行射击行动且你选择爆矢霰弹枪（近距离）时，你可以使用此规则。若你如此做，则直到该行动结束，该武器具有爆破 1\" 武器规则。"
+    },
+    "fluff": {
+     "en": "These bolt rounds are packed with shrapnel and phosphor, detonating on impact and emitting a cloud of lethal burning shards.",
+     "zh": "这些爆矢弹内填满弹片与磷，撞击时引爆，并释放出一团致命的燃烧碎片。"
+    }
+   },
+   {
+    "name": {
+     "en": "KV-CERAMIDE UNDERSUIT",
+     "zh": "KV-陶钢防护服"
+    },
+    "text": {
+     "en": "Whenever an operative is shooting a friendly HERNKYN YAEGIR operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule, you can re-roll one of your defence dice. In addition, friendly HERNKYN YAEGIR operatives aren’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+     "zh": "每当一名特工射击一名己方远行者猎手特工时，若该序列中的远程武器具有爆破或洪流武器规则，你可以重掷你的一颗防御骰。此外，己方远行者猎手特工不受 x\" 毁灭x 武器规则影响（即带有距离的毁灭规则），除非他们是该序列中的目标。"
+    },
+    "fluff": {
+     "en": "Hernkyn Yaegirs ordinarily wear only light armour. These thin but resilient semi-ceramic undersuits provide the wearer with an additional layer of protection.",
+     "zh": "远行者猎手通常只穿轻甲。这些纤薄却坚韧的半陶防护服为穿着者提供额外一层防护。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Outright Conviction token",
+    "zh": "坚定决心指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Resourceful points (Values 1 & 2)",
+    "zh": "机敏点数（数值 1 与 2）"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "HY-Pex Mine marker",
+    "zh": "HY-Pex Mine 标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Throwing Plasma Knife token",
+    "zh": "等离子飞刀指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Fallen Kin marker",
+    "zh": "Fallen Kin 标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Stabilised Bolt Shells token",
+    "zh": "精准爆矢弹药指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Throwing Hatchet token",
+    "zh": "飞斧指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Minefield marker",
+    "zh": "地雷区标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Firestorm Bolt Shells token",
+    "zh": "烈焰爆矢弹药指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 0 处分歧。"
+ ]
+}

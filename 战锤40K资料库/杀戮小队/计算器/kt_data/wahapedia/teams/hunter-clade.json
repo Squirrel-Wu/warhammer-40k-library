@@ -1,0 +1,1924 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "hunter-clade",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/hunter-clade/",
+    "fetched": "2026-12-28",
+    "sha256_html": "e226863452a804cf78ba851eb4a78c56cbc432e5f4ed382f441e0f373b732be9",
+    "html_bytes": 310909,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Hunter Clade",
+    "zh": null
+  },
+  "faction": {
+    "en": "Adeptus Mechanicus",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "hunter-clade:sicarian-ruststalker-princeps",
+      "ordinal": 0,
+      "name": {
+        "en": "Sicarian Ruststalker Princeps",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SICARIAN",
+        "RUSTSTALKER",
+        "PRINCEPS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Chordclaw & transonic blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Balanced, Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of Destruction",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly HUNTER CLADE RUSTSTALKER operative within 3\" of this operative is fighting, the first time you strike with a critical success during that sequence, inflict 1 additional damage.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Wasteland Stalker",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:sicarian-infiltrator-princeps",
+      "ordinal": 1,
+      "name": {
+        "en": "Sicarian Infiltrator Princeps",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SICARIAN",
+        "INFILTRATOR",
+        "PRINCEPS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flechette blaster",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stubcarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of Shroudpsalm",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly HUNTER CLADE INFILTRATOR operative is within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-ranger-alpha",
+      "ordinal": 2,
+      "name": {
+        "en": "Skitarii Ranger Alpha",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SKITARII",
+        "RANGER",
+        "ALPHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Master-crafted radium pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Balanced, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Phosphor blast pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Arc maul",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of Elimination",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly HUNTER CLADE RANGER operative is within 3\" of this operative, that friendly operative’s ranged weapons have the Punishing weapon rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-vanguard-alpha",
+      "ordinal": 3,
+      "name": {
+        "en": "Skitarii Vanguard Alpha",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SKITARII",
+        "VANGUARD",
+        "ALPHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Master-crafted radium pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Balanced, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Phosphor blast pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Arc maul",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of the Glow",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 3\" of this operative, if it’s under the effects of the Rad-Saturation rule, also subtract 1 from the Atk stat of that enemy operative’s weapons.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:sicarian-infiltrator-warrior",
+      "ordinal": 4,
+      "name": {
+        "en": "Sicarian Infiltrator Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SICARIAN",
+        "INFILTRATOR",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flechette blaster",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stubcarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "hunter-clade:sicarian-ruststalker-warrior",
+      "ordinal": 5,
+      "name": {
+        "en": "Sicarian Ruststalker Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SICARIAN",
+        "RUSTSTALKER",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Chordclaw & transonic razor",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Transonic blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Wasteland Stalker",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-ranger-diktat",
+      "ordinal": 6,
+      "name": {
+        "en": "Skitarii Ranger Diktat",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "DIKTAT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly HUNTER CLADE operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-ranger-gunner",
+      "ordinal": 7,
+      "name": {
+        "en": "Skitarii Ranger Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy (Dash only), Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Piercing 1, Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-ranger-surveyor",
+      "ordinal": 8,
+      "name": {
+        "en": "Skitarii Ranger Surveyor",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "SURVEYOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-ranger-warrior",
+      "ordinal": 9,
+      "name": {
+        "en": "Skitarii Ranger Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-vanguard-diktat",
+      "ordinal": 10,
+      "name": {
+        "en": "Skitarii Vanguard Diktat",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "DIKTAT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly HUNTER CLADE operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-vanguard-gunner",
+      "ordinal": 11,
+      "name": {
+        "en": "Skitarii Vanguard Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy (Dash only), Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Piercing 1, Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-vanguard-surveyor",
+      "ordinal": 12,
+      "name": {
+        "en": "Skitarii Vanguard Surveyor",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "SURVEYOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:skitarii-vanguard-warrior",
+      "ordinal": 13,
+      "name": {
+        "en": "Skitarii Vanguard Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Doctrina Imperatives",
+        "zh": null
+      },
+      "text": {
+        "en": "At the end of the Select Operatives step, select one DOCTRINA IMPERATIVE to be a Primary Mode for your kill team until the end of the battle (note that selecting a Primary Mode doesn’t automatically give you the effects of that DOCTRINA IMPERATIVE for the battle; you must still select it as a STRATEGIC GAMBIT, as below).\nSTRATEGIC GAMBIT. Select one DOCTRINA IMPERATIVE for friendly HUNTER CLADE operatives to have until the Ready step of the next Strategy phase. Each DOCTRINA IMPERATIVE has both an Optimisation and a Deprecation rule. Both are in effect while your kill team has that DOCTRINA IMPERATIVE. Once per battle, when you select the DOCTRINA IMPERATIVE that’s your kill team’s Primary Mode, you can ignore its Deprecation rule.\nProtector Imperative\nOptimisation: Friendly HUNTER CLADE operatives’ ranged weapons have the Ceaseless weapon rule.\nDeprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives’ melee weapons by 1. This isn’t cumulative with being injured.\nConqueror Imperative\nOptimisation: Friendly HUNTER CLADE operatives’ melee weapons have the Ceaseless weapon rule.\nDeprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives’ ranged weapons by 1. This isn’t cumulative with being injured.\nBulwark Imperative\nOptimisation: Normal Dmg of 3 or more inflicts 1 less damage on friendly HUNTER CLADE operatives.\nDeprecation: Subtract 1\" from the Move stat of friendly HUNTER CLADE operatives.\nAggressor Imperative\nOptimisation: Add 1\" to the Move stat of friendly HUNTER CLADE operatives.\nDeprecation: Worsen the Save stat of friendly HUNTER CLADE operatives by 1.\nNeutral Imperative\nOptimisation: None.\nDeprecation: None.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DEBILITATING IRRADIATION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly HUNTER CLADE VANGUARD operative, if that enemy operative is under the effects of the Rad-Saturation rule (see VANGUARD operatives), subtract 1 from the Normal Dmg stat of its weapons (to a minimum of 3).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Skitarii Vanguard push forward, shrouded in clouds of radiation. Those caught in this lethal miasma find their combat abilities greatly degraded.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "NEUROSTATIC INTERFERENCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative within 6\" of a friendly HUNTER CLADE INFILTRATOR operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Sicarian Infiltrators confound their foes by emitting hissing static and electromagnetic pulses that cloud minds and interfere with vox-networks.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SCOUTING PROTOCOL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly HUNTER CLADE RANGER operative that has a Conceal order and is more than 6\" from enemy operatives can immediately perform a free Dash action in an order of your choice. You cannot use this ploy during the first turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Operating as advanced scouts, Skitarii Rangers avoid close combat, darting from cover to cover to evade the attention of their enemies.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ACCELERANT AGENTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "During each friendly HUNTER CLADE RUSTSTALKER operative’s activation, it can perform two Fight actions, and one of them can be free.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Sicarian Ruststalkers are flooded with aggressioninducing binharic code, inciting within them a lust for violence and enabling them to strike with blinding speed and nightmarish force.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "CONTROL EDICT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate a friendly operative. Select one friendly HUNTER CLADE LEADER operative and one other ready friendly HUNTER CLADE operative visible to and within 3\" of that LEADER operative; activate one of them as normal. When that first friendly operative you activate is expended, you can activate the other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal. Whenever you use this ploy, you cannot select more than one HUNTER CLADE SICARIAN operative.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The leader of a Hunter Clade assumes partial control of another member of their kill team, coordinating precision strikes with the nearby operative.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SCRAPCODE OVERLOAD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly HUNTER CLADE INFILTRATOR operative is activated. Alternatively, use this firefight ploy when a friendly HUNTER CLADE INFILTRATOR operative, or an enemy operative within 3\" of that friendly operative, would perform the Pick Up Marker or a mission action (excluding Breach and Operate Hatch). Until the start of that friendly operative’s next activation, whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of that friendly operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this, and this can change control of a marker before performing the action.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Hunter Clade’s Infiltrator releases an enormous bombardment of static and scrapcode that disrupts communication channels, reduces enemy coordination and allows the kill team to seize objectives and materiel from under their foe's nose.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "COMMAND OVERRIDE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you activate a friendly HUNTER CLADE operative. Select a DOCTRINA IMPERATIVE for that operative to have instead of its current one (if any) until the Ready step of the next Strategy phase.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "By activating command overrides, the imperatives of individual operatives can be altered in response to evershifting mission parameters.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "OMNISSIAH’S IMPERATIVE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly HUNTER CLADE operative’s activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows: Protector: This operative’s ranged weapons have the Severe weapon rule. Conqueror: Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent). Bulwark: Improve this operative’s Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative’s Save stat is changed immediately (this takes precedence over the core rules). Aggressor: You can ignore the first vertical distance of 2\" this operative moves during one climb up. Neutral: None. Note that you can use this ploy after rolling attack or defence dice for this operative, or before or after retaining or re-rolling those dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The most extreme form of doctrina imperative, this protocol pushes an operative’s wiring beyond safe limits, providing additional combat power at the cost of burned circuitry and charred flesh.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "RAD BOMBARDMENT",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle STRATEGIC GAMBIT in any turning point after the first. Select one objective marker or your opponent’s drop zone. Roll one D6 separately for each enemy operative within control range of that selected objective marker or within that drop zone, and subtract 1 if any part of that enemy operative’s base is underneath Vantage terrain: on a 4+, subtract 1 from that operative’s APL stat until the end of its next activation; on a 6, also inflict D3 damage on it (roll separately for each).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "With a short binharic transmission, the Hunter Clade call down a radioactive bombardment. Mortar rounds rain down, emitting swathes of irradiating energy that flush the enemy from cover or force them to retreat from critical objectives.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "REDUNDANCY SYSTEMS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly HUNTER CLADE operative is activated, if it’s not within control range of enemy operatives, you can use this rule. If you do, that friendly operative regains up to D3+2 lost wounds.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Expected to operate behind enemy lines for extended periods, Hunter Clade operatives are often upgraded with redundancy augmetics such as backup lungs and emergency blood packs, ensuring that they remain capable of functioning even after suffering terrible damage.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "REFRACTOR FIELD",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly HUNTER CLADE operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "A miniaturised shield generator given to key warriors of the Adeptus Mechanicus, this device projects a barrier of energy that deflects shots and preserves the machine form of the bearer.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "EXTREMIS MIND-LINK",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, you can use the Control Edict firefight ploy for 0CP, but instead of activating the selected friendly operatives in succession, activate them at the same time. Complete their activations action by action in any order.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "This technology allows Hunter Clade leaders to retain close control over their Skitarii and Sicarian soldiers. In turn, the soldiery see the mind-link as a blessed thing, for the edicts transmitted to them are surely the will of the Omnissiah.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [],
+  "faq": [
+    {
+      "q": {
+        "en": "How should the movement for a GUNNER with a transuranic arquebus (60x35mm base) be measured if that operative rotates during a movement?",
+        "zh": null
+      },
+      "a": {
+        "en": "No part of its base can move more than the permitted distance, so if it rotates, include the distance it rotates while measuring. For example, if the operative can move 6\" and the front of its base has done so, but the back of the base has rotated 90° in the process, this will have caused the back of the base to move more than 6\", which is more than the permitted distance.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,1514 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "angel-of-death",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/angel-of-death",
+   "fetched": "2026-12-28",
+   "sha256_html": "c5d286ff65169c6a56fdc873e99d9718aba3c69eb74c4c10fa0ca56f56700d77",
+   "html_bytes": 1397125,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/angel-of-death/",
+   "fetched": "2026-12-28",
+   "sha256_html": "e0e7e74af082e42354d3a503042fc4177c142c12ef15a7a6e37ad2cbddce5810",
+   "html_bytes": 227607,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Angel of Death",
+  "zh": "死亡天使"
+ },
+ "faction": {
+  "en": "Space Marines",
+  "zh": "星际战士"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "volkus",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "angel-of-death:space-marine-captain",
+   "site_id": "angel-of-death:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Space Marine Captain",
+    "zh": "星际战士连长"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "LEADER",
+    "SPACE MARINE CAPTAIN"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "范围8\"，穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "范围8\"，过热，致命5+，穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Power fist",
+      "zh": "动力拳"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Heroic Leader",
+      "zh": "英勇领袖"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, you can do one of the following: Use a firefight ploy for 0CP if this is the specified ANGEL OF DEATH operative (excluding Command Re-roll). Use the Combat Doctrine strategy ploy when you activate a friendly ANGEL OF DEATH operative if this operative is in the killzone and isn’t within control range of enemy operatives (pay its CP cost as normal). Note that you cannot do so if you’ve already used that ploy during this turning point. Use the Adjust Doctrine firefight ploy for 0CP if this operative is in the killzone and isn’t within control range of enemy operatives.",
+      "zh": "每转折点一次，你可以执行以下一项：若此特工是指定的死亡天使特工，你可以 0CP 使用一项交战计谋（不包括指挥重掷）。当你激活一名友方死亡天使特工时，若此特工（即拥有此规则的特工）位于杀戮区内，且不在敌方特工的控制范围内，你可以使用战斗条令战略计谋（照常支付其 CP 费用）。注意，如果你在本转折点期间已经使用过该计谋，则不能这样做。若此特工（即拥有此规则的特工）位于杀戮区内，且不在敌方特工的控制范围内，你可以 0CP 使用调整条令交战计谋。"
+     }
+    },
+    {
+     "name": {
+      "en": "Iron Halo",
+      "zh": "钢铁光环"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "zh": "每场战斗一次，当一颗攻击骰对此特工造成常规伤害时，你可以无视该次造成的伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angel-of-death:assault-intercessor-sergeant",
+   "site_id": "angel-of-death:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Assault Intercessor Sergeant",
+    "zh": "突击仲裁者军士"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "LEADER",
+    "ASSAULT INTERCESSOR",
+    "SERGEANT"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hand flamer",
+      "zh": "喷火手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Saturate",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Saturate, Torrent 1\"",
+      "zh": "范围6\"，集中，洪流1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolt pistol",
+      "zh": "重型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing Crits 1",
+      "zh": "范围8\"，关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "范围8\"，穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "范围8\"，过热，致命5+，穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power fist",
+      "zh": "动力拳"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Thunder hammer",
+      "zh": "雷霆锤"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Shock, Stun",
+      "zh": "震荡，晕眩"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Doctrine Warfare",
+      "zh": "条令战争"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can do each of the following once per battle: Whenever you would use the Combat Doctrine strategy ploy and then select Assault, if this operative is in the killzone, it costs you 0CP. Whenever you would use the Combat Doctrine strategy ploy and then select Tactical, if this operative is in the killzone, it costs you 0CP.",
+      "zh": "以下每项你每场战斗各可执行一次：每当你使用战斗条令战略计谋并随后选择突击时，若该特工位于杀戮区内，则你只需支付 0CP。每当你使用战斗条令战略计谋并随后选择战术时，若该特工位于杀戮区内，则你只需支付 0CP。",
+      "en_wahapedia": "You can do each of the following once per battle: When you would use the Combat Doctrine strategy ploy and then select Assault, if this operative is in the killzone, it costs you 0CP. When you would use the Combat Doctrine strategy ploy and then select Tactical, if this operative is in the killzone, it costs you 0CP."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Chapter Veteran",
+      "zh": "战团老兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "At the end of the Select Operatives step, if this operative is selected for deployment, select one additional CHAPTER TACTIC for it to have for the battle. Unlike primary and secondary CHAPTER TACTICS, you don’t have to select the same one for each battle in a campaign or tournament.",
+      "zh": "在选择特工步骤结束时，若该特工被选中部署，则额外选择一个战团战术，令其在本场战斗中获得该战术。与主要战团战术和次要战团战术不同，你不必在战役或锦标赛的每场战斗中为其选择同一个战团战术。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angel-of-death:intercessor-sergeant",
+   "site_id": "angel-of-death:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Intercessor Sergeant",
+    "zh": "仲裁者军士"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "LEADER",
+    "INTERCESSOR",
+    "SERGEANT"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Auto bolt rifle",
+      "zh": "自动爆矢步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Torrent 1\"",
+      "zh": "洪流1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt rifle",
+      "zh": "爆矢步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Stalker bolt rifle (heavy)",
+      "zh": "追猎者爆矢步枪（重型）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Lethal 5+",
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Lethal 5+, Piercing Crits 1",
+      "zh": "重型(仅限冲刺)，致命5+，关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Stalker bolt rifle (mobile)",
+      "zh": "追猎者爆矢步枪（机动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power fist",
+      "zh": "动力拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Brutal",
+      "zh": "残暴"
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Thunder hammer",
+      "zh": "雷霆锤"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Shock, Stun",
+      "zh": "震荡，晕眩"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Doctrine Warfare",
+      "zh": "条令战争"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can do each of the following once per battle: Whenever you would use the Combat Doctrine strategy ploy and then select Devastator, if this operative is in the killzone, it costs you 0CP. Whenever you would use the Combat Doctrine strategy ploy and then select Tactical, if this operative is in the killzone, it costs you 0CP.",
+      "zh": "每场战斗一次，你可以执行以下每一项：每当你将要使用战斗条令战略计谋并随后选择毁灭者时，若此特工位于杀戮区内，该计谋花费你 0CP。每当你将要使用战斗条令战略计谋并随后选择战术时，若此特工位于杀戮区内，该计谋花费你 0CP。",
+      "en_wahapedia": "You can do each of the following once per battle: When you would use the Combat Doctrine strategy ploy and then select Devastator, if this operative is in the killzone, it costs you 0CP. When you would use the Combat Doctrine strategy ploy and then select Tactical, if this operative is in the killzone, it costs you 0CP."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Chapter Veteran",
+      "zh": "战团老兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "At the end of the Select Operatives step, if this operative is selected for deployment, select one additional CHAPTER TACTIC for it to have for the battle. Unlike primary and secondary CHAPTER TACTICS, you don’t have to select the same one for each battle in a campaign or tournament.",
+      "zh": "在选择特工步骤结束时，若该特工被选中部署，则额外选择一个战团战术，令其在本场战斗中获得该战术。与主要战团战术和次要战团战术不同，你不必在战役或锦标赛的每场战斗中为其选择同一个战团战术。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angel-of-death:assault-intercessor-grenadier",
+   "site_id": "angel-of-death:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Assault Intercessor Grenadier",
+    "zh": "突击仲裁者掷弹兵"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "ASSAULT INTERCESSOR",
+    "GRENADIER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Heavy bolt pistol",
+      "zh": "重型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing Crits 1",
+      "zh": "范围8\"，关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Grenadier",
+      "zh": "掷弹兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can use frag and krak grenade s (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "zh": "此特工可以使用破片手雷和穿甲手雷（见通用装备）。如此做不计入你所拥有的任何有限使用次数（即，如果你还从装备中为其他特工选择了那些手雷）。每当它如此做时，该武器的命中属性提高 1。",
+      "en_wahapedia": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angel-of-death:assault-intercessor-warrior",
+   "site_id": "angel-of-death:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Assault Intercessor Warrior",
+    "zh": "突击仲裁者战士"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "ASSAULT INTERCESSOR",
+    "WARRIOR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Heavy bolt pistol",
+      "zh": "重型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing Crits 1",
+      "zh": "范围8\"，关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "angel-of-death:heavy-intercessor-gunner",
+   "site_id": "angel-of-death:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Heavy Intercessor Gunner",
+    "zh": "重装仲裁者炮手"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "HEAVY INTERCESSOR",
+    "GUNNER"
+   ],
+   "apl": 3,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 18,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (focused)",
+      "zh": "重型爆矢枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy bolter (sweeping)",
+      "zh": "重型爆矢枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1, Torrent 1\"",
+      "zh": "关键穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "angel-of-death:intercessor-gunner",
+   "site_id": "angel-of-death:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Intercessor Gunner",
+    "zh": "仲裁者炮手"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "INTERCESSOR",
+    "GUNNER"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Auto bolt rifle",
+      "zh": "自动爆矢步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Torrent 1\"",
+      "zh": "洪流1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Auxiliary grenade launcher (frag)",
+      "zh": "下挂榴弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 2\""
+     ],
+     "rules_text": {
+      "en": "Blast 2\"",
+      "zh": "爆炸 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Auxiliary grenade launcher (krak)",
+      "zh": "下挂榴弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt rifle",
+      "zh": "爆矢步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Stalker bolt rifle (heavy)",
+      "zh": "追猎者爆矢步枪（重型）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Lethal 5+",
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Lethal 5+, Piercing Crits 1",
+      "zh": "重型(仅限冲刺)，致命5+，关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Stalker bolt rifle (mobile)",
+      "zh": "追猎者爆矢步枪（机动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "angel-of-death:intercessor-warrior",
+   "site_id": "angel-of-death:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Intercessor Warrior",
+    "zh": "仲裁者战士"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "INTERCESSOR",
+    "WARRIOR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Auto bolt rifle",
+      "zh": "自动爆矢步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Torrent 1\"",
+      "zh": "洪流1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt rifle",
+      "zh": "爆矢步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Stalker bolt rifle (heavy)",
+      "zh": "追猎者爆矢步枪（重型）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Lethal 5+",
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Lethal 5+, Piercing Crits 1",
+      "zh": "重型(仅限冲刺)，致命5+，关键穿刺1"
+     }
+    },
+    {
+     "name": {
+      "en": "Stalker bolt rifle (mobile)",
+      "zh": "追猎者爆矢步枪（机动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "angel-of-death:eliminator-sniper",
+   "site_id": "angel-of-death:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Eliminator Sniper",
+    "zh": "歼灭者狙击手"
+   },
+   "keywords": [
+    "ANGEL OF DEATH",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "ELIMINATOR",
+    "SNIPER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 12,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt sniper rifle (executioner)",
+      "zh": "爆矢狙击步枪（处刑者）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Saturate",
+      "Seek Light",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Saturate, Seek Light, Silent",
+      "zh": "重型(仅限冲刺)，集中，追踪轻型，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt sniper rifle (hyperfrag)",
+      "zh": "爆矢狙击步枪（超级破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 1\"",
+      "Heavy (Dash only)",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Blast 1\", Heavy (Dash only), Silent",
+      "zh": "爆炸 1\"，重型(仅限冲刺)，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt sniper rifle (mortis)",
+      "zh": "爆矢狙击步枪（致死）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy (Dash only)",
+      "Piercing 1",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy (Dash only), Piercing 1, Silent",
+      "zh": "毁灭 3，重型(仅限冲刺)，穿刺 1，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Camo Cloak",
+      "zh": "迷彩斗篷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative is shooting this operative, ignore the Saturate weapon rule. This operative has the Stealthy CHAPTER TACTIC. If you selected that CHAPTER TACTIC, you can do both of its options (i.e. retain two cover saves – one normal and one critical success).",
+      "zh": "每当一名特工射击此特工时，忽略集中武器规则。此特工具有潜行战团战术。如果你选择了该战团战术，你可以同时执行它的两个选项（即保留两个掩护豁免——一个普通成功和一个关键成功）。"
+     }
+    },
+    {
+     "name": {
+      "en": "OPTICS",
+      "zh": "瞄准"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "直到此特工下次激活开始为止，每当它进行射击时，敌方特工不能被遮挡。此特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Chapter Tactics",
+    "zh": "战团战术"
+   },
+   "text": {
+    "en": "Each Space Marine Chapter is a martial brotherhood with its own combat philosophies, suited to the unique skills and temperaments of its battle-brothers. These tenets of war may be clothed in esoteric rituals built up over thousands of years, but remain as brutally effective as when they were first laid down.\nWhen selecting your kill team, select a primary and secondary CHAPTER TACTIC for friendly ANGEL OF DEATH operatives to gain for the battle. Multiple instances of the same CHAPTER TACTIC aren’t cumulative.\nDesigner’s Note: If you’re playing a series of games, i.e. a campaign or tournament, you must select the same primary and secondary CHAPTER TACTIC for every battle (you can still change the secondary with the Adaptive Tactics strategy ploy).\n1. AGGRESSIVE This operative’s melee weapons have the Rending weapon rule.\n2. DUELLER Whenever this operative is fighting or retaliating, each of your normal successes can block one unresolved critical success (unless the enemy operative’s weapon has the Brutal weapon rule).\n3. RESOLUTE You can ignore any changes to this operative’s APL stat and it isn’t affected by enemy operatives’ Shock weapon rule.\n4. STEALTHY Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.\n5. MOBILE This operative can perform the Fall Back action for 1 less AP. This operative can perform the Charge action while within control range of an enemy operative, and can leave that operative’s control range to do so (but then normal requirements for that move apply).\n6. HARDY Whenever an operative is shooting this operative, defence dice results of 5+ are critical successes.\n7. SHARPSHOOTER Whenever this operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its bolt weapons have the Accurate 1 and Severe weapon rules\n8. SIEGE SPECIALIST This operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is fighting or retaliating, enemy operatives cannot assist.",
+    "zh": "每个星际战士战团都是一个尚武的兄弟会，拥有各自的战斗哲学，以适应其战斗兄弟独特的技能与性情。这些战争信条或许披着历经数千年形成的玄奥仪式的外衣，但依然如同最初订立时一样残酷而有效。\n当你选择你的杀戮小队时，为友方死亡天使特工选择一项主战团战术和一项副战团战术，使其在该场战斗中获得。相同战团战术的多个实例不叠加。\n设计师注：如果你要进行一系列游戏，即一场战役或锦标赛，你必须为每场战斗选择相同的主战团战术和副战团战术（你仍可以通过灵活战术战略计谋更换副战团战术）。\n1. 侵略性：此特工的近战武器具有撕裂武器规则。\n2. 决斗者：每当此特工进行近战或反击时，你的每个普通成功可以格挡一个未解决的关键成功（除非敌方特工的武器具有残暴武器规则）。\n3. 坚定：你可以忽略此特工行动点数上限属性的任何变化，并且它不受敌方特工的震荡武器规则影响。\n4. 隐秘：每当一名特工射击此特工时，如果你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或者你可以改为将一个掩护豁免作为关键成功保留。这与来自制高点地形的改进掩护豁免不叠加。\n5. 机动：此特工可以少花费 1 AP 执行后撤行动。此特工可以在敌方特工的控制范围内执行冲锋行动，并且为此可以离开该特工的控制范围（但届时该次移动的正常要求适用）。\n6. 坚韧：每当一名特工射击此特工时，防御骰结果为 5+ 即视为关键成功。\n7. 神射手：每当此特工在未执行冲锋、后撤或转移行动的激活期间进行射击时，其爆矢武器具有精准 1 和严重武器规则。\n8. 攻城专家：此特工的远程武器具有集中武器规则。每当此特工进行近战或反击时，敌方特工不能协助。",
+    "en_wahapedia": "When selecting your kill team, select a primary and secondary CHAPTER TACTIC for friendly ANGEL OF DEATH operatives to gain for the battle. Multiple instances of the same CHAPTER TACTIC aren’t cumulative.\nDesigner’s Note: If you’re playing a series of games, i.e. a campaign or tournament, you must select the same primary and secondary CHAPTER TACTIC for every battle (you can still change the secondary with the Adaptive Tactics strategy ploy).\n1. AGGRESSIVE\nThis operative’s melee weapons have the Rending weapon rule.\n2. DUELLER\nWhenever this operative is fighting or retaliating, each of your normal successes can block one unresolved critical success (unless the enemy operative’s weapon has the Brutal weapon rule).\n3. RESOLUTE\nYou can ignore any changes to this operative’s APL stat and it isn’t affected by enemy operatives’ Shock weapon rule.\n4. STEALTHY\nWhenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.\n5. MOBILE\nThis operative can perform the Fall Back action for 1 less AP.\nThis operative can perform the Charge action while within control range of an enemy operative, and can leave that operative’s control range to do so (but then normal requirements for that move apply).\n6. HARDY\nWhenever an operative is shooting this operative, defence dice results of 5+ are critical successes.\n7. SHARPSHOOTER\nWhenever this operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its bolt weapons have the Accurate 1 and Severe weapon rules\n8. SIEGE SPECIALIST\nThis operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is fighting or retaliating, enemy operatives cannot assist."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Astartes",
+    "zh": "阿斯塔特"
+   },
+   "text": {
+    "en": "These genetically modified superhumans are made for one purpose: war.\nDuring each friendly ANGEL OF DEATH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt weapon must be selected for at least one of them, and if it’s a bolt sniper rifle or heavy bolter, 1 additional AP must be spent for the second action if both actions are using that weapon.\nEach friendly ANGEL OF DEATH operative can counteract regardless of its order.",
+    "zh": "这些经过基因改造的超人类，生来就只为了一个目的：战争。\n在每名友方死亡天使特工的激活期间，它可以执行两次射击行动或两次近战行动。若为两次射击行动，其中至少一次必须选择爆矢武器；若该武器是爆矢狙击步枪（狙击手步枪）或重型爆矢枪，且两次行动都使用该武器，则第二次行动必须额外花费 1 AP。\n每名友方死亡天使特工无论其命令为何，都可以进行反应。",
+    "en_wahapedia": "During each friendly ANGEL OF DEATH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt weapon must be selected for at least one of them, and if it’s a bolt sniper rifle or heavy bolter, 1 additional AP must be spent for the second action if both actions are using that weapon.\nEach friendly ANGEL OF DEATH operative can counteract regardless of its order."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "COMBAT DOCTRINE",
+     "zh": "战斗条令"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one COMBAT DOCTRINE from those presented below. Whenever a friendly ANGEL OF DEATH operative is x, its weapons have the Balanced weapon rule. X is the COMBAT DOCTRINE you selected. Devastator Doctrine: Shooting an operative more than 6\" from it. Tactical Doctrine: Shooting an operative within 6\" of it. Assault Doctrine: Fighting or retaliating.",
+     "zh": "从下列战斗条令中选择一项。每当一名友方死亡天使特工正在执行 x 时，其武器具有平衡武器规则。X 即你选择的战斗条令。毁灭者条令：射击一名距离自身超过 6\" 的特工。战术条令：射击一名位于自身 6\" 范围内的特工。突击条令：进行近战或反击。"
+    },
+    "fluff": {
+     "en": "Space Marines hold the teachings of the Codex Astartes in highest esteem, employing its flexible combat doctrines to annihilate their enemies.",
+     "zh": "星际战士极为推崇《阿斯塔特圣典》的教诲，运用其灵活的战斗条令来歼灭敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "AND THEY SHALL KNOW NO FEAR",
+     "zh": "他们无所畏惧"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "You can ignore any changes to the stats of friendly ANGEL OF DEATH operatives from being injured (including their weapons’ stats).",
+     "zh": "你可以忽略友方死亡天使特工因受创而对其属性造成的任何变化（包括其武器的属性）。"
+    },
+    "fluff": {
+     "en": "Space Marines possess extraordinary courage and are utterly unflinching in the face of terrifying horrors and overwhelming odds.",
+     "zh": "星际战士拥有非凡的勇气，面对可怕的恐怖景象和压倒性的劣势也毫不退缩。"
+    }
+   },
+   {
+    "name": {
+     "en": "ADAPTIVE TACTICS",
+     "zh": "灵活战术"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Change your secondary CHAPTER TACTIC. Note this ploy only lasts until the end of the turning point, at which point your original secondary CHAPTER TACTIC returns.",
+     "zh": "更改你的次要战团战术。注意，此计谋仅持续到该转折点结束，届时你原本的次要战团战术将恢复。"
+    },
+    "fluff": {
+     "en": "There are few more tactically flexible warriors than the Adeptus Astartes. Supplementing the teachings of the Codex Astartes with their own experience, Space Marines may adjust their strategies at a moment’s notice.",
+     "zh": "几乎没有比阿斯塔特修会更擅长灵活运用战术的战士了。星际战士以自身经验补充《阿斯塔特圣典》的教诲，随时调整自己的策略。"
+    }
+   },
+   {
+    "name": {
+     "en": "INDOMITUS",
+     "zh": "不屈不挠"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly ANGEL OF DEATH operative, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+     "zh": "每当有一名特工射击一名友方死亡天使特工时，若你掷出两个或更多的失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+    },
+    "fluff": {
+     "en": "This is the Era Indomitus. The Imperium wages galaxy-spanning crusades to drive back the horrors that plague it, and the battle-brothers of the Adeptus Astartes are spurred on by this righteous purpose.",
+     "zh": "这是不屈不挠纪元。帝国发动横跨银河的远征，以击退困扰它的恐怖，而阿斯塔特修会的战斗兄弟则受到这一正义目标的激励。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "ADJUST DOCTRINE",
+     "zh": "调整条令"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly ANGEL OF DEATH operative’s activation, before or after it performs an action. If you’ve used the COMBAT DOCTRINE strategy ploy during this turning point, change the COMBAT DOCTRINE you selected.",
+     "zh": "在友方死亡天使特工激活期间，可在其执行一项行动之前或之后使用此交战计谋。如果你在本转折点期间使用过战斗条令战略计谋，则更改你所选择的战斗条令。"
+    },
+    "fluff": {
+     "en": "Adeptus Astartes kill teams adapt their strategies on the fly to overcome the foe. Swiftly traded hand signals and abrupt vox exchanges herald a shift in doctrine.",
+     "zh": "阿斯塔特修会杀戮小队会随机应变地调整策略，以战胜敌人。迅速交换的手势和简短急促的安讯通话预示着条令的转变。"
+    }
+   },
+   {
+    "name": {
+     "en": "TRANSHUMAN PHYSIOLOGY",
+     "zh": "超人体格"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an operative is shooting a friendly ANGEL OF DEATH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+     "zh": "当一名特工射击一名友方死亡天使特工时，可在掷防御骰步骤使用此交战计谋。你可以改为将你的一个普通成功保留为关键成功。"
+    },
+    "fluff": {
+     "en": "The genetically modified physiology of a Space Marine is capable of resisting wounds that would kill a lesser being.",
+     "zh": "星际战士经过基因改造的生理构造能够抵御那些足以杀死较弱生命的创伤。"
+    }
+   },
+   {
+    "name": {
+     "en": "SHOCK ASSAULT",
+     "zh": "震慑突袭"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly ANGEL OF DEATH operative is performing the Fight action during an activation in which it performed the Charge action, at the start of the Resolve Attack Dice step. Until the end of that action: Its melee weapon has the Shock weapon rule. The first time you strike during that sequence, inflict 1 additional damage (to a maximum of 7).",
+     "zh": "当一名友方死亡天使特工在一次已执行冲锋行动的激活中正在执行近战行动时，在结算攻击骰步骤开始时使用此交战计谋。直到该行动结束：其近战武器具有震荡武器规则。你在该序列中首次出击时，造成额外 1 点伤害（最大为 7）。"
+    },
+    "fluff": {
+     "en": "The Adeptus Astartes strike with exceptional speed and strength, the roar of chainswords and brutal assaults spelling death for their foes.",
+     "zh": "阿斯塔特修会以惊人的速度和力量出击，链锯剑的轰鸣与残暴的突袭预示着敌人的死亡。"
+    }
+   },
+   {
+    "name": {
+     "en": "WRATH OF VENGEANCE",
+     "zh": "复仇之怒"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly ANGEL OF DEATH operative is counteracting. It can perform an additional 1AP action for free during that counteraction, but both actions must be different.",
+     "zh": "当一名友方死亡天使特工正在进行反应时，可使用此交战计谋。该特工可在该次反应期间免费执行一项额外的 1AP 行动，但这两项行动必须不同。"
+    },
+    "fluff": {
+     "en": "When roused to anger, a battle-brother of the Adeptus Astartes may be spurred to acts of extraordinary strength and athleticism.",
+     "zh": "阿斯塔特修会的战斗兄弟被激怒时，可能会受激励做出力量与运动能力超凡的举动。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "PURITY SEALS",
+     "zh": "纯洁印章"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly ANGEL OF DEATH operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+     "zh": "每转折点一次，当一名友方死亡天使特工进行射击、近战或反击时，若你掷出两个或更多的失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+    },
+    "fluff": {
+     "en": "Awarded by the Chapter’s Chaplains, purity seals are inscribed with blessings and inspire the bearer to fight with increased vigour.",
+     "zh": "纯洁印章由战团的牧师授予，上面铭刻着祝福，能激励佩戴者以更充沛的精力战斗。"
+    }
+   },
+   {
+    "name": {
+     "en": "CHAPTER RELIQUARIES",
+     "zh": "战团圣物"
+    },
+    "text": {
+     "en": "You can use the Wrath of Vengeance firefight ploy for 0CP if the specified friendly operative has an Engage order.",
+     "zh": "若指定的己方特工具有交战命令，你可以 0CP 使用复仇之怒交战计谋。"
+    },
+    "fluff": {
+     "en": "Many Space Marines bear macabre relics taken from the bodies of their fallen. Those who bear these inspirational items fight all the harder to honour the sacrifice of their battle-brothers.",
+     "zh": "许多星际战士携带着取自阵亡战友遗体的阴森圣物。佩戴这些激励人心的物品的战士会更加奋力地战斗，以向战斗兄弟的牺牲致敬。"
+    }
+   },
+   {
+    "name": {
+     "en": "TILTING SHIELDS",
+     "zh": "偏移肩盾"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly ANGEL OF DEATH operative is fighting or retaliating, after your opponent rolls their attack dice, but before re-rolls, you can use this rule. If you do, your opponent cannot retain attack dice results of less than 6 as critical successes during that sequence (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+     "zh": "每转折点一次，当一名友方死亡天使特工正在近战或反击时，在你的对手掷其攻击骰之后、但在重掷之前，你可以使用此规则。若你如此做，则在该序列中，你的对手不能将小于 6 的攻击骰结果保留为关键成功（例如因致命、撕裂或严重武器规则所致）。"
+    },
+    "fluff": {
+     "en": "As well as displaying company colours and personal heraldry, a Space Marine’s tilting plate serves to protect the bearer in the press of melee combat.",
+     "zh": "星际战士的偏移肩盾除了展示连队配色与个人纹章之外，还能在近战混战中保护佩戴者。"
+    }
+   },
+   {
+    "name": {
+     "en": "AUSPEX",
+     "zh": "占卜仪"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly ANGEL OF DEATH operative performs the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of the activation / counteraction, enemy operatives within 8\" of that friendly operative cannot be obscured.",
+     "zh": "每转折点一次，当一名友方死亡天使特工执行射击行动且你正在选择有效目标时，你可以使用此规则。若你如此做，则直到该次激活/反应结束，位于该己方特工 8\" 内的敌方特工不能被遮挡。",
+     "en_wahapedia": "Once per turning point, when a friendly ANGEL OF DEATH operative performs the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of the activation/counteraction, enemy operatives within 8\" of that friendly operative cannot be obscured."
+    },
+    "fluff": {
+     "en": "Auspexes come in many forms. These scanning devices can detect motion, analyse atmospheric conditions and reveal heat signatures.",
+     "zh": "占卜仪有多种形态。这些扫描装置能够探测运动、分析大气状况并显示热信号。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   }
+  ]
+ },
+ "tokens": [],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 6／条目 0 处分歧。"
+ ]
+}

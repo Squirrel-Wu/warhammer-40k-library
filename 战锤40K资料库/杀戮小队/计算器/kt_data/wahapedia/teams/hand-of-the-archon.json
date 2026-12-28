@@ -1,0 +1,1251 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "hand-of-the-archon",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/hand-of-the-archon/",
+    "fetched": "2026-12-28",
+    "sha256_html": "3d1ecfb882c97d6e616708aa7667dfb076d47f93fd7d87da7f0a8a9d2cd7ec80",
+    "html_bytes": 186364,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Hand of the Archon",
+    "zh": null
+  },
+  "faction": {
+    "en": "Drukhari",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": null
+  },
+  "season": null,
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "hand-of-the-archon:kabalite-archsybarite",
+      "ordinal": 0,
+      "name": {
+        "en": "Kabalite Archsybarite",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "LEADER",
+        "ARCHSYBARITE"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Blast pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Agoniser",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+, Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Venom blade",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Cunning",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Gambit step of each Strategy phase, if this operative is in the killzone and you pass at the first opportunity, you gain 1CP. Ignore each STRATEGIC GAMBIT from the mission pack (if any) when determining this.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Torturous Vision",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, if it doesn’t have any of your Pain tokens when it performs either the Fight or Shoot action, it can gain one of your Pain tokens when you select a valid target or an enemy operative to fight against.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-agent",
+      "ordinal": 1,
+      "name": {
+        "en": "Kabalite Agent",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "AGENT"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Splinter rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sadistic Competition",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a friendly HAND OF THE ARCHON operative gains one of your Pain tokens, one friendly HAND OF THE ARCHON AGENT operative that doesn’t have one of your Pain tokens can also gain one.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-crimson-duellist",
+      "ordinal": 2,
+      "name": {
+        "en": "Kabalite Crimson Duellist",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "CRIMSON DUELLIST"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Splinter pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Razorflail",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Tangle*"
+          ],
+          "rules_text": {
+            "en": "Brutal, Tangle*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Brutal Display",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative incapacitates an enemy operative within its control range, you can select one other enemy operative visible to and within 6\" of either this operative or the incapacitated enemy operative. Until the start of the next turning point, that other enemy operative cannot control markers or perform the Pick Up Marker or mission actions.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Crimson Duellist",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Fight actions during its activation.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Tangle",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-disciple-of-yaelindra",
+      "ordinal": 3,
+      "name": {
+        "en": "Kabalite Disciple of Yaelindra",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "DISCIPLE OF YAELINDRA"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Stinger pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+",
+            "Stinger*"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+, Stinger*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Stinger",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is incapacitated by this weapon, before it’s removed from the killzone, inflict D3 damage on each other operative visible to and within 2\" of it (roll separately for each). Each operative subsequently incapacitated as a result of this weapon rule will cause this to happen again.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "TORMENT GRENADE",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to and within 6\" of this operative. That operative and each other operative within 1\" of it takes a poison test. For an operative to take a poison test, roll one D6, adding 1 to the result if that operative has a Save stat of 4+ or worse: on a 3+, inflict D3 damage on that operative and it gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-elixicant",
+      "ordinal": 4,
+      "name": {
+        "en": "Kabalite Elixicant",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "ELIXICANT"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Splinter rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stim-needler",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 0,
+          "dmg_crit": 0,
+          "damage_raw": "0/0",
+          "range_in": 3,
+          "rules": [
+            "Lethal 3+",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Lethal 3+, Stun",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Combat Drugs",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of the Select Operatives step, if this operative is selected for deployment, select one of the following COMBAT DRUG rules for friendly HAND OF THE ARCHON operatives to have for the battle: Painbringer: Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 6, subtract 1 from that inflicted damage. Adrenalight: In the Ready step of each Strategy phase, you can select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens. Hypex: You can ignore any changes to this operative’s Move stat from being injured.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "ADMINISTER DRUG",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one friendly HAND OF THE ARCHON operative visible to and within 3\" of this operative, then select one of the following for that friendly operative: It regains up to 2D3 lost wounds. Select a different COMBAT DRUG rule for it to have for the battle (this replaces its previous one). This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-flayer",
+      "ordinal": 5,
+      "name": {
+        "en": "Kabalite Flayer",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "FLAYER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pain sculptors",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Flay*"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Flay*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Insensible to Pain",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal and Critical Dmg of 3 or more inflicts 1 less damage on this operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Flay",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is using this weapon, the first time you strike with a critical success during that sequence, you can select one friendly HAND OF THE ARCHON operative within 6\" of it to gain one of your Pain tokens.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-gunner",
+      "ordinal": 6,
+      "name": {
+        "en": "Kabalite Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Blaster",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shredder",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Rending, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-heavy-gunner",
+      "ordinal": 7,
+      "name": {
+        "en": "Kabalite Heavy Gunner",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dark lance",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 7,
+          "damage_raw": "6/7",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter cannon (focused)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter cannon (sweeping)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Lethal 5+",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Lethal 5+, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "hand-of-the-archon:kabalite-skysplinter-assassin",
+      "ordinal": 8,
+      "name": {
+        "en": "Kabalite Skysplinter Assassin",
+        "zh": null
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "SKYSPLINTER ASSASSIN"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Razorwing",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Saturate",
+            "Seek",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Saturate, Seek, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shardcarbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Merciless Hunter",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative doesn’t perform the Mark unique action (see other side of card) during its activation, it can perform two Shoot actions during its activation, but a razorwing must be selected for one (and only one) of those actions.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Omen",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Select Operatives step, when you’re selecting equipment, you can select one enemy operative or one other friendly HAND OF THE ARCHON operative (reveal your selection when you reveal equipment). Whenever attack or defence dice are rolled for that operative: If it’s an enemy operative, your opponent must re-roll their dice results of 6. If it’s a friendly operative, you can re-roll any of your dice results of 1.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "MARK",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever this operative is shooting that enemy operative you can use this effect. If you do: This operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Power From Pain",
+        "zh": null
+      },
+      "text": {
+        "en": "After a friendly HAND OF THE ARCHON operative performs an action, it gains one of your Pain tokens if:\nAn enemy operative was injured during that action, but was not incapacitated.\nAn enemy operative was incapacitated during that action. If that enemy operative had a Wounds stat of 12 or more, that friendly operative gains two of your Pain tokens instead.\nYou can spend friendly operatives’ Pain tokens on invigorations when the ‘when’ condition is met. You cannot use more than one invigoration per activation or counteraction, except Stimulated Senses, which can be used once per activation or counteraction in addition to another invigoration.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Invigorations",
+        "zh": null
+      },
+      "text": {
+        "en": "Dark Animus\nWhen: During the operative’s activation, before or after it performs an action.\nEffect: Until the start of the operative’s next activation, add 1 to its APL stat.\nAccelerated Rejuvenation\nWhen: During the operative’s activation or counteraction, before or after it performs an action.\nEffect: The operative regains up to D3+1 lost wounds.\nVitalised Surge\nWhen: After the operative incapacitates an enemy operative and that enemy operative is removed from the killzone.\nEffect: The operative can immediately perform a free Dash action, even if it’s performed an action that prevents it from performing the Dash action.\nStimulated Senses\nWhen: After rolling your attack or defence dice for the operative.\nEffect: You can re-roll any of your dice results of one result (e.g. results of 2).",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Rifles",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly HAND OF THE ARCHON operative is shooting with a splinter rifle during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, that weapon has the Accurate 1 weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "BLADE ARTISTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly HAND OF THE ARCHON operatives’ melee weapons have the Rending weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Drukhari have made a macabre art form of melee combat, slaughtering their victims with flensing strikes and heart-piercing thrusts.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FROM DARKNESS, DEATH",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly HAND OF THE ARCHON operative is activated, before you determine its order, you can select one enemy operative that friendly operative isn’t a valid target for. Until the end of that activation, the first time that friendly operative is shooting against or fighting against that enemy operative, you can retain one of your normal successes as a critical success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Honour is an alien concept to the Drukhari. They make use of distraction and misdirection to butcher unsuspecting foes from the shadows.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "MERCILESS SADISTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly HAND OF THE ARCHON operative is shooting against or fighting against an enemy operative that was wounded at the start of the action, that friendly operative’s weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Drukhari are sustained by the agony of others and are devoid of pity. There is no act of depraved torture to which they will not stoop.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DENIZENS OF NIGHT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly HAND OF THE ARCHON operative that’s more than 2\" from enemy operatives, if Heavy or Light terrain is intervening, or any part of that friendly operative’s base is underneath Vantage terrain, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Hailing from Commorragh – the Dark City – the Drukhari are born and raised in shadow, and use it to conceal their movements.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "CRUEL DECEPTION",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly HAND OF THE ARCHON operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The denizens of the Dark City are well versed in deceit and betrayal. In battle, they put these talents to good use, hitting their foes hard before melting away into the shadows.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "HEINOUS ARROGANCE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate a friendly operative. You can skip that activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "To the conceited Drukhari, all opponents are little more than vermin – to be ignored or exterminated.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DEVIOUS SCHEME",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after an opponent uses a firefight ploy (excluding one that costs 0CP). The next time they would use that ploy, they must spend 1 additional CP to do so (at which point this effect ends). You cannot use this ploy again during the battle until its effect has ended.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Schemers all, the Drukhari are used to staying one step ahead of their opponents and confounding their every move.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "PREY ON THE WOUNDED",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly HAND OF THE ARCHON operative, if it’s shooting against or fighting against an enemy operative that was wounded at the start of the action. You can re-roll any of your attack dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Drukhari are drawn to agony, seeking out the injured to land a killing blow.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHAIN SNARE",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly HAND OF THE ARCHON operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Composed of hooked blades attached to a length of chain, this weapon bites into the flesh or armour of the wielder’s target, preventing them from fleeing.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TOXIN COATING",
+          "zh": null
+        },
+        "text": {
+          "en": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is fighting or retaliating and you’re selecting a melee weapon, you can use this rule. If you do, until the end of that sequence, that operative’s melee weapon has the Lethal 5+ weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Drukhari raiders are known to coat their blades in venom, ensuring that even the slightest nick of blade against flesh is fatal.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "WICKED BLADES",
+          "zh": null
+        },
+        "text": {
+          "en": "Add 1 to the Atk stat of friendly HAND OF THE ARCHON operatives’ array of blades.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Light yet deadly, the jagged edge of this blade has been crafted to ensure maximum agony as it’s plunged into the flesh of a victim.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "REFINED POISON",
+          "zh": null
+        },
+        "text": {
+          "en": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is performing the Shoot action and you select a shardcarbine, splinter cannon, splinter pistol, splinter rifle or stinger pistol, you can use this rule. If you do, until the end of that action, add 1 to the Normal Dmg stat of that weapon.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Splinter rounds are infused with exquisitely lethal concoctions distilled from the potent venoms and toxins of deadly flora and fauna.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Pain tokens (Values 1 & 2)",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Omen token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Toxin Coating token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Brutal Display token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Hypex token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Refined Poison token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Poison token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Painbringer token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sadistic Competition token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块或区块无条目 -> faq=[]"
+  ]
+}

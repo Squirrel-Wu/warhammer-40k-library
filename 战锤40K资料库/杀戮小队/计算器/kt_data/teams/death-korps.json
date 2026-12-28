@@ -1,0 +1,1653 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "death-korps",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/death-korps",
+   "fetched": "2026-12-28",
+   "sha256_html": "52b99a3d65f7f9be8d529a6d4ecdb04ef055a22ce98a7a0c830f15e26c5cd0f1",
+   "html_bytes": 1411666,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/death-korps/",
+   "fetched": "2026-12-28",
+   "sha256_html": "0d05592f60d3303a50fa7d29925dcdcebf9141f5e7de800105f14e5382c54fcc",
+   "html_bytes": 228622,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Death Korps",
+  "zh": "死亡军团"
+ },
+ "faction": {
+  "en": "Astra Militarum",
+  "zh": "星界军"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "death-korps:watchmaster",
+   "site_id": "death-korps:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Death Korps Watchmaster",
+    "zh": "死亡军团监军"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "LEADER",
+    "WATCHMASTER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Relic laspistol",
+      "zh": "圣物激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Adaptive Orders",
+      "zh": "灵活命令"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If this operative doesn’t issue a GUARDSMAN ORDER as a STRATEGIC GAMBIT, you can use the Inspirational Leadership firefight ploy for 0CP during this operative’s activation.",
+      "zh": "若此特工没有将卫兵命令作为战略计划来发布，则你可以在此特工的激活期间以 0CP 使用领袖鼓舞交战计谋。"
+     }
+    },
+    {
+     "name": {
+      "en": "Bring it Down!",
+      "zh": "干掉它！"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative. Whenever a friendly DEATH KORPS operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Punishing weapon rule.",
+      "zh": "若此特工位于杀戮区内，可使用此战略计划。选择一名敌方特工。每当一名己方死亡军团特工对那名敌方特工进行射击、近战或反击时，该己方特工的武器具有重击武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:bruiser",
+   "site_id": "death-korps:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Death Korps Bruiser",
+    "zh": "死亡军团格斗兵"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "BRUISER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Trench club",
+      "zh": "战壕棍"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Shock",
+      "zh": "震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Bruiser",
+      "zh": "格斗兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success. If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+      "zh": "每个转折点一次，当此特工进行近战或反击时，在结算攻击骰步骤中，你可以忽略其因一个普通成功而受到的伤害。若此特工在近战行动期间陷入残废，则你可以在此特工被移出杀戮区之前，在该行动序列中用你一个尚未结算的成功出击那名敌方特工。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:confidant",
+   "site_id": "death-korps:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Death Korps Confidant",
+    "zh": "死亡军团亲信"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "CONFIDANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Boltgun",
+      "zh": "爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Relic laspistol",
+      "zh": "圣物激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Second in Command",
+      "zh": "副指挥官"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If a friendly WATCHMASTER operative is incapacitated and removed from the killzone, you can use this rule. If you do, until the end of the battle, this operative can issue a GUARDSMAN ORDER as a STRATEGIC GAMBIT (even though it’s not a WATCHMASTER operative).",
+      "zh": "若一名己方监军特工被残废并移出杀戮区，你可以使用此规则。若你这样做，直到战斗结束，该特工可以以战略计划的形式下达卫军命令（即使它不是监军特工）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Directive",
+      "zh": "指示"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, if you haven’t used the Second in Command rule during the battle, you can select one other ready friendly DEATH KORPS operative visible to and within 6\" of it. When this operative is expended, activate that other friendly operative before your opponent activates (if that operative is a TROOPER, ignore its Group Activation rule).",
+      "zh": "每当该特工被激活时，若你尚未在本场战斗中使用过副指挥官规则，你可以选择另一名就绪的死亡军团己方特工，该特工须对当前特工可见且位于当前特工 6\" 以内。当该特工变为待机时，在你的对手激活之前，激活那另一名己方特工（若该特工是士兵，则忽略其成队激活规则）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:gunner",
+   "site_id": "death-korps:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Death Korps Gunner",
+    "zh": "死亡军团炮手"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Flamer",
+      "zh": "火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (frag)",
+      "zh": "榴弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 2\""
+     ],
+     "rules_text": {
+      "en": "Blast 2\"",
+      "zh": "爆炸 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (krak)",
+      "zh": "榴弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Meltagun",
+      "zh": "热熔枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "death-korps:medic",
+   "site_id": "death-korps:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Death Korps Medic",
+    "zh": "死亡军团医疗兵"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "MEDIC"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Medic!",
+      "zh": "医疗兵!"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time during each turning point that another friendly DEATH KORPS operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": "在每个转折点中，第一次有另一名死亡军团己方特工位于本特工的可见范围内且距本特工 3\" 以内并将要残废时，你可以使用此规则，前提是本特工与那名特工均不在敌方特工的控制范围内。若你这样做，该己方特工不会残废，剩余 1 点耐伤，并且在本次行动的剩余时间内不能残废。那次行动结束后，该己方特工可以立即执行一次免费的冲刺行动，但必须在该次移动结束时位于本特工的控制范围内。本特工与那名特工的行动点数上限属性各减去 1，直到它们各自的下一次激活结束为止；并且若此规则是在该己方特工的激活期间使用的，则该次激活结束。若本特工已残废，或当前是射击行动且本特工会成为主要目标或次要目标，则你不能使用此规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "MEDIKIT",
+      "zh": "医疗包"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly DEATH KORPS operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名位于该特工控制范围内的己方死亡军团特工，以恢复至多 2D3 点已损失的耐伤。它不能是在本转折点中已对其使用过“医疗兵!”规则的特工。该特工位于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "death-korps:sapper",
+   "site_id": "death-korps:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Death Korps Sapper",
+    "zh": "死亡军团工程兵"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "SAPPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Remote detonator",
+      "zh": "远程引爆器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash only)",
+      "Limited 1",
+      "Piercing 1",
+      "Silent",
+      "Detonate *"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash only), Limited 1, Piercing 1, Silent, Detonate *",
+      "zh": "重型(仅限冲刺)，有限 1，穿刺 1，安静，引爆 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Mine Layer",
+      "zh": "布雷兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative is carrying your Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action.",
+      "zh": "该特工正携带你的地雷标识。它可以对该标识执行拾取标识行动，并且每当它对该标识执行放置标识行动时，都可以立即执行一次免费的冲刺行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Detonate",
+      "zh": "* 引爆"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Don’t select a valid target. Instead, shoot against each operative within 2\" of your Mine marker, unless Heavy terrain is wholly intervening between that operative and that marker. Each of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice. This weapon cannot be selected if your Mine marker isn’t in the killzone. At the end of the action, remove your Mine marker from the killzone. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+      "zh": "不要选择有效目标。改为对位于你的地雷标识 2\" 以内的每名特工进行射击，除非该特工与该标识之间被重型地形完全阻碍。这些特工均不能拥有掩护或被遮挡。按你选择的顺序分别对每个序列进行掷骰。若你的地雷标识不在杀戮区内，则不能选择此武器。行动结束时，将你的地雷标识从杀戮区移除。在使用近距离战斗规则的杀戮区（例如杀戮区：墓穴世界）中，此武器拥有致命 5+ 武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:sniper",
+   "site_id": "death-korps:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Death Korps Sniper",
+    "zh": "死亡军团狙击手"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "SNIPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Long-las (concealed)",
+      "zh": "激光长枪（隐匿）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy",
+      "Silent",
+      "Concealed Position *"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy, Silent, Concealed Position *",
+      "zh": "毁灭 3，重型，安静，隐匿位置 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Long-las (mobile)",
+      "zh": "激光长枪（移动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Long-las (stationary)",
+      "zh": "激光长枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy",
+      "zh": "毁灭 3，重型"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Concealed Position",
+      "zh": "* 隐匿位置"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+      "zh": "该特工只能在本场战斗中第一次执行射击行动时使用此武器。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:spotter",
+   "site_id": "death-korps:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Death Korps Spotter",
+    "zh": "死亡军团观察手"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "SPOTTER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Mortar barrage",
+      "zh": "迫击炮轰炸"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Blast 2\"",
+      "Heavy (Dash only)",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Blast 2\", Heavy (Dash only), Silent",
+      "zh": "爆炸 2\"，重型(仅限冲刺)，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SPOT",
+      "zh": "侦测"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly DEATH KORPS operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名本特工可见的敌方特工。直到转折点结束，每当一名位于本特工 3\" 以内的己方死亡军团特工正在射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工无法被遮挡。本特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "death-korps:trooper",
+   "site_id": "death-korps:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Death Korps Trooper",
+    "zh": "死亡军团士兵"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "TROOPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Group Activation",
+      "zh": "成队激活"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is expended, you must then activate one other ready friendly DEATH KORPS TROOPER operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+      "zh": "每当本特工处于待机状态时，你随后必须在你的对手激活之前，激活一名其他已就绪的己方死亡军团士兵特工（若能够）。当该另一名特工处于待机状态时，你的对手随后照常激活（换言之，使用本规则时，你不能连续激活超过两名特工）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:veteran",
+   "site_id": "death-korps:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Death Korps Veteran",
+    "zh": "死亡军团老兵"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "VETERAN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bionic arm",
+      "zh": "仿生臂"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Veteran Guardsman",
+      "zh": "老兵卫士"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, it can receive one GUARDSMAN ORDER.",
+      "zh": "每当本特工被激活时，它可以获得一项卫兵命令。"
+     }
+    },
+    {
+     "name": {
+      "en": "Bionics",
+      "zh": "仿生义肢"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+      "zh": "常规伤害为 3 或以上时，对本特工造成的伤害减少 1 点。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "death-korps:vox-operator",
+   "site_id": "death-korps:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Death Korps Vox-Operator",
+    "zh": "死亡军团通讯兵"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "VOX-OPERATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": null,
+     "text": {
+      "en": "SUPPORT. Select one other friendly DEATH KORPS operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名其他己方死亡军团特工，该特工须对本特工可见且位于本特工 6\" 以内。直到该特工的下次激活结束，其行动点数上限属性加 1。本特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ],
+   "notes": [
+    "wahapedia 在此特工卡多出条目（未并入）：能力 Relay Orders。"
+   ]
+  },
+  {
+   "id": "death-korps:zealot",
+   "site_id": "death-korps:11",
+   "ordinal": 11,
+   "name": {
+    "en": "Death Korps Zealot",
+    "zh": "死亡军团狂热者"
+   },
+   "keywords": [
+    "DEATH KORPS",
+    "IMPERIUM",
+    "ASTRA MILITARUM",
+    "ZEALOT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 7,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Lasgun",
+      "zh": "激光枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Bayonet",
+      "zh": "刺刀"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "The Emperor Protects",
+      "zh": "帝皇保佑"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+      "zh": "每当一名特工射击本特工时，你可以重掷你的任意防御骰。"
+     }
+    },
+    {
+     "name": {
+      "en": "Uplifting Primer",
+      "zh": "鼓舞启蒙"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "SUPPORT. Whenever a friendly DEATH KORPS operative is within 3\" of this operative, that friendly operative’s weapons have the Severe weapon rule.",
+      "zh": "支援。每当一名己方死亡军团特工位于本特工 3\" 以内时，该己方特工的武器具有严重武器规则。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Guardsmen Orders",
+    "zh": "守卫命令"
+   },
+   "text": {
+    "en": "The soldiers of the Death Korps of Krieg are unquestioningly loyal to their officers, following barked orders with a speed and efficiency that is the envy of many other regiments.\nSTRATEGIC GAMBIT and SUPPORT. A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER. Whenever it does, select one GUARDSMAN ORDER for all friendly DEATH KORPS operatives within 6\" of it to receive.\nWhenever a friendly operative receives a GUARDSMAN ORDER, apply its rules until the end of the turning point. Operatives cannot benefit from more than one GUARDSMAN ORDER at once; they only benefit from the most recent order they received during the turning point.\nTake Aim! Outfitted and trained for attritional infantry combat, the soldiers of Krieg have undertaken endless hours of lasgun drills. Ranged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule.\nFix Bayonets! The kind of warfare undertaken by the Death Korps of Krieg requires their troopers to be well versed in close-quarters fighting and trench clearance. Melee weapons of operatives that received this order have the Ceaseless weapon rule.\nDig In! Obstinate to the last, the soldiers of Krieg establish defensive positions and hold them with grim determination. Whenever an operative is shooting a friendly operative that’s received this order, if you can retain any cover saves, you can re-roll any of your defence dice results of one result (e.g. results of 2).\nMove! Move! Move! Responding to a barked order from their Watchmaster, the soldiers of Krieg pick up the pace and hustle towards their next objective. Whenever an operative that’s received this order is performing the Reposition action, add 1\" to its Move stat.",
+    "zh": "克里格死亡军团的士兵对军官毫不质疑地忠诚，他们以令许多其他团羡慕的速度和效率执行厉声下达的命令。\n战略计划与支援。一名友方死亡军团监军特工可以下达一项守卫命令。每当它这样做时，选择一项守卫命令，让距离它6\"以内的所有友方死亡军团特工获得。\n每当一名己方特工获得一项守卫命令时，应用其规则直到该转折点结束。特工不能同时受益于多于一项守卫命令；他们只能受益于该转折点期间最近获得的那项命令。\n瞄准！克里格的士兵为消耗性的步兵战斗而装备、受训，并进行了无数小时的激光枪训练。获得此命令的特工的远程武器（不包括迫击炮轰炸和远程引爆器）具有无休武器规则。\n上刺刀！克里格死亡军团所进行的这类战争要求其士兵精通近战格斗和战壕清理。获得此命令的特工，其近战武器具有无休武器规则。\n掘壕固守！克里格的士兵顽固到底，他们会建立防御阵地，并以冷酷的决心坚守。每当一名特工向一名获得此命令的己方特工射击时，如果你能保留任何掩护豁免，你可以重掷你防御骰中任意一种结果的骰子（例如结果为2的骰子）。\n移动！移动！移动！响应监军厉声下达的命令，克里格的士兵加快步伐，匆匆奔向下一目标。每当一名获得此命令的特工执行转移行动时，其移动属性加1\"。",
+    "en_wahapedia": "STRATEGIC GAMBIT and SUPPORT. A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER. Whenever it does, select one GUARDSMAN ORDER for all friendly DEATH KORPS operatives within 6\" of it to receive.\nWhenever a friendly operative receives a GUARDSMAN ORDER, apply its rules until the end of the turning point. Operatives cannot benefit from more than one GUARDSMAN ORDER at once; they only benefit from the most recent order they received during the turning point.\nTake Aim!\nOutfitted and trained for attritional infantry combat, the soldiers of Krieg have undertaken endless hours of lasgun drills.\nRanged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule.\nFix Bayonets!\nThe kind of warfare undertaken by the Death Korps of Krieg requires their troopers to be well versed in close-quarters fighting and trench clearance.\nMelee weapons of operatives that received this order have the Ceaseless weapon rule.\nDig In!\nObstinate to the last, the soldiers of Krieg establish defensive positions and hold them with grim determination.\nWhenever an operative is shooting a friendly operative that’s received this order, if you can retain any cover saves, you can re-roll any of your defence dice results of one result (e.g. results of 2).\nMove! Move! Move!\nResponding to a barked order from their Watchmaster, the soldiers of Krieg pick up the pace and hustle towards their next objective.\nWhenever an operative that’s received this order is performing the Reposition action, add 1\" to its Move stat."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "SIEGE WARFARE",
+     "zh": "攻城战"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly DEATH KORPS operatives’ ranged weapons have the Saturate and Accurate 1 weapon rules.",
+     "zh": "友方死亡军团特工的远程武器具有集中和精准1武器规则。"
+    },
+    "fluff": {
+     "en": "Death Korps infantry are at home in the dreadful grind of siege warfare, repelling their foes with overlapping fields of withering fire.",
+     "zh": "死亡军团步兵在攻城战那可怕的消耗磨砺中游刃有余，以层层交叠的毁灭性火力网击退敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "TAKE COVER",
+     "zh": "找掩护"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly DEATH KORPS operative, if you can retain any cover saves, improve that friendly operative’s Save stat by 1.",
+     "zh": "每当一名特工向一名死亡军团的己方特工射击时，如果你能保留任何掩护豁免，该己方特工的豁免属性提高1。"
+    },
+    "fluff": {
+     "en": "Used to fighting in the close confines of trenches and tunnels, Krieg soldiers make excellent use of whatever meagre cover they can find.",
+     "zh": "克里格士兵习惯于在战壕和隧道的狭窄空间内近战，能充分利用他们能找到的任何微薄掩护。"
+    }
+   },
+   {
+    "name": {
+     "en": "CLEAR THE LINE",
+     "zh": "清扫阵线"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly DEATH KORPS operatives’ melee weapons have the Accurate 1 weapon rule. Whenever a friendly DEATH KORPS operative is fighting wholly within your territory, or whenever it’s retaliating, its melee weapons also have the Severe weapon rule.",
+     "zh": "友方死亡军团特工的近战武器具有精准1武器规则。每当一名友方死亡军团特工在近战中完全位于你的领地内时，或每当它进行反击时，其近战武器还具有严重武器规则。"
+    },
+    "fluff": {
+     "en": "Should the enemy break through, the soldiers of Krieg are disciplined enough to retain their composure and repel the foe.",
+     "zh": "若敌人突破，克里格的士兵纪律严明，足以保留镇定并击退敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "REGROUP",
+     "zh": "重整"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "SUPPORT. Select one friendly DEATH KORPS operative that’s more than 3\" from enemy operatives. Each other friendly DEATH KORPS operative within 5\" of that operative and not within control range of enemy operatives can immediately perform a free Dash action in an order of your choice, but each that does so must end that move closer to that operative. Note that a Comms Device from universal equipment only affects the second distance of this rule. You cannot use this ploy and the Chronometer faction equipment STRATEGIC GAMBIT during the same turning point.",
+     "zh": "支援。选择一名距离敌方特工超过 3\" 的己方死亡军团特工。其他每名位于该特工 5\" 以内且不在敌方特工控制范围内的己方死亡军团特工，都可以以你选择的顺序立即免费执行一次冲刺行动，但每名如此做的特工都必须在结束该次移动时更靠近该特工。注意，通用装备中的通讯装置只影响本规则中的第二个距离。你不能在同一个转折点内同时使用本计谋和计时器这一阵营装备的战略计划。"
+    },
+    "fluff": {
+     "en": "Even in the confusion of combat, the Death Korps of Krieg retain their focus, returning to formation as they destroy the enemy with accurate las fire.",
+     "zh": "即使在战斗的混乱中，克里格死亡军团仍保留着专注，在重整队形的同时以精准的激光火力消灭敌人。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "INSPIRATIONAL LEADERSHIP",
+     "zh": "领袖鼓舞"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "SUPPORT. Use this firefight ploy during a friendly DEATH KORPS WATCHMASTER or DEATH KORPS CONFIDANT operative’s activation, before or after it performs an action. It issues a GUARDSMAN ORDER.",
+     "zh": "支援。在一名己方死亡军团监军或死亡军团亲信特工的激活期间，在该特工执行行动之前或之后，使用此交战计谋。该特工发布一项卫兵命令。"
+    },
+    "fluff": {
+     "en": "The greatest officers lead by example, issuing orders with calm precision even as they cut down their foes.",
+     "zh": "最伟大的军官以身作则，即使在斩倒敌人时，也能沉着而精准地下达命令。"
+    }
+   },
+   {
+    "name": {
+     "en": "COMBINED ARMS",
+     "zh": "联合作战"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly DEATH KORPS operative, if it’s shooting an enemy operative that’s been shot by another friendly DEATH KORPS operative during this turning point. You can re-roll any of your attack dice.",
+     "zh": "在一名己方死亡军团特工投掷攻击骰后，若该特工正在射击一名在本转折点期间已被另一名己方死亡军团特工射击过的敌方特工，则使用此交战计谋。你可以重掷你的任意攻击骰。"
+    },
+    "fluff": {
+     "en": "Precisely coordinated fire is capable of taking down even the most potent of enemies.",
+     "zh": "精确协调的火力能够击倒哪怕是最强大的敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "IN LIFE, SHAME",
+     "zh": "生即为耻辱"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly DEATH KORPS operative is activated and given an Engage order. It receives every GUARDSMAN ORDER. This takes precedence over the normal rule that operatives cannot benefit from more than one GUARDSMAN ORDER at once.",
+     "zh": "在一名己方死亡军团特工被激活并获得交战命令时，使用此交战计谋。该特工获得每一项卫兵命令。按规则优先级，这优先于特工不能同时受益于一项以上卫兵命令的常规规则。"
+    },
+    "fluff": {
+     "en": "The Cult of Krieg demand sacrifice in the name of the Emperor, so those who are yet to give their lives must atone by achieving ever greater feats upon the battlefield.",
+     "zh": "Cult of Krieg 以 Emperor 之名要求献祭，因此那些尚未献出生命的人必须通过在战场上取得越来越大的功绩来赎罪。"
+    }
+   },
+   {
+    "name": {
+     "en": "IN DEATH, ATONEMENT",
+     "zh": "死即为偿罪"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a ready friendly DEATH KORPS operative is incapacitated, if it isn’t within control range of enemy operatives. Before it’s removed from the killzone, it can immediately perform one free action and you can change its order to do so. Note that friendly operative is injured for the duration of that action.",
+     "zh": "当一名就绪的己方死亡军团特工残废时，若其不在敌方特工的控制范围内，使用此交战计谋。在其被移出杀戮区之前，它可以立即执行一次无消耗行动，而你可以为此更改其命令。注意，该己方特工在本次行动期间处于受创状态。"
+    },
+    "fluff": {
+     "en": "All soldiers of Krieg are destined to die in battle. The Cult of Sacrifice teaches that in death they will earn forgiveness for the sins of their forebears.",
+     "zh": "Krieg 的所有士兵都注定在战斗中阵亡。Cult of Sacrifice 教导说，他们将在死亡中为祖先的罪孽赢得宽恕。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "CHRONOMETER",
+     "zh": "计时器"
+    },
+    "text": {
+     "en": "Once per battle STRATEGIC GAMBIT in the first or second turning point. Each friendly DEATH KORPS operative wholly within your territory can immediately perform a free Dash action in an order of your choice, but each that does so must end that move closer to an opponent’s drop zone or killzone edge. You cannot use this STRATEGIC GAMBIT and the Regroup strategy ploy during the same turning point.",
+     "zh": "每场战斗一次，在第一个或第二个转折点使用战略计划。每名完全位于你的领地内的己方死亡军团特工，都可以立即以你选择的命令免费执行一次冲刺行动，但每名如此做的特工都必须在结束该次移动时更靠近对手的降落区或杀戮区边缘。你不能在同一个转折点内同时使用本战略计划与重整战略计谋。"
+    },
+    "fluff": {
+     "en": "Krieg combat operations are performed to strict schedules. Synchronised chronometers ensure operatives adhere to the time frames laid down by command.",
+     "zh": "Krieg 的作战行动严格按照时间表执行。同步的计时器确保特工遵守指挥部规定的时限。"
+    }
+   },
+   {
+    "name": {
+     "en": "COMM-BEADS",
+     "zh": "通讯器"
+    },
+    "text": {
+     "en": "Whenever a friendly DEATH KORPS WATCHMASTER or friendly DEATH KORPS CONFIDANT operative issues a GUARDSMAN ORDER, you can use this rule. If you do, instead of each friendly DEATH KORPS operative within 6\" of it receiving that order, you can select one friendly DEATH KORPS operative to receive that order.",
+     "zh": "每当一名己方死亡军团监军或己方死亡军团亲信特工发布卫兵命令时，你可以使用此规则。若你这样做，则不再由距其 6\" 内的每名己方死亡军团特工获得该命令，而是你可以选择一名己方死亡军团特工获得该命令。"
+    },
+    "fluff": {
+     "en": "Vox-casters and receivers allow Death Korps soldiers to remain in contact even as they are separated in the confusion of battle.",
+     "zh": "即使死亡军团士兵在战斗的混乱中彼此失散，语音广播器和接收器仍能让他们保持联络。"
+    }
+   },
+   {
+    "name": {
+     "en": "HAND AXES",
+     "zh": "手斧"
+    },
+    "text": {
+     "en": "Friendly DEATH KORPS operatives have the following melee weapon: Hand axe NAME ATK HIT DMG Hand axe 3 4+ 3/4",
+     "zh": "己方死亡军团特工拥有以下近战武器：手斧 名称 攻击 命中 伤害 手斧 3 4+ 3/4"
+    },
+    "fluff": {
+     "en": "Issued primarily as tools rather than weapons, these sharp-bladed axes can be utilised in melee should close confines prevent the use of bayonets.",
+     "zh": "这些刃口锋利的斧头主要作为工具而非武器配发，但若狭窄环境使刺刀无法使用，便可在近战中使用。"
+    }
+   },
+   {
+    "name": {
+     "en": "GAS BOMBARDMENT",
+     "zh": "化学轰炸"
+    },
+    "text": {
+     "en": "Once per battle STRATEGIC GAMBIT. Place your Gas marker in the killzone; it cannot be placed underneath Vantage terrain. Whenever an operative is within 3\" of that marker, subtract 1 from its APL stat. In the Ready step of the next Strategy phase, remove that marker. Note that an operative’s APL stat is only changed while it’s within 3\" of that marker. If it moves more than 3\" from that marker, its APL stat is no longer changed by this rule.",
+     "zh": "每场战斗一次的战略计划。将你的毒气标记放置在杀戮区内；不能将其放置在制高点地形下方。每当一名特工位于该标记 3\" 内时，使其行动点数上限属性减 1。在下一个战略阶段的就绪步骤中，移除该标记。注意，特工的行动点数上限属性仅在其位于该标记 3\" 内时才会改变。若其移动到距离该标记超过 3\" 的位置，其行动点数上限属性便不再受此规则改变。"
+    },
+    "fluff": {
+     "en": "Calling for artillery support, the Death Korps request a chemical barrage, knowing full well that even enviro-sealed uniforms will not protect them from the poisonous fumes.",
+     "zh": "死亡军团呼叫炮兵支援，请求进行一次化学轰炸，他们深知，即便是环境密封制服也无法保护他们免受有毒烟雾的侵害。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Remote Detonator token",
+    "zh": "远程引爆器指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Bruiser token",
+    "zh": "格斗兵指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Move Move Move token",
+    "zh": "移动！移动！移动！指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Spot token",
+    "zh": "侦测指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Take Aim token",
+    "zh": "瞄准指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Dig In token",
+    "zh": "掘壕固守指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Medic token",
+    "zh": "医疗兵指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Fix Bayonets token",
+    "zh": "上刺刀指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Mine marker",
+    "zh": "地雷标记"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Gas marker",
+    "zh": "毒气标记"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 1／条目 2 处分歧。"
+ ]
+}

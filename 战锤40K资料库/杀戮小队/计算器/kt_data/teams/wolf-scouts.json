@@ -1,0 +1,1152 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "wolf-scouts",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/wolf-scouts",
+   "fetched": "2026-12-28",
+   "sha256_html": "cd3f4912db1a8ea6ad036586382c01c6feec16a11664f1a402a632c149d24685",
+   "html_bytes": 1397538,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/wolf-scouts/",
+   "fetched": "2026-12-28",
+   "sha256_html": "8da6eaa8fd8dc8472d1b2da5a054f350406940c115487521f9e545599aea1c04",
+   "html_bytes": 196341,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Wolf Scouts",
+  "zh": "狼侦察"
+ },
+ "faction": {
+  "en": "Space Marines",
+  "zh": "星际战士"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "tomb-world",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "wolf-scouts:scout-pack-leader",
+   "site_id": "wolf-scouts:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Wolf Scout Pack Leader",
+    "zh": "狼侦察狼群领袖"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "PACK",
+    "LEADER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Lupine Guile",
+      "zh": "狡诈如狼"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle, after rolling off to decide initiative, if this operative is in the killzone, you can re-roll your dice.",
+      "zh": "每场战斗一次，在掷骰决定先手权后，若此特工位于杀戮区内，你可以重掷你的骰子。"
+     }
+    },
+    {
+     "name": {
+      "en": "Grizzled Veteran",
+      "zh": "沧桑老兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time this operative would be incapacitated during the battle, it’s not incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating). You cannot use the Counterattack firefight ploy or inflict damage as a result of the Savage Fighters strategy ploy at the end of that action.",
+      "zh": "此特工在战斗中第一次将要残废时，它不会残废，还剩 1 点伤势，并且在该行动的剩余时间内不能残废。所有剩余的攻击骰均被弃置（若此特工正在进行近战或还击，也包括你的攻击骰）。在该行动结束时，你无法使用反击交战计谋，也无法因狂野斗士战略计谋造成伤害。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-fangbearer",
+   "site_id": "wolf-scouts:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Wolf Scout Fangbearer",
+    "zh": "狼侦察獠牙使者"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "FANGBEARER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Absolvor bolt pistol",
+      "zh": "赦免者爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing Crits 1",
+      "zh": "射程 8\"，关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Combat blade",
+      "zh": "格斗刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Spiritual Chirurgy",
+      "zh": "精神医术"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can ignore any changes to the stats of friendly WOLF SCOUT operatives (excluding FENRISIAN WOLF) from being injured (including their weapons’ stats). Note that friendly operatives have this rule if you select this operative for the battle (even if it’s incapacitated later).",
+      "zh": "你可以忽略任何友方狼侦察特工（不包括芬里斯狼）因受创而产生的属性变化（包括其武器的属性）。请注意，如果你为战斗选择此特工，友方特工便拥有此规则（即使它之后残废）。"
+     }
+    },
+    {
+     "name": {
+      "en": "HEALING BALMS",
+      "zh": "治疗膏药"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly WOLF SCOUT operative within this operative’s control range to regain up to D3+3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "zh": "选择此特工控制范围内的一名友方狼侦察特工，使其恢复至多 D3+3 点已失去的伤势。此特工不能在敌方特工的控制范围内执行此行动，且每个转折点至多执行一次。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-frosteye",
+   "site_id": "wolf-scouts:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Wolf Scout Frosteye",
+    "zh": "狼侦察霜眼"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "FROSTEYE"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Instigator bolt carbine",
+      "zh": "煽动者爆矢卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1",
+      "Silent"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1, Silent",
+      "zh": "关键穿刺 1，安静"
+     }
+    },
+    {
+     "name": {
+      "en": "Combat blade",
+      "zh": "格斗刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Storm-veiled Execution",
+      "zh": "隐藏于风暴的处刑"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is wholly within your STORM: It can perform the Guard action regardless of the killzone (see close quarters rules). It can perform the Guard action while it has a Conceal order.",
+      "zh": "每当此特工完全位于你的风暴中：无论杀戮区如何（见近距离战斗规则），它都可以执行戒备行动。它可以在拥有隐匿命令时执行戒备行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "HUNTER’S SENSES",
+      "zh": "猎人感官"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one of the following rules for this operative’s instigator bolt carbine to have until the start of its next activation: Severe. Saturate, and whenever this operative is shooting with that weapon, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择以下规则之一，使此特工的煽动者爆矢卡宾枪拥有该规则，直到其下次激活开始：严重。集中，且每当此特工使用该武器射击时，敌方特工不能被遮挡。此特工无法在敌方特工的控制范围内执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-gunner",
+   "site_id": "wolf-scouts:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Wolf Scout Gunner",
+    "zh": "狼侦察炮手"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "GUNNER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Plasma gun (standard)",
+      "zh": "等离子枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma gun (supercharge)",
+      "zh": "等离子枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Combat blade",
+      "zh": "格斗刀"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Tempest’s Fury",
+      "zh": "风暴之怒"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is wholly within your STORM: All profiles of its plasma gun have the Punishing weapon rule. Its plasma gun (supercharge) doesn’t have the Hot weapon rule.",
+      "zh": "每当此特工完全位于你的风暴中：其等离子枪的所有配置均拥有重击武器规则。其等离子枪（过载）不具有过热武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-hunter",
+   "site_id": "wolf-scouts:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Wolf Scout Hunter",
+    "zh": "狼侦察猎手"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "HUNTER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Combat blade",
+      "zh": "格斗刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Fierce Temperament",
+      "zh": "凶猛暴躁"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is wholly within your STORM, its weapons have the Severe weapon rule.",
+      "zh": "每当此特工完全位于你的风暴中时，其武器拥有严重武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-rune-priest-skjald",
+   "site_id": "wolf-scouts:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Wolf Scout Rune Priest Skjald",
+    "zh": "狼侦察符文祭司诗人"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "PSYKER",
+    "RUNE PRIEST SKJALD"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Jaws of the World Wolf",
+      "zh": "世界狼撕咬"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Blast 2\"",
+      "Severe"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Blast 2\", Severe",
+      "zh": "灵能，爆炸 2\"，严重"
+     }
+    },
+    {
+     "name": {
+      "en": "Thunderclap",
+      "zh": "雷霆冲击"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "2+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": 6,
+     "rules": [
+      "PSYCHIC",
+      "Saturate",
+      "Seek Light",
+      "Stun",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Range 6\", Saturate, Seek Light, Stun, Torrent 2\"",
+      "zh": "灵能，射程 6\"，集中，追踪轻型，晕眩，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Runic stave",
+      "zh": "符文杖"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Shock",
+      "zh": "灵能，震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Cast the Runes",
+      "zh": "释放符文"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "After selecting this operative, before the battle, roll three D6 and put them to one side. For each result of 1-4, you can use the Command Re-roll firefight ploy for 0CP once during the turning point that matches the result. If one or more results are 5-6, you gain 1CP. For example, if you roll 2, 2 and 5, you gain 1CP and twice during the second turning point you can use Command Re-roll for 0CP.",
+      "zh": "选择该特工后、战斗开始前，掷三枚 D6 并将它们放在一旁。对于每个 1-4 的结果，你可以在与该结果相符的转折点期间，以 0CP 使用一次指挥重掷交战计谋。若有一个或多个结果为 5-6，你获得 1CP。例如，若你掷出 2、2 和 5，你获得 1CP，并且在第二个转折点期间可以两次以 0CP 使用指挥重掷。"
+     }
+    },
+    {
+     "name": {
+      "en": "CALL THE STORM",
+      "zh": "召唤风暴"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Remove your Storm marker from the killzone (if any), then place it in the killzone. PSYCHIC. Alternatively, instead of resolving the above effect, select one friendly WOLF SCOUT operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever that friendly operative is wholly within your STORM and more than 3\" from the active operative, it’s obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。将你的风暴标识从杀戮区移除（若有），然后将其放置在杀戮区。灵能。或者，你可以不结算上述效果，改为选择一名己方狼侦察特工。直到此特工的下一次激活开始前、直到此特工残废或直到此特工再次执行此行动为止（以先发生者为准），每当该己方特工完全位于你的风暴内且与活跃特工的距离超过 3\" 时，它处于遮挡状态。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-trapmaster",
+   "site_id": "wolf-scouts:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Wolf Scout Trapmaster",
+    "zh": "狼侦察陷阱大师"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "TRAPMASTER"
+   ],
+   "apl": 3,
+   "move_in": 7,
+   "save": "3+",
+   "wounds": 13,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Plasma pistol (standard)",
+      "zh": "等离子手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma pistol (supercharge)",
+      "zh": "等离子手枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 8,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+      "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Combat blade",
+      "zh": "格斗刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Haywire Mine",
+      "zh": "干扰地雷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative is carrying your Haywire Mine marker. It can perform the Pick Up Marker action on that marker, but that marker cannot be placed within another operative’s control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it’s removed with this operative).",
+      "zh": "该特工携带着你的干扰地雷标识。它可以对该标识执行拾取标识行动，但该标识不能放置在其他特工的控制范围内（若该特工在携带该标识时残废，且该标识无法放置，则它随该特工一同移除）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Proximity Mine",
+      "zh": "感应式地雷"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time your Haywire Mine marker is within another operative’s control range, remove that marker, subtract 1 from that operative’s APL stat until the end of its next activation, and inflict 2D3+3 damage on it (or D3+6 if that marker is wholly within 6\" horizontally of your Storm marker); if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Note that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+      "zh": "当你的干扰地雷标识首次处于另一名特工的控制范围内时，移除该标识，将该特工的行动点数上限属性减去 1，直到其下次激活结束，并对其造成 2D3+3 伤害（若该标识在水平方向上完全位于你的风暴标识的 6\" 范围内，则为 D3+6）；若其未残废，则结束其行动（若有），即使该行动的效应尚未结算。若其无法放置，则将其移动至能够放置所需的最小距离。请注意，该特工不受这些效应影响（即它不能引爆该标识，也不能承受该标识造成的伤害）。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolf-scouts:scout-fenrisian-wolf",
+   "site_id": "wolf-scouts:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Wolf Scout Fenrisian Wolf",
+    "zh": "狼侦察芬里斯狼"
+   },
+   "keywords": [
+    "WOLF SCOUT",
+    "IMPERIUM",
+    "ADEPTUS ASTARTES",
+    "SPACE WOLVES",
+    "FENRISIAN WOLF"
+   ],
+   "apl": 2,
+   "move_in": 8,
+   "save": "5+",
+   "wounds": 9,
+   "base": "⌀60x35mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Fangs",
+      "zh": "獠牙"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Rending",
+      "zh": "撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Instinctive Predator",
+      "zh": "掠食直觉"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Guard and Reposition. It cannot use any weapons that aren’t on its datacard. This operative can perform the Charge action while it has a Conceal order.",
+      "zh": "该特工不能执行冲锋、冲刺、后撤、近战、戒备和转移以外的任何行动。它不能使用不在其数据卡上的任何武器。该特工拥有隐匿命令时仍可执行冲锋行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "Pounce",
+      "zh": "扑袭"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle STRATEGIC GAMBIT. If this operative’s APL stat is 2 or more, this operative can perform a free Charge, Fall Back or Reposition action. If it does, until the end of its next activation, subtract 1 from its APL stat and it cannot perform any of the aforementioned actions.",
+      "zh": "每场战斗一次，战略计划。若该特工的行动点数上限属性为 2 或更多，该特工可以执行一次免费的冲锋、后撤或转移行动。若它这样做，直到其下次激活结束，其行动点数上限属性减去 1，且它不能执行上述任何行动。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Elemental Storm",
+    "zh": "元素风暴"
+   },
+   "text": {
+    "en": "It is said by some battle-brothers that their Chapter’s Wolf Scouts take the storm with them. In many cases, these tempestuous upheavals truly are supernatural, called into being by accompanying Rune Priest Skjalds. At other times, Wolf Scouts skilfully time their hunts to coincide with local atmospheric phenomena or instigate them with arcane technologies. Wolf Scouts can operate for extended periods hidden by such storms; using the cover to mask their movements and confuse the senses of their prey, their enemies feel they are fighting the very elements themselves.\nSTRATEGIC GAMBIT. Remove your Storm marker from the killzone (if any), then place it in the killzone. Whenever an operative is wholly within 6\" horizontally of your Storm marker, it’s wholly within your STORM.\nEach friendly WOLF SCOUT operative can perform the Charge action while it has a Conceal order if it ends that action wholly within your STORM.",
+    "zh": "一些战斗兄弟说，他们战团的狼侦察会把风暴一同带来。在许多情况下，这些狂暴的剧变确实是超自然现象，是由随行的符文祭司诗人召唤而来的。而在其他时候，狼侦察会巧妙地安排狩猎时机，使其与当地的大气现象相吻合，或是用奥术科技引发这些现象。狼侦察能够在这样的风暴掩护下长时间行动；借助掩护来隐藏自己的行动并扰乱猎物感官，他们的敌人感到自己正在与元素本身进行近战。\n战略计划。从杀戮区中移除你的风暴标识（若有），然后将其放置在杀戮区中。每当一名特工在水平方向上完全位于你的风暴标识 6\" 范围内时，它即完全位于你的 STORM 之中。\n每名友方狼侦察特工在拥有隐匿命令时，如果该行动结束时它完全位于你的 STORM 之中，便可以执行冲锋行动。",
+    "en_wahapedia": "STRATEGIC GAMBIT. Remove your Storm marker from the killzone (if any), then place it in the killzone. Whenever an operative is wholly within 6\" horizontally of your Storm marker, it’s wholly within your STORM.\nEach friendly WOLF SCOUT operative can perform the Charge action while it has a Conceal order if it ends that action wholly within your STORM."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Hunting Astartes",
+    "zh": "猎手阿斯塔特"
+   },
+   "text": {
+    "en": "Wolf Scouts are experienced Space Marines who are utterly lethal on the hunt. These genetically modified superhumans are merciless warriors capable of exploiting strange climatic events to conceal their approach.\nDuring each friendly WOLF SCOUT operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions:\n- 1 additional AP must be spent for the second action if both actions are using a plasma gun or plasma pistol.\n- You cannot select two PSYCHIC ranged weapons.\nEach friendly WOLF SCOUT operative can counteract regardless of its order. Whenever it does so wholly within your STORM, you can change its order first, or change its order instead of performing an action (for the latter, still treat it as having counteracted this turning point).",
+    "zh": "狼侦察是经验丰富的星际战士，在狩猎中极其致命。这些经过基因改造的超人是冷酷无情的战士，能够利用奇异的气候事件掩盖自己的行踪。\n在每个己方狼侦察特工的激活期间，它可执行两次射击行动或两次近战行动。若为两次射击行动：\n- 若两次行动均使用等离子枪或等离子手枪，则第二次行动必须额外花费 1 AP。\n- 你不能选择两把灵能远程武器。\n每个己方狼侦察特工无论其命令如何，都可以进行反应。每当它完全位于你的风暴内进行反应时，你可以首先改变其命令，或改为改变其命令而不执行行动（对于后者，仍将其视为已在本转折点进行过反应）。",
+    "en_wahapedia": "During each friendly WOLF SCOUT operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions:\n1 additional AP must be spent for the second action if both actions are using a plasma gun or plasma pistol.\nYou cannot select two PSYCHIC ranged weapons.\nEach friendly WOLF SCOUT operative can counteract regardless of its order. Whenever it does so wholly within your STORM, you can change its order first, or change its order instead of performing an action (for the latter, still treat it as having counteracted this turning point)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "CLOAKED BY THE STORM",
+     "zh": "隐藏于暴风"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly WOLF SCOUT operative that’s wholly within your STORM, you can re-roll one of your defence dice.",
+     "zh": "每当一名特工射击一名完全位于你的风暴内的己方狼侦察特工时，你可以重掷你的一个防御骰。"
+    },
+    "fluff": {
+     "en": "Wolf Scouts are expert in using the uncanny tempests around them to their advantage, ensuring their desperate prey rarely get a clean shot.",
+     "zh": "狼侦察精于利用周围诡异的暴风雨为自身谋取优势，确保他们走投无路的猎物很少能获得不受干扰的射击机会。"
+    }
+   },
+   {
+    "name": {
+     "en": "STORM’S BITE",
+     "zh": "狂风肆虐"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).",
+     "zh": "每当一名己方狼侦察特工与一名位于你的风暴内的敌方特工进行近战时，该敌方特工的近战武器的攻击属性减 1（最低降至 3）。",
+     "en_wahapedia": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s wholly within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3)."
+    },
+    "fluff": {
+     "en": "Subjected to numbing temperatures, flying debris or the empyric lash of a Rune Priest Skjald, the Wolf Scouts’ enemies struggle to focus their wrath and skill.",
+     "zh": "狼侦察的敌人遭受令人麻木的低温、飞散的碎片或符文祭司诗人的亚空间鞭笞，难以集中自己的怒火与技艺。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "TEMPESTUOUS WRATH",
+     "zh": "寒风之怒"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly WOLF SCOUT operative is fighting or retaliating, if it’s wholly within your STORM or was wholly within your STORM at the start of the activation, its melee weapons have the Balanced weapon rule.",
+     "zh": "每当己方狼侦察特工进行近战或还击时，若它完全位于你的风暴内，或在激活开始时完全位于你的风暴内，其近战武器拥有平衡武器规则。"
+    },
+    "fluff": {
+     "en": "When roused, the elemental fury of Wolf Scouts is as ferocious as that of Fenris’ winter storms or the crackling lightning of its Season of Fire.",
+     "zh": "狼侦察一旦被激起，其元素之怒便如 Fenris 的冬季风暴，或 Season of Fire 中噼啪作响的闪电一般凶猛。"
+    }
+   },
+   {
+    "name": {
+     "en": "SAVAGE FIGHTERS",
+     "zh": "狂野斗士"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly WOLF SCOUT operative finishes retaliating, if it wasn’t incapacitated and is still within control range of the enemy operative in that sequence, you can inflict D3+1 damage on that enemy operative.",
+     "zh": "每当一名己方狼侦察特工完成还击时，若它未残废且仍处于该序列中敌方特工的控制范围内，你可以对该敌方特工造成 D3+1 伤害。"
+    },
+    "fluff": {
+     "en": "Once their prey have been cornered, the Wolf Scouts savagely sustain the pressure, ensuring no opportunity is missed to weaken their quarry.",
+     "zh": "猎物一旦被逼入绝境，狼侦察便会凶猛地持续施压，确保不会错过任何削弱猎物的机会。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "ACUTE SENSES",
+     "zh": "敏锐感官"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly WOLF SCOUT operative performs the Shoot action and you’re selecting a valid target. Until the end of that action, that friendly operative’s ranged weapons have the Range 6\" and Seek Light weapon rules and enemy operatives cannot be obscured.",
+     "zh": "当一名己方狼侦察特工执行射击行动且你正在选择有效目标时，使用此交战计谋。直到该行动结束，该己方特工的远程武器拥有射程 6\" 和追踪轻型武器规则，且敌方特工不能被遮挡。"
+    },
+    "fluff": {
+     "en": "The heightened acuity of the sons of Russ coupled with the keen hunter’s instincts of an experienced Wolf Scout enable these operatives to pick out their prey no matter where they hide.",
+     "zh": "Russ 之子高度敏锐的感知力，加上经验丰富的狼侦察所具备的敏锐猎手本能，使这些特工无论猎物藏身何处都能将其找出。"
+    }
+   },
+   {
+    "name": {
+     "en": "TOUCHED BY LOKYAR",
+     "zh": "洛基雅尔之魂"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF), if it’s fighting more than 5\" from other friendly operatives. You can re-roll any of your attack dice.",
+     "zh": "在为一名己方狼侦察特工（不包括芬里斯狼）掷完攻击骰后，若其进行近战时距离其他己方特工超过 5\"，使用此交战计谋。你可以重掷你的任意攻击骰。"
+    },
+    "fluff": {
+     "en": "Independence of spirit is exceptionally strong amongst Wolf Scouts. Enemies who believe them vulnerably isolated soon regret tackling these vicious survivalists.",
+     "zh": "狼侦察的精神独立性异常强烈。那些以为他们孤立可欺的敌人，很快就会后悔招惹这些凶猛的求生专家。"
+    }
+   },
+   {
+    "name": {
+     "en": "COUNTERATTACK",
+     "zh": "反击"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy at the end of an enemy operative’s activation, or after an enemy operative performs the Fight action. One friendly WOLF SCOUT operative can immediately perform a free Fight action, but you cannot select any other enemy operative to fight against during that action.",
+     "zh": "在敌方特工的激活结束时，或在敌方特工执行近战行动后，使用此交战计谋。一名己方狼侦察特工可以立即执行一次免费的近战行动，但你不能在该行动期间选择任何其他敌方特工作为近战对象。"
+    },
+    "fluff": {
+     "en": "The greatest hunters know never to waste the chance to make an unexpected lunge, their prey at its most vulnerable just as they strike.",
+     "zh": "最伟大的猎手深知，绝不能浪费出其不意地猛扑的机会，就在他们出击之际，猎物正处于最脆弱的时刻。"
+    }
+   },
+   {
+    "name": {
+     "en": "TRANSHUMAN PHYSIOLOGY",
+     "zh": "超人体格"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an operative is shooting a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF), in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+     "zh": "在掷防御骰步骤中，当一名特工射击一名己方狼侦察特工（不包括芬里斯狼）时，使用此交战计谋。你可以改为将你的一个普通成功保留为关键成功。"
+    },
+    "fluff": {
+     "en": "The genetically modified physiology of the Space Wolves is capable of resisting wounds that would kill alesser being.",
+     "zh": "太空野狼经过基因改造的生理结构能够抵抗足以杀死较弱生物的创伤。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "FROST WEAPONS",
+     "zh": "冰霜武器"
+    },
+    "text": {
+     "en": "Whenever a friendly WOLF SCOUT operative is wholly within your STORM, its combat blade (if any) has the Lethal 5+ weapon rule.",
+     "zh": "每当己方狼侦察特工完全位于你的风暴内时，其格斗刀（若有）拥有致命 5+ 武器规则。"
+    },
+    "fluff": {
+     "en": "These blisteringly cold weapons are crafted by a master Iron Priest and boast lethal edges. Some incorporate ice kraken fangs while others are shards of energised diamond, appearing as if forged from purest ice.",
+     "zh": "这些刺骨冰寒的武器由一位大师级 Iron Priest 打造，锋刃致命。有些融入了冰海妖的獠牙，另一些则是充能钻石的碎片，看起来仿佛由最纯净的冰锻造而成。"
+    }
+   },
+   {
+    "name": {
+     "en": "WOLFTEETH NECKLACES",
+     "zh": "狼牙项链"
+    },
+    "text": {
+     "en": "Once per turning point, when a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+     "zh": "每个转折点限一次，当一名己方狼侦察特工（不包括芬里斯狼）正在进行射击、近战或还击时，若你掷出两个或更多失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+    },
+    "fluff": {
+     "en": "The right to wear one of these fetishes may be earned in the contests of might held in the Chapter’s fortress monastery: the Fang. They recognise the bearer’s martial skill, and their capacity to draw upon great reserves of genetically augmented strength and perseverance.",
+     "zh": "佩戴其中一件护符的权利，可在战团要塞修道院 the Fang 举行的力量比试中赢得。它们认可佩戴者的武艺，也认可其调动经基因强化的力量与毅力的庞大储备的能力。"
+    }
+   },
+   {
+    "name": {
+     "en": "RUNIC CHARMS",
+     "zh": "符文守护"
+    },
+    "text": {
+     "en": "Once per turning point, when an operative is shooting a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) that’s wholly within your STORM, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+     "zh": "每个转折点一次，当一名特工射击一名完全位于你的风暴中的友方狼侦察特工（不包括芬里斯狼）时，在掷防御骰步骤开始时，你可以使用此规则。若你如此做，则将穿刺武器规则的 x 恶化 1（若有），直到该序列结束。请注意，穿刺 1 因此将被忽略。"
+    },
+    "fluff": {
+     "en": "Many pieces of a warrior’s wargear are artfully inscribed with runes, but only the enigmatic Rune Priests know the secrets of etching these more potent charms, which the Space Wolves believe can ward their very souls.",
+     "zh": "战士的许多武备上都精巧地刻有符文，但只有神秘的符文祭司知晓蚀刻这些效力更强的护符的秘诀，太空野狼相信这些护符能守护他们的灵魂本身。"
+    }
+   },
+   {
+    "name": {
+     "en": "TALISMANIC TROPHIES",
+     "zh": "战利品护符"
+    },
+    "text": {
+     "en": "Whenever a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) that’s wholly within your STORM is fighting or retaliating, in the Resolve Attack Dice step, you can subtract 1 from the damage inflicted on it from one normal success.",
+     "zh": "每当一名完全位于你的风暴中的友方狼侦察特工（不包括芬里斯狼）正在进行近战或还击时，在结算攻击骰步骤中，你可以从一次普通成功对其造成的伤害中减去 1。",
+     "en_wahapedia": "Whenever a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) that’s wholly within your STORM is fighting or retaliating, you can subtract 1 from the damage inflicted on it from one normal success."
+    },
+    "fluff": {
+     "en": "Thick pelts, skulls and tails adorn these sons of Russ.These trophies – taken from huge lupine beasts they have tracked and killed on Fenris – are seen as potent tokens of luck and protection against malign attacks.",
+     "zh": "厚实的毛皮、头骨和尾巴装点着这些 Russ 之子。这些战利品——取自他们在 Fenris 追踪并猎杀的巨大狼形野兽——被视为幸运与抵御恶意攻击的强效信物。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Runic Charms token",
+    "zh": "符文守护指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Wolfteeth Necklaces token",
+    "zh": "狼牙项链指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Storm marker",
+    "zh": "风暴标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Cast the Runes token",
+    "zh": "释放符文指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Haywire Mine marker",
+    "zh": "干扰地雷标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Call the Storm token",
+    "zh": "召唤风暴指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Hunter’s Senses token",
+    "zh": "猎人感官指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Pounce token",
+    "zh": "扑袭指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Lupine Guile token",
+    "zh": "狡诈如狼指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Guard token",
+    "zh": "戒备指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。"
+ ]
+}

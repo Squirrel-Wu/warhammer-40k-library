@@ -1,0 +1,1642 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "exaction-squad",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/exaction-squad",
+   "fetched": "2026-12-28",
+   "sha256_html": "b29b042bb186ded592103b37672ef15fd0c99b4e6cc18a52d335ca93d108ce90",
+   "html_bytes": 1419112,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/exaction-squad/",
+   "fetched": "2026-12-28",
+   "sha256_html": "5063a4971d856e814e7101e894f9ffedeeeee36d37fcdbd34e817dfe2e3e832d",
+   "html_bytes": 245146,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Exaction Squad",
+  "zh": "强征小队"
+ },
+ "faction": {
+  "en": "Agents of the Imperium",
+  "zh": "帝国特勤"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "gallowdark",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "exaction-squad:arbites-proctor-exactant",
+   "site_id": "exaction-squad:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Arbites Proctor-exactant",
+    "zh": "裁决官督法者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "LEADER",
+    "PROCTOR-EXACTANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Shotpistol",
+      "zh": "霰弹手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "范围 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Dominator maul & assault shield",
+      "zh": "统御之棰与突击盾"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Shock",
+      "Repress *"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Shock, Repress *",
+      "zh": "致命 5+、震荡、镇压 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Assault Shield",
+      "zh": "突击盾"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "If this operative has a dominator maul & assault shield, it has a 3+ Save stat.",
+      "zh": "如果此特工拥有统御之棰与突击盾，则其豁免为 3+。"
+     }
+    },
+    {
+     "name": {
+      "en": "DEPLOY NUNCIO-AQUILA",
+      "zh": "部署天鹰使节"
+     },
+     "kind": "unique_action",
+     "ap_cost": null,
+     "text": {
+      "en": "If your Nuncio-aquila marker isn’t in the killzone, place it within 6\" horizontally of this operative; otherwise, move your Nuncio-aquila marker up to 6\" horizontally. If this operative is removed from the killzone, remove your Nuncio-aquila marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "如果你的天鹰使节标识不在杀戮区中，将其放置在距此特工水平 6\" 以内；否则，将你的天鹰使节标识水平移动至多 6\"。如果此特工被移出杀戮区，则将你的天鹰使节标识从杀戮区中移除。此特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ],
+   "notes": [
+    "wahapedia 在此特工卡多出条目（未并入）：能力 Nuncio-aquila。"
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-castigator",
+   "site_id": "exaction-squad:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Arbites Castigator",
+    "zh": "裁决官惩戒者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "CASTIGATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Excruciator maul",
+      "zh": "拷打者之棰"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 5,
+     "damage_raw": "5/5",
+     "range_in": null,
+     "rules": [
+      "Rending",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Rending, Shock",
+      "zh": "撕裂、震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Engendered Focus",
+      "zh": "专心致志"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can ignore any changes to this operative’s stats (including its weapons’ stats, but excluding its Save stat).",
+      "zh": "你可以忽略此特工属性的任何变化（包括其武器的属性，但不包括其豁免）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Zealous Dedication",
+      "zh": "狂热奉献"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "zh": "每当一颗攻击骰对此特工造成 3 点或更多伤害时，掷一个 D6：若结果为 5+，则从该次造成的伤害中减去 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Castigator’s Arrest",
+      "zh": "惩戒者的逮捕"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative is within control range of this operative, if no other enemy operatives are within this operative’s control range, that enemy operative cannot perform the Fall Back action.",
+      "zh": "每当一名敌方特工位于此特工的控制范围内时，若没有其他敌方特工位于此特工的控制范围内，则该敌方特工不能执行后撤行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-chirurgant",
+   "site_id": "exaction-squad:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Arbites Chirurgant",
+    "zh": "裁决官外科医生"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "MEDIC",
+    "CHIRURGANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "MEDIKIT",
+      "zh": "医疗包"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly EXACTION SQUAD operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择此特工控制范围内的一名己方强征小队特工，使其恢复至多 2D3 点已失去的生命值。它不能是在本转折点期间曾对其使用过“医疗！”规则的特工。此特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-gunner",
+   "site_id": "exaction-squad:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Arbites Gunner",
+    "zh": "裁决官炮手"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Grenade launcher",
+      "zh": "榴弹发射器"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy stubber (focused)",
+      "zh": "重机枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash Only)"
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash Only)",
+      "zh": "重型(仅限冲刺)"
+     }
+    },
+    {
+     "name": {
+      "en": "Heavy stubber (sweeping)",
+      "zh": "重机枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Heavy (Dash Only)",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Heavy (Dash Only), Torrent 1\"",
+      "zh": "重型(仅限冲刺)，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Webber",
+      "zh": "投网枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": 12,
+     "rules": [
+      "Severe",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 12\", Severe, Stun",
+      "zh": "射程 12\"，严重，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "exaction-squad:arbites-leashmaster",
+   "site_id": "exaction-squad:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Arbites Leashmaster",
+    "zh": "裁决官束犬大师"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "LEASHMASTER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Shotpistol",
+      "zh": "霰弹手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "范围 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Handler",
+      "zh": "训犬师"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, you can activate a ready friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative at the same time. Complete their activations action by action in any order.",
+      "zh": "每当此特工被激活时，你可以同时激活一名就绪的己方强征小队 R-VR赛博獒犬特工。以任意顺序，一个行动接一个行动地完成他们的激活。"
+     }
+    },
+    {
+     "name": {
+      "en": "Attack Pattern",
+      "zh": "攻击模式"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT in the first turning point. Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle: Aggressive: Its melee weapons have the Relentless weapon rule. Swift: Add 2\" to its Move stat. Defensive: Improve its Save stat by 1.",
+      "zh": "在第一转折点发动战略计划。为一名己方强征小队 R-VR赛博獒犬特工选择以下两种攻击模式，供其在战斗中使用：进攻：其近战武器具有毫不留情武器规则。迅捷：其移动属性增加 2\"。防御：其豁免属性提高 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "R-VR COMMAND",
+      "zh": "R-VR指令"
+     },
+     "kind": "unique_action",
+     "ap_cost": 0,
+     "text": {
+      "en": "Select one friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative and change one of its attack patterns.",
+      "zh": "选择一名己方强征小队 R-VR赛博獒犬特工，并更改其一项攻击模式。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝0AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:r-vr-cyber-mastiff",
+   "site_id": "exaction-squad:5",
+   "ordinal": 5,
+   "name": {
+    "en": "R-VR Cyber-mastiff",
+    "zh": "R-VR赛博獒犬"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "R-VR CYBER-MASTIFF"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀25mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Mechanical bite",
+      "zh": "机械撕咬"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Beast",
+      "zh": "野兽"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot perform any actions other than Apprehend, Charge, Dash, Fall Back, Fight, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren’t on its datacard.",
+      "zh": "此特工不能执行扣押、冲锋、冲刺、后撤、近战、戒备、转移、拾取标识和放置标识之外的任何行动。它不能使用任何不在其数据卡上的武器。"
+     }
+    },
+    {
+     "name": {
+      "en": "APPREHEND",
+      "zh": "扣押"
+     },
+     "kind": "unique_action",
+     "ap_cost": 0,
+     "text": {
+      "en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
+      "zh": "选择此特工控制范围内的一名敌方特工。直到该敌方特工不再位于此特工的控制范围内，或直到此特工再次执行此行动（以先发生者为准），使该敌方特工的武器的命中属性恶化 1（此效果不与受创叠加）；此外，该敌方特工不能执行后撤行动。除非此特工的控制范围内有一名敌方特工，否则它不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝0AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-malocator",
+   "site_id": "exaction-squad:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Arbites Malocator",
+    "zh": "裁决官定迹者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "MALOCATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Acute Focus",
+      "zh": "极度专注"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker, Veriscant or a mission action for 1 less AP.",
+      "zh": "在此特工的每次激活中限一次，它可以少花 1 AP 执行拾取标识、放置标识、核实扫描或一次任务行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "VERISCANT",
+      "zh": "核实扫描"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Lethal 5+ and Severe weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名此特工可见的敌方特工。直到此特工的下一次激活开始，或直到其残废，或直到它再次执行此行动（以先发生者为准），每当一名己方强征小队特工对该敌方特工进行射击、近战或反击时，该己方特工的武器具有致命 5+与严重武器规则。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-marksman",
+   "site_id": "exaction-squad:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Arbites Marksman",
+    "zh": "裁决官神枪手"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "MARKSMAN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Executioner shotgun (concealed)",
+      "zh": "处刑者霰弹枪（隐匿）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 0,
+     "damage_raw": "4/0",
+     "range_in": null,
+     "rules": [
+      "Devastating 4",
+      "Heavy",
+      "Silent",
+      "Concealed Position *"
+     ],
+     "rules_text": {
+      "en": "Devastating 4, Heavy, Silent, Concealed Position *",
+      "zh": "毁灭 4，重型，安静，隐匿位置 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Executioner shotgun (mobile)",
+      "zh": "处刑者霰弹枪（移动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Executioner shotgun (stationary)",
+      "zh": "处刑者霰弹枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 0,
+     "damage_raw": "4/0",
+     "range_in": null,
+     "rules": [
+      "Devastating 4",
+      "Heavy"
+     ],
+     "rules_text": {
+      "en": "Devastating 4, Heavy",
+      "zh": "毁灭 4，重型"
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Concealed Position",
+      "zh": "隐匿位置"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+      "zh": "此特工只能在战斗中首次执行射击行动时使用此武器。"
+     }
+    },
+    {
+     "name": {
+      "en": "OPTICS",
+      "zh": "瞄准"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "直到此特工的下一次激活开始：其处刑者霰弹枪的隐匿与静止形态具有致命 5+武器规则。每当它用其处刑者霰弹枪射击时，敌方特工不能被遮挡。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-revelatum",
+   "site_id": "exaction-squad:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Arbites Revelatum",
+    "zh": "裁决官启示者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "REVELATUM"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Scoped shotpistol (short range)",
+      "zh": "带瞄准镜的霰弹手枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Scoped shotpistol (long range)",
+      "zh": "带瞄准镜的霰弹手枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "First in the Field",
+      "zh": "率先入场"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT in the first turning point. If this operative is wholly within your drop zone, it can immediately perform a free Reposition action.",
+      "zh": "在第一转折点发动战略计划。若此特工完全位于你的降落区内，它可以立即执行一次免费的转移行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "SPOT",
+      "zh": "侦测"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名此特工可见且位于其 8\" 范围内的敌方特工。直到转折点结束，每当一名己方强征小队特工射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工不能被遮挡。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-subductor",
+   "site_id": "exaction-squad:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Arbites Subductor",
+    "zh": "裁决官冲覆者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "SUBDUCTOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Shotpistol",
+      "zh": "霰弹手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "范围 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Shock maul & assault shield",
+      "zh": "震荡棰与突击盾"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Repress *"
+     ],
+     "rules_text": {
+      "en": "Shock, Repress *",
+      "zh": "震荡，镇压 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Stubborn Subjugator",
+      "zh": "顽固镇压者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can ignore any changes to the Hit stat of this operative’s melee weapons.",
+      "zh": "你可以忽略此特工近战武器的命中属性的任何变化。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-vigilant",
+   "site_id": "exaction-squad:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Arbites Vigilant",
+    "zh": "裁决官警戒者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "VIGILANT"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Close Quarters Vigilance",
+      "zh": "近距离警戒"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn’t performed the Charge action during the activation, or if it’s a counteraction. Note this operative isn’t restricted from performing the Charge action after performing the Shoot action.",
+      "zh": "此特工位于敌方特工的控制范围内时，可以执行射击行动（戒备除外），但仅当其在本次激活中尚未执行冲锋行动，或该射击为反制行动。注意，此特工在执行射击行动后仍可执行冲锋行动，不受限制。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "exaction-squad:arbites-vox-signifier",
+   "site_id": "exaction-squad:11",
+   "ordinal": 11,
+   "name": {
+    "en": "Arbites Vox-signifier",
+    "zh": "裁决官辨音者"
+   },
+   "keywords": [
+    "EXACTION SQUAD",
+    "IMPERIUM",
+    "ADEPTUS ARBITES",
+    "VOX-SIGNIFIER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Combat shotgun (close range)",
+      "zh": "战斗霰弹枪（近距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 6,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 6\"",
+      "zh": "范围 6\""
+     }
+    },
+    {
+     "name": {
+      "en": "Combat shotgun (long range)",
+      "zh": "战斗霰弹枪（远距离）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "5+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Repression baton",
+      "zh": "镇压短棍"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly EXACTION SQUAD operative visible to this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择另一名此特工可见的己方强征小队特工。直到该特工的下一次激活结束，其行动点数上限加 1。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Ruthless Efficiency",
+    "zh": "无情效率"
+   },
+   "text": {
+    "en": "A target, whether marked to be apprehended or eliminated, stands little chance of escaping the attention of an Adeptus Arbites Exaction Squad.\nWhenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you’re selecting a valid target, you can use this rule. If you do, having other friendly EXACTION SQUAD operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+    "zh": "无论是被标记为扣押还是被消灭的目标，都几乎不可能逃脱法务部强征小队的注意。\n每当一名己方强征小队特工正在射击（使用破片手雷或穿甲手雷时除外），并且你正在选择有效目标时，你可以使用此规则。若你这样做，即使其他己方强征小队特工位于该敌方特工的控制范围内，也不会阻止该敌方特工被选中。",
+    "en_wahapedia": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you’re selecting a valid target, you can use this rule. If you do, having other friendly EXACTION SQUAD operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Marked for Justice",
+    "zh": "标记审判"
+   },
+   "text": {
+    "en": "Exaction Squads prioritise their targets, focusing their ire on those marked for immediate punishment before moving on to the next transgressor.\nSTRATEGIC GAMBIT. Select one enemy operative to be your mark for the turning point. Whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against your mark, that friendly operative’s weapons have the Punishing weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
+    "zh": "强征小队会优先处理目标，将怒火集中在那些被标记为立即受罚的人身上，然后再转向下一名违法者。\n战略计划。选择一名敌方特工作为你在本转折点的标记。每当己方强征小队特工对标记进行射击、近战或反击时，该己方特工的武器具有重击武器规则。每当你的标记陷入残废，你可以选择一名新的敌方特工作为你在本转折点的标记（并且可以在本转折点期间继续这样做）。",
+    "en_wahapedia": "STRATEGIC GAMBIT. Select one enemy operative to be your mark for the turning point. Whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against your mark, that friendly operative’s weapons have the Punishing weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Repress",
+    "zh": "镇压"
+   },
+   "text": {
+    "en": "Experienced in suppressing riots, rebellions and various other kinds of unrest, the Adeptus Arbites are resilient in the face of any oncoming foe, no matter their origin.\nSome weapons in this team’s rules have the Repress weapon rule below.\n* Repress: Whenever this operative is using this weapon:\n- Each of your blocks can be allocated to block two unresolved successes (instead of one).\n- If this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker).",
+    "zh": "法务部在镇压暴乱、叛乱及各种其他动乱方面经验丰富，面对任何来袭之敌，无论其来自何处，都能坚韧应对。\n本队规则中的一些武器具有下方的镇压武器规则。\n* 镇压：每当此特工使用此武器时：\n- 你的每个格挡都可以分配用于格挡两个未解决的成功结果（而非一个）。\n- 若此特工正在反击，则你结算第一个攻击骰（即由防御方而非攻击方结算）。",
+    "en_wahapedia": "Some weapons in this team’s rules have the Repress weapon rule below.\n*Repress: Whenever this operative is using this weapon:\nEach of your blocks can be allocated to block two unresolved successes (instead of one).\nIf this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "GUILT REVEALS ITSELF",
+     "zh": "罪恶自我揭示"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever you’re selecting a valid target for a friendly EXACTION SQUAD operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly EXACTION SQUAD operative is within 2\" as normal.",
+     "zh": "每当你为一名己方强征小队特工选择有效目标时，位于其 4\" 范围内的敌方特工不能拥有掩护（而非 2\"）。虽然这可能使此类特工能够成为目标（假设他们可见），但这不会移除他们的掩护豁免（若有），除非该己方强征小队特工如常位于 2\" 范围内。"
+    },
+    "fluff": {
+     "en": "Exaction Squads are relentless in their pursuit of the condemned. Few escape their clutches.",
+     "zh": "强征小队追捕被定罪者时穷追不舍。很少有人能逃脱他们的掌心。"
+    }
+   },
+   {
+    "name": {
+     "en": "INVIOLATE JURISDICTION",
+     "zh": "不可侵犯的权威"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly EXACTION SQUAD operative that’s within 2\" of an objective marker or an enemy operative, you can re-roll one of your defence dice.",
+     "zh": "每当一名特工正对一名己方强征小队特工射击，而该己方强征小队特工位于某个目标标识或某名敌方特工的 2\" 范围内时，你可以重掷你的一枚防御骰。"
+    },
+    "fluff": {
+     "en": "Emboldened by the authority they hold, Exaction Squads will fight with zealous determination to hold key positions against the foe.",
+     "zh": "受自己所掌握权威的鼓舞，强征小队将以狂热的决心战斗，抵御敌人并守住关键阵地。"
+    }
+   },
+   {
+    "name": {
+     "en": "DISPENSE JUSTICE",
+     "zh": "施予正义"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly EXACTION SQUAD operative is fighting or retaliating, if it hasn’t moved more than its Move stat during the activation, or if it’s a counteraction, its melee weapons have the Ceaseless weapon rule.",
+     "zh": "每当一名己方强征小队特工进行近战或反击时，如果其在本次激活期间移动的距离未超过其移动属性，或者这是一次反制行动，则其近战武器具有无休武器规则。"
+    },
+    "fluff": {
+     "en": "In pursuit of the guilty, Arbitrators are focused, disciplined and utterly determined.",
+     "zh": "在追捕罪犯时，法务官们专注、守纪且无比坚定。"
+    }
+   },
+   {
+    "name": {
+     "en": "TERMINAL DECREE",
+     "zh": "最终判决"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly EXACTION SQUAD operative is shooting an enemy operative within 6\" of it, or whenever a friendly EXACTION SQUAD GUNNER operative is shooting, that friendly operative’s ranged weapons have the Balanced weapon rule.",
+     "zh": "每当一名己方强征小队特工射击距其 6\" 内的敌方特工，或每当一名己方强征小队炮手特工射击时，该己方特工的远程武器具有平衡武器规则。"
+    },
+    "fluff": {
+     "en": "A dangerous quarry has been judged guilty of heinous crimes against the Imperium and must be terminated with extreme prejudice.",
+     "zh": "一名危险的猎物已被裁定犯有危害帝国的滔天罪行，必须被毫不留情地处决。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "LONG ARM OF THE EMPEROR'S LAW",
+     "zh": "帝皇律法的长臂"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a weapon with the Range x weapon rule (excluding frag or krak grenade). Until the end of that action, add 3\" to x.",
+     "zh": "当一名己方强征小队特工执行射击行动并选择具有范围x武器规则的武器时（不包括破片手雷或穿甲手雷），使用此交战计谋。直到该行动结束，使 x 增加 3\"。"
+    },
+    "fluff": {
+     "en": "No one escapes the merciless judgement of the Adeptus Arbites.",
+     "zh": "无人能逃脱法务部无情的审判。"
+    }
+   },
+   {
+    "name": {
+     "en": "EXACT PUNISHMENT",
+     "zh": "实行制裁"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after an enemy operative shoots against or fights against a friendly EXACTION SQUAD operative within 6\" of it, and that friendly operative isn’t incapacitated as a result. That friendly operative can immediately perform either a free Shoot or a free Fight action, but you cannot select any other enemy operative as a valid target or to fight against during that action (note that secondary targets from the Blast weapon rule can still be targeted).",
+     "zh": "在一名敌方特工对一名距其 6\" 内的己方强征小队特工进行射击或近战后，若该己方特工并未因此陷入残废，使用此交战计谋。该己方特工可以立即执行一次免费的射击或近战行动，但在该行动期间，你不能选择任何其他敌方特工作为有效目标或近战对象（注意，来自爆炸武器规则的次要目标仍可被选为目标）。"
+    },
+    "fluff": {
+     "en": "To strike against an Arbitrator is an offence punishable by immediate termination.",
+     "zh": "对仲裁官出击是一项罪行，可处以立即处决。"
+    }
+   },
+   {
+    "name": {
+     "en": "BRUTAL BACKUP",
+     "zh": "残暴支援"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly EXACTION SQUAD operative’s activation, before or after it performs an action. Select one enemy operative within its control range. One other friendly EXACTION SQUAD operative can immediately perform a free Fight action, but you cannot select any other enemy operative to fight against during that action.",
+     "zh": "在一名己方强征小队特工的激活期间，在其执行一项行动之前或之后，使用此交战计谋。选择其控制范围内的一个敌方特工。另一名己方强征小队特工可以立即执行一次免费的近战行动，但在该行动期间，你不能选择任何其他敌方特工作为近战对象。"
+    },
+    "fluff": {
+     "en": "When combating the most belligerent of foes, Arbitrators may combine their considerable might to bludgeon the guilty with baton and maul.",
+     "zh": "在对抗最好斗的敌人时，仲裁官可以汇聚他们相当可观的武力，用短棍和战棰痛击罪人。"
+    }
+   },
+   {
+    "name": {
+     "en": "EXECUTION ORDER",
+     "zh": "处刑命令"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an enemy operative performs a mission action (excluding Breach and Operate Hatch). Alternatively, use it at the end of the Firefight phase and select one enemy operative that controls an objective marker. In either case, the next time your opponent would activate that enemy operative, you can interrupt that activation and activate a ready friendly EXACTION SQUAD operative. If you do, during that activation, that friendly operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, that friendly operative’s activation is cancelled). After completing that friendly operative’s activation, continue that enemy operative’s activation (if possible). You cannot use this ploy again until that enemy operative is activated or incapacitated.",
+     "zh": "当一名敌方特工执行任务行动（不包括破拆和操作舱门）时，使用此交战计谋。或者，在交战阶段结束时使用它，并选择一名控制着目标标识的敌方特工。无论哪种情况，下一次你的对手要激活该敌方特工时，你可以打断那次激活，并激活一名就绪的己方强征小队特工。若你如此做，则在那次激活中，该己方特工必须对该敌方特工进行射击或近战，并且在此之前不能对其他任何敌方特工这样做（若无法做到，则该己方特工的激活被取消）。完成该己方特工的激活后，继续该敌方特工的激活（若可能）。在该敌方特工被激活或残废之前，你不能再次使用此计谋。"
+    },
+    "fluff": {
+     "en": "Those who have earned the ire of the Imperium are marked by the Adeptus Arbites for execution, their termination prioritised.",
+     "zh": "那些招致帝国怒火的人已被法务部标记为处决对象，其终结将被优先处理。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "REINFORCED MIRROR-VISOR",
+     "zh": "加固目镜"
+    },
+    "text": {
+     "en": "You can ignore any changes to the APL stat of friendly EXACTION SQUAD operatives, and they aren’t affected by enemy operatives’ Shock weapon rule.",
+     "zh": "你可以忽略己方强征小队特工的行动点数上限属性的任何变化，且他们不受敌方特工的震荡武器规则影响。"
+    },
+    "fluff": {
+     "en": "This armoured visor is designed to shield the wearer from blinding and disorientating weapons or devices.",
+     "zh": "这款装甲护目镜旨在保护佩戴者免受致盲和令人迷失方向的武器或装置的影响。"
+    }
+   },
+   {
+    "name": {
+     "en": "MANACLES",
+     "zh": "镣铐"
+    },
+    "text": {
+     "en": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly EXACTION SQUAD operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation / counteraction (no AP are spent on it), and you cannot use this rule again during this turning point..",
+     "zh": "每当一名敌方特工位于一名己方强征小队特工的控制范围内并将执行后撤行动时，若没有其他敌方特工位于该己方特工的控制范围内，你可以使用此规则。若你这样做，掷两个 D6；若该敌方特工拥有比该己方特工更高的耐伤，则改为掷一个 D6。若任一结果为 4+，该敌方特工在该次激活／反击行动期间不能执行该行动（不会为此花费 AP），并且在本转折点期间你不能再次使用此规则。",
+     "en_wahapedia": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly EXACTION SQUAD operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.."
+    },
+    "fluff": {
+     "en": "These adamantine manacles prevent captive subjects from escaping custody.",
+     "zh": "这些精金镣铐可防止被囚禁的对象逃脱拘押。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "STROBING PHOSPHOR-LUMEN",
+     "zh": "频闪磷光灯"
+    },
+    "text": {
+     "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly EXACTION SQUAD operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+     "zh": "每当一名敌方特工对一名距其 2\" 内的己方强征小队特工进行射击、近战或反击时，你的对手不能重掷其结果为 1 的攻击骰。"
+    },
+    "fluff": {
+     "en": "The brilliant white, flickering light of this rotating lumen device has the effect of disorientating foes caught in its beam.",
+     "zh": "这台旋转照明装置发出的明亮白色闪烁光芒，会使落入其光束的敌人迷失方向。"
+    }
+   },
+   {
+    "name": {
+     "en": "SPECIAL ISSUE SHELLS",
+     "zh": "特殊弹药"
+    },
+    "text": {
+     "en": "Up to twice per turning point, when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a combat shotgun, executioner shotgun, scoped shotpistol or shotpistol, you can use this rule. If you do, select one of the following weapon rules for that weapon to have until the end of that action: Saturate. Piercing 1, but only if the target has a Save stat of 3+ or better. Torrent 1\", but you cannot select more than one secondary target.",
+     "zh": "每个转折点至多两次，当一名己方强征小队特工正在执行射击行动，并且你选择战斗霰弹枪、行刑者霰弹枪、带瞄准镜的霰弹手枪或霰弹手枪时，你可以使用此规则。若如此做，为该武器选择以下一项武器规则，使其在直至该行动结束时拥有该规则：集中。穿刺 1，但仅当目标具有 3+ 或更高的豁免属性时适用。洪流 1\"，但你不能选择多于一个次要目标。"
+    },
+    "fluff": {
+     "en": "Arbites shotguns can be loaded with a wide range of specialist ammunition, including but not limited to incendiary rounds and armour-piercing slugs.",
+     "zh": "法务部霰弹枪可以装填多种多样的特种弹药，包括但不限于燃烧弹和穿甲弹。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Medic token",
+    "zh": "医疗指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Apprehend token",
+    "zh": "扣押指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Marked for Justice token",
+    "zh": "标记审判指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Veriscant token",
+    "zh": "核实扫描指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Spot token",
+    "zh": "侦测指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Aggressive token",
+    "zh": "强攻指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Swift token",
+    "zh": "迅捷指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Defensive token",
+    "zh": "防御指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Nuncio-aquila token",
+    "zh": "Nuncio-aquila 指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 2 处分歧。"
+ ]
+}

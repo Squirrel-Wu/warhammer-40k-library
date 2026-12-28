@@ -1,0 +1,1630 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "ratlings",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/ratlings/",
+    "fetched": "2026-12-28",
+    "sha256_html": "6a3d660ab932a31a118a1f113d4b68a0b4b2d20263ec65d8d9a230d4ed83f6da",
+    "html_bytes": 230115,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Ratlings",
+    "zh": null
+  },
+  "faction": {
+    "en": "Astra Militarum",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Security",
+      "zh": null
+    },
+    {
+      "en": "Infiltration",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "ratlings:ratling-fixer",
+      "ordinal": 0,
+      "name": {
+        "en": "Ratling Fixer",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "FIXER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Battle rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Munitorum Contacts",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can select one additional equipment option.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Target Designation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Select one enemy operative. Until the end of the turning point, whenever a friendly RATLING operative is shooting that enemy operative with a rifle, that weapon has the Lethal 5+ weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-battlemutt",
+      "ordinal": 1,
+      "name": {
+        "en": "Ratling Battlemutt",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BATTLEMUTT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 4,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bite",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Early Warning",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after an enemy operative performs an action in which it moves or is set up, you can interrupt to use this rule. If you do, each friendly RATLING operative (excluding OGRYN and BULLGRYN) within 6\" of this operative and within 2\" of that enemy operative can immediately perform a free Dash or Fall Back action in an order of your choice (choose separately for each), but it cannot move more than 3\" during that action. In either case, each one cannot end that move within 2\" of an enemy operative unless it’s not visible to every enemy operative when it ends that move (if this isn’t possible for an operative, it cannot move).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Beast",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight and Reposition. It cannot use any weapons that aren’t on its datacard.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:bullgryn",
+      "ordinal": 2,
+      "name": {
+        "en": "Bullgryn",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BULLGRYN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 16,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Grenadier gauntlet",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power maul",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Brute shield",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Slabshield",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative has a slabshield, it has a 3+ Save stat; if it has a brute shield, whenever it’s fighting or retaliating, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Brute",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Slow-witted",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ogryn",
+      "ordinal": 3,
+      "name": {
+        "en": "Ogryn",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "OGRYN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 16,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ripper gun",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Punishing"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Punishing",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Bayonet Charge",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative finishes moving during the Charge action, you can inflict D3+1 damage on one enemy operative within its control range.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Brute",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Slow-witted",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-big-shot",
+      "ordinal": 4,
+      "name": {
+        "en": "Ratling Big Shot",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BIG SHOT"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tankstopper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 1",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1, Heavy (Dash only), Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tankstopper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 2,
+          "damage_raw": "4/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 4",
+            "Heavy",
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Devastating 4, Heavy, Piercing 1, Severe",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "ratlings:ratling-bomber",
+      "ordinal": 5,
+      "name": {
+        "en": "Ratling Bomber",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BOMBER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Explosive arsenal",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 3,
+          "rules": [
+            "Blast 1\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Blast 1\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic arm",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Tripwire",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When setting up equipment before the battle, you can set up to two of your Tripwire markers up wholly within your territory and more than 2\" from other markers, access points and Accessible terrain. The first time that marker is within an enemy operative’s control range, remove that marker, subtract 1 from that operative’s APL stat until the end of its next activation and end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Mine",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Mines you select from universal equipment inflict 2D3+3 damage instead, and friendly RATLING operatives (excluding OGRYN and BULLGRYN) are ignored for your mines’ effects (i.e. they cannot trigger or take damage from them). This takes precedence over the normal mines rules.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-hardbit",
+      "ordinal": 6,
+      "name": {
+        "en": "Ratling Hardbit",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "HARDBIT"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Battle rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat knife",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Hunter",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order. If it does so during its activation, until the end of that activation, add 1 to the Atk stat of its combat knife and that melee weapon has the Brutal weapon rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Lie in Wait",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is retaliating while Light or Heavy terrain is within its control range, you resolve the first attack dice (i.e. defender instead of attacker).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-raider",
+      "ordinal": 7,
+      "name": {
+        "en": "Ratling Raider",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "RAIDER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Dagger",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SLINGSHOT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Select a point on a terrain feature; that point must be visible to and within 6\" of this operative. Remove this operative from the killzone and set it back up wholly within 6\" horizontally of that point, not within control range of enemy operatives, and with that point visible to it. This action is treated as a Reposition action. This operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge, Fall Back or Shoot action (or vice versa).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Grappling Hook",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-sneak",
+      "ordinal": 8,
+      "name": {
+        "en": "Ratling Sneak",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNEAK"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy, Silent",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "OPTICS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Evade",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after an enemy operative performs an action, you can interrupt and perform a free Dash action with this operative. Note this operative cannot use the Scarper faction rule (it has this rule instead).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-sniper",
+      "ordinal": 9,
+      "name": {
+        "en": "Ratling Sniper",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNIPER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "ratlings:ratling-spotter",
+      "ordinal": 10,
+      "name": {
+        "en": "Ratling Spotter",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SPOTTER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-stashmaster",
+      "ordinal": 11,
+      "name": {
+        "en": "Ratling Stashmaster",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "STASHMASTER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Light-fingered",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Well Stocked",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If you select an Ammo Cache from universal equipment, you can set up an additional Ammo Cache marker.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:ratling-vox-thief",
+      "ordinal": 12,
+      "name": {
+        "en": "Ratling Vox-Thief",
+        "zh": null
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-THIEF"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "INTERCEPT COMMUNICATIONS",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 1,
+          "text": {
+            "en": "SUPPORT. Select one other friendly RATLING operative visible to and within 6\" of this operative. Until the end of its next activation, add 1 to that operative’s APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Scarper",
+        "zh": null
+      },
+      "text": {
+        "en": "After each enemy operative’s activation, before the next operative is activated, one friendly RATLING operative (excluding BULLGRYN, OGRYN and SNEAK) can perform a free Dash action, but it cannot end that move within 3\" of an enemy operative unless it’s not visible to every enemy operative when it ends that move.\nEach friendly operative can only do this once per turning point, and cannot do so after the final activation of the turning point.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "SNIPER POSITIONS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING operative is more than 6\" from enemy operatives and within 1\" of Heavy terrain, the stationary profile of its rifle (if any) has the Silent weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Ratlings spend hours or even days selecting vantage points, ensuring that any position they take affords them effective cover and clear sight lines from which to pick off the advancing foe.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SHIFTY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING operative (excluding OGRYN or BULLGRYN) has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Small of stature and well used to hiding from larger foes, Ratlings use terrain and shadow to their advantage.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CRACK SHOTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING operative is shooting an enemy operative more than 6\" from it, if that friendly operative hasn’t performed the Charge, Fall Back or Reposition action during the activation, or if it’s a counteraction, its rifle (if any) has the Balanced weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "It is said that a Ratling can put a bullet through an opponent’s eye socket from more than a thousand yards away.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "FRONTLINE ASSAULT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative within your opponent’s territory or within 3\" of an objective marker is shooting, fighting or retaliating, its weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Ogryns are brutish, muscular soldiers who are most effective when deployed as close combat troops.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SURVIVAL INSTINCTS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative is shooting against or fighting against a friendly RATLING operative (excluding OGRYN or BULLGRYN) and you’re allocating a dice to block. If it’s a normal success, it can block one unresolved critical success; if it’s a critical success, it can block two unresolved successes (normal or critical).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Lacking physical strength and fortitude, Ratlings rely upon their reflexes and natural instincts to save themselves from harm.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LARCENOUS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly RATLING operative’s activation (excluding OGRYN or BULLGRYN). Until the end of that activation, that operative doesn’t have to control a marker to perform the Pick Up Marker or mission actions that usually require this (this takes precedence over that action’s conditions – it only needs to contest the marker), and having an enemy operative within its control range doesn’t prevent it from doing so.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Their diminutive size and gift for stealth makes Ratlings naturally skilled thieves.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SHARPSHOT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly RATLING operative is performing the Shoot action with a rifle and you’re selecting a valid target. Having other friendly RATLING operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Ratlings can pick out enemies in the thick of even the most chaotic battles. Many soldiers have been saved from certain death by their precise fire.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SHOOT AND HIDE",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after a friendly RATLING operative that has an Engage order performs the Shoot action with a rifle. If it’s more than 3\" from enemy operatives, or not visible to every enemy operative, you can change its order to Conceal. Alternatively, use this firefight ploy when a friendly RATLING operative is on Vantage terrain and is shooting. During that action, you can ignore ramparts less than 2\" tall within its control range when determining visibility.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "A sniper is vulnerable once their position has been detected, thus Ratling sharpshooters are constantly sneaking away.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "PURLOINED RATIONS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you’ve rolled your attack dice, you can use this rule. If you do, improve the Hit stat of its rifle by 1 until the end of that sequence. This can allow you to apply the Hit stat change during an action (this takes precedence over the core rules).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Ratlings have a well-earned reputation for greed. No field kitchen is safe from their thieving hands. It is not uncommon for a Ratling to settle a rumbling belly with a link of freshly liberated protein reconstitution prior to firing a killing shot.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "STOLEN GOODS",
+          "zh": null
+        },
+        "text": {
+          "en": "At the end of the Select Operatives step, roll one D3. If the result is: 1, you lose 1CP. 2, you gain 1CP. 3, your opponent loses 1CP.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Ratlings are notoriously light-fingered, capable of seizing intel and equipment from under the noses of their foes.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "LUCKY ROUND",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you’ve rolled your attack dice, you can use this rule. If you do, that weapon has the Severe weapon rule until the end of that sequence.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Superstitious by nature, many Ratlings hold back a lucky round with which to target a large or power ful foe, kill an enemy that’s wronged them, or make a particularly tricky shot.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "IMPROVISED ARMOUR",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative, defence dice results of 5+ are critical successes.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Such is the size of Ogryns that precious little standard-issue armour fits their bulky frames. Most are outfitted instead with makeshift plates forged from thick armour and tank tracks ripped from destroyed vehicles.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Target Designation token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spot token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Scarper token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Early Warning token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Explosive Arsenal token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Evade token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Optics token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tripwire marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lucky Round token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Purloined Rations token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you clarify what the Team Selection page means when saying ‘Up to three times, instead of selecting one of these operatives, you can select one RATLING ploy to cost you 0CP for the battle’ in reference to BULLGRYN and OGRYN operatives?",
+        "zh": null
+      },
+      "a": {
+        "en": "A RATLING kill team always consists of one FIXER and ten additional operatives. Up to three of those additional operatives can be BULLGRYN or OGRYN. For each of those three that is not, you select a different RATLING operative and one ploy to cost you 0CP for the battle.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "If an operative performs an action in which it moves or is set up outside of the Firefight phase, can a RATLING BATTLEMUTT still interrupt with its Early Warning rule?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

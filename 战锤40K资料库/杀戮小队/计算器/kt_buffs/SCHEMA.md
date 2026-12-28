@@ -8,6 +8,7 @@
 1. **原文即数据**：`text_en` 必须从 `kt_data/site/teams/<slug>.json`（或核心规则、杀伤区存档）**逐字复制**，不许改写、不许省略、不许翻译后再抄。
 2. **只登记影响射击序列的规则**：改命中骰、防御骰、伤害、可选目标合法性、射击次数、或武器规则的才建条目。只影响近战、移动、APL、部署、任务的，在文件末尾 `not_for_shooting` 里记一行（名字＋一句为什么），不建条目。
 3. **拿不准就标歧义**：`"ambiguity": true`，并在 `notes` 里把两种读法都写出来，取**最贴字面**的那种写进 `effect`。不许自行裁定。
+4. **战前选派要显式**：装备、战团战术、条令、特工配装选项这类依赖战前选择的规则，条目必须填 `choice`，只写在 `notes` 里不算。否则程序会把所有选项同时当成已选。
 
 ## 文件
 
@@ -37,7 +38,21 @@
 }
 ```
 
-`shoot_count`＝每激活能执行几次射击动作。这是各队的阵营条款（阿斯塔特双射且至少一发用爆矢手枪或爆矢枪；凡人队默认单射），从阵营规则原文取；没有这种条款就是 `"n": 1`，`text_en` 与 `anchor` 填 null。
+`shoot_count`＝每激活能执行几次射击动作。这是各队的阵营条款（阿斯塔特双射且至少一发用爆矢手枪或爆矢枪；凡人队默认单射），从阵营规则原文取；没有这种条款就是 `"n": 1`，`text_en` 与 `anchor` 填 null。`shoot_count.applies` 用条目的五键对象形状（见"applies"一节），不限就填 null。`shoot_count` 也可以带 `when`（与条目同一套谓词），条件不成立时按单射算——例如"本次激活没移动过才双射"。
+
+`shoot_count_overrides`（可选，小队文件顶层）：某些特工的射击次数与全队不同时用。是列表，程序按顺序取第一条 `applies` 命中的：
+
+```json
+"shoot_count_overrides": [
+  {"n": 2, "applies": {"operative": ["wyrmblade:gunslinger"], "keywords_any": null,
+                       "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+   "text_en": "This operative can perform two Shoot actions during its activation.", "anchor": "…", "note": "…"}
+]
+```
+
+这类规则**不要登记成条目**。每一项可以带 `when`（与条目同一套谓词），条件全真才生效，例如"死焰等级 3 级以上才双射""3 寸内有可见地精才双射"。
+
+`shoot_count` 与 `shoot_count_overrides` 的每一项都可以带 `weapon_applies`（只用武器相关的键：`weapon_kind`、`weapon_name_any`、`weapon_name_none`、`weapon_rule_any`、`weapon_source`）：所选武器必须满足它才按 n 次算，否则按 1 次。对应原文"两次都必须用某类武器"或"至少一发用某类武器"——同武器双射时，所选武器就得是那一类。
 
 通用、核心、杀伤区文件把 `"team"` 换成 `"scope": "universal" | "core" | "killzone"`，没有 `shoot_count`。
 
@@ -55,7 +70,9 @@
 | `effect` | 是（`affects: shooting` 时） | 结构化效果，见下 |
 | `variants` | 否 | 互斥变体：`[{"when": [...], "effect": {...}, "note": "..."}]`。第一个条件全真的变体取代 `effect`；都不真则用 `effect` |
 | `setup` | 否 | 前置动作的条目 id。条件依赖某种标记，而标记要靠队友或本特工先做一个动作时填 |
+| `choice` | 否 | **依赖战前选派时必填**：`{"group": "…", "name": "…", "prompt": "…"}`。`group` 标明是哪一类选择（`equipment` 装备四选、`chapter_tactic` 战团战术择二、`combat_doctrine` 条令择一、`operative_option` 特工配装等），`name` 是这一项的短名。程序不会把带 `choice` 的条目自动套进"常驻"或"全部可叠加"，必须由用户用 `--selected` 点名；没点名时在"需要你确认的前提"里逐条问，并给出"若已选派"的数值 |
 | `tier` | 是 | `T0`~`T4`，见下 |
+| `duration` | 否 | 生效持续到什么时候：`action`（只作用于这一个射击动作，**默认**）、`activation`（到激活结束）、`turning_point`（到转折点结束）、`battle`（整场）。双射时程序只把 `action` 的条目作用在其中一发上，持续更长的两发都算。原文写 "until the end of the activation" 之类就填对应的值 |
 | `cost` | 是 | `{"cp": 0, "ap": 0, "limit": "..."}`；`limit` 用中文写限次，如"每个转折点一次""每场一次""不限" |
 | `timing` | 是 | 一句中文，写触发时点，如"执行射击动作时""被选为目标时" |
 | `ambiguity` | 否 | 有歧义填 `true` |
@@ -74,10 +91,15 @@
 - `keywords_any`：特工关键词任一命中即适用（如 `["LEADER"]`）；`null`＝不限。
 - `weapon_kind`：`ranged`、`melee`、`any`。
 - `weapon_name_any`：武器英文名包含任一子串即适用（不分大小写）；`null`＝不限。
-- `weapon_rule_any`：武器自带规则名任一命中即适用；`null`＝不限。
+- `weapon_name_none`（可选）：武器英文名包含任一子串就**不**适用，用来排除带同名前缀的武器（如排除 Stalker 版、Custom 版）；`null`＝不排除。
+- `weapon_rule_any`：按规则基名匹配（`Heavy (Reposition only)` 的基名是 `heavy`，`Lethal 5+` 是 `lethal`）；可以写 `"x Devastating"`，表示任何带距离前缀的毁灭（如 `1" Devastating 1`），普通的 `devastating` 不含它；`null`＝不限。
+- `weapon_source`（可选）：`datacard`（数据卡上的武器）或 `universal`（通用装备带的武器，如手雷）；`null` 或不写＝不限。
+- `operative` 里可以写数据集里的特工 id，站点格式（`slug:序号`）与规范格式（`slug:短名`）都认。
 - 守方条目里，`operative`、`keywords_any` 指的是**被射击的特工**；`weapon_*` 没有意义，填 `null`、`weapon_kind: "any"`。
 
 ## when（条件谓词）
+
+任何谓词都可以带 `prompt`（一句中文问句）：用户没提供对应输入时，程序用它提问。
 
 | `k` | 参数 | 含义 |
 |---|---|---|
@@ -88,14 +110,15 @@
 | `target_obscured` | `v`：真或假 | 目标被遮挡 |
 | `target_lower_by_min` | `v`：英寸 | 目标比射手至少低多少寸 |
 | `target_within` | `v`：英寸 | 目标与射手距离不超过多少寸 |
-| `range_max` / `range_min` | `v`：英寸 | 射击距离的上限或下限 |
+| `range_max` / `range_min` | `v`：英寸 | 射击距离不超过或不低于多少寸（**含等号**） |
+| `range_gt` / `range_lt` | `v`：英寸 | 射击距离严格大于或严格小于多少寸（原文写 more than、less than 时用这两个） |
 | `target_keyword_any` | `v`：关键词列表 | 目标的关键词任一命中 |
 | `target_token` | `name` | 目标身上有某种标记（如被扫描、被标记） |
 | `target_cannot_retain_cover_save` | 无 | 目标因任何原因不能保留掩体豁免 |
-| `target_near_attacker_team` | `v`：英寸 | 目标在攻方队伍任一特工的多少寸内 |
+| `target_near_attacker_team` | `v`：英寸，可选 `keywords_any` | 目标在攻方队伍任一特工的多少寸内（且对该特工可见）；`keywords_any` 限定只算带这些关键词的友军 |
 | `target_in_attacker_territory` | 无 | 目标在攻方的领土内 |
-| `friendly_within` | `keywords_any`，`v`：英寸 | 射手多少寸内有可见友军，关键词任一命中（不含射手自己） |
-| `resource` | `name`，`min` | 某种可消耗资源至少有多少（如恨意点数） |
+| `friendly_within` | `keywords_any`，`v`：英寸，可选 `keywords_none` | 射手多少寸内有可见友军，关键词任一命中（不含射手自己）；`keywords_none` 用来排除带某些关键词的友军（如排除地精） |
+| `resource` | `name`，`min`，可带 `prompt` | 某种可累计的资源至少有多少（如恨意点数、死焰等级、储罐档位）；用户用 `--res 名=值` 提供；没提供时进待确认，问"是否至少 min" |
 | `tp_min` / `tp_max` | `v` | 转折点编号的范围 |
 | `custom` | `name`，`prompt` | 以上都表达不了的条件，必须带中文问句 |
 
@@ -109,7 +132,7 @@
 | 键 | 值 | 映射到引擎 |
 |---|---|---|
 | `add_rules` | `["saturate"]`、`[{"rule":"lethal","x":5}]`、`[{"rule":"piercing","x":1}]`、`[{"rule":"piercing_crits","x":1}]`、`[{"rule":"devastating","x":2}]`、`[{"rule":"accurate","x":1}]`、`["relentless"]`、`["ceaseless"]`、`["balanced"]`、`["severe"]`、`["rending"]`、`["punishing"]`、`["brutal"]` | 同名武器规则 |
-| `remove_rules` | 规则名列表，如 `["heavy"]` | 去掉武器自带规则（合法性层） |
+| `remove_rules` | 规则名列表，如 `["heavy"]`、`["range"]` | 去掉武器自带的规则或限制（合法性层）；可写 `heavy`、`range` |
 | `reroll_one` | 整数 | 额外的单骰重投次数 |
 | `dmg_add` | `{"normal": 1, "crit": 0}` | 伤害平加 |
 | `crit_d3` | `"strike"` 或 `"retention"` | 暴击额外 D3 |
@@ -118,6 +141,10 @@
 | `ignore_obscured` | `true` | 射击时目标不会被遮挡 |
 | `seek` / `seek_light` | `true` | 选目标时对方不能用地形或轻型地形作掩体（可选目标合法性；不剥掩体豁免） |
 | `can_shoot_concealed` | `true` | 隐蔽命令下也能射击 |
+| `promote_crit` | `true` | 一颗普成保留为暴成（条目条件成立时） |
+| `salvage_fail_on_two_fails` | `true` | 掷出两颗以上失败骰时，弃一颗、另一颗保留为普成 |
+| `deny_defence_rerolls` | `true` | 我方射击时，对方不能重投防御骰 |
+| `ignore_injured` | `true` | 无视自身重创带来的命中值恶化 |
 
 守方（`side: defender`）：
 
@@ -126,14 +153,38 @@
 | `cover_save_add` | 整数 | 多保留几个掩体豁免 |
 | `cover_save_crit` | `true` | 把一个掩体豁免留成暴击成功 |
 | `cover_improve_choice` | `"crit_or_extra"` | 守方二选一：留成暴击成功或多留一个（程序两种都算取对守方更好的） |
-| `def_reroll` | `"one"` 或 `"fails"` | 重投一颗或全部失败的防御骰 |
+| `def_reroll` | `"one"`、`"fails"` 或 `"one_result"` | 重投一颗失败的、全部失败的、或同一结果的任意颗防御骰 |
+| `def_promote_crit` | `true` | 掷防御骰后把一颗防御普成保留为暴成 |
+| `deny_attacker_reroll_results` | 点数列表，如 `[1]` | 对方攻击骰掷出这些点数的不能重投 |
+| `attacker_sixes_forced_reroll` | `true` | 对方攻击骰掷出 6 必须重投 |
 | `save_add` | 整数 | 豁免改善 |
 | `pierce_only_on_crit` | `true` | 对方武器只在保留到暴成时才有穿刺 |
 | `ignore_pierce_saturate` | `true` | 无视对方的穿刺与饱和 |
 | `cannot_be_obscured` | `true` | 被射击时不会被遮挡（对方不吃遮挡惩罚） |
-| `dmg_reduce` | `[{"when":"normal"|"crit"|"any","min_dmg":3,"amount":1,"scope":"first"|"each"}]` | 逐颗条件减伤 |
+| `dmg_reduce` | `[{"when":"normal"|"crit"|"any","min_dmg":3,"amount":1,"scope":"first"|"each","chance":"5+"}]` | 逐颗条件减伤；`chance` 可选，写上则每颗符合的骰掷一颗 D6，达到才减 |
+| `counts_as_obscured` | `true` | 被射击时视为被遮挡，对方吃遮挡惩罚 |
+| `deny_attacker_rerolls` | `true` | 对方的攻击骰不能重投 |
+| `attacker_hit_worsen` | 整数 | 对方命中值变差 |
+| `crit_damage_as_normal` | `true` | 对方的暴击按普伤结算 |
+| `ignore_pierce` | `true` | 无视对方的穿刺与穿暴（饱和照常） |
+| `attacker_pierce_worsen` | 整数 | 对方的穿刺与穿暴各减该值，最低 0 |
+| `ignore_saturate` | `true` | 无视对方的饱和（掩体豁免照留） |
+| `attacker_attack_worsen` | 整数 | 对方武器的攻击骰数减该值（最低 1 颗） |
+| `dmg_cap` | 整数 | 每次射击动作对该特工造成的总伤害上限 |
+| `def_crit_threshold` | 整数，如 5 | 防御骰掷出该点数以上即算暴成 |
+| `def_salvage_fail_on_two_fails` | `true` | 掷出两颗以上失败的防御骰时，弃一颗、另一颗保留为普成 |
+| `counts_as_in_cover` | `"light"` 或 `"heavy"` | 该特工视为借这一类地形处于掩体中（得到一个掩体豁免）；本来就在掩体中则无变化；会被索敌（轻型）或制高点反制 |
+| `one_crit_as_normal` | `true` | 每段序列第一颗砍穿的暴击改按普伤结算（守方的限次规则） |
 
-**只列不算的效果**（写进 `notes`，不进 `effect`）：洪流、爆炸及其次要目标；溅射型的带距离毁灭；晕眩、震撼；限定次数；APL 增减；改变命令或位置。
+"整颗忽略某次伤害"用 `dmg_reduce` 的 `amount: 99` 约定表达（引擎每颗伤害下限为 0，等价于整颗不算）。
+
+"已重创的特工命中值恶化 1"是核心规则，由程序直接处理，**不要登记成条目**（否则会双重恶化）；无视重创的规则用攻方的 `ignore_injured`。
+
+守方的 `cover_save_add`、`cover_save_crit`、`cover_improve_choice` 只在目标本来就能保留至少一个掩体豁免时生效（被饱和剥光、或不在掩体中时无效）——这些规则的原文都写着 "if you can retain any cover saves"。条目原文另有说法时在 `notes` 写明。
+
+变体（`variants`）挂在条目之下：条目级的 `when` 是所有变体的**共同前提**，只对某一个变体成立的条件要放进那个变体自己的 `when`，不要放在条目级。多个变体条件同时成立时取第一个，所以更具体的变体排在前面。
+
+**只列不算的效果**（写进 `notes`，不进 `effect`）：洪流、爆炸及其次要目标；溅射型的带距离毁灭；晕眩、震撼；限定次数；APL 增减；改变命令或位置；把某颗骰的伤害设为固定值；替换序列中的一颗骰。
 
 带距离前缀的毁灭（如 `1" Devastating 1`）：对主目标照常记 `devastating`，溅射写进 `notes`。
 
@@ -143,9 +194,9 @@
 |---|---|---|
 | `T0` | 常驻：武器词条、无条件能力、阵营规则 | 数据卡上的无条件能力 |
 | `T1` | 站位条件 | 在制高点；3 寸内有友军领袖；目标在掩体中 |
-| `T2` | 本特工的限次资源与额外动作 | 每转折点一次的能力、装备、本特工 1AP 独特动作 |
+| `T2` | 本特工的限次资源与额外动作；**战略诡计也归这一档**（不花 CP，按转折点限次） | 每转折点一次的能力、装备、本特工 1AP 独特动作、战略诡计 |
 | `T3` | CP 计谋 | 战略计谋、交火计谋、指挥重掷（核心规则默认 1CP） |
-| `T4` | 需要其他特工先行动 | 队友先用独特动作扫描或标记目标 |
+| `T4` | 需要其他特工先行动 | 队友先用独特动作扫描或标记目标；队友本转折点先射击过同一目标 |
 
 同一个条目既有站位条件又要花 CP 时取**更高**的档。
 

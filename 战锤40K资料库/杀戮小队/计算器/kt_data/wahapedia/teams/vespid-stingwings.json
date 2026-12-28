@@ -1,0 +1,920 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "vespid-stingwings",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/vespid-stingwings/",
+    "fetched": "2026-12-28",
+    "sha256_html": "a3ef9a06b2f547a1d1b2cdf8e632417d3d781324073d03e4e22b72fc7de851ac",
+    "html_bytes": 190342,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Vespid Stingwings",
+    "zh": null
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Recon",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "vespid-stingwings:vespid-strain-leader",
+      "ordinal": 0,
+      "name": {
+        "en": "Vespid Strain Leader",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "STRAIN",
+        "LEADER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron blaster",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2"
+          ],
+          "rules_text": {
+            "en": "Devastating 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Communion Helm",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, you can do one of the following: Spend 1 Communion point for free. Spend 1 Communion point and select one other friendly VESPID STINGWING operative within 3\" of this operative. That other friendly operative can immediately perform a free 1AP mission action (you must still spend a Communion point for it to perform that action as normal, and this cannot be ignored using the Convergence Stimulant equipment).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Commune",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When selecting your operatives for the battle, also select one VESPID STINGWING strategy ploy. Whenever this operative is in the killzone and isn’t within control range of enemy operatives, that ploy costs you 0CP.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:oversight-drone",
+      "ordinal": 1,
+      "name": {
+        "en": "Oversight Drone",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "OVERSIGHT",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "2+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Evasive Drone",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Aerial Guidance, Charge, Dash, Fall Back, Fight and Reposition. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever an operative is shooting this operative, ignore the Piercing weapon rule. AERIAL GUIDANCE 1AP SUPPORT. Until the start of this operative’s next activation, whenever another friendly VESPID STINGWING operative within 6\" of this operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules. This has no effect while this operative is within control range of an enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:vespid-longsting",
+      "ordinal": 2,
+      "name": {
+        "en": "Vespid Longsting",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "LONGSTING"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron rail rifle (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Neutron Fragment*"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Neutron Fragment*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Neutron rail rifle (aimed)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy (Dash only)",
+            "Lethal 5+",
+            "Neutron Fragment*"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy (Dash only), Lethal 5+, Neutron Fragment*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Neutron Fragment",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If the target of this weapon isn’t incapacitated but you resolve any attack dice, the target gains one of your Neutron Fragment tokens. Whenever an operative that has one of your Neutron Fragment tokens is activated, inflict D3 damage on it for each Neutron Fragment token it has (roll separately for each).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:vespid-shadestrain",
+      "ordinal": 3,
+      "name": {
+        "en": "Vespid Shadestrain",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "SHADESTRAIN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron sting",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Devastating 2"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Devastating 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Neutron grenade",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 2",
+            "Limited 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Blast 2\", Devastating 2, Limited 1, Saturate",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Ghost Rig",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "While this operative has a Conceal order, your opponent cannot select it as a valid target unless it’s within 6\" of the operative trying to target it. Note that this rule has no effect if this operative isn’t selected as the valid target, e.g. if it’s a secondary target from the Blast weapon rule.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Camouflaged",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule and all cover saves are retained as critical successes. This rule has no effect if this operative isn’t selected as the valid target, e.g. if it’s a secondary target from the Blast weapon rule.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:vespid-skyblast",
+      "ordinal": 4,
+      "name": {
+        "en": "Vespid Skyblast",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "SKYBLAST"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron grenade launcher",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 2",
+            "Neutron Bombardment*"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Devastating 2, Neutron Bombardment*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Neutron Bombardment",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Place one of your Neutron Fallout markers within the primary target’s control range.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Neutron Fallout",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each enemy operative’s activation, as soon as it’s within 2\" of one of your Neutron Fallout markers, inflict D3 damage on that operative (multiple markers aren’t cumulative).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:vespid-swarmguard",
+      "ordinal": 5,
+      "name": {
+        "en": "Vespid Swarmguard",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "SWARMGUARD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Flamer (skytorch)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Saturate",
+            "Torrent 0\"",
+            "Skytorch*"
+          ],
+          "rules_text": {
+            "en": "Saturate, Torrent 0\", Skytorch*",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SKYTORCH ASSAULT",
+            "zh": null
+          },
+          "kind": "unique_action",
+          "ap_cost": 2,
+          "text": {
+            "en": "Perform a free Reposition action with this operative. During that action, it must FLY and can move an additional 2\". Then perform a free Shoot action. You can only select a flamer (skytorch) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:vespid-warrior",
+      "ordinal": 6,
+      "name": {
+        "en": "Vespid Warrior",
+        "zh": null
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron blaster",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2"
+          ],
+          "rules_text": {
+            "en": "Devastating 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Warrior Instincts",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if you don’t spend Communion points during that sequence, its neutron blaster has the Accurate 1 weapon rule until the end of that sequence.",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Communion",
+        "zh": null
+      },
+      "text": {
+        "en": "Communion points are used to maintain the tactical focus of friendly VESPID STINGWING operatives. In the Ready step of each Strategy phase, you gain D3 Communion points, plus 1 if a friendly OVERSIGHT DRONE operative is in the killzone. Communion points are used as follows (OVERSIGHT DRONE operatives aren’t affected by the following):\nWhenever a friendly VESPID STINGWING operative is performing the Shoot action, it can only target the closest enemy operative within 8\" of it (excluding enemy operatives within control range of other friendly VESPID STINGWING operatives) unless you spend 1 of your Communion points. For weapons with the Blast and Torrent weapon rules, only the first target must be selected in this way.\nWhenever a friendly VESPID STINGWING operative (excluding DRONE) performs the Charge action, it must end the action within control range of the closest enemy operative it can unless you spend 1 of your Communion points.\nWhenever you would perform the Pick Up Marker or a mission action (excluding Breach and Operate Hatch) with a friendly VESPID STINGWING operative, you must also spend 1 of your Communion points to do so.\nWhenever a friendly VESPID STINGWING operative is shooting, you can spend 1 (and only 1) of your Communion points to re-roll one of your attack dice.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Neutron Charge",
+        "zh": null
+      },
+      "text": {
+        "en": "Neutron weapons are any weapons that have the word ‘neutron’ in their name, e.g. neutron blaster, neutron grenade launcher, etc. Whenever a friendly VESPID STINGWING operative moves or uses FLY, its neutron weapons have the Piercing 1 weapon rule until the end of the turning point.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Fly",
+        "zh": null
+      },
+      "text": {
+        "en": "Whenever a friendly VESPID STINGWING operative performs an action in which it moves, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point – in other words it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "HARDENED EXOSKELETON",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting or retaliating, Normal Dmg of 4 or more inflicts 1 less damage on it.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Natural exoskeletal chitin armours the Vespids, giving them an insectile resilience against all but the most grievous blows.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AERIAL AGILITY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly VESPID STINGWING operative while counteracting or interrupting, or during an activation in which that shooting operative moved or was set up, roll one D6 whenever an attack dice would inflict Normal Dmg: on a 5+, ignore that inflicted damage. You cannot ignore more than one attack dice per Shoot action sequence this way.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Vespids jink and weave through the air, following unpredictable flight paths that confound foes who have not had time to line up clean shots.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AIRBORNE PREDATORS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative moves or uses FLY during its activation, its weapons have the Balanced weapon rule until the end of that activation.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Hard-wired instincts see the Vespids pounce upon their victims from on high, striking with lethal predatory intent.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "STING",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Improve the Hit stat of friendly VESPID STINGWING operatives’ claws by 1, and those weapons have the Lethal 5+ and Shock weapon rules.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The bayonet-like stingers that jut from the Vespids’ abdomens can be employed as weapons, their vicious barbs piercing plate armour and driving deep into their victims’ bodies.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "OCELLI",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly VESPID STINGWING operative performs the Shoot action during an activation in which it’s used FLY. Until the end of that action, it gains all benefits from the first and second main features of Vantage terrain. When determining the height difference between operatives for Vantage terrain rules, treat that friendly operative as being 3\" higher than it currently is (but not when determining the distance for Communion).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The multispectral eyesight and esoteric sensory acuity of the Vespids are equal to any scanning technologies. As they sweep over the battlefield, they easily pick out even the most well-concealed enemies.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "DARTING FLIGHT",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly VESPID STINGWING operative performs the Reposition action. Until the end of that action, it can move an additional D3\", or be set up an additional D3\" away if it uses FLY. In either case, it cannot perform Shoot or Fight actions for the rest of the turning point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Vespids are capable of tremendous airborne speed, allowing them to rapidly reposition during a firefight.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "NEUTRON OVERLOAD",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you resolve a critical success for a friendly VESPID STINGWING operative that’s shooting with a neutron weapon during an activation in which it’s moved or used FLY. If the target is within 4\" of it, inflict D3 additional damage.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Augmented in some ineffable fashion by the rapid wing beats of the Vespids, their neutron weaponry can unleash horrific point-blank energy blasts.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "VICIOUS VENOM",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting and you strike with a critical success. Inflict D3 additional damage.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Many Strains of Vespid produce various neurotoxins and inflammatory agents from their abdominal stingers, which can reduce victims to convulsing wrecks or anaphylactically bloat their flesh to bursting point.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "NEUROSTIMULANT",
+          "zh": null
+        },
+        "text": {
+          "en": "In the Ready step of each Strategy phase, when determining how many Communion points to gain, you can roll two D3 and select one D3 to use.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Dispensed from ampoules within the Vespid’s armour, this chemical cocktail is intended to aid the clarity of communion and ensure discipline is maintained during battle.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "CONVERGENCE STIMULANT",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, a friendly VESPID STINGWING operative can perform the Pick Up Marker or a mission action without you spending a Communion point.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "This substance, dispensed only in extreme cases and at the Shas’ui’s discretion, suppresses the instinctual responses of the Vespids to aid in mission focus under extreme stress.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ACCELERANT STIMULANT",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) performs the Charge or Dash action, it can move an additional 1\". If it uses FLY for this action, you can set it back up 1\" further away.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Though it bears long-term risks of injury or dangerous fatigue, this stimulant sharpens the Vespids’ reactions and lends them haste in the heat of battle.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AGGRESSION STIMULANT",
+          "zh": null
+        },
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting, its melee weapons have the Ceaseless weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Should their Vespids look in danger of being overrun, a Shas’ui may risk triggering the release of this highly-addictive mixture of combat stimulants and aggression amplifiers.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Neutron Fragment token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Neutron Fallout marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Neutron Grenade token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Skytorch marker",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Communion point token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "If there are no enemy operatives within 8\" of a friendly VESPID STINGWING operative, do I need to spend a Communion point to target an enemy operative more than 8\" from it?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "In killzones that use the close quarters rules, does the VESPID STINGWING SWARMGUARD’s torch zone for the Skytorch weapon rule bend around any Wall terrain that’s intervening?",
+        "zh": null
+      },
+      "a": {
+        "en": "Yes.",
+        "zh": null
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Ocelli firefight ploy affect targeting lines?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

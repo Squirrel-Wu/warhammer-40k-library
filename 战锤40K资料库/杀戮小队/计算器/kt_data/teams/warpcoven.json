@@ -1,0 +1,1393 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "warpcoven",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/warpcoven",
+   "fetched": "2026-12-28",
+   "sha256_html": "259ff342f8b7c72781c7c5e00920951b6c59dcefdcf03e1a3d545df710de872b",
+   "html_bytes": 1413104,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/warpcoven/",
+   "fetched": "2026-12-28",
+   "sha256_html": "ab173a12b63716fb4a7b5999deb01dc2604c06d7d08d42930cee69212d9febaf",
+   "html_bytes": 244865,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Warpcoven",
+  "zh": "次元密会"
+ },
+ "faction": {
+  "en": "Thousand Sons",
+  "zh": "千子"
+ },
+ "grandFaction": {
+  "en": "Chaos",
+  "zh": "混沌"
+ },
+ "season": "octarius",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "warpcoven:sorcerer-of-destiny",
+   "site_id": "warpcoven:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Sorcerer of Destiny",
+    "zh": "命运巫师"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "PSYKER",
+    "SORCERER",
+    "DESTINY"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Doombolt",
+      "zh": "裁决闪电"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 2,
+     "damage_raw": "4/2",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Devastating 2",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Devastating 2, Lethal 5+",
+      "zh": "灵能，毁灭 2，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Inferno bolt pistol",
+      "zh": "地狱火爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "范围 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Warpflame pistol",
+      "zh": "亚空间炽焰手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Piercing 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Piercing 1, Torrent 1\"",
+      "zh": "范围 6\"，穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Force stave",
+      "zh": "灵能杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Shock",
+      "zh": "灵能，震荡"
+     }
+    },
+    {
+     "name": {
+      "en": "Prosperine khopesh",
+      "zh": "普罗斯佩罗弯刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "PROTECTED BY FATE",
+      "zh": "天命庇护"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an operative is shooting that selected operative, you can re-roll any of your defence dice. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名对此特工可见的己方次元密会特工。直到此特工的下一次激活开始、直到它残废，或直到此行动再次被一名己方特工执行（以最先发生者为准）为止，每当一名特工射击该被选中的特工时，你可以重掷你的任意防御骰。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "RAVAGE DESTINY",
+      "zh": "蹂躏命运"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one enemy operative visible to and within 9\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever that enemy operative is shooting, fighting or retaliating, your opponent must re-roll their attack dice results of 6, and whenever determining control of a marker, treat that enemy operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名对此特工可见且位于其 9\" 内的敌方特工。直到此特工的下一次激活开始、直到它残废，或直到此行动再次被一名己方特工执行（以最先发生者为准）为止，每当该敌方特工进行射击、近战或反击时，你的对手必须重掷其攻击骰中结果为 6 的骰子；并且每当确定一个标识的控制权时，将该敌方特工的行动点数上限视为低 1。注意，这并不是对其行动点数上限的更改，因此任何变更均与此叠加。此特工处于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:sorcerer-of-tempyrion",
+   "site_id": "warpcoven:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Sorcerer of Tempyrion",
+    "zh": "时间巫师"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "PSYKER",
+    "SORCERER",
+    "TEMPYRION"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Fluxblast",
+      "zh": "奔腾涌流"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Blast 2\"",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Blast 2\", Rending",
+      "zh": "灵能，爆炸 2\"，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Inferno bolt pistol",
+      "zh": "地狱火爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "范围 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Warpflame pistol",
+      "zh": "亚空间炽焰手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Piercing 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Piercing 1, Torrent 1\"",
+      "zh": "范围 6\"，穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Force stave",
+      "zh": "灵能杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Shock",
+      "zh": "灵能，震荡"
+     }
+    },
+    {
+     "name": {
+      "en": "Prosperine khopesh",
+      "zh": "普罗斯佩罗弯刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "RECONSTITUTION RITUAL",
+      "zh": "重构仪式"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to and within 6\" of this operative. That operative regains up to 2D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or if a friendly operative has already performed this action during this turning point.",
+      "zh": "灵能。选择一名对此特工可见且位于其 6\" 以内的己方次元密会特工。该特工恢复至多 2D3 点已损失的生命值。若此特工处于敌方特工的控制范围内，或一名己方特工已在本次转折点期间执行过此行动，则此特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "TEMPORAL FLUX",
+      "zh": "时空波动"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to and within 6\" of this operative and place your Temporal Flux marker within that operative’s control range. At the end of that operative’s next activation, if it hasn’t been incapacitated and is still wholly within 6\" of your Temporal Flux marker, remove that operative from the killzone and set it back up in a location it can be placed; when it's set back up, it must have your Temporal Flux marker within its control range (or as close as possible). Then remove your Temporal Flux marker from the killzone. If that operative isn't wholly within 6\" of your Temporal Flux marker (including if it’s incapacitated), remove that marker from the killzone. This operative cannot perform this action while within control range of an enemy operative, or if your Temporal Flux marker is currently in the killzone.",
+      "zh": "灵能。选择一名对此特工可见且位于其 6\" 以内的己方次元密会特工，并将你的时空波动标记放置在该特工的控制范围内。在该特工下一次激活结束时，若其未残废且仍完全位于你的时空波动标记 6\" 以内，则将该特工从杀戮区移除，并将其重新设置在一个可以放置它的位置；当它被重新设置时，你的时空波动标记必须位于它的控制范围内（或尽可能靠近）。然后从杀戮区移除你的时空波动标记。若该特工并非完全位于你的时空波动标记 6\" 以内（包括其已残废的情况），则从杀戮区移除该标记。若此特工处于敌方特工的控制范围内，或你的时空波动标记当前位于杀戮区中，则此特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:sorcerer-of-warpfire",
+   "site_id": "warpcoven:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Sorcerer of Warpfire",
+    "zh": "亚空间炽焰巫师"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "PSYKER",
+    "SORCERER",
+    "WARPFIRE"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 15,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Firestorm",
+      "zh": "烈焰风暴"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Saturate",
+      "Seek Light",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Saturate, Seek Light, Torrent 2\"",
+      "zh": "灵能，集中，追踪轻型，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Inferno bolt pistol",
+      "zh": "地狱火爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "范围 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Mindburn",
+      "zh": "焚却理智"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 1,
+     "dmg_crit": 1,
+     "damage_raw": "1/1",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Lethal 5+",
+      "Saturate",
+      "Seek Light",
+      "Mindburn *"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Lethal 5+, Saturate, Seek Light, Mindburn *",
+      "zh": "灵能，致命 5+，集中，追踪轻型，焚却理智 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Warpflame pistol",
+      "zh": "亚空间炽焰手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Piercing 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Piercing 1, Torrent 1\"",
+      "zh": "范围 6\"，穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Force stave",
+      "zh": "灵能杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "PSYCHIC",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "PSYCHIC, Shock",
+      "zh": "灵能，震荡"
+     }
+    },
+    {
+     "name": {
+      "en": "Prosperine khopesh",
+      "zh": "普罗斯佩罗弯刀"
+     },
+     "kind": "melee",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Mindburn",
+      "zh": "*焚却理智"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Mindburn tokens (if it doesn’t already have one) until the end of its next activation, until it’s incapacitated or until a friendly operative uses this weapon again (whichever comes first). Whenever an operative has one of your Mindburn tokens, worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured).",
+      "zh": "在结算攻击骰步骤中，若你以任意暴击成功造成伤害，则该武器所针对的特工获得你的一枚焚却理智标记（若其尚未拥有），直到其下一次激活结束、直到其残废，或直到一名己方特工再次使用此武器为止（以先发生者为准）。每当一名特工拥有你的一枚焚却理智标记时，其武器的命中属性变差 1（此效果不与受创叠加）。"
+     }
+    },
+    {
+     "name": {
+      "en": "ALIGHT",
+      "zh": "点明"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "PSYCHIC. Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Alight tokens (if it doesn’t already have one). Whenever a friendly WARPCOVEN operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Alight tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "灵能。选择一名对此特工可见的敌方特工。直到此特工的下一次激活开始、直到其残废，或直到一名己方特工再次执行此行动为止（以先发生者为准），该敌方特工获得你的一枚点明标记（若其尚未拥有）。每当一名己方次元密会特工对一名拥有你的一枚点明标记的敌方特工进行射击、近战或反击时，该己方特工的武器具有无休武器规则。若此特工处于敌方特工的控制范围内，则此特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:rubric-marine-gunner",
+   "site_id": "warpcoven:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Rubric Marine Gunner",
+    "zh": "红字战士炮手"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "RUBRIC MARINE",
+    "GUNNER"
+   ],
+   "apl": 3,
+   "move_in": 5,
+   "save": "2+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Soulreaper cannon (focused)",
+      "zh": "灵魂收割者炮（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Soulreaper cannon (sweeping)",
+      "zh": "灵魂收割者炮（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Piercing 1, Torrent 1\"",
+      "zh": "穿刺 1，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Warpflamer",
+      "zh": "亚空间火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Piercing 1",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Piercing 1, Torrent 2\"",
+      "zh": "射程 8\"，集中，穿刺 1，洪流 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Sorcerous Automata",
+      "zh": "奥术自动机兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+      "zh": "每当此特工被激活时，其行动点数上限减少 1，直到该次激活结束，除非一名己方次元密会巫师特工位于其 9\" 以内。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:rubric-marine-icon-bearer",
+   "site_id": "warpcoven:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Rubric Marine Icon Bearer",
+    "zh": "红字战士徽记持有者"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "RUBRIC MARINE",
+    "ICON BEARER"
+   ],
+   "apl": 3,
+   "move_in": 5,
+   "save": "2+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Inferno boltgun",
+      "zh": "地狱火爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Sorcerous Automata",
+      "zh": "奥术自动机兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+      "zh": "每当此特工被激活时，其行动点数上限减少 1，直到该次激活结束，除非一名己方次元密会巫师特工位于其 9\" 以内。"
+     }
+    },
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定一枚标识的控制权时，将此特工的行动点数上限视作高出 1。注意，这并非对其行动点数上限的更改，因此任何更改都与此效果累计。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:rubric-marine-warrior",
+   "site_id": "warpcoven:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Rubric Marine Warrior",
+    "zh": "红字战士战士"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "HERETIC ASTARTES",
+    "RUBRIC MARINE",
+    "WARRIOR"
+   ],
+   "apl": 3,
+   "move_in": 5,
+   "save": "2+",
+   "wounds": 14,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Inferno boltgun",
+      "zh": "地狱火爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Sorcerous Automata",
+      "zh": "奥术自动机兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+      "zh": "每当此特工被激活时，其行动点数上限减少 1，直到该次激活结束，除非一名己方次元密会巫师特工位于其 9\" 以内。"
+     }
+    },
+    {
+     "name": {
+      "en": "Slow and Purposeful",
+      "zh": "缓慢而坚定"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting, if it hasn’t performed the Charge or Reposition action during the activation, or if it’s a counteraction, its ranged weapons have the Ceaseless weapon rule. Note this operative isn’t restricted from performing these actions after shooting.",
+      "zh": "每当此特工进行射击时，若其在此次激活期间未执行冲锋或转移行动，或若该射击为反制行动，则其远程武器具有无休武器规则。注意，此特工在射击后并不受限制，仍可执行这些行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:tzaangor-champion",
+   "site_id": "warpcoven:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Tzaangor Champion",
+    "zh": "奸角兽勇士"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "TZAANGOR",
+    "CHAMPION"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Greataxe",
+      "zh": "巨斧"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Brutal, Lethal 5+",
+      "zh": "残暴，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Greatblade",
+      "zh": "巨剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Rending",
+      "zh": "致命 5+，撕裂"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Savage Brutality",
+      "zh": "野性狂暴"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time this operative performs the Fight action during each of its activations, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards (you don’t have to select the same enemy operative to fight against). This takes precedence over action restrictions.",
+      "zh": "在此特工的每次激活中，当其第一次执行近战行动时，若其未残废，则其可以随后立即执行一次免费的近战行动（你不必选择同一名敌方特工作为近战对象）。就规则优先级而言，此效果优先于行动限制。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:tzaangor-horn-bearer",
+   "site_id": "warpcoven:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Tzaangor Horn Bearer",
+    "zh": "奸角兽号手"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "TZAANGOR",
+    "HORN BEARER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Dagger",
+      "zh": "匕首"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "BRAYHORN",
+      "zh": "兽群号角"
+     },
+     "kind": "unique_action",
+     "ap_cost": 0,
+     "text": {
+      "en": "Until the Ready step of the next Strategy phase, add 1\" to the Move stat of friendly WARPCOVEN TZAANGOR operatives. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "直到下一个战略阶段的就绪步骤为止，己方次元密会奸角兽特工的移动属性增加 1\"。若此特工处于敌方特工的控制范围内，则此特工不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝0AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:tzaangor-icon-bearer",
+   "site_id": "warpcoven:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Tzaangor Icon Bearer",
+    "zh": "奸角兽徽记持有者"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "TZAANGOR",
+    "ICON BEARER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Dagger",
+      "zh": "匕首"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Herd Banner",
+      "zh": "兽群旗帜"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an attack dice inflicts Normal Dmg of 3 or more on a friendly WARPCOVEN TZAANGOR operative that’s visible to and within 3\" of this operative, subtract 1 from that inflicted damage.",
+      "zh": "每当一颗攻击骰对此特工可见且位于其 3\" 以内的一名己方次元密会奸角兽特工造成 3 点或更多的普通伤害时，从该次造成的伤害中减去 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Icon Bearer",
+      "zh": "持徽手"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定一枚标识的控制权时，将此特工的行动点数上限视作高出 1。注意，这并非对其行动点数上限的更改，因此任何更改都与此效果累计。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warpcoven:tzaangor-warrior",
+   "site_id": "warpcoven:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Tzaangor Warrior",
+    "zh": "奸角兽战士"
+   },
+   "keywords": [
+    "WARPCOVEN",
+    "CHAOS",
+    "TZAANGOR",
+    "WARRIOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "5+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autopistol",
+      "zh": "自动手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Tzaangor blade & shield",
+      "zh": "奸角兽之刃和盾牌"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Shield *"
+     ],
+     "rules_text": {
+      "en": "Shield *",
+      "zh": "护盾 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Tzaangor blades",
+      "zh": "奸角兽双刃"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Balanced"
+     ],
+     "rules_text": {
+      "en": "Balanced",
+      "zh": "平衡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Relic Hunters",
+      "zh": "神器猎人"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle, one friendly WARPCOVEN TZAANGOR WARRIOR can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP if that friendly operative is within your opponent’s territory.",
+      "zh": "每场战斗一次，若一名己方次元密会奸角兽战士特工位于你对手的领地内，则该己方特工可以少花费 1 AP 来执行拾取标识、放置标识或任务行动。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Shield",
+      "zh": "*护盾"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative has a 4+ Save stat, and whenever it’s fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "zh": "此特工的豁免属性为 4+，且每当它使用此武器进行近战或反击时，你的每个格挡可被分配用于格挡两个未解决的命中成功（而非一个）。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Boons of Tzeentch",
+    "zh": "奸奇恩惠"
+   },
+   "text": {
+    "en": "Warpcoven Sorcerers are dedicated followers of Tzeentch, and have earned many great boons from their patron deity, from beneficial mutations to diabolical knowledge.\nWhenever you select a SORCERER operative for the battle, you must select a BOON OF TZEENTCH (below) for it to have for the battle. You cannot select each BOON OF TZEENTCH more than once per battle.\nIncorporeal Sight The empyric energies given off by living creatures can be sensed by the Sorcerers of the Thousand Sons. This operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is shooting, enemy operatives cannot be obscured.\nTime-Walk There are few greater boons than mastery over time itself. Add 1\" to this operative’s Move stat.\nEchoes from the Warp An ability to predict the future allows for stronger responses to enemy movement. Each time you counteract with this operative, you can first change its order.\nWarp Swell An influx of warp power grants impetus to melee strikes. Add 1 to the Normal Dmg stat of this operative’s melee weapons.\nMutant Appendage Horrific though they may appear, additional limbs are useful indeed. Having an enemy operative within this operative’s control range doesn’t prevent it from performing the Pick Up Marker or mission actions. Once per activation, this operative can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.\nImmaterial Flight The power of flight renders the recipient highly elusive. Once per turning point, when this operative is performing the Charge or Reposition action during its activation, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat horizontally of its original location. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point (in other words, it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.\nTwist of Fate What greater boon than the ability to bend fate to one’s own will. This operative’s PSYCHIC ranged weapons have the Piercing Crits 1 weapon rule.\nAstral Bombardment The truly blessed drink deeply of the Warp’s entropic power, wielding its destructive energies with abandon. Select one of this operative’s PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2. If you select firestorm or mindburn (SORCERER WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both).\nMaster of the Immaterium The gift of forbidden arcane knowledge grants the recipient terrible psychic power. Add 3\" to the distance requirements of this operative’s PSYCHIC actions that have a distance requirement. Note that for the SORCERER TEMPYRION ’s Temporal Flux action, this boon only affects the distance in the first effect of that rule.",
+    "zh": "次元密会的巫师们是奸奇的虔诚信徒，从他们的守护神那里赢得了许多伟大的恩惠，从有益的变异到恶魔般的知识。\n每当你为一场战斗选择一名巫师特工时，你必须为其选择一项奸奇恩惠（见下文），让其在战斗中拥有该项恩惠。在每场战斗中，每项奸奇恩惠你都不能选择超过一次。\nIncorporeal Sight 活物散发的亚空间能量能被千子的巫师感知。此特工的远程武器具有集中武器规则。每当此特工进行射击时，敌方特工不能被遮挡。\nTime-Walk 很少有比掌控时间本身更伟大的恩惠。此特工的移动属性增加 1\"。\nEchoes from the Warp 预知未来的能力让人能对敌人的移动做出更有力的响应。每当你以此特工进行反应时，你可以先更改它的命令。\nWarp Swell 涌入的亚空间能量为近战打击提供了动力。此特工近战武器的常规伤害增加 1。\nMutant Appendage 尽管这些额外的肢体看起来可能很可怕，它们确实很有用。即使敌方特工位于此特工的控制范围内，也不会阻止此特工执行拾取标识或任务行动。每次激活限一次，此特工可以少花费 1 AP 执行拾取标识、放置标识或任务行动。\nImmaterial Flight 飞行的力量使受惠者极难捉摸。每个转折点一次，当此特工在其激活期间执行冲锋或转移行动时，它可以 FLY。如果它这样做，不要移动它。改为将其从杀戮区移除，并在距离其原始位置水平不超过其移动属性的范围内重新设置它，使其完全位于该范围内。在采用近距离战斗规则的杀戮区（例如杀戮区：墓穴世界）中，不能越过或穿过墙壁地形来测量此距离，并且该特工不能被设置在访问点的另一侧（换句话说，它不能 FLY 穿过敞开的舱门）。请注意，在执行冲锋行动时，它不会获得额外距离。它必须被设置在一个可以放置它的位置，而且除非是执行冲锋行动，否则不能将它设置在敌方特工的控制范围内。\nTwist of Fate 还有什么恩惠比能够按自己的意愿扭转命运更伟大呢？此特工的灵能远程武器具有 Piercing Crits 1 武器规则。\nAstral Bombardment 真正蒙福者深深汲取亚空间的熵能力量，肆意驾驭其毁灭性能量。选择此特工的一件灵能远程武器。该武器具有 Devastating 1 武器规则。如果你选择裁决闪电，则它具有 2\" Devastating 2 武器规则，而不是 Devastating 2。如果你选择烈焰风暴或焚却理智（亚空间炽焰巫师），则每当该特工执行射击行动时，选择追踪轻型或 Devastating 1 武器规则，使该武器直到行动结束前拥有所选规则（它不能同时拥有两者）。\nMaster of the Immaterium 禁忌奥术知识的馈赠赋予受惠者可怕的灵能力量。此特工那些具有距离要求的灵能行动的距离要求增加 3\"。注意，对于时间巫师的时空波动行动，此恩惠仅影响该规则第一项效果中的距离。",
+    "en_wahapedia": "Whenever you select a SORCERER operative for the battle, you must select a BOON OF TZEENTCH (below) for it to have for the battle. You cannot select each BOON OF TZEENTCH more than once per battle.\nIncorporeal Sight\nThe empyric energies given off by living creatures can be sensed by the Sorcerers of the Thousand Sons.\nThis operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is shooting, enemy operatives cannot be obscured.\nTime-Walk\nThere are few greater boons than mastery over time itself.\nAdd 1\" to this operative’s Move stat.\nEchoes from the Warp\nAn ability to predict the future allows for stronger responses to enemy movement.\nWhenever you counteract with this operative, you can change its order first.\nWarp Swell\nAn influx of warp power grants impetus to melee strikes.\nAdd 1 to the Normal Dmg stat of this operative’s melee weapons.\nMutant Appendage\nHorrific though they may appear, additional limbs are useful indeed.\nHaving an enemy operative within this operative’s control range doesn’t prevent it from performing the Pick Up Marker or mission actions. Once per activation, this operative can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.\nImmaterial Flight\nThe power of flight renders the recipient highly elusive.\nOnce per turning point, when this operative is performing the Charge or Reposition action during its activation, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat horizontally of its original location. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point (in other words, it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.\nTwist of Fate\nWhat greater boon than the ability to bend fate to one’s own will.\nThis operative’s PSYCHIC ranged weapons have the Piercing Crits 1 weapon rule.\nAstral Bombardment\nThe truly blessed drink deeply of the Warp’s entropic power, wielding its destructive energies with abandon.\nSelect one of this operative’s PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2. If you select firestorm or mindburn (SORCERER WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both).\nMaster of the Immaterium\nThe gift of forbidden arcane knowledge grants the recipient terrible psychic power.\nAdd 3\" to the distance requirements of this operative’s PSYCHIC actions that have a distance requirement. Note that for the SORCERER TEMPYRION’s Temporal Flux action, this boon only affects the distance in the first effect of that rule."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Astartes",
+    "zh": "阿斯塔特"
+   },
+   "text": {
+    "en": "These genetically modified superhumans are made for one purpose: war.\nDuring each friendly HERETIC ASTARTES operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action. You cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. When a friendly WARPCOVEN SORCERER counteracts, it can perform one extra 1AP action for free. The two actions must be different and cannot combine Fight and Shoot in the same counteraction.",
+    "zh": "这些经过基因改造的超人只为一个目的而生：战争。\n在每名己方阿斯塔特叛军特工的激活期间，它可以执行两次射击行动或两次近战行动。如果这两个行动都是射击行动，且两次都选择了 Soulreaper cannon 或亚空间火焰喷射器，则第二个行动必须额外花费 1 AP。每次激活中，同一件灵能远程武器你都不能选择超过一次。\n每名己方次元密会阿斯塔特叛军特工无论其命令如何都可以进行反应。当一名己方次元密会巫师进行反应时，它可以免费执行一个额外的 1AP 行动。这两个行动必须不同，且不能在同一次反应中同时结合近战与射击。",
+    "en_wahapedia": "During each friendly HERETIC ASTARTES operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action. You cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "AETHERIAL WARDING",
+     "zh": "以太守护"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly WARPCOVEN operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.",
+     "zh": "每当一名特工射击一名己方次元密会特工时，具有穿刺 1 武器规则的武器改为具有关键穿刺 1 武器规则。"
+    },
+    "fluff": {
+     "en": "The Sorcerers of the Thousand Sons ward their warriors with spells, shielding them with a barrier of empyric force.",
+     "zh": "千子的巫师们以法术守护其战士，用一道由亚空间以太之力构成的屏障庇护他们。"
+    }
+   },
+   {
+    "name": {
+     "en": "FATE ITSELF IS MY WEAPON",
+     "zh": "彼之命运，我之凶器"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Roll two D6 and reserve them (put them to one side). In the Firefight phase of this turning point, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls, you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's); that replacement dice cannot be re-rolled or retained as a success or critical success if it’s not, and is discarded at the end of that sequence. Then, if the combined result of both reserved dice was less than 9, discard the other dice. You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point.",
+     "zh": "掷两个 D6 并将其预留（放到一边）。在本转折点的交战阶段，每当一名特工进行射击、近战或反击时，在你或你的对手掷出他们的攻击骰之后、但在重掷之前，你可以使用一枚你预留的骰子，替换该序列中掷出的其中一枚 D6（你的或对手的）；这枚替代骰子不能被重掷，且若它本身不是成功或关键成功，就不能被保留为成功或关键成功；它会在该序列结束时被丢弃。然后，如果两枚预留骰子的点数之和小于 9，则丢弃另一枚骰子。每个序列你都不能使用超过一枚预留骰子。在转折点结束时丢弃任何剩余的预留骰子。"
+    },
+    "fluff": {
+     "en": "By manipulating the skeins of fate, a Sorcerer may stay the blade of a foe, or ensure their own warriors land a killing strike.",
+     "zh": "通过操纵命运的丝线，巫师可以令敌人的刀锋停驻，或确保己方战士打出一记致命的出击。"
+    }
+   },
+   {
+    "name": {
+     "en": "BROTHERHOOD OF SORCERERS",
+     "zh": "巫师兄弟会"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly WARPCOVEN SORCERER operatives’ PSYCHIC weapons have the Balanced weapon rule, or Ceaseless instead if another friendly WARPCOVEN SORCERER operative is within 9\" of that operative.",
+     "zh": "己方次元密会巫师特工的灵能武器具有平衡武器规则；若另一名己方次元密会巫师特工位于该特工 9\" 内，则改为具有无休武器规则。"
+    },
+    "fluff": {
+     "en": "By forming covens bound by blood and magick, the Sorcerers of the Thousand Sons greatly increase the potency of their psychic powers.",
+     "zh": "通过结成以鲜血与魔法为纽带的巫团，千子的巫师们大幅增强了其灵能的威力。"
+    }
+   },
+   {
+    "name": {
+     "en": "SAVAGE HERD",
+     "zh": "野蛮兽群"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Friendly WARPCOVEN TZAANGOR operatives’ melee weapons have the Accurate 1 weapon rule. Whenever a friendly WARPCOVEN TZAANGOR operative is assisted by a friendly WARPCOVEN operative, or is fighting while visible to and within 6\" of a friendly WARPCOVEN SORCERER operative, that friendly WARPCOVEN TZAANGOR operative’s melee weapons also have the Severe weapon rule.",
+     "zh": "己方次元密会奸角兽特工的近战武器具有精准 1 武器规则。每当一名己方次元密会奸角兽特工得到一名己方次元密会特工的协助，或在对一名己方次元密会巫师特工可见且位于其 6\" 以内的情况下进行近战时，该己方次元密会奸角兽特工的近战武器还具有严重武器规则。"
+    },
+    "fluff": {
+     "en": "Though bestial of form, the Tzaangor possess great cunning to match their savagery, particularly when fighting in the presence of a powerful Sorcerer.",
+     "zh": "尽管外形如野兽，奸角兽却有着与自身野蛮相称的极大狡黠，尤其是在强大巫师在场时进行近战更是如此。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "ALL IS DUST",
+     "zh": "皆为尘土"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WARPCOVEN RUBRIC MARINE operative. That attack dice inflicts 1 damage instead.",
+     "zh": "当一枚攻击骰对一名己方次元密会红字战士特工造成常规伤害时，使用此交战计谋。该枚攻击骰改为造成 1 点伤害。"
+    },
+    "fluff": {
+     "en": "No longer warriors of flesh and blood, the Rubricae are possessed of an unnatural resilience.",
+     "zh": "红字战士不再是有血有肉的战士，而是拥有一种非自然的坚韧。"
+    }
+   },
+   {
+    "name": {
+     "en": "CAPRICIOUS PLAN",
+     "zh": "无常计划"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy at the end of a friendly WARPCOVEN SORCERER operative’s activation. That friendly operative can immediately perform a free Dash action (even if it’s performed an action that prevents it from performing the Dash action), or you can change its order instead.",
+     "zh": "在一名己方次元密会巫师特工的激活结束时使用此交战计谋。该己方特工可以立即执行一次免费的冲刺行动（即使它已执行过会阻止其执行冲刺行动的行动），或者你可以改为更改其命令。"
+    },
+    "fluff": {
+     "en": "Sorcerers dart from skirmish to firefight in the furtherance of their unknowable schemes, their goals and ambitions indecipherable to even the most insightful of foes.",
+     "zh": "巫师们为了推进其不可揣摩的图谋，在遭遇战与交火之间疾速穿梭；他们的目标与野心，即使是最具洞察力的敌人也无法参透。"
+    }
+   },
+   {
+    "name": {
+     "en": "PSYCHIC CABAL",
+     "zh": "灵能阴谋团"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly WARPCOVEN SORCERER operative is activated. Select one other friendly WARPCOVEN SORCERER operative visible to and within 9\" of that operative, then select one of that other friendly operative’s PSYCHIC unique actions or PSYCHIC ranged weapons for that first friendly operative to have until the end of its activation. You cannot select a PSYCHIC ranged weapon that has been used by that other friendly operative during this turning point, and that other friendly operative cannot use the selected weapon during this turning point.",
+     "zh": "当一名己方次元密会巫师特工被激活时，使用此交战计谋。选择另一名对该特工可见且位于其 9\" 内的己方次元密会巫师特工，然后从该另一名己方特工的灵能独特行动或灵能远程武器中选择一项，让第一名己方特工拥有，直到其激活结束。你不能选择该另一名己方特工在本转折点期间已经使用过的灵能远程武器，且该另一名己方特工在本转折点期间也不能使用所选武器。"
+    },
+    "fluff": {
+     "en": "Pooling their power, a coven of Sorcerers may share their learnings, rendering their psychic powers even more deadly.",
+     "zh": "通过汇聚力量，一伙巫师可以分享彼此的所学，使其灵能力量更加致命。"
+    }
+   },
+   {
+    "name": {
+     "en": "MUTANT HERD",
+     "zh": "变种兽群"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly WARPCOVEN TZAANGOR operative is activated. Select one other ready friendly WARPCOVEN TZAANGOR operative visible to and within 2\" of it to activate at the same time. Complete their activations action by action in any order.",
+     "zh": "当一名己方次元密会奸角兽特工被激活时，使用此交战计谋。选择另一名就绪的、对该特工可见且位于其 2\" 内的己方次元密会奸角兽特工，使其同时激活。以任意顺序逐个行动完成它们的激活。"
+    },
+    "fluff": {
+     "en": "Tzaangor herds share an instinctive understanding, coordinating their attacks with eerie precision.",
+     "zh": "奸角兽群之间有着本能的默契，能以诡异的精准协调它们的攻击。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "ENSORCELLED ROUNDS",
+     "zh": "附魔弹药"
+    },
+    "text": {
+     "en": "Friendly WARPCOVEN operatives’ inferno boltguns, inferno bolt pistols and autopistols have the Devastating 1 weapon rule.",
+     "zh": "己方次元密会特工的地狱火爆矢枪、地狱火爆矢手枪与自动手枪具有毁灭 1 武器规则。"
+    },
+    "fluff": {
+     "en": "The placing of hexes and casting of dark magicks enhance the lethality of autopistol and bolt rounds.",
+     "zh": "施加咒术与施放黑暗魔法增强了自动手枪和爆矢弹的致命性。"
+    }
+   },
+   {
+    "name": {
+     "en": "DAEMONMAW WEAPONS",
+     "zh": "魔啮武器"
+    },
+    "text": {
+     "en": "Add 1 to the Atk stat of friendly WARPCOVEN RUBRIC MARINE operatives’ melee weapons. Whenever a friendly WARPCOVEN RUBRIC MARINE operative is retaliating, its melee weapons have the Accurate 1 weapon rule.",
+     "zh": "使己方次元密会红字战士特工的近战武器攻击属性加 1。每当一名己方次元密会红字战士特工进行反击时，其近战武器具有精准 1 武器规则。"
+    },
+    "fluff": {
+     "en": "The weapons of the Rubricae have been warped by millennia spent immersed in the immaterium. Daemonic maws erupt around gun muzzles, their razor beaks serving as effective melee weapons.",
+     "zh": "红字战士的武器在亚空间中浸淫数千年，已被扭曲。恶魔巨口在枪口周围裂开，其剃刀般的喙是有效的近战武器。"
+    }
+   },
+   {
+    "name": {
+     "en": "ARCANE ROBES",
+     "zh": "奥术长袍"
+    },
+    "text": {
+     "en": "Once per turning point, whenever an attack dice would inflict Critical Dmg on a friendly WARPCOVEN SORCERER operative, you can use this rule. If you do, that attack dice inflicts Normal Dmg instead.",
+     "zh": "每个转折点一次，每当一枚攻击骰将要对一名己方次元密会巫师特工造成暴击伤害时，你可以使用此规则。若你如此做，该攻击骰改为造成常规伤害。"
+    },
+    "fluff": {
+     "en": "Powerful defensive wards in the Sorcerer’s cloaks allow them to deflect attacks, absorbing the force of the most powerful strikes.",
+     "zh": "巫师斗篷上强大的防御结界使他们能够偏转攻击，吸收最强劲打击的力量。"
+    }
+   },
+   {
+    "name": {
+     "en": "SORCEROUS SCROLLS",
+     "zh": "巫术卷轴"
+    },
+    "text": {
+     "en": "Once per battle, when a friendly WARPCOVEN SORCERER operative is activated or counteracts, you can select a different BOON OF TZEENTCH for it to have until the end of the battle (it loses any it previously had). It cannot be the same BOON OF TZEENTCH any other friendly operative has. Note that if you use this rule when a friendly operative counteracts and you select Echoes from the Warp, it can be used immediately to change the operative’s order during that counteraction.",
+     "zh": "每场战斗一次，当一名己方次元密会巫师特工被激活或进行反应时，你可以为其选择一项不同的奸奇恩惠（BOON OF TZEENTCH），使其拥有该恩惠直到战斗结束（它会失去先前拥有的任何恩惠）。它不能与任何其他己方特工拥有的奸奇恩惠相同。注意，如果当一名己方特工进行反应时你使用此规则，并且你选择的是 Echoes from the Warp，则可以在该次反应期间立即使用它来更改该特工的命令。",
+     "en_wahapedia": "Once per battle, when a friendly WARPCOVEN SORCERER operative is activated or counteracts, you can select a different BOON OF TZEENTCH for it to have until the end of the battle (it loses any it previously had). It cannot be the same BOON OF TZEENTCH any other friendly operative has. Note that if you use this rule when a friendly operative counteracts and you select Echoes from the Warp, it can be used immediately to change the operative’s order."
+    },
+    "fluff": {
+     "en": "Rare and dangerous scrolls from the vaults of Prospero allow the Sorcerers to beseech Tzeentch for even greater power.",
+     "zh": "来自普罗斯佩罗宝库的稀有而危险的卷轴，让巫师们能够向奸奇祈求更强大的力量。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   }
+  ]
+ },
+ "tokens": [],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。"
+ ]
+}

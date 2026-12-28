@@ -1,0 +1,1176 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "celestian-insidiants",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/celestian-insidiants",
+   "fetched": "2026-12-28",
+   "sha256_html": "dc3b3efa3bf935154c91a5d57a540cf29561ca52b9e236692ce7cb19410ad0fb",
+   "html_bytes": 1407373,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/celestian-insidiants/",
+   "fetched": "2026-12-28",
+   "sha256_html": "bb3b94c56ae489c79b963c86f6cc07f443b243da25f35d84c40caffd588fd0a0",
+   "html_bytes": 226648,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Celestian Insidiants",
+  "zh": "洁天使隐伏者"
+ },
+ "faction": {
+  "en": "Adepta Sororitas",
+  "zh": "修女会"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "tomb-world",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "celestian-insidiants:insidiant-superior",
+   "site_id": "celestian-insidiants:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Insidiant Superior",
+    "zh": "隐伏长执"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "LEADER",
+    "SUPERIOR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 10,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Inferno pistol",
+      "zh": "狱火手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 2,
+     "damage_raw": "4/2",
+     "range_in": 3,
+     "rules": [
+      "Devastating 3",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 3\", Devastating 3, Piercing 2",
+      "zh": "射程 3\"，毁灭 3，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Relic bolt pistol",
+      "zh": "圣物爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Relic condemnor stakethrower",
+      "zh": "圣物降罪者掷桩器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [
+      "Devastating 2",
+      "Lethal 5+",
+      "Piercing Crits 1",
+      "Silent",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Devastating 2, Lethal 5+, Piercing Crits 1, Silent, Anti-PSYKER *",
+      "zh": "毁灭 2，致命 5+，关键穿刺 1，安静，反灵能者 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Null mace",
+      "zh": "虚无之槌"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Shock, Anti-PSYKER *",
+      "zh": "震荡，反灵能者 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Holy Example",
+      "zh": "圣洁榜样"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, if this operative is INSPIRING, you can use a firefight ploy for 0CP if this is the specified CELESTIAN INSIDIANT operative (including Command Re-roll if the attack or defence dice was rolled for this operative).",
+      "zh": "每转折点一次，若此特工处于振奋状态，且此特工是指定的洁天使隐伏者特工，则你可以花费 0CP 使用一项交战计谋（包括指挥重掷，若攻击骰或防御骰是为该特工掷出的）。"
+     }
+    },
+    {
+     "name": {
+      "en": "SPIRITUAL MENTOR",
+      "zh": "灵魂导师"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. That operative becomes INSPIRING. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "zh": "支援。选择一名对其可见且位于其 6\" 内的友方洁天使隐伏者特工。该特工变为振奋状态。此特工在敌方特工的控制范围内时不能执行此行动，且每转折点不能执行超过一次。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-abjuror",
+   "site_id": "celestian-insidiants:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Insidiant Abjuror",
+    "zh": "隐伏弃绝者"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "ABJUROR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "2+",
+   "wounds": 11,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Blessed sword & praesidium protectiva (defensive)",
+      "zh": "受祝利剑和庇圣护盾（防御）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Shield *"
+     ],
+     "rules_text": {
+      "en": "Shield *",
+      "zh": "护盾 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Blessed sword & praesidium protectiva (offensive)",
+      "zh": "受祝利剑和庇圣护盾（进攻）"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Shield",
+      "zh": "* 护盾"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating with this weapon profile, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "zh": "每当此特工使用此武器配置进行近战或反击时，你的每个格挡可被分配用于格挡两个未解决的成功（而非一个）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Holy Defender",
+      "zh": "守圣者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when a friendly CELESTIAN INSIDIANT operative visible to and within 2\" of this operative is selected as the valid target of a Shoot action or to fight against during the Fight action, you can use this rule. If you do, this operative becomes the valid target or is fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat this operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, this operative is only in cover or obscured if the original target was. This rule has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "zh": "每转折点一次，当一名对此特工可见且位于其 2\" 内的友方洁天使隐伏者特工被选为射击行动的有效目标，或在近战行动中被选为交战对象时，你可以使用此规则。若你如此做，则改为由此特工作为有效目标或作为交战对象（如适用），即使它通常不符合条件。若为近战行动，在此行动持续期间，将此特工视为位于进行近战的特工的控制范围内。若为射击行动，只有当原目标拥有掩护或处于遮挡时，此特工才拥有掩护或处于遮挡。若为射击行动且该远程武器具有爆炸或洪流武器规则，则此规则无效。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-censor",
+   "site_id": "celestian-insidiants:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Insidiant Censor",
+    "zh": "隐伏肃戒者"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "CENSOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Virge of admonition",
+      "zh": "告诫之杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 5,
+     "damage_raw": "5/5",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Shock",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Brutal, Shock, Anti-PSYKER *",
+      "zh": "残暴，震荡，反灵能者 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Virge of Admonition Icon Bearer",
+      "zh": "手执告诫之杖"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+      "zh": "每当判定指示物的控制权时，将此特工的行动点数上限属性视为高 1。注意，这并不是对其行动点数上限属性的改变，因此任何改变都与此累积。"
+     }
+    },
+    {
+     "name": {
+      "en": "Null Field",
+      "zh": "虚无力场"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative starts the battle with a null range of 1\". Whenever an enemy operative is within null range of this operative, subtract 2\" from the Move stat of that enemy operative and worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured).",
+      "zh": "此特工以 1\" 的虚无范围开始战斗。每当一名敌方特工位于此特工的虚无范围内时，该敌方特工的移动属性减少 2\"，且其武器的命中属性恶化 1（这不会与受创累积）。"
+     }
+    },
+    {
+     "name": {
+      "en": "NULLIFYING RITUAL",
+      "zh": "虚无仪式"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Add 1 to this operative’s null range (to a maximum of 5\"). Nullification tokens in the marker/token guide are numbered, so use the numbered token equal to this operative’s null range. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+      "zh": "将此特工的虚无范围增加 1（最多为 5\"）。标记/指示物指南中的虚无化指示物带有编号，因此使用编号等于此特工虚无范围的指示物。此特工在敌方特工的控制范围内时不能执行此行动，且每转折点不能执行超过一次。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-cremator",
+   "site_id": "celestian-insidiants:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Insidiant Cremator",
+    "zh": "隐伏焰灭者"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "CREMATOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hand flamer (standard)",
+      "zh": "喷火手枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 6,
+     "rules": [
+      "Saturate",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Range 6\", Saturate, Torrent 1\"",
+      "zh": "射程 6\"，集中，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "Hand flamer (deluge)",
+      "zh": "喷火手枪（喷涌）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 4,
+     "rules": [
+      "Saturate",
+      "Seek Light",
+      "Torrent 0\"*"
+     ],
+     "rules_text": {
+      "en": "Range 4\", Saturate, Seek Light, Torrent 0\"*",
+      "zh": "射程 4\"，集中，追踪轻型，洪流 0\" 1",
+      "en_wahapedia": "Range 4\", Saturate, Seek Light, Torrent 0\" 1"
+     },
+     "notes": [
+      "两源分歧：site＝[\"Saturate\", \"Seek Light\", \"Torrent 0\\\" 1\"] ／ wahapedia＝[\"Saturate\", \"Seek Light\", \"Torrent 0\\\"*\"] ／ 依据＝官方原文（咒缚军团/原始抓取_2026-12-14/02_gw_raw.txt:24）同类写作 “Torrent 0”*”，脚注 “*Note that Torrent 0” means you cannot select secondary targets …”；官方强蛮人暴群（03_gw_kill_team_team_rules_nobz_mob_raw.txt:159）亦作 “Torrent 0”, Burn*”。佐证：site 本队数据里同名脚注被解析为一条 kind=note 能力，其正文同样是 “1 Note that Torrent 0” means you cannot select secondary targets …”（与官方 “*Note that…” 逐字同文），证明 “1” 即官方脚注星号之误读。（裁定：取 wahapedia；采用值来自 wahapedia）",
+      "英文两源不一致（规则裁定取 wahapedia）：text.en 取 wahapedia 版，site 版另存 en_wahapedia。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Null mace",
+      "zh": "虚无之槌"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Shock, Anti-PSYKER *",
+      "zh": "震荡，反灵能者 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Inspirational Pyre",
+      "zh": "圣勉烬火"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per turning point, when this operative inflicts damage on an enemy operative with either profile of its hand flamer but doesn’t incapacitate it, you can use this rule. If you do, you can select one friendly CELESTIAN INSIDIANT operative within 6\" of this operative to become INSPIRING.",
+      "zh": "每转折点一次，当此特工用其喷火手枪的任一配置对一名敌方特工造成伤害但未使其失能时，你可以使用此规则。若你如此做，你可以选择一名位于此特工 6\" 内的友方洁天使隐伏者特工，使其变为振奋状态。"
+     }
+    },
+    {
+     "name": {
+      "en": "",
+      "zh": null
+     },
+     "kind": "note",
+     "ap_cost": null,
+     "text": {
+      "en": "1 Note that Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+      "zh": "1 注意，洪流 0\" 意味着你不能选择次要目标，但此武器在其他所有规则用途上仍具有洪流武器规则，例如拥挤堡垒规则（见《杀戮区：沃库斯》、《杀戮小队》核心规则书）。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-denuncia",
+   "site_id": "celestian-insidiants:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Insidiant Denuncia",
+    "zh": "隐伏揭谕者"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "DENUNCIA"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Voice of condemnation",
+      "zh": "谴罪之声"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "3+",
+     "dmg_normal": 1,
+     "dmg_crit": 1,
+     "damage_raw": "1/1",
+     "range_in": 6,
+     "rules": [
+      "Seek",
+      "Stun"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Seek, Stun",
+      "zh": "射程 6\"，追踪，晕眩"
+     }
+    },
+    {
+     "name": {
+      "en": "Staff of declamation",
+      "zh": "宣判之杖"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Shock",
+      "zh": "震荡"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Accusing Exorcist",
+      "zh": "谴罪祛秽"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is INSPIRING, the Suspect & Eliminate strategy ploy costs you 0CP if the enemy operative or marker you select is visible to or within 6\" of this operative.",
+      "zh": "每当此特工处于振奋状态时，若你选择的敌方特工或标记对此特工可见或位于其 6\" 内，则你使用猜疑并歼灭战略计谋时需花费 0CP。"
+     }
+    },
+    {
+     "name": {
+      "en": "SPEAK OF HER DEEDS",
+      "zh": "传述她迹"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select an INSPIRING friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. That operative is no longer INSPIRING. Then, select another friendly CELESTIAN INSIDIANT operative visible to and within 6\" of this operative. Resolve one BENEDICTION from the Martyrdom faction rule on that operative (excluding Exigence). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名处于振奋状态、对此特工可见且位于其 6\" 内的友方洁天使隐伏者特工。该特工不再处于振奋状态。然后，选择另一名对此特工可见且位于其 6\" 内的友方洁天使隐伏者特工。对该特工结算殉道阵营规则中的一项祝佑（不包括 Exigence）。此特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-mortisanctus",
+   "site_id": "celestian-insidiants:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Insidiant Mortisanctus",
+    "zh": "隐伏圣殁者"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "MORTISANCTUS"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Blessed broadsword",
+      "zh": "受祝阔剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Brutal"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Brutal",
+      "zh": "致命 5+，残暴"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Zealous Ultimatum",
+      "zh": "炽誓绝谕"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle STRATEGIC GAMBIT. Select one enemy operative within 8\" of this operative and issue an ultimatum to it. Your opponent must accept or decline that ultimatum (if it’s a non-player operative, roll one D6: on a 4+, the ultimatum is accepted, otherwise it’s declined). If the ultimatum is accepted, whenever this operative is fighting against or retaliating against that enemy operative, add 1 to the Atk stat of this operative’s blessed broadsword. The first time this operative incapacitates that enemy operative while fighting or retaliating during the battle, add 1 to the Atk stat of this operative’s blessed broadsword until the end of the battle. In either case, this is to a maximum of 5. If the ultimatum is declined, whenever that enemy operative is fighting against or retaliating against a friendly CELESTIAN INSIDIANT operative, subtract 1 from the Atk stat of that enemy operative’s weapons.",
+      "zh": "每战斗一次，战略计划。选择一名位于此特工 8\" 内的敌方特工并向其发出最后通牒。你的对手必须接受或拒绝该最后通牒（如果它是非玩家特工，掷一个 D6：若结果为 4+，则接受该最后通牒，否则拒绝）。如果该最后通牒被接受，每当此特工与那名敌方特工近战或对其反击时，将此特工的受祝阔剑的攻击属性加 1。如果此特工在战斗中进行近战或反击时首次使那名敌方特工失能，则将此特工的受祝阔剑的攻击属性加 1，直到战斗结束。无论哪种情况，这最多为 5。如果该最后通牒被拒绝，每当那名敌方特工与一名友方洁天使隐伏者特工近战或对其反击时，从那件敌方特工武器的攻击属性中减 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "Bladed Stance",
+      "zh": "横刀招架"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+      "zh": "每当此特工进行近战或反击时，你可以在通常顺序之前结算你的一个成功。若你如此做，该成功必须用于格挡。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-reliquarius",
+   "site_id": "celestian-insidiants:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Insidiant Reliquarius",
+    "zh": "隐伏司圣者"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "RELIQUARIUS"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Condemnor stakethrower",
+      "zh": "降罪者掷桩器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [
+      "Devastating 1",
+      "Piercing Crits 1",
+      "Silent",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Devastating 1, Piercing Crits 1, Silent, Anti-PSYKER *",
+      "zh": "毁灭 1，关键穿刺 1，安静，反灵能者 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Gun butt",
+      "zh": "枪托"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Simulacrum Nullificatus Icon Bearer",
+      "zh": "虚无圣像持有者"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+      "zh": "每当确定一个标识的控制权时，若争夺该标识的敌方特工中至少有一名位于此特工3\"内，则将这些敌方特工的行动点数上限总值视为低1。请注意，这并非对行动点数上限的变更，因此任何变更均会与此叠加。"
+     }
+    },
+    {
+     "name": {
+      "en": "Devotion",
+      "zh": "热忱信徒"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "At the end of each of this operative’s activations, if it’s INSPIRING and it controls an objective marker or one of your mission markers, one friendly CELESTIAN INSIDIANT operative this operative is visible to and within 6\" of becomes INSPIRING.",
+      "zh": "在此特工的每次激活结束时，若其处于受鼓舞状态，且其控制着一个目标标识或你的一个任务标识，则一名己方洁天使隐伏者特工变为受鼓舞状态，前提是此特工对其可见且其位于此特工6\"内。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "celestian-insidiants:insidiant-warrior",
+   "site_id": "celestian-insidiants:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Insidiant Warrior",
+    "zh": "隐伏战士"
+   },
+   "keywords": [
+    "CELESTIAN INSIDIANT",
+    "IMPERIUM",
+    "ADEPTA SORORITAS",
+    "WARRIOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀32mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt pistol",
+      "zh": "爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Condemnor stakethrower",
+      "zh": "降罪者掷桩器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 2,
+     "damage_raw": "2/2",
+     "range_in": null,
+     "rules": [
+      "Devastating 1",
+      "Piercing Crits 1",
+      "Silent",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Devastating 1, Piercing Crits 1, Silent, Anti-PSYKER *",
+      "zh": "毁灭 1，关键穿刺 1，安静，反灵能者 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Null mace",
+      "zh": "虚无之槌"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Shock",
+      "Anti-PSYKER *"
+     ],
+     "rules_text": {
+      "en": "Shock, Anti-PSYKER *",
+      "zh": "震荡，反灵能者 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Inspired Strikes",
+      "zh": "圣勉打击"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is INSPIRING, add 1 to the Critical Dmg stat of weapons on its datacard.",
+      "zh": "每当此特工处于受鼓舞状态时，其数据卡上的武器暴击伤害加1。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Martyrdom",
+    "zh": "殉道"
+   },
+   "text": {
+    "en": "Vaunted veterans of the Orders Militant, Celestian Insidiants hunt witches with extreme prejudice. Those struck down in the course of their duties become martyrs, their deaths only serving to harden the resolve of their surviving sisters.\nWhenever an INSPIRING friendly CELESTIAN INSIDIANT operative is incapacitated, before it’s removed from the killzone, select one other friendly CELESTIAN INSIDIANT operative that operative is visible to or within 6\" of.\nThen, that selected operative gains one BENEDICTION (incapacitated operatives cannot be selected for a BENEDICTION).",
+    "zh": "战斗修会中声名显赫的老兵——洁天使隐伏者以极其无情的态度追猎女巫。在履行职责时倒下的人会成为殉道者，她们的死亡只会让幸存姐妹的决心更加坚定。\n每当一名处于圣勉状态的己方洁天使隐伏者特工残废时，在该特工被移出杀戮区之前，选择另一名对该特工可见或距其 6\" 以内的己方洁天使隐伏者特工。\n随后，该名被选中的特工获得一项祷祝（残废的特工不能被选中获得祷祝）。",
+    "en_wahapedia": "Whenever an INSPIRING friendly CELESTIAN INSIDIANT operative is incapacitated, before it’s removed from the killzone, select one other friendly CELESTIAN INSIDIANT operative that operative is visible to or within 6\" of.\nThen, that selected operative gains one BENEDICTION (incapacitated operatives cannot be selected for a BENEDICTION)."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Benedictions",
+    "zh": "祷祝"
+   },
+   "text": {
+    "en": "BENEDICTION EFFECT Ardour Until the end of the battle, add 1 to that operative’s APL stat. You cannot select this BENEDICTION for a SUPERIOR operative. Wrath Until the end of the battle, weapons on that operative’s datacard have the Ceaseless weapon rule Restoration That operative regains up to D3+2 lost wounds. Exigence That operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\"), but must end that move closer to that incapacitated INSPIRING operative.",
+    "zh": "祷祝效果 热忱 直到战斗结束，该特工的行动点数上限加 1。你不能为长执特工选择这项祷祝。愤怒 直到战斗结束，该特工的数据卡上的武器拥有无休武器规则。复原 该特工最多恢复 D3+2 点失去的生命值。迫切 该特工可以立即执行一次免费的冲锋或冲刺行动（若选择前者，其移动距离不能超过 3\"），但必须在该次移动结束时更靠近那名残废的、处于圣勉状态的特工。"
+   }
+  },
+  {
+   "name": {
+    "en": "Weapons of the Witch Hunters",
+    "zh": "猎巫者的武备"
+   },
+   "text": {
+    "en": "Celestian Insidiants bear all manner of esoteric weapons, armour and equipment intended to shield them from sorcery and impede the ability of their quarry to channel malefic power.\nPSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\n- That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n- That operative cannot use PSYCHIC ranged weapons.\n- PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti- PSYKER weapon rule below.\n* Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+    "zh": "洁天使隐伏者携带着各式玄秘武器、盔甲和装备，用它们保护自己免受巫术侵害，并阻碍其猎物引导邪恶力量的能力。\n灵能远程武器不能对己方洁天使隐伏者特工造成伤害。就灵能行动的效果而言，己方洁天使隐伏者特工不能被选中，且绝不会被视为处于这些行动所要求的距离内。每当一名特工位于一名己方洁天使隐伏者特工 3\" 以内时：\n- 该特工不能执行灵能行动，也不能使用灵能附加规则。\n- 该特工不能使用灵能远程武器。\n- 灵能近战武器没有武器规则，且其 Dmg 属性不能高于 3/4。\n本队的规则中有部分武器具有下文所述的反灵能者武器规则。\n* 反灵能者：每当此武器被用于对抗具有灵能者关键词的特工时，它拥有致命 5+ 武器规则。",
+    "en_wahapedia": "PSYCHIC ranged weapons cannot inflict damage on friendly CELESTIAN INSIDIANT operatives. For the effects of PSYCHIC actions, friendly CELESTIAN INSIDIANT operatives cannot be selected and are never treated as being within those actions’ required distances. Whenever an operative is within 3\" of a friendly CELESTIAN INSIDIANT operative:\nThat operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\nThat operative cannot use PSYCHIC ranged weapons.\nPSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\nSome weapons in this team’s rules have the Anti-PSYKER weapon rule below.\n*Anti-PSYKER: Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Inspiration",
+    "zh": "圣勉"
+   },
+   "text": {
+    "en": "Veteran Celestians of the Orders Militant lead by example, inspiring their sisters by throwing themselves into the heaviest fighting against the deadliest of enemies.\nWhenever a friendly CELESTIAN INSIDIANT operative:\n- Incapacitates an enemy operative that has a Wounds stat of 6 or more, that friendly operative becomes INSPIRING.\n- Performs the Charge action, before it moves, it becomes INSPIRING.\nWhenever a friendly CELESTIAN INSIDIANT operative is INSPIRING, weapons on its datacard have the Severe weapon rule.",
+    "zh": "战斗修会的资深洁天使以身作则，奋不顾身地投入对抗最致命敌人的最激烈战斗，以此激励自己的姐妹。\n每当一名己方洁天使隐伏者特工时：\n- 使一名耐伤为 6 或以上的敌方特工残废时，该己方特工会进入圣勉状态。\n- 执行冲锋行动时，在移动之前，它会进入圣勉状态。\n每当一名己方洁天使隐伏者特工处于圣勉状态时，其数据卡上的武器拥有严重武器规则。",
+    "en_wahapedia": "Whenever a friendly CELESTIAN INSIDIANT operative:\nIncapacitates an enemy operative that has a Wounds stat of 6 or more, that friendly operative becomes INSPIRING.\nPerforms the Charge action, before it moves, it becomes INSPIRING.\nWhenever a friendly CELESTIAN INSIDIANT operative is INSPIRING, weapons on its datacard have the Severe weapon rule."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "SUSPECT & ELIMINATE",
+     "zh": "猜疑并歼灭"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one enemy operative or marker. If you select an enemy operative, that operative and each other enemy operative visible to and within 2\" of it gains one of your Suspicion tokens until the end of the turning point. If you selected a marker, each enemy operative contesting that marker gains one of your Suspicion tokens until the end of the turning point. Whenever a friendly CELESTIAN INSIDIANT operative is shooting against or fighting against an operative that has one of your Suspicion tokens, that friendly operative’s weapons have the Punishing weapon rule.",
+     "zh": "选择一名敌方特工或一个标识。若你选择一名敌方特工，则该特工以及位于其2\"内且对其可见的每名其他敌方特工均获得一枚你的怀疑标记，直到转折点结束。若你选择的是一个标识，则每名争夺该标识的敌方特工获得一枚你的怀疑标记，直到转折点结束。每当一名己方洁天使隐伏者特工对拥有你的一枚怀疑标记的特工进行射击或近战时，该己方特工的武器具有重击武器规则。"
+    },
+    "fluff": {
+     "en": "Ruthless in their pursuit of the witch, Celestian Insidiants are swift to condemn those they suspect of heresy. Protestations of innocence are treated with the callous disregard they deserve.",
+     "zh": "洁天使隐伏者追猎女巫时毫不留情，会迅速谴责那些他们怀疑为异端的人。对于声称无辜的辩解，他们报以应有的冷酷蔑视。"
+    }
+   },
+   {
+    "name": {
+     "en": "SUFFERING & SACRIFICE",
+     "zh": "苦难与牺牲"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a wounded friendly CELESTIAN INSIDIANT operative is shooting against, fighting against or retaliating against an enemy operative, its weapons have the Balanced weapon rule.",
+     "zh": "每当一名受伤的己方洁天使隐伏者特工对一名敌方特工进行射击、近战或反击时，其武器具有平衡武器规则。"
+    },
+    "fluff": {
+     "en": "Battlefield veterans all, Celestian Insidiants are inured to pain. Injuries serve only to focus their martial prowess and stoke their zealous rage.",
+     "zh": "洁天使隐伏者皆是久经沙场的老兵，早已习惯疼痛。伤痛只会让他们的武艺更加凝练，并激起他们狂热的怒火。"
+    }
+   },
+   {
+    "name": {
+     "en": "WRATHFUL DETERMINATION",
+     "zh": "毅然怒火"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly CELESTIAN INSIDIANT operative that has an Engage order, you can re-roll one of your defence dice.",
+     "zh": "每当一名特工射击一名具有交战命令的己方洁天使隐伏者特工时，你可以重掷你的一枚防御骰。"
+    },
+    "fluff": {
+     "en": "Once the Celestian Insidiants have detected the spoor of sorcery, they will pursue their targets through hails of fire.",
+     "zh": "一旦洁天使隐伏者察觉到巫术的踪迹，他们便会穿过枪林弹雨追击目标。"
+    }
+   },
+   {
+    "name": {
+     "en": "HOLY RESILIENCE",
+     "zh": "神圣强韧"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an INSPIRING friendly CELESTIAN INSIDIANT operative is fighting or retaliating, Normal and Critical Dmg of 4 or more inflicts 1 less damage on that friendly operative.",
+     "zh": "每当一名处于圣勉状态的己方洁天使隐伏者特工进行战斗或反击时，普通伤害和关键伤害均为4或以上的攻击对该己方特工造成的伤害减少1点。"
+    },
+    "fluff": {
+     "en": "Faith is the greatest of the Celestian Insidiants’ many weapons. So long as it remains unbroken, they may shrug off even the most crippling of injuries and remain in the fight.",
+     "zh": "信念是洁天使隐伏者诸多武器中最伟大的一种。只要它不灭，他们即使身负最严重的创伤也能一笑置之，并继续战斗。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "GLORY TO THE MARTYRS",
+     "zh": "殉道荣光"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly CELESTIAN INSIDIANT operative is incapacitated while fighting or retaliating. You can strike the enemy operative in that sequence with one of your unresolved successes before it’s removed from the killzone. If that enemy operative is incapacitated as a result, that friendly operative becomes INSPIRING before it’s removed from the killzone and you can resolve the Martyrdom faction rule.",
+     "zh": "当一名己方洁天使隐伏者特工在近战或反击期间残废时，使用此交战计谋。在该己方特工被移出杀戮区前，你可以用一项尚未结算的成功，对该序列中的该敌方特工出击。若该敌方特工因此残废，则该己方特工在被移出杀戮区前进入圣勉状态，并且你可以结算殉道阵营规则。"
+    },
+    "fluff": {
+     "en": "There is no greater inspiration than the glorious death of a martyr.",
+     "zh": "没有什么能比殉道者的光荣牺牲带来更大的圣勉。"
+    }
+   },
+   {
+    "name": {
+     "en": "UNSHAKEABLE PURSUIT",
+     "zh": "穷追不舍"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly CELESTIAN INSIDIANT operative’s activation, before or after it performs an action. Until the end of that operative’s activation, you can ignore any changes to its Move stat. If that operative is INSPIRING, add 1\" to its Move stat until the end of that activation. If that operative becomes INSPIRING by performing the Charge action, you can use this ploy before it moves to gain the additional movement (this takes precedence over stats not changing during an action).",
+     "zh": "在己方洁天使隐伏者特工激活期间，可以在其执行一项行动之前或之后使用此交战计谋。直到该特工的此次激活结束，你可以忽略其移动属性的任何变化。若该特工处于圣勉状态，则直到此次激活结束，其移动属性增加1\"。若该特工因执行冲锋行动而进入圣勉状态，你可以在其移动前使用此计谋，以获得额外移动力（在规则优先级上，这高于行动期间属性不变的规定）。"
+    },
+    "fluff": {
+     "en": "Neither fatigue nor terrain can keep a Celestian Insidiant from their quarry.",
+     "zh": "无论是疲惫还是地形，都无法阻止洁天使隐伏者追捕猎物。"
+    }
+   },
+   {
+    "name": {
+     "en": "FAITH & FURY",
+     "zh": "信念与怒火"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly CELESTIAN INSIDIANT operative is fighting and you strike the enemy operative in that sequence with a critical success. After resolving that strike, also inflict D3 damage on each other enemy operative visible to and within 2\" of that friendly operative in an order of your choice (roll separately for each). Note that the friendly operative would become INSPIRING if any enemy operatives with a Wounds stat of 6 or more are incapacitated as a result of this damage.",
+     "zh": "当一名己方洁天使隐伏者特工进行近战，且你在该序列中以一次关键成功对一名敌方特工出击时，可使用此交战计谋。结算该次出击后，你还须对那名己方特工可见且位于其2\"范围内的每名其他敌方特工造成D3伤害，顺序由你选择（分别对每名目标掷骰）。注意，若有任何耐伤为6或以上的敌方特工因此伤害而残废，则该己方特工将进入圣勉状态。"
+    },
+    "fluff": {
+     "en": "Divine rage empowers these warriors to cleave through multiple foes.",
+     "zh": "神圣的怒火赋予这些战士斩开众多敌人的力量。"
+    }
+   },
+   {
+    "name": {
+     "en": "FERVENT HATE",
+     "zh": "炽热憎恨"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly CELESTIAN INSIDIANT operative, if it’s shooting against, fighting against or retaliating against an enemy operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the CHAOS and/or PSYKER keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+     "zh": "为一名己方洁天使隐伏者特工掷完攻击骰后，若它正对一名不具有帝国关键词的敌方特工进行射击、近战或反击，你可使用此交战计谋。直到该序列结束，该己方特工的武器具有无休武器规则；若该敌方特工还具有混沌和/或灵能者关键词，则改为直到该序列结束，该己方特工的武器具有毫不留情武器规则。"
+    },
+    "fluff": {
+     "en": "The Celestian Insidiants embody the hatred and paranoia of their creed.",
+     "zh": "洁天使隐伏者是自身信条中仇恨与偏执的化身。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "PSYK-OUT GRENADES",
+     "zh": "灭灵手雷"
+    },
+    "text": {
+     "en": "This equipment allows you to select two utility grenades from the utility grenades equipment (see universal equipment) and they must all be stun grenades. If you also select that equipment as normal, you cannot select any stun grenades (i.e. to give you more than two). Whenever an operative takes a stun test as a result of a friendly CELESTIAN INSIDIANT operative performing the Stun Grenade action, if the result is a 3+, also inflict damage on it equal to the dice result halved (rounding up). If that first operative has the PSYKER keyword, inflict damage on it equal to the dice result instead.",
+     "zh": "此装备允许你从功能型手雷装备中选择两枚功能型手雷（见通用装备），且它们必须全部是晕眩手雷。如果你也照常选择该装备，则你不能选择任何晕眩手雷（即为了让你拥有超过两枚）。每当一名特工因一名己方洁天使隐伏者特工执行震荡手雷行动而进行震荡测试时，若结果为3+，则还对其造成等同于骰子结果一半的伤害（向上取整）。若该第一名特工具有灵能者关键词，则改为对其造成等同于骰子结果的伤害。"
+    },
+    "fluff": {
+     "en": "Powerful psyk-out grenades are particularly potent against psykers.",
+     "zh": "威力强大的灭灵手雷对灵能者尤为有效。"
+    }
+   },
+   {
+    "name": {
+     "en": "SAINTLY RELICS",
+     "zh": "遗珍圣物"
+    },
+    "text": {
+     "en": "Whenever an attack dice would inflict damage on a friendly CELESTIAN INSIDIANT operative, you can use this rule. If you do, roll one D6, or two D6 if that operative is INSPIRING: if any result is a 6, ignore the damage inflicted from that attack dice. You cannot ignore more than one attack dice per turning point and two attack dice per battle this way.",
+     "zh": "每当一枚攻击骰将对一名己方洁天使隐伏者特工造成伤害时，你可以使用此规则。若你这样做，掷一枚D6；若该特工处于圣勉状态，则改为掷两枚D6：若任一结果为6，忽略该攻击骰造成的伤害。你不能以此方式在每个转折点忽略超过一枚攻击骰，也不能在每场战斗中忽略超过两枚攻击骰。"
+    },
+    "fluff": {
+     "en": "The witch hunters carry a variety of devotional esoterica believed to shield them from harm, enabling them to continue their holy duties.",
+     "zh": "这些猎巫者携带着各式各样的虔修秘仪器物，据信它们能以护盾保护他们免受伤害，使他们能够继续履行神圣职责。"
+    }
+   },
+   {
+    "name": {
+     "en": "VOCIFERA MORTIS",
+     "zh": "殉道悼歌"
+    },
+    "text": {
+     "en": "Once per battle, when an INSPIRING friendly CELESTIAN INSIDIANT operative is incapacitated, you can use this rule. If you do, for the Martyrdom faction rule, the other friendly CELESTIAN INSIDIANT operative you select can be one that isn’t visible to or within 6\" of that operative.",
+     "zh": "每场战斗一次，当一名处于圣勉状态的己方洁天使隐伏者特工残废时，你可以使用此规则。若你这样做，则在殉道阵营规则中，你选择的另一名己方洁天使隐伏者特工可以是一名对该特工不可见、且不在其6\"范围内的特工。"
+    },
+    "fluff": {
+     "en": "Upon the death of its bearer, this device transmits a sombre requiem across the squad’s vox-channel, broadcasting the sister’s martyrdom.",
+     "zh": "当其持有者死亡时，这件装置会通过小队的声讯频道传送一首沉郁的安魂曲，广播这位修女的殉道。"
+    }
+   },
+   {
+    "name": {
+     "en": "AUTO-FLAGELLATOR",
+     "zh": "自动鞭策装置"
+    },
+    "text": {
+     "en": "Whenever a friendly CELESTIAN INSIDIANT operative is activated, you can use this rule. If you do, roll one D6 and inflict damage on that operative equal to half the result (rounding up); on a 4+, that operative also becomes INSPIRING. You cannot make more than one friendly operative INSPIRING using this rule per turning point.",
+     "zh": "每当一名己方洁天使隐伏者特工被激活时，你可以使用此规则。若你这样做，掷一枚D6，并对该特工造成等于掷骰结果一半的伤害（向上取整）；若结果为4+，该特工还会进入圣勉状态。每个转折点，你不能使用此规则令超过一名己方特工进入圣勉状态。"
+    },
+    "fluff": {
+     "en": "The most devout of Celestian Insidiants may bear beneath their power armour instruments of selfflagellation. At times of great import, these devices inflict agonising pain upon the body, focusing the mind and spirit and driving the recipient to inspirational acts of zealotry.",
+     "zh": "洁天使隐伏者中最虔诚的成员可能会在动力甲下佩戴自鞭苦修的器具。在至关重要的时刻，这些装置会使身体承受剧烈的疼痛，使心智与精神集中，并驱使承受者做出鼓舞人心的狂热之举。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Psyk-Out Grenades token",
+    "zh": "灭灵手雷指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Vocifera Mortis token",
+    "zh": "殉道悼歌指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Saintly Relics token",
+    "zh": "遗珍圣物指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Inspiring token",
+    "zh": "圣勉指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Suspicion token",
+    "zh": "猜疑指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Zealous Ultimatum token",
+    "zh": "炽誓绝谕指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Holy Defender token",
+    "zh": "守圣者指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Ardour Benediction token",
+    "zh": "热忱祷祝指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Nullification token",
+    "zh": "无效化指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Inspirational Pyre token",
+    "zh": "圣勉烬火指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Holy Example token",
+    "zh": "圣洁榜样指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Wrath Benediction token",
+    "zh": "愤怒祷祝指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 1 处分歧。"
+ ]
+}

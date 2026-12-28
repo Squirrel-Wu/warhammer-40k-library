@@ -1,0 +1,1417 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "deathwatch",
+  "source": "wahapedia",
+  "provenance": {
+    "url": "https://wahapedia.ru/kill-team3/kill-teams/deathwatch/",
+    "fetched": "2026-12-28",
+    "sha256_html": "b10a348d5d783d899fb07ae1bf1026b032cfbbb8f9ad628b088c2fb9aaac9470",
+    "html_bytes": 247617,
+    "parser": "fetch_wahapedia.py/1"
+  },
+  "name": {
+    "en": "Deathwatch",
+    "zh": null
+  },
+  "faction": {
+    "en": "Space Marines",
+    "zh": null
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": null
+  },
+  "season": null,
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": null
+    },
+    {
+      "en": "Security",
+      "zh": null
+    }
+  ],
+  "operatives": [
+    {
+      "id": "deathwatch:deathwatch-watch-sergeant",
+      "ordinal": 0,
+      "name": {
+        "en": "Deathwatch Watch Sergeant",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "WATCH SERGEANT"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptable Armoury",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can select one additional equipment option.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Strategic Command",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per battle if this operative is in the killzone: Use a DEATHWATCH strategy ploy for 0CP. Use a DEATHWATCH firefight ploy for 0CP.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:deathwatch-aegis-veteran",
+      "ordinal": 1,
+      "name": {
+        "en": "Deathwatch Aegis Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "AEGIS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "2+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power maul & storm shield",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Shield*"
+          ],
+          "rules_text": {
+            "en": "Shock, Shield*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "*Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Storm Shield",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:deathwatch-blademaster-veteran",
+      "ordinal": 2,
+      "name": {
+        "en": "Deathwatch Blademaster Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "BLADEMASTER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Special issue bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Xenophase blade (duel)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Xenophase blade (phase sweep)",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+",
+            "Phase Sweep*"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+, Phase Sweep*",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Swordsmanship",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to the Hit stat of this operative’s xenophase blade. Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "*Phase Sweep",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action with this weapon profile, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards, but you must select this weapon profile and it can only fight against each enemy operative within its control range once per activation or counteraction using this weapon profile. This takes precedence over action restrictions, and you can continue to perform free Fight actions until this operative is incapacitated or has fought against every enemy operative within its control range.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:deathwatch-bombard-veteran",
+      "ordinal": 3,
+      "name": {
+        "en": "Deathwatch Bombard Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "BOMBARD"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Frag cannon (shell)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Rending",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Frag cannon (shrapnel)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:deathwatch-breacher-veteran",
+      "ordinal": 4,
+      "name": {
+        "en": "Deathwatch Breacher Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "BREACHER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Auxiliary grenade launcher (frag)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Auxiliary grenade launcher (krak)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hellstorm bolt rifle",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Melta bomb",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 3,
+          "damage_raw": "5/3",
+          "range_in": 3,
+          "rules": [
+            "Devastating 3",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Devastating 3, Heavy (Reposition only), Limited 1, Piercing 2",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:deathwatch-demolisher-veteran",
+      "ordinal": 5,
+      "name": {
+        "en": "Deathwatch Demolisher Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "DEMOLISHER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy thunder hammer",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 7,
+          "damage_raw": "6/7",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Shock, Stun",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Brutal Assault",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, its heavy thunder hammer has the Brutal weapon rule. Whenever this operative performs the Charge action, its heavy thunder hammer has the Ceaseless weapon rule until the end of the activation/counteraction.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Aggressive Force",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it. This isn’t cumulative with the Shield that Slays strategy ploy.",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:deathwatch-disruptor-veteran-1",
+      "ordinal": 6,
+      "name": {
+        "en": "Deathwatch Disruptor Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "DISRUPTOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Marksman bolt carbine",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Advanced Omni-Scrambler",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Select one enemy operative visible to or within 6\" of this operative, then roll one D6. In the Firefight phase of this turning point, that enemy operative cannot be activated or perform actions until one of the following is true: Your opponent has completed the activation of a number of enemy operatives equal to the result of the D6. It’s the last enemy operative to be activated.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Auspex Triangulation",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The Advanced Auspex Scan firefight ploy costs you 0CP when both of the following are true: This operative isn’t within control range of enemy operatives. The target of that Shoot action (primary target, if relevant) is visible to this operative. Note that it doesn’t have to be this operative performing the Shoot action, and that any subsequent Shoot actions during that activation/counteraction must meet these same requirements (or that ploy has no effect on those subsequent Shoot actions).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:deathwatch-gunner-veteran",
+      "ordinal": 7,
+      "name": {
+        "en": "Deathwatch Gunner Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GUNNER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy plasma incinerator (standard)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy plasma incinerator (supercharge)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:deathwatch-headtaker-veteran",
+      "ordinal": 8,
+      "name": {
+        "en": "Deathwatch Headtaker Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HEADTAKER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Special issue bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat knives",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grav-chute and Grapnel Launcher",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing, treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Clandestine Headtaker",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order. Whenever this operative is fighting against an operative it wasn’t visible to at the start of the activation/counteraction, the first time you strike during that sequence, you can immediately resolve another of your successes as a strike (before your opponent).",
+            "zh": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:deathwatch-horde-slayer-veteran",
+      "ordinal": 9,
+      "name": {
+        "en": "Deathwatch Horde-Slayer Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "HORDE-SLAYER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Infernus heavy bolter (flame)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Infernus heavy bolter (focused bolt)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Infernus heavy bolter (sweeping bolt)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Torrent 1\"",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:deathwatch-marksman-veteran",
+      "ordinal": 10,
+      "name": {
+        "en": "Deathwatch Marksman Veteran",
+        "zh": null
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MARKSMAN"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Stalker bolt rifle (mobile)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stalker bolt rifle (heavy)",
+            "zh": null
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Lethal 5+",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Lethal 5+, Piercing Crits 1",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": null
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": null,
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Vigilant Marksman",
+            "zh": null
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Guard action during its activation regardless of the killzone (see close quarters rules, Kill Team: Tomb World). When using the close quarters rules, once per turning point, after this operative performs a free Shoot action on guard, it can immediately perform a free Guard action. However, if it does, it cannot counteract during that turning point (nor Guard twice if it’s counteracted).",
+            "zh": null
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Veteran Astartes",
+        "zh": null
+      },
+      "text": {
+        "en": "During each friendly DEATHWATCH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and an auxiliary grenade launcher, frag cannon, heavy plasma incinerator, infernus heavy bolter, plasma pistol or stalker bolt rifle is selected for both, or if a melta bomb is selected for either, 1 additional AP must be spent for the second action.\nEach friendly DEATHWATCH operative can counteract regardless of its order. Whenever it does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+        "zh": null
+      }
+    },
+    {
+      "name": {
+        "en": "Special Issue Ammunition",
+        "zh": null
+      },
+      "text": {
+        "en": "Once per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\nBlast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\nDevastating 1\nLethal 5+\nPiercing Crits 1\nSaturate\nSevere",
+        "zh": null
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "MISSION TACTICS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative’s weapons have the Balanced weapon rule.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Through collated strategic data and hard-won combat experience, the Deathwatch possess the tactics to combat almost any foe.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "THE SHIELD THAT SLAYS",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly DEATHWATCH operative is wholly within your opponent’s territory, Normal Dmg of 4 or more inflicts 1 less damage on it.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "To enter the infested holds of the xenos is to be assailed by the most inhuman of abominations and technology, a foulness that the Deathwatch are trained to resist.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "THE LONG VIGIL",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly DEATHWATCH operative that’s wholly within your territory, you can re-roll one of your defence dice.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The Deathwatch guard some of the most dangerous stretches of the Imperium. Their vow to stand firm is at the heart of their vigil; they will see their foes dead before they abandon the Emperor’s realm.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AND THEY SHALL KNOW NO FEAR",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "You can ignore any changes to the stats of friendly DEATHWATCH operatives from being injured (including their weapons’ stats).",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Space Marines possess extraordinary courage and are utterly unflinching in the face of terrifying horrors and overwhelming odds.",
+          "zh": null
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SUFFER NOT THE ALIEN",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Every tool at their disposal, every scrap of knowledge, is sharpened upon the whetstone of the Deathwatch’s hatred of the alien.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "ADVANCED AUSPEX SCAN",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly DEATHWATCH operative performs the Shoot action. Until the end of the activation/counteraction, its ranged weapons have the Saturate weapon rule and enemy operatives cannot be obscured.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Between unstinting sweeps of their bioscryer cuffs, their inbuilt auspexes warning of hostile threats and the augmented instincts of the Deathwatch themselves, no lurking threat can long evade their sights.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AUSPICATOR TRACKING",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly DEATHWATCH operative is counteracting, before it performs any actions. You can change its order.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Neurally connected to a battle-brother’s senses, auspicator lenses can improve their data prescience to almost precognitive levels.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "TRANSHUMAN PHYSIOLOGY",
+          "zh": null
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an operative is shooting a friendly DEATHWATCH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "The genetically modified physiology of a Space Marine is capable of resisting wounds that would kill a lesser being.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "DIGITAL WEAPONS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly DEATHWATCH operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Various high-powered lasers, toxic needlers, incineration projectors and more are concealed as bionic implants or in the knuckles of gauntlets. They lack the power to be used at range, but can be triggered up close to exploit a weakness while the enemy fends off the main attack.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SANCTUS-V BIOSCRYER CUFFS",
+          "zh": null
+        },
+        "text": {
+          "en": "Once during each friendly DEATHWATCH operative’s activation, before or after it performs an action, if it’s not within control range of enemy operatives, you can use this rule. If you do, select one of the following: That friendly operative regains up to D3 lost wounds. Remove any changes to that friendly operative’s APL stat. Remove one of the following tokens that friendly operative has (before that token’s activation effects are resolved, if relevant): Neutron Fragment, Poison, Terrorchem.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Developed by Techmarines and Apothecaries of the Castilos Nullifact watch fortress, these vambracemounted monitron relays offer unparalleled analysis and purgation of a range of bio-threats to the wearer’s augmented physiology.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "SCRUTAVORE SERVO-THRALL",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per turning point, during a friendly DEATHWATCH operative’s activation, you can use this rule. If you do, during that activation, that operative can perform a mission action for 1 less AP. Having an enemy operative within its control range doesn’t prevent that friendly operative from performing that mission action. However, in such an instance, after it does so, you and your opponent roll-off. If your opponent wins, you cannot use this equipment for the rest of the battle.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "This specialised servo-skull circles a kill team’s deployment on anti-grav motors, consuming data at a voracious rate before dissecting it and feeding the resultant analyses to the battle-brothers to provide maximum strategic awareness. Many are built upon the skulls of loyal serfs, though some are constructed around the sanctified craniums of defeated xenos.",
+          "zh": null
+        }
+      },
+      {
+        "name": {
+          "en": "AMMUNITION RESERVE",
+          "zh": null
+        },
+        "text": {
+          "en": "Once per battle, you can use the Special Issue Ammunition faction rule for up to two Shoot actions during one turning point, but you must select different weapon rules for both uses. This takes precedence over the normal Special Issue Ammunition rules.",
+          "zh": null
+        },
+        "fluff": {
+          "en": "Awarded to kill teams whose marksmanship is as efficient as it is lethal, additional caches of individually crafted shells, fuel canisters and ammunition cells serve to secure victory during the most dangerous missions.",
+          "zh": null
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Ammunition Reserve token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Digital Weapons token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Scrutavore Servo-Thrall token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vigilant Marksman token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Advanced Omni-Scrambler token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Melta Bomb token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Strategic Command Strategy Ploy token",
+        "zh": null
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Strategic Command Firefight Ploy token",
+        "zh": null
+      },
+      "text": null
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Would an operative that gains a Terrorchem token from contesting an objective as a result of the NEMESIS CLAW FEARMONGER’s Poison Objective action be able to remove that token with the Sanctus-V Bioscryer Cuffs equipment before taking damage when the action ends?",
+        "zh": null
+      },
+      "a": {
+        "en": "No.",
+        "zh": null
+      }
+    }
+  ],
+  "notes": []
+}

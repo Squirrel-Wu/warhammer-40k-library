@@ -1,0 +1,1252 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "tempestus-aquilons",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/tempestus-aquilons",
+   "fetched": "2026-12-28",
+   "sha256_html": "4e10681679beddddda84ce996b9df5893f17d9cd9b2e0545b59046c0dfb4d572",
+   "html_bytes": 1395280,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/tempestus-aquilons/",
+   "fetched": "2026-12-28",
+   "sha256_html": "2a307fe5353afc1f494860d099501e0560fed0e9fc92139bddb6db5f162e47fc",
+   "html_bytes": 196262,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Tempestus Aquilons",
+  "zh": "风暴飞鹰"
+ },
+ "faction": {
+  "en": "Astra Militarum",
+  "zh": "星界军"
+ },
+ "grandFaction": {
+  "en": "Imperium",
+  "zh": "帝国"
+ },
+ "season": "volkus",
+ "classified": true,
+ "archetypes": [
+  {
+   "en": "Seek & Destroy",
+   "zh": "搜索与摧毁"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "tempestus-aquilons:aquilon-tempestor",
+   "site_id": "tempestus-aquilons:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Aquilon Tempestor",
+    "zh": "飞鹰风暴队长"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "LEADER",
+    "TEMPESTOR"
+   ],
+   "apl": 3,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 9,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot‑shot lascarbine",
+      "zh": "高能激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Hot‑shot laspistol",
+      "zh": "高能激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Relic bolt pistol",
+      "zh": "圣物爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Lethal 5+",
+      "zh": "射程 8\"，致命 5+"
+     }
+    },
+    {
+     "name": {
+      "en": "Chainsword",
+      "zh": "链锯剑"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "3+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Power weapon",
+      "zh": "动力武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Tempestus Veteran",
+      "zh": "风暴军老兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle, you can either use a firefight ploy for 0CP if this is the specified TEMPESTUS AQUILON operative, or the Command Re-roll firefight ploy for 0CP if this is the operative the attack or defence dice was rolled for.",
+      "zh": "每场战斗一次，若这是指定的风暴飞鹰特工，你可以为 0CP 使用一项交战计谋；或者若这是掷出攻击骰或防御骰所针对的那名特工，你可以为 0CP 使用指挥重掷交战计谋。"
+     }
+    },
+    {
+     "name": {
+      "en": "COMMAND",
+      "zh": "命令"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly TEMPESTUS AQUILON operative (excluding SERVO-SENTRY) visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择另一名友方风暴飞鹰特工（不包括伺服哨戒炮），其须对本特工可见且位于本特工 6\" 以内。直到该特工的下一次激活结束为止，其行动点数上限加 1。本特工位于敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-grenadier",
+   "site_id": "tempestus-aquilons:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Aquilon Grenadier",
+    "zh": "飞鹰掷弹兵"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "GRENADIER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot‑shot laspistol",
+      "zh": "高能激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Melta bomb",
+      "zh": "热熔炸弹"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 3,
+     "damage_raw": "5/3",
+     "range_in": 3,
+     "rules": [
+      "Devastating 3",
+      "Heavy (Reposition only)",
+      "Limited 1",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 3\", Devastating 3, Heavy (Reposition only), Limited 1, Piercing 2",
+      "zh": "射程 3\"，毁灭 3，重型（仅转移），有限 1，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Grenadier",
+      "zh": "掷弹兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can use frag, krak, smoke and stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "zh": "本特工可以使用破片手雷、穿甲手雷、烟雾手雷和晕眩手雷（参见通用装备）。这样做不计入你所拥有的任何有限使用次数（即，若你还从装备中为其他特工选择了这些手雷）。每当本特工使用破片手雷或穿甲手雷时，该武器的命中属性改善 1。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-gunfighter",
+   "site_id": "tempestus-aquilons:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Aquilon Gunfighter",
+    "zh": "飞鹰枪斗士"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "GUNFIGHTER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot‑shot laspistols (focused)",
+      "zh": "双持高能激光手枪(集中)"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Ceaseless",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Ceaseless, Rending",
+      "zh": "射程 8\"，无休，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "Hot‑shot laspistols (salvo)",
+      "zh": "双持高能激光手枪(乱射)"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Salvo *"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Salvo *",
+      "zh": "射程 8\"，乱射 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Hot‑shot laspistols (point‑blank)",
+      "zh": "双持高能激光手枪(零距离)"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Ceaseless"
+     ],
+     "rules_text": {
+      "en": "Ceaseless",
+      "zh": "无休"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Salvo",
+      "zh": "乱射"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+      "zh": "选择至多两个不同的有效目标，它们不能位于友方特工的控制范围内。按你选择的顺序，用此武器对两者进行射击（每次序列分别掷骰）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Gunfight",
+      "zh": "火拼"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative within 8\" of this operative shoots this operative, keep track of each attack dice that’s discarded as a fail. After the action, before incapacitated operatives are removed (including this one, if relevant), this operative can perform a free Shoot action (you can change its order to Engage to do so), but it can only target that enemy operative with its hot -shot laspistols (focused), and you only roll a number of attack dice equal to the opponent’s discarded attack dice plus one (to a maximum of four).",
+      "zh": "每当一名位于本特工 8\" 以内的敌方特工射击本特工时，记录每一枚因失败而被弃置的攻击骰。在该行动之后、残废的特工被移除之前（若相关，包括本特工），本特工可以执行一次免费的射击行动（为此你可以将其命令改为交战命令），但它只能以过热型双持高能激光手枪(集中)瞄准该敌方特工，并且你掷出的攻击骰数量仅等于对手弃置的攻击骰数量加一（至多为四枚）。",
+      "en_wahapedia": "Whenever an enemy operative within 8\" of this operative shoots this operative, keep track of each attack dice that’s discarded as a fail. After the action, before incapacitated operatives are removed (including this one, if relevant), this operative can perform a free Shoot action (you can change its order to Engage to do so), but it can only target that enemy operative with its hot-shot laspistols (focused), and you only roll a number of attack dice equal to the opponent’s discarded attack dice plus one (to a maximum of four)."
+     },
+     "notes": [
+      "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-gunner",
+   "site_id": "tempestus-aquilons:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Aquilon Gunner",
+    "zh": "飞鹰炮手"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Melta carbine",
+      "zh": "热熔卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 6,
+     "dmg_crit": 3,
+     "damage_raw": "6/3",
+     "range_in": 6,
+     "rules": [
+      "Devastating 4",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Range 6\", Devastating 4, Piercing 2",
+      "zh": "射程 6\"，毁灭 4，穿刺 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma carbine (standard)",
+      "zh": "等离子卡宾枪（标准）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma carbine (supercharge)",
+      "zh": "等离子卡宾枪（过载）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Hot",
+      "Lethal 5+",
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Hot, Lethal 5+, Piercing 1",
+      "zh": "过热，致命 5+，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": []
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-marksman",
+   "site_id": "tempestus-aquilons:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Aquilon Marksman",
+    "zh": "飞鹰神枪手"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "MARKSMAN"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot‑shot long‑las (concealed)",
+      "zh": "高能激光长枪（隐匿）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy",
+      "Silent",
+      "Concealed Position *"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy, Silent, Concealed Position *",
+      "zh": "毁灭 3，重型，安静，隐匿位置 *"
+     }
+    },
+    {
+     "name": {
+      "en": "Hot‑shot long‑las (mobile)",
+      "zh": "高能激光长枪（移动）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Hot‑shot long‑las (stationary)",
+      "zh": "高能激光长枪（静止）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy",
+      "zh": "毁灭 3，重型"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Sniper’s Vantage",
+      "zh": "狙击手的优势"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is on Vantage terrain and is shooting an operative that has an Engage order and is at least 2\" lower than it, all profiles of its hot-shot long-las have the Severe weapon rule.",
+      "zh": "每当此特工位于制高点地形上，并且正在射击一名拥有交战命令、且位置至少比它低 2\" 的特工时，其过热型高能激光长枪的所有武器档案均具有严重武器规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Concealed Position",
+      "zh": "* 隐匿位置"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+      "zh": "此特工在战斗期间执行射击行动时，仅可在第一次执行时使用此武器。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-precursor",
+   "site_id": "tempestus-aquilons:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Aquilon Precursor",
+    "zh": "飞鹰先行者"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "PRECURSOR"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot‑shot laspistol",
+      "zh": "高能激光手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Tempestus dagger",
+      "zh": "风暴军匕首"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Lethal 5+",
+      "zh": "无休，致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Vicious Knife Fighter",
+      "zh": "凶狠刀战士"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent).",
+      "zh": "每当此特工进行近战时，在该序列中结算你的第一枚攻击骰后，你可以立即结算另一枚攻击骰（先于你的对手）。"
+     }
+    },
+    {
+     "name": {
+      "en": "Dynamic",
+      "zh": "活跃"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative performs the Shoot or Fight action, it can immediately perform a free Dash action afterwards. It can do so even if it’s performed the Charge action during this activation.",
+      "zh": "每当此特工执行射击或近战行动时，它可以在其后立即执行一次免费的冲刺行动。即使它在本激活期间执行过冲锋行动，它也可以这样做。"
+     }
+    }
+   ],
+   "notes": [
+    "wahapedia 在此特工卡多出条目（未并入）：武器 Flamer；武器 Grenade launcher (frag)；武器 Grenade launcher (krak)；武器 Hot‑shot volley gun (focused)；武器 Hot‑shot volley gun (sweeping)；能力 Machine；能力 Turret。"
+   ]
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-servo-sentry",
+   "site_id": "tempestus-aquilons:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Aquilon Servo‑Sentry",
+    "zh": "飞鹰伺服哨戒炮"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "SERVO-SENTRY"
+   ],
+   "apl": 2,
+   "move_in": 4,
+   "save": "3+",
+   "wounds": 10,
+   "base": "⌀40mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Flamer",
+      "zh": "火焰喷射器"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "2+",
+     "dmg_normal": 3,
+     "dmg_crit": 3,
+     "damage_raw": "3/3",
+     "range_in": 8,
+     "rules": [
+      "Saturate",
+      "Torrent 2\""
+     ],
+     "rules_text": {
+      "en": "Range 8\", Saturate, Torrent 2\"",
+      "zh": "射程 8\"，集中，洪流 2\""
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (frag)",
+      "zh": "榴弹发射器（破片）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 4,
+     "damage_raw": "2/4",
+     "range_in": null,
+     "rules": [
+      "Blast 2\""
+     ],
+     "rules_text": {
+      "en": "Blast 2\"",
+      "zh": "爆炸 2\""
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Grenade launcher (krak)",
+      "zh": "榴弹发射器（穿甲）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿刺 1"
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Hot‑shot volley gun (focused)",
+      "zh": "高能齐射枪（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Hot‑shot volley gun (sweeping)",
+      "zh": "高能齐射枪（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1, Torrent 1\"",
+      "zh": "关键穿刺 1，洪流 1\""
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Machine",
+      "zh": "机械"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative cannot perform any actions other than Dash, Fall Back, Reposition and Shoot. It cannot retaliate, assist in a fight or use any weapons that aren’t on its datacard.",
+      "zh": "此特工不能执行除冲刺、后撤、转移和射击以外的任何行动。它不能反击、协助近战，也不能使用任何不在其数据卡上的武器。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Turret",
+      "zh": "炮台"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can perform two Shoot actions during its activation.",
+      "zh": "此特工在其激活期间可以执行两次射击行动。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ],
+   "notes": [
+    "仅 site 有此特工（wahapedia 缺），未跨源比对。"
+   ]
+  },
+  {
+   "id": "tempestus-aquilons:aquilon-trooper",
+   "site_id": "tempestus-aquilons:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Aquilon Trooper",
+    "zh": "飞鹰伞兵"
+   },
+   "keywords": [
+    "TEMPESTUS AQUILON",
+    "IMPERIUM",
+    "TROOPER"
+   ],
+   "apl": 2,
+   "move_in": 6,
+   "save": "4+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Hot‑shot lascarbine",
+      "zh": "高能激光卡宾枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Rapid Insertion",
+      "zh": "极速攻势"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT in the first turning point. Each friendly TEMPESTUS AQUILON TROOPER operative wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.",
+      "zh": "第一转折点中的战略计划。每名完全位于你的降落区内的友方风暴飞鹰士兵特工均可立即执行一次免费的转移行动，但该次移动结束时必须完全位于你的降落区 3\" 以内。"
+     }
+    },
+    {
+     "name": {
+      "en": "Swift Landing",
+      "zh": "迅速空降"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "When this operative lands, you can set it up within 4\" horizontally of one of your Drop markers, taking precedence over the normal distance requirement.",
+      "zh": "当此特工着陆时，你可以将其部署在距你的一个空降标识水平 4\" 以内，此规则优先级高于常规距离要求。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Drop Insertion",
+    "zh": "伞兵入侵"
+   },
+   "text": {
+    "en": "Whether descending on thrumming grav-chutes from the holds of gunships, dropping through blasted rents within cramped vessels or leaping from the ruins of towering hab-blocks, these warriors hit their enemies like thunderbolts from on high.\nWhen setting up a TEMPESTUS AQUILON kill team before the battle, the first third of your kill team must be set up as normal. Each third thereafter can be set up above: place them to one side instead of in the killzone. For each third that’s set up above, you must set up the whole third in this way (not some of them), then place one of your Drop markers wholly within your drop zone.\nAs a STRATEGIC GAMBIT in the first and second turning point, you can move your Drop markers up to 4\" horizontally. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this can be measured and moved through Wall terrain.\nIn the Firefight phase, friendly TEMPESTUS AQUILON operatives set up above are activated as normal. When you do, you can either expend or land that operative. If it lands, set it up in the killzone in a location it can be placed as follows (it’s no longer set up above):\n- Within 3\" horizontally of one of your Drop markers, or wholly within your drop zone.\n- Not within control range of enemy operatives (unless you’re setting up a PRECURSOR operative, which can be set up within control range of an enemy operative).\n- With no part of its base underneath Vantage terrain.\n- With an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly), then continue its activation as normal. It’s obscured until the end of the next activation or the end of the turning point (whichever comes first).\nLess than half of your operatives can be set up above by the end of the first turning point. In other words, by the end of the first turning point, more than half of your operatives must have been set up in the killzone during the battle.\nWhen readying your operatives during the second and third turning points, remove one of your Drop markers. This means operatives still set up above are incapacitated at the end of the second turning point.",
+    "zh": "无论这些战士是乘着嗡嗡作响的重力伞从炮艇舱内降下，穿过逼仄舰体上被炸开的裂口跳落，还是从高耸的居住区楼群废墟上一跃而下，他们都如自天而降的雷霆般痛击敌人。\n在战斗前设置风暴飞鹰杀戮小队时，你杀戮小队的前三分之一必须照常设置。此后的每三分之一都可以设置在上方：将他们放在一旁，而不是设置在杀戮区内。对于每个设置在上方的三分之一，你必须以这种方式设置整个三分之一（而不是其中一部分），然后放置你的一枚空降标识，使其完全位于你的降落区内。\n在第一和第二转折点，作为一项战略计划，你可以水平移动你的空降标识至多 4\"。在使用近距离战斗规则的杀戮区中（例如杀戮区：墓穴世界），可以穿过墙体地形对此进行测量和移动。\n在交战阶段，设置在上方的己方风暴飞鹰特工照常被激活。当你激活一名此类特工时，你可以选择消耗该特工，或让其着陆。若其着陆，则将其设置在杀戮区中一处可以按下列条件放置它的位置（它不再设置在上方）：\n- 距你的一枚空降标识水平 3\" 以内，或完全位于你的降落区内。\n- 不在敌方特工的控制范围内（除非你正在设置先行者特工，该特工可以设置在敌方特工的控制范围内）。\n- 其底座的任何部分都不位于制高点地形下方。\n- 带有你自选的命令。\n该特工视为正在执行转移行动（相应花费 AP），然后照常继续其激活。它处于遮挡状态，直到下一次激活结束时或转折点结束时（以先到者为准）。\n到第一转折点结束时，你只能将不到一半的特工设置在上方。换言之，到第一转折点结束时，你的超过一半的特工必须已在战斗期间被设置在杀戮区中。\n在第二和第三转折点期间让你的特工就绪时，移除你的一枚空降标识。这意味着仍设置在上方的特工会在第二转折点结束时残废。",
+    "en_wahapedia": "When setting up a TEMPESTUS AQUILON kill team before the battle, the first third of your kill team must be set up as normal. Each third thereafter can be set up above: place them to one side instead of in the killzone. For each third that’s set up above, you must set up the whole third in this way (not some of them), then place one of your Drop markers wholly within your drop zone.\nAs a STRATEGIC GAMBIT in the first and second turning point, you can move your Drop markers up to 4\" horizontally. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this can be measured and moved through Wall terrain.\nIn the Firefight phase, friendly TEMPESTUS AQUILON operatives set up above are activated as normal. When you do, you can either expend or land that operative. If it lands, set it up in the killzone in a location it can be placed as follows (it’s no longer set up above):\nWithin 3\" horizontally of one of your Drop markers, or wholly within your drop zone.\nNot within control range of enemy operatives (unless you’re setting up a PRECURSOR operative, which can be set up within control range of an enemy operative).\nWith no part of its base underneath Vantage terrain.\nWith an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly), then continue its activation as normal. It’s obscured until the end of the next activation or the end of the turning point (whichever comes first).\nLess than half of your operatives can be set up above by the end of the first turning point. In other words, by the end of the first turning point, more than half of your operatives must have been set up in the killzone during the battle.\nWhen readying your operatives during the second and third turning points, remove one of your Drop markers. This means operatives still set up above are incapacitated at the end of the second turning point."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  },
+  {
+   "name": {
+    "en": "Grav‑Chute",
+    "zh": "重力伞"
+   },
+   "text": {
+    "en": "Grav-chutes employ gravitic repulsion fields to allow their wearers to drop at a swift but measured pace and land safely, no matter from what height they fall.\nWhenever a friendly TEMPESTUS AQUILON operative is dropping, ignore the vertical distance.",
+    "zh": "重力伞利用重力斥力场，让佩戴者以迅捷而有节制的速度下落并安全着陆，无论他们从多高的地方落下。\n每当一名己方风暴飞鹰特工正在跳落时，忽略垂直距离。",
+    "en_wahapedia": "Whenever a friendly TEMPESTUS AQUILON operative is dropping, ignore the vertical distance."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "SUDDEN OFFENSIVE",
+     "zh": "突袭攻势"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Count the number of friendly TEMPESTUS AQUILON operatives that aren’t incapacitated, then halve the result (rounding up) to give you x. Until the end of their activation, friendly TEMPESTUS AQUILON operatives’ weapons have the Balanced weapon rule if they are the first friendly operatives activated this turning point equal to x. For example, if you have five operatives, the first three friendly operatives activated will benefit.",
+     "zh": "数出未残废的己方风暴飞鹰特工数量，然后将结果减半（向上取整），得出 x。若己方风暴飞鹰特工是本次转折点中前 x 名被激活的己方特工，则直到其激活结束，其武器具有平衡武器规则。例如，若你有五名特工，最先被激活的三名己方特工将受益。"
+    },
+    "fluff": {
+     "en": "Tempestus Aquilons are skilled at dropping swiftly into combat and catching their enemies unawares.",
+     "zh": "风暴飞鹰擅长迅速跳落投入战斗，并出其不意地袭击敌人。"
+    }
+   },
+   {
+    "name": {
+     "en": "MAINTAIN MOMENTUM",
+     "zh": "保持势头"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly TEMPESTUS AQUILON operative is shooting against or fighting against a ready enemy operative, that friendly operative’s weapons have the Severe weapon rule.",
+     "zh": "每当一名己方风暴飞鹰特工对一名已就绪的敌方特工进行射击或近战时，该己方特工的武器具有严重武器规则。"
+    },
+    "fluff": {
+     "en": "Once the assault begins, the Aquilons sustain the pressure, keeping their enemies reeling and off balance.",
+     "zh": "一旦突击开始，飞鹰们便持续施压，让敌人晕头转向、失去平衡。"
+    }
+   },
+   {
+    "name": {
+     "en": "EYE ABOVE",
+     "zh": "空中侦查"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one enemy operative. That operative and each other enemy operative within 3\" of it gains one of your Detected tokens until the end of the turning point. Whenever an enemy operative that has one of your Detected tokens: Is shooting a friendly TEMPESTUS AQUILON operative, you can re-roll one of your defence dice. Is fighting or retaliating against a friendly TEMPESTUS AQUILON operative, one of your blocks can be allocated to block two unresolved successes (instead of one).",
+     "zh": "选择一名敌方特工。该特工以及其 3\" 内的每名其他敌方特工获得一枚你的侦测指示物，直到转折点结束。每当一名拥有你的一枚侦测指示物的敌方特工射击一名友方风暴飞鹰特工时，你可以重掷自己的一枚防御骰；每当其与一名友方风暴飞鹰特工近战或对其进行反击时，你的一个格挡可以分配用于格挡两个未解决的成功结果（而非一个）。"
+    },
+    "fluff": {
+     "en": "Airborne servo‑skulls and spotter aircraft keep the Aquilons appraised of up‑to‑the‑minute tactical data.",
+     "zh": "空中的伺服颅骨和侦察机会向飞鹰们及时通报最新战术数据。"
+    }
+   },
+   {
+    "name": {
+     "en": "DROP AND SECURE",
+     "zh": "空降扫荡"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one marker. Until the Ready step of the next Strategy phase, when determining control of that marker, treat the total APL stat of friendly TEMPESTUS AQUILON operatives that contest it as 1 higher if at least one friendly TEMPESTUS AQUILON operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever a friendly TEMPESTUS AQUILON operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4).",
+     "zh": "选择一个标识。直到下一个战略阶段的就绪步骤为止，在判定该标识的控制权时，若至少有一名友方风暴飞鹰特工争夺该标识，则将争夺该标识的友方风暴飞鹰特工的行动点数上限总和视为高 1。注意，这并不是对行动点数上限的变更，因此任何变更均与此累积。每当一名友方风暴飞鹰特工位于该标识 3\" 以内时，其近战武器的攻击属性加 1（最大为 4）。",
+     "en_wahapedia": "Select one marker. Until the Ready step of the next turning point, when determining control of that marker, treat the total APL stat of friendly TEMPESTUS AQUILON operatives that contest it as 1 higher if at least one friendly TEMPESTUS AQUILON operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever a friendly TEMPESTUS AQUILON operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4)."
+    },
+    "fluff": {
+     "en": "Priority tactical objectives must be secured to ensure victory is absolute.",
+     "zh": "必须夺取优先战术目标，才能确保彻底胜利。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "HOT DROP",
+     "zh": "空降区激战"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly TEMPESTUS AQUILON operative that’s wholly within your opponent’s territory, or either landed or drop ped from Vantage terrain at least 2\" higher than the killzone floor during this activation. If the target is within 6\" of it, you can re-roll any of your attack dice.",
+     "zh": "为一名完全位于对手领地内的友方风暴飞鹰特工掷完攻击骰后，或为一名在本次激活期间从比杀戮区地面至少高 2\" 的制高点地形着陆或空降的友方风暴飞鹰特工掷完攻击骰后，使用此交战计谋。若目标位于该特工 6\" 以内，你可以重掷任意数量的攻击骰。",
+     "en_wahapedia": "Use this firefight ploy after rolling your attack dice for a friendly TEMPESTUS AQUILON operative that’s wholly within your opponent’s territory, or either landed or dropped from Vantage terrain at least 2\" higher than the killzone floor during this activation. If the target is within 6\" of it, you can re-roll any of your attack dice."
+    },
+    "fluff": {
+     "en": "Aquilons are trained to drop into the thick of fighting, engaging a surprised enemy as they land.",
+     "zh": "飞鹰战士受训空降到近战最激烈之处，一着陆便与措手不及的敌人交手。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "ADJUST COORDINATES",
+     "zh": "调整坐标"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly TEMPESTUS AQUILON operative lands. You can set it up within 5\" horizontally of one of your Drop markers, taking precedence over the normal distance requirement. It cannot perform the Dash, Shoot or Fight actions during this turning point.",
+     "zh": "当一名友方风暴飞鹰特工着陆时，使用此交战计谋。你可以将其部署在距你的一个空降标识水平 5\" 以内，此规则优先级高于常规距离要求。在本次转折点期间，它不能执行冲刺、射击或近战行动。"
+    },
+    "fluff": {
+     "en": "As the firefight flows and develops, so those Aquilons still descending adjust their trajectories in response.",
+     "zh": "随着交火不断演变发展，那些仍在降落的飞鹰也随之调整自己的轨迹。"
+    }
+   },
+   {
+    "name": {
+     "en": "TEMPESTUS EXEMPLARS",
+     "zh": "风暴军楷模"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly TEMPESTUS AQUILON operative’s activation (excluding SERVO-SENTRY and any operative that has an APL stat higher than 2). During that activation, that operative can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP",
+     "zh": "在友方风暴飞鹰特工的激活期间使用此交战计谋（不包括伺服哨戒炮，以及任何行动点数上限高于 2 的特工）。在该激活期间，该特工可以少花 1 AP 执行拾取标识、放置标识或任务行动。"
+    },
+    "fluff": {
+     "en": "The training and conditioning of the Tempestus Aquilons allows them to stay focused on their mission, even during the most ferocious firefights",
+     "zh": "风暴飞鹰所受的训练与身心锤炼，使他们即使在最凶猛的交火中也能专注于自己的任务。"
+    }
+   },
+   {
+    "name": {
+     "en": "PROGENA",
+     "zh": "忠嗣战士"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly TEMPESTUS AQUILON operative (excluding SERVO-SENTRY) is activated. It regains up to 2D3 lost wounds, and during that activation you can ignore any changes to its APL stat.",
+     "zh": "当一名友方风暴飞鹰特工（不包括伺服哨戒炮）被激活时，使用此交战计谋。它恢复至多 2D3 点已损失的生命值，并且在该激活期间，你可以忽略其行动点数上限的任何变更。"
+    },
+    "fluff": {
+     "en": "As graduates of the Schola Progenium, these warriors are not only conditioned to follow their orders with unquestioning precision, but are also driven by a zealous dedication to the Imperial Cult that helps them to shrug off pain and fear.",
+     "zh": "作为 Schola Progenium 的毕业生，这些战士不仅被训练得能以毫不质疑的精确度服从命令，还受到对 Imperial Cult 的狂热奉献所驱动，这使他们能够对痛苦与恐惧不以为意。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "TEMPESTUS DAGGERS",
+     "zh": "风暴军匕首"
+    },
+    "text": {
+     "en": "Friendly TEMPESTUS AQUILON operatives (excluding SERVO-SENTRY) have the following melee weapon: Tempestus dagger NAME ATK HIT DMG Tempestus dagger 3 4+ 3/4",
+     "zh": "友方风暴飞鹰特工（不包括伺服哨戒炮）拥有以下近战武器：风暴军匕首 名称 攻击 命中 伤害 风暴军匕首 3 4+ 3/4"
+    },
+    "fluff": {
+     "en": "Awarded to each warrior of the Militarum Tempestus upon their induction to the ranks, these weapons double as a symbol of regimental pride.",
+     "zh": "在 Militarum Tempestus 的每名战士晋入行伍时，这些武器都会被授予他们，同时也兼作军团自豪感的象征。"
+    }
+   },
+   {
+    "name": {
+     "en": "COMBAT STIMMS",
+     "zh": "战斗激素"
+    },
+    "text": {
+     "en": "You can ignore any changes to the Move stat of friendly TEMPESTUS AQUILON operatives from being injured.",
+     "zh": "你可以忽略友方风暴飞鹰特工因受创而造成的移动属性的任何变更。"
+    },
+    "fluff": {
+     "en": "The use of Munitorum‑approved combat stimulants is standard practice amongst the Tempestus Aquilons, who may have to remain alert and fighting for days at a time.",
+     "zh": "使用经 Munitorum 批准的作战兴奋剂是风暴飞鹰的常规做法，他们可能必须一连数日保持警觉并持续近战。"
+    }
+   },
+   {
+    "name": {
+     "en": "DROP AUGURY",
+     "zh": "空降占卜仪"
+    },
+    "text": {
+     "en": "Once per battle, when a friendly TEMPESTUS AQUILON operative that’s set up above is activated, before expending or landing that operative, you can move one of your Drop markers again. However, it cannot be moved closer to your opponent’s drop zone.",
+     "zh": "每场战斗一次，当一名部署在上方的友方风暴飞鹰特工被激活时，在该特工被消耗或着陆之前，你可以再次移动你的一个空降标识。不过，不能将其移得更靠近对手的降落区。"
+    },
+    "fluff": {
+     "en": "Prior to the commencement of hostilities, this region has been subjected to thorough augur scans by orbiting warships or hovering servo‑skulls, the resultant intelligence inloaded to the Tempestor’s slate monitron.",
+     "zh": "在敌对行动开始之前，该地区已经受到轨道战舰或悬停的伺服颅骨进行的彻底占卜扫描，所得情报被载入风暴队长的石板监视器。"
+    }
+   },
+   {
+    "name": {
+     "en": "REMOTE OVERSEER",
+     "zh": "远程监控员"
+    },
+    "text": {
+     "en": "Once per battle, after rolling off to decide initiative, you can re-roll your dice.",
+     "zh": "每场战斗一次，在掷骰决定先手权之后，你可以重掷你的骰子。"
+    },
+    "fluff": {
+     "en": "Be it a high‑flying observer aircraft or a specialist team of lexmechanicae employing tactical augur banks, monitoring officers provide wider strategic insight as the firefight rages.",
+     "zh": "无论是高空飞行的观测机，还是使用战术占卜阵列的 lexmechanicae 专家小组，监控军官都能在交火肆虐之时提供更宏观的战略洞察。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Detected token",
+    "zh": "侦测指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Drop marker",
+    "zh": "空降标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Drop and Secure token",
+    "zh": "空降扫荡指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Melta Bomb token",
+    "zh": "热熔炸弹指示物"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 8 处分歧。",
+  "两源结构差异：特工 ordinal 两源错位（1 对按英文名重配）"
+ ]
+}

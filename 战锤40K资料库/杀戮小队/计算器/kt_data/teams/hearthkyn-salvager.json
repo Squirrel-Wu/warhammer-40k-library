@@ -1,0 +1,1683 @@
+{
+ "schema_version": "kt-team/1",
+ "slug": "hearthkyn-salvager",
+ "source": "merged",
+ "provenance": {
+  "parser": "merge_data.py/1",
+  "site": {
+   "url": "https://killteam.cn/lookup/team/hearthkyn-salvager",
+   "fetched": "2026-12-28",
+   "sha256_html": "90c58e2c1e6621b6795f666213cd71409718fc58b3dd9556d29a30c433ebced5",
+   "html_bytes": 1416663,
+   "parser": "fetch_site.py/1"
+  },
+  "wahapedia": {
+   "url": "https://wahapedia.ru/kill-team3/kill-teams/hearthkyn-salvager/",
+   "fetched": "2026-12-28",
+   "sha256_html": "25d1f5dd7f875a20e7dc64350e3ce1ff135c67320ebaf89dd5f5086088bf8e8f",
+   "html_bytes": 234495,
+   "parser": "fetch_wahapedia.py/1"
+  }
+ },
+ "name": {
+  "en": "Hearthkyn Salvager",
+  "zh": "炉心打捞者"
+ },
+ "faction": {
+  "en": "Leagues of Votann",
+  "zh": "沃坦联盟"
+ },
+ "grandFaction": {
+  "en": "Xenos",
+  "zh": "异形"
+ },
+ "season": "gallowdark",
+ "classified": false,
+ "archetypes": [
+  {
+   "en": "Security",
+   "zh": "安全保护"
+  },
+  {
+   "en": "Recon",
+   "zh": "侦察"
+  }
+ ],
+ "operatives": [
+  {
+   "id": "hearthkyn-salvager:theyn",
+   "site_id": "hearthkyn-salvager:0",
+   "ordinal": 0,
+   "name": {
+    "en": "Hearthkyn Theyn",
+    "zh": "炉心头领"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "LEADER",
+    "THEYN"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 9,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolt pistol",
+      "zh": "基岩型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Accurate 1",
+      "zh": "射程 8\"，精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Autoch-pattern bolter",
+      "zh": "基岩型爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Accurate 1",
+      "zh": "精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Bolt revolver",
+      "zh": "爆矢左轮手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "EtaCarn plasma pistol",
+      "zh": "艾塔-卡恩等离子手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing 1",
+      "zh": "射程 8\"，穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion blaster",
+      "zh": "离子爆裂枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion pistol",
+      "zh": "离子手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Piercing Crits 1",
+      "zh": "射程 8\"，关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Concussion gauntlet",
+      "zh": "震荡拳套"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 7,
+     "damage_raw": "5/7",
+     "range_in": null,
+     "rules": [
+      "Brutal",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Brutal, Shock",
+      "zh": "残暴，震荡"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma weapon",
+      "zh": "等离子武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Eye of the Ancestors",
+      "zh": "先祖之眼"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT if this operative is in the killzone.. Select one enemy operative, or up to two enemy operatives if three or more friendly HEARTHKYN SALVAGER operatives are incapacitated. Each of those enemy operatives gains one of your Grudge tokens.",
+      "zh": "战略计划：若此特工位于杀戮区内。选择一名敌方特工，或若有三名或更多友方炉心打捞者特工残废，则选择至多两名敌方特工。这些敌方特工各获得一个属于你的仇恨标记。"
+     }
+    },
+    {
+     "name": {
+      "en": "Weavefield Crest",
+      "zh": "织盾符冠"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "zh": "每场战斗一次，当一颗攻击骰对此特工造成普通伤害时，你可以忽略该次造成的伤害。"
+     }
+    }
+   ],
+   "notes": [
+    "wahapedia 在此特工卡多出条目（未并入）：武器 Autoch-pattern bolt pistol；武器 Concussion knux；能力 Brawler；能力 KNUX SMASH。"
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:d-zr",
+   "site_id": "hearthkyn-salvager:1",
+   "ordinal": 1,
+   "name": {
+    "en": "Hearthkyn Dôzr",
+    "zh": "炉心重拳士"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "DÔZR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolt pistol",
+      "zh": "基岩型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Accurate 1",
+      "zh": "射程 8\"，精准 1"
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "Concussion knux",
+      "zh": "震荡拳环"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 4,
+     "damage_raw": "4/4",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Lethal 5+",
+      "Shock"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Lethal 5+, Shock",
+      "zh": "无休，致命 5+，震荡"
+     },
+     "notes": [
+      "仅 site 有此武器（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Brawler",
+      "zh": "格斗家"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting or retaliating: Enemy operatives cannot assist. If it’s incapacitated, you can strike the enemy operative in that sequence with one of your unresolved successes before it’s removed from the killzone. Normal Dmg of 4 or more inflicts 1 less damage on it.",
+      "zh": "每当此特工进行近战或反击时：敌方特工不能协助。若它已残废，你可以在它被移出杀戮区之前，在该序列中用你一个未结算的成功对那名敌方特工执行出击。普通伤害为 4 或以上时，对其造成的伤害少 1。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    },
+    {
+     "name": {
+      "en": "KNUX SMASH",
+      "zh": "拳环重击"
+     },
+     "kind": "unique_action",
+     "ap_cost": null,
+     "text": {
+      "en": "Select one enemy operative within this operative’s control range. You can move that enemy operative up to 3\" to a location it can be placed. Then inflict D3+1 damage on it (even if you don’t move it); if the D3 result is a 3, also subtract 1 from that enemy operative’s APL stat until the end of its next activation. This operative can then immediately perform a free Charge action (even if it’s already performed the Charge action during that activation), but cannot move more than 3\" during that action. This operative cannot perform this action unless an enemy operative is within its control range.",
+      "zh": "选择此特工控制范围内的一名敌方特工。你可以将该敌方特工移动至多 3\"，到达一处可以放置它的位置。然后对其造成 D3+1 点伤害（即使你没有移动它）；若 D3 的结果为 3，则还要令该敌方特工的行动点数上限（APL）属性减 1，直到其下次激活结束。此特工随后可以立即执行一次免费的冲锋行动（即使它在该次激活中已经执行过冲锋行动），但在该行动期间移动不能超过 3\"。除非有敌方特工位于其控制范围内，否则此特工不能执行此行动。"
+     },
+     "notes": [
+      "仅 site 有此条目（wahapedia 缺），未跨源比对。"
+     ]
+    }
+   ],
+   "notes": [
+    "仅 site 有此特工（wahapedia 缺），未跨源比对。"
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:field-medic",
+   "site_id": "hearthkyn-salvager:2",
+   "ordinal": 2,
+   "name": {
+    "en": "Hearthkyn Field Medic",
+    "zh": "炉心战地医疗兵"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "MEDIC",
+    "FIELD MEDIC"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Bolt revolver",
+      "zh": "爆矢左轮手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": 8,
+     "rules": [],
+     "rules_text": {
+      "en": "Range 8\"",
+      "zh": "射程 8\""
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma Knife",
+      "zh": "等离子匕首"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+",
+      "zh": "致命 5+"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Medic!",
+      "zh": "医疗兵!"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time during each turning point that another friendly HEARTHKYN SALVAGER operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": "在每个转折点中，第一次有另一名己方炉心打捞者特工在位于本特工 3\" 以内且对本特工可见时将要残废，你可以使用此规则，前提是本特工与该特工均不处于敌方特工的控制范围内。若你如此做，该己方特工不会残废，剩余 1 点生命值，且在本次行动的剩余时间内不能残废。在该行动结束后，该己方特工可以立即执行一次免费的冲刺行动，但必须在其移动结束时位于本特工的控制范围内。将本特工和该特工的行动点数上限属性各减 1，直到他们各自的下一次激活结束为止；如果此规则是在该己方特工的激活期间使用的，则该激活结束。若本特工已残废，或者这是一次射击行动且本特工将成为主要目标或次要目标，则你不能使用此规则。"
+     }
+    },
+    {
+     "name": {
+      "en": "MEDIKIT",
+      "zh": "医疗包"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly HEARTHKYN SALVAGER operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择本特工控制范围内的一名己方炉心打捞者特工，令其恢复至多 2D3 点已失去的生命值。其不能是在本转折点期间被使用过医疗兵!规则的特工。本特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:grenadier",
+   "site_id": "hearthkyn-salvager:3",
+   "ordinal": 3,
+   "name": {
+    "en": "Hearthkyn Grenadier",
+    "zh": "炉心掷弹兵"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "GRENADIER"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolt pistol",
+      "zh": "基岩型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Accurate 1",
+      "zh": "射程 8\"，精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "C8 HX charge",
+      "zh": "C8HX炸药"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": 4,
+     "rules": [
+      "Blast 1\"",
+      "Heavy (Reposition only)",
+      "Limited 1",
+      "Piercing 1",
+      "Saturate"
+     ],
+     "rules_text": {
+      "en": "Range 4\", Blast 1\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate",
+      "zh": "射程 4\"，爆炸 1\"，重型（仅限转移），有限 1，穿甲 1，集中"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Grenadier",
+      "zh": "掷弹兵"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "This operative can use frag, krak, smoke and stun grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "zh": "该特工可以使用破片手雷、穿甲手雷、烟雾手雷和晕眩手雷。这样做不会占用你拥有的任何有限使用次数（即，如果你还从装备中为其他特工选择了这些手雷）。每当该特工使用破片手雷或穿甲手雷时，该武器的命中属性提高 1。"
+     }
+    },
+    {
+     "name": {
+      "en": "VÂYR-3 UTILITY GRENADE",
+      "zh": "瓦尔-3万用手雷"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Place one of your Utility Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. Whenever an operative is within 3\" of that Utility Grenade marker, its controlling player must spend 1 additional AP for that operative to perform the Pick Up Marker and mission actions. In the Ready step of the next Strategy phase, roll one D3. Remove that Utility Grenade marker after a number of activations equal to the result have been completed, or at the end of the turning point (whichever comes first). This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "将你的一个万用手雷标识放置在本特工 6\" 以内。该标识必须对本特工可见，或者位于对本特工可见的地形模型的制高点上。每当有特工位于该万用手雷标识 3\" 以内时，其控制玩家必须为该特工执行拾取标识和任务行动花费 1 点额外 AP。在下一个战略阶段的就绪步骤中，掷一个 D3。当完成了与该结果相等的激活次数后，或在转折点结束时（以先发生者为准），移除该万用手雷标识。本特工在敌方特工的控制范围内时不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:gunner",
+   "site_id": "hearthkyn-salvager:4",
+   "ordinal": 4,
+   "name": {
+    "en": "Hearthkyn Gunner",
+    "zh": "炉心炮手"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "GUNNER"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "EtaCarn plasma beamer",
+      "zh": "艾塔-卡恩等离子射线炮"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1",
+      "Beam *"
+     ],
+     "rules_text": {
+      "en": "Piercing 1, Beam *",
+      "zh": "穿甲 1，射线 *"
+     }
+    },
+    {
+     "name": {
+      "en": "HYLas auto rifle",
+      "zh": "高能激光自动步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Rending"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Rending",
+      "zh": "无休，撕裂"
+     }
+    },
+    {
+     "name": {
+      "en": "HYLas rotary cannon (focused)",
+      "zh": "高能激光转轮炮（集中）"
+     },
+     "kind": "ranged",
+     "attacks": 5,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Heavy (Reposition only)",
+      "Saturate"
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Heavy (Reposition only), Saturate",
+      "zh": "无休，重型（仅限转移），集中"
+     }
+    },
+    {
+     "name": {
+      "en": "HYLas rotary cannon (sweeping)",
+      "zh": "高能激光转轮炮（扫射）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 5,
+     "damage_raw": "4/5",
+     "range_in": null,
+     "rules": [
+      "Ceaseless",
+      "Heavy (Reposition only)",
+      "Saturate",
+      "Torrent 1\""
+     ],
+     "rules_text": {
+      "en": "Ceaseless, Heavy (Reposition only), Saturate, Torrent 1\"",
+      "zh": "无休，重型（仅限转移），集中，洪流 1\""
+     }
+    },
+    {
+     "name": {
+      "en": "L7 missile launcher (blast)",
+      "zh": "L7导弹发射器（爆炸）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 5,
+     "damage_raw": "3/5",
+     "range_in": null,
+     "rules": [
+      "Blast 2\""
+     ],
+     "rules_text": {
+      "en": "Blast 2\"",
+      "zh": "爆炸 2\""
+     }
+    },
+    {
+     "name": {
+      "en": "L7 missile launcher (focused)",
+      "zh": "L7导弹发射器（集束）"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 5,
+     "dmg_crit": 6,
+     "damage_raw": "5/6",
+     "range_in": null,
+     "rules": [
+      "Piercing 1"
+     ],
+     "rules_text": {
+      "en": "Piercing 1",
+      "zh": "穿甲 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Magna rail rifle",
+      "zh": "磁轨步枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 4,
+     "dmg_crit": 2,
+     "damage_raw": "4/2",
+     "range_in": null,
+     "rules": [
+      "Devastating 3",
+      "Heavy (Dash only)",
+      "Piercing 2"
+     ],
+     "rules_text": {
+      "en": "Devastating 3, Heavy (Dash only), Piercing 2",
+      "zh": "毁灭 3，重型(仅限冲刺)，穿甲 2"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "* Beam",
+      "zh": "* 射线"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is shooting with this weapon, each retained critical success immediately inflicts D3 damage on each other operative along one (and only one) beam line (roll separately for each operative), but the target isn’t affected. An operative is along a beam line if a targeting line can be drawn from this operative to its base, and that line crosses the base of the original target but doesn’t cross Heavy terrain. In this example, Operative A is the target. Operatives B and C are along the beam line, but Operative D isn’t.",
+      "zh": "每当本特工使用此武器射击时，每个保留的关键成功都会立即对沿一条（且仅一条）射线的每名其他特工造成 D3 点伤害（为每名特工分别掷骰），但目标不受影响。如果可以从本特工向一名特工的底座画出一条瞄准线，且该线穿过原目标的底座但不穿过重型地形，则该特工位于该射线上。在此例中，特工 A 是目标。特工 B 和 C 位于该射线上，但特工 D 不位于。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:jump-pack-warrior",
+   "site_id": "hearthkyn-salvager:5",
+   "ordinal": 5,
+   "name": {
+    "en": "Hearthkyn Jump Pack Warrior",
+    "zh": "炉心跳跃背包战士"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "JUMP PACK WARRIOR"
+   ],
+   "apl": 2,
+   "move_in": 8,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolt pistol",
+      "zh": "基岩型爆矢手枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": 8,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Range 8\", Accurate 1",
+      "zh": "射程 8\"，精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Plasma weapon",
+      "zh": "等离子武器"
+     },
+     "kind": "melee",
+     "attacks": 4,
+     "hit": "3+",
+     "dmg_normal": 4,
+     "dmg_crit": 6,
+     "damage_raw": "4/6",
+     "range_in": null,
+     "rules": [
+      "Lethal 5+",
+      "Force Impact *"
+     ],
+     "rules_text": {
+      "en": "Lethal 5+, Force Impact *",
+      "zh": "致命 5+，力场冲击 *"
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Jump Pack",
+      "zh": "跳跃背包"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative performs an action in which it moves, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point – in other words it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the CHARGE action, it cannot be set up within control range of an enemy operative.",
+      "zh": "每当本特工执行会使它移动的行动时，它可以飞行。若它如此做，不要移动它。改为将其从杀戮区中移除，并重新设置它，使其完全位于距其原位置水平距离等于其移动属性（若这是冲刺，则为 3\"）的范围内（在使用近距离战斗规则的杀戮区中，例如杀戮区：墓穴世界，该距离不能越过或穿过墙壁地形测量，且该特工不能设置在访问点的另一侧——换言之，它不能飞过敞开的舱门）。注意，它在执行冲锋行动时不会获得额外距离。它必须设置在一个可以放置它的位置，并且除非这是冲锋行动，否则它不能设置在敌方特工的控制范围内。"
+     }
+    },
+    {
+     "name": {
+      "en": "* Force Impact",
+      "zh": "* 强力冲撞"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever this operative is fighting with this weapon, if it’s performed the Charge action during the activation, this weapon has the Brutal weapon rule.",
+      "zh": "每当此特工使用此武器进行近战时，若其在此次激活期间执行了冲锋行动，则此武器具有残暴武器规则。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:kinlynk",
+   "site_id": "hearthkyn-salvager:6",
+   "ordinal": 6,
+   "name": {
+    "en": "Hearthkyn Kinlynk",
+    "zh": "炉心氏族通讯兵"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "KINLYNK"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolter",
+      "zh": "基岩型爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Accurate 1",
+      "zh": "精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion blaster",
+      "zh": "离子爆裂枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SIGNAL",
+      "zh": "传讯"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one other friendly HEARTHKYN SALVAGER operative in the killzone. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择杀戮区内另一名己方炉心打捞者特工。直到该特工的下一次激活结束，其行动点数上限加1。此特工位于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "SYSTEM JAM",
+      "zh": "系统干扰"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one enemy operative that’s a valid target for this operative and that doesn’t have one of your System Jam tokens; it gains one. Until the end of the battle, whenever an enemy operative has one of your System Jam tokens, it cannot be activated until each enemy operative without one is expended. When an enemy operative that has one of your System Jam tokens is activated, remove that token. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "选择一名对此特工而言是有效目标、且不具有你的一枚系统干扰指示物的敌方特工；它获得一枚。直到战斗结束，每当一名敌方特工具有你的一枚系统干扰指示物时，在每名没有该指示物的敌方特工均已待机之前，它不能被激活。当具有你的一枚系统干扰指示物的敌方特工被激活时，移除该指示物。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:kognit-ar",
+   "site_id": "hearthkyn-salvager:7",
+   "ordinal": 7,
+   "name": {
+    "en": "Hearthkyn Kognitâar",
+    "zh": "炉心思考士"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "KOGNITÂAR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolter",
+      "zh": "基岩型爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Accurate 1",
+      "zh": "精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion blaster",
+      "zh": "离子爆裂枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Tactician",
+      "zh": "战术家"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "STRATEGIC GAMBIT if this operative is in the killzone. Place either your Attack or Defence marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative that’s within 3\" of your Attack marker, that friendly operative’s weapons have the Balanced weapon rule. Whenever an enemy operative is shooting a friendly HEARTHKYN SALVAGER operative that’s within 3\" of your Defence marker, you can re-roll one of your defence dice. In the Ready step of the next Strategy phase, remove that marker.",
+      "zh": "战略计划：若此特工在杀戮区内。将你的攻击标识或防御标识之一放置在杀戮区内。每当己方炉心打捞者特工对位于你的攻击标识3\"内的敌方特工进行射击、近战或反击时，该己方特工的武器具有平衡武器规则。每当敌方特工射击位于你的防御标识3\"内的己方炉心打捞者特工时，你可以重掷一颗防御骰。在下一个战略阶段的就绪步骤中，移除该标识。"
+     }
+    },
+    {
+     "name": {
+      "en": "ACCELERATED APPRAISAL",
+      "zh": "加速分析"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "If your Attack or Defence marker is in the killzone, remove it. Place your Attack or Defence marker in the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "若你的攻击标识或防御标识在杀戮区内，将其移除。将你的攻击标识或防御标识放置在杀戮区内。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:lok-tr",
+   "site_id": "hearthkyn-salvager:8",
+   "ordinal": 8,
+   "name": {
+    "en": "Hearthkyn Lokâtr",
+    "zh": "炉心锁定士"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "LOKÂTR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolter",
+      "zh": "基岩型爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Accurate 1",
+      "zh": "精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion blaster",
+      "zh": "离子爆裂枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "SPOT",
+      "zh": "侦测"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HEARTHKYN SALVAGER operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "支援。选择一名此特工可见的敌方特工。直到该转折点结束，每当位于此特工3\"内的己方炉心打捞者特工射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工不能被遮挡。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    },
+    {
+     "name": {
+      "en": "PAN SPECTRAL SCAN",
+      "zh": "多光谱扫描"
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Place your Pan Spectral Scan marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative that’s within 3\" of that marker, that friendly operative’s ranged weapons have the Accurate 1 and Saturate weapon rules. When this operative is next activated, is incapacitated or performs this action again (whichever comes first), remove that marker. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": "将你的多光谱扫描标识放置在杀戮区内。每当己方炉心打捞者特工射击位于该标识3\"内的敌方特工时，该己方特工的远程武器具有精准1和集中武器规则。当此特工下次被激活、残废或再次执行此行动时（以最先发生者为准），移除该标识。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+     },
+     "notes": [
+      "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:lugger",
+   "site_id": "hearthkyn-salvager:9",
+   "ordinal": 9,
+   "name": {
+    "en": "Hearthkyn Lugger",
+    "zh": "炉心搬运士"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "LUGGER"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolter",
+      "zh": "基岩型爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Accurate 1",
+      "zh": "精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion blaster",
+      "zh": "离子爆裂枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Well Supplied",
+      "zh": "装备齐全"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "You can select one additional equipment option, and in the Ready step of the first Strategy phase, you gain 1 additional CP.",
+      "zh": "你可以选择一个额外的装备选项，并且在第一个战略阶段的就绪步骤中，你获得1点额外的CP。"
+     }
+    },
+    {
+     "name": {
+      "en": "I’ve Got It",
+      "zh": "我来搞定"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Once during each of this operative’s activations, it can perform a mission action for 1 less AP.",
+      "zh": "在此特工的每次激活中，它有一次可以少花费1 AP来执行一项任务行动。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hearthkyn-salvager:warrior",
+   "site_id": "hearthkyn-salvager:10",
+   "ordinal": 10,
+   "name": {
+    "en": "Hearthkyn Warrior",
+    "zh": "炉心战士"
+   },
+   "keywords": [
+    "HEARTHKYN SALVAGER",
+    "LEAGUES OF VOTANN",
+    "WARRIOR"
+   ],
+   "apl": 2,
+   "move_in": 5,
+   "save": "3+",
+   "wounds": 8,
+   "base": "⌀28mm",
+   "weapons": [
+    {
+     "name": {
+      "en": "Autoch-pattern bolter",
+      "zh": "基岩型爆矢枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Accurate 1"
+     ],
+     "rules_text": {
+      "en": "Accurate 1",
+      "zh": "精准 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Ion blaster",
+      "zh": "离子爆裂枪"
+     },
+     "kind": "ranged",
+     "attacks": 4,
+     "hit": "4+",
+     "dmg_normal": 3,
+     "dmg_crit": 4,
+     "damage_raw": "3/4",
+     "range_in": null,
+     "rules": [
+      "Piercing Crits 1"
+     ],
+     "rules_text": {
+      "en": "Piercing Crits 1",
+      "zh": "关键穿刺 1"
+     }
+    },
+    {
+     "name": {
+      "en": "Fists",
+      "zh": "双拳"
+     },
+     "kind": "melee",
+     "attacks": 3,
+     "hit": "4+",
+     "dmg_normal": 2,
+     "dmg_crit": 3,
+     "damage_raw": "2/3",
+     "range_in": null,
+     "rules": [],
+     "rules_text": {
+      "en": "",
+      "zh": null
+     }
+    }
+   ],
+   "abilities": [
+    {
+     "name": {
+      "en": "Secure Salvage",
+      "zh": "保护打捞物"
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against this operative, if this operative contests an objective marker or one of your mission markers, in the Resolve Attack Dice step, you can subtract 1 from the damage inflicted on it from one success.",
+      "zh": "每当敌方特工对此特工进行射击、近战或反击时，若此特工争夺一个目标标识或你的一枚任务标识，则在结算攻击骰步骤中，你可以将一次成功对其造成的伤害减去1。"
+     }
+    }
+   ]
+  }
+ ],
+ "faction_rules": [
+  {
+   "name": {
+    "en": "Grudge",
+    "zh": "仇恨"
+   },
+   "text": {
+    "en": "If a particular foe shames or insults the Kin gravely enough, they will become the subject of a Grudge. To destroy this most hated enemy, the Kin will go to any lengths, even if it is to their own detriment.\nWhenever an enemy operative incapacitates a friendly HEARTHKYN SALVAGER operative, that enemy operative gains one of your Grudge tokens for the battle.\nWhenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative, for each of your Grudge tokens that enemy operative has, you can retain one of your normal successes as a critical success instead (including any normal successes already retained as a result of the Accurate weapon rule). Note that Grudge tokens aren’t removed when you do this.",
+    "zh": "如果某个敌人对氏族的羞辱或侮辱严重到一定程度，他们就会成为仇恨的对象。为了摧毁这个最可憎的敌人，氏族将不惜一切代价，哪怕自身会因此受损。\n每当一名敌方特工使一名己方炉心打捞者特工失去战斗力时，该敌方特工在本场战斗中获得你的一枚仇恨指示物。\n每当一名己方炉心打捞者特工对一名敌方特工进行射击、近战或反击时，该敌方特工每拥有你的一枚仇恨指示物，你便可以改为将你的一枚普通成功保留为关键成功（包括因精准武器规则已经保留的任何普通成功）。注意，当你这样做时，仇恨指示物不会被移除。",
+    "en_wahapedia": "Whenever an enemy operative incapacitates a friendly HEARTHKYN SALVAGER operative, that enemy operative gains one of your Grudge tokens for the battle.\nWhenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative, for each of your Grudge tokens that enemy operative has, you can retain one of your normal successes as a critical success instead (including any normal successes already retained as a result of the Accurate weapon rule). Note that Grudge tokens aren’t removed when you do this."
+   },
+   "notes": [
+    "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+   ]
+  }
+ ],
+ "ploys": {
+  "strategy": [
+   {
+    "name": {
+     "en": "NEED KEEPS",
+     "zh": "需求尚存"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one objective marker or one of your mission markers. Whenever determining control of that marker, treat the total APL stat of friendly HEARTHKYN SALVAGER operatives that contest it as 1 higher if at least one friendly HEARTHKYN SALVAGER operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever a friendly HEARTHKYN SALVAGER operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4); if the weapon already has an Atk stat of 4, it has the Balanced weapon rule.",
+     "zh": "选择一个目标标识或你的一枚任务标识。每当判定对该标识的控制时，若至少一名己方炉心打捞者特工争夺该标识，则将争夺该标识的己方炉心打捞者特工的行动点数上限总和视为高1。注意，这并不是对行动点数上限属性的更改，因此任何更改均与此效果累加。每当己方炉心打捞者特工位于该标识3\"内时，其近战武器的攻击属性加1（上限为4）；若该武器的攻击属性已经为4，则其具有平衡武器规则。"
+    },
+    "fluff": {
+     "en": "Those whose need is greatest shall fight hardest for their prize",
+     "zh": "需求最为迫切者，必将为赢得奖品而最奋力拼搏。"
+    }
+   },
+   {
+    "name": {
+     "en": "WROUGHT DEFENCE",
+     "zh": "锻造防御"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever an operative is shooting a friendly HEARTHKYN SALVAGER operative, if you rolled one or less successes (including any re-rolls), you can retain one of your fails as a normal success instead of discarding it.",
+     "zh": "每当一名特工射击一名己方炉心打捞者特工时，若你掷出的成功不超过一个（包括任何重掷），你可以改为将你的一枚失败保留为普通成功，而不是将其弃置。"
+    },
+    "fluff": {
+     "en": "Artificers of consummate skill, the Kin forge armour of great quality and resilience.",
+     "zh": "氏族是技艺登峰造极的工匠，他们锻造的盔甲品质卓越、极具韧性。"
+    }
+   },
+   {
+    "name": {
+     "en": "TOIL EARNS",
+     "zh": "苦尽甘来"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Select one objective marker or one of your mission markers. Whenever an enemy operative is within 3\" of that marker, treat it as having one additional Grudge token.",
+     "zh": "选择一枚目标标识或你的一枚任务标识。每当一名敌方特工位于该标识 3\" 范围内时，将其视为拥有额外一枚仇恨指示物。"
+    },
+    "fluff": {
+     "en": "The harder the prize is won, the greater the reward.",
+     "zh": "奖品赢得越艰难，回报就越丰厚。"
+    }
+   },
+   {
+    "name": {
+     "en": "PROXIMATE FIREPOWER",
+     "zh": "近距离火力"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative within 6\" of it, improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+). This can allow you to apply or remove the Hit stat change during an action (this takes precedence over the core rules).",
+     "zh": "每当一名己方炉心打捞者特工射击位于其 6\" 范围内的一名敌方特工时，将该己方特工的远程武器的命中属性提高 1（最大为 3+）。这可以让你在一次行动中应用或移除该命中属性变更（这具有高于核心规则的规则优先级）。"
+    },
+    "fluff": {
+     "en": "Hearthkyn Salvagers are supremely effective in close-quarters environments.",
+     "zh": "炉心打捞者在近身作战环境中极为高效。"
+    }
+   }
+  ],
+  "firefight": [
+   {
+    "name": {
+     "en": "THE ANCESTORS ARE WATCHING",
+     "zh": "先祖在上"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy during a friendly HEARTHKYN SALVAGER operative’s activation. Until the end of that activation, that operative can perform either a free Shoot or a free Fight action and you can ignore any changes to that operative’s weapon stats from being injured.",
+     "zh": "在一名友方炉心打捞者特工的激活期间使用此交战计谋。直到该次激活结束，该特工可以执行一次免费的射击行动或一次免费的近战行动，并且你可以忽略该特工的武器属性因受创而产生的任何变化。"
+    },
+    "fluff": {
+     "en": "The Kin revere their Ancestors and are guided by the lessons of their forebears.",
+     "zh": "亲族敬畏先祖，并以先辈的教诲为指引。"
+    }
+   },
+   {
+    "name": {
+     "en": "STURDY",
+     "zh": "坚韧"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when an operative is shooting a friendly HEARTHKYN SALVAGER operative, when you collect your defence dice. Change the attacker’s retained critical successes to normal successes (any weapon rules they’ve already resolved aren’t affected, e.g. Piercing Crits).",
+     "zh": "在你收集防御骰时，若一名特工正在射击一名友方炉心打捞者特工，使用此交战计谋。将攻击方保留的暴击成功改为普通成功（其已经结算的任何武器规则不受影响，例如关键穿刺）。"
+    },
+    "fluff": {
+     "en": "Stocky and stalwart, Hearthkyn Salvagers grit their teeth and shrug off wounds that would fell a Human.",
+     "zh": "炉心打捞者体格敦实、意志坚定，他们咬紧牙关，对足以让人类倒下的创伤一笑置之。"
+    }
+   },
+   {
+    "name": {
+     "en": "WORTH IT",
+     "zh": "值得一搏"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy when a friendly HEARTHKYN SALVAGER operative is incapacitated. It can perform a free mission action before it’s removed from the killzone.",
+     "zh": "当一名友方炉心打捞者特工残废时，使用此交战计谋。该特工可以在被移出杀戮区之前执行一次免费的任务行动。"
+    },
+    "fluff": {
+     "en": "Kin will gladly risk death if the rewards to their kindred are justified.",
+     "zh": "只要回报对自己的亲族而言值得，亲族就会欣然冒着死亡的风险。"
+    }
+   },
+   {
+    "name": {
+     "en": "ENGAGE TO ACQUIRE",
+     "zh": "为利益而战"
+    },
+    "cp_cost": null,
+    "text": {
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly HEARTHKYN SALVAGER operative, if it’s shooting against or fighting against an enemy operative that controls an objective marker or one of your mission markers. You can re-roll any of your attack dice.",
+     "zh": "在你为一名友方炉心打捞者特工掷完攻击骰后，若它正对一名控制着目标标识或你的一个任务标识的敌方特工进行射击或近战，你可以使用此交战计谋。你可以重掷你的任意攻击骰。"
+    },
+    "fluff": {
+     "en": "Some prizes must be wrested from the foe by force. The necessity of violent acquisition incites within the Kin a ruthless determination.",
+     "zh": "有些战利品必须用武力从敌人手中夺来。暴力夺取的必要性在亲族心中激起了无情的决心。"
+    }
+   }
+  ],
+  "strategic_asset": []
+ },
+ "equipment": {
+  "faction": [
+   {
+    "name": {
+     "en": "PLASMA KNIVES",
+     "zh": "等离子匕首"
+    },
+    "text": {
+     "en": "Friendly HEARTHKYN SALVAGER operatives have the following melee weapon. Note that the FIELD MEDIC operative already has this weapon but with better stats; in that instance, use the better version. Plasma Knives NAME ATK HIT DMG Plasma Knives 3 4+ 3/5 WR Lethal 5+",
+     "zh": "己方炉心打捞者特工拥有以下近战武器。注意，战地医疗兵特工已经拥有此武器，但属性更好；在这种情况下，使用更好的版本。等离子匕首 名称 攻击 命中 伤害 等离子匕首 3 4+ 3/5 武器规则 致命5+",
+     "en_wahapedia": "Friendly HEARTHKYN SALVAGER operatives have the following melee weapon. Note that the FIELD MEDIC operative already has this weapon but with better stats; in that instance, use the better version. Plasma knife NAME ATK HIT DMG Plasma knife 3 4+ 3/5 WR Lethal 5+"
+    },
+    "fluff": {
+     "en": "The superheated edge of a plasma knife can slice through several inches of solid metal. Armour and bone are no match for such a cutting edge.",
+     "zh": "等离子匕首过热的刀刃能够切开数英寸厚的实心金属。装甲与骨骼都挡不住这样锋利的刀刃。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "EXCAVATION TOOLS",
+     "zh": "挖掘工具"
+    },
+    "text": {
+     "en": "Friendly HEARTHKYN SALVAGER operatives can perform the Pick Up Marker action for 1 less AP, and don’t have to control the marker to do so (taking precedence over that action’s conditions – they only need to contest the marker).",
+     "zh": "友方炉心打捞者特工可以少花 1 AP 执行拾取标识行动，并且这样做时不必控制该标识（在规则优先级上高于该行动的条件——他们只需争夺该标识即可）。",
+     "en_wahapedia": "Friendly HEARTHKYN SALVAGER operatives can perform the Pick Up Marker action for 1 less AP, and don’t have to control the marker to do so (this takes precedence over that action’s conditions – they only need to contest the marker)."
+    },
+    "fluff": {
+     "en": "Powered picks, plasma cutters and pneumatic drills are items of equipment that allow the Hearthkyn Salvagers to extract treasures buried deep.",
+     "zh": "动力镐、等离子切割器和气动钻都是装备，让炉心打捞者能够开采深埋的宝藏。"
+    },
+    "notes": [
+     "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
+    ]
+   },
+   {
+    "name": {
+     "en": "CLIMBING RIGS",
+     "zh": "攀爬工具"
+    },
+    "text": {
+     "en": "During each friendly HEARTHKYN SALVAGER operative’s activation, you can do one of the following: When that operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). When that operative is dropping, ignore the vertical distance.",
+     "zh": "在每名己方炉心打捞者特工的激活期间，你可以选择执行以下一项：当该特工向上攀爬时，你可以将垂直距离视为2\"（无论该特工实际垂直移动了多远）。当该特工跳落时，忽略垂直距离。"
+    },
+    "fluff": {
+     "en": "This climbing gear allows pioneering Hearthkyn Salvagers to traverse any difficult terrain they may encounter during the course of their duty.",
+     "zh": "这套攀爬装备让富有开拓精神的炉心打捞者能够穿越他们在履行职责过程中可能遇到的任何艰险地形。"
+    }
+   },
+   {
+    "name": {
+     "en": "WRIT OF CLAIM",
+     "zh": "所有权令状"
+    },
+    "text": {
+     "en": "Once per battle, if friendly HEARTHKYN SALVAGER operatives contest two or more objective markers, after rolling off to decide initiative, you can use this rule. If you do, you can re-roll your dice.",
+     "zh": "每场战斗一次，若有友方炉心打捞者特工争夺两个或更多目标标识，在掷骰决定先手权后，你可以使用此规则。若你这样做，你可以重掷你的骰子。"
+    },
+    "fluff": {
+     "en": "When the Salvagers of a League have staked their claim, they will defend their due with steadfast determination.",
+     "zh": "当联盟的打捞者宣示其所有权后，他们便会以坚定不移的决心捍卫自己应得的东西。"
+    }
+   }
+  ]
+ },
+ "tokens": [
+  {
+   "name": {
+    "en": "Grudge tokens (Values 1 & 2)",
+    "zh": "仇恨指示物（数值 1 和 2）"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Need Keeps token",
+    "zh": "需求尚存指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Toil Earns token",
+    "zh": "苦尽甘来指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Medic token",
+    "zh": "医疗指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "System Jam token",
+    "zh": "系统干扰指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "C8 HX Charge token",
+    "zh": "C8HX炸药指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Spot token",
+    "zh": "侦测指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Utility Grenade marker",
+    "zh": "功能型手雷标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Attack marker",
+    "zh": "攻击标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Defence marker",
+    "zh": "防御标识"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Writ of Claim token",
+    "zh": "所有权令状指示物"
+   },
+   "text": null
+  },
+  {
+   "name": {
+    "en": "Pan Spectral Scan marker",
+    "zh": "多光谱扫描标识"
+   },
+   "text": null
+  }
+ ],
+ "faq": [],
+ "notes": [
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 5 处分歧。",
+  "两源结构差异：特工 ordinal 两源错位（9 对按英文名重配）"
+ ]
+}
