@@ -1,0 +1,649 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "sanctifiers",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则（烈焰/国教布道）无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "sanctifiers:sermon-dmg-reduce",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Ministorum Sermon",
+        "name_zh": "国教布道",
+        "anchor": "kt_data/official/sanctifiers.txt:386"
+      },
+      "text_en": "Whenever a friendly SANCTIFIER operative is benefitting from the SERMON, Normal and Critical Dmg of 4 or more inflicts 1 less damage on it.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "sermon",
+          "prompt": "被射的该特工是否正受布道（SERMON）加护？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "choice": {
+        "group": "strategic_gambit",
+        "name": "ministorum-sermon",
+        "prompt": "是否已启动〈国教布道〉战略诡计（该特工受布道加护）？"
+      },
+      "tier": "T2",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "被射击结算伤害时（受布道加护期间）",
+      "notes": "普伤与暴伤面板值≥4 的砍穿骰各减1（when any；勘误后含暴伤——现行卡片正文即 Normal and Critical）。引擎按武器面板原始伤害值判资格。布道加护的来源由 flag sermon 综合问询：布道者3寸内（布道者为忏悔士则6寸内）、激活时条款、圣器（传教士）、守护信仰（布道士控标识时）。"
+    },
+    {
+      "id": "sanctifiers:the-emperor-protects",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "THE EMPEROR PROTECTS",
+        "name_zh": "帝皇佑护",
+        "anchor": "kt_data/official/sanctifiers.txt:366"
+      },
+      "text_en": "Whenever an operative is shooting a friendly SANCTIFIER operative that’s benefitting from the SERMON, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "sermon",
+          "prompt": "被射的该特工是否正受布道（SERMON）加护？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "重投同一点数的全部失败防御骰（引擎 one_result 口径：取失败骰最多的那个面；掩体豁免不可重投——引擎口径）。原文例子：掷出2的全部骰。CP 费用官方PDF未印＝核心规则默认1CP。"
+    },
+    {
+      "id": "sanctifiers:rosarius",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "ROSARIUS",
+        "name_zh": "玫瑰念珠",
+        "anchor": "kt_data/official/sanctifiers.txt:416"
+      },
+      "text_en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly SANCTIFIER operative. Ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "普伤骰造成伤害时启用",
+      "notes": "整颗普伤骰忽略＝amount 99 约定（引擎每颗伤害下限0）；scope first＝一次启用只取消整段序列的第一颗普伤骰。限次口径：只作用于一个射击序列。与其他来源的减伤（如国教布道的普暴4+减1）叠加生效。"
+    },
+    {
+      "id": "sanctifiers:ardent-eradication",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "ARDENT ERADICATION",
+        "name_zh": "狂热根除",
+        "anchor": "kt_data/official/sanctifiers.txt:424"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly SANCTIFIER operative, if it’s shooting against or fighting against an enemy operative that’s within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR). You can re-roll any of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_3_of_orator_or_6_confessor",
+          "prompt": "目标是否在一名布道者（ORATOR，布道者为忏悔士则6寸）3寸内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后，效果至该序列结束",
+      "notes": "重掷任意攻击骰＝无情（重投全部失败攻击骰；成功骰的重投引擎不建模）。近战分支不建模。限次口径：只作用于一个射击序列。"
+    },
+    {
+      "id": "sanctifiers:schola-disciplinarian",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Schola Progenium Disciplinarian",
+        "name_zh": "忠嗣苛律",
+        "anchor": "kt_data/official/sanctifiers.txt:152"
+      },
+      "text_en": "Whenever a friendly SANCTIFIER operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "DRILL ABBOT"
+          ],
+          "v": 6
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重创期间在训诫士6寸内射击时",
+      "notes": "训诫士6寸内的己方净化者重创期间按未受伤属性射击（含武器命中值）；引擎键 ignore_injured 直接处理，与“已重创的特工命中值恶化1”核心条款不叠加（程序层处理）。friendly_within 谓词含可见性、原文无可见要求，略严。"
+    },
+    {
+      "id": "sanctifiers:conversion-field",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Conversion Field",
+        "name_zh": "转换力场",
+        "anchor": "kt_data/official/sanctifiers.txt:275"
+      },
+      "text_en": "Conversion Field: Whenever an operative more than 6\" from this operative is shooting a friendly SANCTIFIER operative within 6\" of this operative, improve that friendly operative’s Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_more_than_6_from_salvationist",
+          "prompt": "射击的敌方特工是否距救赎士（持有者）6寸以上？"
+        },
+        {
+          "k": "custom",
+          "name": "target_within_6_of_salvationist",
+          "prompt": "被射的净化者特工是否在救赎士6寸内？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算豁免时",
+      "notes": "救赎士持有。豁免改善1（引擎封顶2+）。勘误已删除旧的穿刺恶化部分，现行正文只有豁免改善（官方原文即此版）。"
+    },
+    {
+      "id": "sanctifiers:spread-the-word",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Spread the Word of the God-Emperor",
+        "name_zh": "散播帝皇教诲",
+        "anchor": "kt_data/official/sanctifiers.txt:200"
+      },
+      "text_en": "Spread the Word of the God-Emperor: Whenever this operative is more than 6\" from other friendly operatives, its weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "sanctifiers:sanctifier-missionary"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "more_than_6_from_all_friendlies",
+          "prompt": "射手与其他所有友方特工的距离是否都超过6寸？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "独处6寸外时射击",
+      "notes": "仅传教士持有。严酷＝无暴成时1颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。原文 more than 6\"＝严格大于6寸。"
+    },
+    {
+      "id": "sanctifiers:sanctification-orbs-seek",
+      "source": {
+        "type": "equipment",
+        "name_en": "SANCTIFICATION ORBS",
+        "name_zh": "圣珠",
+        "anchor": "kt_data/official/sanctifiers.txt:472"
+      },
+      "text_en": "Whenever a friendly SANCTIFIER operative is shooting an operative that has one of your Doused tokens with a weapon that has the Blaze weapon rule, that weapon also has the Seek weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "blaze *",
+          "blaze"
+        ]
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "doused",
+          "prompt": "目标是否带有你的浸湿（Doused）标记？"
+        }
+      ],
+      "effect": {
+        "seek": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "sanctification-orbs",
+        "prompt": "是否选派了〈圣珠〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随浸湿标记在场）"
+      },
+      "timing": "用烈焰武器射击带浸湿标记的目标时",
+      "notes": "索敌＝选目标时对方不能借地形作掩体（任意地形；只影响可选目标合法性，不剥掩体豁免）。烈焰武器＝武器规则含 Blaze 的武器（燃烧喷射器系、圣火异能系；数据集规则串带脚注星号“Blaze *”，weapon_rule_any 两种写法都列以兼容）。圣珠行动（1AP 上浸湿标记）本体只列不算；用烈焰武器射击带标记目标后移除该标记（标记层不建模）。烈火士经圣珠架执行该行动不计限次（限次层）。"
+    },
+    {
+      "id": "sanctifiers:purity-seals",
+      "source": {
+        "type": "equipment",
+        "name_en": "PURITY SEALS",
+        "name_zh": "纯洁印章",
+        "anchor": "kt_data/official/sanctifiers.txt:541"
+      },
+      "text_en": "Once per turning point, when a friendly SANCTIFIER operative is shooting or fighting, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "purity-seals",
+        "prompt": "是否选派了〈纯洁印章〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰掷出两颗以上失败时",
+      "notes": "掷出两颗以上失败攻击骰时弃一颗、另一颗保留为普成（引擎 close_assault 同构键）。近战分支不建模。限次口径：只作用于一个射击序列。"
+    },
+    {
+      "id": "sanctifiers:imperial-cult-symbols",
+      "source": {
+        "type": "equipment",
+        "name_en": "IMPERIAL CULT SYMBOLS",
+        "name_zh": "帝国国教标志",
+        "anchor": "kt_data/official/sanctifiers.txt:527"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly SANCTIFIER operative that’s benefitting from the SERMON, when you collect your defence dice, you can use this rule. If you do, change one of the attacker’s retained critical successes to a normal success (any weapon rules they’ve already resolved aren’t affected, e.g. Piercing Crits).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "SANCTIFIER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "sermon",
+          "prompt": "被射的该特工是否正受布道（SERMON）加护？"
+        }
+      ],
+      "effect": {
+        "one_crit_as_normal": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "imperial-cult-symbols",
+        "prompt": "是否选派了〈帝国国教标志〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "收集防御骰时",
+      "notes": "引擎口径 one_crit_as_normal＝每段序列第一颗砍穿暴击按普伤结算（仅暴伤>普伤时有感、骰型不变）；原文＝把一颗已保留的暴成改为普成（还降低对方格挡容量），引擎不完全建模，属保守近似。已结算的武器规则不受影响（原文明示，如穿暴）。限次口径：只作用于一个射击序列。"
+    },
+    {
+      "id": "sanctifiers:unwavering-devotion",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "UNWAVERING DEVOTION",
+        "name_zh": "献身！绝不动摇",
+        "anchor": "kt_data/official/sanctifiers.txt:503"
+      },
+      "text_en": "Use this firefight ploy when a friendly SANCTIFIER ORATOR or SANCTIFIER MIRACULIST operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly SANCTIFIER operative (excluding CONFESSOR, MIRACULIST and ORATOR) visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "sanctifiers:sanctifier-confessor",
+          "sanctifiers:sanctifier-miraculist"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "布道者/奇迹师被选为射击（或近战）目标时",
+      "notes": "可选目标替换层只列不算：可改为3寸内可见的另一名净化者（排除忏悔士/奇迹师/布道者）成为目标（即使其本不合法）；射击分支新目标的掩体/遮挡状态视同原目标；武器带爆炸或洪流时对射击分支无效果。applies 按静态名单（忏悔士＋奇迹师）判断；布道者（ORATOR）关键词由战略诡计动态授予、通常为忏悔士，程序不判动态关键词——忏悔士失能后 ORATOR 可为其他净化者（原文“must select it”仅当其未失能），静态名单不覆盖该情形，届时本条不会被列出。"
+    },
+    {
+      "id": "sanctifiers:cherub-conceal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Cherub",
+        "name_zh": "智天使",
+        "anchor": "kt_data/official/sanctifiers.txt:71"
+      },
+      "text_en": "• Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "sanctifiers:sanctifier-cherub"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择可选目标时",
+      "notes": "可选目标合法性：隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其2寸内例外。合法性层只列不算。勘误改写版（官方原文即此版）。"
+    },
+    {
+      "id": "sanctifiers:wreathed",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Wreathed",
+        "name_zh": "萦绕",
+        "anchor": "kt_data/official/sanctifiers.txt:178"
+      },
+      "text_en": "¹Wreathed: This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target, but only shoot against secondary targets and they cannot be in cover or obscured (in other words, determine Blast from this operative, but this operative isn’t affected).",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "sanctifiers:sanctifier-miraculist"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "wreathe in fire"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（武器限次 Limited 1）"
+      },
+      "timing": "用焚身术在敌控制范围内执行射击行动时",
+      "notes": "可选目标合法性层只列不算：圣迹士可在敌控制范围内用焚身术（Wreathe in fire，爆炸1寸）射击且不选目标——自身恒为主目标、只对次级目标结算，次级目标不能在掩体或被遮挡；爆炸以自身为中心、自身不受影响。多目标溅射不建模。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Blaze（阵营规则）",
+      "why": "烈焰武器暴伤命中时上烈焰标记、带标记特工被激活时受D3伤并择一移除（标记层/激活层，不改射击骰与伤害数值）"
+    },
+    {
+      "name_en": "FERVENT BRAWL",
+      "why": "近战武器不懈（对刀不验收）＋第三段激活条款（激活时在布道者3寸/6寸内则该激活内受布道加护——状态层，经 flag sermon 问询综合）"
+    },
+    {
+      "name_en": "ZEALOUS PERSECUTION",
+      "why": "冲锋激活内近战武器致命5+（近战）"
+    },
+    {
+      "name_en": "RALLY THE FLOCK",
+      "why": "受布道加护者免费冲刺/撤退且须收在更近的布道者旁（移动层；不能在第一转折点用）"
+    },
+    {
+      "name_en": "REDEEMED THROUGH FIRE",
+      "why": "交火计谋：带烈焰武器的净化者失能时2寸内可见敌特工上烈焰标记（死亡触发/标记层）"
+    },
+    {
+      "name_en": "ECCLESIARCHY TEXTS",
+      "why": "装备：每战略阶段就绪步骤掷3D6小于布道者剩余血量则得1CP（费用经济层）"
+    },
+    {
+      "name_en": "Lead the Procession",
+      "why": "忏悔士（任布道者时）移动前使受布道加护的队友各得免费移动≤3寸且须仍受布道加护（移动层，勘误版）"
+    },
+    {
+      "name_en": "Commanding Declamation",
+      "why": "忏悔士打断6寸内可见敌人的行动（掷D6高于其APL则取消、每场一次）；官方问答4条在档（不取消激活、戒备保留、CP不退、可改选另一行动）"
+    },
+    {
+      "name_en": "Fly",
+      "why": "智天使冲刺/撤退/重新部署可飞行位移（移动层）"
+    },
+    {
+      "name_en": "INCENTIVISE",
+      "why": "智天使 1AP：2寸内友军（排除特定特工）APL+1至其下次激活结束（APL 层）"
+    },
+    {
+      "name_en": "Cherub（第1/3条）",
+      "why": "判定标识控制时智天使 APL 视作−1（标识控制层）；只能用数据卡武器、只能执行激励独特行动（选型/行动层）"
+    },
+    {
+      "name_en": "TRAINED ASSASSIN",
+      "why": "死亡教派刺客 1AP 改命令（不能处于敌控制范围；命令层）"
+    },
+    {
+      "name_en": "Bladed Stance",
+      "why": "近战/反击时可提前结算一颗成功且必须用于格挡（对刀不验收）"
+    },
+    {
+      "name_en": "Merciless Castigation",
+      "why": "控诉士每次激活首次近战后免费再近战同一目标（近战链）"
+    },
+    {
+      "name_en": "Fanatical Retribution",
+      "why": "控诉士近战中失能时用未结算成功先砍一刀（近战/死亡触发）"
+    },
+    {
+      "name_en": "Miracle",
+      "why": "圣迹士首次将失能时免死留1血＋弃剩余攻击骰＋免费冲刺/撤退（生存/移动层）"
+    },
+    {
+      "name_en": "Holy Relic",
+      "why": "传教士带圣器时恒受布道加护（状态层，经 flag sermon 问询综合；圣器属传教士配装选项）"
+    },
+    {
+      "name_en": "Defend the Faith",
+      "why": "布道士控制目标标识时恒受布道加护（状态层，同上；勘误版）"
+    },
+    {
+      "name_en": "Cult Icon",
+      "why": "持圣士4寸内标识控制判定：己方净化者合计APL视作+1（标识控制层）"
+    },
+    {
+      "name_en": "Imperial Cult Devotion",
+      "why": "持圣士计谋级能力：6寸内可见的已就绪友军失能前可免费行动一次并可改命令（行动层，每转折点一次）"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "救赎士 1AP：控制范围内友军回2D3血（治疗层）"
+    },
+    {
+      "name_en": "Null Skull",
+      "why": "4寸内敌方特工APL不能加成并移除其正加成（APL 层；勘误改4寸版）"
+    },
+    {
+      "name_en": "Twin Torrent（武器规则）",
+      "why": "双重涌流＝至多两个不同有效目标各结算一段序列（多目标只列不算；洪流0寸＝无次级目标但仍视为带洪流）"
+    },
+    {
+      "name_en": "Limited 1（武器词条）",
+      "why": "圣光术/焚身术/燃手术每场限1次（限次武器词条，只列不算）"
+    },
+    {
+      "name_en": "Sanctification Rack",
+      "why": "烈火士可执行圣珠行动且不计每转折点限次（限次层）"
+    },
+    {
+      "name_en": "SANCTIFICATION ORB 行动",
+      "why": "1AP：6寸内可见敌特工及其1寸内敌特工掷D6（3+上浸湿标记，标记层）；seek 词条已另建条目；不能处于敌控制范围"
+    }
+  ]
+}

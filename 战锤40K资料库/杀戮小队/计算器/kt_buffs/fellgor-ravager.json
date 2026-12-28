@@ -1,0 +1,477 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "fellgor-ravager",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则（狂暴）无多射条款，全队默认单射。獠牙疤的不退攻势独特行动（1AP）可获得一次免费射击（限自动手枪），属行动层不入此字段（见 not_for_shooting）。"
+  },
+  "entries": [
+    {
+      "id": "fellgor-ravager:war-gong",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "War Gong",
+        "name_zh": "战锣",
+        "anchor": "kt_data/official/fellgor-ravager.txt:15"
+      },
+      "text_en": "War Gong: Whenever an attack dice would inflict Critical Dmg on a friendly FELLGOR RAVAGER operative within 3\" of this operative, if this operative doesn’t have one of your Frenzy tokens, you can choose for that attack dice to inflict Normal Dmg instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "FELLGOR RAVAGER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_3_of_deathknell_no_frenzy",
+          "prompt": "被射的兽角兽是否在死亡丧钟（持有者）3寸内，且丧钟自身不带狂暴标记？"
+        }
+      ],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算暴伤时",
+      "notes": "仅死亡丧钟持有。原文＝每颗暴伤骰可选改按普伤结算，守方只在暴伤高于普伤时才会改（暴伤不高于普伤的武器等同没开）。前提＝被射者在丧钟3寸内且丧钟自身无狂暴标记（原文 if this operative doesn’t have one of your Frenzy tokens 指丧钟）。引擎暂未实现守方取优：crit_damage_as_normal 无条件执行，暴伤低于普伤的武器会被反向抬高（如熔枪 6/3 暴伤被抬到 6），待程序修复。复现：python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def fr:fluxbray --order engage --cover none --range 6 --flags target_within_3_of_deathknell_no_frenzy → 守方＋T1 行杀率 85.39%／原始期望 16.74（基线 79.63%／14.77，+5.76pp）。"
+    },
+    {
+      "id": "fellgor-ravager:gong-knell",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "GONG KNELL",
+        "name_zh": "战锣震耳",
+        "anchor": "kt_data/official/fellgor-ravager.txt:20"
+      },
+      "text_en": "Until the start of this operative’s next activation or until this operative is incapacitated (whichever comes first), whenever an operative is shooting this operative, improve this operative’s Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "fellgor-ravager:deathknell"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "gong_knell_active",
+          "prompt": "丧钟是否已执行战锣震耳（效果持续到其下次激活开始或失能，以先到者为准）？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "战锣震耳效果期内被射击时",
+      "notes": "仅死亡丧钟。豁免改善1（引擎封顶2+）。勘误已删除旧文“无视穿刺”部分，现行原文只有豁免改善（官方原文即此版）。"
+    },
+    {
+      "id": "fellgor-ravager:toxic-blessings",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Toxic Blessings",
+        "name_zh": "剧毒馈赠",
+        "anchor": "kt_data/official/fellgor-ravager.txt:185"
+      },
+      "text_en": "Toxic Blessings: You can ignore any changes to this operative’s APL stat and it’s not affected by enemy operatives’ Shock weapon rule. Whenever an attack dice inflicts Normal Dmg of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "fellgor-ravager:toxhorn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算攻击骰造成伤害时",
+      "notes": "仅毒角持有。只建模普伤减伤分支：普伤面板值≥3 的砍穿骰各掷D6，5+ 减1（暴伤不减；引擎按武器面板原始普伤值判资格）。APL改动免疫与震撼（Shock）武器规则免疫不建模（震撼属近战层）。"
+    },
+    {
+      "id": "fellgor-ravager:pelting-firepower",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PELTING FIREPOWER",
+        "name_zh": "叠加火力",
+        "anchor": "kt_data/official/fellgor-ravager.txt:352"
+      },
+      "text_en": "Whenever a friendly FELLGOR RAVAGER operative is shooting an enemy operative that’s been shot by another friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative’s ranged weapons have the Ceaseless weapon rule; if the enemy operative has been shot by more than one other friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative’s ranged weapons have the Relentless weapon rule instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "FELLGOR RAVAGER"
+        ],
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_shot_by_two_plus_other_fellgor",
+              "prompt": "目标本转折点是否已被不止一名其他兽角兽特工射过？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "不止一名其他兽角兽射过：不懈改为无情"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_shot_by_one_other_fellgor",
+              "prompt": "目标本转折点是否已被另一名其他兽角兽特工射过？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "已被另一名兽角兽射过"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "射击已被队友射过的目标时",
+      "notes": "互斥递进变体：被一名其他兽角兽射过→不懈；被不止一名→无情（更具体的排前）。“其他”不含射手自己，由场景判定。无情与不懈并存时引擎按无情优先（程序口径）。CP 费用官方PDF未印＝核心规则默认1CP。"
+    },
+    {
+      "id": "fellgor-ravager:frenzy-incapacitation",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Frenzy",
+        "name_zh": "狂暴",
+        "anchor": "kt_data/official/fellgor-ravager.txt:254"
+      },
+      "text_en": "A friendly FELLGOR RAVAGER operative that has one of your Frenzy tokens is incapacitated when one of the following is met:\n• Its activation or counteraction ends.\n• An enemy operative is fighting against or retaliating against it and your opponent strikes with a critical success.\n• An enemy operative is fighting against or retaliating against it and your opponent strikes it for a second time with a normal success.\nNote this can be strikes from two different Fight actions.\n• An enemy operative is shooting it and Critical Dmg is inflicted on it.\n• An enemy operative is shooting it and Normal Dmg from two or more attack dice is inflicted on it.\n• The battle ends (resolve this before any victory conditions that resolve at the end of the battle).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "FELLGOR RAVAGER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "frenzy",
+          "prompt": "被射的兽角兽是否带有狂暴标记（Frenzy token）？"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算失能判定时",
+      "notes": "击杀判定缺口（词表无对应键），只列不算：带狂暴标记者被射击时暴伤命中、或两颗以上攻击骰造成普伤，即失能（无视剩余血量）——引擎按剩余血量判杀，会低估杀率（近似： wounds-left=1 时任何砍穿都杀）。官方问答：暴伤为 0 的暴成不触发本条失能（该例外对近似口径有边界意义，引擎亦未建模）。带标记者恒视为已重创（命中恶化1核心条款，程序按 --flags injured 输入）、不能有隐蔽命令、不能执行拾取/独特（除横扫）/任务行动、标识控制判定APL视作1（勘误版）。对面军方的“视作失能”计分条款不建模。"
+    },
+    {
+      "id": "fellgor-ravager:reckless-determination",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "RECKLESS DETERMINATION",
+        "name_zh": "冲动决心",
+        "anchor": "kt_data/official/fellgor-ravager.txt:369"
+      },
+      "text_en": "Whenever an enemy operative is shooting an expended friendly FELLGOR RAVAGER operative, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "FELLGOR RAVAGER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "expended",
+          "prompt": "被射的兽角兽是否已消耗（本激活已执行完毕）？"
+        },
+        {
+          "k": "target_cannot_retain_cover_save"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰前",
+      "notes": "词表无“守方加骰/免掷留成”键，只列不算：被射者已消耗且不能保留任何掩体豁免时，可不掷直接保留一颗防御骰为普成。两读并载：PREVIOUS ERRATAS 版多出尾注 “(in addition to a cover save, if any)”（官方PDF RAW 555–561）——鉴于本条自身条件（不能保留任何掩体豁免）成立时该尾注近乎空真、且本条 non_damage 只列不算，两版数值影响为零；全库默认现行卡片正文为默认读法（killteam.cn 与 wahapedia 两转录源均为卡片版），勘误文本在此存档为第二读。CP 费用官方PDF未印＝核心规则默认1CP。"
+    },
+    {
+      "id": "fellgor-ravager:chaos-sigil",
+      "source": {
+        "type": "equipment",
+        "name_en": "CHAOS SIGIL",
+        "name_zh": "混沌印记",
+        "anchor": "kt_data/official/fellgor-ravager.txt:452"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly FELLGOR RAVAGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "FELLGOR RAVAGER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "chaos-sigil",
+        "prompt": "是否选派了〈混沌印记〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰步骤开始时",
+      "ambiguity": true,
+      "notes": "两读：读法a（本登记）——附录把 Piercing Crits 定义为穿刺节内的变体、同一“穿刺”规则，穿暴的x同步减1（引擎键同时恶化穿刺与穿暴，最低0；穿刺1因此被无视——原文明示）；读法b——按同名规则读则只影响 Piercing x、不影响 Piercing Crits x（对只有穿暴的武器如热射齐射枪本条应无效果）。全库口径待统一（gellerpox:daemonic 同、deathwatch:storm-shield 同采读法a）。限次口径：只作用于一个射击序列。"
+    },
+    {
+      "id": "fellgor-ravager:mantle-of-darkness",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "MANTLE OF DARKNESS",
+        "name_zh": "黑暗之衣",
+        "anchor": "kt_data/official/fellgor-ravager.txt:220"
+      },
+      "text_en": "MANTLE OF DARKNESS 1AP\nPSYCHIC. Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly FELLGOR RAVAGER operative is visible to and within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "FELLGOR RAVAGER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "mantle_of_darkness_active",
+          "prompt": "萨满是否已启动黑暗之衣（效果持续到其下次激活开始或失能）？"
+        },
+        {
+          "k": "custom",
+          "name": "target_visible_within_3_of_shaman",
+          "prompt": "被射的兽角兽是否对萨满可见并在其3寸内？"
+        },
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "可选目标合法性：效果期内3寸内可见、隐蔽命令且在掩体中的兽角兽不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其2寸内例外。合法性层只列不算。执行时不能处于敌控制范围。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Frenzy（免失能段）",
+      "why": "首次将失能时不失能、获狂暴标记、弃全部剩余攻击骰、隐蔽命令改交战（状态层）；带标记者的失能判定另建条目（frenzy-incapacitation）"
+    },
+    {
+      "name_en": "Frenzy（带标记限制段）",
+      "why": "带标记者不能有隐蔽命令、恒为重创、不能拾取/独特（除横扫）/任务行动（勘误版）、标识控制APL视作1（状态/行动层）"
+    },
+    {
+      "name_en": "Icon Bearer（丧钟）",
+      "why": "丧钟不受狂暴的标识控制条款影响；判定标识控制时APL视作+1（标识控制层）"
+    },
+    {
+      "name_en": "Sagacious",
+      "why": "獠牙疤激活结束时改命令（命令层）"
+    },
+    {
+      "name_en": "UNCOMPROMISING ATTACK",
+      "why": "獠牙疤 1AP：免费近战＋免费射击（先近后射或反之；限自动手枪；在敌控制范围内射击则必须射控制范围内目标）——免费射击不属激活内射击次数建模（行动层）"
+    },
+    {
+      "name_en": "Call the Attack",
+      "why": "铁角头领战略诡计（自身无狂暴标记时）：选定者及其2寸内可见队友免费冲刺（移动层）"
+    },
+    {
+      "name_en": "Blade Whirl",
+      "why": "诡变者近战/反击时提前结算一颗成功且必须用于格挡（自身无狂暴标记时）（对刀不验收）"
+    },
+    {
+      "name_en": "CLEAVER FLURRY",
+      "why": "诡变者 2AP：免费重新部署+2寸并对移动经过控制范围的敌特工各掷D3+1直伤（移动直伤；不能有隐蔽命令）"
+    },
+    {
+      "name_en": "Whip Control",
+      "why": "激兽师：3寸内可见（且其控内无其他敌）的敌特工近战武器攻击−1（最低1）＋撤退加1AP（近战/行动层）"
+    },
+    {
+      "name_en": "INCITE FURY",
+      "why": "激兽师 1AP：3寸内可见队友（除萨满/铁角头领）APL+1至其下次激活结束（APL 层）"
+    },
+    {
+      "name_en": "APOPLECTIC REJUVENATION",
+      "why": "萨满 1AP：6寸内可见无标记友军回2D3血（本战斗近战/反击失能过敌者改回6血）（治疗层）"
+    },
+    {
+      "name_en": "Champion",
+      "why": "血角每次激活可执行两次近战行动（近战次数）"
+    },
+    {
+      "name_en": "*Headtaker",
+      "why": "血角夺颅锤近战失能敌人：掷D3回等量血（带标记除外）并永久加暴伤（上限8）（近战词条）"
+    },
+    {
+      "name_en": "*Tactual Hunter",
+      "why": "撕裂者近战对已消耗目标时首颗暴成多结算一颗成功（对刀不验收）"
+    },
+    {
+      "name_en": "Berserker",
+      "why": "撕裂者不能执行射击行动（戒备除外、且戒备不能反应射）——选撕裂者为射手时程序不会阻止，属选型限制层；拾取/任务行动加1AP（勘误版）"
+    },
+    {
+      "name_en": "Savage",
+      "why": "撕裂者每次激活首次近战后免费再近战（近战链；两次之间不能用无息毁灭）"
+    },
+    {
+      "name_en": "Warrior Frenzy",
+      "why": "战士带狂暴标记时不会被重创（状态层；优先于狂暴常规则）"
+    },
+    {
+      "name_en": "Pox Bomb",
+      "why": "毒角可用震撼手雷且不计限次：震撼测试掷出3+则按骰值一半（向上取整）对该敌加伤（震撼测试/直伤层）"
+    },
+    {
+      "name_en": "Vicious Blows",
+      "why": "破坏者巨锤近战时武器获不懈（对刀不验收）"
+    },
+    {
+      "name_en": "SWEEPING BLOW",
+      "why": "破坏者 1AP：2寸内可见每个特工各掷D3+1直伤（直伤；不能有隐蔽命令）"
+    },
+    {
+      "name_en": "VIOLENT TEMPERAMENT",
+      "why": "战略计谋：近战/反击掷攻击骰后必须全重掷（不能只重一部分）（对刀不验收；官方问答：被对方规则重掷/替换过的骰不能再重掷）"
+    },
+    {
+      "name_en": "AMBUSH",
+      "why": "战略计谋：隐蔽改交战者该激活为伏击（带标记者不能伏击）：近战时可将一颗失败留成普成或一颗普成升暴（勘误扩写版；卡片旧文只有升暴）——纯近战（对刀不验收）"
+    },
+    {
+      "name_en": "ANIMALISTIC FURY",
+      "why": "交火计谋：近战/反击暴成砍穿加1伤（对刀不验收；黄铜饰品可0CP）"
+    },
+    {
+      "name_en": "BLOODSENSE",
+      "why": "交火计谋：队友控内失能敌人后，可在其消耗后再激活一名3寸内可见友军（激活顺序层）"
+    },
+    {
+      "name_en": "RUTHLESS RAMPAGE",
+      "why": "交火计谋：近战后不在敌控内则免费冲锋（≤3寸，可与本次激活已冲锋叠加）（移动层）"
+    },
+    {
+      "name_en": "WILD RAGE",
+      "why": "交火计谋：激活时移动+1寸至激活结束（移动层；黄铜饰品可0CP）"
+    },
+    {
+      "name_en": "WAR PAINT",
+      "why": "装备：免疫重创造成的移动减益（移动层）"
+    },
+    {
+      "name_en": "BRASS ADORNMENTS",
+      "why": "装备：每场一次使〈野性狂怒〉（Animalistic Fury）与〈狂乱暴怒〉（Wild Rage）两计谋各0CP（费用层）"
+    },
+    {
+      "name_en": "GORE MARKS",
+      "why": "装备：近战/反击时自伤1重投一颗攻骰、重掷仍失败再自伤1（每转折点一次）（对刀不验收）"
+    }
+  ]
+}

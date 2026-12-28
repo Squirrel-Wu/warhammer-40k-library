@@ -1,0 +1,574 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "plague-marines",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly PLAGUE MARINE operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or PSYCHIC weapon must be selected for at least one of them. You cannot select the same PSYCHIC ranged weapon more than once per activation.",
+    "anchor": "kt_data/official/plague-marines.txt:197",
+    "weapon_applies": {
+      "weapon_kind": "ranged",
+      "weapon_name_any": [
+        "bolt pistol",
+        "boltgun"
+      ],
+      "weapon_rule_any": null
+    },
+    "note": "两次射击中至少一发须用爆矢手枪、爆矢枪或灵能（PSYCHIC）武器；同一种灵能远程武器每激活至多选一次（灵能武器不能同武器双射）。weapon_applies 只登记爆矢手枪/爆矢枪：--double 为同武器两枪口径，同武器双射唯一合法组合就是这两类（等离子手枪/瘟疫喷吐炮双射即不合法，程序按1次处理）；爆矢手枪/爆矢枪与灵能武器的混合双射不在同武器双射建模内。反应条款（无视命令即可反应）不入此字段。"
+  },
+  "entries": [
+    {
+      "id": "plague-marines:disgustingly-resilient",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Disgustingly Resilient",
+        "name_zh": "恼人韧性",
+        "anchor": "kt_data/official/plague-marines.txt:170"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on a friendly PLAGUE MARINE operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "4+"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算攻击骰造成伤害时",
+      "notes": "普伤或暴伤面板值≥3 的砍穿骰各掷一颗D6，4+ 则该骰伤害减1（普暴均算，when any；每颗各掷各减 scope each）。引擎资格基准＝武器面板原始伤害：剧毒加成后达 3 的骰不计（如瘟疫之风 2/3 射带毒目标，实伤 3 却掷不了韧性骰）。官方问答明示带毒目标身上该武器的伤害面板已是加值后数值，更贴字面的读法按改后值判资格（引擎未实现，本登记为保守口径并如实披露，待引擎把资格基准改为 dmg_n+dmg_add_n 后无需改登记）。与恶心韧性交火计谋的联动见该条 notes。"
+    },
+    {
+      "id": "plague-marines:repulsive-fortitude",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Repulsive Fortitude",
+        "name_zh": "可憎韧性",
+        "anchor": "kt_data/official/plague-marines.txt:96"
+      },
+      "text_en": "Repulsive Fortitude: Whenever an operative is shooting this operative, defence dice results of 5+ are critical successes.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "plague-marines:marine-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_crit_threshold": 5
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷防御骰时",
+      "notes": "仅瘟疫战士士兵持有。引擎口径：阈值只重划成功骰的普/暴——士兵豁免3+，掷5、6原本即成功、现升为暴成。"
+    },
+    {
+      "id": "plague-marines:toxic-boltgun",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "*Toxic",
+        "name_zh": "剧毒",
+        "anchor": "kt_data/official/plague-marines.txt:98"
+      },
+      "text_en": "*Toxic: Whenever this operative is using this weapon against an enemy operative that had one of your Poison tokens at the start of that action, add 1 to both Dmg stats of this weapon.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "plague-marines:marine-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "boltgun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "poison",
+          "prompt": "目标在该行动开始时是否带有你的毒素标记？"
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        }
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击开始时目标已带毒素标记则全序列加伤",
+      "notes": "只有瘟疫战士士兵的爆矢枪带剧毒词条（掷弹兵的爆矢枪无此词条）。条件＝该行动开始时目标已带你的毒素标记（标记来源：毒素阵营规则、有毒瘴气/致命毒素/剧毒破灭等）。官方问答：只对带毒目标改伤害面板（优先于核心规则的面板变更条款）。勇士瘟疫之剑（近战）同为剧毒词条，不建模（对刀不验收）。"
+    },
+    {
+      "id": "plague-marines:grenadier-grenades",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/official/plague-marines.txt:10"
+      },
+      "text_en": "Grenadier: This operative can use blight and krak grenades (see faction and universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1 and blight grenades have the Toxic weapon rule (see right).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "plague-marines:marine-bombardier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "krak grenade",
+          "blight grenade"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（不计入他人装备的限次）"
+      },
+      "timing": "掷弹兵用手雷执行射击动作时",
+      "notes": "掷弹兵用穿甲手雷（通用）或枯萎手雷（阵营装备）射击时命中+1（原文仅授权此两件；破片手雷不适用）；枯萎手雷的剧毒加伤另立一条（plague-marines:toxic-blight-grenade）。当前工具只能选用数据卡与通用装备武器，阵营装备的枯萎手雷暂无法经 --wpn 选用，其分支不可算；穿甲手雷为通用武器、可算。"
+    },
+    {
+      "id": "plague-marines:toxic-blight-grenade",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/official/plague-marines.txt:10"
+      },
+      "text_en": "Grenadier: This operative can use blight and krak grenades (see faction and universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1 and blight grenades have the Toxic weapon rule (see right).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "plague-marines:marine-bombardier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "blight grenade"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "poison",
+          "prompt": "目标在该行动开始时是否带有你的毒素标记？"
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        }
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷弹兵用枯萎手雷射击带毒素标记的目标时",
+      "notes": "枯萎手雷（阵营装备 BLIGHT GRENADES 给予，2/4、射程6、爆炸2寸、饱和、严酷、毒素）经掷弹兵规则获得剧毒词条。官方问答：只对带毒目标改伤害面板。爆炸2寸溅射只列不算。当前工具无法把阵营装备武器选为 --wpn，本条暂不可算，登记供数据与回核。"
+    },
+    {
+      "id": "plague-marines:plague-rounds",
+      "source": {
+        "type": "equipment",
+        "name_en": "PLAGUE ROUNDS",
+        "name_zh": "瘟疫弹药",
+        "anchor": "kt_data/official/plague-marines.txt:319"
+      },
+      "text_en": "Friendly PLAGUE MARINE operatives’ boltguns and bolt pistols have the Poison and Severe weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "boltgun",
+          "bolt pistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "plague-rounds",
+        "prompt": "是否选派了〈瘟疫弹药〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "用爆矢枪/爆矢手枪执行射击动作时",
+      "notes": "严酷＝无暴成时1颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。Poison 词条只上毒素标记、不改骰与数值，标记层不建模。适用武器：士兵/掷弹兵爆矢枪、斗士/重炮手/持徽手爆矢手枪。"
+    },
+    {
+      "id": "plague-marines:plague-bells",
+      "source": {
+        "type": "equipment",
+        "name_en": "PLAGUE BELLS",
+        "name_zh": "瘟疫之钟",
+        "anchor": "kt_data/official/plague-marines.txt:341"
+      },
+      "text_en": "You can ignore any changes to the stats of friendly PLAGUE MARINE operatives from being injured (including their weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "plague-bells",
+        "prompt": "是否选派了〈瘟疫之钟〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重创期间执行射击动作时",
+      "notes": "重创期间按未受伤属性射击（含武器命中值）；引擎键 ignore_injured 直接处理，与“已重创的特工命中值恶化1”核心条款不叠加（程序层处理）。"
+    },
+    {
+      "id": "plague-marines:lumbering-death",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "LUMBERING DEATH",
+        "name_zh": "慢步死亡",
+        "anchor": "kt_data/official/plague-marines.txt:255"
+      },
+      "text_en": "Whenever a friendly PLAGUE MARINE operative is shooting or fighting during an activation in which it hasn’t moved more than 3\", or whenever it's retaliating, its weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "moved_no_more_than_3",
+          "prompt": "射手本次激活移动是否未超过3寸（含未移动）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "本次激活移动未超过3寸时射击",
+      "notes": "不限武器（原文 its weapons）；近战与反击分支不建模。CP 费用官方PDF未印＝核心规则默认1CP。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "plague-marines:cloud-of-flies",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CLOUD OF FLIES",
+        "name_zh": "飞蝇云",
+        "anchor": "kt_data/official/plague-marines.txt:212"
+      },
+      "text_en": "Place one of your Cloud of Flies markers in the killzone. Whenever an operative is shooting a friendly PLAGUE MARINE operative that’s more than 3\" from it, if that friendly operative is wholly within 1\" of that marker, that friendly operative is obscured. In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 3
+        },
+        {
+          "k": "custom",
+          "name": "target_wholly_within_1_of_flies_marker",
+          "prompt": "被射的瘟疫战士是否完全位于飞蝇云标记1寸内（标记须已放置且未移除）？"
+        }
+      ],
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击时（射手距其3寸以上）",
+      "notes": "原文 more than 3\"＝range_gt 3（含等号口径用 range_min 会错，此处按严格大于）。视为被遮挡＝对方按遮挡恶化命中值。标记持续到下一战略阶段就绪步骤移除，比一个转折点略长，登记按转折点保守口径。CP 费用官方PDF未印＝核心规则默认1CP。"
+    },
+    {
+      "id": "plague-marines:contagion",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CONTAGION",
+        "name_zh": "传染",
+        "anchor": "kt_data/official/plague-marines.txt:239"
+      },
+      "text_en": "Subtract 2\" from the Move stat of an enemy operative and worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured) whenever any of the following are true:\n• It has one of your Poison tokens and is visible to (or vice versa) and within 3\" of friendly PLAGUE MARINE operatives.\n• It’s visible to (or vice versa) and within 3\" of a friendly PLAGUE MARINE ICON BEARER operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "attacker_poison_visible_within3_of_pms",
+              "prompt": "射击的敌方特工是否带有你的毒素标记，且与任一己方瘟疫战士特工互相可见并在其3寸内？"
+            }
+          ],
+          "effect": {
+            "attacker_hit_worsen": 1
+          },
+          "note": "带毒且与任一己方瘟疫战士互相可见、3寸内"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "attacker_visible_within3_of_icon_bearer",
+              "prompt": "射击的敌方特工是否与一名己方瘟疫战士持徽手互相可见并在其3寸内？"
+            }
+          ],
+          "effect": {
+            "attacker_hit_worsen": 1
+          },
+          "note": "与一名持徽手互相可见、3寸内"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（持徽手位于对手领地内时0CP）"
+      },
+      "timing": "被带减益的敌方特工射击时",
+      "notes": "两前提为或（互斥变体表达，都不成立则无效果）。命中恶化1原文明示不与重创叠加：射手已重创时恶化合计为1——引擎的重创恶化与本条并存时会双计，调用方需按不叠加裁定。减移动2寸不建模（移动层）。0CP 条件来自持徽手的传疫徽记能力（费用层）。近战分支不建模。"
+    },
+    {
+      "id": "plague-marines:sickening-resilience",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SICKENING RESILIENCE",
+        "name_zh": "恶心韧性",
+        "anchor": "kt_data/official/plague-marines.txt:266"
+      },
+      "text_en": "Use this firefight ploy when an attack dice inflicts damage on a friendly PLAGUE MARINE operative. Until the end of the activation or counteraction, for the purposes of the Disgustingly Resilient rule for that operative, always subtract 1 from the damage inflicted (to a minimum of 2) – you don’t need to roll.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "己方瘟疫战士被攻击骰造伤时启用",
+      "notes": "词表无“取代掷骰”键且引擎多项减伤独立叠加（chance 仅接受2+~6+，无法表达必成），与 T0 恼人韧性条目同开会双计，故只列不算：语义＝恼人韧性的减伤掷骰改为必成——面板伤害≥3 的砍穿骰必减1（下限2；因 min_dmg 3、减1，下限自动满足）。开动本计谋时请按恼人韧性行读取并理解为必减1（比掷骰期望 0.5/骰 更强）。持续到该激活或反应结束。"
+    },
+    {
+      "id": "plague-marines:curse-of-rot",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "CURSE OF ROT",
+        "name_zh": "腐烂诅咒",
+        "anchor": "kt_data/official/plague-marines.txt:278"
+      },
+      "text_en": "Use this firefight ploy when a friendly PLAGUE MARINE operative is shooting against or fighting against an enemy operative within 3\" of it (or within 7\" of it if that enemy operative has one of your Poison tokens), after your opponent rolls their attack or defence dice. For each result of 3 they roll, inflict 1 damage on that enemy operative, that result cannot be retained as a success and they cannot re-roll it.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "PLAGUE MARINE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_3_or_7_with_poison",
+          "prompt": "目标是否在射手3寸内（若目标带你的毒素标记则为7寸内）？"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "对方掷完攻击骰或防御骰后",
+      "notes": "三个效果均无词表键，只列不算：①对方掷出的每个3＝对该敌造1伤（序列外直伤）；②该3不能保留为成功（防御骰的3在豁免3+时原本是成功，无键可将其改为失败）；③该3不能重投（deny_attacker_reroll_results 只作用于对方攻击骰，防御骰按面禁重投无键）。射击分支（我方射击、对方掷防御骰）已按条件登记；近战分支不建模。限次口径：只作用于一个射击序列。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Astartes — counteract",
+      "why": "反应条款：每名瘟疫战士可无视命令进行反应；反应射击不属本表口径，双射条款已入 shoot_count"
+    },
+    {
+      "name_en": "Poison（阵营规则）",
+      "why": "带毒素词条的武器造伤时给目标上毒素标记、带标记特工被激活时受1伤（标记层/激活层，不改射击骰与伤害数值）"
+    },
+    {
+      "name_en": "NURGLINGS",
+      "why": "选一名敌特工至其下次激活结束 APL−1（APL 增减只列不算）"
+    },
+    {
+      "name_en": "Grandfather’s Blessing",
+      "why": "勇士回血：带毒敌特工在7寸内掉血则等量回复（每转折点至多3伤，失能时无效；治疗层）"
+    },
+    {
+      "name_en": "FLAIL",
+      "why": "斗士 1AP 独特行动：对2寸内可见的每个特工直伤 D3+2、敌特工掷出3则上毒（非射击序列）；不能有隐蔽命令；就行动限制而言视作近战行动"
+    },
+    {
+      "name_en": "POISONOUS MIASMA",
+      "why": "恶瘟投放者 1AP：给敌特工上毒或对已带毒者直伤3（标记/直伤层）；是剧毒词条的标记来源之一，不能处于敌控制范围"
+    },
+    {
+      "name_en": "PUTRESCENT VITALITY",
+      "why": "恶瘟投放者 1AP 治疗：掷2D6为3寸内友军回血（7＝回7，否则按高骰；每转折点一次，不能处于敌控制范围）"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "判定标识控制时持徽手 APL 视作+1（标识控制层，非面板改动）"
+    },
+    {
+      "name_en": "Icon of Contagion",
+      "why": "持徽手位于对手领地内时传染战略计谋 0CP（费用层；已在传染条目 cost 注明）"
+    },
+    {
+      "name_en": "POISONOUS DEMISE",
+      "why": "交火计谋：瘟疫战士失能移除前，3寸内可见敌特工各上毒、已带毒者改受1伤（死亡触发层）"
+    },
+    {
+      "name_en": "VIRULENT POISON",
+      "why": "交火计谋：给敌特工上毒标记（标记层）。官方勘误改为“选择以下一项”两选项版（3寸内/可见7寸内，或掷2D6达7+对7寸内）——卡片正文与数据集仍为旧版单选项文，按勘误优先；其标记可作剧毒词条前提"
+    },
+    {
+      "name_en": "POISON VENTS",
+      "why": "装备：敌特工激活于己方3寸内时触发——无标记掷D3（3则上毒），已带毒者改受D3伤（激活触发层）"
+    },
+    {
+      "name_en": "BLIGHT GRENADES",
+      "why": "装备：全队新增远程武器枯萎手雷（每场至多选用两次；爆炸2寸溅射只列不算；当前工具无法选用阵营装备武器——掷弹兵的命中+1与剧毒词条已另行登记为条目）"
+    },
+    {
+      "name_en": "Plague sword 的 Toxic（勇士近战）",
+      "why": "勇士瘟疫之剑（近战）剧毒词条，对刀不验收"
+    }
+  ]
+}

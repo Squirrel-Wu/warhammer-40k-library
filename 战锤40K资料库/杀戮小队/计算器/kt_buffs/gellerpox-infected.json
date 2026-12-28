@@ -1,0 +1,447 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "gellerpox-infected",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则（科技诅咒/噩梦巨物/恶心坚韧/变异害虫）无多射条款，全队默认单射。"
+  },
+  "entries": [
+    {
+      "id": "gellerpox-infected:barrelwarp",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "TECHNO-CURSE — Barrelwarp",
+        "name_zh": null,
+        "anchor": "kt_data/official/gellerpox-infected.txt:218"
+      },
+      "text_en": "Infection Range: Within 2\" of a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN), or within 3\" of a friendly GELLERPOX INFECTED GLITCHLING operative.\nSymptom: Subtract 1 from the Atk stat of that enemy operative’s ranged weapons.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_in_barrelwarp_range",
+          "prompt": "射击的敌方特工是否在任一非变异害虫的己方盖勒痘魔特工2寸内，或在任一啼灵（GLITCHLING）3寸内？"
+        }
+      ],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "choice": {
+        "group": "techno_curse",
+        "name": "barrelwarp",
+        "prompt": "战前选派的科技诅咒（TECHNO-CURSE）是〈Barrelwarp〉吗？"
+      },
+      "tier": "T0",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被感染范围内的敌方特工射击时",
+      "notes": "攻击骰数减1（引擎最低留1颗）；只减该敌特工远程武器的攻击属性。选择于选择特工步骤结束时作出（战前选派，整场有效）。变异害虫自身不构成感染范围（原文 excluding MUTOID VERMIN）。装备〈突变病征〉可每转折点为一名特工追加另一诅咒（状态层，程序不建模双重诅咒并存）。"
+    },
+    {
+      "id": "gellerpox-infected:revoltingly-resilient",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Revoltingly Resilient",
+        "name_zh": "恶心坚韧",
+        "anchor": "kt_data/official/gellerpox-infected.txt:315"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on a friendly GELLERPOX INFECTED NIGHTMARE HULK or GELLERPOX INFECTED MUTANT operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "NIGHTMARE HULK",
+          "MUTANT"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "4+"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算攻击骰造成伤害时",
+      "notes": "普伤或暴伤面板值≥3 的砍穿骰各掷一颗D6，4+ 则该骰减1（when any；每颗各掷各减）。仅噩梦巨物与变种人适用（变异害虫不适用）。引擎资格基准＝武器面板原始伤害：若攻方有伤害加成（如 dmg_add）使实际造伤达到 3，资格仍按面板原值判——更贴字面读法按改后值，引擎未实现，本登记为保守口径并如实披露。"
+    },
+    {
+      "id": "gellerpox-infected:daemonic",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Daemonic",
+        "name_zh": "恶魔",
+        "anchor": "kt_data/official/gellerpox-infected.txt:94"
+      },
+      "text_en": "Daemonic: Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "gellerpox-infected:glitchling"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "ambiguity": true,
+      "notes": "仅啼灵持有。两读：读法a（本登记）——附录把 Piercing Crits 定义为穿刺节内的变体、同一“穿刺”规则，穿暴同步无视（引擎键同时归零两者；饱和照常、掩体豁免照留）；读法b——武器词条上 “Piercing Crits x” 是独立命名的规则串，“the Piercing weapon rule”按同名读则只影响 Piercing x、不影响 Piercing Crits x。对“穿刺+穿暴”并存的武器两读等价，仅对“只有穿暴”的武器（如热射齐射枪）有差；全库口径待统一（deathwatch:storm-shield 同采读法a，fellgor:chaos-sigil 同）。"
+    },
+    {
+      "id": "gellerpox-infected:gellercaust-masks",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Gellercaust Masks",
+        "name_zh": "盖勒腐蚀面具",
+        "anchor": "kt_data/official/gellerpox-infected.txt:142"
+      },
+      "text_en": "Gellercaust Masks: Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "gellerpox-infected:mutant"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算暴伤时",
+      "notes": "仅变种人持有。原文＝每颗暴伤骰可选改按普伤结算，守方只在暴伤高于普伤时才会改（暴伤不高于普伤的武器等同没开）。引擎暂未实现守方取优：crit_damage_as_normal 无条件执行，暴伤低于普伤的武器会被反向抬高（如熔枪 6/3 暴伤被抬到 6），待程序修复。复现：python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def gi:mutant --order engage --cover none --range 6 → 常驻原始期望 15.57（裸面板 14.77，守方承伤被反向放大）；对照 --def gi:glitchling（无面具）常驻 13.87 不受影响。"
+    },
+    {
+      "id": "gellerpox-infected:nightmare-hulk-light-cover",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Nightmare Hulks",
+        "name_zh": "噩梦巨物",
+        "anchor": "kt_data/official/gellerpox-infected.txt:294"
+      },
+      "text_en": "Whenever your opponent is selecting a valid target, friendly GELLERPOX INFECTED NIGHTMARE HULK operatives cannot use Light terrain for cover. While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "NIGHTMARE HULK"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "减益型条款：噩梦巨物隐蔽命令下不能借轻型地形作掩体——按原文可因此被选中（若可见），且不剥其掩体豁免（若有）；重型地形掩护不受影响。程序层缺口：当前 legality_check 不消费本条（affects: legality 只列不算），隐蔽+轻掩体的巨物仍按核心规则判不可选，比原文过严，待程序增补（词表亦无“不能借某类地形作掩体（选目标层）”的键）。"
+    },
+    {
+      "id": "gellerpox-infected:small-conceal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Small",
+        "name_zh": "小型",
+        "anchor": "kt_data/official/gellerpox-infected.txt:96"
+      },
+      "text_en": "Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2”.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "gellerpox-infected:glitchling"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "可选目标合法性：啼灵隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其2寸内例外。合法性层只列不算。Small 第一句（只能用数据卡武器/不能执行独特行动）为选型行动层。"
+    },
+    {
+      "id": "gellerpox-infected:plagueridden-determination",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PLAGUERIDDEN DETERMINATION",
+        "name_zh": "疫然决然",
+        "anchor": "kt_data/official/gellerpox-infected.txt:379"
+      },
+      "text_en": "Whenever an operative is shooting a friendly GELLERPOX INFECTED operative (excluding MUTOID VERMIN) that has an Engage order, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "gellerpox-infected:vulgrar-thrice-cursed",
+          "gellerpox-infected:bloatspawn",
+          "gellerpox-infected:fleshscreamer",
+          "gellerpox-infected:lumberghast",
+          "gellerpox-infected:mutant",
+          "gellerpox-infected:glitchling"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "engage"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "重投一颗失败的防御骰（掩体豁免不可重投——引擎口径）。变异害虫不适用（原文排除）；applies 按非害虫特工的精确 id 列出。CP 费用官方PDF未印＝核心规则默认1CP。"
+    },
+    {
+      "id": "gellerpox-infected:revolting-technology",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "REVOLTING TECHNOLOGY",
+        "name_zh": "恶心科技",
+        "anchor": "kt_data/official/gellerpox-infected.txt:429"
+      },
+      "text_en": "Use this firefight ploy when an enemy operative is shooting a friendly GELLERPOX INFECTED operative. That operative’s ranged weapons have the Hot weapon rule until the end of that sequence; if the weapon already has that weapon rule, when your opponent rolls one D6 for that weapon rule, you can add or subtract 1 from the result. Note that for the latter you can see the result of your opponent’s roll for the Hot weapon rule before deciding to use this ploy.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "GELLERPOX INFECTED"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击时（掷攻击骰后可对已有过热的掷骰±1）",
+      "notes": "词表无“给武器加过热（Hot）/改过热掷骰”键，只列不算：敌方射手的远程武器该序列获过热（射击序列后掷D6判定过热后果，附录条款，受害主体是敌方射手）；若其武器本已带过热，可对那颗D6掷骰±1（可看结果再决定是否开动本计谋）。引擎不结算过热。"
+    },
+    {
+      "id": "gellerpox-infected:plague-bellows",
+      "source": {
+        "type": "equipment",
+        "name_en": "PLAGUE BELLOWS",
+        "name_zh": "瘟疫风箱",
+        "anchor": "kt_data/official/gellerpox-infected.txt:480"
+      },
+      "text_en": "Whenever an operative is shooting a friendly GELLERPOX INFECTED NIGHTMARE HULK operative that’s more than 6\" from it, you can retain one of your defence dice results of 3 as a normal success instead of discarding it.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "NIGHTMARE HULK"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 6
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "plague-bellows",
+        "prompt": "是否选派了〈瘟疫风箱〉？"
+      },
+      "timing": "被6寸外射击掷防御骰时",
+      "notes": "词表无“把某个失败面留成普成”键，只列不算：噩梦巨物被6寸外（more than 6\"＝range_gt 6）射击时，可把一颗掷3的防御骰按普成保留（不弃）——等于多一颗成功、可与豁免改善等其他条款叠加。原文为勘误改写版（官方现行）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "TECHNO-CURSE — Screaming Rustspikes",
+      "why": "科技诅咒症状（近战分支）：敌对己方近战/反击时每弃一颗失败攻骰受1伤（对刀不验收）；感染范围＝任一非害虫感染者的控制范围"
+    },
+    {
+      "name_en": "TECHNO-CURSE — Viral Vox-static",
+      "why": "科技诅咒症状（APL 分支）：感染范围内敌特工APL不能加成并移除正加成（APL 层）；感染范围＝非害虫感染者3寸内或啼灵4寸内"
+    },
+    {
+      "name_en": "Spread the Glorious Gifts",
+      "why": "沃格尔每场一次战略诡计：其控制的标识获科技诅咒标记，控制范围内敌特工受所选诅咒症状＋追加效果（锈蚀尖刺症状改2伤/病毒静电激活时APL−1）（标识/状态层）"
+    },
+    {
+      "name_en": "Tentacled Grasp",
+      "why": "臃肿魔物：控制范围内敌特工撤退前掷D6（臥8血以下+1），4+ 则取消该撤退且AP不退（行动限制层）"
+    },
+    {
+      "name_en": "NIGHTMARE HULKS（第2段）",
+      "why": "噩梦巨物不能执行独特行动；拾取标识与任务行动加1AP（沃格尔除外，排除破门/开舱；勘误版；行动层）"
+    },
+    {
+      "name_en": "MUTOID VERMIN（阵营规则）",
+      "why": "害虫只能执行冲锋/冲刺/撤退/近战/重新部署/射击、只能用数据卡武器、撤退省1AP、不控标识不计胜负条件、可被穿过等（任务/行动层）"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "消耗后须再激活另一名指定类别友军（激活顺序层）"
+    },
+    {
+      "name_en": "Horrifying Shrieking",
+      "why": "血肉尖啸者3寸内敌特工拾取标识与任务行动加1AP；标识控制判定敌合计APL视作−1（APL/行动层）"
+    },
+    {
+      "name_en": "Spiked Charger",
+      "why": "蹒跚虫魔冲锋移动结束时对控制范围每个敌特工掷D3直伤（移动直伤）"
+    },
+    {
+      "name_en": "Swipe",
+      "why": "横扫档近战免费近战链（每敌每激活一次）（对刀不验收）"
+    },
+    {
+      "name_en": "Feast",
+      "why": "诅咒螨近战武器词条：对受伤者攻击+1且获致命5+（对刀不验收）"
+    },
+    {
+      "name_en": "*Engineered",
+      "why": "沃格尔融合武器（近战）战前选派至多两项改造：普伤+1/暴伤+1/均衡/残暴/致命5+/撕裂（对刀不验收）"
+    },
+    {
+      "name_en": "Caustic Demise",
+      "why": "烂泥蛆失能时2寸内可见敌各掷D6（4+受1伤）（死亡触发）"
+    },
+    {
+      "name_en": "PUTRESCENT DEMISE",
+      "why": "交火计谋：非害虫特工失能时2寸内可见敌各受1伤（噩梦巨物改D3伤）（死亡触发直伤）"
+    },
+    {
+      "name_en": "FRIGHTENING ONSLAUGHT",
+      "why": "交火计谋：噩梦巨物近战后免费再近战（可换目标）（近战链）"
+    },
+    {
+      "name_en": "BARGE",
+      "why": "交火计谋：该激活/反应内可穿过敌特工与进入其控制范围、可在敌控制范围内冲锋/重新部署（移动层）"
+    },
+    {
+      "name_en": "RUST EMANATIONS",
+      "why": "战略计谋：非害虫特工近战/反击时对方不能把掷3留成成功（对刀不验收；勘误版）"
+    },
+    {
+      "name_en": "BLESSINGS OF INFECTION",
+      "why": "战略计谋：近战/反击攻击骰掷3+失败救1颗留普成，或掷3+成功弃1失败把1普成升暴（对刀不验收；勘误版）"
+    },
+    {
+      "name_en": "DRAWN TO THE HUM",
+      "why": "战略计谋：重新部署/冲锋时移动+1寸且须收在所选标识2寸内（移动层）"
+    },
+    {
+      "name_en": "MUTATED SYMPTOMS",
+      "why": "装备：每场一次、激活己方特工时为其追加另一项科技诅咒至转折点结束（状态层；程序只建模单一战前诅咒，见 barrelwarp 条目 notes）"
+    },
+    {
+      "name_en": "MUTOID VERMIN（装备）",
+      "why": "装备：展示后加入4名变异害虫（组建层；勘误：每场至多选两次）"
+    },
+    {
+      "name_en": "POLLUTED STOCKPILE",
+      "why": "装备：掷2D6（7+）移除对方一件已选装备（组建层）"
+    }
+  ]
+}
