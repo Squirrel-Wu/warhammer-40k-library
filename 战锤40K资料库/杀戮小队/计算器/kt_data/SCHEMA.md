@@ -234,3 +234,38 @@ python3 -I fetch_site.py [--slugs a,b] [--force]
 
 - `--slugs`：只抓指定小队（索引仍覆盖名录页全部 50 支，未选中的 status=`not_selected`）；
 - `--force`：目标文件已存在也重新联网抓取并覆盖。
+
+---
+
+## 六、规范数据集与官方覆盖层（kt-override/1）
+
+`merge_data.py` 把 `site/**` 与 `wahapedia/**` 合并为规范数据集 `kt_data/teams/<slug>.json`（`source: "merged"`，字段形状沿用 `kt-team/1`），另产 `kt_data/index.json`（短 ID 索引）与 `kt_data/universal.json`。数据优先级：
+
+**官方原文 > 两源一致 > site > wahapedia**
+
+即：两源一致的常规字段直接采用；两源分歧按核对裁定（`_crosscheck.json`，裁定表在 `crosscheck.py`）处理；本地官方存档与两源冲突（版次滞后或两源同缺/同错）时，走**官方覆盖层**人工写官方原文进数据集。
+
+### 覆盖层文件 `kt_data/_overrides/<slug>.json`
+
+```json
+{
+  "schema_version": "kt-override/1",
+  "team": "warpcoven",
+  "items": [
+    {"path": "faction_rules[0].text.en",
+     "official_text": "…官方原文逐字…",
+     "source": "下载PDF_2026-11/wcw2026_kt_update.txt:410-416",
+     "note": "改动说明（含目标条目核对面）"},
+    {"path": "operatives[2].abilities", "op": "append",
+     "entry": {"name": {"en": "…", "zh": null}, "kind": "ability",
+               "ap_cost": null, "text": {"en": "…", "zh": null}},
+     "source": "…:行号", "note": "…"}
+  ]
+}
+```
+
+- `path`：规范数据集内的 JSON 路径（`a.b[0].c` 形式）。**无 `op` 即"替换"**：把 `official_text` 写入该字段（当前仅用于 `*.text.en`；zh、en_wahapedia 不动）；**`op: "append"`** 把完整 `entry`（与数据集内条目同形状）追加到该数组末尾。
+- `source`：官方存档文件＋行号，逐字依据；`note`：改动说明。目标为特工时，note 里必须写 `name.en=XXX` 供核对。
+- **应用前校验**（`merge_data.py`）：`schema_version`/`team` 必须匹配；路径必须可解析到节点；`operatives[N]`… 路径按 note 里的 `name.en=XXX` 核对该特工名——对不上直接报错中止，不做猜测。
+- **应用痕迹**：队 JSON 顶层 `notes` 追加一条"官方覆盖：<path> 取自 <source>；原两源文本为 …"（替换类附原 site/wahapedia 文本，追加类附条目名）；`provenance.overrides` 列出所用覆盖层文件名。
+- 覆盖条目**不进** `conflicts`（conflicts 只登记两源分歧无法裁定项）；追加的能力不是特工/武器，不进 `index.json`。

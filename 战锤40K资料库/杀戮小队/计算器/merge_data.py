@@ -4,11 +4,12 @@
 
 输入：  kt_data/site/teams/*.json、kt_data/wahapedia/teams/*.json（只读）
         kt_data/_crosscheck.json（crosscheck.py 的产物，含数值/规则分歧的裁定）
+        kt_data/_overrides/<slug>.json（官方覆盖层，kt-override/1，只读；没有就跳过）
 输出：  kt_data/teams/<slug>.json   规范数据集（schema kt-team/1，source=merged）
         kt_data/index.json          短 ID 索引（teams/operatives/weapons）
         kt_data/universal.json      通用装备（以 site 版为准，补 provenance）
 
-合并口径：
+合并口径（数据优先级：官方原文 > 两源一致 > site > wahapedia）：
 - 数值与规则：两源一致就取 site；不一致取 _crosscheck.json 里的裁定值，并在该
   特工/武器的 notes 写“两源分歧：site＝…／wahapedia＝…／依据＝…”；无法裁定的
   （ruling.action=conflict）该值置 null 并进队顶层 conflicts 列表。
@@ -16,6 +17,8 @@
   text.en_wahapedia 并在 notes 标明。wahapedia 缺文（null）不算不一致。
 - ap_cost 取非空的一侧（site 常把独特动作的 AP 费用漏成空）；两边都非空且
   不相等才记进 conflicts。
+- 官方覆盖层（见 kt_data/SCHEMA.md“官方覆盖层（kt-override/1）”一节）：合并后
+  应用，替换/追加官方原文；队 notes 记“官方覆盖：…”痕迹，provenance 记 overrides。
 - operatives[].id＝<slug>:<小写短名>（英文名各词按字母数字分词、连字符连接、
   去掉与队名重复的前缀词）；site_id＝site 源 id（slug:序号）；ordinal 保留。
 - base 等单边字段：哪边有就取哪边（两源 base 均有值且一致）。
@@ -25,7 +28,9 @@
 配对逻辑复用 crosscheck.py（同一把尺子），保证与核对报告一致。
 """
 
+import copy
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -42,6 +47,7 @@ OUT_TEAMS = DATA / "teams"
 OUT_INDEX = DATA / "index.json"
 OUT_UNI = DATA / "universal.json"
 XCHECK = DATA / "_crosscheck.json"
+OVERRIDES_DIR = DATA / "_overrides"
 
 PARSER = "merge_data.py/1"
 
@@ -228,6 +234,107 @@ def merge_text(site_text, waha_text, notes, ruled_side=None):
 def provenance_pick(src):
     keys = ["url", "fetched", "sha256_html", "html_bytes", "parser"]
     return {k: src.get(k) for k in keys}
+
+
+# ---------------------------------------------------------------------------
+# 官方覆盖层（kt-override/1）—— 官方原文 > 两源一致 > site > wahapedia
+# ---------------------------------------------------------------------------
+
+def parse_path(path):
+    """'operatives[2].abilities' -> ['operatives', 2, 'abilities']。"""
+    keys = []
+    for seg in path.split("."):
+        m = re.fullmatch(r"([A-Za-z_][A-Za-z0-9_]*)((?:\[\d+\])*)", seg)
+        if not m:
+            raise SystemExit("覆盖路径段无法解析: %r（完整路径 %r）" % (seg, path))
+        keys.append(m.group(1))
+        for ix in re.findall(r"\[(\d+)\]", m.group(2)):
+            keys.append(int(ix))
+    return keys
+
+
+def resolve_node(team, keys, path):
+    node = team
+    walked = []
+    for k in keys:
+        walked.append(k)
+        if isinstance(k, int):
+            if not isinstance(node, list) or k >= len(node):
+                raise SystemExit("官方覆盖路径越界/非数组: %r（走到 %r）"
+                                 % (path, walked))
+            node = node[k]
+        else:
+            if not isinstance(node, dict) or k not in node:
+                raise SystemExit("官方覆盖路径无法解析: %r（缺键 %r）"
+                                 % (path, walked))
+            node = node[k]
+    return node
+
+
+def check_operative_name(team, keys, path, item):
+    """path 覆盖 operatives[N]… 时，用 item note 里的 name.en=XXX 核对该特工名；
+    对不上就停下报错，不做猜测。"""
+    m = re.search(r"name\.en=(.+?)(?:（|\(|。|；|$)", item.get("note") or "")
+    if m is None or keys[0] != "operatives" or not isinstance(keys[1], int):
+        return
+    expected = m.group(1).strip()
+    op = team["operatives"][keys[1]]
+    if op["name"]["en"] != expected:
+        raise SystemExit(
+            "官方覆盖目标特工名不符：%s 期望 name.en=%s，实际 %s（%s）——中止，不猜测"
+            % (path, expected, op["name"]["en"], op.get("id")))
+
+
+def apply_overrides(team, slug):
+    """应用 kt_data/_overrides/<slug>.json（存在才应用）。替换/追加，队 notes 记
+    痕迹，provenance.overrides 记文件名。"""
+    ofile = OVERRIDES_DIR / ("%s.json" % slug)
+    if not ofile.exists():
+        return
+    ov = json.loads(ofile.read_text(encoding="utf-8"))
+    if ov.get("schema_version") != "kt-override/1":
+        raise SystemExit("%s: schema_version 不是 kt-override/1" % ofile.name)
+    if ov.get("team") != slug:
+        raise SystemExit("%s: team=%r 与文件名 %s 不符"
+                         % (ofile.name, ov.get("team"), slug))
+    for item in (ov.get("items") or []):
+        path = item["path"]
+        keys = parse_path(path)
+        op = item.get("op")
+        source = item.get("source") or "(未注明来源)"
+        item_note = item.get("note") or ""
+        check_operative_name(team, keys, path, item)
+        if op == "append":
+            arr = resolve_node(team, keys, path)
+            if not isinstance(arr, list):
+                raise SystemExit("官方覆盖 append 目标不是数组: %r" % path)
+            entry = copy.deepcopy(item["entry"])
+            arr.append(entry)
+            team["notes"].append(
+                "官方覆盖：%s 追加条目 %s，取自 %s；%s"
+                % (path, entry.get("name", {}).get("en"), source, item_note))
+        elif op is None:
+            # 替换：最后一段是字段名（当前仅 *.text.en），其余为定位
+            parent = resolve_node(team, keys[:-1], path)
+            field = keys[-1]
+            if not isinstance(parent, dict):
+                raise SystemExit("官方覆盖替换目标的父节点不是对象: %r" % path)
+            old = parent.get(field)
+            old_w = parent.get("en_wahapedia")
+            if not isinstance(item.get("official_text"), str):
+                raise SystemExit("官方覆盖缺少 official_text（字符串）: %r" % path)
+            parent[field] = item["official_text"]
+            team["notes"].append(
+                "官方覆盖：%s 取自 %s；原两源文本为 site＝%s／wahapedia＝%s；%s"
+                % (path, source, json.dumps(old, ensure_ascii=False),
+                   json.dumps(old_w, ensure_ascii=False)
+                   if old_w is not None else "（无 en_wahapedia，两源一致或 waha 缺文）",
+                   item_note))
+        else:
+            raise SystemExit("官方覆盖 op 不支持: %r（%s）" % (op, path))
+    ov_list = team["provenance"].setdefault("overrides", [])
+    if ofile.name not in ov_list:
+        ov_list.append(ofile.name)
 
 
 # ---------------------------------------------------------------------------
@@ -552,6 +659,7 @@ class TeamMerger:
         if self.conflicts:
             team["conflicts"] = self.conflicts
         team["notes"] = self.team_notes
+        apply_overrides(team, slug)
         return team
 
 

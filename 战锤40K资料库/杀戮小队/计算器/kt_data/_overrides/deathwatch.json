@@ -1,0 +1,12 @@
+{
+ "schema_version": "kt-override/1",
+ "team": "deathwatch",
+ "items": [
+  {
+   "path": "ploys.firefight[0].text.en",
+   "official_text": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the CHAOS or IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+   "source": "下载PDF_2026-11/wcw2026_kt_update.txt:214-224",
+   "note": "SUFFER NOT THE ALIEN（勿容异形）：11月WCW板重写。触发条件由“无IMPERIUM关键字”收紧为“无CHAOS或IMPERIUM关键字”（对混沌目标不再可开），效果句改写为不懈/无情表述。原数据集文本（=站点源）触发缺“CHAOS or”；Wahapedia源效果句已是新文本但触发条件同样缺“CHAOS or”——两源同时滞后。"
+  }
+ ]
+}

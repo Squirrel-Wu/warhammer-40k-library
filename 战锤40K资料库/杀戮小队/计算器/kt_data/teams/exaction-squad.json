@@ -17,7 +17,10 @@
    "sha256_html": "5063a4971d856e814e7101e894f9ffedeeeee36d37fcdbd34e817dfe2e3e832d",
    "html_bytes": 245146,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "exaction-squad.json"
+  ]
  },
  "name": {
   "en": "Exaction Squad",
@@ -187,6 +190,18 @@
      "notes": [
       "仅 site 有此条目（wahapedia 缺），未跨源比对。"
      ]
+    },
+    {
+     "name": {
+      "en": "Nuncio-aquila",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "• Whenever an enemy operative is within 3\" of your Nuncio-aquila marker (or this operative if your Nuncio-aquila marker isn’t in the killzone), your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.\n• Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of your Nuncio-aquila marker (or this operative if your Nuncio-aquila marker isn’t in the killzone). Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+      "zh": null
+     }
     }
    ],
    "notes": [
@@ -401,6 +416,18 @@
      "notes": [
       "ap_cost 两源不一致：site 空，取 wahapedia＝1AP。"
      ]
+    },
+    {
+     "name": {
+      "en": "Medic!",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "The first time during each turning point that another friendly EXACTION SQUAD operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+      "zh": null
+     }
     }
    ]
   },
@@ -1637,6 +1664,8 @@
  ],
  "faq": [],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 2 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 2 处分歧。",
+  "官方覆盖：operatives[2].abilities 追加条目 Medic!，取自 下载PDF_2026-10/exaction_online_rules_jun26.txt:48-54；目标特工 name.en=Arbites Chirurgant（operatives[2]）。官方有、数据集无：Medic!（军医）规则整条缺失，站点与Wahapedia两源同缺（Chirurgant 名下两源都只有 MEDIKIT 行动）。text.en 逐字取自官方整合册正文；官方册自带的 PREVIOUS ERRATAS 引文作“can then immediately perform”，正文无 then，语义同。zh 缺译文按 SCHEMA 置 null。",
+  "官方覆盖：operatives[0].abilities 追加条目 Nuncio-aquila，取自 下载PDF_2026-10/exaction_online_rules_jun26.txt:24-35；目标特工 name.en=Arbites Proctor-exactant（operatives[0]）。官方有、数据集无：Nuncio-aquila（传令鹰徽）规则缺失。站点源无此条；Wahapedia源有但被合并层丢弃（且其文本把 DEPLOY NUNCIO-AQUILA 0AP 动作并入本条——官方为独立条目，数据集已有该独立 unique_action，本条只补规则本体，两条合读与官方一致）。text.en 逐字取自官方整合册正文（保留•列表）。zh 缺译文按 SCHEMA 置 null。"
  ]
 }

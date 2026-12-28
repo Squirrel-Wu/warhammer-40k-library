@@ -17,7 +17,10 @@
    "sha256_html": "b10a348d5d783d899fb07ae1bf1026b032cfbbb8f9ad628b088c2fb9aaac9470",
    "html_bytes": 247617,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "deathwatch.json"
+  ]
  },
  "name": {
   "en": "Deathwatch",
@@ -1269,7 +1272,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. Until the end of that sequence, that friendly operative’s weapons have the Ceaseless weapon rule, or Relentless instead if the enemy operative also doesn’t have the CHAOS keyword.",
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the CHAOS or IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
      "zh": "在为一名己方死亡守望特工掷攻击骰后，若该特工正在对一名不具有帝国关键字的特工进行射击、近战或反击，则使用此交战计谋。直到该序列结束，该己方特工的武器具有无休武器规则；若该敌方特工也不具有混沌关键字，则改为具有毫不留情武器规则。",
      "en_wahapedia": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead."
     },
@@ -1453,6 +1456,7 @@
  ],
  "faq": [],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 7／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 7／条目 0 处分歧。",
+  "官方覆盖：ploys.firefight[0].text.en 取自 下载PDF_2026-11/wcw2026_kt_update.txt:214-224；原两源文本为 site＝\"Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. Until the end of that sequence, that friendly operative’s weapons have the Ceaseless weapon rule, or Relentless instead if the enemy operative also doesn’t have the CHAOS keyword.\"／wahapedia＝\"Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.\"；SUFFER NOT THE ALIEN（勿容异形）：11月WCW板重写。触发条件由“无IMPERIUM关键字”收紧为“无CHAOS或IMPERIUM关键字”（对混沌目标不再可开），效果句改写为不懈/无情表述。原数据集文本（=站点源）触发缺“CHAOS or”；Wahapedia源效果句已是新文本但触发条件同样缺“CHAOS or”——两源同时滞后。"
  ]
 }
