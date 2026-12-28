@@ -100,7 +100,8 @@
     "同颗攻击骰造成的追加伤可被守方减/免伤规则作用；毁灭 X 的伤害不算追加伤、不可被减/免（core_rules_update_log_20261202.txt RULES COMMENTARY）——引擎 dmg_reduce 不作用于毁灭的口径与官方一致。",
     "不掷而直留为成功的骰（掩体豁免、精准）不可重投、也没有点数结果；一颗骰只能被保留一次，明写改变保留结果的规则（如严酷）才可在保留后再改（core_rules_update_log_20261202.txt RULES COMMENTARY）。",
     "不能借规则使对手重投一颗已重投过的骰（core_rules_update_log_20261202.txt RULES COMMENTARY）——引擎按每颗骰最多重投一次合并建模。",
-    "阻挡地形只在瞄准线于触及特工底座之前穿过它时才算 intervening（core_rules_update_log_20261202.txt RULES COMMENTARY November '26）——几何判定，场景层处理。"
+    "阻挡地形只在瞄准线于触及特工底座之前穿过它时才算 intervening（core_rules_update_log_20261202.txt RULES COMMENTARY November '26）——几何判定，场景层处理。",
+    "免费行动计入正常行动次数（核心规则免费行动条款，core_rules_wahapedia_2026-12-25.txt:233-234）：\"The operative would still count as performing the action for all other rules purposes. For example, if it performed the action during its activation, it wouldn’t be able to perform it again during that activation. If an operative performs a free action outside of their activation, it does not prevent them from performing that action during their activation, or vice versa.\"——激活内的免费射击等行动就是该特工本激活的那一次相应行动，不增加各队阵营条款的射击次数（本激活已执行过则不能再执行）；激活外的免费行动与激活内互不影响。"
   ],
   "not_for_shooting": [
     {"name_en": "Vantage — moving across obstructions", "why": "被敌方特工或其他地形挡住时可在制高点地形上绕行而不落下（killzones 186 行），只影响移动"}

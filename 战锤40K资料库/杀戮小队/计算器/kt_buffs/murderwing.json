@@ -1,0 +1,524 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "murderwing",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly MURDERWING operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol must be selected for at least one of them.",
+    "anchor": "kt_data/teams/murderwing.json#/faction_rules/2",
+    "weapon_applies": {
+      "weapon_kind": "any",
+      "weapon_name_any": [
+        "bolt pistol"
+      ],
+      "weapon_name_none": null,
+      "weapon_rule_any": null,
+      "weapon_source": null
+    },
+    "note": "Astartes 双射：两次射击中至少一发必须选爆矢手枪。weapon_applies 只列豁免武器（爆矢手枪，照数据卡面板名），所选武器不是爆矢手枪时按 1 次算并在表头注明（混射两种武器时每段各按 1 次算，与原文一致）。数据集此条经官方覆盖修正（首段导语换为官方 ASTARTES 卡导语）。"
+  },
+  "entries": [
+    {
+      "id": "murderwing:cull-the-weak",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CULL THE WEAK",
+        "name_zh": "捕杀弱者",
+        "anchor": "kt_data/teams/murderwing.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly MURDERWING operative is shooting or fighting, its weapons have the Punishing weapon rule if any of the following are true for the operative that friendly operative is shooting or fighting against: It’s at least 2\" lower than that friendly operative. Its APL stat is less than normal. It was wounded at the start of the activation / counteraction.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_lower_by_min",
+              "v": 2
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "punishing"
+            ]
+          },
+          "note": "目标比射手至少低 2 寸"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_apl_below_normal",
+              "prompt": "目标的行动点数上限是否低于正常值（如被啸叫/震耳呼嚎/可怕肢解减过且尚未恢复）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "punishing"
+            ]
+          },
+          "note": "目标 APL 低于正常值（前置来源见 setup）"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_wounded_at_activation_start",
+              "prompt": "目标在本次激活／反制开始时是否已受伤（重创）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "punishing"
+            ]
+          },
+          "note": "目标在激活／反制开始时已受伤"
+        }
+      ],
+      "setup": [
+        "murderwing:shriek",
+        "murderwing:vox-cry"
+      ],
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "三条件为或，用互斥变体表达（效果相同，任一命中即惩戒），都不成立则无效果。setup 只服务『APL 低于正常值』分支（啸叫/震耳呼嚎都能造成 APL−1，另有可怕肢解等来源未单列）；APL 是否低于正常值以问句裁决。近战分支不建模。"
+    },
+    {
+      "id": "murderwing:predators-above",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PREDATORS ABOVE",
+        "name_zh": "高空掠食者",
+        "anchor": "kt_data/teams/murderwing.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly MURDERWING operative is at least 2\" higher than the killzone floor, its weapons have the Balanced weapon rule. Whenever a friendly MURDERWING operative does a BOOST, its weapons have the Balanced weapon rule until the end of that activation.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "attacker_2_above_floor",
+              "prompt": "射手是否比杀戮区地面高出至少 2 寸？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "射手高于地面至少 2 寸"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "did_boost_this_activation",
+              "prompt": "射手本次激活是否进行过推进（BOOST）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "射手本激活推进过：均衡至该激活结束"
+        }
+      ],
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作掷攻击骰时",
+      "notes": "两条件为或（互斥变体，效果相同），都不成立则无效果。BOOST 分支原文写明持续到该激活结束，比计谋的转折点窗口更短，簿记由调用方把握。均衡＝重投一颗攻击骰。"
+    },
+    {
+      "id": "murderwing:thrill-of-flight",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Thrill of Flight",
+        "name_zh": "翱翔之悦",
+        "anchor": "kt_data/teams/murderwing.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever this operative does a BOOST during its activation: You can remove any changes to its APL stat. You can ignore any changes to its stats from being injured (including its weapons’ stats) until the end of the activation",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "murderwing:raptor"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "did_boost_this_activation",
+          "prompt": "猛禽本次激活是否进行过推进（BOOST）？"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "duration": "activation",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每激活至多一次推进）"
+      },
+      "timing": "推进后执行射击动作、确定命中阈值时",
+      "notes": "忽略因重创产生的属性变化：核心口径为命中值恶化 1，引擎 ignore_injured 覆盖（含武器命中属性）；原文 until the end of the activation → duration activation；移除 APL 改动不建模。原文句末无句号，照数据集逐字保留。"
+    },
+    {
+      "id": "murderwing:shriek",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SHRIEK",
+        "name_zh": "啸叫",
+        "anchor": "kt_data/teams/murderwing.json#/operatives/6/abilities/1"
+      },
+      "text_en": "Select one enemy operative that’s visible to and within 6\" of this operative. Alternatively, select one enemy operative within this operative’s BOOST ZONE (at which point this becomes a BOOST action). If enemy operatives are within control range of this operative, you cannot select an enemy operative that isn’t. Inflict D3 damage on the selected operative and subtract 1 from its APL stat until the end of its next activation. This operative cannot perform this action while it has a Conceal order. If you’re selecting an enemy operative within this operative’s BOOST ZONE, this operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "murderwing:shrieker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（每次激活至多一次独特行动）"
+      },
+      "timing": "啸叫者执行啸叫独特行动时",
+      "notes": "前置动作条目：目标 APL−1 直到其下次激活结束，使其『APL 低于正常值』成立，供捕杀弱者（murderwing:cull-the-weak）变体使用。D3 直接伤害不在射击序列，不建模；不能在隐蔽命令下执行；BOOST 区域分支的几何由场景判断。"
+    },
+    {
+      "id": "murderwing:vox-cry",
+      "source": {
+        "type": "equipment",
+        "name_en": "VOX-CASTERS",
+        "name_zh": "扩声器",
+        "anchor": "kt_data/teams/murderwing.json#/equipment/faction/3"
+      },
+      "text_en": "Friendly MURDERWING operatives can perform the following unique action: VOX-CRY 1AP Each enemy operative within 2\" of this operative takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, subtract 1 from its APL stat until the end of its next activation. An operative cannot perform this action while it has a Conceal order.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "VOX-CASTERS",
+        "prompt": "是否选派了〈扩声器〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（每次激活至多一次独特行动）"
+      },
+      "timing": "执行震耳呼嚎独特行动时",
+      "notes": "前置动作条目：2 寸内每名敌军掷 D6 做 3+ 震荡测试（2/3 概率）APL−1 直到其下次激活结束，使其『APL 低于正常值』成立，供捕杀弱者（murderwing:cull-the-weak）变体使用；APL 数值本身不建模（ENGINE 不支持清单）。不能在隐蔽命令下执行。"
+    },
+    {
+      "id": "murderwing:wings-of-darkness",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "WINGS OF DARKNESS",
+        "name_zh": "黑暗翼群",
+        "anchor": "kt_data/teams/murderwing.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when a friendly MURDERWING operative is performing the Fall Back or Reposition action, when it does a BOOST. That operative can be set up an additional 3\" away during that BOOST (adding this to the permitted move distance), but it cannot perform the Shoot, Fight or Carving Blow (see DEPREDATOR operative) action until the next turning point. You cannot use this ploy during the first turning point.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "该特工推进（BOOST）时启用，射击禁令持续到下一转折点",
+      "notes": "登记射击禁令：用了本计谋的特工在下一转折点前不能执行射击行动（合法性层，程序应拦截其射击）；BOOST 额外 3\" 距离属移动层不建模；第一转折点不能用。官方问答：次元爪从亚空间落位的激活内不能用它突破 4\" 移动限制（答 No）。"
+    },
+    {
+      "id": "murderwing:nightmare-on-high",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "NIGHTMARE ON HIGH",
+        "name_zh": "高处梦魇",
+        "anchor": "kt_data/teams/murderwing.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly MURDERWING operative that’s at least 2\" higher than the killzone floor, or that did a BOOST during this turning point, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_2_above_floor",
+              "prompt": "被射击的特工是否比杀戮区地面高出至少 2 寸？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "被射击特工高于地面至少 2 寸"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_boosted_this_tp",
+              "prompt": "被射击的特工在本转折点是否进行过推进（BOOST）？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "被射击特工本转折点推进过"
+        }
+      ],
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "两条件为或（互斥变体，效果相同），都不成立则无效果。"
+    },
+    {
+      "id": "murderwing:boon-of-damnation-ignore",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Boons of Damnation",
+        "name_zh": "诅咒恩惠",
+        "anchor": "kt_data/teams/murderwing.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Boons of Damnation are as follows (resolved with a D6 roll, see opposite): When an attack dice inflicts damage of 3 or more on this operative, you can ignore an amount of damage equal to this operative’s Damnation points. When this operative is fighting or retaliating and you strike with an attack dice, you can inflict an amount of additional damage equal to this operative’s Damnation points.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "murderwing:chaos-lord"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "damnation_points",
+          "min": 1,
+          "prompt": "混沌领主当前有多少诅咒点数（Damnation points，战斗开始时 1 点，每次尝试成功 +1）？"
+        },
+        {
+          "k": "custom",
+          "name": "this_die_dmg_ge_3",
+          "prompt": "该攻击骰造成的伤害是否 ≥3（普伤或暴伤，按武器面板）？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个行动一次（且须先掷 D6 尝试：结果高于点数才结算）"
+      },
+      "timing": "被一颗攻击骰打中结算伤害时",
+      "notes": "恩惠一（射击分支）：任一攻击骰造伤 ≥3 时可忽略等同于当前诅咒点数的伤害量——忽略量随点数动态变化，词表 dmg_reduce 的 amount 为定值，无法表达，只列不算；尝试规则（Path to Damnation）：掷 D6 与点数比较，更高→结算且 +1 点、相等→不结算、更低→自伤等同点数且不结算、6 点免掷必成，每行动限尝试一次；成功率＝(6−点数)/6。原文不区分普伤/暴伤，按任意攻击骰伤害 ≥3 读。近战恩惠（打击时追加等同点数的伤害）不建模。"
+    },
+    {
+      "id": "murderwing:slice-the-veil-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Slice the Veil",
+        "name_zh": "割破帷幕",
+        "anchor": "kt_data/teams/murderwing.json#/operatives/8/abilities/0"
+      },
+      "text_en": "When setting up this operative before the battle, you can set it up in the warp instead: place it to one side instead of in the killzone. In the first Firefight phase, when this operative is activated, place one of your Warp markers wholly within your territory, then expend this operative.\nIn the second Firefight phase, when this operative is activated, set it up with an order of your choice in a location it can be placed either wholly within your drop zone, or wholly within your territory contesting your Warp marker. Continue its activation as normal, but during that activation it cannot perform more than two actions and cannot use more than 4\" of move distance. Until the Ready step of the next Strategy phase, this operative is obscured to operatives more than 3\" from it.\nWhenever this operative is in the warp, it cannot be the ready friendly MURDERWING operative for the Malicious Narcissism firefight ploy.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "murderwing:warp-talon"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "veil_conceal_active",
+          "prompt": "次元爪是否已从亚空间落位、且仍处于『直到下一战略阶段就绪步骤』的帷幕期内？"
+        },
+        {
+          "k": "range_gt",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（帷幕期每场一次）"
+      },
+      "timing": "被远于 3 寸的射手射击、判定遮挡时",
+      "notes": "只登记末句帷幕：落位（第二交火阶段激活时）直到下一战略阶段就绪步骤，距其超过 3 寸的特工视其为被遮挡（攻方吃遮挡：弃一颗自选成功、暴成按普成保留）；range_gt 3 严格大于，与原文 more than 3\" 对应。落位激活内的两动作/4\" 限制与亚空间期不计激活属部署层，不建模。官方覆盖：数据集原为旧版『不能为其花费超过 2AP』且缺帷幕句，现行正文以两动作限制＋帷幕句为准（Wahapedia 转录仍为旧版，以官方 PDF 为准）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Jump Pack",
+      "why": "推进（BOOST）是冲锋/后撤/重新部署行动内的移位机制（移动层）；推进触发的射击相关效果已由 predators-above、nightmare-on-high、thrill-of-flight、wings-of-darkness 等条目承载"
+    },
+    {
+      "name_en": "Boost Actions",
+      "why": "只定义推进区域（BOOST ZONE）与每激活一次的推进行动上限；具体数值效果见各条目"
+    },
+    {
+      "name_en": "Astartes（反应条款）",
+      "why": "无论命令皆可反应（反应条款），不在射击序列；双射条款已入 shoot_count"
+    },
+    {
+      "name_en": "Path to Damnation",
+      "why": "诅咒点数的尝试机制（掷 D6 比较、自伤、获取点数、6 点免掷）为资源簿记；恩惠中影响射击的分支已登记为条目"
+    },
+    {
+      "name_en": "Boons of Damnation（近战恩惠）",
+      "why": "只在近战/反击打击时追加等同点数的伤害（近战对刀不建效果）"
+    },
+    {
+      "name_en": "Chaos Champion",
+      "why": "挑战指示物放置＋近战武器的择一武器规则（近战对刀不建效果）；战略诡计的选择层不涉射击"
+    },
+    {
+      "name_en": "Path to Glory",
+      "why": "击杀持挑战指示物的敌军得 1CP（费用经济）"
+    },
+    {
+      "name_en": "Frenzied Attack",
+      "why": "近战中残废前的回光出击（近战对刀不建效果）"
+    },
+    {
+      "name_en": "SNATCH",
+      "why": "推进区域内的掷骰重定位敌方特工（移动层）；官方问答：『不能比初始位置更远』指移除时距离 X 寸则须放在 X 寸内"
+    },
+    {
+      "name_en": "Horrifying Dismemberment",
+      "why": "近战击杀后选 3 寸内另一敌军 APL−1（近战触发；该减益也会使其『APL 低于正常值』成立，为捕杀弱者分支来源之一，簿记由用户）"
+    },
+    {
+      "name_en": "CARVING BLOW",
+      "why": "2 寸内每名特工 2D3 直接伤害，非射击序列；与凌空斩击/尖爪冲锋/双近战的同激活互斥亦不建模"
+    },
+    {
+      "name_en": "Pinned Prey",
+      "why": "掷骰阻止敌军后撤行动（移动限制）"
+    },
+    {
+      "name_en": "STRIKE FROM ABOVE",
+      "why": "推进区域内 2D3+1 直接伤害，非射击序列"
+    },
+    {
+      "name_en": "Modified Vox-casters",
+      "why": "只加敌方拾取标识/任务行动的 AP 花费并改标识控制判定，不进射击序列"
+    },
+    {
+      "name_en": "INSTIL FEAR",
+      "why": "只在近战时对普伤 ≥3 减 1（己方近战减伤，近战对刀不建效果）"
+    },
+    {
+      "name_en": "MALICIOUS NARCISSISM",
+      "why": "推迟激活（激活顺序层）；官方问答：对手连续激活时不产生插入激活机会，该特工转为转折点最后激活；次元爪在亚空间时不能作为其就绪特工（Slice the Veil 联动）"
+    },
+    {
+      "name_en": "MURDEROUS DESCENT",
+      "why": "打断敌方激活并免费冲锋（移动层）"
+    },
+    {
+      "name_en": "LONG FORGOTTEN HONOUR",
+      "why": "近战序列终止并免费后撤 3 寸（近战/移动层）；官方问答：后撤被阻止时 CP 不退"
+    },
+    {
+      "name_en": "BLADEFINS",
+      "why": "凌空斩击 D3+1 直接伤害的推进行动，非射击序列"
+    },
+    {
+      "name_en": "CLAWED ARMOUR",
+      "why": "尖爪冲锋造 1 伤并结束冲锋（近战/移动层）"
+    },
+    {
+      "name_en": "WARP FUEL",
+      "why": "敌方后撤后免费重新部署/冲锋（移动层）"
+    }
+  ]
+}

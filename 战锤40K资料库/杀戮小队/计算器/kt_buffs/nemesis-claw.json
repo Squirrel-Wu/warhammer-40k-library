@@ -6,7 +6,18 @@
     "applies": null,
     "text_en": "During each friendly NEMESIS CLAW operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or scoped bolt pistol must be selected for at least one of them.",
     "anchor": "kt_data/teams/nemesis-claw.json#/faction_rules/0",
-    "note": "至少一次射击必须选爆矢手枪、爆矢枪或带瞄准镜的爆矢手枪；反应条款不在此字段（见 not_for_shooting）。"
+    "weapon_applies": {
+      "weapon_kind": "any",
+      "weapon_name_any": [
+        "bolt pistol",
+        "boltgun",
+        "scoped bolt pistol"
+      ],
+      "weapon_name_none": null,
+      "weapon_rule_any": null,
+      "weapon_source": null
+    },
+    "note": "至少一次射击必须选爆矢手枪、爆矢枪或带瞄准镜的爆矢手枪：weapon_applies 只列这三把豁免武器（照数据卡面板名，含名匹配，爆矢手枪同时也是带瞄准镜的爆矢手枪的子串），所选武器不在其中时按 1 次算并在表头注明（混射两种武器时每段各按 1 次算，与原文一致）；反应条款不在此字段（见 not_for_shooting）。"
   },
   "entries": [
     {

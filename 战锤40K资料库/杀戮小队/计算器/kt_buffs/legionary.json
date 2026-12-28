@@ -1,0 +1,725 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "legionary",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly LEGIONARY operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or tainted bolt pistol must be selected for at least one of them.",
+    "anchor": "kt_data/teams/legionary.json#/faction_rules/1",
+    "weapon_applies": {
+      "weapon_kind": "any",
+      "weapon_name_any": [
+        "bolt pistol",
+        "boltgun",
+        "tainted bolt pistol"
+      ],
+      "weapon_name_none": null,
+      "weapon_rule_any": null,
+      "weapon_source": null
+    },
+    "note": "Astartes 双射：两次射击中至少一发必须选爆矢手枪、爆矢枪或腐化爆矢手枪。weapon_applies 只列这三把豁免武器（照数据卡面板名，含名匹配，爆矢手枪同时也是腐化爆矢手枪的子串，三者并列照抄原文），所选武器不在其中时按 1 次算并在表头注明（混射两种武器时每段各按 1 次算，与原文一致）。反应条款不入此字段（见 not_for_shooting）。"
+  },
+  "entries": [
+    {
+      "id": "legionary:nurgle-disgusting-vigour",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Marks of Chaos — NURGLE (Disgusting Vigour)",
+        "name_zh": "混沌印记：纳垢（秽恶活力）",
+        "anchor": "kt_data/teams/legionary.json#/faction_rules/0"
+      },
+      "text_en": "By making dark pacts with the Ruinous Powers, Legionaries may increase their own might. Yet such bargains rarely come without a cost.\nWhenever you select a LEGIONARY operative for the battle, you must select one of the following keywords for it to have for that battle: KHORNE, NURGLE, SLAANESH, TZEENTCH, UNDIVIDED. Each operative’s keyword can be different, but a BALEFIRE ACOLYTE operative cannot have the KHORNE keyword.\nFriendly LEGIONARY operatives have an additional rule determined by this keyword. In addition, LEGIONARY ploys have additional benefits for operatives with the relevant keyword.\nKHORNE Wrathful Onslaught This operative’s melee weapons have the Severe weapon rule.\nNURGLE Disgusting Vigour Whenever Normal Dmg of 3 or more is inflicted on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.\nSLAANESH Unnatural Agility Add 1\" to this operative’s Move stat.\nTZEENTCH Empyreal Guidance This operative’s ranged weapons have the Severe weapon rule.\nUNDIVIDED Vicious Reavers Whenever this operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, this operative’s weapons have the Ceaseless weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_nurgle",
+          "prompt": "被射击的特工的混沌印记是否选了纳垢（NURGLE）？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、结算伤害时",
+      "notes": "纳垢印记的秽恶活力：每颗普伤 ≥4→≥3 的砍穿骰掷一颗 D6，5+（1/3 概率）减 1（引擎 chance 精确分布）；触发按武器面板原始普伤 ≥3 判定。原文不叠加释放恶魔的减伤（见 legionary:anointed-unleash-daemon）——两效果并存时按原文只应取一，引擎会叠加，调用方须自行取舍。近战与反击分支不建模。本条只取纳垢分支登记：印记关键词不在数据集特工关键词内，applies 关键词过滤不生效，印记归属用 when 问句逐特工裁决＋choice 闸门选派。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "NURGLE",
+        "prompt": "该特工的混沌印记是否选了纳垢（NURGLE）？"
+      }
+    },
+    {
+      "id": "legionary:tzeentch-empyreal-guidance",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Marks of Chaos — TZEENTCH (Empyreal Guidance)",
+        "name_zh": "混沌印记：奸奇（天界指引）",
+        "anchor": "kt_data/teams/legionary.json#/faction_rules/0"
+      },
+      "text_en": "By making dark pacts with the Ruinous Powers, Legionaries may increase their own might. Yet such bargains rarely come without a cost.\nWhenever you select a LEGIONARY operative for the battle, you must select one of the following keywords for it to have for that battle: KHORNE, NURGLE, SLAANESH, TZEENTCH, UNDIVIDED. Each operative’s keyword can be different, but a BALEFIRE ACOLYTE operative cannot have the KHORNE keyword.\nFriendly LEGIONARY operatives have an additional rule determined by this keyword. In addition, LEGIONARY ploys have additional benefits for operatives with the relevant keyword.\nKHORNE Wrathful Onslaught This operative’s melee weapons have the Severe weapon rule.\nNURGLE Disgusting Vigour Whenever Normal Dmg of 3 or more is inflicted on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.\nSLAANESH Unnatural Agility Add 1\" to this operative’s Move stat.\nTZEENTCH Empyreal Guidance This operative’s ranged weapons have the Severe weapon rule.\nUNDIVIDED Vicious Reavers Whenever this operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, this operative’s weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_tzeentch",
+          "prompt": "射手的混沌印记是否选了奸奇（TZEENTCH）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "奸奇印记的天界指引：远程武器获得严酷（无暴成时 1 颗普成升暴，触发毁灭/穿暴；惩戒与撕裂不触发）。同名武器规则不叠加（程序取优）。本条只取奸奇分支登记：印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "TZEENTCH",
+        "prompt": "该特工的混沌印记是否选了奸奇（TZEENTCH）？"
+      }
+    },
+    {
+      "id": "legionary:undivided-vicious-reavers",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Marks of Chaos — UNDIVIDED (Vicious Reavers)",
+        "name_zh": "混沌印记：无分（凶残劫掠者）",
+        "anchor": "kt_data/teams/legionary.json#/faction_rules/0"
+      },
+      "text_en": "By making dark pacts with the Ruinous Powers, Legionaries may increase their own might. Yet such bargains rarely come without a cost.\nWhenever you select a LEGIONARY operative for the battle, you must select one of the following keywords for it to have for that battle: KHORNE, NURGLE, SLAANESH, TZEENTCH, UNDIVIDED. Each operative’s keyword can be different, but a BALEFIRE ACOLYTE operative cannot have the KHORNE keyword.\nFriendly LEGIONARY operatives have an additional rule determined by this keyword. In addition, LEGIONARY ploys have additional benefits for operatives with the relevant keyword.\nKHORNE Wrathful Onslaught This operative’s melee weapons have the Severe weapon rule.\nNURGLE Disgusting Vigour Whenever Normal Dmg of 3 or more is inflicted on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.\nSLAANESH Unnatural Agility Add 1\" to this operative’s Move stat.\nTZEENTCH Empyreal Guidance This operative’s ranged weapons have the Severe weapon rule.\nUNDIVIDED Vicious Reavers Whenever this operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, this operative’s weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_undivided",
+          "prompt": "射手的混沌印记是否选了无分（UNDIVIDED）？"
+        },
+        {
+          "k": "target_within",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "无分印记的凶残劫掠者：目标须在其 6 寸内。不懈＝重投失败面中计数最大那一面的全部骰。同名武器规则不叠加。近战与反击分支不建模。本条只取无分分支登记：印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "UNDIVIDED",
+        "prompt": "该特工的混沌印记是否选了无分（UNDIVIDED）？"
+      }
+    },
+    {
+      "id": "legionary:implacable-pierce-swap",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "IMPLACABLE",
+        "name_zh": "坚不可摧",
+        "anchor": "kt_data/teams/legionary.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever an operative is shooting a friendly LEGIONARY operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead. You can ignore any changes to the stats of friendly LEGIONARY NURGLE operatives from being injured (including their weapons’ stats).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_piercing_exactly_1",
+          "prompt": "攻方武器是否恰有穿刺 1 武器规则（穿刺 2、穿暴类、无穿刺不适用）？"
+        }
+      ],
+      "effect": {
+        "pierce_only_on_crit": true
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击、结算有效穿刺时",
+      "notes": "穿刺 1 改为穿暴 1：引擎 pierce_only_on_crit＝穿刺只在保留到暴成时计入，对恰有穿刺 1 的武器与原文逐字等价；applies 无法按规则数值过滤（weapon_rule_any 只按基名 piercing 匹配，会误纳穿刺 2），故改用 when 问句裁决。"
+    },
+    {
+      "id": "legionary:implacable-nurgle-ignore-injured",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "IMPLACABLE",
+        "name_zh": "坚不可摧",
+        "anchor": "kt_data/teams/legionary.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever an operative is shooting a friendly LEGIONARY operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead. You can ignore any changes to the stats of friendly LEGIONARY NURGLE operatives from being injured (including their weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_nurgle",
+          "prompt": "射手的混沌印记是否选了纳垢（NURGLE）？"
+        },
+        {
+          "k": "flag",
+          "name": "injured",
+          "prompt": "射手是否已重创（未重创时无属性变化可忽略）？"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "纳垢特工执行射击动作、确定命中阈值时",
+      "notes": "本条取第二句登记：纳垢特工忽略因重创产生的属性变化（核心口径为命中值恶化 1，引擎 ignore_injured 覆盖）。印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "NURGLE",
+        "prompt": "该特工的混沌印记是否选了纳垢（NURGLE）？"
+      }
+    },
+    {
+      "id": "legionary:quicksilver-speed-slaanesh",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "QUICKSILVER SPEED",
+        "name_zh": "迅捷速度",
+        "anchor": "kt_data/teams/legionary.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly LEGIONARY operative that performed an action in which it moved during this turning point is fighting, worsen the Hit stat of the enemy operative’s melee weapons by 1. Whenever an operative is shooting a friendly LEGIONARY SLAANESH operative more than 6\" from it that performed an action in which it moved during this turning point, worsen the Hit stat of the enemy operative’s weapons by 1. In all cases for this ploy, this isn’t cumulative with being injured.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_slaanesh",
+          "prompt": "被射击的特工的混沌印记是否选了色孽（SLAANESH）？"
+        },
+        {
+          "k": "range_gt",
+          "v": 6
+        },
+        {
+          "k": "custom",
+          "name": "target_moved_this_turning_point",
+          "prompt": "被射击的色孽特工在本转折点是否执行过包含移动的行动？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击、确定命中阈值时",
+      "notes": "只登记射击分支（第一段近战分支不建模）。原文写明不与受创叠加：射手已重创时命中恶化按 1 计（重创的 1 与本条的 1 同值、取一不取二）。两者数值恰同为 1，实际口径等价：本条适用时不要同时计入重创恶化——操作上即省略 injured 开关（程序层落实『守方条目可合并重创恶化』前，两者同传会得 2，实测见登记报告；已提请程序层，与回核 R2-2 建议一致）。登记层面为何不能自动合并（2026-12-28 实测）：ignore_injured 是攻方键，写入守方条目会被 --validate 判越词表且消费端 compose_attacker 只读攻方条目；而本队文件的攻方条目在敌方射击场景按『队伍文件 side 与本队相反的条目不进候选』永不加载——故该合并只能由程序层完成。range_gt 6 严格大于，与 more than 6\" 对应。印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。勘误待定（比对记录 R2-1）：PREVIOUS ERRATAS 给近战段加了 'or retaliating'，现行正文与数据集均无——按现行正文，且近战分支本就不建模。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "SLAANESH",
+        "prompt": "该特工的混沌印记是否选了色孽（SLAANESH）？"
+      }
+    },
+    {
+      "id": "legionary:fickle-fates-balanced",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FICKLE FATES",
+        "name_zh": "无常命运",
+        "anchor": "kt_data/teams/legionary.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly LEGIONARY operative is shooting a ready enemy operative, that friendly operative’s ranged weapons have the Balanced weapon rule. Whenever an operative is shooting a ready friendly LEGIONARY TZEENTCH operative, in the Roll Defence Dice step, if you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_ready",
+          "prompt": "目标是否处于就绪状态（ready，本转折点尚未消耗）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作掷攻击骰时",
+      "notes": "本条取第一句登记（全印记通用，不限关键关键词）。均衡＝重投一颗攻击骰。勘误待定（比对记录 R2-2）：PREVIOUS ERRATAS 在均衡句后追加『武器已有均衡则改无情（如收割者机炮）』，现行正文与数据集均无——按现行正文登记；军团数据卡武器无一自带均衡，该差异暂无实例。"
+    },
+    {
+      "id": "legionary:fickle-fates-defence",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FICKLE FATES",
+        "name_zh": "无常命运",
+        "anchor": "kt_data/teams/legionary.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly LEGIONARY operative is shooting a ready enemy operative, that friendly operative’s ranged weapons have the Balanced weapon rule. Whenever an operative is shooting a ready friendly LEGIONARY TZEENTCH operative, in the Roll Defence Dice step, if you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_tzeentch",
+          "prompt": "被射击的特工的混沌印记是否选了奸奇（TZEENTCH）？"
+        },
+        {
+          "k": "custom",
+          "name": "target_ready",
+          "prompt": "被射击的奸奇特工是否处于就绪状态（ready，本转折点尚未消耗）？"
+        }
+      ],
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰步骤中",
+      "notes": "本条取第二句登记：掷防御骰若保留任何暴成，可把 1 颗失败改按普成保留——触发条件（防御暴成 ≥1）是序列内随机量，词表守方键（def_salvage 类按 ≥2 失败触发）无法表达该触发，只列不算。印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "TZEENTCH",
+        "prompt": "该特工的混沌印记是否选了奸奇（TZEENTCH）？"
+      }
+    },
+    {
+      "id": "legionary:malignant-aura",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "MALIGNANT AURA",
+        "name_zh": "邪恶光环",
+        "anchor": "kt_data/teams/legionary.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when a friendly LEGIONARY NURGLE operative is performing the Shoot action, when you select a valid target. Until the end of that action, whenever that friendly operative is shooting an enemy operative within 3\" of it (i.e. including secondary targets, if any), that friendly operative’s ranged weapons have the Piercing 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mark_is_nurgle",
+          "prompt": "射手的混沌印记是否选了纳垢（NURGLE）？"
+        },
+        {
+          "k": "target_within",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作、选定目标时，效果至该行动结束",
+      "notes": "本登记只算主目标序列；括注明确次要目标同样获得穿刺 1——多目标不建模。同名武器规则不叠加（自带穿刺的武器程序取优）。印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。",
+      "choice": {
+        "group": "mark_of_chaos",
+        "name": "NURGLE",
+        "prompt": "该特工的混沌印记是否选了纳垢（NURGLE）？"
+      }
+    },
+    {
+      "id": "legionary:anointed-unleash-daemon",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Unleash Daemon",
+        "name_zh": "释放恶魔",
+        "anchor": "kt_data/teams/legionary.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Once per battle, when this operative is activated, you can use this rule. If you do, until the end of the battle: This operative cannot perform the Pick Up Marker or mission actions (excluding Breach and Operate Hatch). If it’s carrying a marker, it must immediately perform the Place Marker action for 0AP (this takes precedence over all other rules). Normal and Critical Dmg of 4 or more inflicts 1 less damage on this operative. This isn’t cumulative with the Disgusting Vigour rule (see Marks of Chaos faction rule). Its daemonic claw has the Ceaseless and Lethal 5+ weapon rules.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "legionary:anointed"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "daemon_unleashed",
+          "prompt": "受选者是否已释放恶魔（每场一次，激活时启用，整场有效）？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "duration": "battle",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（激活时启用）"
+      },
+      "timing": "被射击、结算伤害时",
+      "notes": "本条取减伤句登记：普伤与暴伤 ≥4 的砍穿骰各减 1（when any＋min_dmg 4，触发按面板原始伤害值）。原文写明不与秽恶活力（纳垢印记）叠加——两效果并存时按原文只应取一，引擎会叠加，调用方须自行取舍。恶魔之爪获得不懈与致命 5+ 为近战分支，见 not_for_shooting。任务动作禁令与强制放标识属任务层，不建模。"
+    },
+    {
+      "id": "legionary:siphon-life",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Siphon Life",
+        "name_zh": "* 吸魂",
+        "anchor": "kt_data/teams/legionary.json#/operatives/3/abilities/0"
+      },
+      "text_en": "When you select this weapon, you can use this rule. If you do, at the start of the Resolve Attack Dice step, select one friendly LEGIONARY operative visible to and within 6\" of this operative. For each attack dice you resolve during that step that inflicts damage, that friendly operative regains 1 lost wound, or D3 lost wounds if it was a critical success. You cannot use this weapon rule more than once per turning point.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "legionary:balefire-acolyte"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "life siphon"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作、结算攻击骰步骤开始时",
+      "notes": "每颗造伤的攻击骰使 6 寸内一名可见友军军团特工回 1 血（暴骰回 D3）：词表无治疗键，只列不算（不改变目标承伤分布，只改友军血量）。本登记只收灵魂虹吸（远程）；邪恶匕首（近战）共用同名规则，近战不建模。勘误待定（比对记录 R2-4）：勘误版在 select 前加 'you can'（选友军变为可选），现行正文与数据集均无——按现行正文（读作必选一名），两读都不改射击骰数值。"
+    },
+    {
+      "id": "legionary:warded-armour",
+      "source": {
+        "type": "equipment",
+        "name_en": "WARDED ARMOUR",
+        "name_zh": "守护护甲",
+        "anchor": "kt_data/teams/legionary.json#/equipment/faction/0"
+      },
+      "text_en": "STRATEGIC GAMBIT. Select one friendly LEGIONARY operative. Until the Ready step of the next Strategy phase, change that operative’s Save stat to 2+.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "warded_target",
+          "prompt": "被射击的特工是否是守护护甲战略诡计指定的那一名？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每转折点一次（战略诡计，在战略阶段选定）"
+      },
+      "timing": "被射击、结算防御骰时",
+      "notes": "豁免改为 2+：军团全队豁免均为 3+，save_add 1 恰为改到 2+（引擎上限 2+，即便对 2+ 特工也无损）。窗口『直到下一战略阶段就绪步骤』跨转折点边界，不属 duration 三值，簿记由调用方把握。指定目标经 when 问句裁决。",
+      "choice": {
+        "group": "equipment",
+        "name": "WARDED ARMOUR",
+        "prompt": "是否选派了〈守护护甲〉？"
+      }
+    },
+    {
+      "id": "legionary:tainted-rounds",
+      "source": {
+        "type": "equipment",
+        "name_en": "TAINTED ROUNDS",
+        "name_zh": "腐化弹药",
+        "anchor": "kt_data/teams/legionary.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when a friendly LEGIONARY operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of that action, that weapon has the Rending weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "bolt pistol",
+          "boltgun"
+        ],
+        "weapon_name_none": [
+          "tainted"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "rending"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作、选爆矢手枪或爆矢枪时，效果至该行动结束",
+      "notes": "撕裂＝保留到暴成时 1 颗普成按暴成保留。原文限定名为 bolt pistol / boltgun 的武器：腐化爆矢手枪（tainted bolt pistol）是独立命名的武器，按字面不适用，weapon_name_none 用 tainted 排除。同名武器规则不叠加。",
+      "choice": {
+        "group": "equipment",
+        "name": "TAINTED ROUNDS",
+        "prompt": "是否选派了〈腐化弹药〉？"
+      }
+    },
+    {
+      "id": "legionary:chaos-talismans",
+      "source": {
+        "type": "equipment",
+        "name_en": "CHAOS TALISMANS",
+        "name_zh": "混沌护身符",
+        "anchor": "kt_data/teams/legionary.json#/equipment/faction/3"
+      },
+      "text_en": "STRATEGIC GAMBIT. Select one Marks of Chaos keyword. Once during each of their activations, when a friendly LEGIONARY operative that has that keyword is shooting, fighting or retaliating, if you roll two or more fails, you can inflict D3 damage on that friendly operative to discard one of them and retain the other as a normal success instead. Note that if it’s the Shoot action and that damage incapacitates that friendly operative, the action doesn’t end (continue the sequence with your successful attack dice).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "talismans_keyword_matches",
+          "prompt": "本次启用的混沌护身符关键词是否与射手身上所选的混沌印记一致？"
+        }
+      ],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每特工每次激活一次（关键词在战略诡计启用时选定）"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "触发条件（掷出两颗以上失败）与效果键 salvage_fail_on_two_fails 逐字对应：弃 1 颗失败、另 1 颗按普成保留。自伤 D3 在射击序列之外（官方原文注明：自伤致残废时行动不结束、继续结算成功骰），引擎未建模自伤，调用方自行扣血。近战与反击分支不建模。关键词指定经 when 问句裁决。",
+      "choice": {
+        "group": "equipment",
+        "name": "CHAOS TALISMANS",
+        "prompt": "是否选派了〈混沌护身符〉？"
+      }
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Astartes（反应条款）",
+      "why": "无论命令皆可反应（反应条款），不在射击序列；双射条款已入 shoot_count"
+    },
+    {
+      "name_en": "Marks of Chaos — KHORNE (Wrathful Onslaught)",
+      "why": "只给近战武器严酷（近战对刀不建效果）；邪火使徒不能有恐虐印记"
+    },
+    {
+      "name_en": "Marks of Chaos — SLAANESH (Unnatural Agility)",
+      "why": "只加移动距离"
+    },
+    {
+      "name_en": "In the Eyes of the Gods",
+      "why": "残废敌军后 APL+1（行动经济）"
+    },
+    {
+      "name_en": "Daemonic Aura",
+      "why": "掷骰阻止敌军后撤行动（移动限制）"
+    },
+    {
+      "name_en": "Soul Gorge",
+      "why": "近战击杀后回血（近战对刀不建效果）；勘误待定（比对记录 R2-3）：勘误版含 'or inflicted Critical Dmg'（只打暴伤也回血），现行正文与数据集均无——近战条款，不涉射击"
+    },
+    {
+      "name_en": "Unleash Daemon（近战分支）",
+      "why": "恶魔之爪获得不懈与致命 5+（近战对刀不建效果）；减伤分支已登记为条目"
+    },
+    {
+      "name_en": "Devastating Onslaught",
+      "why": "近战中禁止协助＋敌方激活结束后的免费短冲锋（近战/移动层）"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "标识控制判定按 APL+1 计"
+    },
+    {
+      "name_en": "Favoured of the Dark Gods",
+      "why": "腐化目标标识并得 1CP（任务/经济层）"
+    },
+    {
+      "name_en": "Vicious Reflexes",
+      "why": "反击时由守方结算第一颗攻击骰（近战对刀不建效果）"
+    },
+    {
+      "name_en": "Horrifying Dismemberment",
+      "why": "近战击杀后选 3 寸内另一敌军 APL−1（近战触发）"
+    },
+    {
+      "name_en": "GRISLY MARK",
+      "why": "血腥标记只加敌方拾取标识/任务行动的 AP 花费并改标识控制判定，不进射击序列（每场一次，2AP）"
+    },
+    {
+      "name_en": "Infernal Pact",
+      "why": "局内更改战士的混沌印记关键词（每场一次，选择层）；影响印记射击规则（天界指引/凶残劫掠者/秽恶活力等）的适用者，程序按变更后的关键词求值"
+    },
+    {
+      "name_en": "BLOOD FOR THE BLOOD GOD",
+      "why": "只改近战伤害（首次出击+1 伤、恐虐印记近战伤+1，均上限 7），近战对刀不建效果"
+    },
+    {
+      "name_en": "UNENDING BLOODSHED",
+      "why": "恐虐特工近战残废前的回光出击（近战对刀不建效果）"
+    },
+    {
+      "name_en": "SICKENING CAPTIVATION",
+      "why": "色孽特工激活前后给 4 寸内敌军 APL−1（行动经济；军团无『APL 低于正常值』类射击条件，不挂钩）"
+    },
+    {
+      "name_en": "MUTABILITY AND CHANGE",
+      "why": "奸奇特工激活时 APL+1、同行动限一次（行动经济）；战士本转折点印记不可改的条款同层"
+    },
+    {
+      "name_en": "MALEFIC BLADES",
+      "why": "只给近战武器凶恶利刃（攻 5、命中 3+、伤 3/4），近战对刀不建效果"
+    }
+  ]
+}

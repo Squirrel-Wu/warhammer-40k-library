@@ -1,0 +1,464 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "kommandos",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无射击次数条款，默认单射；突突猛冲的免费射击计入本激活唯一一次射击行动，不增加射击次数（核心规则免费行动条款，见 kommandos:dakka-dash notes 与 core.json rules_notes）。"
+  },
+  "entries": [
+    {
+      "id": "kommandos:dakka-dash",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "DAKKA DASH",
+        "name_zh": "突突猛冲",
+        "anchor": "kt_data/teams/kommandos.json#/operatives/6/abilities/0"
+      },
+      "text_en": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select a dakka shoota for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "kommandos:kommando-dakka-boy"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "dakka shoota"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_conceal_order",
+          "prompt": "该特工是否没有隐蔽命令（有隐蔽命令时不能执行突突猛冲）？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（每次激活至多一次独特行动）"
+      },
+      "timing": "执行突突猛冲独特行动时",
+      "notes": "免费冲刺＋免费射击；免费射击只能选突突射枪（本条 applies 按武器名过滤）。核心规则免费行动条款（core_rules_wahapedia_2026-12-25.txt:233-234）：\"The operative would still count as performing the action for all other rules purposes. For example, if it performed the action during its activation, it wouldn’t be able to perform it again during that activation. If an operative performs a free action outside of their activation, it does not prevent them from performing that action during their activation, or vice versa.\"——结论：突突猛冲里的免费射击计入本激活的那一次射击行动（本激活已射击过则不能再射），不增加射击次数，免费射击一段由 shoot_count（n=1）承载，本条只登记行动准入、命令限制与武器限制；有隐蔽命令或处于敌方特工控制范围内时不能执行整个行动——隐蔽问句取反极性（custom），控制范围由场景几何判断；免费冲刺会使重型武器限制照常适用。"
+    },
+    {
+      "id": "kommandos:explosive-self-target",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Explosive",
+        "name_zh": "* 爆炸物",
+        "anchor": "kt_data/teams/kommandos.json#/operatives/1/abilities/0"
+      },
+      "text_en": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "kommandos:kommando-bomb-squig"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "explosives"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（爆炸物另有每场一次的 Limited 1）"
+      },
+      "timing": "炸弹跳跳执行射击动作、选爆炸物时",
+      "notes": "武器准入与目标模式条目：爆炸物可在敌方特工控制范围内射击（一般射击动作不允许）；不选有效目标、自身始终是主目标且不能在掩体中、也不能被遮挡——场景层按 in_cover=false、obscured=false 传参。爆炸 1\" 的次要目标不建模；官方问答（RULES COMMENTARY JUNE '26）：经门/舱门互殴或隔门判定控制范围时，互殴的对方特工不是 Boom! 免费射击的次要目标（答 No）。武器面板：攻 6、命中 4+、伤 4/5、爆炸 1\"、限制 1。"
+    },
+    {
+      "id": "kommandos:dakka-dakka-dakka",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DAKKA! DAKKA! DAKKA!",
+        "name_zh": "突！突！突！",
+        "anchor": "kt_data/teams/kommandos.json#/ploys/strategy/0"
+      },
+      "text_en": "Friendly KOMMANDO operatives’ ranged weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选择该战略计谋后的射击时",
+      "notes": "惩戒＝保留到暴成时，1颗失败骰改按普成保留；同名武器规则不叠加，自带惩戒的武器不受影响（程序取优）。"
+    },
+    {
+      "id": "kommandos:skulk-about",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SKULK ABOUT",
+        "name_zh": "游荡",
+        "anchor": "kt_data/teams/kommandos.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an enemy operative is shooting a friendly KOMMANDO operative that has a Conceal order, you can retain one of your defence dice as a normal success without rolling it (in addition to a cover save, if any).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "conceal_order"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击、结算防御骰时",
+      "notes": "额外直留一颗防御普成（免掷；直留骰无点数、不可重投），明写在掩体豁免之外（若还有掩体豁免则两者兼得），故不是掩体豁免、不会被饱和剥掉：词表无守方免掷保留键，只列不算。隐蔽目标一般须不在掩体中才可选，掩体豁免仅在例外情形（如爆炸次要目标）出现。"
+    },
+    {
+      "id": "kommandos:just-a-scratch",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "JUST A SCRATCH",
+        "name_zh": "擦伤罢了",
+        "anchor": "kt_data/teams/kommandos.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT). Ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "kommandos:kommando-boss-nob",
+          "kommandos:kommando-boy",
+          "kommandos:kommando-breacha-boy",
+          "kommandos:kommando-burna-boy",
+          "kommandos:kommando-comms-boy",
+          "kommandos:kommando-dakka-boy",
+          "kommandos:kommando-rokkit-boy",
+          "kommandos:kommando-slasha-boy",
+          "kommandos:kommando-snipa-boy"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "amount 99＝整颗普伤忽略（与预知点数 Portent 同约定）；scope first＝每条射击序列至多一次，每转折点一次的簿记由调用方处理；官方问答（core_rules_update_log_20261202.txt）：同时结算的成功可自选一颗来减免。炸弹跳跳与地精被排除（applies 已剔除）。"
+    },
+    {
+      "id": "kommandos:sneaky-zogger",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Sneaky Zogger",
+        "name_zh": "鬼祟小玩意",
+        "anchor": "kt_data/teams/kommandos.json#/operatives/7/abilities/0"
+      },
+      "text_en": "This operative cannot have an Engage order. Whenever this operative is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "kommandos:kommando-grot"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "attacker_not_within_2",
+          "prompt": "射手距该地精是否超过 2 寸？（2 寸以内本规则不适用）"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方选择可选目标时",
+      "notes": "地精在掩体中时不可被选为有效目标，优先于索敌、制高点等一切规则，唯射手 2 寸内例外；只改可选目标合法性，不改骰数（引擎不建合法目标集，供程序提示）。首句地精不能拥有交战命令属命令层，不建模。"
+    },
+    {
+      "id": "kommandos:dynamite",
+      "source": {
+        "type": "equipment",
+        "name_en": "DYNAMITE",
+        "name_zh": "炸药",
+        "anchor": "kt_data/teams/kommandos.json#/equipment/faction/1"
+      },
+      "text_en": "Once per battle, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following ranged weapon:\nNAME ATK HIT DMG\nDynamite 5 4+ 4/5\nWR\nRange 4\", Blast 1\", Heavy (Reposition only), Saturate",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "kommandos:kommando-boss-nob",
+          "kommandos:kommando-boy",
+          "kommandos:kommando-breacha-boy",
+          "kommandos:kommando-burna-boy",
+          "kommandos:kommando-comms-boy",
+          "kommandos:kommando-dakka-boy",
+          "kommandos:kommando-rokkit-boy",
+          "kommandos:kommando-slasha-boy",
+          "kommandos:kommando-snipa-boy"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "dynamite"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（一名特工）"
+      },
+      "timing": "使用炸药执行射击动作时",
+      "notes": "该装备授予远程武器炸药（攻 5、命中 4+、伤 4/5、射程 4\"、爆炸 1\"、重型（仅限重新部署）、饱和）；本条只登记其饱和。爆炸的次要目标不建模；武器本体不在特工数据卡中，引擎需另行支持；重型（仅限重新部署）的移动限制由场景按武器面板处理。",
+      "choice": {
+        "group": "equipment",
+        "name": "DYNAMITE",
+        "prompt": "是否选派了〈炸药〉？"
+      }
+    },
+    {
+      "id": "kommandos:harpoon",
+      "source": {
+        "type": "equipment",
+        "name_en": "HARPOON",
+        "name_zh": "鱼叉",
+        "anchor": "kt_data/teams/kommandos.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following ranged weapon:\nNAME ATK HIT DMG\nHarpoon 4 4+ 4/5\nWR\nRange 8\", Lethal 5+, Stun",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "kommandos:kommando-boss-nob",
+          "kommandos:kommando-boy",
+          "kommandos:kommando-breacha-boy",
+          "kommandos:kommando-burna-boy",
+          "kommandos:kommando-comms-boy",
+          "kommandos:kommando-dakka-boy",
+          "kommandos:kommando-rokkit-boy",
+          "kommandos:kommando-slasha-boy",
+          "kommandos:kommando-snipa-boy"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "harpoon"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（一名特工）"
+      },
+      "timing": "使用鱼叉执行射击动作时",
+      "notes": "该装备授予远程武器鱼叉（攻 4、命中 4+、伤 4/5、射程 8\"、致命 5+、晕眩）；本条只登记其致命 5+。晕眩（保留暴成时对方 APL−1 到其下次激活结束）属 APL 减益，引擎不建模（ENGINE 不支持清单）；武器本体不在特工数据卡中，引擎需另行支持。",
+      "choice": {
+        "group": "equipment",
+        "name": "HARPOON",
+        "prompt": "是否选派了〈鱼叉〉？"
+      }
+    },
+    {
+      "id": "kommandos:collapsible-stocks",
+      "source": {
+        "type": "equipment",
+        "name_en": "COLLAPSIBLE STOCKS",
+        "name_zh": "折叠枪托",
+        "anchor": "kt_data/teams/kommandos.json#/equipment/faction/3"
+      },
+      "text_en": "Remove the Range weapon rule from the following ranged weapons friendly KOMMANDO operatives have: Shokka pistol Slugga",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "shokka pistol",
+          "slugga"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "remove_rules": [
+          "range"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作、判定射程合法时",
+      "notes": "震荡手枪与短铳移除射程武器规则（改为不限射程，任何距离的目标都合法）；remove_rules 用 range 表达（与蛇虫同款）。两件均为数据卡武器。",
+      "choice": {
+        "group": "equipment",
+        "name": "COLLAPSIBLE STOCKS",
+        "prompt": "是否选派了〈折叠枪托〉？"
+      }
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Throat Slittas",
+      "why": "只让隐蔽命令的特工也能冲锋（移动层）"
+    },
+    {
+      "name_en": "Krumpin’ Time",
+      "why": "双近战（近战对刀不建效果）"
+    },
+    {
+      "name_en": "GET IT DUN!",
+      "why": "只加友军 APL"
+    },
+    {
+      "name_en": "LISTEN IN",
+      "why": "只加友军 APL"
+    },
+    {
+      "name_en": "Boom!",
+      "why": "失能时的免费射击时机规则（掷 D6 触发，不在激活内），目标与次要目标合法性场景层处理，非序列数值强化；官方问答：门/舱门互殴的对方特工不是其次要目标"
+    },
+    {
+      "name_en": "Stoopid",
+      "why": "只限命令（不能选隐蔽）与可用动作、数据卡武器，不改射击序列数值"
+    },
+    {
+      "name_en": "Expendable",
+      "why": "只影响击杀/消灭行动与计分"
+    },
+    {
+      "name_en": "Taktical Wot-notz",
+      "why": "烟雾/震荡手雷行动走通用装备层（kt_buffs/universal.json 烟雾条目）；本规则只提供小子执行该两行动的准入且不计入行动上限"
+    },
+    {
+      "name_en": "BREACH",
+      "why": "突破标记改地形可穿越性（地形层）"
+    },
+    {
+      "name_en": "* Torrent 0\" 脚注（喷火枪汹流档）",
+      "why": "洪流 0\"＝不能选次要目标，多目标层不建模；武器仍具洪流规则供其他规则引用"
+    },
+    {
+      "name_en": "I Got a Plan, Ladz",
+      "why": "只减拾取/放置标识与任务行动的 AP"
+    },
+    {
+      "name_en": "GRAPPLING HOOK",
+      "why": "视为重新部署的移位行动（移动层）；执行后本激活视为已移动，重型武器限制照常适用"
+    },
+    {
+      "name_en": "Dat All You Got?",
+      "why": "只在近战/反击后追伤（近战对刀不建效果）"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "限定次数（本场第一次射击动作才能用该武器），引擎不建模使用次数"
+    },
+    {
+      "name_en": "WAAAGH!",
+      "why": "只给近战武器均衡，近战对刀不建效果"
+    },
+    {
+      "name_en": "SSSSHHHH!",
+      "why": "只给免费冲刺行动（移动层）"
+    },
+    {
+      "name_en": "KRUMP ’EM!",
+      "why": "免费近战行动，不改射击序列"
+    },
+    {
+      "name_en": "KUNNIN’ BUT BRUTAL",
+      "why": "只在近战把第一颗普成改暴成（近战对刀不建效果）"
+    },
+    {
+      "name_en": "SHAKE IT OFF",
+      "why": "只忽略 APL 属性变化"
+    },
+    {
+      "name_en": "CHOPPAS",
+      "why": "只给近战武器砍刀（数值见武器面板），近战对刀不建效果"
+    }
+  ]
+}

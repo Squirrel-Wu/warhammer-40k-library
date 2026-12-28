@@ -1,0 +1,642 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "wrecka-krew",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无射击次数条款，默认单射；热爱废料的双射是近战条款，不入此字段。"
+  },
+  "entries": [
+    {
+      "id": "wrecka-krew:wrecka-rampage-spend",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Wrecka Rampage",
+        "name_zh": "狂暴破坏",
+        "anchor": "kt_data/teams/wrecka-krew.json#/faction_rules/0"
+      },
+      "text_en": "The sound of explosions, the acrid stench of smoke and the screams of battle drive Wrecka Krews forwards to ever more destructive acts.\nWhenever a friendly WRECKA KREW operative is shooting, fighting or retaliating, in the Roll Attack Dice step:\n- For each attack dice result of 6 you retain, you gain one Wrecka point.\n- You can spend up to 2 of your Wrecka points (unless it’s a BOMB SQUIG, then you cannot spend any). For each point you spend this way, retain one of your fails as a normal success instead of discarding it.\nYou cannot have more than 6 Wrecka points at once. You can gain and spend Wrecka points during the same action and can do so in an order of your choice, unless you started the action with 6, in which case you can only spend them.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "wrecka-krew:boss-nob",
+          "wrecka-krew:breaka-boy-demolisha",
+          "wrecka-krew:breaka-boy-fighter",
+          "wrecka-krew:breaka-boy-krusha",
+          "wrecka-krew:tankbusta-gunner",
+          "wrecka-krew:tankbusta-rokkiteer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "wrecka_points",
+          "min": 1,
+          "prompt": "是否有破坏点（Wrecka points）可花费？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每段序列（每次掷攻击骰步骤）至多花 2 点"
+      },
+      "timing": "掷攻击骰步骤中",
+      "notes": "每花 1 破坏点把 1 颗失败攻击骰按普成保留（无暴成前提、至多 2 颗）：词表无此键，只列不算（引擎惩戒 punishing 需保留暴成且只 1 颗，不等价）。保留 6 时每颗 +1 破坏点（获取机制，簿记不建模）；上限 6 点；炸弹跳跳不能花费（applies 已剔除）；同一行动内可先获取后花费（开工 6 点则只能花）。近战与反击分支不建模。"
+    },
+    {
+      "id": "wrecka-krew:explosive-self-target",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Explosive",
+        "name_zh": "* 爆炸物",
+        "anchor": "kt_data/teams/wrecka-krew.json#/operatives/1/abilities/0"
+      },
+      "text_en": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "wrecka-krew:bomb-squig"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "explosives"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（爆炸物另有每场一次的 Limited 1）"
+      },
+      "timing": "炸弹跳跳执行射击动作、选爆炸物时",
+      "notes": "武器准入与目标模式条目：爆炸物可在敌方特工控制范围内射击（一般射击动作不允许）；不选有效目标、自身始终是主目标且不能在掩体中、也不能被遮挡——场景层按 in_cover=false、obscured=false 传参。爆炸 1\" 的次要目标不建模；官方问答：门/舱门互殴的对方特工不是 Boom! 免费射击的次要目标，例外见 Boom! 行。武器面板：攻 6、命中 4+、伤 4/5、爆炸 1\"、限定 1。"
+    },
+    {
+      "id": "wrecka-krew:reckless-temperament",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Reckless Temperament",
+        "name_zh": "气质鲁莽",
+        "anchor": "kt_data/teams/wrecka-krew.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Normal Dmg of 4 or more inflicts 1 less damage on this operative; if this operative has an Engage order, Critical Dmg of 4 or more also inflicts 1 less damage on this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wrecka-krew:breaka-boy-demolisha"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "engage_order"
+            }
+          ],
+          "effect": {
+            "dmg_reduce": [
+              {
+                "when": "normal",
+                "min_dmg": 4,
+                "amount": 1,
+                "scope": "each"
+              },
+              {
+                "when": "crit",
+                "min_dmg": 4,
+                "amount": 1,
+                "scope": "each"
+              }
+            ]
+          },
+          "note": "有交战命令：暴伤 ≥4 也各减 1"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、结算伤害时",
+      "notes": "触发按武器面板原始伤害值 ≥4 判定（引擎口径，与普伤加成无关）；无 first 限定，每颗符合的砍穿骰各减 1；交战命令时暴伤分支经变体并入，无交战命令则只减普伤（变体都不命中即用基础 effect）。近战与反击分支不建模。"
+    },
+    {
+      "id": "wrecka-krew:armoured-up",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Armoured Up",
+        "name_zh": "身披重甲",
+        "anchor": "kt_data/teams/wrecka-krew.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "wrecka-krew:breaka-boy-krusha"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、攻方保留攻击骰时",
+      "notes": "小于 6 的攻击骰不能保留为暴击（封致命/撕裂/严酷的暴击转化）：词表无此键，只列不算（与兽人老大暴徒身披重甲同款）；也覆盖近战/反击，近战部分不建模。"
+    },
+    {
+      "id": "wrecka-krew:destruction",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DESTRUCTION",
+        "name_zh": "毁灭",
+        "anchor": "kt_data/teams/wrecka-krew.json#/ploys/strategy/1"
+      },
+      "text_en": "Friendly WRECKA KREW operatives’ ranged weapons have the Saturate weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选择该战略计谋后的射击时",
+      "notes": "饱和＝守方不能保留掩体豁免；同名武器规则不叠加（程序取优）。若选派了符号装备，本计谋首次 0CP、此后有破坏点即 0CP（费用修正见 not_for_shooting 的 GLYPHS 行）。数据集中文把 Saturate 译作集中，术语硬规范为饱和。"
+    },
+    {
+      "id": "wrecka-krew:tuff-gitz",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "TUFF GITZ",
+        "name_zh": "结实小子",
+        "anchor": "kt_data/teams/wrecka-krew.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly WRECKA KREW operative that has an Engage order, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "engage_order"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "被射的破坏专队特工须有交战命令。"
+    },
+    {
+      "id": "wrecka-krew:just-a-scratch",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "JUST A SCRATCH",
+        "name_zh": "擦伤罢了",
+        "anchor": "kt_data/teams/wrecka-krew.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wrecka-krew:boss-nob",
+          "wrecka-krew:breaka-boy-demolisha",
+          "wrecka-krew:breaka-boy-fighter",
+          "wrecka-krew:breaka-boy-krusha",
+          "wrecka-krew:tankbusta-gunner",
+          "wrecka-krew:tankbusta-rokkiteer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "amount 99＝整颗普伤忽略；scope first＝每条射击序列至多一次，每转折点一次的簿记由调用方处理；官方问答：同时结算的成功可自选一颗来减免。炸弹跳跳被排除（applies 已剔除）。数据集正文 fire fight 断词已按官方覆盖修正。"
+    },
+    {
+      "id": "wrecka-krew:demolition-job-marker",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "DEMOLITION JOB",
+        "name_zh": "爆破工作",
+        "anchor": "kt_data/teams/wrecka-krew.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy after a friendly WRECKA KREW operative performs the Shoot or Fight action, just before incapacitated operatives are removed (if any). Place one of your Demolition markers within the target’s control range (if it’s using a Blast weapon, the primary target). Whenever a friendly WRECKA KREW operative (excluding BOMB SQUIG) is shooting against, fighting against or retaliating against an operative that’s within 3\" of that marker, you can spend a Wrecka point for free (even if you have none). In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "友方特工执行射击或近战行动后、失能特工移除前",
+      "notes": "前置动作条目：在（主）目标的控制范围内放置爆破标识，持续到下一战略阶段就绪步骤移除。免费花费点数换普成的效果由 wrecka-krew:demolition-job-free-point 承载，经 setup 关联。"
+    },
+    {
+      "id": "wrecka-krew:demolition-job-free-point",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "DEMOLITION JOB",
+        "name_zh": "爆破工作",
+        "anchor": "kt_data/teams/wrecka-krew.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy after a friendly WRECKA KREW operative performs the Shoot or Fight action, just before incapacitated operatives are removed (if any). Place one of your Demolition markers within the target’s control range (if it’s using a Blast weapon, the primary target). Whenever a friendly WRECKA KREW operative (excluding BOMB SQUIG) is shooting against, fighting against or retaliating against an operative that’s within 3\" of that marker, you can spend a Wrecka point for free (even if you have none). In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "wrecka-krew:boss-nob",
+          "wrecka-krew:breaka-boy-demolisha",
+          "wrecka-krew:breaka-boy-fighter",
+          "wrecka-krew:breaka-boy-krusha",
+          "wrecka-krew:tankbusta-gunner",
+          "wrecka-krew:tankbusta-rokkiteer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_near_demolition_marker",
+          "prompt": "目标是否位于爆破标识的 3 寸内？"
+        }
+      ],
+      "setup": "wrecka-krew:demolition-job-marker",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（标识在场上期间每次射击一免费点）"
+      },
+      "timing": "射击标识 3 寸内的目标、掷攻击骰步骤中",
+      "notes": "免费花费 1 破坏点（无点也可）＝1 颗失败攻击骰按普成保留：词表无此键，只列不算。标识由交火计谋放置（1CP），放置者可以是本特工此前的行动，也可以是友军——T4 取 SCHEMA 对『标记类需先有放置行动』的定档，本特工先动手再打标识 3 寸内目标时按实际前置自行把握。两读：免费点是否另算于狂暴破坏『至多花 2 点』的限额——按最贴字面的读法（本条为独立规则的独立许可，与 2 点限额并行、可叠至 3 次转化）登记，另一读法（共享限额）见 ambiguity。近战与反击分支不建模。",
+      "ambiguity": true
+    },
+    {
+      "id": "wrecka-krew:kaboom",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "KABOOM!",
+        "name_zh": "咔嘭！",
+        "anchor": "kt_data/teams/wrecka-krew.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when a friendly WRECKA KREW operative performs the Shoot action and a weapon with the Blast weapon rule is selected. Until the end of that action, add 1\" to that weapon’s Blast and it has the Severe weapon rule when shooting the primary target. You cannot use this ploy and the Drill Rokkits rule during the same action. Note that Severe doesn’t generate a Wrecka point (as it’s not a 6).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "blast"
+        ]
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时（须选带爆炸规则的武器），效果至该行动结束",
+      "notes": "只登记主要目标的严酷；爆炸值 +1\"（次要目标范围扩大）属多目标层，不建模；官方卡片正文缺跨引用括注“(see faction equipment)”（比对记录 KABOOM! 行），含义无差。同一行动不能与钻头火箭同用（互斥簿记）；严酷不产生破坏点（不是 6）。原文不限武器来源：数据卡武器（含炸弹跳跳的爆炸物）与通用装备的爆破手雷均满足爆炸规则。"
+    },
+    {
+      "id": "wrecka-krew:drill-rokkits",
+      "source": {
+        "type": "equipment",
+        "name_en": "DRILL ROKKITS",
+        "name_zh": "钻头火箭",
+        "anchor": "kt_data/teams/wrecka-krew.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly WRECKA KREW operative is performing the Shoot action and you select a rokkit launcha or ’eavy rokkit launcha, you can use this rule. If you do, until the end of that action, that weapon loses the Blast weapon rule but has the Piercing 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rokkit launcha"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作、选火箭发射器或重型火箭发射器时，效果至该行动结束",
+      "notes": "穿刺 1；同时失去爆炸武器规则——失去爆炸只影响次要目标选择（多目标层不建模），主要目标序列数值不变，由场景处理；weapon_name_any 用子串 rokkit launcha 同时覆盖 'eavy rokkit launcha（火箭挂架 rack、脉冲 pulsa、火箭手炮 pistols 均不含该子串）。",
+      "choice": {
+        "group": "equipment",
+        "name": "DRILL ROKKITS",
+        "prompt": "是否选派了〈钻头火箭〉？"
+      }
+    },
+    {
+      "id": "wrecka-krew:engine-oil",
+      "source": {
+        "type": "equipment",
+        "name_en": "ENGINE OIL",
+        "name_zh": "机油",
+        "anchor": "kt_data/teams/wrecka-krew.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly WRECKA KREW operative (excluding BOMB SQUIG) is activated, you can use this rule. If you do, until the end of that activation, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wrecka-krew:boss-nob",
+          "wrecka-krew:breaka-boy-demolisha",
+          "wrecka-krew:breaka-boy-fighter",
+          "wrecka-krew:breaka-boy-krusha",
+          "wrecka-krew:tankbusta-gunner",
+          "wrecka-krew:tankbusta-rokkiteer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured",
+          "prompt": "射手是否已重创（未重创时无属性变化可忽略）？"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "duration": "activation",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "激活时启用，效果至该激活结束",
+      "notes": "忽略因重创产生的属性变化：核心口径为命中值恶化 1，引擎 ignore_injured 覆盖（含武器命中属性）；原文 until the end of that activation → duration activation。",
+      "choice": {
+        "group": "equipment",
+        "name": "ENGINE OIL",
+        "prompt": "是否选派了〈机油〉？"
+      }
+    },
+    {
+      "id": "wrecka-krew:extra-armour",
+      "source": {
+        "type": "equipment",
+        "name_en": "EXTRA ARMOUR",
+        "name_zh": "附加装甲",
+        "anchor": "kt_data/teams/wrecka-krew.json#/equipment/faction/2"
+      },
+      "text_en": "Subtract 1\" from the Move stat of friendly WRECKA KREW operatives and improve their Save stat by 1. This excludes BOMB SQUIG operatives and isn’t cumulative with the Protective rule of a Portable Barricade from universal equipment.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wrecka-krew:boss-nob",
+          "wrecka-krew:breaka-boy-demolisha",
+          "wrecka-krew:breaka-boy-fighter",
+          "wrecka-krew:breaka-boy-krusha",
+          "wrecka-krew:tankbusta-gunner",
+          "wrecka-krew:tankbusta-rokkiteer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "save_add": 1
+      },
+      "duration": "battle",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、结算防御骰时",
+      "notes": "豁免改善 1（最高 2+，引擎口径一致）；不与通用装备可移动掩体的保护规则叠加（程序取优）；移动 -1\" 不建模；炸弹跳跳除外。",
+      "choice": {
+        "group": "equipment",
+        "name": "EXTRA ARMOUR",
+        "prompt": "是否选派了〈附加装甲〉？"
+      }
+    },
+    {
+      "id": "wrecka-krew:shokkwave",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shokkwave",
+        "name_zh": "冲击波",
+        "anchor": "kt_data/teams/wrecka-krew.json#/operatives/6/abilities/1"
+      },
+      "text_en": "Whenever an operative is within x\" of your Pulsa marker (see left), subtract 2\" from its Move stat and worsen the Hit stat of its weapons by 1. This is cumulative with being injured. X is that marker’s Pulsa points. In the Ready step of each Strategy phase, subtract 1 from your Pulsa marker’s points. If a Pulsa marker ever has 0 points, remove it.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_pulsa_marker",
+          "prompt": "射击的敌方特工是否位于己方脉冲标识的 x 寸内（x＝该标识当前脉冲点数 1~4）？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（须有脉冲标识在场上）"
+      },
+      "timing": "敌方射击、确定命中阈值时",
+      "notes": "敌方射手在脉冲标识 x 寸内时其武器命中属性恶化 1（与重创恶化累积，引擎两项相加）；脉冲标识由火箭手的脉冲飞弹放置（限定 1，点数 1~4，每战略阶段就绪步骤 -1、归 0 移除），标识几何由场景判断。光环对双方特工都生效：己方射手在标识范围内也命中恶化 1（对己方的减益，本条只登记敌方射手分支供守方计算）；移动 -2\" 不建模。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Wrecka Boss（破坏头目强蛮人）",
+      "why": "每次射击/近战行动获得 1 破坏点，资源簿记；点数的花费效果已由 wrecka-rampage-spend 登记"
+    },
+    {
+      "name_en": "* Salvo",
+      "why": "数据卡武器规则的多目标射击，场景层逐目标成序列处理，非强化"
+    },
+    {
+      "name_en": "Stoopid（炸弹跳跳）",
+      "why": "只限命令（不能选隐蔽）与可用动作、数据卡武器，不改射击序列数值"
+    },
+    {
+      "name_en": "Boom!",
+      "why": "失能时的免费射击时机规则（掷 D6 触发），目标与次要目标合法性场景层处理，非序列数值强化；官方问答：门/舱门互殴的对方特工不是其次要目标，例外是舱门互殴中 2 寸内可见且用咔嘭！交战计谋时"
+    },
+    {
+      "name_en": "Expendable",
+      "why": "只影响击杀/清除行动与计分"
+    },
+    {
+      "name_en": "Break Stuff",
+      "why": "移除装备地形或放破拆标识（地形层）"
+    },
+    {
+      "name_en": "* Detonate",
+      "why": "坦克锤（爆破）近战配置的 D6+6/2D6+6 范围直接伤害（近战对刀不建效果；范围多目标也不建模）"
+    },
+    {
+      "name_en": "* Smash",
+      "why": "近战出击时推移敌我位置（移动层）；官方问答：移动中触发『结束行动』标记不结束近战行动——近战层"
+    },
+    {
+      "name_en": "Kompetitive Streak",
+      "why": "射击本转折点已被队友射过的目标时获得 1 破坏点，资源簿记；点数花费效果已由 wrecka-rampage-spend 登记"
+    },
+    {
+      "name_en": "* Pulsa",
+      "why": "脉冲飞弹不选目标、掷攻击骰只为脉冲点数，伤害为范围内每名特工 D3（面板伤为 -），伤害结构与词表完全不同，只列不算；放置的标识供 shokkwave 使用"
+    },
+    {
+      "name_en": "Tanked Up",
+      "why": "首次执行冲锋/射击/近战行动时 APL+1 到下次激活开始（行动经济）；官方问答：冲锋的加值在行动开始移动前结算"
+    },
+    {
+      "name_en": "WAAAGH!",
+      "why": "只给近战武器均衡，近战对刀不建效果"
+    },
+    {
+      "name_en": "AMPED UP",
+      "why": "只回血"
+    },
+    {
+      "name_en": "PROPPA SCRAP",
+      "why": "只给毁灭小子或头目强蛮人两次近战行动（近战对刀不建效果）"
+    },
+    {
+      "name_en": "GLYPHS",
+      "why": "选派时须同时选 WAAAGH! 或毁灭战略计谋，并只把该计谋降为 0CP（首次 0CP，此后有破坏点即 0CP）——费用修正；若选毁灭，wrecka-krew:destruction 条目照常生效"
+    }
+  ]
+}
