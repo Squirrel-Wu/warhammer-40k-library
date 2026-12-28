@@ -1,0 +1,1258 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "hand-of-the-archon",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/hand-of-the-archon",
+    "fetched": "2026-12-28",
+    "sha256_html": "8f9157e3ce8dcc613e6910292072d54b76ffa400bbbc68b55c822193fe3f414f",
+    "html_bytes": 1399779,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Hand of the Archon",
+    "zh": "执政官之手"
+  },
+  "faction": {
+    "en": "Drukhari",
+    "zh": "黑暗灵族"
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": "艾达灵族"
+  },
+  "season": "gallowdark",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "hand-of-the-archon:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Kabalite Archsybarite",
+        "zh": "阴谋团大享乐者"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "LEADER",
+        "ARCHSYBARITE"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Blast pistol",
+            "zh": "爆能手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 2",
+            "zh": "射程 8\"，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter pistol",
+            "zh": "毒晶手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": "射程 8\"，致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter rifle",
+            "zh": "毒晶步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Agoniser",
+            "zh": "折磨之鞭"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+, Shock",
+            "zh": "残暴，致命5+，震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Venom blade",
+            "zh": "毒刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+",
+            "zh": "致命4+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Cunning",
+            "zh": "狡诈"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Gambit step of each Strategy phase, if this operative is in the killzone and you pass at the first opportunity, you gain 1CP. Ignore each STRATEGIC GAMBIT from the mission pack (if any) when determining this.",
+            "zh": "在每个战略阶段的计划步骤中，若此特工位于杀戮区内，且你在第一次机会出现时选择放弃，你获得1CP。在判定这一点时，忽略任务包中的每个战略计划（若有）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Torturous Vision",
+            "zh": "苦痛视界"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, if it doesn’t have any of your Pain tokens when it performs either the Fight or Shoot action, it can gain one of your Pain tokens when you select a valid target or an enemy operative to fight against.",
+            "zh": "在此特工的每次激活中限一次，若它执行近战或射击行动时没有你的任何痛楚标记，则在你选择有效目标或选择要与之近战的敌方特工时，它可以获得你的一个痛楚标记。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Kabalite Agent",
+        "zh": "阴谋团特使"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "AGENT"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Splinter rifle",
+            "zh": "毒晶步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sadistic Competition",
+            "zh": "残暴竞争"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a friendly HAND OF THE ARCHON operative gains one of your Pain tokens, one friendly HAND OF THE ARCHON AGENT operative that doesn’t have one of your Pain tokens can also gain one.",
+            "zh": "每个转折点限一次，当一名己方执政官之手特工获得你的一个痛楚标记时，一名没有你的痛楚标记的己方执政官之手特使特工也可以获得一个。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Kabalite Crimson Duellist",
+        "zh": "阴谋团猩红决斗者"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "CRIMSON DUELLIST"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Splinter pistol",
+            "zh": "毒晶手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": "射程 8\"，致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Razorflail",
+            "zh": "剃刀链枷"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Tangle *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Tangle *",
+            "zh": "残暴，挥打 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Brutal Display",
+            "zh": "暴力演出"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative incapacitates an enemy operative within its control range, you can select one other enemy operative visible to and within 6\" of either this operative or the incapacitated enemy operative. Until the start of the next turning point, that other enemy operative cannot control markers or perform the Pick Up Marker or mission actions.",
+            "zh": "每个转折点限一次，当此特工使其控制范围内的一名敌方特工残废时，你可以选择另一名敌方特工，该敌方特工必须对此特工或那名已残废的敌方特工中的任意一方可见，且位于其6\"内。直到下一个转折点开始，该另一名敌方特工不能控制标识，也不能执行拾取标识或任务行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Crimson Duellist",
+            "zh": "猩红决斗者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Fight actions during its activation.",
+            "zh": "此特工在其激活期间可以执行两次近战行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Tangle",
+            "zh": "* 挥打"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": "每当此特工使用此武器进行近战或反击时，你的每个格挡都可分配用于格挡两个未解决的成功结果（而非一个）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Kabalite Disciple of Yaelindra",
+        "zh": "阴谋团叶琳德拉信徒"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "DISCIPLE OF YAELINDRA"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Stinger pistol",
+            "zh": "毒刺手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+",
+            "Stinger *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+, Stinger *",
+            "zh": "射程 8\"，致命 5+，毒刺 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Stinger",
+            "zh": "* 毒刺"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is incapacitated by this weapon, before it’s removed from the killzone, inflict D3 damage on each other operative visible to and within 2\" of it (roll separately for each). Each operative subsequently incapacitated as a result of this weapon rule will cause this to happen again.",
+            "zh": "每当一名敌方特工被此武器残废时，在其被移出杀戮区之前，对位于其 2\" 内且对其可见的每名其他特工造成 D3 点伤害（每个目标分别掷骰）。每名随后因此武器规则而残废的特工，都会使此效果再次发生。"
+          }
+        },
+        {
+          "name": {
+            "en": "TORMENT GRENADE",
+            "zh": "折磨手雷"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to and within 6\" of this operative. That operative and each other operative within 1\" of it takes a poison test. For an operative to take a poison test, roll one D6, adding 1 to the result if that operative has a Save stat of 4+ or worse: on a 3+, inflict D3 damage on that operative and it gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名位于此特工 6\" 内且对其可见的敌方特工。该特工以及位于其 1\" 内的每名其他特工都要进行一次毒素测试。特工接受毒素测试时，掷一枚 D6，如果该特工的豁免为 4+ 或更差，则结果加 1：若结果为 3+，则对该特工造成 D3 点伤害，并使其获得一枚你的毒素标记（若其尚未拥有）。每当一名拥有你的一枚毒素标记的特工被激活时，对其造成 D3 点伤害。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Kabalite Elixicant",
+        "zh": "阴谋团酏剂师"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "ELIXICANT"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Splinter rifle",
+            "zh": "毒晶步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Stim-needler",
+            "zh": "激素注射枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 0,
+          "dmg_crit": 0,
+          "damage_raw": "0/0",
+          "range_in": 3,
+          "rules": [
+            "Lethal 3+",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Lethal 3+, Stun",
+            "zh": "射程 3\"，致命 3+，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Combat Drugs",
+            "zh": "战斗药剂"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of the Select Operatives step, if this operative is selected for deployment, select one of the following COMBAT DRUG rules for friendly HAND OF THE ARCHON operatives to have for the battle: Painbringer: Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 6, subtract 1 from that inflicted damage. Adrenalight: In the Ready step of each Strategy phase, you can select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens. Hypex: You can ignore any changes to this operative’s Move stat from being injured.",
+            "zh": "在选择特工步骤结束时，若此特工被选中进行部署，则为执政官之手的己方特工选择以下一项战斗药剂规则，使其在本场战斗中拥有该规则：Painbringer：每当一颗攻击骰对此特工造成 3 或更多伤害时，掷一枚 D6：若结果为 6，则从该次造成的伤害中减去 1。Adrenalight：在每个战略阶段的就绪步骤中，你可以选择一名拥有此战斗药剂的己方特工，使其获得一枚你的痛苦标记。Hypex：你可以忽略此特工因受创而产生的移动属性上的任何变化。"
+          }
+        },
+        {
+          "name": {
+            "en": "ADMINISTER DRUG",
+            "zh": "注射药剂"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly HAND OF THE ARCHON operative visible to and within 3\" of this operative, then select one of the following for that friendly operative: It regains up to 2D3 lost wounds. Select a different COMBAT DRUG rule for it to have for the battle (this replaces its previous one). This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名位于此特工 3\" 内且对其可见的己方执政官之手特工，然后为该己方特工选择以下一项：它恢复至多 2D3 点已损失的耐伤。选择一项不同的战斗药剂规则，使其在本场战斗中拥有该规则（这会替换其原先的规则）。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Kabalite Flayer",
+        "zh": "阴谋团剥皮者"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "FLAYER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pain sculptors",
+            "zh": "塑苦刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Flay *"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Flay *",
+            "zh": "无休，剥皮 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Insensible to Pain",
+            "zh": "不觉疼痛"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal and Critical Dmg of 3 or more inflicts 1 less damage on this operative.",
+            "zh": "若普通或关键伤害为 3 或更高，则对此特工造成的伤害减少 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Flay",
+            "zh": "* 剥皮"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is using this weapon, the first time you strike with a critical success during that sequence, you can select one friendly HAND OF THE ARCHON operative within 6\" of it to gain one of your Pain tokens.",
+            "zh": "每当此特工使用此武器时，在该序列中你首次以关键成功进行出击时，你可以选择位于其 6\" 内的一名己方执政官之手特工，使其获得一枚你的痛苦标记。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hand-of-the-archon:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Kabalite Gunner",
+        "zh": "阴谋团炮手"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Blaster",
+            "zh": "爆能枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Piercing 2",
+            "zh": "穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Shredder",
+            "zh": "破裂枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Rending, Torrent 2\"",
+            "zh": "撕裂，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "hand-of-the-archon:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Kabalite Heavy Gunner",
+        "zh": "阴谋团重炮手"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dark lance",
+            "zh": "暗黑光矛"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 7,
+          "damage_raw": "6/7",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing 2",
+            "zh": "重型(仅限冲刺)，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter cannon (focused)",
+            "zh": "毒晶炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Lethal 5+",
+            "zh": "重型(仅限冲刺)，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Splinter cannon (sweeping)",
+            "zh": "毒晶炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Lethal 5+",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Lethal 5+, Torrent 1\"",
+            "zh": "重型(仅限冲刺)，致命 5+，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "hand-of-the-archon:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Kabalite Skysplinter Assassin",
+        "zh": "阴谋团天裂刺客"
+      },
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "SKYSPLINTER ASSASSIN"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Razorwing",
+            "zh": "刃翼"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Saturate",
+            "Seek",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Saturate, Seek, Silent",
+            "zh": "集中、追踪、安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Shardcarbine",
+            "zh": "毒晶卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Lethal 5+",
+            "zh": "毁灭 2，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Array of blades",
+            "zh": "成套刀具"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Merciless Hunter",
+            "zh": "无情猎手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative doesn’t perform the Mark unique action (see other side of card) during its activation, it can perform two Shoot actions during its activation, but a razorwing must be selected for one (and only one) of those actions.",
+            "zh": "若此特工在其激活期间没有执行“标记”独特行动（见卡牌背面），则它可以在其激活期间执行两次射击行动，但必须为其中一次（且仅一次）行动选择刃翼。"
+          }
+        },
+        {
+          "name": {
+            "en": "Omen",
+            "zh": "预示"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Select Operatives step, when you’re selecting equipment, you can select one enemy operative or one other friendly HAND OF THE ARCHON operative (reveal your selection when you reveal equipment). Whenever attack or defence dice are rolled for that operative: If it’s an enemy operative, your opponent must re-roll their dice results of 6. If it’s a friendly operative, you can re-roll any of your dice results of 1.",
+            "zh": "在选择特工步骤中，当你选择装备时，你可以选择一名敌方特工或另一名己方执政官之手特工（在你公开装备时公开你的选择）。每当为那名特工掷攻击骰或防御骰时：若它是敌方特工，则你的对手必须重掷其结果为 6 的骰子。若它是己方特工，则你可以重掷你的任意结果为 1 的骰子。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARK",
+            "zh": "标记"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever this operative is shooting that enemy operative you can use this effect. If you do: This operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative",
+            "zh": "选择一名对此特工可见的敌方特工。直到转折点结束为止，每当此特工射击该敌方特工时，你可以使用此效果。若你如此做：此特工的远程武器拥有追踪轻型武器规则。该敌方特工不能被遮挡。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Power From Pain",
+        "zh": "痛苦之力"
+      },
+      "text": {
+        "en": "The Drukhari feed on the souls of their slain and tortured victims, drawing sustenance from the terrible agonies they inflict.\nAfter a friendly HAND OF THE ARCHON operative performs an action, it gains one of your Pain tokens if:\n- An enemy operative was injured during that action, but was not incapacitated.\n- An enemy operative was incapacitated during that action. If that enemy operative had a Wounds stat of 12 or more, that friendly operative gains two of your Pain tokens instead.\nYou can spend friendly operatives’ Pain tokens on invigorations when the ‘when’ condition is met. You cannot use more than one invigoration per activation or counteraction, except Stimulated Senses, which can be used once per activation or counteraction in addition to another invigoration.",
+        "zh": "黑暗灵族以被他们杀害和折磨的受害者的灵魂为食，从他们造成的可怕痛苦中汲取养分。\n在友方执政官之手特工执行一次行动后，若满足以下条件，该特工获得你的一个痛苦指示物：\n- 一名敌方特工在该次行动中受创，但并未残废。\n- 一名敌方特工在该次行动中残废。如果该敌方特工的耐伤属性为 12 或更高，则该己方特工改为获得你的两个痛苦指示物。\n当满足“when”条件时，你可以花费己方特工的痛苦指示物来使用激励。每次激活或反制时，你使用的激励不能超过一个，但 Stimulated Senses 除外：除另一项激励外，它还可在每次激活或反制中使用一次。"
+      }
+    },
+    {
+      "name": {
+        "en": "Invigorations",
+        "zh": "激励"
+      },
+      "text": {
+        "en": "Dark Animus\nWhen: During the operative’s activation, before or after it performs an action.\nEffect: Until the start of the operative’s next activation, add 1 to its APL stat.\nAccelerated Rejuvenation\nWhen: During the operative’s activation or counteraction, before or after it performs an action.\nEffect: The operative regains up to D3+1 lost wounds.\nVitalised Surge\nWhen: After the operative incapacitates an enemy operative and that enemy operative is removed from the killzone.\nEffect: The operative can immediately perform a free Dash action, even if it’s performed an action that prevents it from performing the Dash action.\nStimulated Senses\nWhen: After rolling your attack or defence dice for the operative.\nEffect: You can re-roll any of your dice results of one result (e.g. results of 2).",
+        "zh": "Dark Animus\n当：在该特工的激活期间，在其执行行动之前或之后。\n效果：在该特工的下一次激活开始之前，其行动点数上限加 1。\nAccelerated Rejuvenation\n当：在该特工的激活或反制期间，在其执行行动之前或之后。\n效果：该特工恢复至多 D3+1 点已损失的生命值。\nVitalised Surge\n当：该特工使一名敌方特工残废，且该敌方特工被移出杀戮区后。\n效果：该特工可以立即执行一次免费的冲刺行动，即使它已经执行过一项会阻止它执行冲刺行动的行动。\nStimulated Senses\n当：在为该特工掷完你的攻击骰或防御骰后。\n效果：你可以重掷你的骰子结果中任意一种结果（例如结果为 2 的结果）。"
+      }
+    },
+    {
+      "name": {
+        "en": "Rifles",
+        "zh": "步枪"
+      },
+      "text": {
+        "en": "The long-barrelled splinter rifles carried by Kabalite Warriors are incredibly accurate in the hands of a skilled user.\nWhenever a friendly HAND OF THE ARCHON operative is shooting with a splinter rifle during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, that weapon has the Accurate 1 weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+        "zh": "由 Kabalite Warriors 携带的长管毒晶步枪，在技艺娴熟的使用者手中极其精准。\n每当一名友方执政官之手特工在激活期间使用毒晶步枪进行射击时，若其在该次激活中尚未执行冲锋、后撤或转移行动，则该武器拥有精准 1 武器规则。请注意，该特工在射击后执行这些行动并不受限。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "BLADE ARTISTS",
+          "zh": "刀艺师"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly HAND OF THE ARCHON operatives’ melee weapons have the Rending weapon rule.",
+          "zh": "友方执政官之手特工的近战武器拥有撕裂武器规则。"
+        },
+        "fluff": {
+          "en": "The Drukhari have made a macabre art form of melee combat, slaughtering their victims with flensing strikes and heart-piercing thrusts.",
+          "zh": "黑暗灵族将近战格斗发展成为一种阴森的艺术形式，用剥皮般的斩击和刺穿心脏的突刺屠杀他们的受害者。"
+        }
+      },
+      {
+        "name": {
+          "en": "FROM DARKNESS, DEATH",
+          "zh": "死亡从暗中袭来"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly HAND OF THE ARCHON operative is activated, before you determine its order, you can select one enemy operative that friendly operative isn’t a valid target for. Until the end of that activation, the first time that friendly operative is shooting against or fighting against that enemy operative, you can retain one of your normal successes as a critical success instead.",
+          "zh": "每当一名友方的执政官之手特工被激活时，在你确定其命令之前，你可以选择一名敌方特工，该己方特工不是它的有效目标。直到该次激活结束为止，该己方特工第一次对那名敌方特工进行射击或近战时，你可以改为将你的一个普通成功保留为关键成功。"
+        },
+        "fluff": {
+          "en": "Honour is an alien concept to the Drukhari. They make use of distraction and misdirection to butcher unsuspecting foes from the shadows.",
+          "zh": "荣誉对黑暗灵族而言是一个陌生的概念。他们利用干扰和误导，从阴影中屠杀毫无防备的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "MERCILESS SADISTS",
+          "zh": "无情施虐者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly HAND OF THE ARCHON operative is shooting against or fighting against an enemy operative that was wounded at the start of the action, that friendly operative’s weapons have the Balanced weapon rule.",
+          "zh": "每当友方执政官之手特工对一名在行动开始时受伤的敌方特工进行射击或近战时，该己方特工的武器拥有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "The Drukhari are sustained by the agony of others and are devoid of pity. There is no act of depraved torture to which they will not stoop.",
+          "zh": "黑暗灵族依靠他人的痛苦维持自身，毫无怜悯之心。没有任何一种堕落残忍的酷刑是他们不愿屈身施行的。"
+        }
+      },
+      {
+        "name": {
+          "en": "DENIZENS OF NIGHT",
+          "zh": "夜之住民"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly HAND OF THE ARCHON operative that’s more than 2\" from enemy operatives, if Heavy or Light terrain is intervening, or any part of that friendly operative’s base is underneath Vantage terrain, you can re-roll one of your defence dice.",
+          "zh": "每当一名敌方特工对一名距离敌方特工超过 2\" 的友方执政官之手特工射击时，若存在重型或轻型地形阻碍，或该己方特工底座的任何部分位于制高点地形下方，你可以重掷你的一颗防御骰。"
+        },
+        "fluff": {
+          "en": "Hailing from Commorragh – the Dark City – the Drukhari are born and raised in shadow, and use it to conceal their movements.",
+          "zh": "黑暗灵族来自 Commorragh——黑暗之城——他们在阴影中出生和成长，并利用阴影隐藏自己的行动。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "CRUEL DECEPTION",
+          "zh": "残酷诡计"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly HAND OF THE ARCHON operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": "在一名己方执政官之手特工激活期间，在该特工执行行动之前或之后，使用此交战计谋。在该次激活期间，该特工可以少花费1 AP执行后撤行动。"
+        },
+        "fluff": {
+          "en": "The denizens of the Dark City are well versed in deceit and betrayal. In battle, they put these talents to good use, hitting their foes hard before melting away into the shadows.",
+          "zh": "黑暗之城的居民深谙欺骗与背叛之道。在战斗中，他们将这些才能发挥得淋漓尽致：先重创敌人，再悄然遁入阴影之中。"
+        }
+      },
+      {
+        "name": {
+          "en": "HEINOUS ARROGANCE",
+          "zh": "可憎傲慢"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate a friendly operative. You can skip that activation.",
+          "zh": "当轮到你激活一名己方特工时，使用此交战计谋。你可以跳过该次激活。"
+        },
+        "fluff": {
+          "en": "To the conceited Drukhari, all opponents are little more than vermin – to be ignored or exterminated.",
+          "zh": "在自命不凡的黑暗灵族看来，所有对手都不过是鼠辈——要么无视，要么赶尽杀绝。"
+        }
+      },
+      {
+        "name": {
+          "en": "DEVIOUS SCHEME",
+          "zh": "邪恶计划"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after an opponent uses a firefight ploy (excluding one that costs 0CP). The next time they would use that ploy, they must spend 1 additional CP to do so (at which point this effect ends). You cannot use this ploy again during the battle until its effect has ended.",
+          "zh": "在对手使用一项交战计谋后使用此交战计谋（花费0CP的计谋除外）。对手下一次使用该计谋时，必须额外花费1 CP才能使用（此时该效果结束）。在该效果结束之前，你在此场战斗中不能再次使用此计谋。"
+        },
+        "fluff": {
+          "en": "Schemers all, the Drukhari are used to staying one step ahead of their opponents and confounding their every move.",
+          "zh": "黑暗灵族个个都是阴谋家，惯于领先对手一步，并令对手的每一步都陷入混乱。"
+        }
+      },
+      {
+        "name": {
+          "en": "PREY ON THE WOUNDED",
+          "zh": "掠食伤者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly HAND OF THE ARCHON operative, if it’s shooting against or fighting against an enemy operative that was wounded at the start of the action. You can re-roll any of your attack dice.",
+          "zh": "若一名己方执政官之手特工正对一名敌方特工射击或与之近战，且该敌方特工在本次行动开始时处于受伤状态，则在你为该特工投掷攻击骰后，可使用此交战计谋。你可以重掷你的任意攻击骰。"
+        },
+        "fluff": {
+          "en": "Drukhari are drawn to agony, seeking out the injured to land a killing blow.",
+          "zh": "黑暗灵族被痛苦所吸引，会寻找受创者，以给予致命一击。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHAIN SNARE",
+          "zh": "链缚陷阱"
+        },
+        "text": {
+          "en": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly HAND OF THE ARCHON operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation / counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.",
+          "zh": "每当一名敌方特工在一名己方执政官之手特工的控制范围内将要执行后撤行动时，若该己方特工的控制范围内没有其他敌方特工，你可以使用此规则。若你使用此规则，则投掷两枚D6；若该敌方特工的耐伤高于该己方特工，则改为投掷一枚D6。若任一结果为4+，则该敌方特工在该次激活／反制期间不能执行该行动（不会为此花费任何AP），并且你在该转折点内不能再次使用此规则。"
+        },
+        "fluff": {
+          "en": "Composed of hooked blades attached to a length of chain, this weapon bites into the flesh or armour of the wielder’s target, preventing them from fleeing.",
+          "zh": "这件武器由固定在长链上的钩刃组成，会咬入使用者目标的皮肉或护甲，使其无法逃脱。"
+        }
+      },
+      {
+        "name": {
+          "en": "TOXIN COATING",
+          "zh": "剧毒涂层"
+        },
+        "text": {
+          "en": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is fighting or retaliating and you’re selecting a melee weapon, you can use this rule. If you do, until the end of that sequence, that operative’s melee weapon has the Lethal 5+ weapon rule.",
+          "zh": "每个转折点至多两次，每当一名己方执政官之手特工正在进行近战或反击且你正在选择近战武器时，你可以使用此规则。若你如此做，则直到该序列结束，该特工的近战武器具有致命5+武器规则。"
+        },
+        "fluff": {
+          "en": "Drukhari raiders are known to coat their blades in venom, ensuring that even the slightest nick of blade against flesh is fatal.",
+          "zh": "黑暗灵族劫掠者以在刀刃上涂抹毒液而闻名；哪怕刀刃只是最轻微地划破皮肉，也足以致命。"
+        }
+      },
+      {
+        "name": {
+          "en": "WICKED BLADES",
+          "zh": "凶险利刃"
+        },
+        "text": {
+          "en": "Add 1 to the Atk stat of friendly HAND OF THE ARCHON operatives’ array of blades.",
+          "zh": "将己方执政官之手特工的成套刀具的攻击属性加1。"
+        },
+        "fluff": {
+          "en": "Light yet deadly, the jagged edge of this blade has been crafted to ensure maximum agony as it’s plunged into the flesh of a victim.",
+          "zh": "这把刀刃轻盈却致命，其锯齿状刃缘经过精心打造，刺入受害者皮肉时能造成最大程度的苦痛。"
+        }
+      },
+      {
+        "name": {
+          "en": "REFINED POISON",
+          "zh": "精炼毒药"
+        },
+        "text": {
+          "en": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is performing the Shoot action and you select a shardcarbine, splinter cannon, splinter pistol, splinter rifle or stinger pistol, you can use this rule. If you do, until the end of that action, add 1 to the Normal Dmg stat of that weapon.",
+          "zh": "每个转折点至多两次，每当一名己方执政官之手特工正在执行射击行动，且你选择毒晶卡宾枪、splinter cannon、毒晶手枪、毒晶步枪或毒刺手枪时，你可以使用此规则。若你如此做，则直到该行动结束，该武器的常规伤害加1。"
+        },
+        "fluff": {
+          "en": "Splinter rounds are infused with exquisitely lethal concoctions distilled from the potent venoms and toxins of deadly flora and fauna.",
+          "zh": "毒晶弹中注入了精妙的致命药剂，这些药剂由致命动植物的强效毒液和毒素蒸馏而成。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Pain tokens (Values 1 & 2)",
+        "zh": "痛苦指示物（数值 1 与 2）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Omen token",
+        "zh": "预示指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Toxin Coating token",
+        "zh": "剧毒涂层指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Brutal Display token",
+        "zh": "暴力演出指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Hypex token",
+        "zh": "Hypex 指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Refined Poison token",
+        "zh": "精炼毒药指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Poison token",
+        "zh": "毒药指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Painbringer token",
+        "zh": "Painbringer 指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sadistic Competition token",
+        "zh": "残暴竞争指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "解析器备注: 武器 Array of blades rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,1290 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "murderwing",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/murderwing",
+    "fetched": "2026-12-28",
+    "sha256_html": "327aed9ca4851d756c1b5dedd834b85c4aa6910bd6ef9b19c08fa06948571f5a",
+    "html_bytes": 1415250,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Murderwing",
+    "zh": "屠戮之翼"
+  },
+  "faction": {
+    "en": "Chaos Space Marines",
+    "zh": "混沌星际战士"
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": "混沌"
+  },
+  "season": "tomb-world",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "murderwing:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Murderwing Chaos Lord",
+        "zh": "屠戮之翼混沌领主"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "LEADER",
+        "LORD"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Lightning claw",
+            "zh": "闪电爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": "致命 5+，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Power fist",
+            "zh": "动力拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": "残暴，震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Relic lightning claws",
+            "zh": "圣物闪电双爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+, Rending",
+            "zh": "无休，致命 5+，撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Path to Damnation",
+            "zh": "受咒之道"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative starts the battle with 1 Damnation point. Once per action, you can attempt to use one Boon of Damnation when it specifies (see right). If you do, roll one D6 and compare the result to the number of Damnation points this operative has; if the result is: Higher: Resolve the rule, then this operative gains 1 Damnation point. Equal: Do not resolve the rule. Less: Inflict damage on this operative equal to its number of Damnation points and do not resolve the rule. If this operative has 6 Damnation points, resolve the rule without rolling. Note that you cannot make an attempt more than once per action, regardless of the D6 result.",
+            "zh": "此特工在战斗开始时拥有 1 点诅咒点数。每个行动一次，当某项诅咒恩惠有注明时（见右侧），你可以尝试使用该诅咒恩惠。若你如此做，掷一枚 D6 并将结果与此特工拥有的诅咒点数相比；若结果为：更高：结算该规则，然后此特工获得 1 点诅咒点数。相等：不结算该规则。更低：对此特工造成等同于其诅咒点数的伤害，并且不结算该规则。若此特工拥有 6 点诅咒点数，则无需掷骰即可结算该规则。注意，无论 D6 结果为何，每个行动你都不能尝试超过一次。"
+          }
+        },
+        {
+          "name": {
+            "en": "Boons of Damnation",
+            "zh": "诅咒恩惠"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Boons of Damnation are as follows (resolved with a D6 roll, see opposite): When an attack dice inflicts damage of 3 or more on this operative, you can ignore an amount of damage equal to this operative’s Damnation points. When this operative is fighting or retaliating and you strike with an attack dice, you can inflict an amount of additional damage equal to this operative’s Damnation points.",
+            "zh": "诅咒恩惠如下（通过掷一枚 D6 来结算，见对页）：当一枚攻击骰对此特工造成 3 点或更多伤害时，你可以忽略等同于此特工诅咒点数的伤害量。当此特工进行近战或反击，且你以攻击骰出击时，你可以造成等同于此特工诅咒点数的额外伤害。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Murderwing Champion",
+        "zh": "屠戮之翼勇士"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "CHAMPION"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Power fist",
+            "zh": "动力拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": "残暴，震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Chaos Champion",
+            "zh": "混沌勇士"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Remove your Challenge token from the enemy operative that has it (if any), then select one enemy operative to gain your Challenge token. Whenever this operative is fighting against or retaliating against an enemy operative that has your Challenge token, in the Select Weapons step, you can select one of the following weapon rules for this operative’s melee weapons to have until the end of the sequence: Balanced, Brutal, Punishing, Severe, Shock.",
+            "zh": "战略计划。将你的挑战指示物从持有它的敌方特工上移除（若有），然后选择一名敌方特工，使其获得你的挑战指示物。每当此特工针对持有你的挑战指示物的敌方特工进行近战或反击时，在选择武器步骤中，你可以为该特工选择以下一项武器规则，使其近战武器在序列结束前获得该规则：平衡、残暴、重击、严重、震荡。"
+          }
+        },
+        {
+          "name": {
+            "en": "Path to Glory",
+            "zh": "荣耀之路"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an enemy operative that has your Challenge token, you gain 1CP.",
+            "zh": "每当此特工使一名拥有你的挑战指示物的敌方特工陷入残废时，你获得 1CP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Murderwing Curseclaw",
+        "zh": "屠戮之翼诅咒利爪"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "CURSECLAW"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Mutated claws",
+            "zh": "变异利爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Frenzied Attack",
+            "zh": "狂热攻击"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": "若此特工在近战行动期间陷入残废，则你可以在此特工被移出杀戮区之前，于该序列中用你一个尚未结算的成功结果对该敌方特工出击。"
+          }
+        },
+        {
+          "name": {
+            "en": "SNATCH",
+            "zh": "抓取"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "BOOST action. Select one enemy operative within this operative’s BOOST ZONE. Both players roll one D6 and add their respective operative’s Wounds stat to their result. If your result is higher, remove that enemy operative from the killzone and set it back up within this operative’s BOOST ZONE or control range. It must be set up in a location it can be placed and cannot be set up further away from this operative than where it began. If that enemy operative is set up within this operative’s control range, the Fall Back or Reposition action ends (allowing this operative to end that action within control range of enemy operatives). This operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+            "zh": "BOOST 行动。选择此特工 BOOST ZONE 内的一名敌方特工。双方玩家各掷一枚 D6，并将各自特工的耐伤加到其结果上。若你的结果更高，则将该敌方特工移出杀戮区，并将其重新部署在此特工的 BOOST ZONE 或控制范围内。它必须被部署在可以放置它的位置，且部署后与此特工的距离不能比其最初所在的位置更远。若该敌方特工被部署在此特工的控制范围内，则后撤或转移行动结束（允许此特工在敌方特工的控制范围内结束该行动）。此特工通常不能执行此行动，而是在因 BOOST 进行部署后，于后撤或转移行动期间执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Murderwing Depredator",
+        "zh": "屠戮之翼毁掠者"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "DEPREDATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Great chainaxe",
+            "zh": "链锯巨斧"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Horrifying Dismemberment",
+            "zh": "可怕肢解"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an enemy operative while fighting or retaliating, select one other enemy operative visible to and within 3\" of either this operative or the incapacitated enemy operative. Subtract 1 from that enemy operative’s APL stat until the end of its next activation.",
+            "zh": "每当此特工在近战或反击中使一名敌方特工残废时，选择另一名敌方特工，该特工须对此特工或那名已残废的敌方特工之一可见，且位于其 3\" 内。使那名敌方特工的行动点数上限减去 1，直到其下一次激活结束。"
+          }
+        },
+        {
+          "name": {
+            "en": "CARVING BLOW",
+            "zh": "旋斩劈杀"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Inflict 2D3 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each). This operative cannot perform this action while it has a Conceal order, or during the same activation in which it performed the Slice From Above action (see Bladefins faction equipment), the Clawed Charge action (see Clawed Armour faction equipment) or two Fight actions (and vice versa).",
+            "zh": "按你选择的顺序，对位于此特工 2\" 内且对其可见的每一名其他特工造成 2D3 伤害（分别掷骰）。此特工具有隐匿命令时不能执行此行动，或在已执行过 Slice From Above 行动（参见刃鳍阵营装备）、Clawed Charge 行动（参见尖爪铠甲阵营装备）或两次近战行动的同一激活中，也不能执行此行动（反之亦然）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Murderwing Huntmaster",
+        "zh": "屠戮之翼狩戮者"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "HUNTMASTER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Pinned Prey",
+            "zh": "钉住猎物"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, if no other enemy operatives are within this operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than this operative. If any result is a 4+, that enemy operative cannot perform that action during that activation / counteraction (no AP are spent on it).",
+            "zh": "每当一名敌方特工位于此特工的控制范围内并即将执行后撤行动时，若此特工的控制范围内没有其他敌方特工，你可以使用此规则。若你如此做，掷两个 D6；若该敌方特工的耐伤高于此特工，则改为掷一个 D6。若任一结果为 4+，该敌方特工在该次激活／反制中不能执行该行动（不会为其消耗 AP）。"
+          }
+        },
+        {
+          "name": {
+            "en": "STRIKE FROM ABOVE",
+            "zh": "凌空重击"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "BOOST action. Inflict 2D3+1 damage on one enemy operative within this operative’s BOOST ZONE. This operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+            "zh": "BOOST 行动。对此特工的 BOOST ZONE 内的一名敌方特工造成 2D3+1 伤害。此特工通常不能执行此行动。作为代替，它会在通过 BOOST 完成布置后，于后撤或转移行动期间执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Murderwing Raptor",
+        "zh": "屠戮之翼猛禽"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RAPTOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Thrill of Flight",
+            "zh": "翱翔之悦"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative does a BOOST during its activation: You can remove any changes to its APL stat. You can ignore any changes to its stats from being injured (including its weapons’ stats) until the end of the activation",
+            "zh": "每当此特工在其激活期间进行 BOOST：你可以移除对其行动点数上限的任何改动。你可以忽略它因受创而对其属性造成的任何改动（包括其武器的属性），直到该次激活结束。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Murderwing Shrieker",
+        "zh": "屠戮之翼啸叫者"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SHRIEKER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Modified Vox-casters",
+            "zh": "改装扩声器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 3\" of this operative, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this",
+            "zh": "每当一名敌方特工位于此特工 3\" 内时，你的对手必须为该敌方特工额外花费 1 AP，才能执行拾取标识行动和任务行动。每当判定一枚标识的控制权时，若争夺该标识的敌方特工中至少有一名位于此特工 3\" 内，则将这些敌方特工的行动点数上限总和视为低 1。注意，这并不是对行动点数上限的改动，因此任何改动都与此效果累计。"
+          }
+        },
+        {
+          "name": {
+            "en": "SHRIEK",
+            "zh": "啸叫"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative that’s visible to and within 6\" of this operative. Alternatively, select one enemy operative within this operative’s BOOST ZONE (at which point this becomes a BOOST action). If enemy operatives are within control range of this operative, you cannot select an enemy operative that isn’t. Inflict D3 damage on the selected operative and subtract 1 from its APL stat until the end of its next activation. This operative cannot perform this action while it has a Conceal order. If you’re selecting an enemy operative within this operative’s BOOST ZONE, this operative cannot perform this action normally. Instead, it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+            "zh": "选择一名对此特工可见且位于此特工 6\" 内的敌方特工。或者，选择此特工的 BOOST ZONE 内的一名敌方特工（此时此行动变为 BOOST 行动）。若有敌方特工位于此特工的控制范围内，你不能选择不在此控制范围内的敌方特工。对选中的特工造成 D3 伤害，并使其行动点数上限减去 1，直到其下一次激活结束。此特工具有隐匿命令时不能执行此行动。若你选择的敌方特工位于此特工的 BOOST ZONE 内，此特工通常不能执行此行动。作为替代，它会在通过 BOOST 完成布置后，于后撤或转移行动期间执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "murderwing:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Murderwing Skysear",
+        "zh": "屠戮之翼天燎者"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SKYSEAR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": "火焰喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": "射程 8\"，集中，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": "热熔枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": "等离子枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": "等离子枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "murderwing:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Murderwing Warp Talon",
+        "zh": "屠戮之翼次元爪"
+      },
+      "keywords": [
+        "MURDERWING",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "WARP TALON"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lightning claws",
+            "zh": "闪电爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+, Rending",
+            "zh": "无休，致命 5+，撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Slice the Veil",
+            "zh": "割破帷幕"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When setting up this operative before the battle, you can set it up in the warp instead: place it to one side instead of in the killzone. In the first Firefight phase, when this operative is activated, place one of your Warp markers wholly within your territory, then expend this operative. In the second Firefight phase, when this operative is activated, set it up with an order of your choice in a location it can be placed either wholly within your drop zone, or wholly within your territory contesting your Warp marker. Continue its activation as normal, but during that activation you cannot spend more than 2AP for it and it cannot use more than 4\" of move distance. Whenever this operative is in the warp, it cannot be the ready friendly MURDERWING operative for the Malicious Narcissism firefight ploy.",
+            "zh": "在战斗前布置此特工时，你可以改为将其布置在亚空间：将它放到一旁，而不是放进杀戮区。在第一个交战阶段，当此特工被激活时，将你的一枚次元标识完全放置在你的领地内，然后消耗此特工。在第二个交战阶段，当此特工被激活时，为其选择命令并进行布置，放置位置须使它完全位于你的降落区内，或完全位于你的领地内并争夺你的次元标识。照常继续其激活，但在该次激活中，你不能为它花费超过 2AP，且它不能使用超过 4\" 的移动距离。每当此特工处于亚空间中时，它不能成为独赏自恶交战计谋所需的就绪己方屠戮之翼特工。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Jump Pack",
+        "zh": "跳跃背包"
+      },
+      "text": {
+        "en": "Armour-mounted propulsion systems enable these warriors to traverse the battlefield in bounding, jetassisted leaps.\nWhenever a friendly MURDERWING operative is performing the Charge, Fall Back or Reposition action during its activation, at the start of any straight-line increment, as long as no part of its base is underneath Vantage terrain, it can do a BOOST for that increment. If it does, don’t move it for that increment. Instead, remove it from the killzone and set it back up wholly within x\" horizontally of its original location. X is a distance of your choice (rounded up to the nearest inch, as per the Reposition action), but it’s added to the total move distance used for that action (in other words, move plus BOOST cannot exceed the action’s move allowance). If it would BOOST during the Charge action, its move allowance cannot exceed 7\".\nThat operative must be set up in a location it can be placed and cannot be set up with any part of its base underneath Vantage terrain. In addition, unless it’s the Charge action, it cannot be set up within control range of an enemy operative. It can continue moving after a BOOST if it has any move distance remaining and the action allows it.\nIn a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, the x\" cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point – in other words, it cannot BOOST through an open hatchway\nIn this example, the MURDERWING operative (A) does a BOOST for the second increment of movement. It moves as normal during the first and third increments, as it cannot BOOST from or to a location underneath Vantage terrain.",
+        "zh": "安装在盔甲上的推进系统使这些战士能够以喷气辅助的大步腾跃穿越战场。\n每当我方屠戮之翼特工在其激活期间执行冲锋、后撤或转移行动时，在任一沿直线移动的移动段开始时，只要其底座的任何部分都不位于制高点地形下方，它就可以为该移动段执行一次推进。若它这样做，则不要在那个移动段移动它。改为将其从杀戮区移除，并重新部署，使其完全位于距其原始位置的水平距离 x\" 以内。X 是由你选择的距离（依照转移行动的规定，向上取整至最接近的英寸），但它会计入该行动所使用的总移动距离（换言之，移动加推进不得超过该行动的移动限额）。若它要在冲锋行动期间推进，其移动限额不得超过 7\"。\n该特工必须部署在可以放置它的位置，且部署时其底座的任何部分都不得位于制高点地形下方。此外，除非是冲锋行动，否则它不能部署在敌方特工的控制范围内。如果它在推进后还有任何剩余移动距离，且该行动允许，它可以继续移动。\n在使用近距离战斗规则的杀戮区中，例如杀戮区：墓穴世界，测量 x\" 时不能越过或穿过墙体地形，且该特工不能部署在访问点的另一侧——换言之，它不能通过打开的舱门进行推进。\n在此示例中，屠戮之翼特工（A）在第二个移动段执行一次推进。它在第一和第三个移动段正常移动，因为它不能从位于制高点地形下方的位置推进，也不能推进到这样的位置。"
+      }
+    },
+    {
+      "name": {
+        "en": "Boost Actions",
+        "zh": "推进行动"
+      },
+      "text": {
+        "en": "Murderwings are experts in aerial combat, lashing out at flailing prey as they soar overhead on columns of flame.\nSome actions are known as BOOST actions. These are actions performed during other actions when a BOOST is used. Each operative cannot perform more than one BOOST action per activation.\nMost BOOST actions affect enemy operatives within a friendly MURDERWING operative’s BOOST ZONE. This is the horizontal area between a friendly MURDERWING operative’s current location and the location from which it used BOOST. A marker the same size as the operative’s base can be temporarily placed to help determine this. Enemy operatives with any part of their base underneath Vantage terrain are not within friendly MURDERWING operatives’ BOOST ZONE s.\nIn this example, the top operative (C) is within the MURDERWING operative’s (A) BOOST ZONE. The bottom operative (B) is not, as its base is underneath Vantage terrain.",
+        "zh": "屠戮之翼是空战专家，他们乘着烈焰之柱在猎物头顶上空翱翔，向胡乱挣扎的猎物猛力出击。\n有些行动被称为推进行动。这些行动是在使用推进时，于其他行动期间执行的行动。每名特工每次激活不能执行超过一次推进行动。\n大多数推进行动会影响处于己方屠戮之翼特工的推进区域内的敌方特工。该区域是己方屠戮之翼特工当前所在地点与其使用推进时所处地点之间的水平区域。可以临时放置一个与该特工底座大小相同的标记，以帮助确定该区域。底座有任何一部分位于制高点地形下方的敌方特工，不属于己方屠戮之翼特工的推进区域。\n在此示例中，位于上方的特工（C）处于屠戮之翼特工（A）的推进区域内。位于下方的特工（B）则不在其中，因为其底座位于制高点地形下方。"
+      }
+    },
+    {
+      "name": {
+        "en": "Astartes",
+        "zh": "阿斯塔特"
+      },
+      "text": {
+        "en": "Murderwings are experts in aerial combat, lashing out at flailing prey as they soar overhead on columns of flame.\nDuring each friendly MURDERWING operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol must be selected for at least one of them.\nEach friendly MURDERWING operative can counteract regardless of its order.",
+        "zh": "屠戮之翼是空战专家，他们乘着烈焰之柱在猎物头顶上空翱翔，向胡乱挣扎的猎物猛力出击。\n在每个己方屠戮之翼特工的激活期间，它可以执行两次射击行动或两次近战行动。若选择的是两次射击行动，则其中至少一次行动必须选用爆矢手枪。\n无论其处于何种命令状态，每个己方屠戮之翼特工都可以进行反应。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "PREDATORS ABOVE",
+          "zh": "高空掠食者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MURDERWING operative is at least 2\" higher than the killzone floor, its weapons have the Balanced weapon rule. Whenever a friendly MURDERWING operative does a BOOST, its weapons have the Balanced weapon rule until the end of that activation.",
+          "zh": "每当己方屠戮之翼特工比杀戮区地面高出至少 2\" 时，其武器具有平衡武器规则。每当己方屠戮之翼特工进行推进时，其武器具有平衡武器规则，直到该次激活结束。"
+        },
+        "fluff": {
+          "en": "Murderwings excel when striking from above, using their mobility and jet-assisted might to massacre their enemies",
+          "zh": "屠戮之翼擅长从高处发动打击，凭借自身的机动性和喷气辅助的威力屠杀敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "CULL THE WEAK",
+          "zh": "捕杀弱者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MURDERWING operative is shooting or fighting, its weapons have the Punishing weapon rule if any of the following are true for the operative that friendly operative is shooting or fighting against: It’s at least 2\" lower than that friendly operative. Its APL stat is less than normal. It was wounded at the start of the activation / counteraction.",
+          "zh": "每当己方特工中的一名屠戮之翼特工射击或近战时，若该己方特工射击或近战所针对的特工满足以下任一条件，其武器便具有重击武器规则：它比该己方特工至少低 2\"。其行动点数上限低于正常值。它在本次激活／反制开始时已受伤。"
+        },
+        "fluff": {
+          "en": "Opportunistic predators all, the warriors of a Murderwing seek to single out and pick off the most vulnerable prey",
+          "zh": "屠戮之翼的战士个个都是伺机而动的掠食者，力求挑出并猎杀最脆弱的猎物。"
+        }
+      },
+      {
+        "name": {
+          "en": "NIGHTMARE ON HIGH",
+          "zh": "高处梦魇"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly MURDERWING operative that’s at least 2\" higher than the killzone floor, or that did a BOOST during this turning point, you can re-roll one of your defence dice.",
+          "zh": "每当一名特工射击一名比杀戮区地面高出至少 2\"、或在本次转折点期间进行过推进的己方屠戮之翼特工时，你可以重掷你的一枚防御骰。"
+        },
+        "fluff": {
+          "en": "So swift and elusive are the Murderwing, that even the most skilled of sharpshooters struggle to hit them as they soar above.",
+          "zh": "屠戮之翼如此迅捷、难以捉摸，以至于即便是技艺最精湛的神射手，在它们翱翔于高处时也难以击中它们。"
+        }
+      },
+      {
+        "name": {
+          "en": "INSTIL FEAR",
+          "zh": "惧意蚀身"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MURDERWING operative is fighting, Normal Dmg of 3 or more inflicts 1 less damage on it",
+          "zh": "每当己方屠戮之翼特工进行近战时，若普通伤害为 3 或更高，则对其造成的伤害减少 1。"
+        },
+        "fluff": {
+          "en": "Such is the savagery and horror of the Murderwing, that even the boldest of combatants find their hearts gripped by paralysing fear.",
+          "zh": "屠戮之翼的残暴与恐怖如此之甚，以至于就连最勇猛的战士，也会感到内心被令人僵直的恐惧攫住。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "MALICIOUS NARCISSISM",
+          "zh": "独赏自恶"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate with a friendly operative, if only one friendly MURDERWING operative is ready. Until the end of the turning point, whenever you have less ready friendly operatives than your opponent, you can skip your activations (in other words, you can delay that friendly MURDERWING operative’s activation until your opponent has only one ready operative). Note that you cannot counteract until that friendly MURDERWING operative is expended.",
+          "zh": "当你轮到一个己方特工进行激活时，若仅有一名己方屠戮之翼特工处于就绪状态，可使用此交战计谋。直到该转折点结束为止，每当你处于就绪状态的己方特工数量少于对手时，你可以跳过自己的激活（换言之，你可以把该己方屠戮之翼特工的激活推迟到对手仅剩一名就绪特工为止）。注意，在该己方屠戮之翼特工处于待机状态之前，你不能进行反应。"
+        },
+        "fluff": {
+          "en": "The Murderwing wait until fear is at its zenith before striking.",
+          "zh": "屠戮之翼会一直等待，直到恐惧达到顶点才发起打击。"
+        }
+      },
+      {
+        "name": {
+          "en": "MURDEROUS DESCENT",
+          "zh": "夺命俯冲"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative ends the Charge, Dash, Fall Back or Reposition action within 3\" horizontally and more than 2\" lower than a friendly MURDERWING operative (or in close quarters, within 2\" and that enemy operative must be in a different room to where it started that action). Interrupt that enemy operative’s activation / counteraction and immediately perform a free Charge action with that friendly operative. It must end that action within control range of that enemy operative. If this isn’t possible, the interruption is cancelled and this rule hasn’t been used.",
+          "zh": "当一名敌方特工结束冲锋、冲刺、后撤或转移行动时，若它与一名己方屠戮之翼特工的水平距离在 3\" 以内，且其位置比该己方特工低超过 2\"（或在近距离战斗中，与一名己方屠戮之翼特工的距离在 2\" 以内，且该敌方特工必须位于与其开始该行动时不同的房间内），便可使用此交战计谋。打断该敌方特工的激活/反应，并立即以该己方特工执行一次免费的冲锋行动。该己方特工必须在该敌方特工的控制范围内结束该行动。若无法做到，则打断被取消，且此规则视为未被使用。"
+        },
+        "fluff": {
+          "en": "Descending from lofty perches, Murderwings ambush unwary prey",
+          "zh": "屠戮之翼从高处的栖身点俯冲而下，伏击毫无防备的猎物。"
+        }
+      },
+      {
+        "name": {
+          "en": "LONG FORGOTTEN HONOUR",
+          "zh": "荣耀，早已忘却"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly MURDERWING operative is fighting or retaliating, when you resolve a critical success. Instead of striking or blocking, end that sequence (any remaining attack dice are discarded) and immediately perform a free Fall Back action up to 3\" with that operative (then the Fight action ends). That operative can do so even if it’s performed an action that prevents it from performing the Fall Back action.",
+          "zh": "当你结算一次关键成功时，若一名己方屠戮之翼特工正在进行近战或反击，可使用此交战计谋。不进行打击或封闭，而是结束该序列（任何剩余的攻击骰均被弃置），并立即让该特工执行一次免费的、至多 3\" 的后撤行动（随后该次近战行动结束）。即使该特工已经执行过会阻止其执行后撤行动的行动，它仍可执行该后撤行动。"
+        },
+        "fluff": {
+          "en": "Debased traitors all, Murderwings retain no codes of martial honour.",
+          "zh": "屠戮之翼全都是卑劣的叛徒，不保留任何武德准则。"
+        }
+      },
+      {
+        "name": {
+          "en": "WINGS OF DARKNESS",
+          "zh": "黑暗翼群"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly MURDERWING operative is performing the Fall Back or Reposition action, when it does a BOOST. That operative can be set up an additional 3\" away during that BOOST (adding this to the permitted move distance), but it cannot perform the Shoot, Fight or Carving Blow (see DEPREDATOR operative) action until the next turning point. You cannot use this ploy during the first turning point.",
+          "zh": "当一名己方屠戮之翼特工正在执行后撤或转移行动并进行推进时，可使用此交战计谋。在该次推进期间，该特工可以被设置到额外远 3\" 的位置（将此加入允许的移动距离），但在下一个转折点之前，它不能执行射击、近战或旋斩劈杀（见毁掠者特工）行动。你不能在第一转折点期间使用此计谋。"
+        },
+        "fluff": {
+          "en": "Warp-corrupted jump packs lend their wearers terrifying speed.",
+          "zh": "受亚空间腐化的跳跃背包赋予其穿戴者骇人的速度。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "BLADEFINS",
+          "zh": "刃鳍"
+        },
+        "text": {
+          "en": "Friendly MURDERWING operatives can perform the following unique action: SLICE FROM ABOVE 1AP BOOST action. Inflict D3+1 damage on one enemy operative within this operative’s BOOST ZONE. An operative cannot perform this action normally. Instead it performs this action during the Fall Back or Reposition action after setting up from a BOOST.",
+          "zh": "己方屠戮之翼特工可以执行以下独特行动：凌空斩击 1AP BOOST 行动。对此特工的 BOOST ZONE 内的一名敌方特工造成 D3+1 伤害。特工通常不能执行此行动。作为替代，它会在通过 BOOST 完成布置后，于后撤或转移行动期间执行此行动。"
+        },
+        "fluff": {
+          "en": "Corrupted power armour and warp-infused jump packs bristle with metallic spikes and scything blades with which to rend the flesh of unsuspecting prey.",
+          "zh": "受腐化的动力甲与注入了亚空间能量的跳跃背包上密布着金属尖刺和镰状利刃，用来撕裂毫无戒心之猎物的血肉。"
+        }
+      },
+      {
+        "name": {
+          "en": "CLAWED ARMOUR",
+          "zh": "尖爪铠甲"
+        },
+        "text": {
+          "en": "Friendly MURDERWING operatives can perform the following unique action: CLAWED CHARGE 0AP BOOST action. Inflict 1 damage on one enemy operative within this operative’s control range, then the Charge action ends. An operative cannot perform this action normally. Instead, it performs this action during the Charge action after setting up from a BOOST.",
+          "zh": "己方屠戮之翼特工可以执行以下独特行动：尖爪冲锋 0AP BOOST 行动。对此特工控制范围内的一名敌方特工造成 1 伤害，然后冲锋行动结束。特工通常不能执行此行动。作为替代，它会在通过 BOOST 完成布置后，于冲锋行动期间执行此行动。"
+        },
+        "fluff": {
+          "en": "Snaring claws and sharpened spurs protrude from the grotesque power armour of these predatory warriors",
+          "zh": "这些掠食战士怪诞的动力甲上，突出着用于缠捕的利爪与磨尖的距刺。"
+        }
+      },
+      {
+        "name": {
+          "en": "WARP FUEL",
+          "zh": "亚空间燃料"
+        },
+        "text": {
+          "en": "Once per turning point, when an enemy operative ends the Fall Back action during its activation, if at least one friendly MURDERWING operative was within its control range at the start of that action, you can use this rule. One of those friendly operatives can immediately perform a free Reposition or Charge action, but cannot use more than 3\" of move distance. Note that if the enemy operative doesn’t perform the Fall Back action during its own activation, this has no effect.",
+          "zh": "每转折点一次，当一名敌方特工在其激活期间结束一次后撤行动时，若该行动开始时至少有一名友方屠戮之翼特工位于其控制范围内，你可以使用此规则。其中一名该友方特工可以立即执行一次免费的转移或冲锋行动，但使用的移动距离不能超过 3\"。注意，若该敌方特工并非在其自身的激活期间执行后撤行动，则此规则没有效果。"
+        },
+        "fluff": {
+          "en": "Immersion within the warp has mutated this warrior’s body, transforming their blood into high-octane fuel that burns through veins and arteries, powering muscles and jet engines alike.",
+          "zh": "沉浸于亚空间之中，这名战士的身体发生了变异，血液被转化为高辛烷值燃料，在静脉与动脉中燃烧，为肌肉和喷气引擎提供动力。"
+        }
+      },
+      {
+        "name": {
+          "en": "VOX-CASTERS",
+          "zh": "扩声器"
+        },
+        "text": {
+          "en": "Friendly MURDERWING operatives can perform the following unique action: VOX-CRY 1AP Each enemy operative within 2\" of this operative takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, subtract 1 from its APL stat until the end of its next activation. An operative cannot perform this action while it has a Conceal order.",
+          "zh": "己方屠戮之翼特工可以执行以下独特行动：震耳呼嚎 1AP：此特工 2\" 内的每名敌方特工都要进行震荡测试。特工进行震荡测试时，掷一个 D6：若结果为 3+，则使其行动点数上限减去 1，直到其下一次激活结束。特工具有隐匿命令时不能执行此行动。"
+        },
+        "fluff": {
+          "en": "Vox-speakers wrought into the panels of corrupted power armour enhance the roar of engines and the animal cries of predatory warriors, overwhelming the senses of stunned prey.",
+          "zh": "嵌铸在腐化动力甲面板上的声讯扬声器，增强了引擎的轰鸣与掠食战士的兽性嘶吼，令惊愕猎物的感官不堪重负。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Damnation Points",
+        "zh": "天谴点数"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Warp marker",
+        "zh": "亚空间标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Challenge Token",
+        "zh": "挑战指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Warp Fuel token",
+        "zh": "亚空间燃料指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vox-casters token",
+        "zh": "扩声器指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,215 @@
+# kt_buffs —— 强化登记表格式（kt-buff/1）
+
+> 给"自动注入"用的数据层。每条＝一条**会影响射击序列**的规则（攻方或守方），带原文逐字、适用对象、条件谓词、结构化效果、投入档。
+> 用户只说"谁、用哪把枪、打谁、战况如何"，程序靠这张表自己找出全部适用强化，按投入档分层出数。
+
+## 三条原则
+
+1. **原文即数据**：`text_en` 必须从 `kt_data/site/teams/<slug>.json`（或核心规则、杀伤区存档）**逐字复制**，不许改写、不许省略、不许翻译后再抄。
+2. **只登记影响射击序列的规则**：改命中骰、防御骰、伤害、可选目标合法性、射击次数、或武器规则的才建条目。只影响近战、移动、APL、部署、任务的，在文件末尾 `not_for_shooting` 里记一行（名字＋一句为什么），不建条目。
+3. **拿不准就标歧义**：`"ambiguity": true`，并在 `notes` 里把两种读法都写出来，取**最贴字面**的那种写进 `effect`。不许自行裁定。
+
+## 文件
+
+| 文件 | 内容 |
+|---|---|
+| `kt_buffs/<slug>.json` | 一支小队一个文件 |
+| `kt_buffs/universal.json` | 通用：指挥重掷、弹药库、烟雾手雷、手雷武器等 |
+| `kt_buffs/core.json` | 核心规则里的位置条款：制高点、隐蔽与掩体的可选性 |
+| `kt_buffs/killzone_armageddon.json`、`kt_buffs/killzone_volkus.json` | 杀伤区条款 |
+| `kt_buffs/_fixtures/` | 测试夹具，不参与正式计算 |
+
+## 小队文件骨架
+
+```json
+{
+  "schema_version": "kt-buff/1",
+  "team": "legion-of-the-damned",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "This operative can perform either two Shoot actions or two Fight actions. …",
+    "anchor": "kt_data/site/teams/legion-of-the-damned.json#/faction_rules/0",
+    "note": "至少一发射击必须用爆矢手枪或爆矢枪"
+  },
+  "entries": [],
+  "not_for_shooting": [{"name_en": "…", "why": "只影响近战"}]
+}
+```
+
+`shoot_count`＝每激活能执行几次射击动作。这是各队的阵营条款（阿斯塔特双射且至少一发用爆矢手枪或爆矢枪；凡人队默认单射），从阵营规则原文取；没有这种条款就是 `"n": 1`，`text_en` 与 `anchor` 填 null。
+
+通用、核心、杀伤区文件把 `"team"` 换成 `"scope": "universal" | "core" | "killzone"`，没有 `shoot_count`。
+
+## 条目字段
+
+| 字段 | 必填 | 说明 |
+|---|---|---|
+| `id` | 是 | `<slug>:<小写短名>`，全库唯一 |
+| `source` | 是 | `type`∈`operative_ability` `faction_rule` `strategy_ploy` `firefight_ploy` `equipment` `universal` `core` `killzone`；`name_en`、`name_zh`；`anchor`＝出处（数据集里的 JSON 路径，或存档文件名＋行号） |
+| `text_en` | 是 | 原文逐字 |
+| `side` | 是 | `attacker`（我方射击时生效）或 `defender`（我方被射击时生效） |
+| `affects` | 是 | `shooting`（已建效果）；`melee`、`non_damage`、`legality` 只列不算 |
+| `applies` | 是 | 适用对象过滤，见下 |
+| `when` | 是 | 条件谓词列表，**全部为真**才适用；无条件就写 `[]` |
+| `effect` | 是（`affects: shooting` 时） | 结构化效果，见下 |
+| `variants` | 否 | 互斥变体：`[{"when": [...], "effect": {...}, "note": "..."}]`。第一个条件全真的变体取代 `effect`；都不真则用 `effect` |
+| `setup` | 否 | 前置动作的条目 id。条件依赖某种标记，而标记要靠队友或本特工先做一个动作时填 |
+| `tier` | 是 | `T0`~`T4`，见下 |
+| `cost` | 是 | `{"cp": 0, "ap": 0, "limit": "..."}`；`limit` 用中文写限次，如"每个转折点一次""每场一次""不限" |
+| `timing` | 是 | 一句中文，写触发时点，如"执行射击动作时""被选为目标时" |
+| `ambiguity` | 否 | 有歧义填 `true` |
+| `notes` | 否 | 中文备注：歧义的两读、不建模的部分（如多目标溅射）、与通用条款的联动 |
+
+`name_zh`：专名优先用数据集里的 `zh`；数据集没有就填 null。`timing`、`notes`、`cost.limit` 里的**通用规则词必须用术语硬规范**：反应、特工、转折点、战略计谋、交火计谋、战略诡计、重新部署、冲刺、撤退、失能、制高点、不懈、均衡、惩戒、严酷、索敌（轻型）、战术手雷、爆破手雷。**禁用**：乘隙、干员、回合点、疾行、撤离、放倒、伏击台、无休止、惩罚、严重、寻敌光、效用雷、爆炸雷、杀伤雷、转移。
+
+## applies（适用对象）
+
+```json
+{"operative": null, "keywords_any": null, "weapon_kind": "ranged",
+ "weapon_name_any": ["boltgun", "bolt pistol"], "weapon_rule_any": null}
+```
+
+- `operative`：特工 id 列表（如 `["kasrkin:gunner"]`）；`null`＝全队。
+- `keywords_any`：特工关键词任一命中即适用（如 `["LEADER"]`）；`null`＝不限。
+- `weapon_kind`：`ranged`、`melee`、`any`。
+- `weapon_name_any`：武器英文名包含任一子串即适用（不分大小写）；`null`＝不限。
+- `weapon_rule_any`：武器自带规则名任一命中即适用；`null`＝不限。
+- 守方条目里，`operative`、`keywords_any` 指的是**被射击的特工**；`weapon_*` 没有意义，填 `null`、`weapon_kind: "any"`。
+
+## when（条件谓词）
+
+| `k` | 参数 | 含义 |
+|---|---|---|
+| `flag` | `name`，可选 `prompt` | 一个具名战况开关。标准名见下；自定名必须带 `prompt`（一句中文问句） |
+| `target_order` | `v`：`engage` 或 `conceal` | 目标的命令 |
+| `target_in_cover` | `v`：真或假 | 目标在掩体中 |
+| `target_cover_terrain` | `v`：`light` 或 `heavy` | 目标借以作掩体的地形类型 |
+| `target_obscured` | `v`：真或假 | 目标被遮挡 |
+| `target_lower_by_min` | `v`：英寸 | 目标比射手至少低多少寸 |
+| `target_within` | `v`：英寸 | 目标与射手距离不超过多少寸 |
+| `range_max` / `range_min` | `v`：英寸 | 射击距离的上限或下限 |
+| `target_keyword_any` | `v`：关键词列表 | 目标的关键词任一命中 |
+| `target_token` | `name` | 目标身上有某种标记（如被扫描、被标记） |
+| `target_cannot_retain_cover_save` | 无 | 目标因任何原因不能保留掩体豁免 |
+| `target_near_attacker_team` | `v`：英寸 | 目标在攻方队伍任一特工的多少寸内 |
+| `target_in_attacker_territory` | 无 | 目标在攻方的领土内 |
+| `friendly_within` | `keywords_any`，`v`：英寸 | 射手多少寸内有可见友军，关键词任一命中（不含射手自己） |
+| `resource` | `name`，`min` | 某种可消耗资源至少有多少（如恨意点数） |
+| `tp_min` / `tp_max` | `v` | 转折点编号的范围 |
+| `custom` | `name`，`prompt` | 以上都表达不了的条件，必须带中文问句 |
+
+**标准战况开关名**（`flag` 的 `name`，尽量用这些，别自造同义词）：
+`charged`（本次激活冲锋过）、`moved`（本次激活移动过）、`did_not_move`（本次激活没移动过）、`dashed`（本次激活只冲刺过）、`repositioned`（本次激活执行过重新部署）、`engage_order`、`conceal_order`、`on_vantage`（射手在制高点）、`injured`（射手已重创）、`materialised`（本次激活入场落位）、`target_on_vantage`、`target_in_smoke`（目标完全在烟雾区域内）、`attacker_in_smoke`。
+
+## effect（结构化效果）
+
+攻方（`side: attacker`）：
+
+| 键 | 值 | 映射到引擎 |
+|---|---|---|
+| `add_rules` | `["saturate"]`、`[{"rule":"lethal","x":5}]`、`[{"rule":"piercing","x":1}]`、`[{"rule":"piercing_crits","x":1}]`、`[{"rule":"devastating","x":2}]`、`[{"rule":"accurate","x":1}]`、`["relentless"]`、`["ceaseless"]`、`["balanced"]`、`["severe"]`、`["rending"]`、`["punishing"]`、`["brutal"]` | 同名武器规则 |
+| `remove_rules` | 规则名列表，如 `["heavy"]` | 去掉武器自带规则（合法性层） |
+| `reroll_one` | 整数 | 额外的单骰重投次数 |
+| `dmg_add` | `{"normal": 1, "crit": 0}` | 伤害平加 |
+| `crit_d3` | `"strike"` 或 `"retention"` | 暴击额外 D3 |
+| `hit_improve` | 整数 | 命中值改善 |
+| `attack_add` | 整数 | 攻击骰加值 |
+| `ignore_obscured` | `true` | 射击时目标不会被遮挡 |
+| `seek` / `seek_light` | `true` | 选目标时对方不能用地形或轻型地形作掩体（可选目标合法性；不剥掩体豁免） |
+| `can_shoot_concealed` | `true` | 隐蔽命令下也能射击 |
+
+守方（`side: defender`）：
+
+| 键 | 值 | 映射到引擎 |
+|---|---|---|
+| `cover_save_add` | 整数 | 多保留几个掩体豁免 |
+| `cover_save_crit` | `true` | 把一个掩体豁免留成暴击成功 |
+| `cover_improve_choice` | `"crit_or_extra"` | 守方二选一：留成暴击成功或多留一个（程序两种都算取对守方更好的） |
+| `def_reroll` | `"one"` 或 `"fails"` | 重投一颗或全部失败的防御骰 |
+| `save_add` | 整数 | 豁免改善 |
+| `pierce_only_on_crit` | `true` | 对方武器只在保留到暴成时才有穿刺 |
+| `ignore_pierce_saturate` | `true` | 无视对方的穿刺与饱和 |
+| `cannot_be_obscured` | `true` | 被射击时不会被遮挡（对方不吃遮挡惩罚） |
+| `dmg_reduce` | `[{"when":"normal"|"crit"|"any","min_dmg":3,"amount":1,"scope":"first"|"each"}]` | 逐颗条件减伤 |
+
+**只列不算的效果**（写进 `notes`，不进 `effect`）：洪流、爆炸及其次要目标；溅射型的带距离毁灭；晕眩、震撼；限定次数；APL 增减；改变命令或位置。
+
+带距离前缀的毁灭（如 `1" Devastating 1`）：对主目标照常记 `devastating`，溅射写进 `notes`。
+
+## tier（投入档）
+
+| 档 | 含义 | 例 |
+|---|---|---|
+| `T0` | 常驻：武器词条、无条件能力、阵营规则 | 数据卡上的无条件能力 |
+| `T1` | 站位条件 | 在制高点；3 寸内有友军领袖；目标在掩体中 |
+| `T2` | 本特工的限次资源与额外动作 | 每转折点一次的能力、装备、本特工 1AP 独特动作 |
+| `T3` | CP 计谋 | 战略计谋、交火计谋、指挥重掷（核心规则默认 1CP） |
+| `T4` | 需要其他特工先行动 | 队友先用独特动作扫描或标记目标 |
+
+同一个条目既有站位条件又要花 CP 时取**更高**的档。
+
+## 叠加（由程序执行，登记时不用管）
+
+- 同名武器规则不叠加；带数值的取一（程序取对攻方更有利的）。
+- 多条精准按精准 2。
+- 重投互斥：每颗骰整个序列最多重投一次。
+- 多条同时生效时择优。
+- 掩体豁免的改善不叠加：制高点的改善与驻防碉堡的改善不叠加。
+
+## 示例一：攻方装备（咒缚军团）
+
+```json
+{
+  "id": "legion-of-the-damned:gheist-shells",
+  "source": {"type": "equipment", "name_en": "GHEIST SHELLS", "name_zh": "幽魂子弹",
+             "anchor": "kt_data/site/teams/legion-of-the-damned.json#/equipment/faction/0"},
+  "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is performing the Shoot action with a boltgun or bolt pistol, you can use this rule. If you do, until the end of the action, that weapon has the Saturate and 1\" Devastating 1 weapon rules.",
+  "side": "attacker", "affects": "shooting",
+  "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged",
+              "weapon_name_any": ["boltgun", "bolt pistol"], "weapon_rule_any": null},
+  "when": [],
+  "effect": {"add_rules": ["saturate", {"rule": "devastating", "x": 1}]},
+  "tier": "T2", "cost": {"cp": 0, "ap": 0, "limit": "每个转折点一次"},
+  "timing": "执行射击动作时",
+  "notes": "带 1 寸距离前缀的毁灭 1：对目标 1 寸内可见的其他敌人也各造 1 伤，属多目标，单列不算。"
+}
+```
+
+## 示例二：守方位置条款（杀戮区：哈米吉多顿，驻防碉堡）
+
+```json
+{
+  "id": "killzone-armageddon:garrison-cover",
+  "source": {"type": "killzone", "name_en": "Garrisoning a Bunker", "name_zh": "驻防碉堡",
+             "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:708"},
+  "text_en": "Whenever an operative is shooting a friendly operative that's garrisoning a bunker, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with improved cover saves from Vantage terrain.",
+  "side": "defender", "affects": "shooting",
+  "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+  "when": [{"k": "flag", "name": "garrisoning_bunker", "prompt": "被射击的特工是否正在驻防碉堡？"}],
+  "effect": {"cover_improve_choice": "crit_or_extra"},
+  "tier": "T1", "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+  "timing": "被射击时",
+  "notes": "与制高点的掩体豁免改善不叠加。"
+}
+```
+
+## 示例三：带互斥变体的交火计谋（咒缚军团）
+
+`variants` 的第一个条件全真的变体取代 `effect`：
+
+```json
+"variants": [
+  {"when": [{"k": "flag", "name": "materialised"}],
+   "effect": {"add_rules": ["relentless"]}, "note": "本次激活入场落位"}
+],
+"effect": {"add_rules": ["ceaseless"]}
+```
+
+## 自检（每个文件写完后跑）
+
+- 是合法 JSON；`schema_version`、`team`（或 `scope`）、`entries` 齐全。
+- `id` 全库唯一；每条的 `text_en` 能在出处里逐字找到（空白与弯直引号差异可忽略）。
+- `affects: shooting` 的条目 `effect` 或某个变体的 `effect` 非空；键都在上面的词表里。
+- `when` 里的 `k` 都在词表里；自定的 `flag` 名与 `custom` 都带 `prompt`。
+- 中文备注不含禁用词。

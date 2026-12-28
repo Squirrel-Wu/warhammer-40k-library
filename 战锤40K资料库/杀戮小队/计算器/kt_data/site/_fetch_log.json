@@ -1,0 +1,474 @@
+{
+  "fetched": "2026-12-28",
+  "parser": "fetch_site.py/1",
+  "requests": [
+    {
+      "time": "2026-12-28T04:04:34Z",
+      "url": "https://killteam.cn/teams",
+      "attempt": 0,
+      "mode": "cache",
+      "bytes": 135989,
+      "sha256": "750a087e641c1f15c62545e9dac9070c718c97ba6cf93f51bc0d0345abe1850b"
+    },
+    {
+      "time": "2026-12-28T04:04:34Z",
+      "url": "https://killteam.cn/lookup/team/angel-of-death",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1397125,
+      "sha256": "c5d286ff65169c6a56fdc873e99d9718aba3c69eb74c4c10fa0ca56f56700d77"
+    },
+    {
+      "time": "2026-12-28T04:04:36Z",
+      "url": "https://killteam.cn/lookup/team/battleclade",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1402117,
+      "sha256": "2f7515252b1150acd86147fa3b2ba5e6a7cd95d5bd6da08d115ecb58d9099126"
+    },
+    {
+      "time": "2026-12-28T04:04:39Z",
+      "url": "https://killteam.cn/lookup/team/blades-of-khaine",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1417327,
+      "sha256": "0619e0819b7171a58c56db9eda8d8bdb77e259eec5cb4bb7c5547649d8c0cc34"
+    },
+    {
+      "time": "2026-12-28T04:04:40Z",
+      "url": "https://killteam.cn/lookup/team/blooded",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1414098,
+      "sha256": "993e3f7fec5ed2867c003039b7266b0207ff9fe5c91fff6874337474646d2e33"
+    },
+    {
+      "time": "2026-12-28T04:04:42Z",
+      "url": "https://killteam.cn/lookup/team/brood-brother",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1440806,
+      "sha256": "8ba0ddb161fbb10cb647593a08eb5ee608ff2c051a2b500fac9b049b123116a7"
+    },
+    {
+      "time": "2026-12-28T04:04:44Z",
+      "url": "https://killteam.cn/lookup/team/canoptek-circle",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1407540,
+      "sha256": "ac9f2adf4758fb7a2fd5fe1193e6c386eb1d59d24ec13f7ee35b6e7a703e46b8"
+    },
+    {
+      "time": "2026-12-28T04:04:46Z",
+      "url": "https://killteam.cn/lookup/team/celestian-insidiants",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1407373,
+      "sha256": "dc3b3efa3bf935154c91a5d57a540cf29561ca52b9e236692ce7cb19410ad0fb"
+    },
+    {
+      "time": "2026-12-28T04:04:47Z",
+      "url": "https://killteam.cn/lookup/team/chaos-cult",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1393472,
+      "sha256": "f457b1c975ef331cbefd079a740c696a9d301530c07e5a77ad9223ddcd5ba1e9"
+    },
+    {
+      "time": "2026-12-28T04:04:48Z",
+      "url": "https://killteam.cn/lookup/team/corsair-voidscarred",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1406112,
+      "sha256": "d016a3b9729fb02f9861ec2e6d71ff9bba84d29f4c5e568f69afa49e689b3270"
+    },
+    {
+      "time": "2026-12-28T04:04:49Z",
+      "url": "https://killteam.cn/lookup/team/death-korps",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1411666,
+      "sha256": "52b99a3d65f7f9be8d529a6d4ecdb04ef055a22ce98a7a0c830f15e26c5cd0f1"
+    },
+    {
+      "time": "2026-12-28T04:04:51Z",
+      "url": "https://killteam.cn/lookup/team/deathwatch",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1402499,
+      "sha256": "79d6388c8617fa03f9bccb6e7d2822473ab1a150227891b63969ed35ea9ed124"
+    },
+    {
+      "time": "2026-12-28T04:04:52Z",
+      "url": "https://killteam.cn/lookup/team/elucidian-starstrider",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1402079,
+      "sha256": "c92b46302a5b490531f9832c7cb3e09ae3bcdef1eead52c92da5e03fbc94197b"
+    },
+    {
+      "time": "2026-12-28T04:04:53Z",
+      "url": "https://killteam.cn/lookup/team/exaction-squad",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1419112,
+      "sha256": "b29b042bb186ded592103b37672ef15fd0c99b4e6cc18a52d335ca93d108ce90"
+    },
+    {
+      "time": "2026-12-28T04:04:54Z",
+      "url": "https://killteam.cn/lookup/team/exodite-dragon-masters",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1454398,
+      "sha256": "4bf2f33b1b587528b8d87323d0c1eb9ad035e5c721a32feb2a1e8d6c7dea93c8"
+    },
+    {
+      "time": "2026-12-28T04:04:55Z",
+      "url": "https://killteam.cn/lookup/team/farstalker-kinband",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1404930,
+      "sha256": "fe2c42c4e51217501e3d6594e7abe80b482115e3dd847086df26b5c8c7174f9f"
+    },
+    {
+      "time": "2026-12-28T04:04:57Z",
+      "url": "https://killteam.cn/lookup/team/fellgor-ravager",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1407268,
+      "sha256": "bf5c1dfcffed64fd413eff60b06953ca900255a639e331da650e79b713812363"
+    },
+    {
+      "time": "2026-12-28T04:05:04Z",
+      "url": "https://killteam.cn/lookup/team/gellerpox-infected",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1399245,
+      "sha256": "39fcac3417f9aed9add43305607518b66c405c49000c636ee0ff71e32467507f"
+    },
+    {
+      "time": "2026-12-28T04:05:06Z",
+      "url": "https://killteam.cn/lookup/team/goremonger",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1394887,
+      "sha256": "928d72cb6c20b56d06388b67c0b6ff35e5439144a67d17b982460991e7f007e8"
+    },
+    {
+      "time": "2026-12-28T04:05:07Z",
+      "url": "https://killteam.cn/lookup/team/hand-of-the-archon",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1399779,
+      "sha256": "8f9157e3ce8dcc613e6910292072d54b76ffa400bbbc68b55c822193fe3f414f"
+    },
+    {
+      "time": "2026-12-28T04:05:08Z",
+      "url": "https://killteam.cn/lookup/team/hearthkyn-salvager",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1416663,
+      "sha256": "90c58e2c1e6621b6795f666213cd71409718fc58b3dd9556d29a30c433ebced5"
+    },
+    {
+      "time": "2026-12-28T04:05:12Z",
+      "url": "https://killteam.cn/lookup/team/hernkyn-yaegir",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1397798,
+      "sha256": "53ea6ec6035c5abefbc04230d3006fd49d31dd023836efb36a7c17ef1fe813c7"
+    },
+    {
+      "time": "2026-12-28T04:05:13Z",
+      "url": "https://killteam.cn/lookup/team/hierotek-circle",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1427275,
+      "sha256": "1136507188e39ec17a32e2ed8e2590bb8b038c7d8f514e92b98c768cebfd3c66"
+    },
+    {
+      "time": "2026-12-28T04:05:14Z",
+      "url": "https://killteam.cn/lookup/team/hunter-clade",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1430317,
+      "sha256": "ed50ad46dfd0d2ea13f721f394b615911a34d0d814b0cb04df7ade35b2bbb975"
+    },
+    {
+      "time": "2026-12-28T04:05:17Z",
+      "url": "https://killteam.cn/lookup/team/imperial-navy-breacher",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1418516,
+      "sha256": "13a643629418bd31e3dcc21ec033228fa32a1f4265e6b275a459c562cfd52301"
+    },
+    {
+      "time": "2026-12-28T04:05:19Z",
+      "url": "https://killteam.cn/lookup/team/inquisitorial-agent",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1452978,
+      "sha256": "b5eefe9a5e1fa02324a18230728c79ebbc1d76f788ac1ce12f99a1f9cb258721"
+    },
+    {
+      "time": "2026-12-28T04:05:23Z",
+      "url": "https://killteam.cn/lookup/team/kasrkin",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1397835,
+      "sha256": "8aec6823685d2bb56f5224cb3d75925414f5f47fea2eaeac705572b88b1c0d6c"
+    },
+    {
+      "time": "2026-12-28T04:05:25Z",
+      "url": "https://killteam.cn/lookup/team/kommandos",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1392945,
+      "sha256": "3a94024eb474b00311d14b8a056e49477d978e3d34c4c4d118228b16186e8583"
+    },
+    {
+      "time": "2026-12-28T04:05:27Z",
+      "url": "https://killteam.cn/lookup/team/legion-of-the-damned",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1378991,
+      "sha256": "222ff09333160bb165c5a4e2140d6b3d7c19a7c8a52e0c2f0a1f85750434e48f"
+    },
+    {
+      "time": "2026-12-28T04:05:28Z",
+      "url": "https://killteam.cn/lookup/team/legionary",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1402963,
+      "sha256": "30a3d76634576ac4da5778967510c7f4ccc9ead809977507d22de0c3e06f284d"
+    },
+    {
+      "time": "2026-12-28T04:05:30Z",
+      "url": "https://killteam.cn/lookup/team/mandrakes",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1398707,
+      "sha256": "47bf4b503991d467f0d37c4640bffbd8e4353bb327db3eb1bbdb1910da0de2df"
+    },
+    {
+      "time": "2026-12-28T04:05:36Z",
+      "url": "https://killteam.cn/lookup/team/murderwing",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1415250,
+      "sha256": "327aed9ca4851d756c1b5dedd834b85c4aa6910bd6ef9b19c08fa06948571f5a"
+    },
+    {
+      "time": "2026-12-28T04:05:37Z",
+      "url": "https://killteam.cn/lookup/team/nemesis-claw",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1396238,
+      "sha256": "c15cda5d95d66cfefece8abc1a3c6d94f95be1cc89a2c8a356bec279ce243fa7"
+    },
+    {
+      "time": "2026-12-28T04:05:39Z",
+      "url": "https://killteam.cn/lookup/team/nobz-mob",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1415774,
+      "sha256": "14dd3c13f250d7326d13a9095ba63cc1b08c971dff2768852de93c5e5651517c"
+    },
+    {
+      "time": "2026-12-28T04:05:40Z",
+      "url": "https://killteam.cn/lookup/team/novitiates",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1409622,
+      "sha256": "4fd00c6e4883897bb15a831b56d105fdfcd85bb4628045a0ab0fc77f662f5df3"
+    },
+    {
+      "time": "2026-12-28T04:05:41Z",
+      "url": "https://killteam.cn/lookup/team/pathfinders",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1430524,
+      "sha256": "a228b816a863016bcba5ce71fff324a3edb702b11ad71b6fbf94da266e5de54c"
+    },
+    {
+      "time": "2026-12-28T04:05:43Z",
+      "url": "https://killteam.cn/lookup/team/phobos-strike-team",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1413647,
+      "sha256": "643273bc051cfd7f361152e8d021d6b9cf25b623e792d49e86d678267cbd943a"
+    },
+    {
+      "time": "2026-12-28T04:05:46Z",
+      "url": "https://killteam.cn/lookup/team/plague-marines",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1382824,
+      "sha256": "b046ddbace499292b4389fc3c114450e434cd50955f885c5248ca069bcebbcda"
+    },
+    {
+      "time": "2026-12-28T04:05:47Z",
+      "url": "https://killteam.cn/lookup/team/ratlings",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1409902,
+      "sha256": "765563006c49c15346f32224841437e244ec73371dec98da1cc4915a6000eb11"
+    },
+    {
+      "time": "2026-12-28T04:05:49Z",
+      "url": "https://killteam.cn/lookup/team/raveners",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1392589,
+      "sha256": "af0824f5270e15f985d05b6781a419ff8fee148a0492a90dbbff72990dbe482e"
+    },
+    {
+      "time": "2026-12-28T04:05:53Z",
+      "url": "https://killteam.cn/lookup/team/sanctifiers",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1419157,
+      "sha256": "17620c3effa6c6bc918d0ca2e7e2bebb120369a3d91f42c9ea5fcdde03a1fcbb"
+    },
+    {
+      "time": "2026-12-28T04:05:56Z",
+      "url": "https://killteam.cn/lookup/team/scout-squad",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1388605,
+      "sha256": "c14828623d6183906bc612523fca48ca62e05a517355c7da1105e591747127d1"
+    },
+    {
+      "time": "2026-12-28T04:05:58Z",
+      "url": "https://killteam.cn/lookup/team/spectre-squad",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1416212,
+      "sha256": "d8b8a4b60e421e5258159927107d9ca9e1c936391edb9a1e5b1f9aec7cc14d7c"
+    },
+    {
+      "time": "2026-12-28T04:06:00Z",
+      "url": "https://killteam.cn/lookup/team/tempestus-aquilons",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1395280,
+      "sha256": "4e10681679beddddda84ce996b9df5893f17d9cd9b2e0545b59046c0dfb4d572"
+    },
+    {
+      "time": "2026-12-28T04:06:01Z",
+      "url": "https://killteam.cn/lookup/team/vespid-stingwings",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1389843,
+      "sha256": "f3d03fd53aaededf8c76bb8741c62cdf6d544d62c612aeccadc304aa08b8c832"
+    },
+    {
+      "time": "2026-12-28T04:06:03Z",
+      "url": "https://killteam.cn/lookup/team/void-dancer-troupe",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1377989,
+      "sha256": "a85617afb919094439d140276aaffa0c8126096190421a7b950ab99db102443c"
+    },
+    {
+      "time": "2026-12-28T04:06:08Z",
+      "url": "https://killteam.cn/lookup/team/warpcoven",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1413104,
+      "sha256": "259ff342f8b7c72781c7c5e00920951b6c59dcefdcf03e1a3d545df710de872b"
+    },
+    {
+      "time": "2026-12-28T04:06:09Z",
+      "url": "https://killteam.cn/lookup/team/wolf-scouts",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1397538,
+      "sha256": "cd3f4912db1a8ea6ad036586382c01c6feec16a11664f1a402a632c149d24685"
+    },
+    {
+      "time": "2026-12-28T04:06:10Z",
+      "url": "https://killteam.cn/lookup/team/wrecka-krew",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1393414,
+      "sha256": "70feda9b16accebd68378b4d5fcffc1bd68d8218fec505b290c7a92974f9d6e8"
+    },
+    {
+      "time": "2026-12-28T04:06:13Z",
+      "url": "https://killteam.cn/lookup/team/wyrmblade",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1407330,
+      "sha256": "e1b80dafaeace5f35e00a7248b1f89999c9bdb80a8ec45ba4a42bd5c874d2b8e"
+    },
+    {
+      "time": "2026-12-28T04:06:14Z",
+      "url": "https://killteam.cn/lookup/team/xv26-stealth-battlesuits",
+      "attempt": 1,
+      "mode": "network",
+      "status": 200,
+      "bytes": 1413762,
+      "sha256": "6ea87a88bcb353256bf48844ada0596f5adb619126eda11b6f723463ea28d91d"
+    }
+  ],
+  "summary": {
+    "requests_total": 51,
+    "network_attempts": 50,
+    "cache_hits": 1,
+    "retries": 0,
+    "failures": 0,
+    "teams_ok": 50,
+    "teams_failed": 0,
+    "teams_skipped_existing": 0
+  }
+}

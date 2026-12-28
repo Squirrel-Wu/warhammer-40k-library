@@ -1,0 +1,909 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "plague-marines",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/plague-marines",
+    "fetched": "2026-12-28",
+    "sha256_html": "b046ddbace499292b4389fc3c114450e434cd50955f885c5248ca069bcebbcda",
+    "html_bytes": 1382824,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Plague Marines",
+    "zh": "瘟疫战士"
+  },
+  "faction": {
+    "en": "Death Guard",
+    "zh": "死亡守卫"
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": "混沌"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "plague-marines:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Plague Marine Champion",
+        "zh": "瘟疫战士勇士"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "LEADER",
+        "CHAMPION"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plague sword",
+            "zh": "瘟疫之剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Severe",
+            "Poison *",
+            "Toxic *"
+          ],
+          "rules_text": {
+            "en": "Severe, Poison *, Toxic *",
+            "zh": "严重，毒素 *，剧毒 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grandfather’s Blessing",
+            "zh": "慈父的祝福"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative that has one of your Poison tokens loses one or more wounds within 7\" of this operative, this operative regains up to an equal number of lost wounds (to a maximum of 3 lost wounds per turning point, and only if this operative isn’t incapacitated).",
+            "zh": "每当一名拥有一个你的毒素标记的敌方特工在此特工的 7\" 范围内失去一点或更多生命值时，此特工恢复至多等量的已失去生命值（每个转折点至多恢复 3 点已失去生命值，且仅当此特工未残废时）。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Toxic",
+            "zh": "剧毒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is using this weapon against an enemy operative that had one of your Poison tokens at the start of that action, add 1 to both Dmg stats of this weapon.",
+            "zh": "每当此特工使用此武器对付一名在该行动开始时拥有一个你的毒素标记的敌方特工时，此武器的两项伤害属性各加 1。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague-marines:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Plague Marine Bombardier",
+        "zh": "瘟疫战士掷弹兵"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "BOMBARDIER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": "爆矢枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": "掷弹兵"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use blight and krak grenades (see faction and universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1 and blight grenades have the Toxic weapon rule (see below).",
+            "zh": "此特工可以使用疫病手雷和穿甲手雷（见阵营装备和通用装备）。这样做不计入你拥有的任何有限使用次数（即，如果你还从装备中为其他特工选择了那些手雷）。每当它这样做时，该武器的命中提高 1，且疫病手雷具有剧毒武器规则（见下文）。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Toxic",
+            "zh": "剧毒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is using this weapon against an enemy operative that had one of your Poison tokens at the start of that action, add 1 to both Dmg stats of this weapon.",
+            "zh": "每当此特工使用此武器对付一名在该行动开始时拥有一个你的毒素标记的敌方特工时，此武器的两项伤害属性各加 1。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague-marines:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Plague Marine Fighter",
+        "zh": "瘟疫战士斗士"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "FIGHTER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Flail of Corruption",
+            "zh": "腐蚀连枷"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Severe",
+            "Shock",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Severe, Shock, Poison *",
+            "zh": "残暴，严重，震荡，毒素 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "FLAIL",
+            "zh": "连枷挥打"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Inflict D3+2 damage on each other operative that’s both visible to and within 2\" of this operative. Roll separately for each: if it’s an enemy operative, if the D3 result is a 3, that enemy operative also gains one of your Poison tokens (if it doesn’t already have one). For the purposes of action restrictions and the Astartes faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order.",
+            "zh": "对位于此特工 2\" 范围内且对其可见的每名其他特工造成 D3+2 点伤害。分别对每名特工掷骰：若其为敌方特工，且 D3 的结果为 3，则该敌方特工还获得一个你的毒素标记（若其尚未拥有）。就行动限制与阿斯塔特阵营规则而言，此行动视为一次近战行动。此特工具有隐匿命令时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague-marines:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Plague Marine Heavy Gunner",
+        "zh": "瘟疫战士重炮手"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "HEAVY GUNNER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plague spewer",
+            "zh": "瘟疫喷吐炮"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 7,
+          "rules": [
+            "Saturate",
+            "Severe",
+            "Torrent 2\"",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Range 7\", Saturate, Severe, Torrent 2\", Poison *",
+            "zh": "射程 7\"，集中，严重，洪流 2\"，毒素 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "plague-marines:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Plague Marine Icon Bearer",
+        "zh": "瘟疫战士持徽手"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "ICON BEARER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plague knife",
+            "zh": "瘟疫匕首"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Severe",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Severe, Poison *",
+            "zh": "严重，毒素 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": "持徽手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": "每当判定一个标记的控制权时，将此特工的行动点数上限属性视为高 1。注意，这并不是对其行动点数上限属性的改变，因此任何改变都与此累计。"
+          }
+        },
+        {
+          "name": {
+            "en": "Icon of Contagion",
+            "zh": "传疫徽记"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is within your opponent’s territory, the Contagion strategy ploy costs you 0CP.",
+            "zh": "每当此特工位于你对手的领地内时，“传染”战略计谋对你而言只需消耗 0CP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague-marines:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Malignant Plaguecaster",
+        "zh": "恶瘟投放者"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "MALIGNANT PLAGUECASTER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Entropy",
+            "zh": "衰败术"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 7,
+          "damage_raw": "3/7",
+          "range_in": 7,
+          "rules": [
+            "PSYCHIC",
+            "Saturate",
+            "Severe",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Range 7\", Saturate, Severe, Poison *",
+            "zh": "灵能，射程 7\"，集中，严重，毒素 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Plague wind",
+            "zh": "瘟疫之风"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Saturate",
+            "Severe",
+            "Torrent 1\"",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Saturate, Severe, Torrent 1\", Poison *",
+            "zh": "灵能，集中，严重，洪流 1\"，毒素 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Corrupted staff",
+            "zh": "腐化法杖"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Severe",
+            "Shock",
+            "Stun",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Severe, Shock, Stun, Poison *",
+            "zh": "灵能，严重，震荡，晕眩，毒素 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "POISONOUS MIASMA",
+            "zh": "有毒瘴气"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Select one enemy operative visible to and within 7\" of this operative, or one enemy operative that’s a valid target for this operative. That enemy operative gains one of your Poison tokens (if it doesn’t already have one). If it already has one, inflict 3 damage on that enemy operative instead. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "灵能。选择一名对此特工可见且位于其 7\" 内的敌方特工，或选择一名对此特工而言是有效目标的敌方特工。该敌方特工获得一枚你拥有的毒素标记（若其尚未拥有）。若其已经拥有一枚，则改为对该敌方特工造成 3 点伤害。此特工身处敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "PUTRESCENT VITALITY",
+            "zh": "腐烂活力"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Select one friendly operative visible to and within 3\" of this operative, then roll 2D6: if the result is 7, the selected operative regains 7 lost wounds; otherwise, the selected operative regains lost wounds equal to the highest D6. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+            "zh": "灵能。选择一名对此特工可见且位于其 3\" 内的己方特工，然后掷 2D6：若结果为 7，该特工恢复 7 点已失去的伤口；否则，该特工恢复等同于最高 D6 点数的已失去伤口。此特工身处敌方特工的控制范围内时不能执行此行动，且每个转折点至多执行一次。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plague-marines:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Plague Marine Warrior",
+        "zh": "瘟疫战士士兵"
+      },
+      "keywords": [
+        "PLAGUE MARINE",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": "爆矢枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Toxic *"
+          ],
+          "rules_text": {
+            "en": "Toxic *",
+            "zh": "剧毒 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Plague knife",
+            "zh": "瘟疫匕首"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Severe",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Severe, Poison *",
+            "zh": "严重，毒素 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Repulsive Fortitude",
+            "zh": "可憎韧性"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, defence dice results of 5+ are critical successes.",
+            "zh": "每当一名特工射击此特工时，防御骰结果为 5+ 即为暴击成功。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Toxic",
+            "zh": "剧毒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is using this weapon against an enemy operative that had one of your Poison tokens at the start of that action, add 1 to both Dmg stats of this weapon.",
+            "zh": "每当此特工使用此武器对付一名在该行动开始时拥有一个你的毒素标记的敌方特工时，此武器的两项伤害属性各加 1。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Astartes",
+        "zh": "阿斯塔特"
+      },
+      "text": {
+        "en": "Space Marines are genetically augmented transhumans forged for only one purpose: war.\nDuring each friendly PLAGUE MARINE operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or PSYCHIC weapon must be selected for at least one of them. You cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly PLAGUE MARINE operative can counteract regardless of its order.",
+        "zh": "星际战士是经基因强化的超人类，被锻造出来只为一个目的：战争。\n在每位己方瘟疫战士特工的激活期间，其可以执行两次射击行动或两次近战行动。若选择的是两次射击行动，则其中至少一项必须选择爆矢手枪、爆矢枪或灵能武器。每次激活中，你不能多次选择同一件灵能远程武器。\n每位己方瘟疫战士特工无论其命令为何，都可以进行反应。"
+      }
+    },
+    {
+      "name": {
+        "en": "Poison",
+        "zh": "毒素"
+      },
+      "text": {
+        "en": "Nurgle deals in warp-tainted poisons, toxins, viral plagues and sicknesses of the soul that defy both natural resilience and medical intervention.\nSome weapons in this team’s rules have the Poison weapon rule.\n* Poison: In the Resolve Attack Dice step, if you inflict damage with any successes, the operative this weapon is being used against (excluding friendly PLAGUE MARINE operatives) gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict 1 damage on it.",
+        "zh": "纳垢散播受亚空间污染的毒药、毒素、病毒性瘟疫以及灵魂的疾患，它们既非天生的抵抗力所能抵御，也非医疗干预所能应对。\n本队规则中的一些武器具有毒素武器规则。\n* 毒素：在结算攻击骰步骤中，若你以任意成功结果造成伤害，则此武器所针对的特工（不包括己方瘟疫战士特工）获得一个你的毒素标记（若其尚未拥有一个）。每当拥有你的一个毒素标记的特工被激活时，对其造成1点伤害。"
+      }
+    },
+    {
+      "name": {
+        "en": "Disgustingly Resilient",
+        "zh": "恼人韧性"
+      },
+      "text": {
+        "en": "The followers of Nurgle possess extreme resilience to bullet and blade, for their hideous forms are swollen by death, decay and disease.\nWhenever an attack dice inflicts damage of 3 or more on a friendly PLAGUE MARINE operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+        "zh": "纳垢的追随者对枪弹与刀剑拥有极强的韧性，因为他们可憎的身躯因死亡、腐朽和疾病而肿胀。\n每当一枚攻击骰对一名己方瘟疫战士特工造成3点或更多伤害时，掷一枚D6：若掷出4+，则该次造成的伤害减少1。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "CONTAGION",
+          "zh": "传染"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Subtract 2\" from the Move stat of an enemy operative and worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured) whenever any of the following are true: It has one of your Poison tokens and is visible to (or vice versa) and within 3\" of friendly PLAGUE MARINE operatives. It’s visible to (or vice versa) and within 3\" of a friendly PLAGUE MARINE ICON BEARER operative.",
+          "zh": "每当以下任一情况属实时，将一名敌方特工的移动属性减 2\"，并使其武器的命中属性恶化 1（此效果不与受创累计）：该敌方特工拥有你的一枚毒素标记，且对己方瘟疫战士特工可见（或反之），并位于其 3\" 内；或者，该敌方特工对一名己方瘟疫战士持徽手特工可见（或反之），且位于其 3\" 内。"
+        },
+        "fluff": {
+          "en": "Plague Marines are oozing with contagion, their hideous forms emanating a miasma of decay that saps the vigour of their foes.",
+          "zh": "瘟疫战士浑身向外渗着传染，他们可憎的形体散发出腐朽的瘴气，削弱着敌人的活力。"
+        }
+      },
+      {
+        "name": {
+          "en": "LUMBERING DEATH",
+          "zh": "慢步死亡"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly PLAGUE MARINE operative is shooting or fighting during an activation in which it hasn’t moved more than 3\", or whenever it’s retaliating, its weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名己方瘟疫战士特工在其激活期间进行射击或近战，且在此次激活中移动未超过3\"时，或每当其进行反击时，其武器具有无休武器规则。"
+        },
+        "fluff": {
+          "en": "Plague Marines are methodical and uncompromising in their approach to warfare, advancing and firing with steadfast determination.",
+          "zh": "瘟疫战士在作战方式上有条不紊且毫不妥协，怀着坚定不移的决心推进并开火。"
+        }
+      },
+      {
+        "name": {
+          "en": "CLOUD OF FLIES",
+          "zh": "飞蝇云"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place one of your Cloud of Flies markers in the killzone. Whenever an operative is shooting a friendly PLAGUE MARINE operative that’s more than 3\" from it, if that friendly operative is wholly within 1\" of that marker, that friendly operative is obscured. In the Ready step of the next Strategy phase, remove that marker.",
+          "zh": "在杀戮区放置一个你的飞蝇云标识。每当一名特工正在射击一名距离其超过3\"的己方瘟疫战士特工时，若该己方特工完全位于该标识1\"以内，则该己方特工被遮挡。在下个战略阶段的就绪步骤中，移除该标识。"
+        },
+        "fluff": {
+          "en": "Disgusting, fat-bodied flies swarm the killzone, blurring the forms of advancing Plague Marines and absorbing the enemy’s projectiles.",
+          "zh": "令人作呕的肥硕苍蝇成群涌向杀戮区，模糊了正在推进的瘟疫战士的身影，并吸收敌人的投射物。"
+        }
+      },
+      {
+        "name": {
+          "en": "NURGLINGS",
+          "zh": "纳垢灵"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one enemy operative within 3\" of a friendly PLAGUE MARINE operative, or one enemy operative that has one of your Poison tokens and is within 7\" of a friendly PLAGUE MARINE operative. Until the end of the selected operative’s next activation, subtract 1 from its APL stat.",
+          "zh": "选择一名位于己方瘟疫战士特工3\"以内的敌方特工，或一名拥有你的一个毒素标记且位于己方瘟疫战士特工7\"以内的敌方特工。直到所选特工的下一次激活结束为止，其行动点数上限减少1。"
+        },
+        "fluff": {
+          "en": "The smallest of Nurgle’s daemons, Nurglings are both malicious and playful, cackling wildly as they claw and harass the Plague Marines’ foes with pestilent claws and teeth.",
+          "zh": "纳垢灵是纳垢麾下最小的恶魔，既恶毒又顽皮，它们一边狂笑，一边用带疫病的利爪和牙齿抓挠、骚扰瘟疫战士的敌人。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "VIRULENT POISON",
+          "zh": "致命毒素"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly PLAGUE MARINE operative’s activation or counteraction, before or after it performs an action. One enemy operative within 3\" of, or visible to and within 7\" of, that operative gains one of your Poison tokens (if it doesn’t already have one).",
+          "zh": "在一名己方瘟疫战士特工的激活或反应期间，在其执行一项行动之前或之后，使用此交战计谋。一名距离该特工3\"以内，或对该特工可见且距离其7\"以内的敌方特工获得你的一个毒素标记（若其尚未拥有一个）。"
+        },
+        "fluff": {
+          "en": "The most potent of Grandfather Nurgle’s foul plagues spread swiftly through the air, breaching even enviro-seals and filtration masks.",
+          "zh": "纳垢祖父那些最为强效的污秽瘟疫在空气中迅速传播，甚至能穿透环境密封装置和过滤面罩。"
+        }
+      },
+      {
+        "name": {
+          "en": "SICKENING RESILIENCE",
+          "zh": "恶心韧性"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an attack dice inflicts damage on a friendly PLAGUE MARINE operative. Until the end of the activation or counteraction, for the purposes of the Disgustingly Resilient rule for that operative, always subtract 1 from the damage inflicted (to a minimum of 2) – you don’t need to roll.",
+          "zh": "当一次攻击骰对一名友方瘟疫战士特工造成伤害时，使用此交战计谋。直到该激活或反制结束为止，就该特工而言，恼人韧性规则始终从所受伤害中减去 1（最低为 2）——你不需要掷骰。"
+        },
+        "fluff": {
+          "en": "By voluntarily offering their bodies as hosts for the Grandfather’s contagious gifts, some Plague Marines are granted even greater endurance.",
+          "zh": "通过自愿将自己的身体献作祖父传染性恩赐的宿主，一些瘟疫战士被赐予了更强大的耐力。"
+        }
+      },
+      {
+        "name": {
+          "en": "POISONOUS DEMISE",
+          "zh": "剧毒破灭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly PLAGUE MARINE operative is incapacitated, before it’s removed from the killzone. Each enemy operative visible to and within 3\" of that operative gains one of your Poison tokens (if they don’t already have one); for each of those enemy operatives that already has one of your Poison tokens (including if they gained one during this action), inflict 1 damage on them instead.",
+          "zh": "当一名友方瘟疫战士特工残废时，在它被移出杀戮区之前，使用此交战计谋。对该特工可见且位于其 3\" 范围内的每名敌方特工获得一个你的毒素标记（若其尚未拥有）；对于其中已经拥有一个你的毒素标记的每名敌方特工（包括在本行动期间获得一个的特工），改为对其造成 1 点伤害。"
+        },
+        "fluff": {
+          "en": "The body of a Plague Marine plays host to countless poisons and plagues. Upon death, their bloated forms may detonate, spreading foul contagion all around.",
+          "zh": "瘟疫战士的身体里寄居着无数毒素与疫病。死亡时，他们臃肿的躯体可能会爆炸，将污秽的传染散播到四周。"
+        }
+      },
+      {
+        "name": {
+          "en": "CURSE OF ROT",
+          "zh": "腐烂诅咒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly PLAGUE MARINE operative is shooting against or fighting against an enemy operative within 3\" of it (or within 7\" of it if that enemy operative has one of your Poison tokens), after your opponent rolls their attack or defence dice. For each result of 3 they roll, inflict 1 damage on that enemy operative, that result cannot be retained as a success and they cannot re-roll it.",
+          "zh": "当一名友方瘟疫战士特工正对一名位于其 3\" 内（若该敌方特工拥有一个你的毒素标记，则为位于其 7\" 内）的敌方特工进行射击或近战时，在对手掷出其攻击骰或防御骰后，使用此交战计谋。对于他们掷出的每个结果为 3 的骰子，对该敌方特工造成 1 点伤害，该结果不能保留为成功，他们也不能重掷它。"
+        },
+        "fluff": {
+          "en": "To engage a Plague Marine in single combat is to expose oneself to wilting contagion and soul-eroding decay.",
+          "zh": "与一名瘟疫战士单独交手，就等于将自己暴露在令人枯萎的传染与侵蚀灵魂的腐朽之中。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "PLAGUE BELLS",
+          "zh": "瘟疫之钟"
+        },
+        "text": {
+          "en": "You can ignore any changes to the stats of friendly PLAGUE MARINE operatives from being injured (including their weapons’ stats).",
+          "zh": "你可以忽略友方瘟疫战士特工因受创而产生的任何属性变化（包括其武器的属性）。"
+        },
+        "fluff": {
+          "en": "When the plague bells toll, the Death Guard are infused with corrupted energy, heightening their unholy resilience to extraordinary levels.",
+          "zh": "当瘟疫之钟鸣响时，死亡守卫被灌注腐化能量，其不洁的韧性被提升至非凡的程度。"
+        }
+      },
+      {
+        "name": {
+          "en": "PLAGUE ROUNDS",
+          "zh": "瘟疫弹药"
+        },
+        "text": {
+          "en": "Friendly PLAGUE MARINE operatives’ boltguns and bolt pistols have the Poison and Severe weapon rules.",
+          "zh": "友方瘟疫战士特工的爆矢枪和爆矢手枪具有毒素与严重武器规则。"
+        },
+        "fluff": {
+          "en": "Virulent toxins ooze from these projectiles, so that those struck by them are infected with deadly diseases.",
+          "zh": "这些弹体渗出恶毒的毒素，被其击中者会感染上致命的疾病。"
+        }
+      },
+      {
+        "name": {
+          "en": "BLIGHT GRENADES",
+          "zh": "疫病手雷"
+        },
+        "text": {
+          "en": "Friendly PLAGUE MARINE operatives have the following ranged weapon (you cannot select it for use more than twice during the battle): Blight grenade NAME ATK HIT DMG Blight grenade 4 4+ 2/4 WR Range 6\", Blast 2\", Saturate, Severe, Poison *",
+          "zh": "己方瘟疫战士特工拥有以下远程武器（在战斗中你不能选择它使用超过两次）：枯萎手雷 名称 攻击 命中 伤害 枯萎手雷 4 4+ 2/4 武器规则 射程 6\"，爆炸 2\"，集中，严重，毒素 *"
+        },
+        "fluff": {
+          "en": "These devices are packed with explosives, shards of jagged metal and deadly pathogens that poison any unfortunate enough to survive the initial blast.",
+          "zh": "这些装置内塞满了爆炸物、锯齿状金属碎片和致命的病原体，它们会用毒素毒害任何不幸到在初次爆炸中幸存下来的人。"
+        }
+      },
+      {
+        "name": {
+          "en": "POISON VENTS",
+          "zh": "排毒口"
+        },
+        "text": {
+          "en": "Whenever an enemy operative is activated within 3\" of a friendly PLAGUE MARINE operative: If that enemy operative doesn’t have one of your Poison tokens, roll one D3: on a 3, it gains one. If that enemy operative has one of your Poison tokens, inflict D3 damage on it (instead of 1).",
+          "zh": "每当一名敌方特工在己方瘟疫战士特工的 3\" 内被激活时：若该敌方特工没有你的一枚毒素标记，掷一个 D3：若结果为 3，则其获得一枚。若该敌方特工拥有你的一枚毒素标记，则对其造成 D3 点伤害（而非 1 点）。"
+        },
+        "fluff": {
+          "en": "Activating vents in their power armour, Plague Marines may unleash clouds of sickening fumes that clog the lungs of nearby foes.",
+          "zh": "瘟疫战士可以开启动力甲上的排毒口，释放出令人作呕的毒气烟云，堵塞附近敌人的肺部。"
+        }
+      }
+    ]
+  },
+  "tokens": [],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Boltgun rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

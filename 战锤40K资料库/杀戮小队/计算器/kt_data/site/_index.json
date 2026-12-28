@@ -1,0 +1,1010 @@
+{
+  "schema_version": "kt-index/1",
+  "source": "site",
+  "generated": "2026-12-28",
+  "source_url": "https://killteam.cn/teams",
+  "list_fetched": "2026-12-28",
+  "team_count": 50,
+  "teams": [
+    {
+      "slug": "angel-of-death",
+      "name": {
+        "en": "Angel of Death",
+        "zh": "死亡天使"
+      },
+      "faction": {
+        "en": "Space Marines",
+        "zh": "星际战士"
+      },
+      "grandFaction": "imperium",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1397125,
+      "sha256": "c5d286ff65169c6a56fdc873e99d9718aba3c69eb74c4c10fa0ca56f56700d77",
+      "file": "teams/angel-of-death.json"
+    },
+    {
+      "slug": "battleclade",
+      "name": {
+        "en": "Battleclade",
+        "zh": "战斗支队"
+      },
+      "faction": {
+        "en": "Adeptus Mechanicus",
+        "zh": "机械修会"
+      },
+      "grandFaction": "imperium",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1402117,
+      "sha256": "2f7515252b1150acd86147fa3b2ba5e6a7cd95d5bd6da08d115ecb58d9099126",
+      "file": "teams/battleclade.json"
+    },
+    {
+      "slug": "blades-of-khaine",
+      "name": {
+        "en": "Blades of Khaine",
+        "zh": "凯恩之刃"
+      },
+      "faction": {
+        "en": "Craftworlds",
+        "zh": "方舟灵族"
+      },
+      "grandFaction": "aeldari",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1417327,
+      "sha256": "0619e0819b7171a58c56db9eda8d8bdb77e259eec5cb4bb7c5547649d8c0cc34",
+      "file": "teams/blades-of-khaine.json"
+    },
+    {
+      "slug": "blooded",
+      "name": {
+        "en": "Blooded",
+        "zh": "浴血者"
+      },
+      "faction": {
+        "en": "Cultists",
+        "zh": "邪教徒"
+      },
+      "grandFaction": "chaos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1414098,
+      "sha256": "993e3f7fec5ed2867c003039b7266b0207ff9fe5c91fff6874337474646d2e33",
+      "file": "teams/blooded.json"
+    },
+    {
+      "slug": "brood-brother",
+      "name": {
+        "en": "Brood Brother",
+        "zh": "族群裔兵"
+      },
+      "faction": {
+        "en": "Genestealer Cults",
+        "zh": "基因窃取者教派"
+      },
+      "grandFaction": "xenos",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1440806,
+      "sha256": "8ba0ddb161fbb10cb647593a08eb5ee608ff2c051a2b500fac9b049b123116a7",
+      "file": "teams/brood-brother.json"
+    },
+    {
+      "slug": "canoptek-circle",
+      "name": {
+        "en": "Canoptek Circle",
+        "zh": "冥工之环"
+      },
+      "faction": {
+        "en": "Necrons",
+        "zh": "太空死灵"
+      },
+      "grandFaction": "xenos",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1407540,
+      "sha256": "ac9f2adf4758fb7a2fd5fe1193e6c386eb1d59d24ec13f7ee35b6e7a703e46b8",
+      "file": "teams/canoptek-circle.json"
+    },
+    {
+      "slug": "celestian-insidiants",
+      "name": {
+        "en": "Celestian Insidiants",
+        "zh": "洁天使隐伏者"
+      },
+      "faction": {
+        "en": "Adepta Sororitas",
+        "zh": "修女会"
+      },
+      "grandFaction": "imperium",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1407373,
+      "sha256": "dc3b3efa3bf935154c91a5d57a540cf29561ca52b9e236692ce7cb19410ad0fb",
+      "file": "teams/celestian-insidiants.json"
+    },
+    {
+      "slug": "chaos-cult",
+      "name": {
+        "en": "Chaos Cult",
+        "zh": "混沌教派"
+      },
+      "faction": {
+        "en": "Cultists",
+        "zh": "邪教徒"
+      },
+      "grandFaction": "chaos",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1393472,
+      "sha256": "f457b1c975ef331cbefd079a740c696a9d301530c07e5a77ad9223ddcd5ba1e9",
+      "file": "teams/chaos-cult.json"
+    },
+    {
+      "slug": "corsair-voidscarred",
+      "name": {
+        "en": "Corsair Voidscarred",
+        "zh": "虚空创痕海盗"
+      },
+      "faction": {
+        "en": "Corsairs",
+        "zh": "灵族海盗"
+      },
+      "grandFaction": "aeldari",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1406112,
+      "sha256": "d016a3b9729fb02f9861ec2e6d71ff9bba84d29f4c5e568f69afa49e689b3270",
+      "file": "teams/corsair-voidscarred.json"
+    },
+    {
+      "slug": "death-korps",
+      "name": {
+        "en": "Death Korps",
+        "zh": "死亡军团"
+      },
+      "faction": {
+        "en": "Astra Militarum",
+        "zh": "星界军"
+      },
+      "grandFaction": "imperium",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1411666,
+      "sha256": "52b99a3d65f7f9be8d529a6d4ecdb04ef055a22ce98a7a0c830f15e26c5cd0f1",
+      "file": "teams/death-korps.json"
+    },
+    {
+      "slug": "deathwatch",
+      "name": {
+        "en": "Deathwatch",
+        "zh": "死亡守望"
+      },
+      "faction": {
+        "en": "Space Marines",
+        "zh": "星际战士"
+      },
+      "grandFaction": "imperium",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1402499,
+      "sha256": "79d6388c8617fa03f9bccb6e7d2822473ab1a150227891b63969ed35ea9ed124",
+      "file": "teams/deathwatch.json"
+    },
+    {
+      "slug": "elucidian-starstrider",
+      "name": {
+        "en": "Elucidian Starstrider",
+        "zh": "艾露西亚星行者"
+      },
+      "faction": {
+        "en": "Agents of the Imperium",
+        "zh": "帝国特勤"
+      },
+      "grandFaction": "imperium",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1402079,
+      "sha256": "c92b46302a5b490531f9832c7cb3e09ae3bcdef1eead52c92da5e03fbc94197b",
+      "file": "teams/elucidian-starstrider.json"
+    },
+    {
+      "slug": "exaction-squad",
+      "name": {
+        "en": "Exaction Squad",
+        "zh": "强征小队"
+      },
+      "faction": {
+        "en": "Agents of the Imperium",
+        "zh": "帝国特勤"
+      },
+      "grandFaction": "imperium",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1419112,
+      "sha256": "b29b042bb186ded592103b37672ef15fd0c99b4e6cc18a52d335ca93d108ce90",
+      "file": "teams/exaction-squad.json"
+    },
+    {
+      "slug": "exodite-dragon-masters",
+      "name": {
+        "en": "Exodite Dragon Masters",
+        "zh": "流亡驭龙师"
+      },
+      "faction": {
+        "en": "Exodites",
+        "zh": "流亡者"
+      },
+      "grandFaction": "aeldari",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1454398,
+      "sha256": "4bf2f33b1b587528b8d87323d0c1eb9ad035e5c721a32feb2a1e8d6c7dea93c8",
+      "file": "teams/exodite-dragon-masters.json"
+    },
+    {
+      "slug": "farstalker-kinband",
+      "name": {
+        "en": "Farstalker Kinband",
+        "zh": "远猎者族团"
+      },
+      "faction": {
+        "en": "T’au Empire",
+        "zh": "钛帝国"
+      },
+      "grandFaction": "xenos",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1404930,
+      "sha256": "fe2c42c4e51217501e3d6594e7abe80b482115e3dd847086df26b5c8c7174f9f",
+      "file": "teams/farstalker-kinband.json"
+    },
+    {
+      "slug": "fellgor-ravager",
+      "name": {
+        "en": "Fellgor Ravager",
+        "zh": "恶角兽掠夺者"
+      },
+      "faction": {
+        "en": "Cultists",
+        "zh": "邪教徒"
+      },
+      "grandFaction": "chaos",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1407268,
+      "sha256": "bf5c1dfcffed64fd413eff60b06953ca900255a639e331da650e79b713812363",
+      "file": "teams/fellgor-ravager.json"
+    },
+    {
+      "slug": "gellerpox-infected",
+      "name": {
+        "en": "Gellerpox Infected",
+        "zh": "盖勒痘魔"
+      },
+      "faction": {
+        "en": "Chaos Daemons",
+        "zh": "混沌恶魔"
+      },
+      "grandFaction": "chaos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1399245,
+      "sha256": "39fcac3417f9aed9add43305607518b66c405c49000c636ee0ff71e32467507f",
+      "file": "teams/gellerpox-infected.json"
+    },
+    {
+      "slug": "goremonger",
+      "name": {
+        "en": "Goremonger",
+        "zh": "洒血狂"
+      },
+      "faction": {
+        "en": "World Eaters",
+        "zh": "吞世者"
+      },
+      "grandFaction": "chaos",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1394887,
+      "sha256": "928d72cb6c20b56d06388b67c0b6ff35e5439144a67d17b982460991e7f007e8",
+      "file": "teams/goremonger.json"
+    },
+    {
+      "slug": "hand-of-the-archon",
+      "name": {
+        "en": "Hand of the Archon",
+        "zh": "执政官之手"
+      },
+      "faction": {
+        "en": "Drukhari",
+        "zh": "黑暗灵族"
+      },
+      "grandFaction": "aeldari",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1399779,
+      "sha256": "8f9157e3ce8dcc613e6910292072d54b76ffa400bbbc68b55c822193fe3f414f",
+      "file": "teams/hand-of-the-archon.json"
+    },
+    {
+      "slug": "hearthkyn-salvager",
+      "name": {
+        "en": "Hearthkyn Salvager",
+        "zh": "炉心打捞者"
+      },
+      "faction": {
+        "en": "Leagues of Votann",
+        "zh": "沃坦联盟"
+      },
+      "grandFaction": "xenos",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1416663,
+      "sha256": "90c58e2c1e6621b6795f666213cd71409718fc58b3dd9556d29a30c433ebced5",
+      "file": "teams/hearthkyn-salvager.json"
+    },
+    {
+      "slug": "hernkyn-yaegir",
+      "name": {
+        "en": "Hernkyn Yaegir",
+        "zh": "远行者猎手"
+      },
+      "faction": {
+        "en": "Leagues of Votann",
+        "zh": "沃坦联盟"
+      },
+      "grandFaction": "xenos",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1397798,
+      "sha256": "53ea6ec6035c5abefbc04230d3006fd49d31dd023836efb36a7c17ef1fe813c7",
+      "file": "teams/hernkyn-yaegir.json"
+    },
+    {
+      "slug": "hierotek-circle",
+      "name": {
+        "en": "Hierotek Circle",
+        "zh": "神圣技师之环"
+      },
+      "faction": {
+        "en": "Necrons",
+        "zh": "太空死灵"
+      },
+      "grandFaction": "xenos",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1427275,
+      "sha256": "1136507188e39ec17a32e2ed8e2590bb8b038c7d8f514e92b98c768cebfd3c66",
+      "file": "teams/hierotek-circle.json"
+    },
+    {
+      "slug": "hunter-clade",
+      "name": {
+        "en": "Hunter Clade",
+        "zh": "猎手支队"
+      },
+      "faction": {
+        "en": "Adeptus Mechanicus",
+        "zh": "机械修会"
+      },
+      "grandFaction": "imperium",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1430317,
+      "sha256": "ed50ad46dfd0d2ea13f721f394b615911a34d0d814b0cb04df7ade35b2bbb975",
+      "file": "teams/hunter-clade.json"
+    },
+    {
+      "slug": "imperial-navy-breacher",
+      "name": {
+        "en": "Imperial Navy Breacher",
+        "zh": "帝国海军跳帮队"
+      },
+      "faction": {
+        "en": "Agents of the Imperium",
+        "zh": "帝国特勤"
+      },
+      "grandFaction": "imperium",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1418516,
+      "sha256": "13a643629418bd31e3dcc21ec033228fa32a1f4265e6b275a459c562cfd52301",
+      "file": "teams/imperial-navy-breacher.json"
+    },
+    {
+      "slug": "inquisitorial-agent",
+      "name": {
+        "en": "Inquisitorial Agent",
+        "zh": "审判庭特勤"
+      },
+      "faction": {
+        "en": "Agents of the Imperium",
+        "zh": "帝国特勤"
+      },
+      "grandFaction": "imperium",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1452978,
+      "sha256": "b5eefe9a5e1fa02324a18230728c79ebbc1d76f788ac1ce12f99a1f9cb258721",
+      "file": "teams/inquisitorial-agent.json"
+    },
+    {
+      "slug": "kasrkin",
+      "name": {
+        "en": "Kasrkin",
+        "zh": "卡舍津"
+      },
+      "faction": {
+        "en": "Astra Militarum",
+        "zh": "星界军"
+      },
+      "grandFaction": "imperium",
+      "season": "gallowdark",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1397835,
+      "sha256": "8aec6823685d2bb56f5224cb3d75925414f5f47fea2eaeac705572b88b1c0d6c",
+      "file": "teams/kasrkin.json"
+    },
+    {
+      "slug": "kommandos",
+      "name": {
+        "en": "Kommandos",
+        "zh": "特种兵"
+      },
+      "faction": {
+        "en": "Orks",
+        "zh": "欧克蛮人"
+      },
+      "grandFaction": "xenos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1392945,
+      "sha256": "3a94024eb474b00311d14b8a056e49477d978e3d34c4c4d118228b16186e8583",
+      "file": "teams/kommandos.json"
+    },
+    {
+      "slug": "legion-of-the-damned",
+      "name": {
+        "en": "Legion of the Damned",
+        "zh": "咒缚军团"
+      },
+      "faction": {
+        "en": "Space Marines",
+        "zh": "星际战士"
+      },
+      "grandFaction": "imperium",
+      "season": "armageddon",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1378991,
+      "sha256": "222ff09333160bb165c5a4e2140d6b3d7c19a7c8a52e0c2f0a1f85750434e48f",
+      "file": "teams/legion-of-the-damned.json"
+    },
+    {
+      "slug": "legionary",
+      "name": {
+        "en": "Legionary",
+        "zh": "军团"
+      },
+      "faction": {
+        "en": "Chaos Space Marines",
+        "zh": "混沌星际战士"
+      },
+      "grandFaction": "chaos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1402963,
+      "sha256": "30a3d76634576ac4da5778967510c7f4ccc9ead809977507d22de0c3e06f284d",
+      "file": "teams/legionary.json"
+    },
+    {
+      "slug": "mandrakes",
+      "name": {
+        "en": "Mandrakes",
+        "zh": "曼德拉"
+      },
+      "faction": {
+        "en": "Drukhari",
+        "zh": "黑暗灵族"
+      },
+      "grandFaction": "aeldari",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1398707,
+      "sha256": "47bf4b503991d467f0d37c4640bffbd8e4353bb327db3eb1bbdb1910da0de2df",
+      "file": "teams/mandrakes.json"
+    },
+    {
+      "slug": "murderwing",
+      "name": {
+        "en": "Murderwing",
+        "zh": "屠戮之翼"
+      },
+      "faction": {
+        "en": "Chaos Space Marines",
+        "zh": "混沌星际战士"
+      },
+      "grandFaction": "chaos",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1415250,
+      "sha256": "327aed9ca4851d756c1b5dedd834b85c4aa6910bd6ef9b19c08fa06948571f5a",
+      "file": "teams/murderwing.json"
+    },
+    {
+      "slug": "nemesis-claw",
+      "name": {
+        "en": "Nemesis Claw",
+        "zh": "复仇之爪"
+      },
+      "faction": {
+        "en": "Chaos Space Marines",
+        "zh": "混沌星际战士"
+      },
+      "grandFaction": "chaos",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1396238,
+      "sha256": "c15cda5d95d66cfefece8abc1a3c6d94f95be1cc89a2c8a356bec279ce243fa7",
+      "file": "teams/nemesis-claw.json"
+    },
+    {
+      "slug": "nobz-mob",
+      "name": {
+        "en": "Nobz Mob",
+        "zh": "强蛮人暴群"
+      },
+      "faction": {
+        "en": "Orks",
+        "zh": "欧克蛮人"
+      },
+      "grandFaction": "xenos",
+      "season": "armageddon",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1415774,
+      "sha256": "14dd3c13f250d7326d13a9095ba63cc1b08c971dff2768852de93c5e5651517c",
+      "file": "teams/nobz-mob.json"
+    },
+    {
+      "slug": "novitiates",
+      "name": {
+        "en": "Novitiates",
+        "zh": "见习修女"
+      },
+      "faction": {
+        "en": "Adepta Sororitas",
+        "zh": "修女会"
+      },
+      "grandFaction": "imperium",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1409622,
+      "sha256": "4fd00c6e4883897bb15a831b56d105fdfcd85bb4628045a0ab0fc77f662f5df3",
+      "file": "teams/novitiates.json"
+    },
+    {
+      "slug": "pathfinders",
+      "name": {
+        "en": "Pathfinders",
+        "zh": "探路者"
+      },
+      "faction": {
+        "en": "T’au Empire",
+        "zh": "钛帝国"
+      },
+      "grandFaction": "xenos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1430524,
+      "sha256": "a228b816a863016bcba5ce71fff324a3edb702b11ad71b6fbf94da266e5de54c",
+      "file": "teams/pathfinders.json"
+    },
+    {
+      "slug": "phobos-strike-team",
+      "name": {
+        "en": "Phobos Strike Team",
+        "zh": "恐惧突袭小队"
+      },
+      "faction": {
+        "en": "Space Marines",
+        "zh": "星际战士"
+      },
+      "grandFaction": "imperium",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1413647,
+      "sha256": "643273bc051cfd7f361152e8d021d6b9cf25b623e792d49e86d678267cbd943a",
+      "file": "teams/phobos-strike-team.json"
+    },
+    {
+      "slug": "plague-marines",
+      "name": {
+        "en": "Plague Marines",
+        "zh": "瘟疫战士"
+      },
+      "faction": {
+        "en": "Death Guard",
+        "zh": "死亡守卫"
+      },
+      "grandFaction": "chaos",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1382824,
+      "sha256": "b046ddbace499292b4389fc3c114450e434cd50955f885c5248ca069bcebbcda",
+      "file": "teams/plague-marines.json"
+    },
+    {
+      "slug": "ratlings",
+      "name": {
+        "en": "Ratlings",
+        "zh": "莱特林"
+      },
+      "faction": {
+        "en": "Astra Militarum",
+        "zh": "星界军"
+      },
+      "grandFaction": "imperium",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1409902,
+      "sha256": "765563006c49c15346f32224841437e244ec73371dec98da1cc4915a6000eb11",
+      "file": "teams/ratlings.json"
+    },
+    {
+      "slug": "raveners",
+      "name": {
+        "en": "Raveners",
+        "zh": "蛇虫"
+      },
+      "faction": {
+        "en": "Tyranids",
+        "zh": "泰伦虫族"
+      },
+      "grandFaction": "xenos",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1392589,
+      "sha256": "af0824f5270e15f985d05b6781a419ff8fee148a0492a90dbbff72990dbe482e",
+      "file": "teams/raveners.json"
+    },
+    {
+      "slug": "sanctifiers",
+      "name": {
+        "en": "Sanctifiers",
+        "zh": "净化者"
+      },
+      "faction": {
+        "en": "Agents of the Imperium",
+        "zh": "帝国特勤"
+      },
+      "grandFaction": "imperium",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1419157,
+      "sha256": "17620c3effa6c6bc918d0ca2e7e2bebb120369a3d91f42c9ea5fcdde03a1fcbb",
+      "file": "teams/sanctifiers.json"
+    },
+    {
+      "slug": "scout-squad",
+      "name": {
+        "en": "Scout Squad",
+        "zh": "侦察小队"
+      },
+      "faction": {
+        "en": "Space Marines",
+        "zh": "星际战士"
+      },
+      "grandFaction": "imperium",
+      "season": "bheta-decima",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1388605,
+      "sha256": "c14828623d6183906bc612523fca48ca62e05a517355c7da1105e591747127d1",
+      "file": "teams/scout-squad.json"
+    },
+    {
+      "slug": "spectre-squad",
+      "name": {
+        "en": "Spectre Squad",
+        "zh": "魅影小队"
+      },
+      "faction": {
+        "en": "Astra Militarum",
+        "zh": "星界军"
+      },
+      "grandFaction": "imperium",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1416212,
+      "sha256": "d8b8a4b60e421e5258159927107d9ca9e1c936391edb9a1e5b1f9aec7cc14d7c",
+      "file": "teams/spectre-squad.json"
+    },
+    {
+      "slug": "tempestus-aquilons",
+      "name": {
+        "en": "Tempestus Aquilons",
+        "zh": "风暴飞鹰"
+      },
+      "faction": {
+        "en": "Astra Militarum",
+        "zh": "星界军"
+      },
+      "grandFaction": "imperium",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1395280,
+      "sha256": "4e10681679beddddda84ce996b9df5893f17d9cd9b2e0545b59046c0dfb4d572",
+      "file": "teams/tempestus-aquilons.json"
+    },
+    {
+      "slug": "vespid-stingwings",
+      "name": {
+        "en": "Vespid Stingwings",
+        "zh": "胡蜂尖翼"
+      },
+      "faction": {
+        "en": "T’au Empire",
+        "zh": "钛帝国"
+      },
+      "grandFaction": "xenos",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1389843,
+      "sha256": "f3d03fd53aaededf8c76bb8741c62cdf6d544d62c612aeccadc304aa08b8c832",
+      "file": "teams/vespid-stingwings.json"
+    },
+    {
+      "slug": "void-dancer-troupe",
+      "name": {
+        "en": "Void-dancer Troupe",
+        "zh": "虚空舞者剧团"
+      },
+      "faction": {
+        "en": "Harlequins",
+        "zh": "丑角"
+      },
+      "grandFaction": "aeldari",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1377989,
+      "sha256": "a85617afb919094439d140276aaffa0c8126096190421a7b950ab99db102443c",
+      "file": "teams/void-dancer-troupe.json"
+    },
+    {
+      "slug": "warpcoven",
+      "name": {
+        "en": "Warpcoven",
+        "zh": "次元密会"
+      },
+      "faction": {
+        "en": "Thousand Sons",
+        "zh": "千子"
+      },
+      "grandFaction": "chaos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1413104,
+      "sha256": "259ff342f8b7c72781c7c5e00920951b6c59dcefdcf03e1a3d545df710de872b",
+      "file": "teams/warpcoven.json"
+    },
+    {
+      "slug": "wolf-scouts",
+      "name": {
+        "en": "Wolf Scouts",
+        "zh": "狼侦察"
+      },
+      "faction": {
+        "en": "Space Marines",
+        "zh": "星际战士"
+      },
+      "grandFaction": "imperium",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1397538,
+      "sha256": "cd3f4912db1a8ea6ad036586382c01c6feec16a11664f1a402a632c149d24685",
+      "file": "teams/wolf-scouts.json"
+    },
+    {
+      "slug": "wrecka-krew",
+      "name": {
+        "en": "Wrecka Krew",
+        "zh": "破坏专队"
+      },
+      "faction": {
+        "en": "Orks",
+        "zh": "欧克蛮人"
+      },
+      "grandFaction": "xenos",
+      "season": "volkus",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1393414,
+      "sha256": "70feda9b16accebd68378b4d5fcffc1bd68d8218fec505b290c7a92974f9d6e8",
+      "file": "teams/wrecka-krew.json"
+    },
+    {
+      "slug": "wyrmblade",
+      "name": {
+        "en": "Wyrmblade",
+        "zh": "虫刃"
+      },
+      "faction": {
+        "en": "Genestealer Cults",
+        "zh": "基因窃取者教派"
+      },
+      "grandFaction": "xenos",
+      "season": "octarius",
+      "classified": false,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1407330,
+      "sha256": "e1b80dafaeace5f35e00a7248b1f89999c9bdb80a8ec45ba4a42bd5c874d2b8e",
+      "file": "teams/wyrmblade.json"
+    },
+    {
+      "slug": "xv26-stealth-battlesuits",
+      "name": {
+        "en": "XV26 Stealth Battlesuits",
+        "zh": "XV26隐形战斗服"
+      },
+      "faction": {
+        "en": "T’au Empire",
+        "zh": "钛帝国"
+      },
+      "grandFaction": "xenos",
+      "season": "tomb-world",
+      "classified": true,
+      "status": "ok",
+      "fetch_mode": "network",
+      "fetched": "2026-12-28",
+      "html_bytes": 1413762,
+      "sha256": "6ea87a88bcb353256bf48844ada0596f5adb619126eda11b6f723463ea28d91d",
+      "file": "teams/xv26-stealth-battlesuits.json"
+    }
+  ]
+}

@@ -1,0 +1,1387 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "wyrmblade",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/wyrmblade",
+    "fetched": "2026-12-28",
+    "sha256_html": "e1b80dafaeace5f35e00a7248b1f89999c9bdb80a8ec45ba4a42bd5c874d2b8e",
+    "html_bytes": 1407330,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Wyrmblade",
+    "zh": "虫刃"
+  },
+  "faction": {
+    "en": "Genestealer Cults",
+    "zh": "基因窃取者教派"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "octarius",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "wyrmblade:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Neophyte Leader",
+        "zh": "新信徒队长"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "NEOPHYTE",
+        "LEADER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autogun",
+            "zh": "自动枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Master-crafted autopistol",
+            "zh": "精工自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": "射程 8\"，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Shotgun",
+            "zh": "霰弹枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Web pistol",
+            "zh": "黏网手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 6,
+          "rules": [
+            "Severe",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Severe, Stun",
+            "zh": "射程 6\"，严重，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power maul",
+            "zh": "动力槌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Power pick",
+            "zh": "能量镐"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shadow Vector",
+            "zh": "暗影载体"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, you can use the Slink Into Darkness or Coiled Serpent firefight ploy for 0CP if the specified friendly WYRMBLADE operative is a NEOPHYTE visible to this operative.",
+            "zh": "每个转折点一次，若指定的己方虫刃特工是一名对此特工可见的新信徒，你可以0CP使用遁入黑暗或盘蛇交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Kelermorph",
+        "zh": "杀戮兵器"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "CULT AGENT",
+        "KELERMORPH"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Liberator autostubs (hypersense)",
+            "zh": "解放者自动手枪（超感官能力）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Seek Light",
+            "Hypersense *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Seek Light, Hypersense *",
+            "zh": "射程6\"，集中，追踪轻型，超感官能力 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Liberator autostubs (long range)",
+            "zh": "解放者自动手枪（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Rending",
+            "zh": "关键穿刺 1，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Liberator autostubs (short range)",
+            "zh": "解放者自动手枪（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Rending",
+            "zh": "射程8\"，穿刺 1，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Kelermorph knife",
+            "zh": "杀戮兵器利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Hypersense",
+            "zh": "*超感官能力"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting with this weapon profile, enemy operatives cannot be obscured.",
+            "zh": "每当此特工使用此武器配置进行射击时，敌方特工不能被遮挡。"
+          }
+        },
+        {
+          "name": {
+            "en": "Expert Gunslinger",
+            "zh": "职业枪手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot actions during its activation.",
+            "zh": "此特工可以在其激活期间执行两次射击行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Heroic Inspiration",
+            "zh": "英勇激励"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly WYRMBLADE NEOPHYTE operative visible to and within 3\" of this operative is shooting, fighting or retaliating, if this operative has incapacitated an enemy operative during this turning point, that friendly operative’s weapons have the Severe weapon rule.",
+            "zh": "每当一名对此特工可见且位于其3\"内的己方虫刃新信徒特工进行射击、近战或反击时，若此特工在本转折点期间已使一名敌方特工残废，则该己方特工的武器具有严重武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Locus",
+        "zh": "基卫"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "CULT AGENT",
+        "LOCUS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Barbed tail",
+            "zh": "带刺之尾"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": "射程3\"，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Locus blades",
+            "zh": "基卫之刃"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Expert Swordsman",
+            "zh": "剑术大师"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Fight actions during its activation. Whenever this operative ends the Fight action, if it’s no longer within control range of enemy operatives, it can immediately perform a free Charge action (even if it’s already performed the Charge action during that activation), but it cannot move more than 3\" during that action. Doing so doesn’t prevent it from performing the Dash action afterwards during that activation.",
+            "zh": "此特工可以在其激活期间执行两次近战行动。每当此特工结束近战行动时，若它不再位于敌方特工的控制范围内，它可以立即执行一次免费冲锋行动（即使它在该次激活中已经执行过冲锋行动），但在此行动中它移动的距离不能超过3\"。如此做不会阻止它在之后该次激活中执行冲刺行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Bladed Stance",
+            "zh": "横刀招架"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": "每当此特工正在进行近战或反击时，你可以在通常顺序之前结算你的一个成功。若你这样做，该成功必须用于格挡。"
+          }
+        },
+        {
+          "name": {
+            "en": "Quicksilver Strike",
+            "zh": "极速攻击"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after an enemy operative performs an action in which it moves or is set up, you can interrupt to use this rule. If you do, this operative can immediately perform a free Charge action (you can change its order to do so), but it cannot move more than 3\", and it must end that move within control range of that enemy operative. If this isn’t possible, the interruption is cancelled and this rule hasn’t been used.",
+            "zh": "每个转折点一次，在一名敌方特工执行了其中它会移动或被设置的行动后，你可以中断以使用此规则。若你这样做，此特工可以立即执行一次免费冲锋行动（你可以为此改变其命令），但它移动的距离不能超过3\"，并且该次移动必须结束于该敌方特工的控制范围内。若这无法做到，中断被取消，且此规则视为未被使用。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Neophyte Gunner",
+        "zh": "新信徒炮手"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "NEOPHYTE",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": "火焰喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": "射程8\"，集中，洪流2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": "榴弹发射器（破片）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": "爆炸2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": "榴弹发射器（穿甲）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Webber",
+            "zh": "投网枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 12,
+          "rules": [
+            "Severe",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Severe, Stun",
+            "zh": "射程12\"，严重，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "wyrmblade:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Neophyte Heavy Gunner",
+        "zh": "新信徒重炮手"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "NEOPHYTE",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Heavy stubber (focused)",
+            "zh": "重机枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only)",
+            "zh": "重型(仅限冲刺)"
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy stubber (sweeping)",
+            "zh": "重机枪（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Torrent 1\"",
+            "zh": "重型(仅限冲刺)，洪流1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Mining laser",
+            "zh": "采矿激光炮"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing 1",
+            "zh": "重型(仅限冲刺)，穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Seismic cannon (long-wave)",
+            "zh": "震荡炮（长波）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Heavy (Dash only)",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Heavy (Dash only), Stun",
+            "zh": "爆炸1\"，重型(仅限冲刺)，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Seismic cannon (short-wave)",
+            "zh": "震荡炮（短波）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Heavy (Dash only), Piercing Crits 1, Stun",
+            "zh": "射程6\"，重型(仅限冲刺)，关键穿刺 1，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Heavy Weapon Bipod",
+            "zh": "重武器脚架"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Cult Ambush faction rule), it has the Relentless weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": "每当此特工使用其数据卡上的武器进行射击时，若它在本次激活中尚未移动，或若这是一次反制行动，则该武器具有无休武器规则；若该武器已具有该武器规则（即来自教派伏击阵营规则），则它具有毫不留情武器规则。注意，此特工在射击后不受移动限制。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Neophyte Icon Bearer",
+        "zh": "新信徒徽记持有者"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "NEOPHYTE",
+        "ICON BEARER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autogun",
+            "zh": "自动枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shotgun",
+            "zh": "霰弹枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": "持徽手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": "每当判定一个标记的控制权时，将此特工的行动点数上限属性视为高1。注意，这并不是对其行动点数上限属性的改变，因此任何改变都与此累计。"
+          }
+        },
+        {
+          "name": {
+            "en": "Overthrow the Oppressors",
+            "zh": "推翻压迫者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a ready friendly WYRMBLADE NEOPHYTE operative is incapacitated while visible to and within 6\" of this operative, you can use this rule. If you do, before that operative is removed from the killzone, it can either perform one free Shoot action (you can change its order to do so), or you can use the A Plan Generations in the Making firefight ploy for 0CP if that incapacitated operative is the specified friendly WYRMBLADE NEOPHYTE operative. It’s then removed from the killzone as normal.",
+            "zh": "每个转折点一次，当一名就绪的己方虫刃新信徒特工在对此特工可见且位于其6\"范围内时陷入残废，你可以使用此规则。若你这样做，在该特工被移出杀戮区之前，它可以执行一次免费射击行动（你可以为此改变其命令），或者若该残废的特工是指定的己方虫刃新信徒特工，你可以0CP使用世代大计交战计谋。随后它照常被移出杀戮区。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Sanctus Sniper",
+        "zh": "狙击圣裁者"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "CULT AGENT",
+        "SANCTUS",
+        "SNIPER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sanctus sniper rifle (mobile)",
+            "zh": "圣裁者狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sanctus sniper rifle (stationary)",
+            "zh": "圣裁者狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy (Dash only)",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy (Dash only), Silent",
+            "zh": "毁灭3，重型(仅限冲刺)，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "TARGET VULNERABILITY",
+            "zh": "目标弱点"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the end of this operative’s activation, the stationary profile of its Sanctus sniper rifle has the Lethal 5+ weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到此特工的激活结束为止，其圣裁者狙击步枪的静止配置具有致命5+武器规则。此特工（狙击圣裁者）在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "FAMILIAR’S SOULSIGHT",
+            "zh": "侍仆魂视"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is shooting an enemy operative that has one of your Soulsight tokens, all profiles of this operative’s Sanctus sniper rifle have the Saturate weapon rule and that enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名对此特工可见的敌方特工。直到战斗结束，或直到一名己方特工再次执行此行动为止（以先发生者为准），该敌方特工获得你的一枚魂视标记。每当此特工（狙击圣裁者）射击一名拥有你的一枚魂视标记的敌方特工的时候，其圣裁者狙击步枪的所有配置都具有集中武器规则，且该敌方特工不能被遮挡。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Sanctus Talon",
+        "zh": "利爪圣裁者"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "CULT AGENT",
+        "SANCTUS",
+        "TALON"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sanctus bio-dagger",
+            "zh": "圣裁者生化匕首"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 6,
+          "damage_raw": "3/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+, Shock",
+            "zh": "致命4+，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Creeping Shadow",
+            "zh": "徘徊暗影"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order. Whenever this operative performs the Fight action, it can immediately perform a free Dash or Fall Back action afterwards (for the latter, it cannot move more than 3\"), even if it’s performed an action that prevents it from performing those actions.",
+            "zh": "此特工在拥有隐匿命令时也可以执行冲锋行动。每当此特工执行近战行动时，它可以在此后立即执行一次免费的冲刺或后撤行动（对于后者，它移动的距离不能超过3\"），即使它已执行过某项本会阻止它执行这些行动的行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "FAMILIAR’S SOULSIGHT",
+            "zh": "侍仆魂视"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is fighting or retaliating against an enemy operative that has one of your Soulsight tokens, its Sanctus bio-dagger has the Brutal and Balanced weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名此特工可见的敌方特工。直到战斗结束，或直到一名己方特工再次执行此行动（以先发生者为准），该敌方特工获得一枚你的 Soulsight 标记。每当此特工对一名拥有你的一枚 Soulsight 标记的敌方特工进行近战或反击时，其圣裁者生化匕首具有残暴和平衡武器规则。此特工处于一名敌方特工的控制范围内时，不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "ASSASSINATE",
+            "zh": "刺杀"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative this operative isn’t visible to. Perform a free Charge action with this operative, but don’t exceed its Move stat (i.e. don’t add 2\"), and it must end that move within control range of that enemy operative. Then immediately perform a free Fight action with this operative against that enemy operative. The first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent). This operative cannot perform this action while it has an Engage order, or while within control range of an enemy operative.",
+            "zh": "选择一名此特工对其不可见的敌方特工。使用此特工执行一次免费的冲锋行动，但不得超过其移动属性（即不要增加 2\"），且该次移动必须结束于该敌方特工的控制范围内。然后立即使用此特工对那名敌方特工执行一次免费的近战行动。在该行动中你首次出击时，可以立即将你的另一个成功结算为一次出击（先于你的对手）。此特工在拥有交战命令时，或处于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wyrmblade:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Neophyte Warrior",
+        "zh": "新信徒战士"
+      },
+      "keywords": [
+        "WYRMBLADE",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "NEOPHYTE",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autogun",
+            "zh": "自动枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Shotgun",
+            "zh": "霰弹枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": "成队激活"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly WYRMBLADE WARRIOR operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+            "zh": "每当此特工待机时，若能够，你必须随后在你的对手激活之前，激活另一名就绪的己方虫刃战士特工。当那名其他特工待机时，你的对手随后照常激活（换言之，你以此规则不能连续激活超过两名特工）。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Familiar Territory",
+        "zh": "熟悉地盘"
+      },
+      "text": {
+        "en": "Genestealer Cults infiltrate all stratas of Imperial society, accumulating knowledge of transit routes, passageways and hidden tunnels by which they may outmanoeuvre their foes.\nWhen setting up a WYRMBLADE kill team before the battle, one third of your kill team can be set up in HIDING: place them to one side instead of in the killzone. CULT AGENT operatives cannot be set up in HIDING.\nIn the Firefight phase, friendly WYRMBLADE operatives set up in HIDING are activated as normal. When you do, you can either expend that operative or have it emerge. If it emerges, set it up in the killzone in a location it can be placed as follows (it’s no longer set up in HIDING):\n- Wholly within 6\" of your drop zone.\n- More than 6\" from enemy operatives.\n- With an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly), then continue its activation as normal. If the operative is a WARRIOR, ignore its Group Activation rule. Friendly operatives still in HIDING at the end of the second turning point are incapacitated.",
+        "zh": "基因窃取者教派渗透进帝国社会的所有阶层，积累有关交通路线、通道和隐藏隧道的知识，借此得以智胜敌人。\n在战斗前部署虫刃杀戮小队时，你的杀戮小队中可以有三分之一以隐藏状态部署：将他们放在一旁，而不是放在杀戮区内。教派特使特工不能以隐藏状态部署。\n在交战阶段，以隐藏状态部署的己方虫刃特工照常激活。当你激活它们时，你可以消耗该特工，或让它现身。若它现身，将其部署在杀戮区中一个可按以下条件放置的位置（它不再以隐藏状态部署）：\n- 完全位于你的降落区6\"范围内。\n- 距离敌方特工超过6\"。\n- 拥有你所选择的一项命令。\n该特工视为正在执行转移行动（相应花费AP），然后照常继续其激活。如果该特工是战士，忽略其成队激活规则。在第二个转折点结束时仍处于隐藏状态的己方特工陷入残废状态。"
+      }
+    },
+    {
+      "name": {
+        "en": "Cult Agent",
+        "zh": "教派特使"
+      },
+      "text": {
+        "en": "The Patriarch’s chosen agents are seeded throughout the Cult’s forces, providing guidance and motivation to the faithful.\nWhenever an operative is shooting a friendly WYRMBLADE CULT AGENT operative:\n- Ignore the Piercing and Saturate weapon rules.\n- If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+        "zh": "族长选定的代理人被安插在教派的部队中，为信徒提供指引与激励。\n每当一名特工射击己方虫刃教派特使特工时：\n- 忽略穿刺和集中武器规则。\n- 如果你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或者改为将一个掩护豁免作为关键成功保留。这不会与制高点地形所提供的改良掩护豁免累加。"
+      }
+    },
+    {
+      "name": {
+        "en": "Cult Ambush",
+        "zh": "教派伏击"
+      },
+      "text": {
+        "en": "When the Day of Ascension arrives, the Cult strike as one, catching their foes unawares with lethal ambushes and surprise assaults.\nWhenever a friendly WYRMBLADE operative is shooting or fighting during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn’t visible to enemy operatives at the start of that activation, that friendly operative’s weapons have the Ceaseless weapon rule.",
+        "zh": "当飞升之日到来时，教派全体齐力出击，以致命的伏击和出其不意的强攻让敌人猝不及防。\n每当一名己方虫刃特工在其激活期间进行射击或近战时，若其命令在该激活开始时从隐匿命令变为交战命令，或其在该激活开始时对敌方特工不可见，则该己方特工的武器具有无休武器规则。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "THE DAY IS AT HAND",
+          "zh": "黎明在望"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly WYRMBLADE operative is activated, if its order is changed from Conceal to Engage, until the end of that activation: Its ranged weapons have the Rending weapon rule. Add 1 to the Atk stat of its melee weapons (to a maximum of 5).",
+          "zh": "每当一名己方虫刃特工被激活时，若其命令从隐匿命令改为交战命令，则直到该次激活结束：其远程武器具有撕裂武器规则。其近战武器的攻击属性增加 1（最大为 5）。"
+        },
+        "fluff": {
+          "en": "When the moment is right, the Cult strikes. Swift and brutal ambushes allow for high lethality, even with improvised weapons.",
+          "zh": "当时机成熟时，教派便会发动攻击。迅捷而残暴的伏击能造成极高的杀伤力，即便使用的是临时拼凑的武器。"
+        }
+      },
+      {
+        "name": {
+          "en": "CROSSFIRE",
+          "zh": "交叉火力"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly WYRMBLADE operative is shooting an operative that another friendly WYRMBLADE operative has already shot during this turning point, that first friendly operative’s ranged weapons have the Accurate 1 weapon rule.",
+          "zh": "每当一名己方虫刃特工射击一名在本转折点期间已经被另一名己方虫刃特工射击过的特工时，那第一名己方特工的远程武器拥有精准 1 武器规则。"
+        },
+        "fluff": {
+          "en": "The Cult’s operatives surround their foes before opening fire and catching their targets in a lethal crossfire.",
+          "zh": "教派的特工在开火前包围敌人，将目标困在致命的交叉火力之中。"
+        }
+      },
+      {
+        "name": {
+          "en": "ONE WITH THE SHADOWS",
+          "zh": "伏于暗影"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly WYRMBLADE operative that has a Conceal order, if Light terrain is intervening, that friendly operative is obscured (unless the intervening Light terrain is within 1\" of either operative).",
+          "zh": "每当一名特工射击一名拥有隐匿命令的己方虫刃特工时，若有轻型地形阻碍，则该己方特工被遮挡（除非阻碍的轻型地形位于任一特工的 1\" 以内）。"
+        },
+        "fluff": {
+          "en": "Wyrmblade operatives know the battlefield like the backs of their clawed hands, stalking the shadows and using terrain to their own advantage.",
+          "zh": "虫刃特工对战场了如指掌，就像熟悉自己长着利爪的手背一样；他们潜行于暗影之中，利用地形为自己谋取优势。"
+        }
+      },
+      {
+        "name": {
+          "en": "DIVERT AND DISAPPEAR",
+          "zh": "四散消隐"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Up to three friendly WYRMBLADE operatives can immediately perform a free Dash or Charge action in an order of your choice (choose separately for each, and for the latter, it cannot move more than 3\"). If a WYRMBLADE CULT AGENT operative is selected for this ploy, it counts as two operatives, and it can perform a free Fall Back action instead (it cannot move more than 3\"); if it does, subtract 1 from its APL stat until the end of its next activation.",
+          "zh": "至多三名己方虫刃特工可以立即按你选择的顺序执行一次免费的冲刺或冲锋行动（分别为每名特工选择，且若选择后者，其移动不能超过 3\"）。若一名虫刃教派特使特工被选中使用此计谋，它计为两名特工，并且可以改为执行一次免费的后撤行动（其移动不能超过 3\"）；若它这样做，则其行动点数上限属性减 1，直到其下一次激活结束。"
+        },
+        "fluff": {
+          "en": "The Cult’s agents direct their zealous underlings with great cunning by throwing them into the fray or drawing them back, using the resultant chaos to place themselves in advantageous positions.",
+          "zh": "教派的特工们以极大的狡黠指挥着狂热的部下，将他们投入混战或将其召回，利用由此产生的混乱让自己占据有利的阵地。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SLINK INTO DARKNESS",
+          "zh": "遁入黑暗"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of a friendly WYRMBLADE operative’s activation. If that operative has an Engage order, change it to Conceal. You cannot use this ploy for each friendly operative more than once per battle.",
+          "zh": "在一名己方虫刃特工的激活结束时使用此交战计谋。若该特工拥有交战命令，则将其改为隐匿命令。每场战斗中，每名己方特工使用此计谋不能超过一次。"
+        },
+        "fluff": {
+          "en": "As swiftly as their ambush is launched, Wyrmblade operatives fade away once more, scrambling into access tunnels and shadowy hiding places in preparation for the next wave.",
+          "zh": "伏击一经发动便迅如闪电，虫刃特工再度隐没，匆忙钻入通行隧道与阴暗的藏身之处，为下一波攻势做准备。"
+        }
+      },
+      {
+        "name": {
+          "en": "COILED SERPENT",
+          "zh": "盘蛇"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WYRMBLADE operative is shooting or fighting, after rolling your attack dice. If that friendly operative’s order was changed from Conceal to Engage at the start of that activation and this is the first time it’s performed either the Shoot or Fight action during that activation, you can retain one of your normal successes as a critical success instead. Note this ploy cannot come into effect more than once per activation (you cannot use it during both the Shoot and Fight action in the same activation).",
+          "zh": "在一名己方虫刃特工进行射击或近战时，在你掷完攻击骰后使用此交战计谋。若该己方特工的命令在该次激活开始时从隐匿命令变为交战命令，且这是它在该次激活期间第一次执行射击行动或近战行动，你可以改为将你的一颗普通成功保留为关键成功。请注意，此计谋每次激活只能生效一次（你不能在同一次激活中的射击行动和近战行动期间都使用它）。"
+        },
+        "fluff": {
+          "en": "When the ambush occurs, it does so with lightning speed and precise coordination, obliterating its targets in a hail of firepower or slashing blades.",
+          "zh": "伏击一旦发动，便迅如闪电、配合精准，以倾泻的火力或劈砍的刀刃将目标碾碎。"
+        }
+      },
+      {
+        "name": {
+          "en": "UNQUESTIONING LOYALTY",
+          "zh": "忠心耿耿"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WYRMBLADE CULT AGENT or WYRMBLADE LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly WYRMBLADE NEOPHYTE operative (excluding LEADER) visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": "当一名己方虫刃教派特使或虫刃队长特工被选为一次射击行动的有效目标，或在近战行动中被选为交战对象时，使用此交战计谋。选择对该第一名己方特工可见且位于其 3\" 以内的另一名己方虫刃新信徒特工（不包括队长），改为由该特工成为有效目标或近战对象（视情况而定）（即使它通常并不符合这一条件）。如果是近战行动，则在该行动持续期间，将那名其他特工视为处于进行近战的特工的控制范围内。如果是射击行动，则那名其他特工只有在原目标拥有掩护时才拥有掩护，也只有在原目标被遮挡时才被遮挡。如果这是射击行动且远程武器具有 Blast 或 Torrent 武器规则，则此计谋无效。"
+        },
+        "fluff": {
+          "en": "Neophytes frequently sacrifice themselves for the cause, leaping in front of bullets and blades intended for the Cult’s leaders and heroes.",
+          "zh": "新信徒常常为事业而献身，纵身挡在射向教派领袖与英雄的子弹和刀刃之前。"
+        }
+      },
+      {
+        "name": {
+          "en": "A PLAN GENERATIONS IN THE MAKING",
+          "zh": "世代大计"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WYRMBLADE NEOPHYTE operative is incapacitated. It can perform a free mission action before it’s removed from the killzone.",
+          "zh": "当一名己方虫刃新信徒特工处于残废状态时，使用此交战计谋。它可以在被移出杀戮区之前，免费执行一次任务行动。"
+        },
+        "fluff": {
+          "en": "The Cult will allow no interference in the execution of their plan. The Day of Ascension must occur. Even the mortally wounded will expend the last of their energy to ensure success.",
+          "zh": "教派绝不允许任何人干扰其计划的执行。飞升之日必定降临。即便是受伤濒死之人，也会耗尽最后的气力以确保成功。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "BLASTING CHARGES",
+          "zh": "爆破炸药"
+        },
+        "text": {
+          "en": "Once per turning point, a friendly WYRMBLADE NEOPHYTE operative can use the following ranged weapon: Blasting charge NAME ATK HIT DMG Blasting charge 4 4+ 3/5 WR Range 4\", Blast 1\", Saturate",
+          "zh": "每个转折点一次，一名己方虫刃新信徒特工可以使用以下远程武器：Blasting charge 名称 攻击 命中 伤害 Blasting charge 4 4+ 3/5 武器规则 射程 4\"，Blast 1\"，集中"
+        },
+        "fluff": {
+          "en": "Mining equipment becomes deadly weaponry in the hands of the Wyrmblade.",
+          "zh": "采矿装备在虫刃手中会变成致命的武器。"
+        }
+      },
+      {
+        "name": {
+          "en": "CULT KNIVES",
+          "zh": "教派利刃"
+        },
+        "text": {
+          "en": "Friendly WYRMBLADE NEOPHYTE operatives have the following melee weapon: Cult knife NAME ATK HIT DMG Cult knife 3 4+ 3/4",
+          "zh": "己方虫刃新信徒特工拥有以下近战武器：Cult knife 名称 攻击 命中 伤害 Cult knife 3 4+ 3/4"
+        },
+        "fluff": {
+          "en": "The agents of the Cult bear many bladed implements. Some mere tools, others ritual in significance, yet all equally lethal in their hands.",
+          "zh": "教派的特工们携带着许多带刃的器具。有些只是工具，另一些则有仪式上的意义，但所有这些器具在他们手中都同样致命。"
+        }
+      },
+      {
+        "name": {
+          "en": "EXPLOSIVE TRAPS",
+          "zh": "爆炸陷阱"
+        },
+        "text": {
+          "en": "This equipment allows you to select two mines (see universal equipment). You cannot also select that equipment as normal (i.e. to give you three), and friendly WYRMBLADE operatives are ignored for your mines’ effects (i.e. they cannot trigger or take damage from them). This takes precedence over the normal mines rules.",
+          "zh": "此装备允许你选择两枚地雷（见通用装备）。你不能再照常选择该装备（即让你得到三枚），并且己方虫刃特工不受你的地雷效果影响（即它们不能触发地雷，也不会受到地雷造成的伤害）。此规则优先级高于普通地雷规则。"
+        },
+        "fluff": {
+          "en": "Wyrmblade operatives make frequent use of booby traps and mines in the execution of their ambushes.",
+          "zh": "虫刃特工在执行伏击时，经常使用诡雷和地雷。"
+        }
+      },
+      {
+        "name": {
+          "en": "SPOTLIGHTS",
+          "zh": "探照灯"
+        },
+        "text": {
+          "en": "Whenever a friendly WYRMBLADE operative is shooting, the target cannot be obscured if it’s visible to and within 6\" of a friendly WYRMBLADE NEOPHYTE operative that isn’t within control range of enemy operatives.",
+          "zh": "每当一名己方虫刃特工进行射击时，若目标对一名不处于敌方特工控制范围内的己方虫刃新信徒特工可见且位于其 6\" 以内，则该目标不能被遮挡。"
+        },
+        "fluff": {
+          "en": "Wyrmblade Neophytes bear mining lumen and flashlights, using these devices to sweep the shadows and reveal concealed foes.",
+          "zh": "虫刃新信徒携带着采矿流明灯和手电筒，用这些装置扫过暗影，揭露隐藏的敌人。"
+        }
+      }
+    ]
+  },
+  "tokens": [],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Autogun rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Autogun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Sanctus sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Autogun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

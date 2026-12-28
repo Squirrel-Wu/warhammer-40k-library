@@ -1,0 +1,1847 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "brood-brother",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/brood-brother",
+    "fetched": "2026-12-28",
+    "sha256_html": "8ba0ddb161fbb10cb647593a08eb5ee608ff2c051a2b500fac9b049b123116a7",
+    "html_bytes": 1440806,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Brood Brother",
+    "zh": "族群裔兵"
+  },
+  "faction": {
+    "en": "Genestealer Cults",
+    "zh": "基因窃取者教派"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "bheta-decima",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    },
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "brood-brother:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Brood Brother Commander",
+        "zh": "裔兵指挥官"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "LEADER",
+        "COMMANDER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Drum-fed autogun",
+            "zh": "弹鼓自动枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Laspistol",
+            "zh": "激光手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword & claw",
+            "zh": "链锯剑与利爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Balanced, Rending",
+            "zh": "平衡，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon & claw",
+            "zh": "动力武器与利爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Balanced, Lethal 5+",
+            "zh": "平衡，致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Coordinate",
+            "zh": "协同"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative to gain one of your Crossfire tokens.",
+            "zh": "若此特工位于杀戮区内，可使用战略计划。选择一名敌方特工，使其获得一枚你的交叉火力标记。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Brood Brother Agitator",
+        "zh": "裔兵煽动者"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "AGITATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shock maul",
+            "zh": "电击槌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Devoted",
+            "zh": "虔诚"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success.",
+            "zh": "每个转折点一次，当此特工进行近战或反击时，在结算攻击骰步骤中，你可以忽略一枚普通成功对其造成的伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Psiren Caster",
+            "zh": "教条传播器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly BROOD BROTHER operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of this operative, you can re-roll one of your attack dice.",
+            "zh": "每当一名友方族群裔兵特工对位于此特工 6\" 内的一名敌方特工进行射击、近战或反击时，你可以重掷一枚你的攻击骰。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Brood Brother Gunner",
+        "zh": "裔兵炮手"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": "火焰喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": "射程 8\"，集中，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": "榴弹发射器（破片）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": "爆炸 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": "榴弹发射器（穿甲）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": "热熔枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": "等离子枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": "等离子枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "brood-brother:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Brood Brother Iconward",
+        "zh": "裔兵持徽手"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "ICONWARD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Large knife",
+            "zh": "大刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Cult Icon",
+            "zh": "教派徽记"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker within 4\" of this operative, treat the total APL stat of friendly BROOD BROTHER operatives that contest it as 1 higher if at least one friendly BROOD BROTHER operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+            "zh": "每当确定位于此特工 4\" 内的一个标记的控制权时，若至少有一名友方族群裔兵特工争夺该标记，则将争夺该标记的友方族群裔兵特工的行动点数上限属性总和视为提高 1。注意，这并不是对行动点数上限属性的改变，因此任何改动都与此叠加。"
+          }
+        },
+        {
+          "name": {
+            "en": "Broodmind Devotion",
+            "zh": "忠于族群意志"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a ready friendly BROOD BROTHER BROODGUARD operative is incapacitated while visible to and within 6\" of this operative, you can use this rule. If you do, before that operative is removed from the killzone, it can perform a 1AP action for free (excluding Fight and Explosives), and you can change its order to do so. It’s then removed from the killzone as normal. You cannot use this rule and the Medic! rule (see MEDIC) on the same operative at the same time.",
+            "zh": "每个转折点一次，当一名就绪的友方族群裔兵族群护卫特工处于残废状态，且对此特工可见并位于其 6\" 内时，你可以使用此规则。若如此做，在该特工被移出杀戮区之前，它可以免费执行一次 1AP 行动（不包括近战和炸弹），并且你可以为此改变它的命令。随后它照常被移出杀戮区。你不能同时在同一名特工身上使用此规则和医疗兵!规则（参见医疗）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Brood Brother Knife Fighter",
+        "zh": "裔兵刀战士"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "KNIFE FIGHTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Poisoned fighting knives",
+            "zh": "淬毒格斗匕首"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+",
+            "zh": "无休，致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Assassin",
+            "zh": "刺客"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order.",
+            "zh": "当此特工拥有隐匿命令时，它可以执行冲锋行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Counterattack",
+            "zh": "反击"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, whenever your opponent resolves a normal success, inflict 1 damage on the enemy operative in that sequence.",
+            "zh": "每当此特工进行近战或反击时，每当你的对手结算一个普通成功时，则对该序列中的敌方特工造成 1 点伤害。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Brood Brother Medic",
+        "zh": "裔兵医务兵"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "MEDIC"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": "激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gene-needler",
+            "zh": "基因毒针枪"
+          },
+          "kind": "melee",
+          "attacks": 1,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Limited 1"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Limited 1",
+            "zh": "致命 5+，限次 1"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": "医疗兵!"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly BROOD BROTHER operative (excluding PATRIARCH) would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": "在每个转折点中，当另一名友方族群裔兵特工（不包括族长）首次即将陷入残废，且其处于本特工的可见范围内并距离本特工 3\" 以内时，你可以使用此规则，前提是本特工与该特工都不在敌方特工的控制范围内。若你如此做，该己方特工不会陷入残废，剩余 1 点耐伤，且在该行动余下的时间内不能陷入残废。该行动结束后，该己方特工可以立即免费执行一次冲刺行动，但必须在本特工的控制范围内结束本次移动。分别从本特工和该特工的行动点数上限属性中减去 1，直到它们各自的下一次激活结束为止；若此规则是在该己方特工的激活期间使用的，则该激活结束。若本特工已残废，或这是一次射击行动且本特工将成为主要目标或次要目标，则你不能使用此规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": "医疗包"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly BROOD BROTHER operative (excluding PATRIARCH) within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择本特工控制范围内的一名友方族群裔兵特工（不包括族长），使其恢复至多 2D3 点已失去的耐伤。该特工不能是本转折点内已被使用过医疗兵!规则的特工。本特工位于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Brood Brother Sapper",
+        "zh": "裔兵工程兵"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "SAPPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Demolition charge",
+            "zh": "爆破炸药"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": 3,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Blast 2\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate",
+            "zh": "射程 3\"，爆炸 2\"，重型（仅限转移），限次 1，穿刺 1，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Final Defiance",
+            "zh": "最后抵抗"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated, it can perform a free Explosives unique action before it’s removed from the killzone.",
+            "zh": "若本特工已残废，则可以在被移出杀戮区之前免费执行一次炸弹独特行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": "掷弹兵"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag and krak grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+            "zh": "本特工可以使用破片手雷和穿甲手雷。如此使用不会计入你拥有的任何限用次数（例如，如果你还为其他特工从装备中选择了这些手雷）。每当它如此使用时，该武器的命中属性提高 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "EXPLOSIVES",
+            "zh": "炸弹"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs this action during the battle, place your Explosives marker within its control range. The second time this operative performs this action during the battle, inflict 2D6 damage on each operative within 2\" of that marker (roll separately for each) unless Heavy terrain is wholly intervening between that operative and that marker. This operative cannot perform this action more than twice per battle, while within control range of an enemy operative, or during an activation in which it performed the Charge, Dash or Fall Back action (or vice versa).",
+            "zh": "本特工在这场战斗中第一次执行此行动时，将你的炸弹标记物放置在其控制范围内。本特工在这场战斗中第二次执行此行动时，对距离该标记物 2\" 以内的每名特工造成 2D6 点伤害（对每名特工分别掷骰），除非该特工与该标记物之间完全被重型地形阻碍。本特工每场战斗不能执行此行动超过两次，位于敌方特工的控制范围内时不能执行此行动，也不能在已执行过冲锋、冲刺或后撤行动的激活中执行此行动（反之亦然）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Brood Brother Sniper",
+        "zh": "裔兵狙击手"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "SNIPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (concealed)",
+            "zh": "狙击步枪（隐匿）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Silent",
+            "Conceal ed Position *"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Silent, Conceal ed Position *",
+            "zh": "毁灭 3，重型，安静，隐匿位置 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Concealed Position",
+            "zh": "* 隐匿位置"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": "本特工在战斗中第一次执行射击行动时，才能使用此武器。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Brood Brother Trooper",
+        "zh": "裔兵战士"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": "激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": "成队激活"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly BROOD BROTHER TROOPER operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+            "zh": "每当本特工待机时，若能够，你必须接着在你的对手激活之前激活另一名就绪的友方裔兵战士特工。当那名其他特工待机时，你的对手便照常激活（换言之，你不能用此规则连续激活超过两名特工）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Brood Brother Veteran",
+        "zh": "裔兵老兵"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "VETERAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Combat shotgun (close range)",
+            "zh": "战斗霰弹枪（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Combat shotgun (long range)",
+            "zh": "战斗霰弹枪（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet & claw",
+            "zh": "刺刀和利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": "平衡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Resilient",
+            "zh": "坚韧"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+            "zh": "普通伤害为 3 或以上时，对该特工造成的伤害减少 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "Bodyguard",
+            "zh": "护卫"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Unquestioning Loyalty firefight ploy for 0CP if this is the specified friendly BROODGUARD operative.",
+            "zh": "若此特工是指定的友方族群护卫特工，你可以花费 0CP 使用忠心耿耿交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Brood Brother Vox-Operator",
+        "zh": "裔兵通讯兵"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODGUARD",
+        "VOX-OPERATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": "激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": "传讯"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly BROODGUARD operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择另一名友方族群护卫特工，该特工须对本特工可见且位于本特工 6\" 以内。直到该特工的下一次激活结束为止，其行动点数上限属性加 1。本特工位于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "JAM",
+            "zh": "干扰"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one ready enemy operative that’s a valid target for this operative, or visible to this operative instead if you spend 1 additional AP. Roll one D6. Until the end of the turning point, that enemy operative cannot be activated or perform actions until it’s the last enemy operative to be activated, or until your opponent has completed the activation of a number of enemy operatives after this action equal to the result of the D6 (whichever comes first). This operative cannot perform this action while within control range of an enemy operative or more than once per turning point.",
+            "zh": "选择一名就绪的敌方特工，该特工须是本特工的有效目标；或者，若你花费 1 点额外 AP，则可改为选择一名对本特工可见的敌方特工。投掷一枚 D6。直到该转折点结束为止，该敌方特工不能激活或执行行动，直到它成为最后一名被激活的敌方特工，或直到你的对手在此行动之后完成的敌方特工激活数量等于 D6 的结果（以先发生者为准）。本特工位于敌方特工的控制范围内时不能执行此行动，且每个转折点内不能执行超过一次。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:11",
+      "ordinal": 11,
+      "name": {
+        "en": "Psychic Familiar",
+        "zh": "灵能使魔"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "PSYCHIC FAMILIAR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 3,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Small",
+            "zh": "小型"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot use any weapons that aren’t on its datacard, or perform unique actions. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative can perform the Fall Back action for 1 less AP.",
+            "zh": "本特工不能使用其数据卡上没有的任何武器，也不能执行独特行动。每当本特工拥有隐匿命令且拥有掩护时，不能将其选为有效目标；此规则优先级高于所有其他规则（例如追踪、制高点地形），但位于 2\" 以内的情况除外。本特工可以少花 1 AP 执行后撤行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": "成队激活"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly BROOD BROTHER PSYCHIC FAMILIAR operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+            "zh": "每当本特工待机时，若能够，你必须接着在你的对手激活之前激活另一名就绪的友方族群裔兵灵能使魔特工。当那名其他特工待机时，你的对手便照常激活。"
+          }
+        },
+        {
+          "name": {
+            "en": "Elusive",
+            "zh": "难以捕捉"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform mission actions while within control range of an enemy operative (taking precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).",
+            "zh": "本特工位于敌方特工的控制范围内时，可以执行任务行动（此规则优先级高于这些行动的常规条件）。它可以穿过敌方特工、在其控制范围内移动，并且在冲锋行动期间可以离开其控制范围（它仍须遵守该次移动的所有要求来结束移动）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:12",
+      "ordinal": 12,
+      "name": {
+        "en": "Magus",
+        "zh": "占星师"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODCOVEN",
+        "PSYKER",
+        "LEADER",
+        "MAGUS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bio dagger",
+            "zh": "生物匕首"
+          },
+          "kind": "melee",
+          "attacks": 2,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 6,
+          "damage_raw": "3/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+",
+            "zh": "致命 4+"
+          }
+        },
+        {
+          "name": {
+            "en": "Force stave",
+            "zh": "灵能杖"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Shock",
+            "zh": "灵能、震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Spiritual Leader",
+            "zh": "精神领袖"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following for friendly BROOD BROTHER operatives to have until the end of the turning point or until this operative is incapacitated (whichever comes first): You can ignore any changes to friendly BROOD BROTHER operatives’ stats from being injured (including their weapons’ stats). You can ignore any changes to the APL stat of friendly BROOD BROTHER operatives.",
+            "zh": "若此特工位于杀戮区内，可使用战略计划。选择以下一项，让友方族群裔兵获得该效果，直到该转折点结束或此特工残废（以先者为准）：你可以忽略友方族群裔兵因受创而产生的任何属性变化（包括其武器的属性）。你可以忽略友方族群裔兵的行动点数上限属性的任何变化。"
+          }
+        },
+        {
+          "name": {
+            "en": "TELEPATHIC OVERLOAD",
+            "zh": "心灵过载"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Select one enemy operative that’s a valid target for this operative. Until the end of that operative’s activation, subtract 1 from its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "灵能。选择一名敌方特工，其须为该特工的有效目标。直到该特工的激活结束，使其行动点数上限属性减去 1。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "MENTAL ONSLAUGHT",
+            "zh": "精神冲击"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Select one enemy operative that’s a valid target for this operative. Inflict 2 damage on it, or 4 damage instead if it’s within 6\" of this operative. Then roll one D6: if the result is higher than that enemy operative’s APL stat, inflict an additional 2 damage on it, or 4 damage instead if it’s within 6\" of this operative. Keep rolling one D6 in this manner until you roll equal to or less than that enemy operative’s APL stat, until it’s incapacitated, or until you inflict 8 damage on it during this action (whichever comes first). This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "灵能。选择一名敌方特工，其须为该特工的有效目标。对其造成 2 点伤害；若其位于此特工 6\" 内，则改为造成 4 点伤害。随后掷一枚 D6：若结果高于该敌方特工的行动点数上限属性，则对其造成额外的 2 点伤害；若其位于此特工 6\" 内，则改为造成 4 点伤害。以此方式继续掷一枚 D6，直到你掷出的结果小于或等于该敌方特工的行动点数上限属性，直到其残废，或直到你在此行动中对其造成 8 点伤害（以先者为准）。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:13",
+      "ordinal": 13,
+      "name": {
+        "en": "Patriarch",
+        "zh": "族长"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODCOVEN",
+        "PSYKER",
+        "LEADER",
+        "PATRIARCH"
+      ],
+      "apl": 4,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 21,
+      "base": "⌀50mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Relentless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Relentless, Rending",
+            "zh": "毫不留情、撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Alpha Predator",
+            "zh": "顶尖掠食者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule. You can activate this operative twice during the turning point as long as it has AP to spend (it stays ready while it can still be activated a second time). Per turning point, it cannot move more than 9\" and you cannot spend more than 4AP in total for it.",
+            "zh": "每当有特工射击此特工时，忽略穿刺武器规则。只要此特工还有可花费的 AP，你便可以在一个转折点内两次激活此特工（当其仍可被第二次激活时，它保持就绪状态）。每个转折点内，此特工不能移动超过 9\"，并且你为它总共花费的 AP 不能超过 4AP。"
+          }
+        },
+        {
+          "name": {
+            "en": "Monster",
+            "zh": "怪物"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot use any weapons that aren’t on its datacard, or perform unique actions (excluding Into Shadow and Mind Control). Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": "此特工不能使用任何不在其数据卡上的武器，也不能执行独特行动（不包括遁入暗影和心灵控制）。每当你的对手选择有效目标时，若此特工拥有隐匿命令，则其不能使用轻型地形作为掩护。虽然这会使此特工可能成为目标（前提是其可见），但并不会移除其掩护豁免（若有）。"
+          }
+        },
+        {
+          "name": {
+            "en": "INTO SHADOW",
+            "zh": "遁入暗影"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Change this operative’s order. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "更改此特工的命令。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "MIND CONTROL",
+            "zh": "心灵控制"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Select one enemy operative visible to and within 2\" of this operative. Both players roll one D6 and add their respective operative’s APL stat to their result. If your total is higher than your opponent’s, you can resolve this action’s second effect. Until the end of the activation, that enemy operative is a friendly operative (an enemy operative for your opponent), you can change its order, and it can immediately perform one free action. It cannot perform an action in which it moves other than Dash (in which case specify the location for your opponent to move the operative to). You can only resolve this action’s second effect once per battle. This operative cannot perform this action while within control range of an enemy operative, unless the only enemy operative it’s within control range of is selected for this action.",
+            "zh": "灵能。选择一名对此特工可见且位于其 2\" 内的敌方特工。双方玩家各掷一枚 D6，并将各自特工的行动点数上限属性加到各自的结果上。若你的总数高于对手，你可以结算此行动的第二个效果。直到激活结束，该敌方特工被视为己方特工（对你的对手而言是敌方特工），你可以更改其命令，且它可以立即执行一次无消耗行动。它不能执行除冲刺外任何包含移动的行动（若为冲刺，则指定位置，让你的对手将该特工移动至该处）。每场战斗中，你只能结算此行动的第二个效果一次。此特工在敌方特工的控制范围内时不能执行此行动，除非其控制范围内唯一的敌方特工正是此行动所选的目标。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brood-brother:14",
+      "ordinal": 14,
+      "name": {
+        "en": "Primus",
+        "zh": "领军"
+      },
+      "keywords": [
+        "BROOD BROTHER",
+        "TYRANID",
+        "GENESTEALER CULT",
+        "BROODCOVEN",
+        "LEADER",
+        "PRIMUS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Scoped needle pistol (short range)",
+            "zh": "带瞄准镜的毒针手枪（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+, Silent",
+            "zh": "射程 8\"、致命 5+、安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Scoped needle pistol (long range)",
+            "zh": "带瞄准镜的毒针手枪（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": "安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Bonesword & toxin injector claw",
+            "zh": "坚骨剑和毒素注射爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": "致命 5+、撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Fist of the Patriarch",
+            "zh": "族长之拳"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can either perform two Shoot or two Fight actions during its activation.",
+            "zh": "此特工在其激活期间可以执行两次射击行动或两次近战行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Mastermind",
+            "zh": "战略大师"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after rolling off to determine initiative, if this operative is in the killzone, you can do one of the following (you cannot select each option more than once per battle): Add 1 to your dice result. If you didn’t have initiative in the previous turning point, re-roll your dice.",
+            "zh": "每个转折点限一次，在掷骰决定先手权后，若此特工位于杀戮区内，你可以执行以下一项（每场战斗中，每个选项都不能选择超过一次）：你的骰子结果加 1。若你在上一个转折点没有先手权，重掷你的骰子。"
+          }
+        },
+        {
+          "name": {
+            "en": "CONSPIRE",
+            "zh": "密谋"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "You gain 1CP. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+            "zh": "你获得 1CP。此特工在敌方特工的控制范围内时不能执行此行动，每个转折点也不能执行超过一次。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Crossfire",
+        "zh": "交叉火力"
+      },
+      "text": {
+        "en": "Combined with their advanced coordination skills, the professional training and high-grade weapons of Brood Brothers make them a deadly threat. With a sinister synchronicity born of the alien Broodmind that worms through their psyche, these soldiers are capable of a concentration of firepower or a harmonising of blows that is ferociously effective.\nWhenever a friendly BROOD BROTHER operative is shooting against or fighting against an enemy operative, after resolving all of your attack dice, if that enemy operative isn’t incapacitated it gains one of your Crossfire tokens.\nWhenever a friendly BROOD BROTHER operative is shooting against, fighting against or retaliating against an enemy operative that has any of your Crossfire tokens, you can remove any of those tokens. For each that you do, you can re-roll one of your attack dice.",
+        "zh": "结合其先进的协调技巧，族群裔兵的专业训练与精良武器使他们成为致命的威胁。异形族群意志钻入他们的心灵，孕育出一种邪恶的同步性，令这些士兵能够集中火力，或使打击协调一致，效果凶猛无比。\n每当一名己方族群裔兵特工对一名敌方特工进行射击或近战时，在你结算完所有你的攻击骰后，如果该敌方特工没有残废，它获得一枚你的交叉火力指示物。\n每当一名己方族群裔兵特工对一个拥有你的任意交叉火力指示物的敌方特工进行射击、近战或反击时，你可以移除任意数量这些指示物。每移除一枚，你可以重掷一枚你的攻击骰。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "PERVASIVE",
+          "zh": "扩散"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "During each friendly BROOD BROTHER operative’s activation, you can ignore the first vertical distance of 2\" they move during one climb up.",
+          "zh": "在每名己方族群裔兵特工的每次激活期间，你可以忽略其在一次攀爬中移动的前 2\" 垂直距离。"
+        },
+        "fluff": {
+          "en": "The Genestealer Cult is omnipresent and all-pervading, infiltrating and attacking from dozens of locations at once.",
+          "zh": "基因窃取者教派无所不在、无孔不入，能同时从数十个地点渗透并发起攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "UPRISING",
+          "zh": "叛逆"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "The first time each friendly BROOD BROTHER operative performs either the Shoot or Fight action during each of its activations, if its order was changed from Conceal to Engage at the start of that activation, the enemy operative selected as the valid target or to fight against gains one of your Crossfire tokens as soon as it’s selected (instead of after resolving your attack dice). This ploy has no effect if that friendly operative was activated within control range of an enemy operative. Note this ploy cannot come into effect more than once per activation (you cannot use it during both the Shoot and Fight action in the same activation).",
+          "zh": "每名己方族群裔兵特工在其每次激活中首次执行射击或近战行动时，如果其命令在该次激活开始时已从隐匿命令改为交战命令，则被选为有效目标或近战对象的敌方特工一经选定，便立即获得一枚你的交叉火力指示物（而非在结算你的攻击骰之后）。如果该己方特工是在一名敌方特工的控制范围内被激活的，则本计谋无效。注意，本计谋在每次激活中不能生效超过一次（你不能在同一次激活中同时于射击和近战行动中使用它）。"
+        },
+        "fluff": {
+          "en": "Appearing at first to be allied troops, the Brood Brothers close in on their foes before revealing their treachery.",
+          "zh": "族群裔兵起初看似盟军部队，他们先逼近敌人，随后才显露自己的背叛。"
+        }
+      },
+      {
+        "name": {
+          "en": "EMBEDDED",
+          "zh": "驻防"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly BROOD BROTHER operative, if you can retain any cover saves as a result of Heavy terrain, you can retain one additional cover save.",
+          "zh": "每当一名敌方特工射击一名己方族群裔兵特工时，如果你能因重型地形而保留任何掩护豁免，你可以额外保留一个掩护豁免。"
+        },
+        "fluff": {
+          "en": "Brood Brothers are intimately familiar with the battlefields upon which they fight, taking up positions that offer greatest protection from incoming fire.",
+          "zh": "族群裔兵对他们作战的战场了如指掌，会占据能最大程度抵御来袭火力的位置。"
+        }
+      },
+      {
+        "name": {
+          "en": "CULT DEVOTION",
+          "zh": "忠于教派"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BROOD BROTHER operative (excluding PATRIARCH) is incapacitated while fighting or retaliating, if you have any unresolved successes, you can roll one D6: if the result is a success as if it were the Roll Attack Dice step of that sequence (i.e. using the same weapon, but with no re-rolls), you can strike the enemy operative in that sequence with one of your unresolved normal successes, or any of your successes instead if the D6 result is a critical success. In either case, that friendly operative is removed from the killzone afterwards.",
+          "zh": "每当一名己方族群裔兵特工（不包括族长）在近战或反击过程中残废时，如果你有任何未结算的成功，你可以掷一枚 D6：如果该结果依照该序列的掷攻击骰步骤被视为成功（即使用同一件武器，但没有重掷），则你可以用一个你未结算的普通成功在该序列中对敌方特工出击；若 D6 的结果是关键成功，则可改为用你的任意成功出击。无论哪种情况，该己方特工随后都会被移出杀戮区。"
+        },
+        "fluff": {
+          "en": "Such is their devotion to the Cult’s cause that Brood Brothers will gladly trade their lives to land a telling blow upon their oppressors.",
+          "zh": "族群裔兵对教派事业的虔诚如此之深，以至于他们甘愿牺牲自己的生命，也要给压迫者一记有力的打击。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "RUTHLESS COORDINATION",
+          "zh": "无情协调"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when selecting a valid target for a friendly BROOD BROTHER operative. Until the end of the action, determine visibility as normal, but you can instead determine intervening (for cover and obscured) from another friendly BROOD BROTHER operative that both that friendly operative and the potential valid target are visible to, but that isn’t itself within control range of enemy operatives. Note the friendly operative doesn’t gain the additional benefits of Vantage terrain if the other friendly operative is on it (e.g. to target an enemy operative that has a Conceal order that’s in cover provided only by Light terrain).",
+          "zh": "当为一名己方族群裔兵特工选择有效目标时，可使用此交战计谋。直到该行动结束，按正常方式判定视野，但你可以改为从另一名己方族群裔兵特工处判定阻碍（用于掩护与遮挡）——只要该己方特工与该潜在有效目标都对该另一名特工可见，且该另一名特工本身不在敌方特工的控制范围内。注意，如果另一名己方特工位于制高点地形上，该己方特工并不会获得制高点地形的额外好处（例如，以此瞄准一名拥有隐匿命令、且仅因轻型地形而拥有掩护的敌方特工）。"
+        },
+        "fluff": {
+          "en": "The Broodmind allows for incredibly precise communication and coordinated fire between the members of a Brood Brothers kill team.",
+          "zh": "族群意志使族群裔兵杀戮小队成员之间能够进行极其精确的沟通与协同射击。"
+        }
+      },
+      {
+        "name": {
+          "en": "UNQUESTIONING LOYALTY",
+          "zh": "忠心耿耿"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly BROOD BROTHER LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BROODGUARD operative (excluding LEADER) visible to and within 3\" of that LEADER operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": "当一名友方族群裔兵队长特工被选为射击行动的有效目标，或在近战行动中被选为交战对象时，使用此交战计谋。选择另一名友方族群护卫特工（不包括队长），该特工须对该队长特工可见且位于其 3\" 内，改为由其成为有效目标或交战对象（视情况而定）（即使它在通常情况下不满足这一条件）。若为近战行动，在该行动持续期间，将那另一名特工视为处于进行近战的特工的控制范围内。若为射击行动，则只有当原目标拥有掩护或被遮挡时，那另一名特工才拥有掩护或被遮挡。若这是射击行动，且该远程武器具有爆炸或洪流武器规则，则此计谋无效。"
+        },
+        "fluff": {
+          "en": "The Cult’s rigid hierarchy is reinforced by military training. Lower ranking Brood Brothers will stand in the way of bullets or blades to protect their leaders.",
+          "zh": "教派森严的等级制度因军事训练而得到强化。等级较低的族群裔兵会挡在子弹或刀剑前，以保护他们的领袖。"
+        }
+      },
+      {
+        "name": {
+          "en": "IDOLISATION",
+          "zh": "崇拜"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly BROOD BROTHER operative (excluding LEADER) within 6\" of a friendly BROOD BROTHER LEADER or BROOD BROTHER ICONWARD operative is shooting, fighting or retaliating, in the Roll Attack Dice step. You can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.",
+          "zh": "当一名友方族群裔兵特工（不含队长）位于友方族群裔兵队长或族群裔兵持徽手特工的 6\" 内，且在掷攻击骰步骤中进行射击、近战或反击时，使用此交战计谋。你可以将你的一枚失败骰保留为普通成功，而不将其弃置；或改为将你的一枚普通成功骰保留为关键成功。"
+        },
+        "fluff": {
+          "en": "The Cult’s leaders use the psionic power of the Broodmind to provide powerful inspiration to their followers.",
+          "zh": "教派的领袖运用族群意志的灵能，为追随者提供强有力的鼓舞。"
+        }
+      },
+      {
+        "name": {
+          "en": "INSIDIOUS",
+          "zh": "狡诈"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after an activation. Before the next activation, one friendly BROOD BROTHER operative can perform a free Dash action, as long as it’s not a valid target for enemy operatives when it starts and ends that action. You cannot use this ploy during the first turning point.",
+          "zh": "在一次激活后使用此交战计谋。在下一次激活前，一名友方族群裔兵特工可以免费执行一次冲刺行动，但前提是它在开始和结束该行动时均不是敌方特工的有效目标。你不能在第一转折点使用此计谋。"
+        },
+        "fluff": {
+          "en": "Brood Brothers rely upon ambush and surprise to defeat their enemies, retreating and repositioning as required.",
+          "zh": "族群裔兵依靠伏击与奇袭来击败敌人，并在需要时撤退和重新部署。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CULT TALISMAN",
+          "zh": "教派护符"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly BROOD BROTHER operative (excluding PATRIARCH), in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+          "zh": "每个转折点一次，当一名特工射击一名友方族群裔兵特工（不含族长）时，在掷防御骰步骤中，你可以改为将一枚普通成功保留为关键成功。"
+        },
+        "fluff": {
+          "en": "The Cult places great importance on trinkets and talismans infused with the Patriarch’s power. These items are believed to offer protection to the bearer.",
+          "zh": "教派高度重视灌注了族长力量的小饰物和护符。人们相信这些物品能为携带者提供庇护。"
+        }
+      },
+      {
+        "name": {
+          "en": "COVERT GUISES",
+          "zh": "秘密伪装"
+        },
+        "text": {
+          "en": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BROODGUARD operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.",
+          "zh": "揭示此装备选项后，掷一枚 D3。在第一转折点作为战略计划，数量等于该结果的友方族群护卫特工可以立即免费执行一次转移行动，但这些特工必须完全位于你的降落区内，且该次移动结束时必须完全位于距你的降落区 3\" 以内。"
+        },
+        "fluff": {
+          "en": "Brood Brothers are able to pass as Human long enough to close upon their unsuspecting enemies.",
+          "zh": "族群裔兵能够冒充人类足够长的时间，从而接近毫无戒心的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "CULT KNIVES",
+          "zh": "教派利刃"
+        },
+        "text": {
+          "en": "Friendly BROODGUARD operatives have the following melee weapon: Cult knife NAME ATK HIT DMG Cult knife 3 4+ 3/4",
+          "zh": "友方族群护卫特工拥有以下近战武器：教派短刀 名称 攻击 命中 伤害 教派短刀 3 4+ 3/4"
+        },
+        "fluff": {
+          "en": "Brood Brothers wield an array of nonstandard weapons, including various knives decorated with xenocult iconography.",
+          "zh": "族群裔兵使用各式非制式武器，其中包括多把饰有异形教派图案的刀。"
+        }
+      },
+      {
+        "name": {
+          "en": "LOOKOUT",
+          "zh": "警戒守望"
+        },
+        "text": {
+          "en": "STRATEGIC GAMBIT. Select one enemy operative visible to a friendly BROOD BROTHER operative to gain one of your Crossfire tokens.",
+          "zh": "战略计划。选择一名对友方族群裔兵特工可见的敌方特工，以获得一枚你的交叉火力标记。"
+        },
+        "fluff": {
+          "en": "The Brood Brothers’ keen eyes pick out encroaching foes and mark them for annihilation.",
+          "zh": "族群裔兵敏锐的双眼能辨认出逼近的敌人，并将其标记出来以待歼灭。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Crossfire Tokens (Values 1 & 2)",
+        "zh": "交叉火力指示物（数值 1 与 2）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mind Control Token",
+        "zh": "心灵控制指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Devoted Token",
+        "zh": "虔诚指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Medic Token",
+        "zh": "医疗指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Broodmind Devotion Token",
+        "zh": "忠于族群意志指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Demolition Charge Token",
+        "zh": "爆破炸药指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gene-Needler Token",
+        "zh": "基因毒针枪指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Jam Token",
+        "zh": "干扰指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Explosives Marker",
+        "zh": "炸弹标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Cult Talisman Token",
+        "zh": "教派护符指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "解析器备注: 武器 Large knife rulesFallback=true",
+    "解析器备注: 武器 Lasgun rulesFallback=true",
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Lasgun rulesFallback=true",
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "解析器备注: 武器 Combat shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Lasgun rulesFallback=true",
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,1293 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "fellgor-ravager",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/fellgor-ravager",
+    "fetched": "2026-12-28",
+    "sha256_html": "bf5c1dfcffed64fd413eff60b06953ca900255a639e331da650e79b713812363",
+    "html_bytes": 1407268,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Fellgor Ravager",
+    "zh": "恶角兽掠夺者"
+  },
+  "faction": {
+    "en": "Cultists",
+    "zh": "邪教徒"
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": "混沌"
+  },
+  "season": "gallowdark",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "fellgor-ravager:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Fellgor Ironhorn",
+        "zh": "恶角兽铁角头领"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "LEADER",
+        "IRONHORN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 11,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Corrupted pistol",
+            "zh": "腐化手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": "射程 8\"，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Bludgeon",
+            "zh": "钝器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        },
+        {
+          "name": {
+            "en": "Corrupted chainsword",
+            "zh": "腐化链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Call the Attack",
+            "zh": "发令进攻"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative doesn’t have one of your Frenzy tokens. Select one friendly FELLGOR RAVAGER operative visible to and within 6\" of this operative. That selected operative, and each other friendly FELLGOR RAVAGER operative visible to and within 2\" of it, can immediately perform a free Dash action in an order of your choice.",
+            "zh": "战略计划：若此特工没有你的一枚狂暴标记，选择一名己方恶角兽掠夺者特工，该特工须对此特工可见且位于此特工的 6\" 范围内。所选特工，以及位于其 2\" 范围内并对其可见的每一名其他己方恶角兽掠夺者特工，均可以立即各执行一次免费的冲刺行动，顺序由你选择。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Fellgor Deathknell",
+        "zh": "恶角兽死亡丧钟"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "DEATHKNELL"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bludgeon",
+            "zh": "钝器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Icon Bearer",
+            "zh": "持徽手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative isn’t affected by the marker control bullet point of the Frenzy faction rule. Whenever determining control of a marker, treat this operative’s APL stat as 1 higher. Note this isn’t a change to its APL stat, so any changes are cumulative with this.",
+            "zh": "此特工不受狂暴阵营规则中标记控制项目符号的影响。每当判定一个标记的控制权时，将此特工的行动点数上限属性视为高 1。请注意，这并不是对其行动点数上限属性的改变，因此任何改变都与此效果累计。"
+          }
+        },
+        {
+          "name": {
+            "en": "War Gong",
+            "zh": "战锣"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice would inflict Critical Dmg on a friendly FELLGOR RAVAGER operative within 3\" of this operative, if this operative doesn’t have one of your Frenzy tokens, you can choose for that attack dice to inflict Normal Dmg instead.",
+            "zh": "每当一枚攻击骰将对位于此特工 3\" 范围内的一名己方恶角兽掠夺者特工造成暴击伤害时，若此特工没有你的一枚狂暴标记，你可以选择让该攻击骰改为造成普通伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "GONG KNELL",
+            "zh": "战锣震耳"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until this operative is incapacitated (whichever comes first), whenever an operative is shooting this operative, improve this operative’s Save stat by 1.",
+            "zh": "直到此特工的下次激活开始，或直到此特工残废（以先发生者为准），每当一名特工射击此特工时，此特工的豁免提高 1。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Fellgor Fluxbray",
+        "zh": "恶角兽诡变者"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "FLUXBRAY"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Triple cleavers",
+            "zh": "三连砍刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Blade Whirl",
+            "zh": "刀刃偏转"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, if it doesn’t have one of your Frenzy tokens, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": "每当此特工进行近战或反击时，若它没有你的一枚狂暴指示物，你便可以在通常顺序之前结算你的一个成功。若你如此做，该成功必须用于格挡。"
+          }
+        },
+        {
+          "name": {
+            "en": "CLEAVER FLURRY",
+            "zh": "砍刀连击"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform a free Reposition action with this operative. During that action, it can move an additional 2\", and can move within control range of enemy operatives (it cannot begin or end the move there). Inflict D3+1 damage on each enemy operative it moved within control range of (roll separately for each after it’s moved, in the order it moved within control range of them). This operative cannot perform this action while it has a Conceal order.",
+            "zh": "让此特工执行一次免费的转移行动。在该行动期间，它可以额外移动 2\"，并且可以移动至敌方特工的控制范围内（不能在该处开始或结束移动）。对它在移动中进入过其控制范围的每名敌方特工造成 D3+1 点伤害（在其移动后，按它进入它们控制范围的顺序，分别为每名敌方特工掷骰）。此特工在拥有隐匿命令时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Fellgor Gnarlscar",
+        "zh": "恶角兽疤面"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "GNARLSCAR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic fist",
+            "zh": "义肢拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sagacious",
+            "zh": "睿智"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of this operative’s activation, you can change its order.",
+            "zh": "在此特工的激活结束时，你可以更改其命令。"
+          }
+        },
+        {
+          "name": {
+            "en": "UNCOMPROMISING ATTACK",
+            "zh": "无息攻势"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform a free Fight action with this operative, then perform a free Shoot action with this operative (or vice versa). This operative can perform that Shoot action while within control range of an enemy operative, but if it does, it can and must target an enemy operative within its control range (even if other friendly operatives are within that enemy operative’s control range). You can only select an autopistol for that Shoot action.",
+            "zh": "让此特工执行一次免费的近战行动，然后让此特工执行一次免费的射击行动（或反之）。此特工可以在敌方特工的控制范围内执行该射击行动，但若如此做，它能够且必须以其控制范围内的一名敌方特工为目标（即使有其他友方特工位于该敌方特工的控制范围内）。你只能为该射击行动选择自动手枪。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Fellgor Gorehorn",
+        "zh": "恶角兽血角"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "GOREHORN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Skullcleaver",
+            "zh": "劈颅刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Headtaker *"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Headtaker *",
+            "zh": "致命 5+，夺颅者 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Champion",
+            "zh": "勇士"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Fight actions during its activation.",
+            "zh": "此特工在其激活期间可以执行两次近战行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Headtaker",
+            "zh": "* 夺颅者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an operative with this weapon, roll one D3: This operative regains a number of lost wounds equal to the result (unless it has a Frenzy token). Until the end of the battle, add the result to the Critical Dmg stat of this operative’s skullcleaver (to a maximum of 8).",
+            "zh": "每当此特工用此武器使一名特工残废时，掷一枚 D3：此特工恢复等同于结果的已损失耐伤（除非它拥有狂暴指示物）。直到战斗结束，将此结果加到此特工的劈颅刀的暴击伤害上（最大为 8）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Fellgor Herd-Goad",
+        "zh": "恶角兽激兽师"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "HERD-GOAD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Crackthorn whip (ranged)",
+            "zh": "裂刺鞭（远程）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 3,
+          "rules": [
+            "Lethal 4+",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Lethal 4+, Stun",
+            "zh": "射程 3\"，致命 4+，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Crackthorn whip (melee)",
+            "zh": "裂刺鞭（近战）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+, Shock",
+            "zh": "致命 4+，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Whip Control",
+            "zh": "长鞭控制"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is visible to and within 3\" of this operative, if this operative isn’t within control range of any other enemy operatives: Subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 1). Your opponent must spend 1 additional AP for that enemy operative to perform the Fall Back action.",
+            "zh": "每当一名敌方特工对此特工可见且位于距此特工 3\" 以内时，若此特工不在任何其他敌方特工的控制范围内：从该敌方特工的近战武器的攻击值中减去 1（最低为 1）。你的对手必须为该敌方特工执行后撤行动额外花费 1 AP。"
+          }
+        },
+        {
+          "name": {
+            "en": "INCITE FURY",
+            "zh": "点燃怒火"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one other friendly FELLGOR RAVAGER operative (excluding SHAMAN or IRONHORN) visible to and within 3\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择另一名友方的恶角兽掠夺者特工（不包括萨满或铁角头领），其必须对此特工可见且位于距此特工 3\" 以内。直到该特工的下次激活结束，其行动点数上限加 1。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Fellgor Mangler",
+        "zh": "恶角兽撕裂者"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "MANGLER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Vicious claws",
+            "zh": "恶毒利爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Tactual Hunter *"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Tactual Hunter *",
+            "zh": "无休，触觉猎手 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Tactual Hunter",
+            "zh": "* 触觉猎手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting with this weapon against an expended operative, the first time you strike with a critical success during that sequence, you can immediately resolve another of your successes as a strike (before your opponent).",
+            "zh": "每当此特工用此武器与一名待机特工进行近战时，若你在该序列中首次以关键成功出击，你可以立即在你的对手之前将你的另一个成功作为出击结算。"
+          }
+        },
+        {
+          "name": {
+            "en": "Berserker",
+            "zh": "狂战士"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform the Shoot action (other than Guard, but cannot then perform a free Shoot action during the interruption). You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": "此特工不能执行射击行动（戒备除外，但随后不能在中断期间执行免费的射击行动）。你必须为此特工执行拾取标识行动和任务行动额外花费 1 AP（不包括破拆和操作舱门）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Savage",
+            "zh": "野蛮"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs the Fight action during each of its activations, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards (you don’t have to select the same enemy operative to fight against). This takes precedence over action restrictions, and you cannot use the Ruthless Rampage firefight ploy between those two Fight actions.",
+            "zh": "此特工在每次激活中首次执行近战行动时，若它未残废，它可以在其后立即执行一次免费的近战行动（你不必选择同一名敌方特工作为近战对象）。这具有高于行动限制的规则优先级，并且你不能在这两次近战行动之间使用无息毁灭交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Fellgor Shaman",
+        "zh": "恶角兽萨满"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "PSYKER",
+        "SHAMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Tech-curse",
+            "zh": "科技诅咒"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 1,
+          "dmg_crit": 3,
+          "damage_raw": "1/3",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Rending",
+            "Saturate",
+            "Seek Light"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Rending, Saturate, Seek Light",
+            "zh": "灵能，撕裂，集中，追踪轻型"
+          }
+        },
+        {
+          "name": {
+            "en": "Braystave",
+            "zh": "兽群法杖"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "APOPLECTIC REJUVENATION",
+            "zh": "暴怒再生"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly FELLGOR RAVAGER operative that doesn’t have one of your Frenzy tokens and is visible to and within 6\" of this operative. That friendly operative regains up to 2D3 lost wounds; if that operative has incapacitated an enemy operative while fighting or retaliating during the battle, it regains up to 6 lost wounds instead. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一个己方特工，该特工须为不具有你的一项狂暴标记、对本特工可见且位于本特工 6\" 内的恶角兽掠夺者。该己方特工恢复至多 2D3 点已损失的生命值；如果该特工在战斗期间进行近战或反击时曾使一名敌方特工残废，则改为恢复至多 6 点已损失的生命值。本特工位于敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "MANTLE OF DARKNESS",
+            "zh": "黑暗之衣"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly FELLGOR RAVAGER operative is visible to and within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "灵能。直到本特工下次激活开始，或直到本特工残废（以先发生者为准）为止，每当一名己方恶角兽掠夺者特工对本特工可见、位于本特工 3\" 内、拥有隐匿命令且拥有掩护时，该己方特工不能被选为有效目标；此效果具有规则优先级，高于所有其他规则（例如追踪、制高点地形），但在位于 2\" 内的情况下除外。本特工位于敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Fellgor Toxhorn",
+        "zh": "恶角兽毒角"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "TOXHORN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Cleaver",
+            "zh": "砍刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Toxic Blessings",
+            "zh": "剧毒馈赠"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to this operative’s APL stat and it’s not affected by enemy operatives’ Shock weapon rule. Whenever an attack dice inflicts Normal Dmg of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+            "zh": "你可以忽略对本特工行动点数上限属性进行的任何改动，且本特工不受敌方特工的震荡武器规则影响。每当一个攻击骰对本特工造成 3 点或更多的普通伤害时，掷一个 D6：若结果为 5+，该次造成的伤害减 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "Pox Bomb",
+            "zh": "瘟疫炸弹"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select that grenade from equipment for other operatives). Whenever an enemy operative takes a stun test as a result of this operative performing the Stun Grenade action, if the result is a 3+, also inflict damage on that enemy operative equal to the dice result halved (rounding up).",
+            "zh": "本特工可以使用震荡手雷（见通用装备）。如此使用晕眩手雷不会计入你拥有的任何有限使用次数（即，如果你还从装备中为其他特工选择该手雷）。每当一名敌方特工因本特工执行震荡手雷行动而进行震荡测试时，若结果为 3+，还会对该敌方特工造成等同于骰子结果一半（向上取整）的伤害。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Fellgor Vandal",
+        "zh": "恶角兽破坏者"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "VANDAL"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Mancrusher",
+            "zh": "碎人锤"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 5,
+          "damage_raw": "5/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Vicious Blows *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Vicious Blows *",
+            "zh": "残暴，恶毒打击 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Vicious Blows",
+            "zh": "* 恶毒打击"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, this weapon has the Ceaseless weapon rule.",
+            "zh": "每当本特工进行近战时，此武器具有无休武器规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "SWEEPING BLOW",
+            "zh": "横扫攻击"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Inflict D3+1 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each). This operative cannot perform this action while it has a Conceal order.",
+            "zh": "按你选择的顺序，对本特工可见且位于本特工 2\" 内的每名其他特工造成 D3+1 点伤害（对每名分别掷骰）。本特工拥有隐匿命令时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fellgor-ravager:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Fellgor Warrior",
+        "zh": "恶角兽战士"
+      },
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bludgeon",
+            "zh": "钝器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        },
+        {
+          "name": {
+            "en": "Cleaver",
+            "zh": "砍刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Warrior Frenzy",
+            "zh": "战士狂暴"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative has one of your Frenzy tokens, it cannot be injured. This takes precedence over the normal Frenzy rules.",
+            "zh": "每当本特工拥有你的一枚狂暴标记时，它不能受创。此效果在规则优先级上高于通常的狂暴规则。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Frenzy",
+        "zh": "狂暴"
+      },
+      "text": {
+        "en": "Fellgor Ravagers channel their pain into an animalistic frenzy, dismissing wounds and bursting with aggression.\nWhenever a friendly FELLGOR RAVAGER operative that doesn’t have one of your Frenzy tokens would be incapacitated during the battle, it’s not incapacitated and it gains one of your Frenzy tokens. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating). If it has a Conceal order, change it to Engage.\nWhenever a friendly FELLGOR RAVAGER operative has one of your Frenzy tokens:\n- It’s only incapacitated as detailed overleaf.\n- It cannot have a Conceal order.\n- It’s injured.\n- It cannot perform the Pick Up Marker, unique (excluding Sweeping Blow, see VANDAL) or mission actions (excluding Breach and Operate Hatch)\n- For the purpose of determining control of markers and areas of the killzone, treat its APL stat as 1. This takes precedence over any stat changes.\nA friendly FELLGOR RAVAGER operative that has one of your Frenzy tokens is incapacitated when one of the following is met:\n- Its activation or counteraction ends.\n- An enemy operative is fighting against or retaliating against it and your opponent strikes with a critical success.\n- An enemy operative is fighting against or retaliating against it and your opponent strikes it for a second time with a normal success. Note this can be strikes from two different Fight actions.\n- An enemy operative is shooting it and Critical Dmg is inflicted on it.\n- An enemy operative is shooting it and Normal Dmg from two or more attack dice is inflicted on it.\n- The battle ends (resolve this before any victory conditions that resolve at the end of the battle).\nYour opponent treats a FELLGOR RAVAGER operative as being incapacitated (instead of when it would be incapacitated normally) when it gains one of your Frenzy tokens for the purposes of scoring VPs (e.g. kill op) and faction rules that require it to be incapacitated (e.g. HAND OF THE ARCHON Power From Pain, CHAOS CULT Mutation, etc.).",
+        "zh": "恶角兽掠夺者将痛苦转化为野兽般的狂暴，无视伤痛，迸发出强烈的攻击性。\n每当一名没有你的一个狂暴指示物的己方恶角兽掠夺者特工在战斗期间将要残废时，它不会残废，并获得你的一个狂暴指示物。所有剩余的攻击骰都会被弃置（如果该特工正在近战或反击，也包括你的攻击骰）。如果它处于隐匿命令，将其改为交战命令。\n每当一名己方恶角兽掠夺者特工拥有你的一个狂暴指示物时：\n- 它只有在背面详述的情况下才会残废。\n- 它不能处于隐匿命令状态。\n- 它处于受创状态。\n- 它不能执行拾取标识、独特行动（横扫攻击除外，见破坏者）或任务行动（破拆和操作舱门除外）。\n- 为判定标识与杀戮区区域的控制权归属，将其行动点数上限属性视为 1。就规则优先级而言，它高于任何属性变更。\n当以下情况之一得到满足时，一名拥有你的一个狂暴指示物的己方恶角兽掠夺者特工即告残废：\n- 其激活或反应结束。\n- 一名敌方特工正在与它近战或对它进行反击，并且你的对手以关键成功出击。\n- 一名敌方特工正在与它近战或对它进行反击，并且你的对手以普通成功对其第二次出击。注意，这些出击可以来自两个不同的近战行动。\n- 一名敌方特工正在射击它，并且它受到了暴击伤害。\n- 一名敌方特工正在射击它，并且它受到了由两颗或更多攻击骰造成的常规伤害。\n- 战斗结束（先结算此效果，再结算任何在战斗结束时结算的胜利条件）。\n就获得胜利点数（例如击杀行动）以及要求其处于残废状态的阵营规则（例如执政官之手的痛苦之力、混沌教派的变异等）而言，当一名恶角兽掠夺者特工获得你的一个狂暴指示物时，你的对手会将其视为已残废（而不是在它通常本应残废时）。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "VIOLENT TEMPERAMENT",
+          "zh": "暴躁脾气"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FELLGOR RAVAGER operative is fighting or retaliating, after rolling your attack dice, you can use this rule. If you do, you must re-roll all of your attack dice (you cannot only re-roll some).",
+          "zh": "每当一名己方恶角兽掠夺者特工近战或反击时，在你的攻击骰掷出后，你可以使用这项规则。若如此做，你必须重掷你的全部攻击骰（你不能只重掷其中一部分）。"
+        },
+        "fluff": {
+          "en": "Fellgor Beastmen are driven by primal savagery, striking at their foes with frenzied blow after frenzied blow.",
+          "zh": "恶角兽兽人受原始野蛮本能的驱使，向敌人打出一记接一记的狂乱重击。"
+        }
+      },
+      {
+        "name": {
+          "en": "AMBUSH",
+          "zh": "伏击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FELLGOR RAVAGER operative is activated, if its order is changed from Conceal to Engage, it’s ambushing for that activation. Whenever a friendly FELLGOR RAVAGER operative that’s ambushing is fighting, you can retain one of your normal successes as a critical success instead. Note that an operative that has one of your Frenzy tokens cannot ambush.",
+          "zh": "每当一名己方恶角兽掠夺者特工被激活时，如果其命令从隐匿命令改为交战命令，则它在本次激活期间处于伏击状态。每当一名正在伏击的己方恶角兽掠夺者特工进行近战时，你可以改为将你的一个普通成功保留为关键成功。注意，拥有你的一个狂暴指示物的特工不能进行伏击。"
+        },
+        "fluff": {
+          "en": "Fellgor Ravagers utilise cover and darkness to strike from the shadows and butcher the enemy.",
+          "zh": "恶角兽掠夺者利用掩护和黑暗，从阴影中出击并屠戮敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "PELTING FIREPOWER",
+          "zh": "叠加火力"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FELLGOR RAVAGER operative is shooting an enemy operative that’s been shot by another friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative’s ranged weapons have the Ceaseless weapon rule; if the enemy operative has been shot by more than one other friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative’s ranged weapons have the Relentless weapon rule instead.",
+          "zh": "每当一名己方恶角兽掠夺者特工射击一名在本转折点内已被另一名己方恶角兽掠夺者特工射击过的敌方特工时，该第一名己方特工的远程武器具有无休武器规则；如果该敌方特工在本转折点内已被不止一名其他己方恶角兽掠夺者特工射击过，则该第一名己方特工的远程武器改为具有毫不留情武器规则。"
+        },
+        "fluff": {
+          "en": "Though it may lack accuracy, the combined firepower of a group of Fellgor Ravagers is rendered lethal by its volume.",
+          "zh": "尽管可能缺乏精准度，但一群恶角兽掠夺者的综合火力仍因其数量而变得致命。"
+        }
+      },
+      {
+        "name": {
+          "en": "RECKLESS DETERMINATION",
+          "zh": "冲动决心"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting an expended friendly FELLGOR RAVAGER operative, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it.",
+          "zh": "每当一名敌方特工在射击一名处于待机状态的己方恶角兽掠夺者特工时，如果你无法保留任何掩护豁免，你可以无需掷骰，将你的一枚防御骰保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Such is their determination to slaughter the enemy that the Fellgor Ravagers will shrug off volleys of incoming fire.",
+          "zh": "他们屠杀敌人的决心如此坚定，以至于恶角兽掠夺者会无视一轮轮袭来的密集火力。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "RUTHLESS RAMPAGE",
+          "zh": "无息毁灭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after a friendly FELLGOR RAVAGER operative performs the Fight action, if it’s no longer within control range of enemy operatives. That friendly operative can immediately perform a free Charge action (even if it’s already performed the Charge action during that activation), but cannot move more than 3\" during that action.",
+          "zh": "在己方恶角兽掠夺者特工执行近战行动后，若其已不再位于敌方特工的控制范围内，可使用此交战计谋。该己方特工可立即执行一次免费的冲锋行动（即使其在该次激活中已执行过冲锋行动），但在该行动中移动不能超过 3\"。"
+        },
+        "fluff": {
+          "en": "With each kill they make, so are the Fellgor Ravagers driven to new heights of fury with which to chase down their foes.",
+          "zh": "每完成一次杀戮，恶角兽掠夺者就会被推向新的狂怒高峰，以此追猎他们的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "WILD RAGE",
+          "zh": "狂乱暴怒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly FELLGOR RAVAGER operative is activated. Until the end of that operative’s activation, add 1\" to its Move stat.",
+          "zh": "当己方恶角兽掠夺者特工被激活时，使用此交战计谋。直到该特工的激活结束，其移动属性增加 1\"。"
+        },
+        "fluff": {
+          "en": "When Fellgor Ravagers find themselves overcome by bestial rage, they are able to move with terrif ying speed.",
+          "zh": "当恶角兽掠夺者被野兽般的狂怒吞噬时，他们能够以惊人的速度移动。"
+        }
+      },
+      {
+        "name": {
+          "en": "ANIMALISTIC FURY",
+          "zh": "野性狂怒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly FELLGOR RAVAGER operative is fighting or retaliating and you strike with a critical success. Inflict 1 additional damage with that strike.",
+          "zh": "当己方恶角兽掠夺者特工正在进行近战或反击，且你以关键成功发起出击时，使用此交战计谋。该次出击额外造成 1 点伤害。"
+        },
+        "fluff": {
+          "en": "When whipped into a frenzy, Fellgor Ravagers strike with terrifying strength and brutality.",
+          "zh": "当被激起狂暴时，恶角兽掠夺者会以骇人的力量与残暴出击。"
+        }
+      },
+      {
+        "name": {
+          "en": "BLOODSENSE",
+          "zh": "鲜血感知"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly FELLGOR RAVAGER operative’s activation, when it incapacitates an enemy operative within its control range. Select one other ready friendly FELLGOR RAVAGER operative that’s visible to and within 3\" of the incapacitated enemy operative. When that first friendly operative is expended, you can activate that other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+          "zh": "在己方恶角兽掠夺者特工的激活期间，当其使控制范围内的一个敌方特工陷入残废时，使用此交战计谋。选择另一名已就绪的己方恶角兽掠夺者特工，该特工须对残废的敌方特工可见且位于其 3\" 范围内。当第一名己方特工待机时，你可以在你的对手激活之前激活那名其他己方特工。当那名其他特工待机时，你的对手随后照常激活。"
+        },
+        "fluff": {
+          "en": "As the blood flows, a contagious battle-frenzy overcomes the Fellgor Ravagers.",
+          "zh": "随着鲜血流淌，一种具有传染性的战斗狂暴攫住了恶角兽掠夺者。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "BRASS ADORNMENTS",
+          "zh": "黄铜饰品"
+        },
+        "text": {
+          "en": "Once per battle, you can use the Animalistic Fury and Wild Rage firefight ploys for 0CP each.",
+          "zh": "每场战斗一次，你可以各以 0CP 使用野性狂怒和狂乱暴怒这两项交战计谋。"
+        },
+        "fluff": {
+          "en": "Brass-plated hooves, horn caps or welded spikes incite within the Fellgor Ravagers an even greater lust for violence, and provide them with additional weapons with which to mete it out.",
+          "zh": "镀黄铜的蹄子、角套或焊接的尖刺，激起恶角兽掠夺者更加强烈的暴力欲望，并为他们提供额外的武器来宣泄这种欲望。"
+        }
+      },
+      {
+        "name": {
+          "en": "GORE MARKS",
+          "zh": "血腥印记"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FELLGOR RAVAGER operative is fighting or retaliating, you can use this rule. If you do, inflict 1 damage on that friendly operative and re-roll one of your attack dice. If the result is a fail, inflict 1 additional damage on that friendly operative.",
+          "zh": "每个转折点一次，当己方恶角兽掠夺者特工正在进行近战或反击时，你可以使用此规则。若你这样做，对该己方特工造成 1 点伤害，并重掷你的一枚攻击骰。若结果为失败，再对该己方特工造成 1 点额外伤害。"
+        },
+        "fluff": {
+          "en": "Inflicted upon a Fellgor Ravager by their Shamans, these wounds continue to bleed as the battle unfolds, the stench of fresh blood empowering the Beastmen.",
+          "zh": "由萨满施加在恶角兽掠夺者身上的这些伤口，会随着战斗的展开而持续流血，新鲜血液的腥臭令野兽人力量倍增。"
+        }
+      },
+      {
+        "name": {
+          "en": "CHAOS SIGIL",
+          "zh": "混沌印记"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly FELLGOR RAVAGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": "每个转折点一次，当一名特工正在射击一名己方恶角兽掠夺者特工时，你可以在掷防御骰步骤开始时使用此规则。若你这样做，则使穿刺武器规则的 x 变差 1（若有），直到该序列结束。请注意，因此穿刺 1 将被忽略。"
+        },
+        "fluff": {
+          "en": "Imbued with warp energies and blessed by a Shaman, this icon offers protection to a dedicated worshipper of the Dark Gods.",
+          "zh": "这枚徽记注入了亚空间能量，并受到萨满的祝福，为黑暗诸神的虔诚信徒提供庇护。"
+        }
+      },
+      {
+        "name": {
+          "en": "WAR PAINT",
+          "zh": "战争涂纹"
+        },
+        "text": {
+          "en": "You can ignore any changes to the Move stat of friendly FELLGOR RAVAGER operatives from being injured.",
+          "zh": "你可以无视己方恶角兽掠夺者特工因受创而对其移动属性造成的任何改变。"
+        },
+        "fluff": {
+          "en": "Applied in ritual fashion prior to battle, war paint emboldens the Fellgor Ravagers to shrug off their wounds and hurl themselves into the fight.",
+          "zh": "在战斗前以仪式性的方式涂抹的战争涂纹，能鼓舞恶角兽掠夺者硬扛伤痛，奋不顾身地投入战斗。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Frenzy token",
+        "zh": "狂暴指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Chaos Sigil token",
+        "zh": "混沌印记指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pelting Firepower token",
+        "zh": "叠加火力指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gong Knell token",
+        "zh": "战锣震耳指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Brass Adornments token",
+        "zh": "黄铜饰品指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mantle of Darkness token",
+        "zh": "黑暗之衣指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gore Marks token",
+        "zh": "血腥印记指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Cleaver rulesFallback=true",
+    "解析器备注: 武器 Cleaver rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

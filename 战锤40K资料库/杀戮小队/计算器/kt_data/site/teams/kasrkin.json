@@ -1,0 +1,1245 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "kasrkin",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/kasrkin",
+    "fetched": "2026-12-28",
+    "sha256_html": "8aec6823685d2bb56f5224cb3d75925414f5f47fea2eaeac705572b88b1c0d6c",
+    "html_bytes": 1397835,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Kasrkin",
+    "zh": "卡舍津"
+  },
+  "faction": {
+    "en": "Astra Militarum",
+    "zh": "星界军"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "gallowdark",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "kasrkin:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Kasrkin Sergeant",
+        "zh": "卡舍津军士"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "SERGEANT"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": "高能激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot laspistol",
+            "zh": "高能激光手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "TACTICAL COMMAND",
+            "zh": "战术指挥"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly KASRKIN operative, then select one SKILL AT ARMS for that operative to have until the Ready step of the next Strategy phase. This can be in addition to any SKILL AT ARMS it already has, but they cannot be the same. Alternatively, instead of resolving the above effect, if your Clearance Sweep marker is in the killzone, you can remove it and place it again. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名己方卡舍津特工，然后为该特工选择一项熟练技巧，使其拥有该熟练技巧直到下一个战略阶段的就绪步骤。这可以是在其已有的熟练技巧之外的额外一项，但两者不能相同。或者，你可以不结算上述效果，若你的肃清扫荡标识在杀戮区内，则可以将其移除并重新放置。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Veteran Leadership",
+            "zh": "精锐领袖"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is in the killzone and you use the SKILL AT ARMS STRATEGIC GAMBIT, you can select one additional SKILL AT ARMS but they cannot be the same.",
+            "zh": "每当此特工在杀戮区内且你使用熟练技巧战略计划时，你可以额外选择一项熟练技巧，但它们不能相同。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Kasrkin Combat Medic",
+        "zh": "卡舍津战斗医疗兵"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "MEDIC",
+        "COMBAT MEDIC"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": "高能激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": "医疗兵!"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly KASRKIN operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": "在每个转折点中，当另一名己方卡舍津特工首次在对本特工可见且距其 3\" 内即将陷入残废时，你可以使用此规则，前提是本特工与该特工都不在敌方特工的控制范围内。若你使用此规则，则该己方特工不会残废，剩余 1 点伤势，且在该行动剩余时间内不能残废。该行动结束后，该己方特工可以立即执行一次免费的冲刺行动，但该次移动必须在本特工的控制范围内结束。本特工与该特工的行动点数上限属性分别减去 1，直到它们各自的下一次激活结束；若此规则是在该己方特工的激活期间使用的，则该次激活结束。若本特工已残废，又或者该行动是射击行动且本特工将成为主要目标或次要目标，则你不能使用此规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": "医疗包"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly KASRKIN operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择位于本特工控制范围内的一名己方卡舍津特工，使其恢复最多 2D3 点已损失的伤势。该特工不能是在本转折点中已对其使用过医疗兵!规则的特工。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Kasrkin Demo-Trooper",
+        "zh": "卡舍津爆破兵"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "DEMO-TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot laspistol",
+            "zh": "高能激光手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Melta Mine",
+            "zh": "热熔地雷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Melta Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action. That marker cannot be placed within an enemy operative’s control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it’s removed with this operative).",
+            "zh": "本特工正携带你的热熔地雷标识。它可以对该标识执行拾取标识行动，且每当它对该标识执行放置标识行动时，可以立即执行一次免费的冲刺行动。该标识不能放置在敌方特工的控制范围内（若本特工携带该标识时陷入残废，且该标识无法放置，则它会随本特工一同移除）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Proximity Mine",
+            "zh": "感应式地雷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time your Melta Mine marker is within another operative’s control range, remove that marker and inflict 2D6+3 damage on that operative; if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so. Note that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+            "zh": "当你的热熔地雷标识首次处于另一名特工的控制范围内时，移除该标识并对该特工造成 2D6+3 点伤害；若它未残废，则结束其行动（若有），即使该行动的效果尚未结算完毕。若该标识无法放置，则将其移动到能够放置它的最小距离处。注意，本特工不受这些效果影响（即它无法引爆该标识，也不会受到该标识的伤害）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Blast Padding",
+            "zh": "防爆内衬"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative with a weapon that has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice. In addition, this operative isn’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+            "zh": "每当一名特工以具有爆炸或洪流武器规则的武器射击本特工时（具有扫射轮廓的武器除外），你可以重掷你的一枚防御骰。此外，本特工不受 x\" 毁灭x 武器规则（即带距离的毁灭）影响，除非其是该序列中的目标。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Kasrkin Gunner",
+        "zh": "卡舍津炮手"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer",
+            "zh": "火焰喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": "射程 8\"，集中，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (frag)",
+            "zh": "榴弹发射器（破片）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": "爆炸 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Grenade launcher (krak)",
+            "zh": "榴弹发射器（穿甲）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot volley gun (focused)",
+            "zh": "高能齐射枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1",
+            "zh": "关键穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot volley gun (sweeping)",
+            "zh": "高能齐射枪（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Torrent 1\"",
+            "zh": "关键穿刺 1，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": "热熔枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": "等离子枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": "等离子枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "kasrkin:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Kasrkin Recon-Trooper",
+        "zh": "卡舍津侦察兵"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "RECON-TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": "高能激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reconnoitre Killzone",
+            "zh": "侦察杀戮区"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The Relocate strategy ploy costs you 0CP if this operative is the selected friendly KASRKIN operative.",
+            "zh": "若这名特工是选定的己方卡舍津特工，则转移位置战略计谋令你花费 0CP。"
+          }
+        },
+        {
+          "name": {
+            "en": "AUSPEX SCAN",
+            "zh": "占卜仪扫描"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever an enemy operative is within 8\" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that’s being scanned, that enemy operative cannot be obscured This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到这名特工下一次激活开始，或直到它陷入残废（以先发生者为准），每当一名敌方特工位于这名特工 8\" 范围内，该敌方特工即处于被扫描状态。每当一名己方卡舍津特工射击一名正被扫描的敌方特工时，该敌方特工不能被遮挡。当这名特工位于一名敌方特工的控制范围内时，它不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Kasrkin Sharpshooter",
+        "zh": "卡舍津神射手"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SHARPSHOOTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot marksman rifle (concealed)",
+            "zh": "高能精确射手步枪（隐匿）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Silent",
+            "Concealed Position *"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Silent, Concealed Position *",
+            "zh": "毁灭 3，重型，安静，隐匿位置 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot marksman rifle (mobile)",
+            "zh": "高能精确射手步枪（移动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Hot-shot marksman rifle (stationary)",
+            "zh": "高能精确射手步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Camo Cloak",
+            "zh": "迷彩斗篷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": "每当一名特工射击这名特工时：忽略集中武器规则。若你能保留任何掩护豁免，你可以额外保留一个掩护豁免，或者改为保留一个掩护豁免作为关键成功。这不会与来自制高点地形的改良掩护豁免累积。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Concealed Position",
+            "zh": "* 隐匿位置"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": "这名特工只能在战斗期间首次执行射击行动时使用此武器。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Kasrkin Trooper",
+        "zh": "卡舍津士兵"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": "高能激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Equipment",
+            "zh": "多功能装备"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per turning point: One friendly KASRKIN TROOPER operative can perform the Smoke Grenade action. One friendly KASRKIN TROOPER operative can perform the Stun Grenade action. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+            "zh": "每个转折点，你可以分别执行以下每项一次：一名己方卡舍津士兵特工可以执行烟雾手雷行动。一名己方卡舍津士兵特工可以执行震荡手雷行动。这些行动的规则见通用装备。使用此规则执行这些行动不计入其行动次数上限（即如果你也从装备中选择了那些手雷）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kasrkin:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Kasrkin Vox-Trooper",
+        "zh": "卡舍津通讯兵"
+      },
+      "keywords": [
+        "KASRKIN",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-TROOPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hot-shot lasgun",
+            "zh": "高能激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "BATTLE COMMS",
+            "zh": "战斗通讯"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one other friendly KASRKIN operative. Until the end of that operative’s next activation, add 1 to its APL stat (to a maximum of 3 after all APL stat changes have been totalled). This operative can perform this action twice during its activation, but cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择另一名己方卡舍津特工。直到该特工下次激活结束，其 APL（行动点数上限）属性加 1（在所有 APL（行动点数上限）属性变化合计后，最大为 3）。这名特工在其激活期间可以执行此行动两次，但当其位于一名敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Skill at Arms",
+        "zh": "熟练技巧"
+      },
+      "text": {
+        "en": "The Kasrkin go where they are needed. Battle-hardened, uncompromising and equipped with the best weapons available, these elites pursue their objectives with professionalism, hard-won experience and rigid determination.\nSTRATEGIC GAMBIT. Select a SKILL AT ARMS for friendly KASRKIN operatives to have until the Ready step of the next Strategy phase.\nLight ’Em Up Establishing overlapping fields of fire as they advance, the Kasrkin react to any enemy movement with a lethal volley of fire. Friendly KASRKIN operatives’ ranged weapons have the Severe weapon rule.\nStrike Fast Kasrkin pride themselves upon their physical fitness and can cover ground swiftly, even when carrying heavy combat gear. Whenever a friendly KASRKIN operative is performing the Reposition action, add 1\" to its Move stat.\nIce In Your Veins All Cadians are subjected to a lifetime of war. Those chosen to join the ranks of the elite Kasrkin are amongst the hardiest. Whenever a friendly KASRKIN operative is fighting or retaliating, or an operative is shooting it, the first time an attack dice inflicts Normal Dmg of 3 or more on this operative during that sequence, that dice inflicts 1 less damage on it.\nFor Cadia! All Kasrkin strive to uphold the honour of their dead homeworld. Add 1 to the Atk stat of friendly KASRKIN operatives’ melee weapons (to a maximum of 4). Whenever a friendly KASRKIN operative is fighting, the first time you strike during that sequence, inflict 1 additional damage.",
+        "zh": "卡舍津前往需要他们的地方。这些精锐久经战斗磨砺，毫不妥协，并配备着可用的最精良武器；他们以专业素养、来之不易的经验和坚定不移的决心追求自己的目标。\n战略计划。选择一项熟练技巧，让己方卡舍津特工拥有它，直到下一个战略阶段的就绪步骤为止。\n开火射击：卡舍津在推进时建立起相互重叠的火力网，以致命的齐射回应敌人的任何移动。己方卡舍津特工的远程武器具有严重武器规则。\n快速出击：卡舍津以体魄强健为傲，即便携带重型战斗装备，也能迅速穿越地面，抢占掩护。每当一名己方卡舍津特工执行转移行动时，其移动属性加 1\"。\n血脉如冰：所有卡迪亚人都要承受一生的战争。那些被选入精锐卡舍津行列的人，是其中最坚韧的一批。每当一名己方卡舍津特工正在进行近战或反击，或有一名特工正在向其射击时，在那个序列中，若某颗攻击骰首次对该特工造成 3 或以上的常规伤害，则该骰子对其造成的伤害减少 1。\n为了卡迪亚！所有卡舍津都努力捍卫已逝母星的荣誉。己方卡舍津特工的近战武器的攻击属性加 1（最大为 4）。每当一名己方卡舍津特工进行近战时，在该序列中你首次出击时，额外造成 1 点伤害。"
+      }
+    },
+    {
+      "name": {
+        "en": "Rapid Fire",
+        "zh": "迅速开火"
+      },
+      "text": {
+        "en": "Ruthlessly drilled and murderously efficient, Kasrkin lay down hails of high-powered fire against the foe.\nEach friendly KASRKIN operative that doesn’t perform an action in which it moves during its activation can perform two Shoot actions (excluding Guard) during that activation, but a bolt pistol, hot-shot lasgun or hot-shot laspistol must be selected for both of those actions.",
+        "zh": "卡舍津经受了冷酷无情的严格训练，杀戮时效率惊人，向敌人倾泻密集的高能火力。\n每名在其激活期间未执行会使其移动的行动的己方卡舍津特工，可以在该次激活期间执行两次射击行动（不含戒备），但这两次行动都必须选择爆矢手枪、高能激光枪或高能激光手枪。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "ELIMINATION PATTERN",
+          "zh": "灭敌弹幕"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly KASRKIN operative is shooting with a hot-shot weapon against an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER), that weapon has the Piercing Crits 1 weapon rule, or Piercing 1 instead if it’s a hot-shot volley gun.",
+          "zh": "每当一名己方卡舍津特工使用过热型高能武器射击一名不能保留任何掩护豁免或正被扫描的特工（见侦察兵）时，该武器具有关键穿刺 1 武器规则；若它是过热型高能齐射枪，则改为具有穿刺 1 武器规则。"
+        },
+        "fluff": {
+          "en": "Having already outmanoeuvred the foe, the Kasrkin attempt to fell their target in a single volley.",
+          "zh": "卡舍津已经在机动上胜过敌人，试图以一轮齐射击倒目标。"
+        }
+      },
+      {
+        "name": {
+          "en": "ENGAGE FROM COVER",
+          "zh": "利用掩体"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly KASRKIN operative that’s in cover, you can re-roll one of your defence dice.",
+          "zh": "每当一名特工向一名拥有掩护的己方卡舍津特工射击时，你可以重掷你的一颗防御骰。"
+        },
+        "fluff": {
+          "en": "Kasrkin are used to being outnumbered and outgunned, using cover to avoid incoming fire as they engage.",
+          "zh": "卡舍津习惯于在人数和火力上处于劣势，他们在交战时利用掩护来躲避袭来的火力。"
+        }
+      },
+      {
+        "name": {
+          "en": "CLEARANCE SWEEP",
+          "zh": "肃清扫荡"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Clearance Sweep marker in the killzone. Whenever a friendly KASRKIN operative within 5\" horizontally of that marker is shooting an operative also within 5\" horizontally of that marker, that friendly operative’s weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker.",
+          "zh": "将你的肃清扫荡标记放置在杀戮区中。每当一名位于该标记水平 5\" 范围内的己方卡舍津特工射击一名同样位于该标记水平 5\" 范围内的特工时，该己方特工的武器具有无休武器规则。在下一个战略阶段的就绪步骤中，移除该标记。"
+        },
+        "fluff": {
+          "en": "The Kasrkin advance steadily towards their objectives, clearing the battlefield of enemies quadrant by quadrant.",
+          "zh": "卡舍津稳步向目标推进，一个象限接一个象限地肃清战场上的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "RELOCATE",
+          "zh": "转移位置"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one friendly KASRKIN operative that’s more than 3\" from enemy operatives. That operative, and each other friendly KASRKIN operative that’s both within 3\" of that operative and more than 3\" from enemy operatives, can immediately perform a free Dash action in an order of your choice. You cannot use this ploy during the first turning point.",
+          "zh": "选择一名距离敌方特工超过 3\" 的己方卡舍津特工。该特工，以及每一名既位于该特工 3\" 范围内、又距离敌方特工超过 3\" 的其他己方卡舍津特工，都可以立即以你选择的顺序执行一次免费的冲刺行动。你不能在第一转折点期间使用此计谋。"
+        },
+        "fluff": {
+          "en": "The Kasrkin are always on the move, advancing swiftly across the battlefield to take up new firing positions.",
+          "zh": "卡舍津始终在行进，迅速穿越战场，以占据新的射击阵位。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SEIZE THE INITIATIVE",
+          "zh": "把握先机"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the start of the Firefight phase. One friendly KASRKIN operative can immediately perform a 1AP action for free, but it cannot move during that action. You cannot use this ploy if you’re the player with initiative.",
+          "zh": "在交战阶段开始时使用此交战计谋。一名己方卡舍津特工可以立即免费执行一次 1AP 行动，但在该行动期间不能移动。若你是拥有先手权的玩家，则不能使用此计谋。"
+        },
+        "fluff": {
+          "en": "Kasrkin squads are bold and decisive, acting with speed and clarity even in the confusion of battle.",
+          "zh": "卡舍津小队大胆而果断，即便身处战斗的混乱之中，也能迅速而清晰地行动。"
+        }
+      },
+      {
+        "name": {
+          "en": "NEUTRALISE TARGET",
+          "zh": "消灭目标"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly KASRKIN operative, if it’s shooting an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER). You can re-roll any of your attack dice.",
+          "zh": "若一名己方卡舍津特工正在射击一名无法保留任何掩护豁免或正被扫描的特工（见侦察兵），则在你为该卡舍津特工掷完攻击骰后使用此交战计谋。你可以重掷你的任意攻击骰。"
+        },
+        "fluff": {
+          "en": "Designating an exposed enemy operative as a priority target, this operative levels their weapon and fires a volley of rounds.",
+          "zh": "这名特工将一名暴露的敌方特工指定为优先目标，端平武器并打出一轮齐射。"
+        }
+      },
+      {
+        "name": {
+          "en": "COVER RETREAT",
+          "zh": "掩护撤退"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly KASRKIN operative performs the Fall Back action while visible to and within 6\" of another friendly KASRKIN operative that’s not within control range of enemy operatives. After that friendly operative has finished moving, but before that Fall Back action ends, that other friendly operative can immediately perform a free Shoot action (you can change its order to Engage to do so).",
+          "zh": "当一名己方卡舍津特工对另一名己方卡舍津特工可见并处于其 6\" 内，且该另一名卡舍津特工不在敌方特工的控制范围内时，若该己方特工执行后撤行动，则使用此交战计谋。在该己方特工完成移动后、但该后撤行动结束前，该另一名己方特工可以立即执行一次免费的射击行动（你可以将其命令改为交战命令以这样做）。"
+        },
+        "fluff": {
+          "en": "Should a Kasrkin soldier need to retreat, their allies may lay down a withering barrage of covering fire.",
+          "zh": "当卡舍津士兵需要撤退时，他们的盟友会倾泻出摧枯拉朽的掩护火力。"
+        }
+      },
+      {
+        "name": {
+          "en": "GIVE NO GROUND",
+          "zh": "寸土不让"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly KASRKIN operative’s activation, or at the end of the Firefight phase. Select one of your mission markers or an objective marker. Until the end of that activation or until the start of the next turning point respectively, if the total APL of friendly KASRKIN operatives that contest that marker is 2, and the total APL of enemy operatives that contest it is the same, friendly KASRKIN operatives control that marker.",
+          "zh": "在一名己方卡舍津特工的激活期间，或在交战阶段结束时，使用此交战计谋。选择你的一个任务标识或一个目标标识。直到该次激活结束或直到下一个转折点开始（分别对应上述两种情况）为止，如果争夺该标识的己方卡舍津特工的行动点数上限总和为 2，且争夺它的敌方特工的行动点数上限总和与之相同，则己方卡舍津特工控制该标识。"
+        },
+        "fluff": {
+          "en": "Hardened by a lifetime spent defending the Imperium from the horrific denizens of the Eye of Terror, the Kasrkin demonstrate unwavering discipline in the face of the enemy.",
+          "zh": "在毕生抵御恐惧之眼的恐怖居民、保卫帝国的历练中，卡舍津面对敌人时展现出毫不动摇的纪律。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "FOREGRIP",
+          "zh": "前握把"
+        },
+        "text": {
+          "en": "Whenever a friendly KASRKIN operative is shooting an operative within 3\" of it, ranged weapons on its datacard (excluding weapons that include ‘pistol’ in their name, e.g. hot-shot laspistol, all profiles of a plasma pistol, etc.) have the Accurate 1 weapon rule.",
+          "zh": "每当一名己方卡舍津特工射击距其 3\" 内的一名特工时，其数据卡上的远程武器（名称中包含“手枪”的武器除外，例如高能激光手枪、等离子手枪的所有配置等）具有精准 1 武器规则。"
+        },
+        "fluff": {
+          "en": "Fitted under the barrel of the gun, this foregrip helps stabilise the bearer’s weapon, improving its handling at close range.",
+          "zh": "这款前握把安装在枪管下方，有助于稳定持用者的武器，提升其在近距离的操控性。"
+        }
+      },
+      {
+        "name": {
+          "en": "RELICS OF CADIA",
+          "zh": "卡迪亚圣物"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly KASRKIN operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": "每个转折点一次，当一名己方卡舍津特工进行射击、近战或反击时，若你掷出两个或更多失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Small personal effects remind the Kasrkin of their homeworld, those they have lost, and that which they fight for.",
+          "zh": "这些随身的小物件让卡舍津想起他们的母星、他们失去的人，以及他们为之奋战的一切。"
+        }
+      },
+      {
+        "name": {
+          "en": "LONG-RANGE SCOPE",
+          "zh": "长距离瞄具"
+        },
+        "text": {
+          "en": "Whenever a friendly KASRKIN operative is shooting an operative more than 6\" from it, that friendly operative’s hot-shot weapons have the Saturate weapon rule.",
+          "zh": "每当一名己方卡舍津特工射击距其超过 6\" 的一名特工时，该己方特工的高能武器具有集中武器规则。"
+        },
+        "fluff": {
+          "en": "This weapon is fitted with a marksman’s scope, enabling great accuracy even at long range.",
+          "zh": "这件武器配有神枪手瞄具，即使在远距离也能保持极高的精度。"
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT DAGGERS",
+          "zh": "格斗匕首"
+        },
+        "text": {
+          "en": "Friendly KASRKIN operatives have the following melee weapon: Combat dagger NAME ATK HIT DMG Combat dagger 3 4+ 3/4",
+          "zh": "己方卡舍津特工拥有以下近战武器：战斗匕首 名称 攻击 命中 伤害 战斗匕首 3 4+ 3/4"
+        },
+        "fluff": {
+          "en": "When close combat is required, the Kasrkin turn to their combat daggers in order to silence the enemy.",
+          "zh": "当需要近身格斗时，卡舍津会改用他们的格斗匕首来让敌人沉默。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Medic token",
+        "zh": "医疗指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tactical Command token",
+        "zh": "战术指挥指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Auspex Scan token",
+        "zh": "扫描指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Melta Mine marker",
+        "zh": "热熔地雷标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Relics of Cadia token",
+        "zh": "卡迪亚圣物指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Clearance Sweep marker",
+        "zh": "肃清扫荡标记"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Hot-shot lasgun rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Hot-shot lasgun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Hot-shot lasgun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Hot-shot marksman rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Hot-shot lasgun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Hot-shot lasgun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

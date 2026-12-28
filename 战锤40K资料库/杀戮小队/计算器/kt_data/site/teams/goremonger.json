@@ -1,0 +1,990 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "goremonger",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/goremonger",
+    "fetched": "2026-12-28",
+    "sha256_html": "928d72cb6c20b56d06388b67c0b6ff35e5439144a67d17b982460991e7f007e8",
+    "html_bytes": 1394887,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Goremonger",
+    "zh": "洒血狂"
+  },
+  "faction": {
+    "en": "World Eaters",
+    "zh": "吞世者"
+  },
+  "grandFaction": {
+    "en": "Chaos",
+    "zh": "混沌"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "goremonger:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Goremonger Blood Herald",
+        "zh": "洒血狂鲜血使者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "LEADER",
+        "BLOOD HERALD"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 11,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Icon of Khorne",
+            "zh": "恐虐符章"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 8,
+          "rules": [
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate",
+            "zh": "射程 8\"，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainblade",
+            "zh": "链锯刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Khorne’s Favour",
+            "zh": "恐虐恩泽"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, before or after it performs an action, if its GORE TANK is empty, you can increase its GORE TANK.",
+            "zh": "在此特工的每次激活期间各一次，在其执行一项行动之前或之后，若其血污储罐为空，你可以提升其血污储罐。"
+          }
+        },
+        {
+          "name": {
+            "en": "Impending Apotheosis",
+            "zh": "即将成魔"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+            "zh": "每场战斗一次，当一枚攻击骰对此特工造成普通伤害时，你可以忽略那次造成的伤害。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goremonger:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Goremonger Aspirant",
+        "zh": "洒血狂新进者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "ASPIRANT"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Chainglaive",
+            "zh": "链锯长刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Obsessive Bloodlust",
+            "zh": "沉溺渴血"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a friendly operative with this rule ends the Fight action, if it’s no longer within control range of enemy operatives, you can use this rule. If you do, it can immediately perform a free Charge action (even if it’s already performed the Charge action during that activation), but it cannot move more than 2\" during that action. Doing so doesn’t prevent it from performing the Charge, Dash or Reposition action afterwards during that activation.",
+            "zh": "每转折点一次，当具有此规则的己方特工结束近战行动时，若其不再位于敌方特工的控制范围内，你可以使用此规则。若你这样做，它可以立即执行一次免费的冲锋行动（即使它在该激活期间已执行过冲锋行动），但在该行动期间移动不能超过 2\"。这样做不会阻止它在该激活期间随后执行冲锋、冲刺或转移行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goremonger:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Goremonger Bloodtaker",
+        "zh": "洒血狂猎血者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "BLOODTAKER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Ritual blade",
+            "zh": "仪式匕首"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Ritual *"
+          ],
+          "rules_text": {
+            "en": "Ritual *",
+            "zh": "仪式 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Ritual",
+            "zh": "* 仪式"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is using this weapon, the first time you inflict damage on an operative within its control range during that sequence, you can increase this operative’s GORE TANK. Note this is cumulative with the normal rules for increasing its GORE TANK (i.e. if it incapacitates an operative within its control range).",
+            "zh": "每当此特工正在使用此武器时，在该序列期间你首次对位于其控制范围内的一名特工造成伤害时，你可以提升此特工的血污储罐。请注意，这与提升其血污储罐的正常规则是累加的（即若其使位于其控制范围内的一名特工残废）。"
+          }
+        },
+        {
+          "name": {
+            "en": "TRANSFUSION RITUAL",
+            "zh": "输血仪式"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Decrease this operative’s GORE TANK. Instead of using a SANGUAVITAE rule, you can increase the GORE TANK of one other friendly GOREMONGER operative within 8\" of this operative. This operative cannot perform this action while within control range of an enemy operative, or if its GORE TANK is empty.",
+            "zh": "降低此特工的血污储罐。你可以不使用猩红活剂规则，改为增加此特工 8\" 内另一名己方洒血狂特工的血污储罐。此特工位于敌方特工的控制范围内时，或其血污储罐为空时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goremonger:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Goremonger Impaler",
+        "zh": "洒血狂穿刺者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "IMPALER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fleshskewer (ranged)",
+            "zh": "血肉穿刺者（远程）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing Crits 1",
+            "Stun",
+            "Drag *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing Crits 1, Stun, Drag *",
+            "zh": "射程 8\"、关键穿刺 1、晕眩、拖动 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Fleshskewer (stab)",
+            "zh": "血肉穿刺者（刺击）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Drag",
+            "zh": "*拖动"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting with this weapon, at the start of the Resolve Attack Dice step (before inflicting damage), you can move the target up to x\". X is your total number of successful unblocked attack dice, multiplied by 2. The target must be moved to a location it can be placed as close as possible to this operative, determined by the x\" you choose to use. The move must be done in one or more straight-line increments, and increments are always rounded up to the nearest inch. Whenever the target is dropping during that move, ignore the vertical distance. Then you can discard any of your successful unblocked attack dice (in other words, you can choose not to inflict damage with any number of them).",
+            "zh": "每当此特工使用此武器进行射击时，在结算攻击骰步骤开始时（造成伤害前），你可以将目标移动至多 x\"。X 为你成功且未被格挡的攻击骰总数乘以 2。目标必须被移动到一个可以使其尽可能靠近此特工的位置，具体由你选择使用的 x\" 决定。该移动必须通过一次或多次直线增量完成，且增量始终向上取整至最接近的英寸。若目标在该移动过程中正在跳落，忽略垂直距离。然后，你可以丢弃任意枚你成功且未被格挡的攻击骰（换言之，你可以选择不用其中任意数量的攻击骰造成伤害）。"
+          }
+        },
+        {
+          "name": {
+            "en": "GORE-FUEL",
+            "zh": "血污燃料"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Decrease this operative’s GORE TANK. Until this operative uses any profile of its fleshskewer, all profiles of it have the Severe weapon rule. This operative cannot perform this action while within control range of an enemy operative, or if its GORE TANK is empty.",
+            "zh": "降低此特工的血污储罐。直到此特工使用其血肉穿刺者的任一配置之前，其所有配置均具有严重武器规则。此特工位于敌方特工的控制范围内时，或其血污储罐为空时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goremonger:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Goremonger Inciter",
+        "zh": "洒血狂鼓动者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "INCITER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dual autopistols (focused)",
+            "zh": "双持自动手枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 8,
+          "rules": [
+            "Ceaseless",
+            "Devastating 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Ceaseless, Devastating 1, Rending",
+            "zh": "射程 8\"、无休、毁灭 1、撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Dual autopistols (point-blank)",
+            "zh": "双持自动手枪（盲射）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Rending",
+            "zh": "无休、撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "DASH AND SPRAY",
+            "zh": "冲刺速射"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select dual autopistols (focused) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+            "zh": "此特工以任意顺序执行一次免费冲刺行动和一次免费射击行动。该射击行动只能选择双持自动手枪（集中）。此特工拥有隐匿命令时，或位于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Incite the Hunt",
+            "zh": "煽动猎杀"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative incapacitates an enemy operative from more than 2\" away, before that enemy operative is removed from the killzone, you can increase the GORE TANK of one friendly GOREMONGER operative within 8\" of that enemy operative. Whenever this operative inflicts damage on an enemy operative with either profile of its dual autopistols but doesn’t incapacitate it, that enemy operative gains one of your Bleeding tokens (if it doesn’t already have one). During a friendly GOREMONGER operative’s activation or counteraction, before or after it performs an action, if it’s within 8\" of an enemy operative that has one of your Bleeding tokens, you can remove that token and increase that friendly operative’s GORE TANK.",
+            "zh": "每当此特工在超过 2\" 的距离上使一名敌方特工残废时，在该敌方特工被移出杀戮区之前，你可以使距离该敌方特工 8\" 内的一名己方洒血狂特工的血污储罐增加。每当此特工使用其双持自动手枪的任一配置对一名敌方特工造成伤害但未使其残废时，该敌方特工获得一枚你的流血指示物（若其尚未拥有）。在己方洒血狂特工的激活或反应期间，在其执行一次行动之前或之后，若其位于拥有一枚你的流血指示物的敌方特工 8\" 内，你可以移除该指示物，并使该己方特工的血污储罐增加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goremonger:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Goremonger Skullclaimer",
+        "zh": "洒血狂猎颅者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "SKULLCLAIMER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Great chainaxe",
+            "zh": "链锯巨斧"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Brutish",
+            "zh": "残暴"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+            "zh": "每当一颗攻击骰将对此特工造成暴击伤害时，你可以选择让该攻击骰改为造成常规伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Claim Skull",
+            "zh": "猎颅"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, if this operative incapacitates an enemy operative with its great chainaxe, you gain 1CP.",
+            "zh": "每个转折点一次，若此特工使用其链锯巨斧使一名敌方特工残废，你获得 1CP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "goremonger:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Goremonger Stalker",
+        "zh": "洒血狂追猎者"
+      },
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "STALKER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Pickrippers",
+            "zh": "撕裂镐"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Climbing Picks",
+            "zh": "攀登镐"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+            "zh": "每当此特工向上攀爬时，你可以将垂直距离视为 2\"（无论该特工实际垂直移动了多远）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Rooftop Stalker",
+            "zh": "屋顶上的追猎者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting during an activation in which it drop ped from Vantage terrain at least 2\" higher than the killzone floor, or whenever this operative is fighting against an enemy operative that’s on Vantage terrain at least 2\" higher than the killzone floor, this operative’s melee weapons have the Relentless weapon rule.",
+            "zh": "每当此特工在一次激活中从高于杀戮区地面至少 2\" 的制高点地形上跳落，并在此期间进行近战时；或每当此特工与一名位于高于杀戮区地面至少 2\" 的制高点地形上的敌方特工进行近战时，此特工的近战武器具有毫不留情武器规则。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Runes of Khorne",
+        "zh": "恐虐符文"
+      },
+      "text": {
+        "en": "Khornate runes carved into the flesh of Goremongers give them an infernal resistance to ranged attacks.\nEach friendly GOREMONGER operative cannot lose more than 8 wounds per Shoot action.",
+        "zh": "刻在洒血狂血肉之中的恐虐符文，赋予他们对远程攻击的炼狱般抗性。\n每名己方洒血狂特工在每次射击行动中最多只能失去 8 点伤势。"
+      }
+    },
+    {
+      "name": {
+        "en": "Gore Tanks",
+        "zh": "血污储罐"
+      },
+      "text": {
+        "en": "Goremongers’ tanks contain a concoction of stimms, recombinant proteins and alchemical fuel. This cocktail energises the carrier, but the tanks require a constant supply of blood and gore for the infernal alchemy to function at peak efficiency.\nEach friendly GOREMONGER operative has a GORE TANK that has three levels: full, half and empty. They start the battle at half. Whenever a GORE TANK increases, it goes up one level; whenever it decreases, it goes down one level. A GORE TANK cannot increase when it’s already full, or decrease when it’s already empty (see diagram on other side).\nWhenever a friendly GOREMONGER operative incapacitates an operative within its control range, or visible to and within 2\" of it, you can increase its GORE TANK.\nWhenever a friendly GOREMONGER operative uses a SANGUAVITAE rule, you must decrease its GORE TANK.",
+        "zh": "洒血狂的储罐中装有由兴奋剂、重组蛋白和炼金燃料调配而成的混合液。这种混合液能激发承载者的活力，但储罐需要源源不断的血液与血肉，炼狱炼金术才能以最高效率运转。\n每名己方洒血狂特工都有一个血污储罐，它分为三个等级：满、半满和空。它们在战斗开始时处于半满状态。每当血污储罐提升时，它便上升一级；每当它降低时，它便下降一级。当血污储罐已经满时不能提升，已经空时不能降低（见另一面的示意图）。\n每当己方洒血狂特工使一名位于其控制范围内，或对其可见且距离它 2\" 以内的特工失去行动能力时，你可以提升它的血污储罐。\n每当己方洒血狂特工使用一项猩红活剂规则时，你必须降低它的血污储罐。"
+      }
+    },
+    {
+      "name": {
+        "en": "Sanguavitae",
+        "zh": "猩红活剂"
+      },
+      "text": {
+        "en": "The blood-infused concoction within the Goremongers’ tanks is known as sanguavitae. Empowered by this fluid, they can undertake gore-drenched deeds far beyond the capabilities of most Humans. Through these acts they emulate Bloodletters and venerate Khorne.\nEach SANGUAVITAE rule specifies when it can be used, and you must decrease the operative’s GORE TANK to do so. You cannot use the same SANGUAVITAE rule more than once per activation or counteraction, and you cannot use more than two SANGUAVITAE rules per activation or counteraction. You cannot use Mania and Fury during the same activation.",
+        "zh": "洒血狂储罐中浸润血液的混合液被称为猩红活剂。在这种液体的强化下，他们能够完成浸透鲜血的壮举，远超大多数人类的能力。通过这些行为，他们效仿放血者，并崇敬恐虐。\n每项猩红活剂规则都会说明它可以在何时使用，而你必须降低该特工的血污储罐才能使用它。在每次激活或反制中，你不能使用同一项猩红活剂规则超过一次；在每次激活或反制中，你不能使用超过两项猩红活剂规则。在同一次激活中，你不能同时使用癫狂和狂怒。"
+      }
+    },
+    {
+      "name": {
+        "en": "Rejuvenate",
+        "zh": "唤活"
+      },
+      "text": {
+        "en": "WHEN: During a friendly GOREMONGER operative’s activation or counteraction, before or after it performs an action.\nEFFECT: That operative regains D3+1 lost wounds.",
+        "zh": "时机：在己方洒血狂特工的激活或反制期间，在其执行行动之前或之后。\n效果：该特工恢复 D3+1 点已失去的伤势。"
+      }
+    },
+    {
+      "name": {
+        "en": "Mania",
+        "zh": "癫狂"
+      },
+      "text": {
+        "en": "WHEN: During a friendly GOREMONGER operative’s activation, before or after it performs an action.\nEFFECT: Until the start of that operative’s next activation, add 1 to its APL stat.",
+        "zh": "时机：在己方洒血狂特工的激活期间，在其执行行动之前或之后。\n效果：直到该特工下一次激活开始为止，使其行动点数上限属性加 1。"
+      }
+    },
+    {
+      "name": {
+        "en": "Fury",
+        "zh": "狂怒"
+      },
+      "text": {
+        "en": "WHEN: During a friendly GOREMONGER operative’s activation, before or after it performs an action.\nEFFECT: That operative can perform two Fight actions during that activation, and the second one is free.",
+        "zh": "时机：在己方洒血狂特工的激活期间，在其执行行动之前或之后。\n效果：该特工可以在该次激活中执行两次近战行动，其中第二次是免费的。"
+      }
+    },
+    {
+      "name": {
+        "en": "Rake",
+        "zh": "扫击"
+      },
+      "text": {
+        "en": "WHEN: When a friendly GOREMONGER operative performs the Charge action during its activation.\nEFFECT: When that operative finishes moving during that action, you can inflict D3 damage on one enemy operative within its control range.",
+        "zh": "时机：当己方洒血狂特工在其激活期间执行冲锋行动时。\n效果：当该特工在该行动中完成移动时，你可以对位于其控制范围内的一名敌方特工造成 D3 点伤害。"
+      }
+    },
+    {
+      "name": {
+        "en": "Surge",
+        "zh": "猛冲"
+      },
+      "text": {
+        "en": "WHEN: When a friendly GOREMONGER operative performs the Charge or Reposition action.\nEFFECT: Until the end of that action, add 1\" to that operative’s Move stat.",
+        "zh": "时机：当己方洒血狂特工执行冲锋或转移行动时。\n效果：直到该行动结束为止，使该特工的移动属性加 1\"。"
+      }
+    },
+    {
+      "name": {
+        "en": "Rage",
+        "zh": "忿怒"
+      },
+      "text": {
+        "en": "WHEN: When a friendly GOREMONGER operative performs the Fight action.\nEFFECT: Until the end of that action, add 1 to the Atk stat of that operative’s melee weapons.",
+        "zh": "时机：当己方洒血狂特工执行近战行动时。\n效果：直到该行动结束为止，使该特工近战武器的攻击属性加 1。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "ENHANCED VIOLENCE",
+          "zh": "强化残暴"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly GOREMONGER operative’s GORE TANK is: Half, its melee weapons have the Balanced weapon rule. Full, its melee weapons have the Relentless weapon rule.",
+          "zh": "每当一名己方洒血狂特工的血污储罐为：半满时，其近战武器具有平衡武器规则。全满时，其近战武器具有毫不留情武器规则。"
+        },
+        "fluff": {
+          "en": "When powered by sanguavitae, Goremongers fight with far greater ferocity and skill than any unaugmented Human.",
+          "zh": "在猩红活剂的驱动下，洒血狂作战时的凶残与技巧远超任何未经强化的人类。"
+        }
+      },
+      {
+        "name": {
+          "en": "AUGMENTED ENDURANCE",
+          "zh": "耐力增强"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly GOREMONGER operative, if that friendly operative’s GORE TANK is: Half, you can re-roll one of your defence dice. Full, you can re-roll any of your defence dice.",
+          "zh": "每当一名特工射击一名己方洒血狂特工时，若该己方特工的血污储罐为：半满时，你可以重掷一枚你的防御骰。全满时，你可以重掷你的任意防御骰。"
+        },
+        "fluff": {
+          "en": "An infusion of sanguavitae serves to harden the subject’s mind, body and soul, rendering them supremely resilient.",
+          "zh": "注入猩红活剂能够淬炼受试者的心智、肉体与灵魂，使其具有极强的韧性。"
+        }
+      },
+      {
+        "name": {
+          "en": "GORY TENACITY",
+          "zh": "血腥坚毅"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly GOREMONGER operative is fighting or retaliating, the first time your opponent strikes it during that sequence, halve the damage inflicted (rounding up and to a minimum of 2).",
+          "zh": "每当己方洒血狂特工正在进行近战或反击时，在该序列中你的对手第一次对其进行打击时，将造成的伤害减半（向上取整，最低为 2）。"
+        },
+        "fluff": {
+          "en": "The prospect of carnage drives Goremongers into a maniacal fury. Enraged thus, they are capable of shrugging off terrible wounds.",
+          "zh": "杀戮的愿景令洒血狂陷入疯狂的狂怒。如此暴怒之下，他们能够对可怕的伤势视若无睹。"
+        }
+      },
+      {
+        "name": {
+          "en": "HUNT FOR BLOOD",
+          "zh": "狩猎鲜血"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one friendly GOREMONGER operative. If it has a Conceal order, change it to Engage. Then it can immediately perform a free Charge action, but cannot move more than 3\" during that action.",
+          "zh": "选择一名己方洒血狂特工。若其具有隐匿命令，将其改为交战命令。随后它可以立即执行一次免费的冲锋行动，但在该行动期间移动不能超过 3\"。"
+        },
+        "fluff": {
+          "en": "As blood is spilled, its copper scent fills the air, driving the Goremongers into a thirsting frenzy.",
+          "zh": "当鲜血洒落，其铜腥气味弥漫在空气中，令洒血狂陷入渴血的狂热。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "UNBRIDLED AGGRESSION",
+          "zh": "无边好斗"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly GOREMONGER operative is fighting during an activation in which it performed the Charge action, at the end of the Roll Attack Dice step. Until the end of that sequence, that operative’s melee weapons have the Severe weapon rule.",
+          "zh": "在己方洒血狂特工于其已执行冲锋行动的激活期间进行近战时，在掷攻击骰步骤结束时使用此交战计谋。直到该序列结束，该特工的近战武器具有严重武器规则。"
+        },
+        "fluff": {
+          "en": "When they close with the enemy, Goremongers fight with all the savage fury and martial prowess of the Bloodletters they so idolise.",
+          "zh": "当他们与敌人短兵相接时，洒血狂会带着自己所崇拜的 Bloodletters 那种野蛮的狂怒与战斗本领全力作战。"
+        }
+      },
+      {
+        "name": {
+          "en": "GORETHIRST",
+          "zh": "渴望血肉"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you would counteract. You can do so with one friendly GOREMONGER operative that has a Conceal order, but before it counteracts, you must change its order to Engage and it cannot perform any actions other than Charge, Shoot or Fight during that counteraction.",
+          "zh": "当你将要进行反应时，使用此交战计谋。你可以用一名具有隐匿命令的己方洒血狂特工来进行反应，但在其进行反应之前，你必须将其命令改为交战命令，并且在该反应期间，它不能执行冲锋、射击或近战以外的任何行动。"
+        },
+        "fluff": {
+          "en": "Goremongers are drawn to violence like insects to blazing lumen, unable to control their thirst to spill viscera.",
+          "zh": "洒血狂被暴力吸引，如同飞虫扑向炽亮的流明灯，无法控制自己泼洒内脏的渴望。"
+        }
+      },
+      {
+        "name": {
+          "en": "DESTRUCTIVE DEMISE",
+          "zh": "毁灭性消散"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly GOREMONGER operative is incapacitated, before it’s removed from the killzone. Inflict damage determined by that friendly operative’s GORE TANK on one enemy operative within that friendly operative’s control range. Inflict: D3 if empty. D3+1 if half. D3+2 if full.",
+          "zh": "当一名己方洒血狂特工残废时，在其被移出杀戮区之前，使用此交战计谋。对位于该己方特工控制范围内的一名敌方特工造成伤害，伤害值由该己方特工的血污储罐决定。造成：若为空，D3。若为半满，D3+1。若为全满，D3+2。"
+        },
+        "fluff": {
+          "en": "Empowered by the blood of their foes, mortally wounded Goremongers expend the last of their might in a vengeful frenzy.",
+          "zh": "受敌人之血所鼓舞，受伤至致命程度的洒血狂在复仇的狂乱中耗尽最后的力量。"
+        }
+      },
+      {
+        "name": {
+          "en": "LACERATE FLESH",
+          "zh": "撕裂血肉"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly GOREMONGER operative with an empty GORE TANK is activated or counteracts. Increase that operative’s GORE TANK. At the end of that activation /counteraction, decrease its GORE TANK (you cannot use this decrease to use a SANGUAVITAE rule); if you cannot decrease its GORE TANK, inflict D3 damage on it.",
+          "zh": "当一名血污储罐为空的己方洒血狂特工被激活或进行反应时，使用此交战计谋。提升该特工的血污储罐。在该次激活/反应结束时，降低其血污储罐（你不能利用这次降低来使用一项猩红活剂规则）；若你无法降低其血污储罐，则对其造成 D3 点伤害。"
+        },
+        "fluff": {
+          "en": "Goremongers may resort to topping up their blood tanks with their own crimson fluid. Doing so is a last resort, undertaken only in a desperate frenzy.",
+          "zh": "洒血狂可能会用自己殷红的体液来补满血污储罐。此举是最后的手段，只有在绝望的狂乱中才会采取。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "GORY TOTEM",
+          "zh": "血污图腾"
+        },
+        "text": {
+          "en": "Before the battle, you can set up one of your Gory Totem markers wholly within your territory and more than 2\" from other markers (excluding your Bloody Cadaver marker). Whenever an enemy operative within 3\" of your Gory Totem marker is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+          "zh": "战斗开始前，你可以设置你的一个血污图腾标识，使其完全位于你的领地内，且距离其他标识超过 2\"（不包括你的血腥尸体标识）。每当一名位于你的血污图腾标识 3\" 以内的敌方特工进行射击、近战或反击时，你的对手不能重掷其攻击骰。"
+        },
+        "fluff": {
+          "en": "Gore and peeled skulls mark the limits of the Goremongers’ territory.",
+          "zh": "血污与剥下的头骨标示着洒血狂领地的边界。"
+        }
+      },
+      {
+        "name": {
+          "en": "BLOODY CADAVER",
+          "zh": "血腥尸体"
+        },
+        "text": {
+          "en": "Before the battle, you can set up one of your Bloody Cadaver markers wholly within your territory and more than 2\" from other markers (excluding your Gory Totem marker). Friendly GOREMONGER operatives can perform the Pick Up Marker action on that marker. In the Ready step of each Strategy phase, you can increase the GORE TANK of one friendly GOREMONGER operative that controls that marker, unless that friendly operative is within control range of an enemy operative.",
+          "zh": "战斗开始前，你可以设置你的一个血腥尸体标识，使其完全位于你的领地内，且距离其他标识超过 2\"（不包括你的血污图腾标识）。己方洒血狂特工可以对该标识执行拾取标识行动。在每个战略阶段的就绪步骤中，你可以提升一名控制该标识的己方洒血狂特工的血污储罐，除非该己方特工位于一名敌方特工的控制范围内。"
+        },
+        "fluff": {
+          "en": "Goremongers will often stash corpses for later consumption and refuelling.",
+          "zh": "洒血狂常常会藏起尸体，以供之后食用和补充燃料。"
+        }
+      },
+      {
+        "name": {
+          "en": "CHAOS SIGIL",
+          "zh": "混沌印记"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly GOREMONGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": "每转折点一次，当一名特工射击一名己方洒血狂特工时，在掷防御骰步骤开始时，你可以使用此规则。若你这样做，直到该序列结束，该穿刺武器规则的 x 变差 1（若有）。请注意，因此穿刺 1 将被忽略。"
+        },
+        "fluff": {
+          "en": "The runes of the Ruinous Powers are carved into flesh and borne upon armour and clothing, providing their bearers with malefic might.",
+          "zh": "毁灭大能的符文被刻入血肉、饰于盔甲与衣物之上，赋予佩戴者邪异的力量。"
+        }
+      },
+      {
+        "name": {
+          "en": "WRIST CHAINS",
+          "zh": "腕缚链条"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly GOREMONGER operative performs the Shoot action and you’re selecting a ranged weapon, you can use this rule. If you do, until the end of that action, the following melee weapons are treated as ranged weapons with the Range 2\" weapon rule: chainblade, chainglaive, great chainaxe (ignore its Brutal weapon rule), pickrippers. If that melee weapon has the Balanced or Relentless weapon rules as a result of the Enhanced Violence strategy ploy, it has those weapon rules while it is a ranged weapon.",
+          "zh": "每转折点一次，当一名己方洒血狂特工执行射击行动且你正在选择远程武器时，你可以使用此规则。若你这样做，直到该行动结束，以下近战武器被视为具有射程 2\" 武器规则的远程武器：链锯刃、链锯长刀、链锯巨斧（忽略其残暴武器规则）、撕裂镐。若该近战武器因强化残暴战略计谋而具有平衡或毫不留情武器规则，则在其作为远程武器期间具有这些武器规则。"
+        },
+        "fluff": {
+          "en": "The Goremongers secure their weapons with lengths of chain, enabling them to be hurled towards an opponent.",
+          "zh": "洒血狂用一条条锁链固定自己的武器，使它们能够被掷向对手。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Gore Tank token (full)",
+        "zh": "血污储罐指示物（满）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Bleeding token",
+        "zh": "流血指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gory Totem marker",
+        "zh": "血污图腾标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gore Tank token (half)",
+        "zh": "血污储罐指示物（半满）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Claim Skull token",
+        "zh": "猎颅指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Chaos Sigil token",
+        "zh": "混沌印记指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Impending Apotheosis token",
+        "zh": "即将成魔指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Bloody Cadaver marker",
+        "zh": "血腥尸体标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wrist Chains token",
+        "zh": "腕缚链条指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Fleshskewer (stab) rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

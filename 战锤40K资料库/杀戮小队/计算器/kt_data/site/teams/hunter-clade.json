@@ -1,0 +1,1925 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "hunter-clade",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/hunter-clade",
+    "fetched": "2026-12-28",
+    "sha256_html": "ed50ad46dfd0d2ea13f721f394b615911a34d0d814b0cb04df7ade35b2bbb975",
+    "html_bytes": 1430317,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Hunter Clade",
+    "zh": "猎手支队"
+  },
+  "faction": {
+    "en": "Adeptus Mechanicus",
+    "zh": "机械修会"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "octarius",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "hunter-clade:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Sicarian Ruststalker Princeps",
+        "zh": "斯卡里安锈色追猎者领袖"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SICARIAN",
+        "RUSTSTALKER",
+        "PRINCEPS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Chordclaw & transonic blades",
+            "zh": "共鸣爪和超声双刀"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Balanced, Rending",
+            "zh": "平衡，撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of Destruction",
+            "zh": "毁灭颂歌"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly HUNTER CLADE RUSTSTALKER operative within 3\" of this operative is fighting, the first time you strike with a critical success during that sequence, inflict 1 additional damage.",
+            "zh": "每当一名位于该特工3\"范围内的己方猎手支队锈色追猎者特工进行近战时，若你在该序列中首次以关键成功出击，则额外造成1点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Wasteland Stalker",
+            "zh": "废土追猎者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": "每当一名特工射击该特工时，若你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或者改为将一个掩护豁免作为关键成功来保留。这不会与来自制高点地形的改良掩护豁免叠加。"
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": "控制规程"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": "若指定的己方猎手支队特工对该特工可见，你可以用0CP使用指令超驰交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Sicarian Infiltrator Princeps",
+        "zh": "斯卡里安渗透者领袖"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SICARIAN",
+        "INFILTRATOR",
+        "PRINCEPS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flechette blaster",
+            "zh": "箭弹喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Silent",
+            "zh": "射程8\"，集中，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Stubcarbine",
+            "zh": "短管卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": "电击刺棒"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": "致命5+，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of Shroudpsalm",
+            "zh": "圣罩颂歌"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly HUNTER CLADE INFILTRATOR operative is within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+            "zh": "每当一名位于该特工3\"范围内的己方猎手支队渗透者特工拥有隐匿命令并拥有掩护时，该己方特工不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但处于2\"范围内的情况除外。"
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": "控制规程"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": "若指定的己方猎手支队特工对该特工可见，你可以用0CP使用指令超驰交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Skitarii Ranger Alpha",
+        "zh": "护教军游骑兵首席"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SKITARII",
+        "RANGER",
+        "ALPHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc pistol",
+            "zh": "电弧手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Stun",
+            "zh": "射程8\"，穿刺1，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": "流电步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": "重型（仅限转移），关键穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Master-crafted radium pistol",
+            "zh": "精工辐射手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Balanced, Rending",
+            "zh": "射程8\"，平衡，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Phosphor blast pistol",
+            "zh": "磷光爆破手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Severe",
+            "zh": "射程8\"，爆炸1\"，严重"
+          }
+        },
+        {
+          "name": {
+            "en": "Arc maul",
+            "zh": "电弧槌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": "电击刺棒"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": "致命5+，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of Elimination",
+            "zh": "歼灭颂歌"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly HUNTER CLADE RANGER operative is within 3\" of this operative, that friendly operative’s ranged weapons have the Punishing weapon rule.",
+            "zh": "每当一名己方猎手支队游骑兵特工位于该特工3\"范围内时，该己方特工的远程武器拥有重击武器规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": "照准协议"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": "每当该特工进行射击时，若它在激活期间没有移动，或者若这是一次反击，则其数据卡上的远程武器拥有致命5+武器规则。注意，该特工在射击后移动不受限制。"
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": "控制规程"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": "若指定的己方猎手支队特工对该特工可见，你可以用0CP使用指令超驰交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Skitarii Vanguard Alpha",
+        "zh": "护教军先锋首席"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SKITARII",
+        "VANGUARD",
+        "ALPHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc pistol",
+            "zh": "电弧手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Stun",
+            "zh": "射程8\"，穿刺1，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Master-crafted radium pistol",
+            "zh": "精工辐射手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Balanced, Rending",
+            "zh": "射程8\"，平衡，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Phosphor blast pistol",
+            "zh": "磷光爆破手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Severe",
+            "zh": "射程8\"，爆炸1\"，严重"
+          }
+        },
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": "辐射卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Arc maul",
+            "zh": "电弧槌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": "电击刺棒"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": "致命5+，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Canticle of the Glow",
+            "zh": "辐光颂歌"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 3\" of this operative, if it’s under the effects of the Rad-Saturation rule, also subtract 1 from the Atk stat of that enemy operative’s weapons.",
+            "zh": "每当一名敌方特工处于本特工的 3\" 之内时，若其正受到辐射饱和规则的效果，则还从该敌方特工武器的攻击属性中减去 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": "辐射饱和"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当一名敌方特工处于己方猎手支队先锋特工的 2\" 之内时，使该敌方特工武器的命中属性降低 1。此效果不与受创状态叠加。"
+          }
+        },
+        {
+          "name": {
+            "en": "Control Protocol",
+            "zh": "控制规程"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+            "zh": "若指定的己方猎手支队特工对该特工可见，你可以用0CP使用指令超驰交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Sicarian Infiltrator Warrior",
+        "zh": "斯卡里安渗透者战士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SICARIAN",
+        "INFILTRATOR",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flechette blaster",
+            "zh": "箭弹喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Silent",
+            "zh": "射程8\"，集中，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Stubcarbine",
+            "zh": "短管卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Taser goad",
+            "zh": "电击刺棒"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": "致命5+，震荡"
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "hunter-clade:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Sicarian Ruststalker Warrior",
+        "zh": "斯卡里安锈色追猎者战士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SICARIAN",
+        "RUSTSTALKER",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Chordclaw & transonic razor",
+            "zh": "共鸣爪和超声剃刀"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": "平衡"
+          }
+        },
+        {
+          "name": {
+            "en": "Transonic blades",
+            "zh": "超声双刀"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Wasteland Stalker",
+            "zh": "废土追猎者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": "每当一名特工射击该特工时，若你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或者改为将一个掩护豁免作为关键成功来保留。这不会与来自制高点地形的改良掩护豁免叠加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Skitarii Ranger Diktat",
+        "zh": "护教军游骑兵传令士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "DIKTAT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": "流电步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": "重型（仅限转移），关键穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": "照准协议"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": "每当该特工进行射击时，若它在激活期间没有移动，或者若这是一次反击，则其数据卡上的远程武器拥有致命5+武器规则。注意，该特工在射击后移动不受限制。"
+          }
+        },
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": "传讯"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly HUNTER CLADE operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择另一名己方猎手支队特工，其须对本特工可见且位于本特工的 6\" 之内。直到该特工的下次激活结束，其行动点数上限加 1。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Skitarii Ranger Gunner",
+        "zh": "护教军游骑兵炮手"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc rifle",
+            "zh": "电弧步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Stun",
+            "zh": "穿刺 1，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (standard)",
+            "zh": "等离子机枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (supercharge)",
+            "zh": "等离子机枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (mobile)",
+            "zh": "超铀火绳枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy (Dash only), Piercing 1",
+            "zh": "毁灭 2，重型(仅限冲刺)，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (stationary)",
+            "zh": "超铀火绳枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Piercing 1, Severe",
+            "zh": "毁灭 3，重型，穿刺 1，严重"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": "照准协议"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": "每当该特工进行射击时，若它在激活期间没有移动，或者若这是一次反击，则其数据卡上的远程武器拥有致命5+武器规则。注意，该特工在射击后移动不受限制。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Skitarii Ranger Surveyor",
+        "zh": "护教军游骑兵侦测士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "SURVEYOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": "流电步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": "重型（仅限转移），关键穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": "照准协议"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": "每当该特工进行射击时，若它在激活期间没有移动，或者若这是一次反击，则其数据卡上的远程武器拥有致命5+武器规则。注意，该特工在射击后移动不受限制。"
+          }
+        },
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": "侦测"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择一名对本特工可见的敌方特工。直到该转折点结束，每当一名位于本特工 3\" 内、属于猎手支队的己方特工射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工不能被遮挡。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Skitarii Ranger Warrior",
+        "zh": "护教军游骑兵战士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Galvanic rifle",
+            "zh": "流电步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing Crits 1",
+            "zh": "重型（仅限转移），关键穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Targeting Protocol",
+            "zh": "照准协议"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if it hasn’t moved during the activation, or if it’s a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn’t restricted from moving after shooting.",
+            "zh": "每当该特工进行射击时，若它在激活期间没有移动，或者若这是一次反击，则其数据卡上的远程武器拥有致命5+武器规则。注意，该特工在射击后移动不受限制。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Skitarii Vanguard Diktat",
+        "zh": "护教军先锋传令士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "DIKTAT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": "辐射卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": "辐射饱和"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当一名敌方特工处于己方猎手支队先锋特工的 2\" 之内时，使该敌方特工武器的命中属性降低 1。此效果不与受创状态叠加。"
+          }
+        },
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": "传讯"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly HUNTER CLADE operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择另一名己方猎手支队特工，其须对本特工可见且位于本特工的 6\" 之内。直到该特工的下次激活结束，其行动点数上限加 1。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:11",
+      "ordinal": 11,
+      "name": {
+        "en": "Skitarii Vanguard Gunner",
+        "zh": "护教军先锋炮手"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Arc rifle",
+            "zh": "电弧步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Stun",
+            "zh": "穿刺 1，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (standard)",
+            "zh": "等离子机枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma caliver (supercharge)",
+            "zh": "等离子机枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (mobile)",
+            "zh": "超铀火绳枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy (Dash only), Piercing 1",
+            "zh": "毁灭 2，重型(仅限冲刺)，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Transuranic arquebus (stationary)",
+            "zh": "超铀火绳枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy",
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy, Piercing 1, Severe",
+            "zh": "毁灭 3，重型，穿刺 1，严重"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": "辐射饱和"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当一名敌方特工处于己方猎手支队先锋特工的 2\" 之内时，使该敌方特工武器的命中属性降低 1。此效果不与受创状态叠加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:12",
+      "ordinal": 12,
+      "name": {
+        "en": "Skitarii Vanguard Surveyor",
+        "zh": "护教军先锋侦测士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "SURVEYOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": "辐射卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": "辐射饱和"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当一名敌方特工处于己方猎手支队先锋特工的 2\" 之内时，使该敌方特工武器的命中属性降低 1。此效果不与受创状态叠加。"
+          }
+        },
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": "侦测"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择一名对本特工可见的敌方特工。直到该转折点结束，每当一名位于本特工 3\" 内、属于猎手支队的己方特工射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工不能被遮挡。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunter-clade:13",
+      "ordinal": 13,
+      "name": {
+        "en": "Skitarii Vanguard Warrior",
+        "zh": "护教军先锋战士"
+      },
+      "keywords": [
+        "HUNTER CLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Radium carbine",
+            "zh": "辐射卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rad-Saturation",
+            "zh": "辐射饱和"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative’s weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当一名敌方特工处于己方猎手支队先锋特工的 2\" 之内时，使该敌方特工武器的命中属性降低 1。此效果不与受创状态叠加。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Doctrina Imperatives",
+        "zh": "教义条令"
+      },
+      "text": {
+        "en": "Tech-Priests dictate protocols for the Hunter Clade to follow as they move through their mission, straining the programming of the Skitarii and Sicarians in order to optimise their current status, to the detriment of all else.\nAt the end of the Select Operatives step, select one DOCTRINA IMPERATIVE to be a Primary Mode for your kill team until the end of the battle (note that selecting a Primary Mode doesn’t automatically give you the effects of that DOCTRINA IMPERATIVE for the battle; you must still select it as a STRATEGIC GAMBIT, as below).\nSTRATEGIC GAMBIT. Select one DOCTRINA IMPERATIVE for friendly HUNTER CLADE operatives to have until the Ready step of the next Strategy phase. Each DOCTRINA IMPERATIVE has both an Optimisation and a Deprecation rule. Both are in effect while your kill team has that DOCTRINA IMPERATIVE. Once per battle, when you select the DOCTRINA IMPERATIVE that’s your kill team’s Primary Mode, you can ignore its Deprecation rule.\nProtector Imperative Optimisation: Friendly HUNTER CLADE operatives’ ranged weapons have the Ceaseless weapon rule. Deprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives’ melee weapons by 1. This isn’t cumulative with being injured.\nConqueror Imperative Optimisation: Friendly HUNTER CLADE operatives’ melee weapons have the Ceaseless weapon rule. Deprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives’ ranged weapons by 1. This isn’t cumulative with being injured.\nBulwark Imperative Optimisation: Normal Dmg of 3 or more inflicts 1 less damage on friendly HUNTER CLADE operatives. Deprecation: Subtract 1\" from the Move stat of friendly HUNTER CLADE operatives.\nAggressor Imperative Optimisation: Add 1\" to the Move stat of friendly HUNTER CLADE operatives. Deprecation: Worsen the Save stat of friendly HUNTER CLADE operatives by 1.\nNeutral Imperative Optimisation: None. Deprecation: None.",
+        "zh": "技术神甫为猎手支队规定在执行任务时必须遵循的规程，使护教军和斯卡里安的编程承受重负，以此优化他们当前的状态，即使损害其他一切也在所不惜。\n在选择特工步骤结束时，选择一项教义条令，作为你的杀戮小队的主模式，直至战斗结束（注意，选择主模式不会自动让你在战斗中拥有该教义条令的效果；你仍须按下文所述将其选为战略计划）。\n战略计划。选择一项教义条令，使己方猎手支队特工获得该条令，直至下一战略阶段的就绪步骤。每项教义条令都有一条优化规则和一条贬抑规则。当你的杀戮小队拥有该教义条令时，两项规则均会生效。每场战斗一次，当你选择作为你的杀戮小队主模式的教义条令时，你可以忽略其贬抑规则。\n保护者条令优化：己方猎手支队特工的远程武器具有无休武器规则。贬抑：使己方猎手支队特工近战武器的命中值恶化 1。此效果不与受创叠加。\n征服者条令优化：己方猎手支队特工的近战武器具有无休武器规则。贬抑：使己方猎手支队特工远程武器的命中值恶化 1。此效果不与受创叠加。\n壁垒条令优化：常规伤害为 3 或以上的攻击对己方猎手支队特工造成的伤害减少 1。贬抑：从己方猎手支队特工的移动值中减去 1\"。\n侵略者条令优化：己方猎手支队特工的移动值增加 1\"。贬抑：使己方猎手支队特工的豁免值恶化 1。\n中立条令优化：无。贬抑：无。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DEBILITATING IRRADIATION",
+          "zh": "致衰辐射"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly HUNTER CLADE VANGUARD operative, if that enemy operative is under the effects of the Rad-Saturation rule (see VANGUARD operatives), subtract 1 from the Normal Dmg stat of its weapons (to a minimum of 3).",
+          "zh": "每当一名敌方特工对己方猎手支队先锋特工进行射击、近战或反击时，如果该敌方特工正处于辐射饱和规则的效果之下（参见先锋特工），则其武器的常规伤害减去 1（最低为 3）。"
+        },
+        "fluff": {
+          "en": "The Skitarii Vanguard push forward, shrouded in clouds of radiation. Those caught in this lethal miasma find their combat abilities greatly degraded.",
+          "zh": "护教军先锋向前推进，笼罩在团团辐射云气中。被困在这致命瘴气中的人会发现，自己的战斗能力大幅下降。"
+        }
+      },
+      {
+        "name": {
+          "en": "NEUROSTATIC INTERFERENCE",
+          "zh": "神经干扰"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative within 6\" of a friendly HUNTER CLADE INFILTRATOR operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+          "zh": "每当位于己方猎手支队渗透者特工 6\" 范围内的敌方特工进行射击、近战或反击时，你的对手不能重掷其攻击骰。"
+        },
+        "fluff": {
+          "en": "Sicarian Infiltrators confound their foes by emitting hissing static and electromagnetic pulses that cloud minds and interfere with vox-networks.",
+          "zh": "斯卡里安渗透者发出嘶嘶作响的静电和电磁脉冲，借此扰乱心智并干扰声讯网络，使敌人陷入混乱。"
+        }
+      },
+      {
+        "name": {
+          "en": "SCOUTING PROTOCOL",
+          "zh": "侦察协议"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly HUNTER CLADE RANGER operative that has a Conceal order and is more than 6\" from enemy operatives can immediately perform a free Dash action in an order of your choice. You cannot use this ploy during the first turning point.",
+          "zh": "每名具有隐匿命令、且与敌方特工距离超过 6\" 的己方猎手支队游骑兵特工，均可按你选择的顺序立即执行一次免费的冲刺行动。你不能在第一转折点期间使用此计谋。"
+        },
+        "fluff": {
+          "en": "Operating as advanced scouts, Skitarii Rangers avoid close combat, darting from cover to cover to evade the attention of their enemies.",
+          "zh": "护教军游骑兵作为先遣侦察兵行动，避开近身战斗，从一处掩护飞身到另一处掩护，以避开敌人的注意。"
+        }
+      },
+      {
+        "name": {
+          "en": "ACCELERANT AGENTS",
+          "zh": "加速药物"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "During each friendly HUNTER CLADE RUSTSTALKER operative’s activation, it can perform two Fight actions, and one of them can be free.",
+          "zh": "在每次己方猎手支队锈色追猎者特工的激活期间，它可以执行两次近战行动，其中一次可以是免费的。"
+        },
+        "fluff": {
+          "en": "Sicarian Ruststalkers are flooded with aggressioninducing binharic code, inciting within them a lust for violence and enabling them to strike with blinding speed and nightmarish force.",
+          "zh": "斯卡里安锈色追猎者被激发攻击性的二进制代码淹没，这些代码激起他们内心对暴力的渴望，使他们能够以令人目眩的速度和噩梦般的力量出击。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "CONTROL EDICT",
+          "zh": "控制律令"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate a friendly operative. Select one friendly HUNTER CLADE LEADER operative and one other ready friendly HUNTER CLADE operative visible to and within 3\" of that LEADER operative; activate one of them as normal. When that first friendly operative you activate is expended, you can activate the other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal. Whenever you use this ploy, you cannot select more than one HUNTER CLADE SICARIAN operative.",
+          "zh": "当轮到你激活一名己方特工时，使用此交战计谋。选择一名己方猎手支队队长特工，以及另一名就绪的己方猎手支队特工，后者必须对该队长特工可见且位于其 3\" 范围内；照常激活其中一名。当你激活的首名己方特工进入待机状态后，你可以在对手激活之前激活另一名己方特工。当另一名特工进入待机状态后，你的对手随后照常激活。每当你使用此计谋时，你不能选择超过一名猎手支队斯卡里安特工。"
+        },
+        "fluff": {
+          "en": "The leader of a Hunter Clade assumes partial control of another member of their kill team, coordinating precision strikes with the nearby operative.",
+          "zh": "猎手支队的队长会对杀戮小队中的另一名成员施加部分控制，与附近的特工协同进行精准打击。"
+        }
+      },
+      {
+        "name": {
+          "en": "SCRAPCODE OVERLOAD",
+          "zh": "废码过载"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly HUNTER CLADE INFILTRATOR operative is activated. Alternatively, use this firefight ploy when a friendly HUNTER CLADE INFILTRATOR operative, or an enemy operative within 3\" of that friendly operative, would perform the Pick Up Marker or a mission action (excluding Breach and Operate Hatch). Until the start of that friendly operative’s next activation, whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of that friendly operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this, and this can change control of a marker before performing the action.",
+          "zh": "当一名己方猎手支队渗透者特工被激活时，使用此交战计谋。或者，当一名己方猎手支队渗透者特工，或位于该己方特工3\"范围内的一名敌方特工，将要执行拾取标识或一项任务行动（不包括破拆和操作舱门）时，使用此交战计谋。直到该己方特工下次激活开始为止，每当判定一个标识的控制权时，若争夺该标识的敌方特工中至少有一名位于该己方特工3\"范围内，则将争夺该标识的敌方特工的行动点数上限总和视为低1。注意，这并非对行动点数上限属性的改变，因此任何变更都可与此叠加，并且这可以在执行该行动之前改变一个标识的控制权。"
+        },
+        "fluff": {
+          "en": "The Hunter Clade’s Infiltrator releases an enormous bombardment of static and scrapcode that disrupts communication channels, reduces enemy coordination and allows the kill team to seize objectives and materiel from under their foe's nose.",
+          "zh": "猎手支队的渗透者释放出巨量的静电与废码轰击，干扰通信频道、削弱敌人的协同，并让杀戮小队得以就在敌人眼皮底下夺取目标和物资。"
+        }
+      },
+      {
+        "name": {
+          "en": "COMMAND OVERRIDE",
+          "zh": "指令超驰"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you activate a friendly HUNTER CLADE operative. Select a DOCTRINA IMPERATIVE for that operative to have instead of its current one (if any) until the Ready step of the next Strategy phase.",
+          "zh": "当你激活一名己方猎手支队特工时，使用此交战计谋。为该特工选择一项教义条令，使其在下一个战略阶段的就绪步骤之前拥有该条令，以取代其当前条令（如有）。"
+        },
+        "fluff": {
+          "en": "By activating command overrides, the imperatives of individual operatives can be altered in response to evershifting mission parameters.",
+          "zh": "通过激活指令超驰，可以针对不断变化的任务参数，改变各个特工的条令。"
+        }
+      },
+      {
+        "name": {
+          "en": "OMNISSIAH’S IMPERATIVE",
+          "zh": "欧姆尼赛亚条令"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "$19",
+          "zh": "在一名属于猎手支队的己方特工激活期间，使用此交战计谋。或者，在一名敌方特工射击一名属于猎手支队的己方特工时，于掷攻击骰步骤结束时使用此计谋。直到下一个战略阶段的就绪步骤为止，该己方特工拥有一项根据其当前 DOCTRINA IMPERATIVE 决定的额外规则，如下所示：保护者：本特工的远程武器具有严重武器规则。征服者：每当本特工进行近战时，在结算该序列中你的第一颗攻击骰后，你可以立即再结算一颗（先于你的对手）。壁垒：本特工的豁免属性提高 1。此外，每当一名特工射击本特工时，你可以收集并掷一颗额外的防御骰。如果你在一次射击行动期间使用此计谋，本特工的豁免属性会立即改变（这具有高于核心规则的规则优先级）。侵略者：在一次向上攀爬期间，你可以忽略本特工移动的前 2\" 垂直距离。中立：无。请注意，你可以在为本特工掷出攻击骰或防御骰之后，或在保留或重掷这些骰子之前或之后使用此计谋。"
+        },
+        "fluff": {
+          "en": "The most extreme form of doctrina imperative, this protocol pushes an operative’s wiring beyond safe limits, providing additional combat power at the cost of burned circuitry and charred flesh.",
+          "zh": "作为教义条令最极端的形式，该规程将特工的线路推至安全极限之外，以烧毁的电路和焦黑的血肉为代价，提供额外的战斗力。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "RAD BOMBARDMENT",
+          "zh": "辐射轰炸"
+        },
+        "text": {
+          "en": "Once per battle STRATEGIC GAMBIT in any turning point after the first. Select one objective marker or your opponent’s drop zone. Roll one D6 separately for each enemy operative within control range of that selected objective marker or within that drop zone, and subtract 1 if any part of that enemy operative’s base is underneath Vantage terrain: on a 4+, subtract 1 from that operative’s APL stat until the end of its next activation; on a 6, also inflict D3 damage on it (roll separately for each).",
+          "zh": "每场战斗一次的战略计划，可在第一个转折点之后的任意转折点使用。选择一个目标标识或你对手的降落区。对位于该选定目标标识的控制范围内或位于该降落区内的每名敌方特工分别掷一个D6，若该敌方特工底座的任何部分位于制高点地形下方，则减去1：掷出4+时，该特工的行动点数上限属性减去1，直到其下次激活结束为止；掷出6时，还会对其造成D3伤害（每个分别掷骰）。"
+        },
+        "fluff": {
+          "en": "With a short binharic transmission, the Hunter Clade call down a radioactive bombardment. Mortar rounds rain down, emitting swathes of irradiating energy that flush the enemy from cover or force them to retreat from critical objectives.",
+          "zh": "通过一段简短的二进制语传输，猎手支队召来一场放射性轰炸。迫击炮弹如雨点般落下，释放出大片辐照能量，将敌人逐出掩护，或迫使他们从关键目标撤退。"
+        }
+      },
+      {
+        "name": {
+          "en": "REDUNDANCY SYSTEMS",
+          "zh": "冗余系统"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly HUNTER CLADE operative is activated, if it’s not within control range of enemy operatives, you can use this rule. If you do, that friendly operative regains up to D3+2 lost wounds.",
+          "zh": "每个转折点一次，当一名己方猎手支队特工被激活时，若其不在敌方特工的控制范围内，你可以使用此规则。若你如此做，该己方特工恢复至多D3+2点已损失的生命值。"
+        },
+        "fluff": {
+          "en": "Expected to operate behind enemy lines for extended periods, Hunter Clade operatives are often upgraded with redundancy augmetics such as backup lungs and emergency blood packs, ensuring that they remain capable of functioning even after suffering terrible damage.",
+          "zh": "由于预计要在敌后长期行动，猎手支队的特工常常会加装冗余义体，例如备用肺和应急血包，以确保他们即使在遭受可怕伤害后仍有能力继续运作。"
+        }
+      },
+      {
+        "name": {
+          "en": "REFRACTOR FIELD",
+          "zh": "反射力场"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly HUNTER CLADE operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": "每个转折点一次，当一名特工射击一名己方猎手支队特工时，在掷防御骰步骤开始时，你可以使用此规则。若你如此做，则直到该序列结束为止，使穿刺武器规则的x恶化1（若有）。注意，因此穿刺1将被忽略。"
+        },
+        "fluff": {
+          "en": "A miniaturised shield generator given to key warriors of the Adeptus Mechanicus, this device projects a barrier of energy that deflects shots and preserves the machine form of the bearer.",
+          "zh": "这件小型化的护盾发生器配发给机械修会的重要战士，它能投射出一道能量屏障，偏转来袭的射击，并保全持有者的机械躯体。"
+        }
+      },
+      {
+        "name": {
+          "en": "EXTREMIS MIND-LINK",
+          "zh": "紧急精神链接"
+        },
+        "text": {
+          "en": "Once per battle, you can use the Control Edict firefight ploy for 0CP, but instead of activating the selected friendly operatives in succession, activate them at the same time. Complete their activations action by action in any order.",
+          "zh": "每场战斗一次，你可以用0CP使用控制律令交战计谋，但不是依次激活所选己方特工，而是同时激活他们。以任意顺序一个行动接一个行动地完成他们的激活。"
+        },
+        "fluff": {
+          "en": "This technology allows Hunter Clade leaders to retain close control over their Skitarii and Sicarian soldiers. In turn, the soldiery see the mind-link as a blessed thing, for the edicts transmitted to them are surely the will of the Omnissiah.",
+          "zh": "这项技术使猎手支队的领袖能够对护教军和斯卡里安士兵保留紧密的控制。反过来，士兵们将精神链接视为一件受福之事，因为传达给他们的敕令必定是欧姆尼赛亚的意志。"
+        }
+      }
+    ]
+  },
+  "tokens": [],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

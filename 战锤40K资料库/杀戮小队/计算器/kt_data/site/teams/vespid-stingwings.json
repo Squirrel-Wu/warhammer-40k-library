@@ -1,0 +1,872 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "vespid-stingwings",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/vespid-stingwings",
+    "fetched": "2026-12-28",
+    "sha256_html": "f3d03fd53aaededf8c76bb8741c62cdf6d544d62c612aeccadc304aa08b8c832",
+    "html_bytes": 1389843,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Vespid Stingwings",
+    "zh": "胡蜂尖翼"
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": "钛帝国"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "vespid-stingwings:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Vespid Strain Leader",
+        "zh": "胡蜂种系头领"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "STRAIN",
+        "LEADER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron blaster",
+            "zh": "中子爆裂枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2"
+          ],
+          "rules_text": {
+            "en": "Devastating 2",
+            "zh": "毁灭 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Communion Helm",
+            "zh": "交融头盔"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, you can do one of the following: Spend 1 Communion point for free. Spend 1 Communion point and select one other friendly VESPID STINGWING operative within 3\" of this operative. That other friendly operative can immediately perform a free 1AP mission action (you must still spend a Communion point for it to perform that action as normal, and this cannot be ignored using the Convergence Stimulant equipment).",
+            "zh": "在此特工的每次激活期间限一次，你可以执行以下一项：免费花费1点交融点数。花费1点交融点数，并选择距此特工3\"以内的另一名友方胡蜂尖翼特工。该另一名己方特工可以立即免费执行一项1AP任务行动（你仍必须为它照常执行该行动花费交融点数，且不能使用交融刺激素装备无视这一点）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Commune",
+            "zh": "交融"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When selecting your operatives for the battle, also select one VESPID STINGWING strategy ploy. Whenever this operative is in the killzone and isn’t within control range of enemy operatives, that ploy costs you 0CP.",
+            "zh": "在为战斗选择特工时，还要选择一项胡蜂尖翼战略计谋。每当此特工位于杀戮区内且不在敌方特工的控制范围内时，该计谋花费你 0CP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Oversight Drone",
+        "zh": "照管无人机"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "OVERSIGHT",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "2+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "vespid-stingwings:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Vespid Longsting",
+        "zh": "胡蜂长刺士"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "LONGSTING"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron rail rifle (standard)",
+            "zh": "中子轨道步枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Neutron Fragment *"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Neutron Fragment *",
+            "zh": "毁灭2，中子碎片*"
+          }
+        },
+        {
+          "name": {
+            "en": "Neutron rail rifle (aimed)",
+            "zh": "中子轨道步枪（瞄准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy (Dash only)",
+            "Lethal 5+",
+            "Neutron Fragment *"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy (Dash only), Lethal 5+, Neutron Fragment *",
+            "zh": "毁灭2，重型(仅限冲刺)，致命5+，中子碎片*"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Neutron Fragment",
+            "zh": "*中子碎片"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If the target of this weapon isn’t incapacitated but you resolve any attack dice, the target gains one of your Neutron Fragment tokens. Whenever an operative that has one of your Neutron Fragment tokens is activated, inflict D3 damage on it for each Neutron Fragment token it has (roll separately for each).",
+            "zh": "若本武器的目标并未残废，但你结算了任何攻击骰，则该目标获得你的一枚中子碎片指示物。每当一名拥有你的一枚中子碎片指示物的特工被激活时，其每拥有一枚中子碎片指示物，便对其造成D3伤害（每次分别掷骰）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Vespid Shadestrain",
+        "zh": "胡蜂暗影种"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "SHADESTRAIN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron sting",
+            "zh": "中子刺袭枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Devastating 2"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Devastating 2",
+            "zh": "射程8\"，毁灭2"
+          }
+        },
+        {
+          "name": {
+            "en": "Neutron grenade",
+            "zh": "中子手雷"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 2",
+            "Limited 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Blast 2\", Devastating 2, Limited 1, Saturate",
+            "zh": "射程6\"，爆炸2\"，毁灭2，限制1，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Ghost Rig",
+            "zh": "幽灵装置"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "While this operative has a Conceal order, your opponent cannot select it as a valid target unless it’s within 6\" of the operative trying to target it. Note that this rule has no effect if this operative isn’t selected as the valid target, e.g. if it’s a secondary target from the Blast weapon rule.",
+            "zh": "当此特工拥有隐匿命令时，除非它与试图将其选为目标的特工相距6\"以内，否则你的对手不能将其选为有效目标。请注意，如果此特工未被选为有效目标，则本条规则无效，例如当它是爆炸武器规则产生的次要目标时。"
+          }
+        },
+        {
+          "name": {
+            "en": "Camouflaged",
+            "zh": "科技迷彩"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule and all cover saves are retained as critical successes. This rule has no effect if this operative isn’t selected as the valid target, e.g. if it’s a secondary target from the Blast weapon rule.",
+            "zh": "每当一名特工射击此特工时，忽略穿刺武器规则，且所有掩护豁免均保留为关键成功。如果此特工未被选为有效目标，则本条规则无效，例如当它是爆炸武器规则产生的次要目标时。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Vespid Skyblast",
+        "zh": "胡蜂天轰手"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "SKYBLAST"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron grenade launcher",
+            "zh": "中子手雷发射器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 2",
+            "Neutron Bombardment *"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Devastating 2, Neutron Bombardment *",
+            "zh": "爆炸2\"，毁灭2，中子轰炸*"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Neutron Bombardment",
+            "zh": "*中子轰炸"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Place one of your Neutron Fallout markers within the primary target’s control range.",
+            "zh": "将你的一个中子辐射标识放置在主要目标的控制范围内。"
+          }
+        },
+        {
+          "name": {
+            "en": "Neutron Fallout",
+            "zh": "中子辐射"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each enemy operative’s activation, as soon as it’s within 2\" of one of your Neutron Fallout markers, inflict D3 damage on that operative (multiple markers aren’t cumulative).",
+            "zh": "每名敌方特工的每次激活期间限一次，一旦其位于你的一个中子辐射标识的2\"内，便对该特工造成D3伤害（多个标识不叠加）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vespid-stingwings:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Vespid Swarmguard",
+        "zh": "胡蜂族群卫士"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "SWARMGUARD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Flamer (standard)",
+            "zh": "火焰喷射器（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": "射程8\"，集中，洪流2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Flamer (skytorch)",
+            "zh": "火焰喷射器（天炬）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Saturate",
+            "Torrent 0\"",
+            "Skytorch *"
+          ],
+          "rules_text": {
+            "en": "Saturate, Torrent 0\", Skytorch *",
+            "zh": "集中，洪流0\"，天炬*"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "vespid-stingwings:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Vespid Warrior",
+        "zh": "胡蜂战士"
+      },
+      "keywords": [
+        "VESPID STINGWING",
+        "T’AU EMPIRE",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Neutron blaster",
+            "zh": "中子爆裂枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2"
+          ],
+          "rules_text": {
+            "en": "Devastating 2",
+            "zh": "毁灭 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Warrior Instincts",
+            "zh": "战斗天性"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, if you don’t spend Communion points during that sequence, its neutron blaster has the Accurate 1 weapon rule until the end of that sequence.",
+            "zh": "每当此特工射击时，若你未在该序列期间花费交融点数，则它的中子爆裂枪拥有精准1武器规则，直到该序列结束。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Communion",
+        "zh": "交融"
+      },
+      "text": {
+        "en": "Other species struggle to understand and interact with Vespids. The T’au have managed to establish strong links through various technological aids, most notably their communion helms. The Vespids have accepted these aids as beneficial, but the true extent of their impact is unknown.\nCommunion points are used to maintain the tactical focus of friendly VESPID STINGWING operatives. In the Ready step of each Strategy phase, you gain D3 Communion points, plus 1 if a friendly OVERSIGHT DRONE operative is in the killzone. Communion points are used as follows (OVERSIGHT DRONE operatives aren’t affected by the following):\n- Whenever a friendly VESPID STINGWING operative is performing the Shoot action, it can only target the closest enemy operative within 8\" of it (excluding enemy operatives within control range of other friendly VESPID STINGWING operatives) unless you spend 1 of your Communion points. For weapons with the Blast and Torrent weapon rules, only the first target must be selected in this way.\n- Whenever a friendly VESPID STINGWING operative (excluding DRONE) performs the Charge action, it must end the action within control range of the closest enemy operative it can unless you spend 1 of your Communion points.\n- Whenever you would perform the Pick Up Marker or a mission action (excluding Breach and Operate Hatch) with a friendly VESPID STINGWING operative, you must also spend 1 of your Communion points to do so.\n- Whenever a friendly VESPID STINGWING operative is shooting, you can spend 1 (and only 1) of your Communion points to re-roll one of your attack dice.",
+        "zh": "其他物种难以理解胡蜂族并与之互动。钛族已设法通过各种技术辅助手段建立起牢固的联系，其中最著名的是他们的交融头盔。胡蜂族已接受这些辅助手段并视之为有益，但它们的实际影响究竟有多大仍属未知。\n交融点数用于保持友方胡蜂尖翼特工的战术专注。在每个战略阶段的就绪步骤中，你获得 D3 点交融点数；如果杀戮区内有一名友方照管无人机特工，则额外获得 1 点。交融点数按以下方式使用（照管无人机特工不受以下影响）：\n- 每当友方胡蜂尖翼特工执行射击行动时，它只能以距离其 8\" 内最近的敌方特工作为目标（不包括位于其他友方胡蜂尖翼特工控制范围内的敌方特工），除非你花费 1 点交融点数。对于具有爆炸和洪流武器规则的武器，只有第一个目标必须按此方式选择。\n- 每当友方胡蜂尖翼特工（不包括无人机）执行冲锋行动时，除非你花费 1 点交融点数，否则它必须在该行动结束时位于其所能到达的最近的敌方特工的控制范围内。\n- 每当你将要以友方胡蜂尖翼特工执行拾取标识或任务行动（不包括破拆和操作舱门）时，你还必须为此花费 1 点交融点数。\n- 每当友方胡蜂尖翼特工进行射击时，你可以花费 1 点（且只能花费 1 点）交融点数，重掷你的一枚攻击骰。"
+      }
+    },
+    {
+      "name": {
+        "en": "Neutron Charge",
+        "zh": "中子充能"
+      },
+      "text": {
+        "en": "Neutron weapons are powered by radioactive crystals from the Vespids’ home world. The harmonic thrumming of Vespids’ wings resonates within the crystals to charge them. When unleashed, even heavy combat armour can barely protect against this atom-stripping energy charge.\nNeutron weapons are any weapons that have the word ‘neutron’ in their name, e.g. neutron blaster, neutron grenade launcher, etc. Whenever a friendly VESPID STINGWING operative moves or uses FLY, its neutron weapons have the Piercing 1 weapon rule until the end of the turning point.",
+        "zh": "中子武器由来自胡蜂族母星的放射性水晶供能。胡蜂族翅膀的谐波嗡鸣在水晶内共振，为其充能。一旦释放，即便是重型战斗护甲也几乎无法抵挡这种剥离原子的能量电荷。\n中子武器是名称中含有‘中子’一词的任何武器，例如中子爆裂枪、中子手雷发射器等等。每当友方胡蜂尖翼特工移动或使用飞行时，其中子武器获得穿刺 1 武器规则，直到转折点结束。"
+      }
+    },
+    {
+      "name": {
+        "en": "Fly",
+        "zh": "飞行"
+      },
+      "text": {
+        "en": "The thrumming wings of the Vespids bear them aloft with speed and remarkable agility.\nWhenever a friendly VESPID STINGWING operative performs an action in which it moves, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point – in other words it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.",
+        "zh": "胡蜂族嗡鸣振动的双翼将它们托举在空中，使它们兼具速度与非凡的敏捷。\n每当友方胡蜂尖翼特工执行一项会使其移动的行动时，它可以飞行。若它这样做，则不要移动它。改为将其从杀戮区移除，然后重新布置，使其完全位于距其原始位置水平距离不超过其移动属性值（若该行动是冲刺，则为 3\"）的范围内（在使用近距离战斗规则的杀戮区，例如杀戮区：墓穴世界，该距离不能越过或穿过墙体地形来测量，且该特工不能布置在访问点的另一侧——换句话说，它不能通过打开的舱门飞行）。注意，它在执行冲锋行动时不会获得额外距离。它必须布置在能够放置它的位置，并且除非该行动是冲锋行动，否则不能布置在敌方特工的控制范围内。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "HARDENED EXOSKELETON",
+          "zh": "坚硬外骨骼"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting or retaliating, Normal Dmg of 4 or more inflicts 1 less damage on it.",
+          "zh": "每当友方胡蜂尖翼特工（不包括照管无人机）进行近战或反击时，普通伤害值为 4 或以上的攻击对其造成的伤害减少 1。"
+        },
+        "fluff": {
+          "en": "Natural exoskeletal chitin armours the Vespids, giving them an insectile resilience against all but the most grievous blows.",
+          "zh": "天然的几丁质外骨骼为胡蜂族提供护甲，使它们拥有昆虫般的韧性，能够抵御除最惨重打击之外的一切攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "AERIAL AGILITY",
+          "zh": "灵敏飞行"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly VESPID STINGWING operative while counteracting or interrupting, or during an activation in which that shooting operative moved or was set up, roll one D6 whenever an attack dice would inflict Normal Dmg: on a 5+, ignore that inflicted damage. You cannot ignore more than one attack dice per Shoot action sequence this way.",
+          "zh": "每当一名特工在反制或打断时，或在该射击特工曾移动或被布置的激活中，射击一名友方胡蜂尖翼特工时，若一颗攻击骰将造成普通伤害，则掷一颗 D6：掷出 5+ 时，忽略该次造成的伤害。你不能以此方式在每个射击行动序列中忽略超过一颗攻击骰。"
+        },
+        "fluff": {
+          "en": "Vespids jink and weave through the air, following unpredictable flight paths that confound foes who have not had time to line up clean shots.",
+          "zh": "胡蜂族在空中闪转腾挪，沿着难以预测的飞行轨迹穿梭，让来不及从容瞄准射击的敌人晕头转向。"
+        }
+      },
+      {
+        "name": {
+          "en": "AIRBORNE PREDATORS",
+          "zh": "空中掠食者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative moves or uses FLY during its activation, its weapons have the Balanced weapon rule until the end of that activation.",
+          "zh": "每当友方胡蜂尖翼特工在其激活期间移动或使用飞行时，其武器具有平衡武器规则，直至该次激活结束。"
+        },
+        "fluff": {
+          "en": "Hard-wired instincts see the Vespids pounce upon their victims from on high, striking with lethal predatory intent.",
+          "zh": "根深蒂固的本能驱使胡蜂从高空扑向受害者，以致命的掠食意图发动攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "STING",
+          "zh": "蜇刺"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Improve the Hit stat of friendly VESPID STINGWING operatives’ claws by 1, and those weapons have the Lethal 5+ and Shock weapon rules.",
+          "zh": "将友方胡蜂尖翼特工的利爪命中值提高1，且这些武器具有致命5+和震荡武器规则。"
+        },
+        "fluff": {
+          "en": "The bayonet-like stingers that jut from the Vespids’ abdomens can be employed as weapons, their vicious barbs piercing plate armour and driving deep into their victims’ bodies.",
+          "zh": "胡蜂腹部突出的刺刀般蜇针可用作武器，其凶残的倒钩能刺穿板甲，深深扎入受害者的身体。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "OCELLI",
+          "zh": "复眼"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly VESPID STINGWING operative performs the Shoot action during an activation in which it’s used FLY. Until the end of that action, it gains all benefits from the first and second main features of Vantage terrain. When determining the height difference between operatives for Vantage terrain rules, treat that friendly operative as being 3\" higher than it currently is (but not when determining the distance for Communion).",
+          "zh": "当友方胡蜂尖翼特工在一次已使用飞行的激活期间执行射击行动时，使用此交战计谋。直至该行动结束，它获得制高点地形的第一项和第二项主要特征带来的所有益处。在为制高点地形规则确定特工之间的高度差时，将该己方特工视为比其当前高度高3\"（但在确定交融的距离时除外）。"
+        },
+        "fluff": {
+          "en": "The multispectral eyesight and esoteric sensory acuity of the Vespids are equal to any scanning technologies. As they sweep over the battlefield, they easily pick out even the most well-concealed enemies.",
+          "zh": "胡蜂的多光谱视觉和玄妙敏锐的感知力堪比任何扫描技术。当它们扫视战场时，连藏得最隐蔽的敌人也能被轻易辨认出来。"
+        }
+      },
+      {
+        "name": {
+          "en": "DARTING FLIGHT",
+          "zh": "窜动飞行"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly VESPID STINGWING operative performs the Reposition action. Until the end of that action, it can move an additional D3\", or be set up an additional D3\" away if it uses FLY. In either case, it cannot perform Shoot or Fight actions for the rest of the turning point.",
+          "zh": "当友方胡蜂尖翼特工执行转移行动时，使用此交战计谋。直至该行动结束，它可以额外移动 D3\"，或者，若它使用飞行，则可以被设置在再远 D3\" 的位置。无论哪种情况，在本转折点余下的时间内，它都不能执行射击或近战行动。"
+        },
+        "fluff": {
+          "en": "Vespids are capable of tremendous airborne speed, allowing them to rapidly reposition during a firefight.",
+          "zh": "胡蜂在空中拥有惊人的速度，使它们能在交火中快速转移。"
+        }
+      },
+      {
+        "name": {
+          "en": "NEUTRON OVERLOAD",
+          "zh": "中子过载"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you resolve a critical success for a friendly VESPID STINGWING operative that’s shooting with a neutron weapon during an activation in which it’s moved or used FLY. If the target is within 4\" of it, inflict D3 additional damage.",
+          "zh": "当友方胡蜂尖翼特工在一次已移动或使用飞行的激活期间用中子武器射击，而你为其结算出关键成功时，使用此交战计谋。若目标距其 4\" 以内，造成额外 D3 点伤害。"
+        },
+        "fluff": {
+          "en": "Augmented in some ineffable fashion by the rapid wing beats of the Vespids, their neutron weaponry can unleash horrific point-blank energy blasts.",
+          "zh": "胡蜂快速的振翅以某种难以言喻的方式增强了它们的中子武器，使其能释放可怕的近距离能量爆发。"
+        }
+      },
+      {
+        "name": {
+          "en": "VICIOUS VENOM",
+          "zh": "致命毒液"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting and you strike with a critical success. Inflict D3 additional damage.",
+          "zh": "当友方胡蜂尖翼特工（不包括照管无人机）正在进行近战，且你以关键成功出击时，使用此交战计谋。造成额外 D3 点伤害。"
+        },
+        "fluff": {
+          "en": "Many Strains of Vespid produce various neurotoxins and inflammatory agents from their abdominal stingers, which can reduce victims to convulsing wrecks or anaphylactically bloat their flesh to bursting point.",
+          "zh": "胡蜂的许多种系会通过腹部蜇针产生多种神经毒素和炎症因子，这些物质能使受害者沦为抽搐的残躯，或使其皮肉因过敏反应肿胀到几乎爆裂。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "NEUROSTIMULANT",
+          "zh": "神经刺激素"
+        },
+        "text": {
+          "en": "In the Ready step of each Strategy phase, when determining how many Communion points to gain, you can roll two D3 and select one D3 to use.",
+          "zh": "在每个战略阶段的就绪步骤中，当确定将获得多少交融点数时，你可以掷两个 D3，并选择其中一个 D3 使用。"
+        },
+        "fluff": {
+          "en": "Dispensed from ampoules within the Vespid’s armour, this chemical cocktail is intended to aid the clarity of communion and ensure discipline is maintained during battle.",
+          "zh": "这种化学合剂由胡蜂盔甲内的安瓿配发，旨在提升交融的清晰度，并确保在战斗期间保持纪律。"
+        }
+      },
+      {
+        "name": {
+          "en": "CONVERGENCE STIMULANT",
+          "zh": "交融刺激素"
+        },
+        "text": {
+          "en": "Once per turning point, a friendly VESPID STINGWING operative can perform the Pick Up Marker or a mission action without you spending a Communion point.",
+          "zh": "每个转折点一次，友方胡蜂尖翼特工可以执行拾取标识或一项任务行动，而无需你花费交融点数。"
+        },
+        "fluff": {
+          "en": "This substance, dispensed only in extreme cases and at the Shas’ui’s discretion, suppresses the instinctual responses of the Vespids to aid in mission focus under extreme stress.",
+          "zh": "这种物质仅在极端情况下由 Shas’ui 酌情配发，可抑制胡蜂的本能反应，帮助它们在极端压力下专注于任务。"
+        }
+      },
+      {
+        "name": {
+          "en": "ACCELERANT STIMULANT",
+          "zh": "加速刺激素"
+        },
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) performs the Charge or Dash action, it can move an additional 1\". If it uses FLY for this action, you can set it back up 1\" further away.",
+          "zh": "每当友方胡蜂尖翼特工（不包括照管无人机）执行冲锋或冲刺行动时，它可以额外移动 1\"。如果它为此行动使用飞行，你可以将其重新设置在再远 1\" 的位置。"
+        },
+        "fluff": {
+          "en": "Though it bears long-term risks of injury or dangerous fatigue, this stimulant sharpens the Vespids’ reactions and lends them haste in the heat of battle.",
+          "zh": "尽管这种刺激素带有受伤或危险疲劳的长期风险，但它能使胡蜂的反应更敏锐，并在战斗最激烈的时候使它们行动更加迅捷。"
+        }
+      },
+      {
+        "name": {
+          "en": "AGGRESSION STIMULANT",
+          "zh": "进攻刺激素"
+        },
+        "text": {
+          "en": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting, its melee weapons have the Ceaseless weapon rule.",
+          "zh": "每当友方胡蜂尖翼特工（不包括照管无人机）进行近战时，其近战武器具有无休武器规则。"
+        },
+        "fluff": {
+          "en": "Should their Vespids look in danger of being overrun, a Shas’ui may risk triggering the release of this highly-addictive mixture of combat stimulants and aggression amplifiers.",
+          "zh": "如果他们的胡蜂看似有被冲垮的危险，Shas’ui 可能会冒险触发释放这种极易成瘾的混合物，其中含有战斗兴奋剂与攻击性增强剂。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Neutron Fragment token",
+        "zh": "中子裂片指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Neutron Fallout marker",
+        "zh": "中子辐射标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Neutron Grenade token",
+        "zh": "中子手雷指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Skytorch marker",
+        "zh": "天炬标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Communion point token",
+        "zh": "交融点数指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

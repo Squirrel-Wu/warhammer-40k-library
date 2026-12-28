@@ -1,0 +1,1030 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "wrecka-krew",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/wrecka-krew",
+    "fetched": "2026-12-28",
+    "sha256_html": "70feda9b16accebd68378b4d5fcffc1bd68d8218fec505b290c7a92974f9d6e8",
+    "html_bytes": 1393414,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Wrecka Krew",
+    "zh": "破坏专队"
+  },
+  "faction": {
+    "en": "Orks",
+    "zh": "欧克蛮人"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "wrecka-krew:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Wrecka Boss Nob",
+        "zh": "破坏头目强蛮人"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "LEADER",
+        "BOSS NOB"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 14,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Rokkit pistol",
+            "zh": "火箭手炮"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\"",
+            "zh": "射程 8\"，爆炸 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Two rokkit pistols (focused)",
+            "zh": "双持火箭手炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Ceaseless",
+            "zh": "射程 8\"，爆炸 1\"，无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Two rokkit pistols (salvo)",
+            "zh": "双持火箭手炮（乱射）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Salvo *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Salvo *",
+            "zh": "射程 8\"，爆炸 1\"，乱射 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Choppa",
+            "zh": "砍刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Smash hammer",
+            "zh": "粉碎锤"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Wrecka Boss",
+            "zh": "破坏头目"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Shoot or Fight action (excluding Guard), you gain 1 Wrecka point.",
+            "zh": "每当该特工执行射击或近战行动（不包括戒备）时，你获得 1 点 Wrecka 点数。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Salvo",
+            "zh": "* 乱射"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both primary targets in an order of your choice, then against all remaining secondary targets in the same manner (roll each sequence separately). Each target (primary and secondary) cannot be shot more than once during the action.",
+            "zh": "选择至多两个不同的有效目标，它们不能位于友方特工的控制范围内。按你选择的顺序，用此武器依次射击这两个主要目标，然后以同样方式射击所有其余的次要目标（每个序列分别掷骰）。在该行动期间，每个目标（主要和次要）不能被射击超过一次。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Wrecka Bomb Squig",
+        "zh": "破坏炸弹跳跳"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BOMB SQUIG"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Explosives",
+            "zh": "爆炸物"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1",
+            "Explosive *"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Limited 1, Explosive *",
+            "zh": "爆炸 1\"，限定 1，爆炸物 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Bite",
+            "zh": "啃咬"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Explosive",
+            "zh": "* 爆炸物"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+            "zh": "该特工位于敌方特工的控制范围内时，可以用此武器执行射击行动。不要选择有效目标。改为：该特工始终是主要目标，且不能拥有掩护或处于遮挡状态。"
+          }
+        },
+        {
+          "name": {
+            "en": "Stoopid",
+            "zh": "愚笨"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Firefight phase, whenever you determine this operative’s order, you cannot select Conceal. This operative cannot perform any actions other than Charge, Dash, Fight, Reposition and Shoot. It cannot use any weapons that aren’t on its datacard.",
+            "zh": "在交战阶段，每当你确定该特工的命令时，你不能选择隐匿命令。该特工不能执行冲锋、冲刺、近战、转移和射击之外的任何行动。它不能使用其数据卡上没有的任何武器。"
+          }
+        },
+        {
+          "name": {
+            "en": "Boom!",
+            "zh": "嘭！"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during a battle in which it hasn’t used its explosives, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with its explosives before it’s removed from the killzone.",
+            "zh": "若此特工在一场战斗中残废，且该场战斗中它尚未使用其爆炸物，则掷一枚 D6，或若你愿意掷两枚 D6。若任一结果为 4+，此特工在被移出杀戮区之前，用其爆炸物执行一次免费的射击行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": "消耗品"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill / elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": "在对手的击杀／清除行动中，此特工会被忽略（当它残废时，以及确定你的起始特工数量时）。若胜利条件或 VP 计分要求特工‘逃离’、‘存活’或被敌方特工造成残废，则此特工也会被忽略（若它逃离／存活／残废，确定必须逃离／存活／残废的特工数量等）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Breaka Boy Demolisha",
+        "zh": "毁灭小子爆破锤手"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "DEMOLISHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tankhammer (bash)",
+            "zh": "坦克锤（重击）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tankhammer (detonate)",
+            "zh": "坦克锤（爆破）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": null,
+          "dmg_crit": null,
+          "damage_raw": "*",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Limited 1",
+            "Detonate *"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Limited 1, Detonate *",
+            "zh": "致命 5+，限定 1，引爆 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reckless Temperament",
+            "zh": "气质鲁莽"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal Dmg of 4 or more inflicts 1 less damage on this operative; if this operative has an Engage order, Critical Dmg of 4 or more also inflicts 1 less damage on this operative.",
+            "zh": "普通伤害达到 4 或以上时，对该特工造成的伤害减少 1；若该特工拥有交战命令，则关键伤害达到 4 或以上时，对该特工造成的伤害也减少 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Detonate",
+            "zh": "* 引爆"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time you would inflict damage on an enemy operative with this weapon profile during the battle, inflict D6+6 damage on that enemy operative and each other operative within its control range if it’s a normal success, or 2D6+6 damage if it’s a critical success (roll separately for each). Then the action ends and you gain 1 Wrecka point, plus 1 for each operative that was incapacitated during that action. Damage from this weapon rule cannot be ignored or reduced.",
+            "zh": "在战斗中，当你首次用此武器配置对一名敌方特工造成伤害时，若这是一次普通成功，则对该敌方特工及其控制范围内的每名其他特工造成 D6+6 伤害；若这是一次关键成功，则造成 2D6+6 伤害（对每个目标分别掷骰）。然后该行动结束，你获得 1 点 Wrecka 点数，该行动期间每有一名特工残废，便再获得 1 点。此武器规则造成的伤害不能被忽略或减少。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Breaka Boy Fighter",
+        "zh": "毁灭小子斗士"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "FIGHTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Smash hammer",
+            "zh": "粉碎锤"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Break Stuff",
+            "zh": "破拆工具"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select a terrain feature within this operative’s control range. If it’s an equipment terrain feature, remove it. Otherwise, place one of your Breach markers within this operative’s control range as close as possible to that terrain feature. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+            "zh": "选择此特工的控制范围内的一处地形模型。若它是装备地形模型，则将其移除。否则，将一个你的破拆标识放置在此特工的控制范围内，尽可能靠近该地形模型。每当一名特工位于该标识 1\" 范围内时，它将该地形模型中厚度不超过 1\" 的部分视为可穿越地形。若此特工位于敌方特工的控制范围内，或其控制范围内没有地形模型，则不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Breaka Boy Krusha",
+        "zh": "毁灭小子粉碎者"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "KRUSHA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Knucklebustas",
+            "zh": "粉碎拳套"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock",
+            "Smash *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock, Smash *",
+            "zh": "残暴，震荡，粉碎 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Smash",
+            "zh": "* 粉碎"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever you strike, you can move the enemy operative in a straight line increment of up to 1\". If you do, it must end the move further away from this operative and in a location it can be placed. Then move this operative in a straight line increment of up to 1\", but it must end that move within that enemy operative’s control range (if either isn’t possible, you cannot move them).",
+            "zh": "每当你出击时，你可以让该敌方特工沿直线移动一段至多 1\" 的距离。若你如此做，它必须结束在距离此特工更远处，且位于能够将其放置的位置。然后让此特工沿直线移动一段至多 1\" 的距离，但该次移动必须结束在该敌方特工的控制范围内（若其中任一移动无法实现，则你不能移动它们）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Armoured Up",
+            "zh": "身披重甲"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+            "zh": "每当一名敌方特工射击此特工，或此特工进行近战或还击时，你的对手不能将小于6的攻击骰结果保留为暴击成功（例如因致命、撕裂或严重武器规则所致）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Tankbusta Gunner",
+        "zh": "坦克破坏者炮手"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "TANKBUSTA",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "’Eavy rokkit launcha",
+            "zh": "重型火箭发射器"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Heavy (Dash only)"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Heavy (Dash only)",
+            "zh": "爆炸 1\"，重型(仅限冲刺)"
+          }
+        },
+        {
+          "name": {
+            "en": "Rokkit launcha",
+            "zh": "火箭发射器"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Blast 1\"",
+            "zh": "爆炸 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Kompetitive Streak",
+            "zh": "竞相发射"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per Shoot action, if this operative shoots an enemy operative that another friendly operative has already shot during this turning point, you gain 1 Wrecka point. Determine this when you select a valid target, but you can include any secondary targets when doing so (e.g. from the Blast weapon rule).",
+            "zh": "每个射击行动限一次，若此特工射击了一名在本转折点内已被另一名己方特工射击过的敌方特工，你获得1点 Wrecka 点数。你在选择有效目标时确定这一点，但此时你可以包含任意次要目标（例如来自爆炸武器规则）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrecka-krew:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Tankbusta Rokkiteer",
+        "zh": "坦克破坏者火箭手"
+      },
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "TANKBUSTA",
+        "ROKKITEER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulsa rokkit",
+            "zh": "脉冲飞弹"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": null,
+          "dmg_crit": null,
+          "damage_raw": "-",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Pulsa *"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Limited 1, Pulsa *",
+            "zh": "重型(仅限转移)，限量 1，脉冲 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Rokkit launcha",
+            "zh": "火箭发射器"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Blast 1\"",
+            "zh": "爆炸 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Rokkit rack",
+            "zh": "火箭挂架"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Reposition only), Limited 1, Relentless",
+            "zh": "爆炸 2\"，重型(仅限转移)，限量 1，毫不留情"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Pulsa",
+            "zh": "* 脉冲"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Don’t select a valid target. Instead, place your Pulsa marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. That marker gains 1 Pulsa point, then roll attack dice: it gains 1 additional Pulsa point for each success (to a maximum of 3 additional points). Separately inflict D3 damage on each operative wholly within x\" of that marker, where x is that marker’s Pulsa points. Then the action ends.",
+            "zh": "不要选择有效目标。改为放置你的脉冲标记，使其对此特工可见，或将其放在某个对此特工可见的地形模型的制高点地形上。该标记获得1点脉冲点数，然后掷攻击骰：每有一个成功，它便额外获得1点脉冲点数（额外点数最多为3点）。分别对完全位于该标记 x\" 内的每名特工造成 D3 点伤害，其中 x 为该标记的脉冲点数。然后该行动结束。"
+          }
+        },
+        {
+          "name": {
+            "en": "Shokkwave",
+            "zh": "冲击波"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is within x\" of your Pulsa marker (see left), subtract 2\" from its Move stat and worsen the Hit stat of its weapons by 1. This is cumulative with being injured. X is that marker’s Pulsa points. In the Ready step of each Strategy phase, subtract 1 from your Pulsa marker’s points. If a Pulsa marker ever has 0 points, remove it.",
+            "zh": "每当有一名特工位于你的脉冲标记 x\" 范围内（见左侧）时，其移动属性减少 2\"，且其武器的命中属性恶化1。此效果与受创状态累积。X 为该标记的脉冲点数。在每个战略阶段的就绪步骤中，你的脉冲标记点数减少1。若某个脉冲标记的点数变为0，则移除它。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Wrecka Rampage",
+        "zh": "狂暴破坏"
+      },
+      "text": {
+        "en": "The sound of explosions, the acrid stench of smoke and the screams of battle drive Wrecka Krews forwards to ever more destructive acts.\nWhenever a friendly WRECKA KREW operative is shooting, fighting or retaliating, in the Roll Attack Dice step:\n- For each attack dice result of 6 you retain, you gain one Wrecka point.\n- You can spend up to 2 of your Wrecka points (unless it’s a BOMB SQUIG, then you cannot spend any). For each point you spend this way, retain one of your fails as a normal success instead of discarding it.\nYou cannot have more than 6 Wrecka points at once. You can gain and spend Wrecka points during the same action and can do so in an order of your choice, unless you started the action with 6, in which case you can only spend them.",
+        "zh": "爆炸的巨响、烟雾刺鼻的恶臭与战斗中的尖叫声驱使破坏专队向前，做出愈发具毁灭性的行径。\n每当友方破坏专队特工在射击、近战或反击时，在掷攻击骰步骤中：\n- 每当你保留一个结果为 6 的攻击骰，便获得一点破坏点。\n- 你可以至多花费 2 点自己的破坏点（除非它是炸弹跳跳，此时你不能花费任何破坏点）。你每以此法花费一点，就将你的一枚失败骰保留为普通成功，而不是将其弃置。\n你一次拥有的破坏点不能超过 6 点。你可以在同一行动中获取和花费破坏点，并按你选择的顺序进行，除非你在该行动开始时拥有 6 点，此时你只能花费它们。"
+      }
+    },
+    {
+      "name": {
+        "en": "Tanked Up",
+        "zh": "泵入活力"
+      },
+      "text": {
+        "en": "Wrecka Krews are empowered by the thrill of explosive combat, lending them fresh impetus as they undertake their murderous rampages.\nThe first time a friendly WRECKA KREW operative (excluding BOMB SQUIG) that has an Engage order performs either the Charge, Shoot or Fight action (excluding Guard) during each of its activations / counteractions, add 1 to its APL stat until the start of its next activation.",
+        "zh": "爆炸性战斗带来的快感赋予了破坏专队力量，在他们展开凶残的狂暴行径时为他们注入新的冲劲。\n每当一名拥有交战命令的友方破坏专队特工（不含炸弹跳跳）在其每次激活／反制行动期间首次执行冲锋、射击或近战行动（不含戒备）中的任一项时，将其行动点数上限属性增加 1，直到其下次激活开始。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "WAAAGH!",
+          "zh": "WAAAGH!"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly WRECKA KREW operatives’ melee weapons have the Balanced weapon rule.",
+          "zh": "友方破坏专队特工的近战武器具有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "When the Wrecka Krew’s violent rampage reaches its crescendo, a rage overcomes them. They bellow the infamous Ork battle cry as they set upon their enemies with hammer and fist.",
+          "zh": "当破坏专队的血腥狂暴达到高潮时，怒火攫住了他们。他们咆哮着发出欧克蛮人那臭名昭著的战斗呐喊，举起锤子与拳头扑向敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "DESTRUCTION",
+          "zh": "毁灭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly WRECKA KREW operatives’ ranged weapons have the Saturate weapon rule.",
+          "zh": "友方破坏专队特工的远程武器具有集中武器规则。"
+        },
+        "fluff": {
+          "en": "If an enemy takes cover, this just provides Wrecka Krews with the opportunity to blow more stuff up.",
+          "zh": "如果敌人躲进掩护，这只会给破坏专队提供炸毁更多东西的机会。"
+        }
+      },
+      {
+        "name": {
+          "en": "TUFF GITZ",
+          "zh": "结实小子"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly WRECKA KREW operative that has an Engage order, you can re-roll one of your defence dice.",
+          "zh": "每当一名特工射击一名拥有交战命令的友方破坏专队特工时，你可以重掷你的一枚防御骰。"
+        },
+        "fluff": {
+          "en": "Wrecka Krews don’t have time for mukkin’ about. They’ll gladly take a hit if it means they get to land a few of their own.",
+          "zh": "破坏专队可没工夫磨磨蹭蹭。只要能让自己也打中几下，他们很乐意挨上一击。"
+        }
+      },
+      {
+        "name": {
+          "en": "AMPED UP",
+          "zh": "兴奋不止"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly WRECKA KREW operative that has an Engage order can immediately regain up to D3+1 lost wounds (roll separately for each).",
+          "zh": "每名拥有交战命令的友方破坏专队特工可以立即恢复至多 D3+1 点已失去的伤口（每名分别掷骰）。"
+        },
+        "fluff": {
+          "en": "Orks thrive in the chaos and cacophony of battle. The greater the explosions and destruction around them, the more their adrenaline kicks in. When whipped up into such a fury, they can fight on through injuries that would ordinarily lay them low.",
+          "zh": "欧克蛮人在战斗的混乱与喧嚣中如鱼得水。周围的爆炸与毁灭越猛烈，他们体内的肾上腺素就越是上涌。当被激到如此狂暴时，他们能够顶着通常会使他们倒下的伤痛继续战斗。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "JUST A SCRATCH",
+          "zh": "擦伤罢了"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this fire fight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.",
+          "zh": "当一枚攻击骰对一名友方破坏专队特工（不含炸弹跳跳）造成普通伤害时，使用此交战计谋。忽略该次造成的伤害。"
+        },
+        "fluff": {
+          "en": "Orks have a remarkable ability to shrug off grievous damage that would incapacitate most other creatures.",
+          "zh": "欧克蛮人拥有惊人的能力，能对足以令大多数其他生物失去战斗力的严重伤害不以为意。"
+        }
+      },
+      {
+        "name": {
+          "en": "PROPPA SCRAP",
+          "zh": "热爱废料"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly BREAKA BOY or BOSS NOB operative’s activation. During that activation, that operative can perform two FIGHT actions.",
+          "zh": "在友方毁灭小子或头目强蛮人特工的激活期间，使用此交战计谋。在该次激活期间，该特工可以执行两次近战行动。"
+        },
+        "fluff": {
+          "en": "Orks like nothing better than a good scrap. With fist or hammer, they seek to demonstrate that might is right.",
+          "zh": "欧克蛮人最喜欢的莫过于一场痛快的打斗。无论是用拳头还是锤子，他们都力图证明强权即公理。"
+        }
+      },
+      {
+        "name": {
+          "en": "DEMOLITION JOB",
+          "zh": "爆破工作"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after a friendly WRECKA KREW operative performs the Shoot or Fight action, just before incapacitated operatives are removed (if any). Place one of your Demolition markers within the target’s control range (if it’s using a Blast weapon, the primary target). Whenever a friendly WRECKA KREW operative (excluding BOMB SQUIG) is shooting against, fighting against or retaliating against an operative that’s within 3\" of that marker, you can spend a Wrecka point for free (even if you have none). In the Ready step of the next Strategy phase, remove that marker.",
+          "zh": "在一名友方破坏专队特工执行射击或近战行动后、残废的特工（若有）被移除之前，使用此交战计谋。将你的一个爆破标识放置在目标的控制范围内（若其使用的是爆炸武器，则为主要目标）。每当一名友方破坏专队特工（不含炸弹跳跳）对一名位于该标识 3\" 以内的特工进行射击、近战或反击时，你可以免费花费一点破坏点（即使你没有破坏点）。在下一个战略阶段的就绪步骤中，移除该标识。"
+        },
+        "fluff": {
+          "en": "Should a prime target present itself, the Wrecka Krew will unleash their combined destructive might, demolishing anything in the vicinity.",
+          "zh": "一旦绝佳目标出现，破坏专队便会释放他们联合的毁灭之力，将附近的一切尽数摧毁。"
+        }
+      },
+      {
+        "name": {
+          "en": "KABOOM!",
+          "zh": "咔嘭！"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly WRECKA KREW operative performs the Shoot action and a weapon with the Blast weapon rule is selected. Until the end of that action, add 1\" to that weapon’s Blast and it has the Severe weapon rule when shooting the primary target. You cannot use this ploy and the Drill Rokkits rule during the same action. Note that Severe doesn’t generate a Wrecka point (as it’s not a 6).",
+          "zh": "当一名友方破坏专队特工执行射击行动并选择了一把具有爆炸武器规则的武器时，使用此交战计谋。直到该行动结束为止，该武器的爆炸值增加 1\"，且其在射击主要目标时具有严重武器规则。你不能在同一行动期间同时使用此计谋和钻头火箭规则。请注意，严重不会产生破坏点（因为它不是 6）。"
+        },
+        "fluff": {
+          "en": "The more intense the dakka and the louder the boom of explosions, the more satisfying the carnage!",
+          "zh": "枪声越密集，爆炸的轰鸣越响亮，这场屠杀就越令人痛快！"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "DRILL ROKKITS",
+          "zh": "钻头火箭"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly WRECKA KREW operative is performing the Shoot action and you select a rokkit launcha or ’eavy rokkit launcha, you can use this rule. If you do, until the end of that action, that weapon loses the Blast weapon rule but has the Piercing 1 weapon rule.",
+          "zh": "每个转折点一次，当一名友方破坏专队特工执行射击行动，且你选择火箭发射器或重型火箭发射器时，你可以使用此规则。若你如此做，直到该行动结束前，该武器失去爆炸武器规则，但获得穿刺 1 武器规则。"
+        },
+        "fluff": {
+          "en": "Mek ingenuity knows few bounds. Drill rokkits are designed to strike a target and bore through thick armour before exploding.",
+          "zh": "机械小子的巧思几乎没有边界。钻头火箭的设计旨在出击目标，并先钻透厚重装甲再爆炸。"
+        }
+      },
+      {
+        "name": {
+          "en": "ENGINE OIL",
+          "zh": "机油"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly WRECKA KREW operative (excluding BOMB SQUIG) is activated, you can use this rule. If you do, until the end of that activation, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+          "zh": "每个转折点一次，当一名友方破坏专队特工（不包括炸弹跳跳）被激活时，你可以使用此规则。若你如此做，直到该次激活结束前，你可以忽略该特工因受创而产生的任何属性变化（包括其武器的属性）。"
+        },
+        "fluff": {
+          "en": "Wrecka Krews are known to ingest the oils of vehicles they have destroyed. The intoxicating fluid bolsters their natural resilience.",
+          "zh": "破坏专队以吞食被其摧毁的载具机油而闻名。这种令人陶醉的液体增强了他们天生的恢复力。"
+        }
+      },
+      {
+        "name": {
+          "en": "EXTRA ARMOUR",
+          "zh": "附加装甲"
+        },
+        "text": {
+          "en": "Subtract 1\" from the Move stat of friendly WRECKA KREW operatives and improve their Save stat by 1. This excludes BOMB SQUIG operatives and isn’t cumulative with the Protective rule of a Portable Barricade from universal equipment.",
+          "zh": "友方破坏专队特工的移动属性减 1\"，其豁免属性提高 1。这不包括炸弹跳跳特工，且不与通用装备中可移动掩体的保护规则叠加。"
+        },
+        "fluff": {
+          "en": "Scrap metal Ork armour may appear haphazard, but it is no less effective for its simple construction.",
+          "zh": "废金属打造的欧克蛮人装甲或许看似杂乱无章，但尽管结构简单，其效力却毫不逊色。"
+        }
+      },
+      {
+        "name": {
+          "en": "GLYPHS",
+          "zh": "符号"
+        },
+        "text": {
+          "en": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka point s.",
+          "zh": "当选择这件装备时，还要选择 WAAAGH! 或毁灭战略计谋。在战斗中首次使用该计谋时，它花费你 0CP；此后每当你使用它时，若你拥有任意 Wrecka 点数，则它花费你 0CP。"
+        },
+        "fluff": {
+          "en": "Back-banners, crude markings and glyph-scrawled armour proudly display the Wrecka Krew’s favoured method of destruction.",
+          "zh": "背旗、粗糙的标记和涂满符号的装甲，自豪地展示着破坏专队钟爱的毁灭方式。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Wrecka Points (Values 1 & 2)",
+        "zh": "破坏点（数值 1 和 2）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tankhammer token",
+        "zh": "坦克锤指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rokkit Rack token",
+        "zh": "火箭挂架指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulsa Rokkit token",
+        "zh": "脉冲飞弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulsa Point token",
+        "zh": "脉冲点指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulsa marker",
+        "zh": "脉冲标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Explosives token",
+        "zh": "爆炸物指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Engine oil",
+        "zh": "机油"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Drill Rokkits token",
+        "zh": "钻头火箭指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Demolition marker",
+        "zh": "爆破标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Breach marker",
+        "zh": "破拆标识"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "完整性: Breaka Boy Demolisha 武器 Tankhammer (detonate) 字段 dmg_normal 为 null (damage_raw=*)",
+    "完整性: Breaka Boy Demolisha 武器 Tankhammer (detonate) 字段 dmg_crit 为 null (damage_raw=*)",
+    "完整性: Tankbusta Rokkiteer 武器 Pulsa rokkit 字段 dmg_normal 为 null (damage_raw=-)",
+    "完整性: Tankbusta Rokkiteer 武器 Pulsa rokkit 字段 dmg_crit 为 null (damage_raw=-)",
+    "解析器备注: 武器 Choppa rulesFallback=true",
+    "解析器备注: 武器 Bite rulesFallback=true",
+    "解析器备注: 武器 Tankhammer (bash) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

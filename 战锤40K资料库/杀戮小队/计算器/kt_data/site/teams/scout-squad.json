@@ -1,0 +1,1108 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "scout-squad",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/scout-squad",
+    "fetched": "2026-12-28",
+    "sha256_html": "c14828623d6183906bc612523fca48ca62e05a517355c7da1105e591747127d1",
+    "html_bytes": 1388605,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Scout Squad",
+    "zh": "侦察小队"
+  },
+  "faction": {
+    "en": "Space Marines",
+    "zh": "星际战士"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "bheta-decima",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "scout-squad:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Scout Sergeant",
+        "zh": "侦察兵军士"
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "SERGEANT"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 11,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Astartes shotgun",
+            "zh": "阿斯塔特霰弹枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": "爆矢枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Guidance and Experience",
+            "zh": "指引与历练"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, you can select one other friendly SCOUT SQUAD operative in the killzone. Until the end of that operative’s next activation, add 1 to its APL stat.",
+            "zh": "在此特工每次激活期间一次，你可以选择杀戮区内的另一名己方侦察小队特工。直到该特工下一次激活结束，其行动点数上限增加 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "Astartes",
+            "zh": "阿斯塔特"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "During this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, an Astartes shotgun, bolt pistol or boltgun must be selected for at least one of them. This operative can counteract regardless of its order.",
+            "zh": "在此特工激活期间，其可以执行两次射击行动或两次近战行动。如果是两次射击行动，则其中至少一次必须选择阿斯塔特霰弹枪、爆矢手枪或爆矢枪。无论其命令为何，此特工都可以反应。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Scout Heavy Gunner",
+        "zh": "侦察兵重炮手"
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (focused)",
+            "zh": "重型爆矢枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1",
+            "zh": "重型(仅限冲刺)，关键穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy bolter (sweeping)",
+            "zh": "重型爆矢枪（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing Crits 1, Torrent 1\"",
+            "zh": "重型(仅限冲刺)，关键穿刺 1，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Missile launcher (frag)",
+            "zh": "导弹发射器（破片）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Dash only)"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Heavy (Dash only)",
+            "zh": "爆炸 2\"，重型(仅限冲刺)"
+          }
+        },
+        {
+          "name": {
+            "en": "Missile launcher (krak)",
+            "zh": "导弹发射器（穿甲）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Piercing 1",
+            "zh": "重型(仅限冲刺)，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Heavy Weapon Bipod",
+            "zh": "重武器脚架"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Ambush strategy ploy), it has the Relentless weapon rule instead. Note that this operative isn’t restricted from moving after shooting.",
+            "zh": "每当此特工使用其数据卡上的武器射击时，若它在本次激活期间未移动，或若这是一次反制，则该武器拥有无休武器规则；若该武器已拥有该武器规则（即来自伏击战略计谋），则改为拥有毫不留情武器规则。注意，此特工在射击后移动不受限制。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Scout Hunter",
+        "zh": "侦察兵猎手"
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HUNTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": "格斗刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grapnel Launcher",
+            "zh": "抓钩发射器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+            "zh": "每当此特工向上攀爬时，你可以将垂直距离视为 2\"（无论该特工实际垂直移动了多远）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Grapnel Assault",
+            "zh": "抓钩突袭"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Charge action during its activation, if it climbs, drops, jumps or its base moves underneath Vantage terrain during that action, its melee weapons have the Lethal 3+ weapon rule until the end of that activation.",
+            "zh": "每当此特工在其激活期间执行冲锋行动时，若其在该行动期间攀爬、跳下、跳跃，或其底座移动到制高点地形下方，则直到该次激活结束，其近战武器拥有致命 3+ 武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Scout Sniper",
+        "zh": "侦察兵狙击手"
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "SNIPER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy (Dash only)",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy (Dash only), Silent",
+            "zh": "毁灭 3，重型(仅限冲刺)，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Camo Cloak",
+            "zh": "迷彩斗篷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+            "zh": "每当一名特工射击本特工时：忽略集中武器规则。若你可以保留任意掩护豁免，你可以额外保留一个掩护豁免，或改为将一个掩护豁免保留为关键成功。此效果不与制高点地形提供的改良掩护豁免累计。"
+          }
+        },
+        {
+          "name": {
+            "en": "OPTICS",
+            "zh": "瞄准"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到本特工下次激活开始前，每当其射击时，敌方特工不能被遮挡。本特工不能在敌方特工的控制范围内执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Scout Tracker",
+        "zh": "侦察兵追踪者"
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "TRACKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": "爆矢枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "TRACK ENEMY",
+            "zh": "追踪敌人"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative within 8\" of this operative. Until the end of the turning point, whenever a friendly SCOUT SQUAD operative is shooting that enemy operative, that friendly operative’s ranged weapons have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "在本特工 8\" 范围内选择一名敌方特工。直到转折点结束，每当一名侦察小队的己方特工射击该敌方特工时，该己方特工的远程武器拥有追踪轻型武器规则。本特工不能在敌方特工的控制范围内执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "AUSPEX SCAN",
+            "zh": "占卜仪扫描"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly SCOUT SQUAD operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is a SNIPER that’s currently benefitting from the effects of its Optics action, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到本特工下次激活开始前，或直到其残废为止（以先发生者为准），每当一名侦察小队的己方特工射击位于本特工 8\" 范围内的一名敌方特工时，该敌方特工不能被遮挡；如果该己方特工是一名当前正受益于其瞄准行动效果的狙击手，其远程武器还拥有追踪轻型武器规则。本特工不能在敌方特工的控制范围内执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scout-squad:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Scout Warrior",
+        "zh": "侦察兵战士"
+      },
+      "keywords": [
+        "SCOUT SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 10,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Astartes shotgun",
+            "zh": "阿斯塔特霰弹枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Boltgun",
+            "zh": "爆矢枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat blade",
+            "zh": "格斗刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Equipment",
+            "zh": "多功能装备"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per turning point: One friendly SCOUT SQUAD WARRIOR operative can perform the Smoke Grenade action. One friendly SCOUT SQUAD WARRIOR operative can perform the Stun Grenade action. The rules for these actions are found in universal equipment. Performing these actions using this rule doesn’t count towards their action limits (i.e. if you also select those grenades from equipment).",
+            "zh": "每个转折点，你可以各执行一次以下各项：一名己方侦察小队战士特工可以执行烟雾手雷行动。一名己方侦察小队战士特工可以执行震荡手雷行动。这些行动的规则见通用装备。使用此规则执行这些行动不计入其行动上限（即，即使你也从装备中选择了这些手雷）。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Forward Scouting",
+        "zh": "侦查前锋"
+      },
+      "text": {
+        "en": "Central to the role of Space Marine Scouts is ranging ahead of the strike force they are attached to, spending extensive periods laying traps for the foe, harassing enemy patrols, gathering intelligence and reconnoitring the ground in preparation for the Chapter’s assault force.\nAt the end of the Set Up Operatives step, you can select and resolve up to six Forward Scouting options. Each option has a number in brackets, which is the maximum number of times you can select and resolve it for the battle. For example, your six selections could be Reposition (2), Trip Alarm (2), Booby Trap (1) and Diversion (1). If both players have this rule, alternate resolving selection by selection, starting with the player with initiative.",
+        "zh": "星际战士侦察兵职责的核心，是随所配属的打击部队出击，走在部队前方，花大量时间为敌人布设陷阱、袭扰敌方巡逻队、收集情报并侦察地形，为战团的突击部队做准备。\n在部署特工步骤结束时，你可以选择并结算最多六项侦查前锋选项。每个选项的括号中都有一个数字，它表示你在战斗中可以选择并结算该选项的最大次数。例如，你的六次选择可以是转移（2）、绊索警报（2）、饵雷陷阱（1）和分散注意（1）。如果双方玩家都有此规则，则从拥有先手权的玩家开始，逐项交替结算。"
+      }
+    },
+    {
+      "name": {
+        "en": "Redeploy (1)",
+        "zh": "重新部署（1）"
+      },
+      "text": {
+        "en": "Change the set up of one third of your operatives (rounding up).",
+        "zh": "改变你三分之一特工的部署（向上取整）。"
+      }
+    },
+    {
+      "name": {
+        "en": "Reposition (2)",
+        "zh": "转移（2）"
+      },
+      "text": {
+        "en": "Perform a free Reposition action with one friendly operative that’s wholly within your drop zone. It must end that move wholly within 3\" of your drop zone.",
+        "zh": "让一名完全位于你的降落区内的己方特工执行一次免费的转移行动。该特工结束该次移动时，必须完全位于你的降落区 3\" 范围内。"
+      }
+    },
+    {
+      "name": {
+        "en": "Trip Alarm (2)",
+        "zh": "绊索警报（2）"
+      },
+      "text": {
+        "en": "Place one of your Trip Alarm markers more than 6\" from your opponent’s drop zone. During the first and second turning point, whenever a friendly SCOUT SQUAD operative is shooting an enemy operative that’s within 2\" of that marker, that friendly operative’s ranged weapons have the Seek weapon rule. In the Ready step of the third Strategy phase, remove that marker.",
+        "zh": "将你的一枚绊索警报标识放置在距离对手的降落区超过 6\" 的位置。在第一和第二个转折点期间，每当一名己方侦察小队特工射击一名位于该标识 2\" 范围内的敌方特工时，该己方特工的远程武器具有追踪武器规则。在第三个战略阶段的就绪步骤中，移除该标识。"
+      }
+    },
+    {
+      "name": {
+        "en": "Booby Trap (1)",
+        "zh": "饵雷陷阱（1）"
+      },
+      "text": {
+        "en": "Place one of your Booby Trap markers more than 6\" from your opponent’s drop zone and more than 2\" from other markers, access points and Accessible terrain. The first time your Booby Trap marker is within an enemy operative’s control range, remove that marker and inflict 2D3 damage on that operative; if it isn’t incapacitated, end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so.",
+        "zh": "将你的一枚饵雷陷阱标识放置在距离对手的降落区超过 6\"、距离其他标识、出入口和可穿越地形超过 2\" 的位置。当你的饵雷陷阱标识首次位于一名敌方特工的控制范围内时，移除该标识并对该特工造成 2D3 点伤害；如果该特工并未残废，则结束其行动（如果有），即使该行动的效果并未实现。如果该标识无法放置，则将其移动能够放置它所需的最短距离。"
+      }
+    },
+    {
+      "name": {
+        "en": "Tactical Manoeuvre (1)",
+        "zh": "战术移动（1）"
+      },
+      "text": {
+        "en": "Twice per battle STRATEGIC GAMBIT. Select one friendly operative. Until the end of that operative’s next activation, add 1 to its APL stat.",
+        "zh": "每场战斗两次，战略计划。选择一名己方特工。直到该特工的下一次激活结束为止，其行动点数上限属性加 1。"
+      }
+    },
+    {
+      "name": {
+        "en": "Diversion (1)",
+        "zh": "分散注意（1）"
+      },
+      "text": {
+        "en": "Once per battle STRATEGIC GAMBIT. Select one enemy operative within 6\" of a killzone edge. Until the end of that operative’s next activation, subtract 1 from its APL stat.",
+        "zh": "每场战斗一次，战略计划。选择一名位于杀戮区边缘 6\" 范围内的敌方特工。直到该特工的下一次激活结束为止，其行动点数上限属性减 1。"
+      }
+    },
+    {
+      "name": {
+        "en": "Devise Plan (1)",
+        "zh": "制定计划（1）"
+      },
+      "text": {
+        "en": "You gain 1CP.",
+        "zh": "你获得 1CP。"
+      }
+    },
+    {
+      "name": {
+        "en": "Designate Target (1)",
+        "zh": "指定目标（1）"
+      },
+      "text": {
+        "en": "Select one enemy operative to gain one of your Target tokens. Whenever a friendly SCOUT SQUAD operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Target tokens, you can re-roll one of your attack dice.",
+        "zh": "选择一名敌方特工，使其获得你的一枚目标指示物。每当一名己方侦察小队特工对一名拥有你的一枚目标指示物的敌方特工进行射击、近战或反击时，你可以重掷一颗攻击骰。"
+      }
+    },
+    {
+      "name": {
+        "en": "Spy (1)",
+        "zh": "窥察（1）"
+      },
+      "text": {
+        "en": "Approved Ops only. Your opponent must reveal their selected tac op.",
+        "zh": "仅限 Approved Ops。你的对手必须公开其选择的战术行动。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "GUERRILLA ENGAGEMENT",
+          "zh": "游击交战"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly SCOUT SQUAD operative, if that friendly operative is in cover and more than 6\" from enemy operatives it’s visible to, you can re-roll one of your defence dice.",
+          "zh": "每当一名敌方特工射击一名己方侦察小队特工时，如果该己方特工拥有掩护，且距离可见它的敌方特工超过 6\"，你可以重掷一颗防御骰。"
+        },
+        "fluff": {
+          "en": "Space Marine Scouts learn to use terrain to their advantage, preventing the enemy from getting a bead on them as they move within killing range.",
+          "zh": "星际战士侦察兵学会利用地形发挥优势，在移动进入杀伤范围时让敌人无法瞄准他们。"
+        }
+      },
+      {
+        "name": {
+          "en": "AMBUSH",
+          "zh": "伏击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly SCOUT SQUAD operative is shooting or fighting during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn’t visible to enemy operatives at the start of that activation: That friendly operative’s weapons have the Balanced weapon rule. If the target is expended, that friendly operative’s weapons have the Ceaseless weapon rule instead.",
+          "zh": "每当一名己方侦察小队特工在其激活期间射击或近战时，如果其命令在该激活开始时从隐匿命令变为交战命令，或者其在该激活开始时对敌方特工不可见：该己方特工的武器拥有平衡武器规则。如果目标是待机，该己方特工的武器改为拥有无休武器规则。"
+        },
+        "fluff": {
+          "en": "Scout Squads utilise stealth to close within range of their foes, carefully selecting their targets before unleashing a devastating assault.",
+          "zh": "侦察小队利用潜行逼近敌人，进入攻击距离，在发动毁灭性突击前仔细选择目标。"
+        }
+      },
+      {
+        "name": {
+          "en": "ADAPTABLE TRAINING",
+          "zh": "灵活训练"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "You can change the order of up to D3 friendly SCOUT SQUAD operatives that are more than 4\" from enemy operatives.",
+          "zh": "你可以改变至多 D3 名距敌方特工超过 4\" 的己方侦察小队特工的命令。"
+        },
+        "fluff": {
+          "en": "Space Marine Neophytes and their experienced Sergeants draw upon a host of versatile tactics embedded through hypno-indoctrination. Coupled with their stealth training, this enables them to outmanoeuvre their foes while remaining out of reach.",
+          "zh": "星际战士新兵和他们经验丰富的军士会运用大量灵活多变的战术，这些战术通过催眠灌输深植于心。结合他们的潜行训练，这使他们能够智胜敌人，同时保持在敌人的触及范围之外。"
+        }
+      },
+      {
+        "name": {
+          "en": "STEALTH RELOCATION",
+          "zh": "匿迹转移"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Up to D3 friendly SCOUT SQUAD operatives that have a Conceal order and are more than 4\" from enemy operatives can immediately perform a free Dash action. You cannot use this ploy during the first turning point.",
+          "zh": "至多 D3 名具有隐匿命令且距敌方特工超过 4\" 的己方侦察小队特工可以立即执行一次免费的冲刺行动。你不能在第一转折点期间使用此计谋。"
+        },
+        "fluff": {
+          "en": "Space Marine Scout Squads are highly mobile units, shifting swiftly from cover to cover in order to outmanoeuvre the foe.",
+          "zh": "星际战士侦察小队是高度机动的单位，能迅速地从一处掩护转移到另一处掩护，以巧妙机动战胜敌人。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "ASTARTES TRAINING",
+          "zh": "阿斯塔特训练"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the end of that activation, that operative can do one of the following: Perform two Fight actions. Perform two Shoot actions if an Astartes shotgun, bolt pistol or boltgun is selected for at least one of them. Perform two Shoot actions with a heavy bolter, missile launcher or sniper rifle, but 1 additional AP must be spent for the second action.",
+          "zh": "在一名己方侦察小队特工激活期间使用此交战计谋。直到该激活结束，该特工可以执行以下其中一项：执行两次近战行动。若其中至少一次选择阿斯塔特霰弹枪、爆矢手枪或爆矢枪，则执行两次射击行动。使用重型爆矢枪、导弹发射器或狙击手所用的狙击步枪执行两次射击行动，但第二次行动必须额外花费 1 AP。"
+        },
+        "fluff": {
+          "en": "Space Marine Chapters are amongst the galaxy’s most elite fighting forces. Even their Neophytes wield their weapons with peerless skill.",
+          "zh": "星际战士战团是银河系中最精锐的近战力量之一。即便是他们的新兵，也能以无与伦比的技艺挥舞武器。"
+        }
+      },
+      {
+        "name": {
+          "en": "RAW PHYSIOLOGY",
+          "zh": "狂野生理"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation, before or after it performs an action. Until the start of its next activation, add 1\" to its Move stat and you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+          "zh": "在一名己方侦察小队特工激活期间，在其执行一项行动之前或之后使用此交战计谋。直到其下一次激活开始，其移动属性增加 1\"，且你可以忽略该特工因受创而产生的任何属性变化（包括其武器的属性）。"
+        },
+        "fluff": {
+          "en": "Though their training may not yet be complete, Space Marine Scouts possess the same genetically augmented resilience as their fully fledged battle-brothers.",
+          "zh": "尽管他们的训练或许尚未完成，星际战士侦察兵仍拥有与正式的战斗兄弟相同的基因强化韧性。"
+        }
+      },
+      {
+        "name": {
+          "en": "EMBOLDENED ASPIRANT",
+          "zh": "勇猛新进者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly SCOUT SQUAD operative performs the Shoot or Fight action, after any re-rolls. If it’s the first friendly operative to perform either of those actions during this turning point, or if the enemy operative in that action (primary target, if relevant) has a higher Wounds stat than that friendly SCOUT SQUAD operative, you can retain one of your normal successes as a critical success instead.",
+          "zh": "当一名己方侦察小队特工执行射击或近战行动时，在任何重掷之后使用此交战计谋。如果它是本转折点期间第一名执行上述任一行动的己方特工，或者该行动中的敌方特工（如适用，即主要目标）的耐伤高于该己方侦察小队特工，你可以改为将你的一次普通成功保留为关键成功。"
+        },
+        "fluff": {
+          "en": "Surgical enhancement, indoctrination and brutal training instil within a Space Marine Neophyte the confidence and determination to battle powerful foes.",
+          "zh": "手术强化、思想灌输与残暴的训练，在星际战士新兵心中灌输了与强敌战斗的信心与决心。"
+        }
+      },
+      {
+        "name": {
+          "en": "COVERT POSITION",
+          "zh": "隐蔽位置"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": "在一名己方侦察小队特工激活期间使用此交战计谋。直到其下一次激活开始，当该特工拥有隐匿命令且拥有掩护时，其不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但在 2\" 以内除外。"
+        },
+        "fluff": {
+          "en": "Space Marine Scouts excel at camouflaging themselves, laying in wait for hours or even days at a time until they identify the perfect moment to strike.",
+          "zh": "星际战士侦察兵擅长伪装自己，能够一次埋伏数小时甚至数天，直到确定完美的出击时机。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CAMO CLOAK",
+          "zh": "迷彩斗篷"
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly SCOUT SQUAD operative (excluding SNIPER), if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+          "zh": "每当一名特工射击一名己方侦察小队特工（不包括狙击手）时，若你可以保留任何掩护豁免，则你可以额外保留一次掩护豁免。此效果不与制高点地形提供的改良掩护豁免累计。"
+        },
+        "fluff": {
+          "en": "Crafted from light-manipulating materials such as cameleoline, camo cloaks help the bearer blend into surrounding terrain.",
+          "zh": "迷彩斗篷由变色龙皮等可操纵光线的材料制成，有助于穿戴者融入周围地形。"
+        }
+      },
+      {
+        "name": {
+          "en": "TARGETING OCULARS",
+          "zh": "瞄准目镜"
+        },
+        "text": {
+          "en": "Up to twice per turning point, when a friendly SCOUT SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules.",
+          "zh": "每转折点至多两次，当一名己方侦察小队特工正在执行射击行动且你正在选择有效目标时，你可以使用此规则。若你这样做，直到该行动结束，该己方特工的远程武器拥有致命 5+ 和集中武器规则。"
+        },
+        "fluff": {
+          "en": "These highly sensitive multispectral targeting visors serve to aid the bearer’s aim, rendering their weapons even more lethal.",
+          "zh": "这些高灵敏度的多光谱瞄准目镜用于辅助穿戴者的瞄准，使其武器更加致命。"
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT BLADE",
+          "zh": "格斗刀"
+        },
+        "text": {
+          "en": "Friendly SCOUT SQUAD operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version. Combat blade NAME ATK HIT DMG Combat blade 3 3+ 4/5",
+          "zh": "己方侦察小队特工拥有以下近战武器。请注意，部分特工已经拥有此武器，但属性更佳；在这种情况下，使用更佳的版本。格斗刀 名称 攻击 命中 伤害 格斗刀 3 3+ 4/5"
+        },
+        "fluff": {
+          "en": "Space Marine Neophytes wield a variety of short-bladed melee weapons, demonstrating lethal proficiency with them all.",
+          "zh": "星际战士新兵挥舞着各式各样的短刃近战武器，对所有这些武器都展现出致命的熟练度。"
+        }
+      },
+      {
+        "name": {
+          "en": "TACTICAL VOX-LINK",
+          "zh": "战术通讯链路"
+        },
+        "text": {
+          "en": "Once per turning point, you can use the Astartes Training or Emboldened Aspirant firefight ploy for 0CP if a friendly SERGEANT operative is in the killzone.",
+          "zh": "每转折点一次，若杀戮区内有一名己方军士特工，你可以用 0CP 使用阿斯塔特训练或勇猛新进者交战计谋。"
+        },
+        "fluff": {
+          "en": "The Scout Sergeant maintains a constant vox-link with the aspirants in his charge, directing their aggression with deadly precision.",
+          "zh": "侦察兵军士与受其照管的新进者保持着持续的通讯链路，以致命的精准度引导他们的攻击。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Designate Target token",
+        "zh": "指定目标指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Track Enemy token",
+        "zh": "追踪敌人指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Auspex Scan token",
+        "zh": "Auspex 扫描指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Trip Alarm marker",
+        "zh": "绊索警报标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Optics token",
+        "zh": "瞄准指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Booby Trap marker",
+        "zh": "饵雷陷阱标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Smoke Grenade token",
+        "zh": "烟雾手雷指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Stun Grenade token",
+        "zh": "震荡手雷指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Boltgun rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Combat blade rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Boltgun rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Boltgun rulesFallback=true",
+    "解析器备注: 武器 Combat blade rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

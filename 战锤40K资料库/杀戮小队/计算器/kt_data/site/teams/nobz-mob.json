@@ -1,0 +1,1546 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "nobz-mob",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/nobz-mob",
+    "fetched": "2026-12-28",
+    "sha256_html": "14dd3c13f250d7326d13a9095ba63cc1b08c971dff2768852de93c5e5651517c",
+    "html_bytes": 1415774,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Nobz Mob",
+    "zh": "强蛮人暴群"
+  },
+  "faction": {
+    "en": "Orks",
+    "zh": "欧克蛮人"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "armageddon",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "nobz-mob:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Killa Boss",
+        "zh": "杀戮头目"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "LEADER",
+        "KILLA BOSS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 16,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kombi-rokkit (rokkit)",
+            "zh": "复合火箭枪（火箭）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Limited 1",
+            "zh": "射程 8\"，爆炸 1\"，有限 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Kombi-rokkit (shoota)",
+            "zh": "复合火箭枪（射枪）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": "平衡"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom big shoota (focused)",
+            "zh": "自制大射枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom big shoota (sweeping)",
+            "zh": "自制大射枪（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom shoota",
+            "zh": "自制射枪"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Gitstikka",
+            "zh": "刺尖"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom choppa",
+            "zh": "自制砍刀"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Power klaw",
+            "zh": "动力爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": "残暴，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Stop Mukkin’ About!",
+            "zh": "别磨磨蹭蹭！"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. STRATEGIC GAMBIT if this operative is in the killzone. Select one friendly NOBZ MOB operative (excluding GROT) visible to and within 6\" of this operative to gain one of your Riled tokens (if it doesn’t already have one).",
+            "zh": "支援。战略计划：若此特工位于杀戮区内，选择一名可见且在此特工 6\" 以内的己方强蛮人暴群特工（不包括地精），使其获得你的一枚激怒指示物（若其尚未拥有）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Green Menace",
+            "zh": "绿色威胁"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle you can do one of the following: When this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent). You cannot remove this operative’s Riled token (if any) for either of those dice. When this operative is shooting with a shoota weapon, after rolling your attack dice but before re-rolls, for each success you retain from your first roll, you can collect and roll one additional attack dice; your attack dice cannot be re-rolled or retained as a success if they aren’t during that sequence (e.g. as a result of the Punishing weapon rule).",
+            "zh": "每场战斗一次，你可以执行以下其中一项：当此特工进行近战时，在结算你该序列中的第一批攻击骰之后，你可以立即再结算另一批（先于你的对手）。你不能为这两批骰子中的任何一批移除此特工的激怒指示物（若有）。当此特工使用射枪武器射击时，在掷完你的攻击骰之后但重掷之前，你在第一次掷骰中每保留一个成功，即可收集并掷一枚额外的攻击骰；你的攻击骰若不是在该序列中的（例如由重击武器规则产生的），就不能重掷或保留为成功。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Boss Nob",
+        "zh": "头目强蛮人"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "BOSS NOB"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kombi-rokkit (rokkit)",
+            "zh": "复合火箭枪（火箭）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Limited 1",
+            "zh": "射程 8\"，爆炸 1\"，有限 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Kombi-rokkit (shoota)",
+            "zh": "复合火箭枪（射枪）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": "平衡"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom shoota",
+            "zh": "自制射枪"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom choppa",
+            "zh": "自制砍刀"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power klaw",
+            "zh": "动力爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": "残暴，震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Kustom",
+            "zh": "自制"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of the Select Operatives step, if one or more of these operatives are selected for deployment, select one of the following weapon rules for their kustom choppas (if any) to have for the battle: Brutal, Lethal 5+, Rending. Note that one selection is made for all friendly NOBZ MOB BOSS NOB operatives.",
+            "zh": "在“选择特工”步骤结束时，若这些特工中有一名或多名被选中部署，则从以下武器规则中选择一项，让其自制砍刀（若有）在本场战斗中获得：残暴、致命 5+、撕裂。注意，所有己方强蛮人暴群头目强蛮人特工只能作出同一项选择。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Dakka Boss",
+        "zh": "突突头目"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "DAKKA BOSS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kustom shootas (focused)",
+            "zh": "自制射枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Relentless",
+            "zh": "毫不留情"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom shootas (salvo)",
+            "zh": "自制射枪（齐射）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Salvo *"
+          ],
+          "rules_text": {
+            "en": "Salvo *",
+            "zh": "齐射 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom shootas (spray)",
+            "zh": "自制射枪（散射）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Spray *"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Spray *",
+            "zh": "重型（仅转移），散射 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Salvo",
+            "zh": "乱射"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+            "zh": "选择至多两个不同的有效目标，它们不能位于己方特工的控制范围内。用此武器按照你选择的顺序对两者射击（每个序列分别掷骰）。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Spray",
+            "zh": "*散射"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select any number of different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against all of them in an order of your choice (roll each sequence separately).",
+            "zh": "选择任意数量的不同有效目标，它们不能位于己方特工的控制范围内。用此武器按照你选择的顺序对所有这些目标射击（每个序列分别掷骰）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Hacka Boss",
+        "zh": "劈砍头目"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "HACKA BOSS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Slugga",
+            "zh": "短铳"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "’Uge choppa",
+            "zh": "巨型砍刀"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 7,
+          "damage_raw": "6/7",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Armoured Up",
+            "zh": "身披重甲"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+            "zh": "每当一名敌方特工射击此特工，或此特工进行近战或反击时，你的对手不能将小于 6 的攻击骰结果保留为关键成功（例如由致命、撕裂或严重武器规则产生的）。"
+          }
+        },
+        {
+          "name": {
+            "en": "HACK",
+            "zh": "劈砍"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Inflict 2D3 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each). For the purposes of action restrictions and performing two Fight actions in the Might Makes Right faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order.",
+            "zh": "对每名其他特工造成 2D3 点伤害，这些特工须为此特工可见且位于其 2\" 以内；伤害顺序由你选择（分别对每名特工掷骰）。就行动限制以及力量即正义阵营规则中执行两次近战行动而言，此行动被视为近战行动。此特工在拥有隐匿命令时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Klaw Boss",
+        "zh": "利爪头目"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "KLAW BOSS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Power klaws",
+            "zh": "动力爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Ceaseless",
+            "Shock",
+            "Squeeze *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Ceaseless, Shock, Squeeze *",
+            "zh": "残暴，无休，震荡，紧攥 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Squeeze",
+            "zh": "*紧攥"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "At the end of the Resolve Attack Dice step, if neither operative in this sequence is incapacitated, you can use this rule. If you do, you and your opponent roll-off, except you roll a number of D6 equal to the number of times you struck with a critical success during this sequence, then select the highest single result. If you win, inflict damage on the enemy operative equal to the difference between the dice results (to a maximum of 6 damage in total per sequence); if it’s a tie (i.e. don’t re-roll ties) or you lose, there’s no effect. Repeat this process until you’ve inflicted 6 damage in total, until you roll the same as your opponent or lower, or until the enemy operative is incapacitated (whichever comes first).",
+            "zh": "在结算攻击骰步骤结束时，若此序列中的两名特工均未残废，你可以使用此规则。若你这么做，你与对手进行拼骰，但你可以掷若干枚 D6，其数量等于你在此序列中用关键成功命中的次数，然后选择其中最高的单个结果。若你获胜，对敌方特工造成等同于骰子结果之差的伤害（每个序列最多共造成 6 点伤害）；若平手（即不对平手重掷）或你落败，则没有效果。重复此过程，直到你总共造成 6 点伤害、直到你掷出的结果与对手相同或更低，或直到敌方特工残废（以先发生者为准）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Grab ’Em",
+            "zh": "抓住它"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, adding 1 to the result for each of the following that are true: That enemy operative has a Wounds stat of 8 or less. This operative has inflicted damage on that enemy operative during the battle with its power klaws. On a 4+, that enemy operative cannot perform that action during that activation / counteraction (the AP spent on it isn’t refunded).",
+            "zh": "每当一名敌方特工位于本特工的控制范围内将要执行后撤行动时，你可以使用本规则。若你如此做，掷一枚D6，以下每项为真时使结果+1：该敌方特工的耐伤为8或以下。本特工曾在此次战斗中以动力爪对该敌方特工造成过伤害。若结果为4+，该敌方特工在该次激活／反制期间不能执行该行动（为此花费的AP不予退还）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Klaw Hands",
+            "zh": "爪形双手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Breach (Killzone: Tomb World), Charge, Dash, Fall Back, Fight, Operate Hatch and Reposition. It cannot use any weapons that aren’t on its datacard.",
+            "zh": "本特工不能执行破拆（杀戮区：墓穴世界）、冲锋、冲刺、后撤、近战、操作舱门和转移以外的任何行动。它不能使用不在其数据卡上的任何武器。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Klobber Boss",
+        "zh": "棍棒头目"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "KLOBBER BOSS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kombi-rokkit (rokkit)",
+            "zh": "复合火箭枪（火箭）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "5+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Limited 1",
+            "zh": "射程 8\"，爆炸 1\"，有限 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Kombi-rokkit (shoota)",
+            "zh": "复合火箭枪（射枪）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": "平衡"
+          }
+        },
+        {
+          "name": {
+            "en": "Kustom shoota",
+            "zh": "自制射枪"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Gobsmakka",
+            "zh": "粉碎棍"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "’Ard Git",
+            "zh": "硬皮小子"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it.",
+            "zh": "每当本特工进行近战或反击时，普通伤害和暴击伤害中数值为3或以上的，对其造成的伤害减少1。"
+          }
+        },
+        {
+          "name": {
+            "en": "KLOBBER",
+            "zh": "棒捶"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative within this operative’s control range. Inflict D3 damage on it and, until the end of its next activation, subtract 1 from its APL stat and it’s klobbered. Whenever an enemy operative is klobbered, friendly operatives can move into and leave its control range, and having only klobbered enemy operatives within their control range doesn’t prevent friendly operatives from performing the Charge, Dash and Reposition action. For the purposes of action restrictions and performing two Fight actions in the Might Makes Right faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order.",
+            "zh": "选择本特工控制范围内的一名敌方特工。对其造成D3点伤害；直到其下次激活结束为止，其行动点数上限减少1，且其陷入棒捶状态。每当一名敌方特工陷入棒捶状态时，友方特工可以移入和离开其控制范围；并且，只要友方特工的控制范围内仅有陷入棒捶状态的敌方特工，就不会妨碍友方特工执行冲锋、冲刺和转移行动。就行动限制以及执行“力量即正义”阵营规则中的两次近战行动而言，本行动被视为近战行动。本特工拥有隐匿命令时不能执行本行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Skorcha Boss",
+        "zh": "烧烤头目"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "SKORCHA BOSS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 15,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Big skorcha (burn)",
+            "zh": "大烧枪（灼烧）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Heavy (Dash only)",
+            "Saturate",
+            "Torrent 0\"",
+            "Burn *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Heavy (Dash only), Saturate, Torrent 0\", Burn *",
+            "zh": "射程6\"，重型(仅限冲刺)，集中，洪流0\"，灼烧*"
+          }
+        },
+        {
+          "name": {
+            "en": "Big skorcha (focused)",
+            "zh": "大烧枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 8,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Saturate",
+            "Torrent 0\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Heavy (Reposition only), Saturate, Torrent 0\"",
+            "zh": "射程8\"，重型（仅限转移），集中，洪流0\""
+          }
+        },
+        {
+          "name": {
+            "en": "Big skorcha (torrent)",
+            "zh": "大烧枪（洪流）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 12,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 12\", Heavy (Reposition only), Saturate, Torrent 2\"",
+            "zh": "射程12\"，重型（仅限转移），集中，洪流2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fuel tank",
+            "zh": "燃料贮罐"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Saturate",
+            "Kaboom! *"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Saturate, Kaboom! *",
+            "zh": "爆炸2\"，集中，咔嘭！*"
+          }
+        },
+        {
+          "name": {
+            "en": "Slugga",
+            "zh": "短铳"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Gitstikka",
+            "zh": "刺尖"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Burn",
+            "zh": "*灼烧"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Don’t select a valid target. Instead, place a 40mm Burn marker wholly within 6\" of this operative, then shoot against each visible operative within its burn zone; they aren’t in cover but can be obscured. Roll each sequence separately in order of closest operative to furthest. The burn zone is the Burn marker and the area between it and this operative. Torrent 0\" means you cannot select secondary targets outside of its burn zone, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+            "zh": "不要选择有效目标。改为将一枚40mm的灼烧标记放置在本特工6\"以内，使其完全位于该范围内，然后对其灼烧区内的每名可见特工进行射击；他们不拥有掩护，但可以被遮挡。按特工从最近到最远的顺序分别掷骰结算每个序列。灼烧区即灼烧标记本身以及它与本特工之间的区域。洪流0\"意味着你不能选择其灼烧区之外的次要目标，但就所有其他规则而言，该武器仍具有洪流武器规则，例如拥挤堡垒规则（见《杀戮区：沃库斯》，《杀戮小队核心规则书》）。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Kaboom!",
+            "zh": "*咔嘭！"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This weapon cannot be selected as normal. Instead, if this operative is incapacitated, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with this weapon before it’s removed from the killzone (if necessary, change its order to do so). This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+            "zh": "此武器不能按常规方式选择。改为，若本特工残废，掷一枚D6；若你愿意，也可掷两枚D6。若任一结果为4+，则本特工在被移出杀戮区之前，免费执行一次使用此武器的射击行动（如有必要，可更改其命令以执行此行动）。本特工位于敌方特工的控制范围内时，也能执行使用此武器的射击行动。不要选择有效目标。改为，本特工始终是主要目标，且不能拥有掩护或处于遮挡状态。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Bomb Grot",
+        "zh": "炸弹地精"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "GROT",
+        "BOMB"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bag of bombs",
+            "zh": "炸弹包"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 2,
+          "rules": [
+            "Blast 2\"",
+            "Limited 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 2\", Blast 2\", Limited 1, Saturate",
+            "zh": "射程2\"，爆炸2\"，限量1，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Slugga",
+            "zh": "短铳"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Explody Sticks",
+            "zh": "爆炸棒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag and krak grenades (see universal equipment, and note that the Hit stat isn’t improved by this rule, unlike the Grenadier and similar rules on other operatives). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). If this operative performs the Shoot action and its bag of bombs ranged weapon is selected, it loses this rule for the rest of the battle.",
+            "zh": "本特工可以使用破片手雷和穿甲手雷（见通用装备；请注意，与掷弹兵以及其他特工身上的类似规则不同，本规则不会提高命中）。如此做不会计入你所拥有的任何有限使用次数（即，若你也从装备中为其他特工选择这些手雷）。若本特工执行射击行动且选择了其炸弹包远程武器，则它在剩余的战斗中失去本规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Boom!",
+            "zh": "嘭！"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during a battle in which it hasn’t used its bag of bombs, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with its bag of bombs before it’s removed from the killzone (if necessary, change its order to do so). This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target for that action. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+            "zh": "若本特工在一场尚未使用其炸弹包的战斗中残废，掷一枚D6；若你愿意，也可掷两枚D6。若任一结果为4+，则本特工在被移出杀戮区之前，免费执行一次使用其炸弹包的射击行动（如有必要，可更改其命令以执行此行动）。本特工位于敌方特工的控制范围内时，也能执行使用此武器的射击行动。不要为该行动选择有效目标。改为，本特工始终是主要目标，且不能拥有掩护或处于遮挡状态。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Knife Grot",
+        "zh": "刀地精"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "GROT",
+        "KNIFE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Knife (slash)",
+            "zh": "刀（挥舞）"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 4,
+          "damage_raw": "1/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Knife (stab)",
+            "zh": "刀（刺击）"
+          },
+          "kind": "melee",
+          "attacks": 1,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 4+"
+          ],
+          "rules_text": {
+            "en": "Lethal 4+",
+            "zh": "致命4+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Sneaky",
+            "zh": "鬼祟"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can move through enemy operatives and move within control range of them. It can perform the Charge action while it has a Conceal order and during the Charge action can leave enemy operatives’ control range. Note that it must still end the move following all requirements for that move.",
+            "zh": "本特工可以穿过敌方特工，并可以在他们的控制范围内移动。它在拥有隐匿命令时也能执行冲锋行动，并且可以在冲锋行动期间离开敌方特工的控制范围。请注意，它在结束该次移动时仍必须遵循该次移动的全部要求。"
+          }
+        },
+        {
+          "name": {
+            "en": "Devious Fighter",
+            "zh": "狡诈战士"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, after you strike, you can use this rule (before the next dice is resolved, if any). If you do, end that sequence (any remaining attack dice are discarded) and immediately perform a free Dash or Fall Back action up to 3\" with this operative (then the Fight action ends). This operative can do so even if it’s performed an action that prevents it from performing the Dash or Fall Back action.",
+            "zh": "每当本特工进行近战或反击时，在你出击后，你可以使用本规则（若还有下一枚骰子，则在结算该骰子之前）。若你如此做，结束该序列（任何剩余的攻击骰均被弃置），并立即让本特工免费执行一次距离不超过3\"的冲刺或后撤行动（随后近战行动结束）。即使本特工已执行了会阻止其执行冲刺或后撤行动的行动，它仍可如此做。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobz-mob:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Gun Grot",
+        "zh": "枪地精"
+      },
+      "keywords": [
+        "NOBZ MOB",
+        "ORK",
+        "GROT",
+        "GUN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kombi-rokkit (rokkit)",
+            "zh": "复合火箭枪（火箭）"
+          },
+          "kind": "ranged",
+          "attacks": 6,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 1\", Limited 1",
+            "zh": "射程 8\"，爆炸 1\"，有限 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Kombi-rokkit (shoota)",
+            "zh": "复合火箭枪（射枪）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Oi! Dat’s Mine!",
+            "zh": "喂！那是我的！"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs a Shoot action while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), if you select a weapon from this operative’s datacard to use, inflict 2D3 damage on this operative at the end of that action.",
+            "zh": "每当本特工执行射击行动时，若它对一名友方强蛮人暴群特工（不包括地精）可见且位于其6\"以内，并且你选择本特工数据卡上的一把武器来使用，则在该行动结束时对本特工造成2D3点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Let Me Try Dat One!",
+            "zh": "我来试试那个！"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after a friendly NOBZ MOB operative (excluding GROT) visible to and within 3\" of this operative performs the Shoot action, but inflicts no damage on enemy operatives during that action, you can use this rule. If you do, repeat that shooting sequence with a kombi-rokkit (shoota) from the NOBZ MOB BOSS NOB operative’s datacard (still apply any relevant rules, e.g. if the operative that’s shooting is injured). Note that repeating the sequence is not an additional Shoot action.",
+            "zh": "每个转折点一次，在一名位于该特工 3\" 内且对其可见的友方强蛮人暴群特工（不包括地精）执行了射击行动，但在该行动期间未对敌方特工造成伤害之后，你可以使用本规则。若如此做，从强蛮人暴群的头目强蛮人特工的数据卡上选用复合火箭枪（射枪），重复该射击序列（仍须应用任何相关规则，例如若进行射击的特工处于受创状态）。注意，重复该序列并非额外的一次射击行动。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Might Makes Right",
+        "zh": "力量即正义"
+      },
+      "text": {
+        "en": "This crude philosophy underpins Ork society, and Ork Nobz embody it. Having risen to the top through strength and victory, they will meet all challenges head-on to prove they are tougher than all, with only their Warboss mightier.\nEach friendly NOBZ MOB operative (excluding GROT) can perform two Fight actions during each of their activations.\nWhenever damage would be inflicted on a friendly NOBZ MOB operative (excluding GROT), or when you collect your attack or defence dice for it, you can do each of the following:\n- If it has a Conceal order, you can change it to Engage.\n- It can gain one of your Riled tokens (if it doesn’t already have one).\nWhenever damage is inflicted on a friendly NOBZ MOB operative that has an Engage order (excluding from the Devastating weapon rule and Critical Dmg from an attack dice), you can remove its Riled token to ignore D6 of that damage.\nWhenever a friendly NOBZ MOB operative that has an Engage order is fighting or retaliating and you strike, you can remove its Riled token to inflict D3 additional damage.\nAn operative cannot gain Riled tokens and have them removed during the same action (or vice versa).",
+        "zh": "这种粗陋的哲学是欧克蛮人社会的根基，而欧克蛮人强蛮人正是它的化身。他们凭借力量与胜利攀上顶峰，将正面迎接一切挑战，以证明自己比所有人都更强悍——唯有他们的战争头目比他们更强。\n每名己方强蛮人暴群特工（不包括地精）在各自每次激活中都可以执行两次近战行动。\n每当一名己方强蛮人暴群特工（不包括地精）即将受到伤害时，或当你在为其收集攻击骰或防御骰时，你可以执行以下每一项：\n- 若它拥有隐匿命令，你可以将其改为交战命令。\n- 它可以获得你的一个激怒指示物（若它还没有该指示物）。\n每当一名拥有交战命令的己方强蛮人暴群特工受到伤害时（因毁灭性武器规则和攻击骰的暴击伤害造成的伤害除外），你可以移除其激怒指示物，以忽略该伤害中的D6。\n每当一名拥有交战命令的己方强蛮人暴群特工正在进行近战或反击，且你进行出击时，你可以移除其激怒指示物，以造成D3点额外伤害。\n一名特工不能在同一行动中既获得激怒指示物，又将其移除（反之亦然）。"
+      }
+    },
+    {
+      "name": {
+        "en": "Ammo Runt",
+        "zh": "弹药矮精"
+      },
+      "text": {
+        "en": "Diminutive and cowardly, Grots supply their Ork bosses with all the additional ammo they need, all the while doing their best to avoid being stomped on or blown up.\nWhenever a friendly NOBZ MOB GROT operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\nWhenever a friendly NOBZ MOB operative (excluding GROT) is visible to and within 3\" of a friendly NOBZ MOB GROT operative, that first friendly operative can perform two Shoot actions during each of its activations, but a shoota weapon must be selected for at least one of them.\nA shoota weapon is any ranged weapon (or weapon profile) that includes ‘shoota’ in its name, e.g. kustom shoota, kombi-rokkit (shoota), etc. Note that the kombi-rokkit (rokkit) profile is not a shoota weapon.",
+        "zh": "地精矮小怯懦，为他们的欧克蛮人头目提供所需的全部额外弹药，同时竭尽全力避免被踩扁或炸飞。\n每当一名己方强蛮人暴群地精特工拥有隐匿命令并拥有掩护时，它不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但位于2\"以内的情况除外。\n每当一名己方强蛮人暴群特工（不包括地精）对一名己方强蛮人暴群地精特工可见，且位于其3\"以内时，该第一名己方特工可在其每次激活中执行两次射击行动，但其中至少一次必须选择射枪武器。\n射枪武器是任何名称中包含“shoota”的远程武器（或武器配置），例如自制射枪、复合火箭枪（射枪）等。注意，复合火箭枪（火箭）配置不是射枪武器。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DAKKA! DAKKA! DAKKA!",
+          "zh": "突！突！突！"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly NOBZ MOB operatives’ ranged weapons have the Punishing weapon rule.",
+          "zh": "己方强蛮人暴群特工的远程武器具有重击武器规则。"
+        },
+        "fluff": {
+          "en": "Orks subscribe to the belief that volume and density of firepower trumps accuracy.",
+          "zh": "欧克蛮人信奉这样一种理念：火力的数量与密度胜过精准。"
+        }
+      },
+      {
+        "name": {
+          "en": "WAAAGH!",
+          "zh": "WAAAGH!"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Friendly NOBZ MOB operatives’ melee weapons have the Balanced weapon rule.",
+          "zh": "己方强蛮人暴群特工的近战武器具有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "Bellowing the infamous war cry of their species, Ork Nobz smash through their enemies in a tide of belligerence and steel.",
+          "zh": "欧克蛮人强蛮人吼出他们种族那臭名昭著的战吼，在一股好战与钢铁的浪潮中冲破敌阵。"
+        }
+      },
+      {
+        "name": {
+          "en": "GET STUCK IN",
+          "zh": "贴上去"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "One friendly NOBZ MOB operative that has an Engage order (excluding GROT) can immediately perform one of the following free actions: Fight. Hack (HACKA BOSS only). Klobber (KLOBBER BOSS only).",
+          "zh": "一名拥有交战命令的友方强蛮人暴群特工（不包括地精）可以立即执行以下自由行动之一：近战；劈砍（仅限劈砍头目）；棒捶（仅限棍棒头目）。"
+        },
+        "fluff": {
+          "en": "When battle begins, a Nobz Mob doesn’t waste any time muckin’ about. They hurl themselves into the fight with enthusiastic vigour.",
+          "zh": "当战斗打响时，强蛮人暴群不会把时间浪费在磨蹭上。他们满怀热情与活力，一头扎进厮杀之中。"
+        }
+      },
+      {
+        "name": {
+          "en": "ORKS IS NEVER BEATEN",
+          "zh": "绿皮永不言败"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly NOBZ MOB operative (excluding GROT): For each attack dice that’s retained without rolling it during that sequence, you can retain one of your defence dice without rolling as the same kind of success (i.e. normal or critical). Include retained cover saves in this count, and you cannot retain more dice than you collected. For each attack dice that’s re-rolled during that sequence, you can re-roll one of your defence dice. For each failed attack dice that’s retained as a success during that sequence (e.g. as a result of the Punishing weapon rule), you can retain one of your fails as the same kind of success (i.e. normal or critical).",
+          "zh": "每当一名特工正在射击一名友方强蛮人暴群特工（不包括地精）时：对于该序列中每颗未掷骰而被保留的攻击骰，你可以不掷骰，将你的一颗防御骰保留为相同种类的成功（即普通成功或关键成功）。将保留的掩护豁免计入此数量，并且你保留的骰子数量不能多于你所收集的骰子数量。对于该序列中每颗被重掷的攻击骰，你可以重掷你的一颗防御骰。对于该序列中每颗被保留为成功的失败攻击骰（例如由于重击武器规则），你可以将你的一颗失败骰保留为相同种类的成功（即普通成功或关键成功）。"
+        },
+        "fluff": {
+          "en": "Among the biggest and meanest of their kind, Ork Nobz are notoriously tough and difficult to fell.",
+          "zh": "欧克蛮人强蛮人是同类中最大、最凶恶的一批，以强悍坚韧、难以击倒而臭名昭著。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "UP FOR A SCRAP",
+          "zh": "反手一击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of an enemy operative’s Fight or Shoot action in which damage was inflicted on a friendly NOBZ MOB operative (excluding GROT) without incapacitating it. If that friendly operative has an Engage order and is visible to and within 2\" of that enemy operative, inflict D3+1 damage on that enemy operative.",
+          "zh": "当一名敌方特工的近战或射击行动对一名己方强蛮人暴群特工（不包括地精）造成了伤害但未使其失能时，在该行动结束时使用此交战计谋。若该己方特工拥有交战命令，且对那名敌方特工可见并位于其2\"以内，则对那名敌方特工造成D3+1点伤害。"
+        },
+        "fluff": {
+          "en": "When Nobz get riled up, the enemy are in for a world of hurt.",
+          "zh": "当强蛮人被激怒时，敌人就要吃大苦头了。"
+        }
+      },
+      {
+        "name": {
+          "en": "LUCKY GROT",
+          "zh": "好运地精"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack or defence dice for a friendly NOBZ MOB GROT operative, before you re-roll any of them. You can change one of those dice to match the result of another in that sequence (including your opponent’s), then you must discard all of your fails (they cannot be re-rolled or retained as a success if they aren’t, e.g. as a result of the Punishing weapon rule).",
+          "zh": "在为一名己方强蛮人暴群地精特工掷完攻击骰或防御骰之后、重掷其中任何骰子之前，使用此交战计谋。你可以将其中一颗骰子的结果改为与该序列中另一颗骰子（包括你对手的骰子）的结果相同，然后你必须丢弃你所有的失败结果（如果它们并不是成功，就不能重掷，也不能保留为成功，例如因重击武器规则而成为成功的情况除外）。"
+        },
+        "fluff": {
+          "en": "Only the most fortunate Grots survive more than a handful of battles.",
+          "zh": "只有最幸运的地精才能从寥寥数场战斗中活下来。"
+        }
+      },
+      {
+        "name": {
+          "en": "DUFF UP",
+          "zh": "痛扁一顿"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly NOBZ MOB operative (excluding GROT) is fighting, at the end of the Roll Attack Dice step. Players cannot block during that sequence.",
+          "zh": "当一名己方强蛮人暴群特工（不包括地精）正在进行近战时，在掷攻击骰步骤结束时使用此交战计谋。玩家在该序列中不能格挡。"
+        },
+        "fluff": {
+          "en": "Nobz enjoy nothing more than a good punch-up with a worthy opponent.",
+          "zh": "强蛮人最喜欢的莫过于和一名值得一战的对手痛痛快快地打上一架。"
+        }
+      },
+      {
+        "name": {
+          "en": "’ERE WE GO!",
+          "zh": "冲啊！"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly NOBZ MOB operative’s activation (excluding GROT), after it’s performed the Charge action and incapacitated an enemy operative during the Fight action, and is no longer within control range of enemy operatives. That friendly operative can immediately perform a free Charge action using any remaining move distance it had from that first Charge action. That operative can perform two Charge actions during its activation to do so. The operative cannot have performed any other actions during this activation (but can do so after resolving the free Charge action).",
+          "zh": "在己方强蛮人暴群特工的激活期间（不包括地精），当其执行了冲锋行动，并在近战行动中致使一名敌方特工残废，且不再位于敌方特工的控制范围内时，可使用此交战计谋。该己方特工可以立即执行一次免费的冲锋行动，并可使用其第一次冲锋行动中剩余的任意移动距离。为此，该特工在其激活期间可以执行两次冲锋行动。该特工在此次激活期间不能执行过任何其他行动（但可以在结算该免费冲锋行动之后执行其他行动）。"
+        },
+        "fluff": {
+          "en": "Orks live for war. Any chance to satisfy their battle hunger is embraced with wholehearted enthusiasm.",
+          "zh": "欧克蛮人为战而生。任何能满足他们战斗饥渴的机会，他们都会全心全意地欣然拥抱。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "BOSSPOLES",
+          "zh": "头目旗杆"
+        },
+        "text": {
+          "en": "You can ignore any changes to the APL stat of friendly NOBZ MOB operatives and the Hit stat of their weapons cannot be worse than 5+. This excludes GROT operatives.",
+          "zh": "你可以忽略己方强蛮人暴群特工行动点数上限属性的任何变化，且其武器的命中属性不能比 5+ 更差。这不包括地精特工。"
+        },
+        "fluff": {
+          "en": "The Nobz have extravagant Orky symbols mounted upon their backs to exhibit their superiority and toughness in front of all.",
+          "zh": "强蛮人将浮夸的欧克蛮人风格徽记装设在背上，向所有人展示自己的优越与坚韧。"
+        }
+      },
+      {
+        "name": {
+          "en": "SKAV SQUIG",
+          "zh": "鼠跳跳"
+        },
+        "text": {
+          "en": "Whenever an enemy operative is activated while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), you can use this rule. If you do, roll one D6. If the result is higher than that enemy operative’s APL stat, subtract 1 from its APL stat until the end of that activation and you cannot use this rule for the rest of the battle.",
+          "zh": "每当一名敌方特工在己方强蛮人暴群特工（不包括地精）的可见范围内且距离其 6\" 以内时被激活，你可以使用此规则。若你这么做，掷一枚 D6。若结果高于该敌方特工的行动点数上限属性，则从其行动点数上限属性中减去 1，直到该次激活结束，且你在本场战斗的剩余时间内不能使用此规则。"
+        },
+        "fluff": {
+          "en": "Hideous and scrawny little creatures, skav squigs are always looking for an opportunity to take a chunk out of a foe.",
+          "zh": "鼠跳跳是丑陋又瘦小的小生物，总是伺机从敌人身上咬下一块肉来。"
+        }
+      },
+      {
+        "name": {
+          "en": "MEK SPESHUL",
+          "zh": "技师特制枪"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly NOBZ MOB operative performs the Shoot action and you select a shoota weapon (excluding kustom big shoota) or slugga, you can use this rule. If you do: Until the end of that action, add 1 to both Dmg stats of that weapon. For each attack dice you discard as a fail, inflict 1 damage on that operative at the end of that action. You cannot use this rule when repeating a shooting sequence using the GUN GROT operative’s Let Me Try Dat One! rule.",
+          "zh": "每个转折点一次，当一名友方强蛮人暴群特工执行射击行动，且你选择一把射枪（不包括自制大射枪）或短铳时，你可以使用本规则。若如此做：直到该行动结束，该武器的两项 Dmg 属性均加 1。你每丢弃一颗作为失败的攻击骰，就在该行动结束时对该特工造成 1 点伤害。当使用枪地精特工的“我来试试那个！”规则重复射击序列时，你不能使用本规则。"
+        },
+        "fluff": {
+          "en": "Ork Nobz often splash their teef funds on Mek-enhanced weapons.",
+          "zh": "欧克蛮人的强蛮人经常把牙币资金挥霍在技师强化的武器上。"
+        }
+      },
+      {
+        "name": {
+          "en": "’EAVY ARMOUR",
+          "zh": "重型护甲"
+        },
+        "text": {
+          "en": "Subtract 1\" from the Move stat of friendly NOBZ MOB operatives and improve their Save stat by 1. This excludes GROT operatives.",
+          "zh": "己方强蛮人暴群特工的移动属性减去 1\"，其豁免属性提高 1。这不包括地精特工。"
+        },
+        "fluff": {
+          "en": "Some Nobz nail or weld extra slabs of material to their hulking forms.",
+          "zh": "一些强蛮人会用钉子或焊接的方式，在自己庞大的身躯上额外装设几块板材。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Riled token",
+        "zh": "激怒指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Green Menace token",
+        "zh": "绿色威胁指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Klobbered token",
+        "zh": "被棒捶指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Bag of Bombs token",
+        "zh": "炸弹包指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rokkit token",
+        "zh": "火箭指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Let Me Try Dat One! token",
+        "zh": "我来试试那个！指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Burn marker",
+        "zh": "燃烧标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Skav Squig token",
+        "zh": "鼠跳跳指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mek Speshul token",
+        "zh": "技师特制枪指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Gitstikka rulesFallback=true",
+    "解析器备注: 武器 Kustom choppa rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 ’Uge choppa rulesFallback=true",
+    "解析器备注: 武器 Gitstikka rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Knife (slash) rulesFallback=true",
+    "解析器备注: 武器 Kombi-rokkit (shoota) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

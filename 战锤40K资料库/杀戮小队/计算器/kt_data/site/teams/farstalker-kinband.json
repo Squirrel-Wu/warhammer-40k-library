@@ -1,0 +1,1346 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "farstalker-kinband",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/farstalker-kinband",
+    "fetched": "2026-12-28",
+    "sha256_html": "fe2c42c4e51217501e3d6594e7abe80b482115e3dd847086df26b5c8c7174f9f",
+    "html_bytes": 1404930,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Farstalker Kinband",
+    "zh": "远猎者族团"
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": "钛帝国"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "gallowdark",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "farstalker-kinband:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Kroot Kill-Broker",
+        "zh": "克鲁特杀手头领"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "LEADER",
+        "KROOT",
+        "KILL-BROKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": "克鲁特步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse weapon",
+            "zh": "脉冲武器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Ritual blade",
+            "zh": "仪式匕首"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Call The Kill",
+            "zh": "猎杀信号"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative to be your mark for the turning point. Whenever a friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against your mark, that friendly operative’s weapons have the Balanced weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
+            "zh": "战略计划：若此特工位于杀戮区中。选择一名敌方特工作为你本转折点的标记。每当一名己方远猎者族团特工向你的标记射击、近战或反击时，该己方特工的武器具有平衡武器规则。每当你的标记陷入残废时，你可以选择一名新的敌方特工作为你本转折点的标记（并且在本转折点期间可以继续这样做）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Victory Shriek",
+            "zh": "胜利咆哮"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your mark is incapacitated, you can select one friendly FARSTALKER KINBAND operative within 6\" of this operative. Until the end of the battle, that operative’s weapons have the Balanced weapon rule. Each friendly operative can only be selected for this rule once per battle.",
+            "zh": "每当你的标记陷入残废时，你可以选择此特工 6\" 范围内的一名己方远猎者族团特工。直到战斗结束，该特工的武器具有平衡武器规则。每场战斗中，每名己方特工只能被选择适用此规则一次。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Kroot Bow-Hunter",
+        "zh": "克鲁特弓猎手"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "BOW-HUNTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Accelerator bow (fused arrow)",
+            "zh": "加速曲弓（充能箭）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Accelerator bow (glide arrow)",
+            "zh": "加速曲弓（滑翔箭）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": "安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Accelerator bow (voltaic arrow)",
+            "zh": "加速曲弓（电击箭）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 1\""
+          ],
+          "rules_text": {
+            "en": "Blast 1\"",
+            "zh": "爆炸 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "ENERGISE",
+            "zh": "充能"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the end of the turning point or until this operative has shot with its accelerator bow (whichever comes first), all profiles of its accelerator bow have the Lethal 5+ weapon rule. T his operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到转折点结束，或直到此特工使用其加速曲弓射击过（以先发生者为准），其加速曲弓的所有配置均具有致命 5+ 武器规则。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Kroot Cold-Blood",
+        "zh": "克鲁特冷血佣兵"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "COLD-BLOOD"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": "克鲁特步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Hardy",
+            "zh": "硬汉"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+            "zh": "每当一个攻击骰将对此特工造成暴击伤害时，你可以选择让该攻击骰改为造成常规伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Cold-blooded",
+            "zh": "冷血杀手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative’s weapons have the Lethal 5+ weapon rule; if that enemy operative is also injured, this operative’s weapons also have the Rending weapon rule.",
+            "zh": "每当此特工向一名受伤的敌方特工射击、近战或反击时，此特工的武器具有致命 5+ 武器规则；若该敌方特工同时也受创，此特工的武器也具有撕裂武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Kroot Cut-Skin",
+        "zh": "克鲁特剥皮者"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "CUT-SKIN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Cut-skin's blades",
+            "zh": "剥皮双刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+",
+            "zh": "无休，致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Vicious Duellist",
+            "zh": "凶险决斗者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, for each attack dice your opponent discards as a fail, inflict 1 damage on the enemy operative in that sequence.",
+            "zh": "每当此特工进行近战或反击时，对手每弃掉一个结果为失败的攻击骰，便对该序列中的敌方特工造成 1 点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Savage Assault",
+            "zh": "野蛮突袭"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs the Fight action during each of its activations, if neither it nor the enemy operative in that sequence is incapacitated, this operative can immediately perform a free FIGHT action afterwards, but you cannot select any other enemy operative to fight against during that action (and only if it’s still valid to fight against). This takes precedence over action restrictions.",
+            "zh": "此特工在每次激活期间首次执行近战行动时，若此特工与该序列中的敌方特工均未残废，此特工可以在之后立即执行一次免费近战行动，但在该行动期间你不能选择任何其他敌方特工作为近战对象（且仅当它仍为有效的近战对象时）。在规则优先级上，此规则高于行动限制。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Kroot Heavy Gunner",
+        "zh": "克鲁特重炮手"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "HEAVY GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dvorgite skinner",
+            "zh": "德沃吉特剥皮炮"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing 2",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 6\", Heavy (Reposition only), Piercing 2, Torrent 2\"",
+            "zh": "范围 6\"，重型（仅限转移），穿刺 2，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Londaxi tribalest",
+            "zh": "隆达希三管炮"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Reposition only)",
+            "Piercing 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Heavy (Reposition only), Piercing 1, Rending",
+            "zh": "重型（仅限转移），穿刺 1，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "farstalker-kinband:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Kroot Hound",
+        "zh": "克鲁特猎犬"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "HOUND"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ripping fangs",
+            "zh": "撕裂尖牙"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Beast",
+            "zh": "野兽"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Gather, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren’t on its datacard",
+            "zh": "此特工不能执行除冲锋、冲刺、后撤、近战、捡回、戒备、转移、拾取标识和放置标识之外的任何行动。它不能使用不在其数据卡上的任何武器。"
+          }
+        },
+        {
+          "name": {
+            "en": "Bad-tempered",
+            "zh": "脾气暴躁"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force them to select this operative to fight against instead. Whenever an enemy operative ends the Charge action within control range of another friendly FARSTALKER KINBAND operative within 3\" of this operative, if this operative isn’t within control range of enemy operatives, this operative can immediately perform a free Charge action (you can change its order to Engage to do so), but must end that move within control range of that enemy operative.",
+            "zh": "每当一名敌方特工执行近战行动时，若此特工是有效的近战对象，你可以强制其改为选择此特工作为近战对象。每当一名敌方特工结束冲锋行动时，若其处于此特工 3\" 范围内另一名己方远猎者族团特工的控制范围内，且此特工不在敌方特工的控制范围内，此特工可以立即执行一次免费冲锋行动（你可以为此将其命令改为交战命令），但必须在该次移动结束时处于该敌方特工的控制范围内。"
+          }
+        },
+        {
+          "name": {
+            "en": "GATHER",
+            "zh": "捡回"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform a free Dash or Reposition action with this operative. During that move, it can perform a free Pick Up Marker or Place Marker action (you can determine control during that action to do so), and any remaining move distance it had from the Dash or Reposition action can be used after it does so.",
+            "zh": "让此特工执行一次免费冲刺或转移行动。在该次移动期间，它可以执行一次免费的拾取标识或放置标识行动（你可以为此在该行动期间判定控制），并且在它这样做之后，其冲刺或转移行动剩余的移动距离仍可使用。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Kroot Long-Sight",
+        "zh": "克鲁特远视者"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "LONG-SIGHT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot hunting rifle (concealed)",
+            "zh": "克鲁特猎枪（隐匿）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Heavy",
+            "Devastating 3",
+            "Silent",
+            "Concealed Position *"
+          ],
+          "rules_text": {
+            "en": "Heavy, Devastating 3, Silent, Concealed Position *",
+            "zh": "重型，毁灭 3，安静，隐匿位置 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Kroot hunting rifle (mobile)",
+            "zh": "克鲁特猎枪（移动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Kroot hunting rifle (stationary)",
+            "zh": "克鲁特猎枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Heavy",
+            "Devastating 3"
+          ],
+          "rules_text": {
+            "en": "Heavy, Devastating 3",
+            "zh": "重型，毁灭性 3"
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Concealed Position",
+            "zh": "* 隐匿位置"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can only use this weapon the first time it’s performing the Shoot action during the battle.",
+            "zh": "本特工只能在战斗中首次执行射击行动时使用此武器。"
+          }
+        },
+        {
+          "name": {
+            "en": "LONG-SIGHT",
+            "zh": "远视"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its Kroot hunting rifle have the Lethal 5+ weapon rule. Whenever it’s shooting with its Kroot hunting rifle, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到本特工下次激活开始前：其克鲁特猎枪的隐匿与静止配置拥有致命 5+ 武器规则。每当其使用克鲁特猎枪射击时，敌方特工无法被遮挡。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Kroot Pistolier",
+        "zh": "克鲁特枪手"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "PISTOLIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dual Kroot pistols (focused)",
+            "zh": "克鲁特双枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Ceaseless, Lethal 5+",
+            "zh": "射程 8\"，无休，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Dual Kroot pistols (salvo)",
+            "zh": "克鲁特双枪（乱射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Salvo *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Salvo *",
+            "zh": "射程 8\"，乱射 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Quick Draw",
+            "zh": "快枪手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when an enemy operative is performing the Shoot action and this operative is selected as the valid target (or if it will be a secondary target from the Blast weapon rule), if this operative is ready, you can interrupt that action to use this rule. If you do, this operative can immediately perform a free Shoot action with its dual Kroot pistols (focused) against that enemy operative (you can change its order to Engage to do so), but that enemy operative must be a valid target.",
+            "zh": "每转折点一次，当一名敌方特工正在执行射击行动且本特工被选为有效目标（或若其将因爆炸武器规则而成为次要目标）时，若本特工处于就绪状态，你可以打断该行动来使用此规则。若你这样做，本特工可以立即使用其克鲁特双枪（集中）对该敌方特工执行一次免费的射击行动（为此你可以将其命令改为交战命令），但该敌方特工必须是有效目标。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Salvo",
+            "zh": "* 乱射"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+            "zh": "选择至多两个不同的有效目标，这些目标不能处于己方特工的控制范围内。按你选择的顺序，用此武器对两者进行射击（分别对每个序列掷骰）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Kroot Stalker",
+        "zh": "克鲁特潜行者"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "STALKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot scattergun",
+            "zh": "克鲁特碎片枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Stalker's blade",
+            "zh": "潜行者之刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Balanced",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Balanced, Rending",
+            "zh": "平衡，撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Stalker",
+            "zh": "潜行者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order.",
+            "zh": "本特工拥有隐匿命令时，也可以执行冲锋行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "STEALTH ATTACK",
+            "zh": "偷袭"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform a free Charge action with this operative, but don’t exceed its Move stat (i.e. don’t add 2\"). Then immediately perform a free Fight action with this operative. The first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent). This operative cannot perform this action while it has an Engage order, while within control range of an enemy operative, or if it isn’t within 1\" of Light or Heavy terrain.",
+            "zh": "使用本特工执行一次免费的冲锋行动，但不要超过其移动属性（即不要增加 2\"）。然后立即使用本特工执行一次免费的近战行动。你在该行动中首次出击时，可以立即将你的另一个成功结果作为出击结算（在对手之前）。本特工在拥有交战命令时、位于敌方特工的控制范围内时，或不在轻型或重型地形的 1\" 范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Kroot Tracker",
+        "zh": "克鲁特追踪者"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "TRACKER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": "克鲁特步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "MARKED FOR THE HUNT",
+            "zh": "狩猎标记"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Remove your Pech’ra marker from the killzone (if any). Then place your Pech’ra marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. Whenever a friendly FARSTALKER KINBAND operative is shooting an enemy operative that has that marker within its control range, that friendly operative’s ranged weapons have the Seek Light weapon rule. At the start of this operative’s next activation or if it’s removed from the killzone (whichever comes first), remove your Pech’ra marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "将你的 Pech’ra 标记从杀戮区移除（若有）。然后将你的 Pech’ra 标记放置在本特工可见的位置，或放在一个此特工可见的地形模型的制高点地形上。每当一名己方远猎者族团特工射击一名其控制范围内有该标记的敌方特工时，该己方特工的远程武器拥有追踪轻型武器规则。在本特工下次激活开始时，或若其被移出杀戮区（以先发生者为准），将你的 Pech’ra 标记从杀戮区移除。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "FROM THE EYE ABOVE",
+            "zh": "空中视野"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly FARSTALKER KINBAND operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择另一名己方远猎者族团特工，其须为本特工可见且位于本特工 6\" 范围内。直到该特工下次激活结束前，其行动点数上限属性加 1。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farstalker-kinband:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Kroot Warrior",
+        "zh": "克鲁特战士"
+      },
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T’AU EMPIRE",
+        "KROOT",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Kroot rifle",
+            "zh": "克鲁特步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Kroot scattergun",
+            "zh": "克鲁特碎片枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Blade",
+            "zh": "利刃"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Ready for Anything",
+            "zh": "准备完全"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, during a friendly WARRIOR operative’s activation, you can use the Meat, Piercing Shot or Toxin Shot rule for that operative. Doing so doesn’t count for its once per turning point limit.",
+            "zh": "每转折点一次，在一名己方战士特工激活期间，你可以为该特工使用生肉、穿甲弹或剧毒弹规则。这样做不会计入其每转折点一次的限制。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Farstalker",
+        "zh": "远猎者"
+      },
+      "text": {
+        "en": "Farstalker Kindbands move and fight instinctively, reacting to developing battlefield conditions with an inhuman speed of thought.\nIn the Ready step of each Strategy phase, you can change the order of up to three friendly FARSTALKER KINBAND operatives that are not within control range of enemy operatives.\nWhenever it’s your turn to counteract, you can change the order of one friendly FARSTALKER KINBAND operative that’s not within control range of enemy operatives instead. This still counts as you counteracting (so activation alternates back to your opponent afterwards), but doesn’t count as that friendly operative’s counteraction for this turning point.",
+        "zh": "远猎者族团凭本能移动和战斗，以非人的思维速度对不断变化的战场态势作出反应。\n在每个战略阶段的就绪步骤中，你可以改变至多三名不在敌方特工控制范围内的己方远猎者族团特工的命令。\n每当你该进行反应时，你可以改为改变一名不在敌方特工控制范围内的己方特工（远猎者族团）的命令。这仍算作你进行了反应（因此之后激活会交替回到你的对手），但不计入该己方特工在本转折点进行的反应。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "CUT-THROATS",
+          "zh": "割喉"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Add 1 to the Atk stat of friendly FARSTALKER KINBAND operatives’ melee weapons (to a maximum of 5).",
+          "zh": "使己方远猎者族团特工的近战武器攻击属性加 1（最大为 5）。"
+        },
+        "fluff": {
+          "en": "Kroot warriors are lethal melee combatants. Their bladed weapons are capable of tearing through exposed flesh with ease.",
+          "zh": "克鲁特战士是致命的近战格斗者。他们的刃形武器能够轻易撕裂暴露在外的血肉。"
+        }
+      },
+      {
+        "name": {
+          "en": "PREY",
+          "zh": "猎物"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly FARSTALKER KINBAND operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its ranged weapons have the Balanced and Severe weapon rules; if the weapon already has the Balanced weapon rule, it has the Ceaseless and Severe weapon rules instead. Note that operative isn’t restricted from performing those actions after shooting.",
+          "zh": "每当一名己方远猎者族团特工在一次未执行冲锋、后撤或转移行动的激活中射击时，其远程武器具有平衡和严重武器规则；若该武器已具有平衡武器规则，则改为具有无休和严重武器规则。注意，该特工在射击后并不受限制，仍可执行这些行动。"
+        },
+        "fluff": {
+          "en": "When a Kroot Farstalker has selected their target, the hunter’s focus is directed fully towards bringing down their chosen prey.",
+          "zh": "当一名克鲁特远猎者选定了自己的目标后，该猎手便会将全部注意力集中于击倒自己选定的猎物。"
+        }
+      },
+      {
+        "name": {
+          "en": "ROGUE",
+          "zh": "恶徒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly FARSTALKER KINBAND operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+          "zh": "每当一名特工正在射击一名己方远猎者族团特工时：忽略集中武器规则。若你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或改为将一个掩护豁免作为关键成功保留。这不会与来自制高点地形的改良掩护豁免叠加。"
+        },
+        "fluff": {
+          "en": "Kroot Farstalkers are naturally gifted hunters, using cover and shadow to their advantage as they close in upon their prey.",
+          "zh": "克鲁特远猎者是天生的优秀猎手，在逼近猎物时会利用掩护和阴影为己所用。"
+        }
+      },
+      {
+        "name": {
+          "en": "BOUND",
+          "zh": "腾跃"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "During each friendly FARSTALKER KINBAND operative’s activation, you can ignore the first vertical distance of 2\" they move during one climb up.",
+          "zh": "在每名己方远猎者族团特工激活期间，你可以忽略其一次向上攀爬中移动的前 2\" 垂直距离。"
+        },
+        "fluff": {
+          "en": "The long, muscular legs of the Kroot allow them to cover great distances in a single, bounding leap.",
+          "zh": "克鲁特修长而肌肉发达的双腿，使他们能一次腾跃便跨越很远的距离，从而迅速抵达或转移掩护。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SAVAGE AMBUSH",
+          "zh": "野蛮伏击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during the Fight action when a ready friendly FARSTALKER KINBAND operative that has Light or Heavy terrain within its control range is selected to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": "当一名就绪的己方远猎者族团特工的控制范围内有轻型或重型地形，且该特工被选中作为近战对象时，在近战行动中使用此交战计谋。在该流程的结算攻击骰步骤中，由你结算第一枚攻击骰（即由防御方而非攻击方结算）。"
+        },
+        "fluff": {
+          "en": "Kroot Farstalkers are ambush predators, relying upon stealth, speed and bursts of savage violence to take down their enemies.",
+          "zh": "克鲁特远猎者是伏击型掠食者，依靠潜行、速度以及爆发性的野蛮暴力来击倒敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "POACH",
+          "zh": "偷猎"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly FARSTALKER KINBAND operative’s activation. Until the end of that activation, that operative doesn’t have to control a marker to perform the Pick Up Marker or mission actions that usually require this (taking precedence over that action’s conditions – it only needs to contest the marker).",
+          "zh": "在己方远猎者族团特工的激活期间使用此交战计谋。直到该激活结束，该特工无需控制标识，即可执行通常需要满足此条件的拾取标识行动或任务行动（此计谋的规则优先级高于该行动的条件——该特工只需争夺该标识即可）。"
+        },
+        "fluff": {
+          "en": "Farstalker Kindbands avoid protracted fights, using their speed and dexterity to advance upon and seize their objectives as swiftly as possible.",
+          "zh": "远猎者族团避免持久缠斗，凭借速度与灵巧尽可能迅捷地向前推进并夺取目标。"
+        }
+      },
+      {
+        "name": {
+          "en": "SLIP AWAY",
+          "zh": "溜走"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly FARSTALKER KINBAND operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": "在己方远猎者族团特工的激活期间，于其执行一项行动之前或之后使用此交战计谋。在该次激活期间，该特工可以少花费 1 AP 执行后撤行动。"
+        },
+        "fluff": {
+          "en": "Lithe and agile, the Kroot melt away from a fight using the same speed with which they strike.",
+          "zh": "克鲁特轻捷而灵巧，能以出击时同样的速度从战斗中抽身离去。"
+        }
+      },
+      {
+        "name": {
+          "en": "VENGEANCE FOR THE KINBAND",
+          "zh": "为族团复仇"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly FARSTALKER KINBAND operative is incapacitated by an enemy operative. Until the end of the battle, whenever another friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against that enemy operative, that other friendly operative’s weapons have the Relentless weapon rule. You cannot use this ploy again during the battle until that enemy operative is incapacitated.",
+          "zh": "当一名己方特工（远猎者族团）被一名敌方特工残废时，使用此交战计谋。直到战斗结束，每当另一名己方特工（远猎者族团）向该敌方特工射击、与其近战或进行反击时，该另一名己方特工的武器具有毫不留情武器规则。在该敌方特工被残废之前，你在本次战斗中不能再次使用此计谋。"
+        },
+        "fluff": {
+          "en": "Farstalker Kinbands are bonded by blood. The death of an ally awakes within the survivors a vengeful fury.",
+          "zh": "远猎者族团因血脉而紧密相连。一名盟友的死亡会在幸存者心中唤起复仇的狂怒。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "PIERCING SHOT",
+          "zh": "穿甲弹"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule. If you do, until the end of that action, that weapon has the Piercing 1 weapon rule. You cannot use the Piercing Shot and Toxin Shot rule during the same action.",
+          "zh": "每个转折点一次，当一名己方远猎者族团特工执行射击行动，且你选择克鲁特步枪、克鲁特碎片枪或克鲁特双枪（集中）时，你可以使用此规则。如果你这样做，直到该行动结束，该武器具有穿刺 1 武器规则。你不能在同一个行动期间使用穿甲弹与剧毒弹规则。"
+        },
+        "fluff": {
+          "en": "The Kroot make use of many forms of specially craf ted ammunition. Bullets tipped with hardened alloys can punch through cover and armour alike.",
+          "zh": "克鲁特会使用多种形式的特制弹药。弹头包覆硬化合金的子弹能穿透掩护和护甲。"
+        }
+      },
+      {
+        "name": {
+          "en": "MEAT",
+          "zh": "生肉"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FARSTALKER KINBAND operative (excluding HOUND) is activated, if it’s not within control range of enemy operatives, you can use this rule. If you do, that friendly operative regains up to D3+1 lost wounds.",
+          "zh": "每个转折点一次，当一名己方远猎者族团特工（不包括猎犬）被激活时，若其不在敌方特工的控制范围内，你可以使用此规则。如果你这样做，该己方特工恢复至多 D3+1 点已损失的生命值。"
+        },
+        "fluff": {
+          "en": "Kroot physiologies are far more resilient than their wiry frames suggest. The ingestion of raw meat only serves to bolster their regenerative abilities.",
+          "zh": "克鲁特的生理机能远比其瘦削身形所展现的更为顽强。摄入生肉仅仅是为了增强他们的再生能力。"
+        }
+      },
+      {
+        "name": {
+          "en": "TOXIN SHOT",
+          "zh": "剧毒弹"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule. If you do, until the end of that action, that weapon has the Lethal 5+ and Stun weapon rules. You cannot use the Piercing Shot and Toxin Shot rule during the same action",
+          "zh": "每个转折点一次，当一名己方远猎者族团特工执行射击行动，且你选择克鲁特步枪、克鲁特碎片枪或克鲁特双枪（集中）时，你可以使用此规则。如果你这样做，直到该行动结束，该武器具有致命 5+ 与晕眩武器规则。你不能在同一个行动期间使用穿甲弹与剧毒弹规则"
+        },
+        "fluff": {
+          "en": "Kroot toxin bullets contain reservoirs of venom extracted from various alien fauna, all of which is incredibly lethal.",
+          "zh": "克鲁特的毒素子弹内含有从各种外星动物身上提取的毒液，所有这些毒液都极其致命。"
+        }
+      },
+      {
+        "name": {
+          "en": "TROPHY",
+          "zh": "战利品"
+        },
+        "text": {
+          "en": "Once per battle, during a friendly FARSTALKER KINBAND operative’s activation (excluding HOUND), before or after it performs an action, if it’s not within control range of enemy operatives, you can use this rule. If you do, add 1 to that friendly operative’s APL stat until the end of its activation.",
+          "zh": "每场战斗一次，在一名己方远猎者族团特工的激活期间（不包括猎犬），在其执行一项行动之前或之后，若其不在敌方特工的控制范围内，你可以使用此规则。如果你这样做，该己方特工的行动点数上限属性增加 1，直到其激活结束。"
+        },
+        "fluff": {
+          "en": "Kroot Farstalkers seek to cut down the most powerful of foes. They will aggressively pursue any enemy they judge worthy and harvest trophies from the corpse.",
+          "zh": "克鲁特远猎者致力于斩杀最强大的敌人。他们会积极追猎任何被他们视为值得一战的敌人，并从其尸体上收割战利品。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Quick Draw token",
+        "zh": "快枪手指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Ready for Anything token",
+        "zh": "准备完全指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Call the Kill token",
+        "zh": "猎杀信号指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vengeance for the Kinband token",
+        "zh": "为族团复仇指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Victory Shriek token",
+        "zh": "胜利咆哮指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pech’ra marker",
+        "zh": "Pech’ra 标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Piercing Shot token",
+        "zh": "穿甲弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Toxin Shot token",
+        "zh": "剧毒弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Meat token",
+        "zh": "生肉指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Trophy token",
+        "zh": "战利品指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Kroot rifle rulesFallback=true",
+    "解析器备注: 武器 Pulse weapon rulesFallback=true",
+    "解析器备注: 武器 Ritual blade rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "解析器备注: 武器 Kroot rifle rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "解析器备注: 武器 Kroot hunting rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "解析器备注: 武器 Kroot rifle rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "解析器备注: 武器 Kroot rifle rulesFallback=true",
+    "解析器备注: 武器 Blade rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

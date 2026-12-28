@@ -1,0 +1,1060 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "exodite-dragon-masters",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/exodite-dragon-masters",
+    "fetched": "2026-12-28",
+    "sha256_html": "4bf2f33b1b587528b8d87323d0c1eb9ad035e5c721a32feb2a1e8d6c7dea93c8",
+    "html_bytes": 1454398,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Exodite Dragon Masters",
+    "zh": "流亡驭龙师"
+  },
+  "faction": {
+    "en": "Exodites",
+    "zh": "流亡者"
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": "艾达灵族"
+  },
+  "season": "tomb-world",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "exodite-dragon-masters:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Dragon Master Clanblade",
+        "zh": "驭龙师氏族之刃"
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "MOUNTED",
+        "CLANBLADE"
+      ],
+      "apl": 4,
+      "move_in": 12,
+      "save": "3+",
+      "wounds": 24,
+      "base": "⌀75x42mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Solar carbine",
+            "zh": "曜光卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1",
+            "zh": "毁灭 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Drakesteed fangs & talons",
+            "zh": "龙骥的獠牙与利爪"
+          },
+          "kind": "melee",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        },
+        {
+          "name": {
+            "en": "Moonblades",
+            "zh": "月刃"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Scaleshield",
+            "zh": "鳞盾"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+            "zh": "每当一名特工射击本特工时，若没有攻击骰被保留为暴击成功，则将穿刺武器规则中的 x 恶化 1（若有）。注意，穿刺 1 因此会被忽略。"
+          }
+        },
+        {
+          "name": {
+            "en": "Clanblade Upgrades",
+            "zh": "氏族之刃升级"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative is selected for the battle, select up to two different Clanblade Upgrade rules to be added to its datacard for the battle.",
+            "zh": "当本特工被选中参加战斗时，选择至多两条不同的氏族之刃升级规则，将其加入本场战斗的数据卡。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exodite-dragon-masters:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Dragon Master Leystalker",
+        "zh": "驭龙师地脉潜行者"
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "MOUNTED",
+        "LEYSTALKER"
+      ],
+      "apl": 4,
+      "move_in": 12,
+      "save": "3+",
+      "wounds": 24,
+      "base": "⌀75x42mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Long rifle (mobile)",
+            "zh": "长步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1",
+            "zh": "毁灭 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Long rifle (stationary)",
+            "zh": "长步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Aimed *"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Aimed *",
+            "zh": "毁灭 3，静瞄 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Drakesteed fangs & talons",
+            "zh": "龙骥的獠牙与利爪"
+          },
+          "kind": "melee",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        },
+        {
+          "name": {
+            "en": "Hunting blade",
+            "zh": "猎刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Aimed",
+            "zh": "*静瞄"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot use this weapon during an activation in which it moved more than 3\", and it cannot move more than 3\" during an activation in which it used this weapon. This weapon rule has no effect on preventing the Guard action.",
+            "zh": "若本特工在一次激活中移动了超过 3\"，则不能在该次激活中使用此武器；若本特工在一次激活中使用了此武器，则不能在该次激活中移动超过 3\"。此武器规则不具有阻止戒备行动的效果。"
+          }
+        },
+        {
+          "name": {
+            "en": "Implacable Darkscale",
+            "zh": "坚毅龙骥"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to this operative’s drakesteed fangs & talons weapon’s Hit stat from being injured.",
+            "zh": "你可以忽略本特工的龙骥的獠牙与利爪武器的命中属性因受创而产生的任何变化。"
+          }
+        },
+        {
+          "name": {
+            "en": "Leystalker Upgrades",
+            "zh": "地脉潜行者升级"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative is selected for the battle, select up to two different Leystalker Upgrade rules to be added to its datacard for the battle.",
+            "zh": "当本特工被选中参加战斗时，选择至多两条不同的地脉潜行者升级规则，将其加入本场战斗的数据卡。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exodite-dragon-masters:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Dragon Master Stonesinger",
+        "zh": "驭龙师石歌者"
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "MOUNTED",
+        "PSYKER",
+        "STONESINGER"
+      ],
+      "apl": 4,
+      "move_in": 12,
+      "save": "3+",
+      "wounds": 24,
+      "base": "⌀75x42mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Solar carbine",
+            "zh": "曜光卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1",
+            "zh": "毁灭 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Venomcrest spit",
+            "zh": "毒冠喷涎"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Severe",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Severe, Torrent 2\"",
+            "zh": "射程 8\"，严重，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Drakesteed fangs & talons",
+            "zh": "龙骥的獠牙与利爪"
+          },
+          "kind": "melee",
+          "attacks": 6,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        },
+        {
+          "name": {
+            "en": "Stone stave",
+            "zh": "石杖"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "PSYCHIC",
+            "Lethal 5+",
+            "Shock",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "PSYCHIC, Lethal 5+, Shock, Stun",
+            "zh": "灵能，致命 5+，震荡，晕眩"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Stonesinger Upgrades",
+            "zh": "石歌者升级"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When this operative is selected for the battle, select up to two different Stonesinger Upgrade rules to be added to its datacard for the battle.",
+            "zh": "当本特工被选中参加战斗时，选择至多两条不同的石歌者升级规则，将其加入本场战斗的数据卡。"
+          }
+        },
+        {
+          "name": {
+            "en": "SONG OF RENEWAL",
+            "zh": "焕新之吟"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. That operative regains up to 2D3 lost wounds. PSYCHIC. Alternatively, each friendly EXODITE DRAGON MASTER operative can regain up to D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point",
+            "zh": "灵能。选择一名对本特工可见的友方流亡驭龙师特工。该特工恢复至多 2D3 点已失去的生命值。灵能。或者，每名友方流亡驭龙师特工均可恢复至多 D3 点已失去的生命值。本特工位于敌方特工的控制范围内时不能执行此行动，且每个转折点不能执行超过一次。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exodite-dragon-masters:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Drakolithe",
+        "zh": "矫龙"
+      },
+      "keywords": [
+        "EXODITE DRAGON MASTER",
+        "AELDARI",
+        "DRAKOLITHE"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Fangs & talons",
+            "zh": "獠牙与利爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Preternatural Evasion",
+            "zh": "超然躲闪"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Charge, Fall Back or Reposition action, if it ends that action more than 2\" from its previous location, it has SPEED 4+; if it ends more than 5\" from its previous location, it has SPEED 7+ instead. Whenever this operative ends its activation, if it didn’t gain SPEED 4+ or SPEED 7+ during that activation, it has SPEED 3-. Note that it’s the distance from the previous location, not the distance moved (in other words it cannot just circle back to its previous location and gain high SPEED).",
+            "zh": "每当本特工执行冲锋、后撤或转移行动时，若它结束该行动时距离其先前位置超过 2\"，则它具有 SPEED 4+；若它结束该行动时距离其先前位置超过 5\"，则改为具有 SPEED 7+。每当本特工结束其激活时，若它在本次激活期间未获得 SPEED 4+ 或 SPEED 7+，则它具有 SPEED 3-。注意，这里计算的是与先前位置之间的距离，而非移动的距离（换言之，它不能仅仅绕回先前位置就获得高 SPEED）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Beast",
+            "zh": "野兽"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Guard, Pick Up Marker, Place Marker, Reposition and mission actions. This operative cannot perform the Pick Up Marker, Place Marker or mission actions unless there’s a friendly LEYSTALKER operative that isn’t incapacitated. It cannot use any weapons that aren’t on its datacard.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战、戒备、拾取标识、放置标识、转移和任务行动之外的任何行动。除非有一名未残废的友方地脉潜行者特工，否则本特工不能执行拾取标识、放置标识或任务行动。它不能使用任何不在其数据卡上的武器。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Drakesteed Agility",
+        "zh": "龙骥之敏"
+      },
+      "text": {
+        "en": "Dragon Masters guide their drakesteeds in rushing charges or banking turns to home in on their prey.\nEXODITE DRAGON MASTER MOUNTED operatives cannot perform the Charge, Dash, Fall Back or Reposition actions; instead they can perform the Sprint and Turn unique actions.",
+        "zh": "驭龙师引导他们的龙骥发起疾速冲锋或侧身转弯，以直扑猎物。\n流亡驭龙师骑乘特工不能执行冲锋、冲刺、后撤或转移行动；作为替代，他们可以执行疾驰和转向这两个独特行动。"
+      }
+    },
+    {
+      "name": {
+        "en": "SPRINT 0AP",
+        "zh": "疾驰 0AP"
+      },
+      "text": {
+        "en": "Move the active operative to a location it can be placed. This must be directly forwards or backwards in one or more straight-line increments, and increments are always rounded up to the nearest inch. It cannot move more than 9\" forwards or 3\" backwards per activation, and it cannot move more than 12\" per turning point.\nBefore or after one of the increments, you can pivot the active operative up to 45°. This doesn’t use any of its movement allowance, and it can then continue its movement with any remaining move distance.\nThe active operative cannot climb or finish the move on Vantage terrain higher than 2\" from the killzone floor. It can move through operatives and it treats terrain parts less than 2\" tall as Accessible terrain. Whenever it moves through an equipment terrain feature, remove that terrain feature from the battle.\nAn operative cannot perform this action while counteracting. For the purposes of your opponent’s rules, mission rules and killzone rules, this action is treated as the Reposition action, or the Charge action if the active operative ends the action within control range of an enemy operative. An operative cannot perform this action while it has a Conceal order if it would end the action within control range of an enemy operative.",
+        "zh": "将活跃特工移动至可以放置它的位置。此移动必须沿正前方或正后方，以一段或多段直线增量进行，且增量始终向上取整至最接近的英寸。每次激活时，它向前移动不能超过 9\"，向后移动不能超过 3\"；每个转折点最多只能移动 12\"。\n在其中一段增量之前或之后，你可以使活跃特工枢转至多 45°。这不消耗其任何移动额度，随后它可以用剩余的移动距离继续移动。\n活跃特工不能攀上或结束移动于距杀戮区地面高度超过 2\" 的制高点地形上。它可以穿过特工，并将高度不足 2\" 的地形部件视为可穿越地形。每当它穿过一个装备地形模型时，将那个地形模型从战斗中移除。\n特工在反制时不能执行此行动。就你对手的规则、任务规则和杀戮区规则而言，此行动视为转移行动；若活跃特工以此行动结束时处于敌方特工的控制范围内，则视为冲锋行动。若特工具有隐匿命令，且执行此行动后会处于敌方特工的控制范围内，则不能执行此行动。"
+      }
+    },
+    {
+      "name": {
+        "en": "TURN 1AP",
+        "zh": "转向 1AP"
+      },
+      "text": {
+        "en": "Pivot the active operative up to 45°. This doesn’t use any of its movement allowance.\nAn operative cannot perform this action while counteracting. For the purposes of your opponent’s rules, mission rules and killzone rules, this action is treated as the Dash action, or the Charge action if the active operative ends the action within control range of an enemy operative. An operative cannot perform this action while it has a Conceal order if it would end the action within control range of an enemy operative.",
+        "zh": "使活跃特工枢转至多 45°。这不消耗其任何移动额度。\n特工在反制时不能执行此行动。就你对手的规则、任务规则和杀戮区规则而言，此行动视为冲刺行动；若活跃特工以此行动结束时处于敌方特工的控制范围内，则视为冲锋行动。若特工具有隐匿命令，且执行此行动后会处于敌方特工的控制范围内，则不能执行此行动。"
+      }
+    },
+    {
+      "name": {
+        "en": "Draconic Cavalry Tactics",
+        "zh": "龙骑兵战术"
+      },
+      "text": {
+        "en": "Dragon Master triads send forth their Drakolithes to flush out the prey before surging from ambush. The riders’ drakesteeds possess acute hunting instincts, while from their elevated positions the Exodites can strike down prey who seek to stay out of reach.\nWhen setting up an EXODITE DRAGON MASTER kill team before the battle, the first third of your kill team must be friendly DRAKOLITHE operatives set up as normal. Each friendly EXODITE DRAGON MASTER MOUNTED operative thereafter must be set up in reserve: place it to one side instead of in the killzone.\nIn the first Firefight phase, each friendly EXODITE DRAGON MASTER MOUNTED operative set up in reserve is activated as normal. When it is, set it up in a location it can be placed on the killzone floor with its base touching your killzone edge (it’s no longer in reserve). The operative is treated as performing the Turn action (spend the AP accordingly), then continue its activation as normal.\nEach friendly EXODITE DRAGON MASTER MOUNTED operative is activated twice per turning point (it’s only expended after the second activation). You cannot spend more than 3AP for it per activation, or more than its APL stat per turning point.\nEach friendly EXODITE DRAGON MASTER MOUNTED operative cannot be in cover from or obscured by Light terrain, terrain parts less than 2\" tall or terrain that’s not wholly intervening. Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative would perform the Fight action, the distance requirements of its control range can be changed to 1\" horizontally and 4\" vertically until the end of that action.",
+        "zh": "驭龙师三人组派出他们的矫龙，将猎物驱赶出来，随后从伏击中猛然杀出。骑手的龙骥拥有敏锐的狩猎本能，而流亡者则能从高处出击，击倒那些试图保持在触及范围之外的猎物。\n在战斗前设置一支流亡驭龙师杀戮小队时，你杀戮小队的前三分之一必须是按常规设置的己方矫龙特工。此后，每名己方流亡驭龙师骑乘特工都必须设置于预备队：将其放置在一旁，而非杀戮区内。\n在第一个交战阶段，每名设置于预备队的己方流亡驭龙师骑乘特工照常激活。当它激活时，将它设置在一个可放置它的位置：位于杀戮区地面上，且其底座接触你的杀戮区边缘（它不再处于预备队）。该特工视为执行转向行动（相应地花费 AP），然后照常继续其激活。\n每名己方流亡驭龙师骑乘特工每个转折点激活两次（它只在第二次激活后才待机）。每次激活时，你不能为它花费超过 3AP；每个转折点为其花费的 AP 也不能超过其行动点数上限（APL）属性值。\n每名己方流亡驭龙师骑乘特工都不能因轻型地形、高度不足 2\" 的地形部件或并非完全构成阻碍的地形而拥有掩护或被遮挡。每当己方流亡驭龙师骑乘特工将执行近战行动时，其控制范围的距离要求可改为水平 1\"、垂直 4\"，直到该行动结束。"
+      }
+    },
+    {
+      "name": {
+        "en": "Mercurial Speed",
+        "zh": "幻变疾势"
+      },
+      "text": {
+        "en": "Controlled breeding and harsh environments have granted drakesteeds powerful muscles. At their master’s command, they can switch from poised stillness to breakneck lunges too fast for the eye to follow.\nEach friendly EXODITE DRAGON MASTER operative has a SPEED that has three levels: SPEED 3-, SPEED 4+ and SPEED 7+. An operative can only have one SPEED level at a time, and it starts the battle with SPEED 3-.\nAn EXODITE DRAGON MASTER MOUNTED operative has SPEED 3- if either of the following are true:\n- It ends the Sprint action and it either moved backwards or less than 4\" forwards.\n- It ends its activation without performing the Sprint action.\nAn EXODITE DRAGON MASTER MOUNTED operative has SPEED 4+ if it ends the Sprint action and moved 4\" or more during that action, or SPEED 7+ instead if it moved 7\" or more during that action.\nWhenever an operative is shooting a friendly EXODITE DRAGON MASTER operative, if that friendly operative has SPEED 4+, you can retain one of your defence dice as a normal success without rolling it; if it has SPEED 7+, you can retain one as a critical success instead.\nEXODITE DRAGON MASTER DRAKOLITHE operatives’ SPEED changes as described on their datacard.",
+        "zh": "受控繁育和严酷环境赋予了龙骥强壮的肌肉。在主人的命令下，它们可以从静止蓄势骤然转为迅猛扑击，快到肉眼也无法看清。\n每名己方流亡驭龙师特工都有一个分为三个等级的 SPEED：SPEED 3-、SPEED 4+ 和 SPEED 7+。一名特工一次只能拥有一个 SPEED 等级，且它以 SPEED 3- 开始战斗。\n若以下任一情况为真，则一名流亡驭龙师骑乘特工具有 SPEED 3-：\n- 它结束疾驰行动，且它要么向后移动，要么向前移动不足 4\"。\n- 它结束其激活，且未执行疾驰行动。\n若流亡驭龙师骑乘特工结束疾驰行动，且在该行动中移动了 4\" 或更多，则它具有 SPEED 4+；若它在该行动中移动了 7\" 或更多，则改为具有 SPEED 7+。\n每当一名特工射击一名己方流亡驭龙师特工时，若该己方特工具有 SPEED 4+，你可以无需掷该骰，直接将你的一枚防御骰保留为普通成功；若它具有 SPEED 7+，则你可以改为将其中一枚保留为关键成功。\n流亡驭龙师矫龙特工的 SPEED 会按照其数据卡上的描述发生变化。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "WIND-SWIFT PRECISION",
+          "zh": "精准疾袭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly EXODITE DRAGON MASTER operative is shooting, if it has SPEED 4+, its ranged weapons have the Balanced weapon rule.",
+          "zh": "每当一名己方流亡驭龙师特工进行射击时，若其速度为 4+，其远程武器具有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "Dragon Masters are superior mounted marksmen. At high speed, they intuitively exploit slivers of calm amidst their drakesteeds’ gait to deliver pinpoint shots into stunned foes.",
+          "zh": "驭龙师是技艺超群的骑乘神射手。在高速行进中，他们凭直觉捕捉龙骥步态间稍纵即逝的平稳瞬间，向惊愕的敌人射出精准无比的子弹。"
+        }
+      },
+      {
+        "name": {
+          "en": "DRACONIC FURY",
+          "zh": "龙怒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly EXODITE DRAGON MASTER operative is fighting: If it has SPEED 4+, its melee weapons have the Balanced weapon rule. If it has SPEED 7+, its melee weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名友方流亡驭龙师特工进行近战时：若它具有 SPEED 4+，其近战武器具有平衡武器规则。若它具有 SPEED 7+，其近战武器具有无休武器规则。"
+        },
+        "fluff": {
+          "en": "In rapid hit-and-run lunges or daring thrusts through enemy lines, the poise and balance of Exodites and their dragons at speed are legendary.",
+          "zh": "在迅疾的打了就跑式猛扑或大胆贯穿敌阵的突刺中，流亡者及其龙类高速行进时的沉稳与平衡感堪称传奇。"
+        }
+      },
+      {
+        "name": {
+          "en": "SINUOUS FLUX",
+          "zh": "幻流行影"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting a friendly EXODITE DRAGON MASTER operative more than 6\" from it, if that friendly operative has SPEED 4+ or SPEED 7+, your opponent cannot re-roll their attack dice.",
+          "zh": "每当一名敌方特工射击一名距离该敌方特工超过 6\" 的己方流亡驭龙师特工时，若那名己方特工的速度为 4+ 或 7+，你的对手不能重掷其攻击骰。"
+        },
+        "fluff": {
+          "en": "Dragon Masters on the hunt are frighteningly evasive predators. The expert riders, as well as their reptilian mounts and hunting beasts, weave and coil to elude the foe’s attacks.",
+          "zh": "狩猎中的驭龙师是令人生畏、极善闪避的掠食者。这些老练的骑手连同他们的爬行类坐骑与猎兽，穿插盘绕，避开敌人的攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "RIDE THEM DOWN",
+          "zh": "碾压他们"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once during each friendly EXODITE DRAGON MASTER MOUNTED operative’s activation, whenever it ends its move during the Sprint action: If it moved 4\" or more during that action, you can inflict 1 damage on one enemy operative within its control range. If it moved 7\" or more during that action, or it’s a CLANBLADE operative, you can inflict D3 damage on one enemy operative within its control range instead.",
+          "zh": "在每名友方流亡驭龙师骑乘特工的激活中一次，当其结束疾跑行动中的移动时：若它在该行动中移动了 4\" 或更多，你可以对其控制范围内的一名敌方特工造成 1 点伤害。若它在该行动中移动了 7\" 或更多，或它是一名氏族之刃特工，则你可以改为对其控制范围内的一名敌方特工造成 D3 点伤害。"
+        },
+        "fluff": {
+          "en": "Drakesteeds are large and ferocious beasts, utterly deadly when their slashing talons and rending fangs are magnified by crushing impact.",
+          "zh": "龙骥是体型庞大、生性凶猛的野兽，当它们劈砍的利爪和撕裂猎物的獠牙在碾压般的撞击下威力倍增时，便无比致命。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SURVIVALIST SPIRIT",
+          "zh": "生存家之魂"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly EXODITE DRAGON MASTER MOUNTED operative’s activation or counteraction, before or after it performs an action. Until the start of its next activation, you can ignore any changes to that operative’s weapon stats from being injured.",
+          "zh": "在一名己方骑乘的流亡驭龙师特工激活或反制期间，在其执行行动之前或之后，使用此交战计谋。直到其下次激活开始，你可以忽略该特工因受创而产生的任何武器属性变化。"
+        },
+        "fluff": {
+          "en": "Dragon Masters have endured long lives of gruelling trials. Their deep reserves of spiritual resilience harden them against many hurts.",
+          "zh": "驭龙师在其漫长的一生中历经艰苦磨砺。他们深厚的精神韧性储备使他们能够坚强地面对诸多伤痛。"
+        }
+      },
+      {
+        "name": {
+          "en": "LEAP",
+          "zh": "跃行"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action. Instead of moving that operative, remove it from the killzone and set it back up in a location it can be placed within 1\" horizontally of its original location. This distance cannot be measured through terrain feature s more than 2\" tall, and that operative cannot be set up on Vantage terrain higher than 2\" from the killzone floor. That operative is treated as having moved 4\" for the purposes of its movement allowance and has SPEED 3-.",
+          "zh": "当一名己方骑乘的流亡驭龙师特工执行冲刺行动时，使用此交战计谋。不移动该特工，而是将其从杀戮区移除，并重新设置在一个与其原位置水平距离不超过 1\"、且可以放置它的位置。测量该距离时不能穿过高度超过 2\" 的地形模型，且该特工不能设置在高出杀戮区地面超过 2\" 的制高点地形上。就移动额度而言，该特工视为已移动 4\"，且速度为 3-。"
+        },
+        "fluff": {
+          "en": "The preternatural agility and corded muscles of drakesteeds enable them to rapidly reposition in a single, nimble motion.",
+          "zh": "龙骥拥有超凡的敏捷和筋腱分明的肌肉，使它们能够以一个轻巧的动作迅速转移。"
+        }
+      },
+      {
+        "name": {
+          "en": "FERAL HUNGER",
+          "zh": "野性饥渴"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly EXODITE DRAGON MASTER operative, if it’s fighting against a wounded enemy operative with its Drakesteed fangs & talons or fangs & talons. You can re-roll any of your attack dice.",
+          "zh": "在为己方流亡驭龙师特工掷攻击骰后，若该特工正使用其龙骥的獠牙与利爪或獠牙与利爪，与一名受伤的敌方特工进行近战，你可以使用此交战计谋。你可以重掷你的任意攻击骰。"
+        },
+        "fluff": {
+          "en": "With the scent of blood and fear in the air, the Exodites will willingly unleash their carnivorous dragons’ most vicious and feral instincts.",
+          "zh": "空气中弥漫着血腥与恐惧的气息，流亡者会甘愿释放其食肉龙类最凶残、最野性的本能。"
+        }
+      },
+      {
+        "name": {
+          "en": "RIDING MASTERY",
+          "zh": "精于骑术"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly EXODITE DRAGON MASTER MOUNTED operative performs the Sprint action during its activation. During that action, that operative can perform the Pick Up Marker, Place Marker or a mission action (you can determine control during that action to do so), and any remaining move distance it had from that Sprint action can be used after it does so.",
+          "zh": "当一名己方骑乘的流亡驭龙师特工在其激活期间执行疾跑行动时，使用此交战计谋。在该行动期间，该特工可以执行拾取标识、放置标识或任务行动（为执行上述行动，你可以在该行动期间确定控制权），并且其在该疾跑行动中剩余的任何移动距离，都可以在其执行上述行动之后使用。"
+        },
+        "fluff": {
+          "en": "Dragon Masters’ command of their drakesteeds is paired with the exceptional dexterity and athleticism of their own species. In defence of their clan’s future, Dragon Masters can perform incredible feats of manoeuvre while surging through hostile territory.",
+          "zh": "驭龙师对龙骥的驾驭能力，与其自身种族非凡的灵巧和运动天赋相辅相成。为守护氏族的未来，驭龙师在冲入敌对领地时能够展现令人难以置信的机动壮举。"
+        }
+      }
+    ],
+    "strategic_asset": [
+      {
+        "name": {
+          "en": "MOONSONG CULL",
+          "zh": "月吟清歼"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once during each of this operative’s activations, after it’s performed the Sprint action forwards and incapacitated an enemy operative during the Fight action, if it’s no longer within control range of enemy operatives, you can use this rule. If you do, it can immediately perform a free Sprint action forwards using any remaining move distance it had from that first Sprint action, but it cannot pivot during that free action. That operative can perform two Sprint actions during its activation to do so, and its SPEED is measured by the distance moved during both Sprint actions combined. The operative cannot have performed any other actions between those actions.",
+          "zh": "在此特工的每次激活中，仅一次，在它向前执行疾驰行动并在近战行动中使一名敌方特工陷入残废后，若它不再处于敌方特工的控制范围内，你可以使用此规则。若你如此做，它可以立即向前执行一次疾驰，作为无消耗行动，并使用它第一次疾驰行动所剩余的任何移动距离，但在该无消耗行动期间不能枢转。该特工为此可以在其激活期间执行两次疾驰行动，而其 SPEED 按两次疾驰行动中所移动距离的总和计算。该特工在这两次行动之间不能执行任何其他行动。"
+        },
+        "fluff": {
+          "en": "The mythic weapons after which moonblades are named were said to sing louder with every soul thread they severed. Some Clanblades emulate this haunting dirge, surging from prey to prey with the screams and ar terial sprays of their foes ever in their wake.",
+          "zh": "据说，月刃得名的那些神话武器每斩断一条灵魂丝线，歌声便会更加嘹亮。一些氏族之刃效仿这萦绕不散的挽歌，从一名猎物扑向另一名猎物，身后始终伴随着敌人的惨叫与飞溅的动脉血。"
+        }
+      },
+      {
+        "name": {
+          "en": "SPECTRAL NIMBUS",
+          "zh": "幻光之晕"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once per turning point, when this operative is fighting or retaliating, after your opponent rolls their attack dice, but before re-rolls, you can use this rule. If you do, your opponent cannot retain attack dice results of less than 6 as critical successes during that sequence (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+          "zh": "每个转折点一次，当此特工进行近战或还击时，在你的对手掷其攻击骰之后但重掷之前，你可以使用此规则。若你如此做，在该序列中，你的对手不能将点数小于 6 的攻击骰结果保留为关键成功（例如因致命、撕裂或严重武器规则所致）。"
+        },
+        "fluff": {
+          "en": "Those Clanblades fated to endure the deadliest trials master their control of the scaleshield’s energies. They become skilled in imbuing their own psychic gifts through its haptic controls, projecting a warding nimbus of empyric energy that can cast aside what should be the most grievous of wounds.",
+          "zh": "那些注定要经历最致命试炼的氏族之刃精通了对鳞盾能量的控制。他们善于通过其触觉控制装置灌注自身的灵能天赋，投射出一圈守护灵能光晕，能够化解本应最为严重的创伤。"
+        }
+      },
+      {
+        "name": {
+          "en": "FOCUSED REFLECTION",
+          "zh": "专注反射"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is shooting this operative while within 6\" of it, if you allocate one or more critical successes to block your opponent’s attack dice, you can use this rule. If you do, after the action, before incapacitated operatives are removed (including this one, if relevant), inflict 1 damage on that enemy operative for each critical success allocated this way.",
+          "zh": "每当一名敌方特工在距离此特工 6\" 以内射击此特工时，若你分配一个或更多关键成功来格挡对手的攻击骰，你可以使用此规则。若你如此做，在该行动之后、在残废的特工被移除之前（包括此特工，若适用），每以此方式分配一个关键成功，便对该敌方特工造成 1 点伤害。"
+        },
+        "fluff": {
+          "en": "With preternatural reactions and expert tilts of their scaleshield, the Clanblade is capable of angling the refracted energy of an honourless foe’s shots right back at them.",
+          "zh": "凭借超自然的反应与对鳞盾的精湛倾斜操控，氏族之刃能够调整角度，将无耻敌人的射击中折射的能量径直反射回他们身上。"
+        }
+      },
+      {
+        "name": {
+          "en": "SPEARTIP OF THE CLAN",
+          "zh": "氏族矛首"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever this operative is fighting: If it has SPEED 4+, the first time you strike with a normal success during that sequence, inflict 1 additional damage. If it has SPEED 7+, add 1 to the Normal Dmg stat of melee weapons on its datacard.",
+          "zh": "每当本特工进行近战时：若它具有 SPEED 4+，则在本次序列中你首次以普通成功出击时，造成 1 点额外伤害。若它具有 SPEED 7+，则其数据卡上的近战武器的常规伤害加 1。"
+        },
+        "fluff": {
+          "en": "It is the Clanblade’s ritual role amongst their triad to lead the charge into their prey. The most storied exemplars hit their targets like a celestial lance, speed itself honed as much as any weapon in their arsenal.",
+          "zh": "在他们的三人组中，率先向猎物发起冲锋是氏族之刃的仪式职责。最具传奇色彩的典范会像天界长枪般刺中目标，其速度本身也如他们军械库中的任何武器一样经过千锤百炼。"
+        }
+      },
+      {
+        "name": {
+          "en": "BLADED STANCE",
+          "zh": "横刀招架"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever this operative is fighting or retaliating with its moonblades, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "zh": "每当此特工使用其月刃进行近战或反击时，你可以在正常顺序之前结算你的一个成功。若你如此做，该成功必须用于格挡。"
+        },
+        "fluff": {
+          "en": "Clanblades sharpen their martial skills by hunting some of the most dangerous dragons. These are creatures of such speed and strength that only those with reactions swift enough to blunt and deflect their first strike ever survive the encounter.",
+          "zh": "氏族之刃通过猎杀一些最危险的龙来磨砺武艺。这些生物的速度与力量如此惊人，以至于只有反应迅捷到足以削弱并偏转其首次出击的人，才能在遭遇中存活下来。"
+        }
+      },
+      {
+        "name": {
+          "en": "NOMAD EXECUTIONER",
+          "zh": "游猎处决者"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever this operative is performing the Sprint action, it can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Sprint action can be used after it does so). Note that as the Shoot action occurs before the Sprint action ends, for that Shoot action, this operative’s SPEED is whatever it had before beginning the Sprint action.",
+          "zh": "每当此特工执行冲刺行动时，它可以在该行动期间执行射击行动（它必须在可被放置的位置这样做，并且它在该冲刺行动中剩余的移动距离可在其这样做之后使用）。注意，由于射击行动发生在冲刺行动结束之前，对于该次射击行动，此特工的速度为其开始冲刺行动之前的数值。"
+        },
+        "fluff": {
+          "en": "Those who think to outmanoeuvre hunting groups of Dragon Masters are rapidly tracked down by the triads’ exceptionally dexterous marksmen. Leystalkers unlimber, load, aim and fire their long rifles in single, graceful movements on the move, already seeking out their next target before the first victim falls.",
+          "zh": "那些自以为能靠机动摆脱流亡驭龙师狩猎小队的人，很快就会被三人组中身手格外敏捷的射手们追踪到。地脉潜行者以一个个优雅流畅的动作，在移动中卸下、装填、瞄准并击发长步枪，在第一个受害者倒下之前，就已开始寻找下一个目标。"
+        }
+      },
+      {
+        "name": {
+          "en": "ELUSIVE PHANTASM",
+          "zh": "虚幽幻影"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "At the end of each Firefight phase, if this operative isn’t within control range of enemy operatives, it can perform a free Sprint or Turn action, but it cannot move more than 3\" during that action and its SPEED remains the same. Note that it must still have the necessary amount of movement allowance remaining this turning point.",
+          "zh": "在每个交战阶段结束时，若此特工不在敌方特工的控制范围内，它可执行一次免费的冲刺或转向行动，但在该行动期间它的移动距离不能超过 3\"，且其速度保持不变。注意，它在本转折点仍必须拥有所需数量的剩余移动额度。"
+        },
+        "fluff": {
+          "en": "Leystalkers are constantly on the move. They scout the triad’s hunting ground, seek the foe’s position and test their strengths, all while slipping through the enemy’s clutches again and again. Their skills have led a number of the Exodites' foes to believe them some kind of insubstantial spirit. While the enemy's paranoia grows, a Leystalker is already drawing a bead on them from yet another unexpected angle.",
+          "zh": "地脉潜行者始终步履不停。他们侦察三人组的猎场，寻找敌人的位置并试探其强弱，同时一次又一次地从敌人的掌心中溜走。他们的本领让不少流亡者的敌人相信，他们不过是某种虚无缥缈的灵体。就在敌人的疑惧不断滋长之际，地脉潜行者已从又一个意想不到的角度举枪瞄准了他们。"
+        }
+      },
+      {
+        "name": {
+          "en": "FATED SHOT",
+          "zh": "命定一击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once per turning point, when this operative performs the Shoot action and you select a profile of its long rifle, you can use this rule. If you do, select one of the following rules for it to have until the end of that sequence: Enemy operatives cannot be obscured. Having other friendly EXODITE DRAGON MASTER operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected as a valid target.",
+          "zh": "每个转折点一次，当本特工执行射击行动并选择其长步枪的一个档案时，你可以使用此规则。若你如此做，从以下规则中选择一项，令其具有该规则直到该序列结束：敌方特工不能被遮挡。敌方特工的控制范围内有其他友方流亡驭龙师特工时，不会阻止该敌方特工被选为有效目标。"
+        },
+        "fluff": {
+          "en": "Some Leystalkers read hidden paths in a world’s ley lines for more than themselves. They trace the route of a precision shot so that it lances through gusting fumes and lashing vegetation, whispering safely past allies and into the most vulnerable spot of a foe’s defences.",
+          "zh": "有些地脉潜行者解读世界地脉中的隐秘路径，并不只为自己。他们循着一条精准射击的路线，让它穿过翻涌的烟气与抽打的植被，悄然安全地掠过盟友，直入敌人防御最脆弱的部位。"
+        }
+      },
+      {
+        "name": {
+          "en": "NEXUS SENTINEL",
+          "zh": "节点哨位"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once per turning point, this operative can perform the Guard action during its activation regardless of the killzone if it has SPEED 3- (see close quarters rules, Kill Team Core Book). Whenever this operative performs a pointblank shot as a result of the Guard action, don’t worsen the Hit stat of its weapons as a result of performing a point-blank shot.",
+          "zh": "每个转折点一次，若本特工具备 SPEED 3-，则无论处于哪个杀戮区，它都可以在激活期间执行戒备行动（见《杀戮小队》核心规则书中的近距离战斗规则）。每当本特工因戒备行动而进行抵近射击时，不要因执行抵近射击而使其武器的命中属性恶化。"
+        },
+        "fluff": {
+          "en": "Where lines of power converge – whether the vivid leys of an Exodite world or the muted energies of natural flows – Leystalkers can access sensory perceptions of incredible breadth and acuity. Few enemies can approach such a site held by a Leystalker without detection.",
+          "zh": "在力量线汇聚之处——无论是流亡者世界鲜明的地脉，还是自然流动的幽微能量——地脉潜行者都能触及无比宽广而敏锐的感官知觉。很少有敌人能在不被察觉的情况下接近由地脉潜行者据守的此类地点。"
+        }
+      },
+      {
+        "name": {
+          "en": "GLOAMING MANTLE",
+          "zh": "暮影斗篷"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting this operative from more than 8\" away, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it; if you can retain any cover saves, you can retain one cover save as a critical success instead.",
+          "zh": "每当一名特工从超过 8\" 的距离射击此特工时，若你无法保留任何掩护豁免，你可以不掷骰，将你的一枚防御骰保留为普通成功；若你可以保留任何掩护豁免，则你可以改为将一个掩护豁免保留为关键成功。"
+        },
+        "fluff": {
+          "en": "Masters of merging with their environment and invoking the cloaking energies of hidden ley lines, Leystalkers can fade from the scrutiny of those attempting to hunt them as if mantling themselves in a supernatural gloaming.",
+          "zh": "精于与周遭环境融为一体、并能唤起隐秘地脉中掩蔽能量的地脉潜行者，可以从试图追猎他们者的审视中隐去身形，仿佛披上了一袭超自然的暮色。"
+        }
+      },
+      {
+        "name": {
+          "en": "WAILS OF THE WORLD",
+          "zh": "世界之恸"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "WAILS OF THE WORLD 1AP PSYCHIC. Select one enemy operative visible to this operative. Subtract 2\" from the Move stat of that operative and each other enemy operative within 2\" of it until the end of their next activations respectively (this isn’t cumulative with being injured). MOUNTED operatives are unaffected. Roll 2D3 separately for each of those operatives: inflict damage on that operative equal to the difference between the result and their new Move stat (this takes precedence over stats not changing during an action). MOUNTED operatives are unaffected. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+          "zh": "世界之恸 1AP 灵能。选择一名对本特工可见的敌方特工。使该特工以及位于其 2\" 内的每名其他敌方特工的移动属性减 2\"，直到其各自的下一次激活结束（此效果不与受创叠加）。骑乘特工不受影响。分别为这些特工中的每一名掷 2D3：对该特工造成等同于掷骰结果与其新移动属性之间差值的伤害（此效果在规则优先级上高于行动期间属性不得改变的限制）。骑乘特工不受影响。本特工位于敌方特工的控制范围内时不能执行此行动，且每个转折点不能执行超过一次。"
+        },
+        "fluff": {
+          "en": "A keening lament emitted by a Stonesinger signals their abhorrence of the foe. It rises in a reverberating wail until the air around the enemy and the ground beneath them shudder. Those without the agility to retain their footing risk being claimed by sudden crevasses, struck by tumbling rocks or mired in viscous flows of formerly solid matter.",
+          "zh": "石歌者发出的凄厉挽歌宣告着他们对敌人的憎恶。它以回荡的哀号不断升高，直到敌人周围的空气与脚下的地面都为之战栗。那些不够敏捷、无法保留站立时的平衡的人，可能会被骤然张开的裂隙吞没、被翻滚的岩石击中，或陷在原本坚固的物质所化的黏稠流浆之中。"
+        }
+      },
+      {
+        "name": {
+          "en": "CLEANSING OF THE PALE MOON",
+          "zh": "皎月清祓"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "CLEANSING OF THE PALE MOON 1AP PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. Remove one rules effect or stat change your opponent has applied to it (e.g. Poison token, -1APL, cannot be activated or perform actions, etc.) This cannot allow it to regain lost wounds, remove mission pack rules or ignore the effects of being injured. This operative cannot perform this action while within control range of an enemy operative. Note that unlike this operative’s other unique action upgrades, it can perform this action more than once per turning point.",
+          "zh": "皎月清祓 1AP 灵能。选择一名此特工可见的己方流亡驭龙师特工。移除对手已对其施加的一项规则效果或属性变化（例如中毒指示物、-1APL、无法被激活或执行行动等）。这不能使其恢复已失去的生命值、移除任务包规则或无视受创的效果。此特工在敌方特工的控制范围内时不能执行此行动。注意，与此特工的其他独特行动升级不同，它每个转折点可以执行此行动不止一次。"
+        },
+        "fluff": {
+          "en": "The Stonesinger weaves a psychic skirl of purification. Toxins are purged and anguish is soothed as the longlost Maiden Moon is invoked.",
+          "zh": "石歌者编织出一曲净化的灵能尖音。随着失落已久的 Maiden Moon 被唤请，毒素被涤净，悲苦也随之得到安抚。"
+        }
+      },
+      {
+        "name": {
+          "en": "SOW THE SEEDS",
+          "zh": "播下种子"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once per turning point, during this operative’s activation, before or after it performs an action, you can use this rule. If you do, select one objective marker it controls. Until this operative is incapacitated, until you use this rule again or until an enemy operative controls that marker (whichever comes first), this operative is treated as contesting that marker with an APL of 1 and controlling it for the purposes of mission actions and victory conditions (even if it’s not within this operative’s control range). Note that this could allow this operative to perform a mission action that would require it to control that marker.",
+          "zh": "每个转折点一次，在该特工激活期间，在其执行行动之前或之后，你可以使用此规则。若你如此做，选择一个其控制的目标标识。直到该特工残废、直到你再次使用此规则，或直到一名敌方特工控制该标识（以先发生者为准），该特工视为以行动点数上限 1 争夺该目标标识，并且就任务行动和胜利条件而言控制该标识（即使它不在该特工的控制范围内）。请注意，这可能使该特工能够执行本会要求其控制该标识的任务行动。"
+        },
+        "fluff": {
+          "en": "Quickening the slow rhythms of plant life, unnaturally motile vines and roots burst forth, marking sites as under the Stonesinger’s dominance.",
+          "zh": "植物生命缓慢的节律被催快，反常地能够活动的藤蔓与根须破土而出，将各处标记为石歌者统御之地。"
+        }
+      },
+      {
+        "name": {
+          "en": "WIND’S GRACE",
+          "zh": "风恩庇佑"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "WIND’S GRACE 1AP PSYCHIC. Select one friendly EXODITE DRAGON MASTER operative visible to this operative. Until the start of this operative’s first activation in the next turning point, until it’s incapacitated or until it performs this action again (whichever comes first), that selected operative’s SPEED is one higher (i.e. if it would have SPEED 3-, it has SPEED 4+; if it would have SPEED 4+, it has SPEED 7+). This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+          "zh": "风恩庇佑 1AP 灵能。选择一名此特工可见的己方流亡驭龙师特工。直到下一转折点时此特工首次激活开始为止，直到其残废为止，或直到其再次执行此行动为止（以先发生者为准），该被选中特工的SPEED提高一（即，若其SPEED原本为3-，则其SPEED为4+；若其SPEED原本为4+，则其SPEED为7+）。此特工在敌方特工的控制范围内时不能执行此行动，且每个转折点不能执行此行动多于一次。"
+        },
+        "fluff": {
+          "en": "With swirling zephyrs, the psyker blurs their allies’ forms to shield them.",
+          "zh": "灵能者卷起旋舞的和风，模糊盟友的身形以保护他们。"
+        }
+      },
+      {
+        "name": {
+          "en": "EARTHEN WRATH",
+          "zh": "大地之怒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "This operative has the following ranged weapon: Earthen Wrath NAME ATK HIT DMG Earthen Wrath 4 3+ 4/3 WR Devastating 2, Saturate, Earthen Wrath * * Earthen Wrath: If the target is in cover, this weapon has the Lethal 5+ weapon rule.",
+          "zh": "此特工拥有以下远程武器：大地之怒 名称 攻击 命中 伤害 大地之怒 4 3+ 4/3 武器规则 毁灭 2，集中，大地之怒 * * 大地之怒：若目标拥有掩护，此武器具有致命 5+ 武器规则。"
+        },
+        "fluff": {
+          "en": "A Stonesinger’s eldritch gesture can command eruptions of rocky shards or liquefy once solid ground to engulf the foe.",
+          "zh": "石歌者诡秘的手势可号令岩片迸发，也可将曾经坚实的地面液化以吞没敌人。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "DRAGONSCALE MESH",
+          "zh": "龙鳞网甲"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly EXODITE DRAGON MASTER MOUNTED operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead.",
+          "zh": "每个转折点一次，当一名特工射击一名己方骑乘的流亡驭龙师特工时，在掷防御骰步骤中，你可以改为将你的一个普通成功保留为关键成功。"
+        },
+        "fluff": {
+          "en": "These unique suits of mesh armour incorporate the glittering, crystalline scales of elder dragons and can withstand even esoteric assaults.",
+          "zh": "这些独特的网状护甲融入了远古巨龙闪耀如水晶的鳞片，甚至能够抵御秘法攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "CLAN TALISMANS",
+          "zh": "氏族护符"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly EXODITE DRAGON MASTER MOUNTED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": "每个转折点一次，当一名己方骑乘的流亡驭龙师特工进行射击、近战或反击时，若你掷出两个或更多失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Potent talismans may invoke celestial myths, bear the blessings of clan lords, or carry arcane technology and psychic sigils. Such tokens instil a resolve to fight for the clan with exquisite grace and finesse.",
+          "zh": "强大的护符可以唤起天界神话，承载氏族领主的祝福，或携带奥术科技与灵能印记。此类信物能激发为氏族而战的决心，让人以极其优雅、巧妙的方式投入战斗。"
+        }
+      },
+      {
+        "name": {
+          "en": "LILEATHAN CRYSTAL MATRICES",
+          "zh": "利莱斯安晶阵"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly EXODITE DRAGON MASTER operative is performing the Shoot action and you select a solar carbine or a profile of its long rifle, you can use this rule. If you do, until the end of that activation, that weapon has the Piercing 1 weapon rule.",
+          "zh": "每个转折点一次，当一名己方流亡驭龙师特工执行射击行动，并且你选择曜光卡宾枪或其长步枪的某一武器档案时，你可以使用此规则。若你如此做，直到该次激活结束，该武器具有穿刺 1 武器规则。"
+        },
+        "fluff": {
+          "en": "Exceptionally rare crystals from the hardest to reach maiden worlds focus the shots of the Exodites’ laser weaponry into searing beams.",
+          "zh": "来自最难抵达的处女世界的极其罕见水晶，将流亡者激光武器的射击聚焦成灼热的光束。"
+        }
+      },
+      {
+        "name": {
+          "en": "SPIRIT STONES",
+          "zh": "灵魂石"
+        },
+        "text": {
+          "en": "Whenever a friendly EXODITE DRAGON MASTER MOUNTED operative is incapacitated, you gain 1CP.",
+          "zh": "每当一名己方骑乘的流亡驭龙师特工残废时，你获得 1CP。"
+        },
+        "fluff": {
+          "en": "Spirit stones carrying the souls of a former triad are priceless artefacts whose occupants provide wisdom to their living peers. Should the bearer of such treasures fall in battle, their comrades fight all the harder to recover their stone and those of the long departed. Such a collection of the clan’s most powerful souls cannot be allowed to slip into the enemy’s profane clutches.",
+          "zh": "承载着昔日三人组灵魂的灵魂石是无价的神器，石中的灵魂会为在世的同伴提供智慧。若此类珍宝的持有者在战斗中倒下，其战友便会愈加奋力战斗，以夺回其灵魂石以及那些早已逝去者的灵魂石。绝不能让这样一批汇集了氏族最强大灵魂的灵魂石落入敌人亵渎的魔掌。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Remaining Actions",
+        "zh": "剩余行动"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sow the Seeds",
+        "zh": "播下种子"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Speed (SPEED 3- indicated by no token)",
+        "zh": "速度（无指示物表示 SPEED 3-）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spectral Nimbus",
+        "zh": "幻光之晕"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wails of the World",
+        "zh": "世界之恸"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wind’s Grace",
+        "zh": "风恩庇佑"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Song of Renewal",
+        "zh": "焕新之吟"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Fated Shot",
+        "zh": "命定一击"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Nexus Sentinel",
+        "zh": "节点哨位"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Dragonscale Mesh",
+        "zh": "龙鳞网甲"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Clan Talismans",
+        "zh": "氏族护符"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lileathan Crystal Matrices",
+        "zh": "利莱斯安晶阵"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sprint template",
+        "zh": "疾驰模板"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Front/Back Pivot Template",
+        "zh": "前/后枢转模板"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Centre Pivot Template",
+        "zh": "中心枢转模板"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "发现 strategic_asset 计谋 15 条（schema 外附加键）",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,883 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "canoptek-circle",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/canoptek-circle",
+    "fetched": "2026-12-28",
+    "sha256_html": "ac9f2adf4758fb7a2fd5fe1193e6c386eb1d59d24ec13f7ee35b6e7a703e46b8",
+    "html_bytes": 1407540,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Canoptek Circle",
+    "zh": "冥工之环"
+  },
+  "faction": {
+    "en": "Necrons",
+    "zh": "太空死灵"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "tomb-world",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "canoptek-circle:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Geomancer",
+        "zh": "地相技师"
+      },
+      "keywords": [
+        "CANOPTEK CIRCLE",
+        "NECRON",
+        "LEADER",
+        "CRYPTEK",
+        "GEOMANCER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 14,
+      "base": "⌀50mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tremorglaive (part matter)",
+            "zh": "震颤长刀（切割物质）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Piercing Crits 2"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Piercing Crits 2",
+            "zh": "穿刺 1，关键穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Tremorglaive (quake)",
+            "zh": "震颤长刀（撼动）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Seek Light",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Seek Light, Stun",
+            "zh": "爆炸 2\"，追踪轻型，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Tremorglaive (sweep)",
+            "zh": "震颤长刀（横扫）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Severe",
+            "Shock",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Severe, Shock, Stun",
+            "zh": "严重，震荡，晕眩"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Obelisk Node Control",
+            "zh": "控制方尖碑节点"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative would perform a mission action (excluding Pick Up Marker or Retrieve, Approved Ops 2025), if it requires this operative to control an objective marker, you can instead determine control from one of your OBELISK NODE markers. Whenever this operative would perform the Operate Hatch action, you can open or close a hatchway thats access point is within 1\" of one of your OBELISK NODE markers instead. Note that you must still fulfil the Operate Hatch action’s conditions.",
+            "zh": "每当本特工将执行任务行动时（不包括认证行动任务包2025中的拾取标识或取回），如果该行动要求本特工控制目标标识，你可以改为根据你的一个方尖碑节点标识来确定控制。每当本特工将执行操作舱门行动时，你可以改为打开或关闭一个舱门，只要该舱门的访问点位于你的一个方尖碑节点标识的 1\" 以内。注意，你仍必须满足操作舱门行动的条件。"
+          }
+        },
+        {
+          "name": {
+            "en": "GEOMANTIC DISTURBANCE",
+            "zh": "地相干扰"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select a point on a terrain feature; that point must be visible to and within 8\" of this operative. Separately roll 2D6 for each operative within 2\" of that point. If the result is higher than that operative’s remaining wounds, inflict damage on it equal to the difference. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+            "zh": "选择地形模型上的一点；该点必须对本特工可见，且位于本特工 8\" 以内。分别为距离该点 2\" 以内的每名特工掷 2D6。如果结果高于该特工剩余的耐伤，则对其造成等于该差值的伤害。当本特工具备隐匿命令时，或处于敌方特工的控制范围内时，本特工不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "CANOPTEK CONTROL",
+            "zh": "控制冥工"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one friendly CANOPTEK operative visible to and within 6\" of this operative. Alternatively, you can select one friendly CANOPTEK CIRCLE CANOPTEK operative that’s visible to this operative and within your OBELISK NODE MATRIX (SUPPORT doesn’t apply to this selection). That selected operative can immediately perform a 1AP action for free; during that action, it cannot move more than 2\", or must be set up wholly within 2\" if it’s removed and set up again. This operative cannot perform this action while within control range of an enemy operative, or while counteracting.",
+            "zh": "支援。选择一名己方冥工特工，该特工必须对本特工可见，且位于本特工 6\" 以内。或者，你可以选择一名己方冥工之环冥工特工，该特工对本特工可见，且位于你的方尖碑节点矩阵内（支援不适用于此选择）。该被选中的特工可以立即免费执行一次 1AP 行动；在该行动期间，它移动不能超过 2\"，或者如果它被移除并重新布置，则必须完全位于 2\" 以内。当本特工处于敌方特工的控制范围内时，或正在反制时，本特工不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "MOLECULAR BREACH",
+            "zh": "分子突破"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "$19",
+            "zh": "支援。选择一名己方冥工之环特工，该特工必须对本特工可见，且位于本特工 6\" 以内。或者，你可以选择一名己方冥工之环特工，该特工对本特工可见，且位于你的方尖碑节点矩阵内（支援不适用于此选择）。该被选中的特工下一次执行会移动的行动时，不要移动它。改为将其从杀戮区移除，并在其原位置水平方向上、完全位于与其移动属性相等的距离内重新布置（若该行动为冲刺，则为 3\"）（在使用近距离战斗规则的杀戮区中，例如杀戮区：墓穴世界，该距离可以越过并穿过墙体地形来测量，且该特工可以布置在另一侧）。注意，它在执行冲锋行动时不会获得额外距离。它必须布置在可以放置的地点，且除非是冲锋行动，否则不能布置在敌方特工的控制范围内。当本特工处于敌方特工的控制范围内时，本特工不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "canoptek-circle:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Canoptek Macrocyte Accelerator",
+        "zh": "冥工加速巨虫"
+      },
+      "keywords": [
+        "CANOPTEK CIRCLE",
+        "NECRON",
+        "CANOPTEK",
+        "MACROCYTE",
+        "ACCELERATOR"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Spark",
+            "zh": "火花"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 4,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 4\", Piercing 1",
+            "zh": "射程 4\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws & spark",
+            "zh": "利爪和火花"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Stun",
+            "zh": "致命 5+，晕眩"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "OVERCHARGE",
+            "zh": "过载"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one other friendly CANOPTEK operative visible to and within 3\" of this operative. Alternatively, if this operative is within your OBELISK NODE MATRIX, you can select one other friendly CANOPTEK CIRCLE CANOPTEK operative within your OBELISK NODE MATRIX. Until the end of that selected operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择另一名己方冥工特工，该特工必须对本特工可见，且位于本特工 3\" 以内。或者，如果本特工位于你的方尖碑节点矩阵内，你可以选择另一名位于你的方尖碑节点矩阵内的己方冥工之环冥工特工。直到该被选中特工的下一次激活结束为止，其行动点数上限加 1。当本特工处于敌方特工的控制范围内时，本特工不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "CRANIAL OVERLOAD",
+            "zh": "头脑过载"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to and within 3\" of this operative. Alternatively, if this operative is within your OBELISK NODE MATRIX, you can select one enemy operative within your OBELISK NODE MATRIX. Until the end of that enemy operative’s next activation, subtract 1 from its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名敌方特工，该特工必须对本特工可见，且位于本特工 3\" 以内。或者，如果本特工位于你的方尖碑节点矩阵内，你可以选择一名位于你的方尖碑节点矩阵内的敌方特工。直到该敌方特工的下一次激活结束为止，其行动点数上限减 1。当本特工处于敌方特工的控制范围内时，本特工不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "canoptek-circle:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Canoptek Macrocyte Reanimator",
+        "zh": "冥工重生巨虫"
+      },
+      "keywords": [
+        "CANOPTEK CIRCLE",
+        "NECRON",
+        "CANOPTEK",
+        "MACROCYTE",
+        "REANIMATOR"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Atomiser beam",
+            "zh": "解离光束"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 6,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Lethal 5+",
+            "zh": "射程 6\"，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Claws & tail",
+            "zh": "利爪和尖尾"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reanimate",
+            "zh": "重生"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when another friendly CANOPTEK CIRCLE operative would be incapacitated, if that operative is visible to and within 6\" of this operative, or if this and that operative are within your OBELISK NODE MATRIX, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that action within this operative’s control range or within your OBELISK NODE MATRIX. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": "每个转折点一次，当另一名己方冥工之环特工将陷入残废时，如果该特工对本特工可见且位于本特工 6\" 以内，或者如果本特工与该特工均位于你的方尖碑节点矩阵内，你可以使用此规则，前提是本特工与该特工均不处于敌方特工的控制范围内。若你如此做，该己方特工不会残废，剩余 1 点耐伤，且在该行动余下的时间内不能残废。该行动结束后，该己方特工可以立即免费执行一次冲刺行动，但必须在该行动结束时位于本特工的控制范围内或你的方尖碑节点矩阵内。分别从本特工和该特工的行动点数上限属性中减去 1，直到它们各自的下一次激活结束为止；如果此规则是在该己方特工的激活期间使用的，则该激活结束。如果本特工已残废，或者此次为射击行动且本特工将作为主要目标或次要目标，则你不能使用此规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "NANOSCARAB BEAM",
+            "zh": "纳米甲虫光束"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly CANOPTEK CIRCLE operative visible to and within 6\" of this operative. Alternatively, if this operative is within your OBELISK NODE MATRIX, you can select one other friendly CANOPTEK CIRCLE operative within your OBELISK NODE MATRIX. The selected operative regains up to 3D3 lost wounds. It cannot be an operative that the Reanimate rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+            "zh": "选择一名己方冥工之环特工，该特工必须对本特工可见，且位于本特工 6\" 以内。或者，如果本特工位于你的方尖碑节点矩阵内，你可以选择另一名位于你的方尖碑节点矩阵内的己方冥工之环特工。被选中的特工至多恢复 3D3 点已失去的耐伤。它不能是在本转折点期间曾被施以重生规则的特工。当本特工处于敌方特工的控制范围内时，本特工不能执行此行动，且每个转折点不能执行此行动超过一次。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "canoptek-circle:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Canoptek Macrocyte Warrior",
+        "zh": "冥工巨虫战士"
+      },
+      "keywords": [
+        "CANOPTEK CIRCLE",
+        "NECRON",
+        "CANOPTEK",
+        "MACROCYTE",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Gauss scalpel",
+            "zh": "高斯剖切机"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Tesla caster (focused)",
+            "zh": "特斯拉抛射器（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Tesla caster (living lightning)",
+            "zh": "特斯拉抛射器（活体闪电）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": "爆炸 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Claws & tail",
+            "zh": "利爪和尖尾"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Aggressive Defence",
+            "zh": "进攻性防卫"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated by an enemy operative within 2\" of it, before this operative is removed from the killzone, roll one D3: on a 2+, inflict 1 damage on that enemy operative.",
+            "zh": "如果本特工被位于其 2\" 以内的敌方特工残废，则在本特工被移出杀戮区之前，掷一枚 D3：掷出 2+ 时，对该敌方特工造成 1 点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable Construct",
+            "zh": "消耗品构装体"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill / elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘ escape ’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": "在对手的击杀／消灭行动中，本特工会被忽略（当它残废时，以及确定你的起始特工数量时）。如果胜利条件或胜利点数（VP）计分要求特工‘逃脱’、‘存活’或被敌方特工残废，则本特工同样会被忽略（如果它逃脱／存活／被残废，在确定必须有多少名特工逃脱／存活／被残废等时也是如此）。"
+          }
+        },
+        {
+          "name": {
+            "en": "A Ceaseless Scuttling",
+            "zh": "无尽巨虫"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "As a STRATEGIC GAMBIT in each turning point after the first, if you have less than three nonincapacitated friendly CANOPTEK CIRCLE WARRIOR operatives, you can set up another one ready and with a Conceal order wholly within your drop zone (you can select its weapon options as normal).",
+            "zh": "在每个转折点（第一个转折点之后）中，作为一项战略计划，如果你拥有的未残废的己方冥工之环战士特工少于三名，你可以布置另一名这样的特工，使其处于就绪状态并具备隐匿命令，且完全位于你的降落区内（你可以照常选择其武器选项）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "canoptek-circle:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Canoptek Tomb Crawler",
+        "zh": "冥工墓穴爬行者"
+      },
+      "keywords": [
+        "CANOPTEK CIRCLE",
+        "NECRON",
+        "CANOPTEK",
+        "TOMB CRAWLER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀50mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Transdimensional isolator",
+            "zh": "跨维隔振器"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Dimensional Banishment *"
+          ],
+          "rules_text": {
+            "en": "Dimensional Banishment *",
+            "zh": "维度放逐 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Twin gauss reapers (focused)",
+            "zh": "双联高斯收割炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Severe",
+            "zh": "穿刺 1，严重"
+          }
+        },
+        {
+          "name": {
+            "en": "Twin gauss reapers (sweeping)",
+            "zh": "双联高斯收割炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Severe",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Severe, Torrent 1\"",
+            "zh": "穿刺 1，严重，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Claws",
+            "zh": "利爪"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Dimensional Banishment",
+            "zh": "*维度放逐"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "After this operative uses this weapon, if you inflicted damage or retained any critical successes, roll 2D6: if the result is higher than the target’s remaining wounds, the target is incapacitated (taking precedence over rules that prevent incapacitation, e.g. Medic!, FELLGOR RAVAGER Frenzy) and your opponent cannot place a Reanimation marker (HIEROTEK CIRCLE) for that operative, if relevant. This rule has no effect if the target is a NEMESIS operative or Red Terror NPO.",
+            "zh": "此特工使用此武器后，若你造成了伤害或保留了任意关键成功，掷 2D6：若结果高于目标剩余的耐伤，目标即残废（其规则优先级高于阻止残废的规则，例如 Medic!、FELLGOR RAVAGER Frenzy），且若相关，你的对手不能为该特工放置复活标识（HIEROTEK CIRCLE）。若目标是天罚特工或 Red Terror 非玩家特工，此规则无效。"
+          }
+        },
+        {
+          "name": {
+            "en": "Weapon Sentinel",
+            "zh": "武器哨卫"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": "每当你的对手选择有效目标时，若此特工具有隐匿命令，它不能利用轻型地形获得掩护。虽然这可能使此特工被选为目标（前提是其可见），但这不会移除其掩护豁免（若有）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Steadfast",
+            "zh": "坚定守卫"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, you can treat this operative’s APL stat as 3. If you do, this takes precedence over all other rules, meaning any changes to its APL stat are ignored for this.",
+            "zh": "每当判定某个标识的控制权时，你可以将此特工的行动点数上限属性视为 3。若你如此做，其规则优先级高于所有其他规则，这意味着在此事项上，其行动点数上限属性的任何变更均被忽略。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Obelisk Node Matrix",
+        "zh": "方尖碑节点矩阵"
+      },
+      "text": {
+        "en": "Obelisk nodes are concentrations of Necron technology, hubs of energy and data streams. Whether raised up from their sites of ancient burial, formed from restructured local matter or phased into place from a pocket dimension, these angular nodes can empower a Cryptek and their servants. Impelled into positions where they can connect in a matrix of power, they aid the Cryptek’s ambitions whilst hampering their foes.\nAs a STRATEGIC GAMBIT in the first turning point, place your three OBELISK NODE markers wholly within your territory. As a STRATEGIC GAMBIT in each turning point after the first, you can move each of your OBELISK NODE markers up to 3\" horizontally.\nYour OBELISK NODE markers control other markers within 1\" of them that no enemy operatives contest (treat your OBELISK NODE markers as friendly operatives for this purpose). If more than one player would use their OBELISK NODE markers to control the same marker, no OBELISK NODE markers control it.\nWhenever one of your OBELISK NODE markers is within 6\" horizontally of another of your OBELISK NODE markers, those markers and the area between them create an OBELISK NODE MATRIX above and below (in other words, their height in the killzone is irrelevant). If all three of your OBELISK NODE markers fulfil this, it creates a larger combined OBELISK NODE MATRIX.\nWhenever a friendly CANOPTEK CIRCLE operative is within your OBELISK NODE MATRIX:\n- Weapons on its datacard have the Accurate 1 weapon rule.\n- Add 1 to its APL stat (to a maximum of 3).",
+        "zh": "方尖碑节点是太空死灵科技的凝聚体，是能量流与数据流的枢纽。无论是从古老的埋葬地升起，由重构的当地物质构成，还是从口袋维度相位转移到此处，这些有棱有角的节点都能强化一名冥工技师及其仆从。当它们被驱动到能够连接成能量矩阵的位置时，便会助力冥工技师的野心，同时妨碍其敌人。\n在第一转折点中，作为一个战略计划，将你的三个方尖碑节点标识部署为完全位于你的领地内。在第一个转折点之后的每个转折点中，作为一个战略计划，你可以将你的每个方尖碑节点标识水平移动至多 3\"。\n你的方尖碑节点标识控制其 1\" 内未被敌方特工争夺的其他标识（为此目的，将你的方尖碑节点标识视为友方特工）。如果多于一名玩家会用自己的方尖碑节点标识控制同一个标识，则没有任何方尖碑节点标识控制它。\n每当你的其中一枚方尖碑节点标识与你的另一枚方尖碑节点标识水平距离在 6\" 以内时，这些标识以及它们之间的区域会在上方和下方形成一个方尖碑节点矩阵（换言之，它们在杀戮区中的高度无关紧要）。如果你的全部三枚方尖碑节点标识都满足这一条件，则会形成一个更大的组合方尖碑节点矩阵。\n每当一名己方冥工之环特工位于你的方尖碑节点矩阵内时：\n- 其数据卡上的武器具有精准 1 武器规则。\n- 其行动点数上限属性增加 1（最大为 3）。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "HYPERSHIELDING",
+          "zh": "超维护盾"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly CANOPTEK CIRCLE operative, if your OBELISK NODE MATRIX is intervening, or that friendly operative is within your OBELISK NODE MATRIX, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+          "zh": "每当一名特工射击一名己方冥工之环特工时，若你的方尖碑节点矩阵构成阻碍，或该己方特工位于你的方尖碑节点矩阵内，你可以重掷你的任意枚结果相同的防御骰（例如结果为 2 的骰子）。"
+        },
+        "fluff": {
+          "en": "Quantum energies radiate from the matrix, triggered by warding protocols. The haze consumes solid shot in bursts of viridian light and refracts energy blasts, while its wavering veil confounds targeters.",
+          "zh": "量子能量由防护协议触发，自矩阵向外辐射。这层霾在迸发的翠绿光芒中吞噬实弹，并折射能量冲击；而它摇曳的帷幕则令瞄准设备陷入迷惑。"
+        }
+      },
+      {
+        "name": {
+          "en": "CRYPTOGRAVITIC REPULSION",
+          "zh": "冥工重力推斥"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Once per action, the first time an enemy operative would move within your OBELISK NODE MATRIX, the distance is treated as an additional 1\". Note this means if that enemy operative doesn’t have sufficient move distance (e.g. it’s at the end of its move), that operative cannot move within your OBELISK NODE MATRIX.",
+          "zh": "每次行动限一次：当一名敌方特工首次将移动至你的方尖碑节点矩阵内时，该距离按额外增加 1\" 计算。注意，这意味着如果该敌方特工没有足够的移动距离（例如它已到达移动终点），该特工便无法进入你的方尖碑节点矩阵内。"
+        },
+        "fluff": {
+          "en": "The universe’s fundamental forces have long been mastered by the Necrons. As their foes advance, thudding waves and twisting eddies of gravity amongst the obelisk nodes repel potential trespassers.",
+          "zh": "太空死灵早已掌握宇宙的基本力。随着他们的敌人不断推进，方尖碑节点之间轰鸣的重力波与盘旋的重力涡流会击退潜在的擅闯者。"
+        }
+      },
+      {
+        "name": {
+          "en": "TRANSDYNAMIC AMPLIFICATION",
+          "zh": "动力转换增幅"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly CANOPTEK CIRCLE operative is shooting, if your OBELISK NODE MATRIX is intervening, or the target is within your OBELISK NODE MATRIX, that friendly operative’s weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名己方冥工之环特工进行射击时，若你的方尖碑节点矩阵构成阻碍，或目标位于你的方尖碑节点矩阵内，该己方特工的武器便具有无休武器规则。"
+        },
+        "fluff": {
+          "en": "Curving into arcane lenses that compress slivers of reality, the shimmering matrix magnifies the potency of the Necrons’ horrifying energistic technologies.",
+          "zh": "闪烁的矩阵弯曲成玄奥的透镜，压缩着一缕缕现实，并放大太空死灵那些可怖的能量科技的威力。"
+        }
+      },
+      {
+        "name": {
+          "en": "SOULDRAIN",
+          "zh": "吸魂"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is within your OBELISK NODE MATRIX, or whenever it’s fighting or retaliating against a friendly CANOPTEK CIRCLE operative that’s within your OBELISK NODE MATRIX, subtract 1 from both Dmg stats of that enemy operative’s melee weapons (to a minimum of 2) until the end of the activation / counteraction. Note this means if the enemy operative moves through your OBELISK NODE MATRIX, apply this change at the end of that move action until the end of the activation/counteraction.",
+          "zh": "每当一名敌方特工位于你的方尖碑节点矩阵内，或每当它与一名位于你的方尖碑节点矩阵内的己方冥工之环特工进行近战或对其实施反击时，该敌方特工的近战武器的两个 Dmg 属性均减 1（最低为 2），直到该激活／反应结束。注意，这意味着如果该敌方特工穿过你的方尖碑节点矩阵，则在该移动行动结束时应用此变更，直到该激活／反应结束。"
+        },
+        "fluff": {
+          "en": "A lifeless chill creeps into the hearts of those who would dare to breach the Necrons’ realm – an ener vating leeching of strength and vitality that leaves them easy prey.",
+          "zh": "一股毫无生气的寒意渗入那些胆敢进犯太空死灵疆域者的内心——那令人衰弱的榨取之力正抽走他们的力量与活力，使他们沦为唾手可得的猎物。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SHIELD FLARE",
+          "zh": "护盾闪耀"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly CANOPTEK CIRCLE operative. If your OBELISK NODE MATRIX is intervening, or that friendly operative is within your OBELISK NODE MATRIX, ignore that inflicted damage. Note your opponent determines intervening (i.e. where on their operative’s base to draw the targeting lines from).",
+          "zh": "当一颗攻击骰对一名己方冥工之环特工造成普通 Dmg 时，使用此交战计谋。若你的方尖碑节点矩阵构成阻碍，或该己方特工位于你的方尖碑节点矩阵内，则忽略此次造成的伤害。注意，由你的对手判定是否构成阻碍（即从其特工的底盘上何处引出目标线）。"
+        },
+        "fluff": {
+          "en": "With a flash, snipers bullets are swallowed in microdimensions; blades pass through suddenly phased matter; slivers of time are erased and rewritten, the strike never connecting after all. The matrix’s energies deny the Necrons’ verminous foes of the smallest victory over their betters.",
+          "zh": "光芒一闪，狙击手的子弹便被微维度吞没；刀刃穿过骤然移相的实体；时间的碎片被抹去又重写，出击终究未能命中。矩阵的能量令太空死灵那些鼠辈般的敌人无法战胜远胜于他们的存在，连最微小的胜利也休想取得。"
+        }
+      },
+      {
+        "name": {
+          "en": "NODAL RESPONSE",
+          "zh": "节点响应"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly CANOPTEK CIRCLE operative’s activation, before or after it performs an action. You can either change one of the strategy ploys you used during this turning point (only pay additional CP if that ploy costs more), or use a strategy ploy now (pay its CP cost as normal).",
+          "zh": "在一名己方冥工之环特工的激活期间，在其执行一项行动之前或之后，使用此交战计谋。你可以更换一项你在本转折点中使用过的战略计谋（仅当该计谋花费更高时，才需额外支付 CP），或立即使用一项战略计谋（照常支付其 CP 费用）。"
+        },
+        "fluff": {
+          "en": "Eldritch pulses of artificial thought thrum through the obelisk nodes as they adjust the flow of energies and data in response to rapidly changing situations.",
+          "zh": "为应对瞬息万变的局势，方尖碑节点调整着能量与数据的流动，人造思维发出的诡秘脉冲在其中嗡嗡回荡。"
+        }
+      },
+      {
+        "name": {
+          "en": "ANIMATE OBELISK NODES",
+          "zh": "灵动方尖碑节点"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when it’s your turn to activate or counteract with a friendly operative. Move any number of your OBELISK NODE markers instead. They can move up to 6\" horizontally combined, and distances are always rounded up to the nearest inch (so if you move a marker 1.5\", it’s treated as moving it 2\"). For example, you could move one marker 6\", three markers 1\" each, or any combination that doesn’t exceed 6\" in total. You can also move them 0\" (to effectively skip an activation). In any case, your opponent activates as normal afterwards.",
+          "zh": "当轮到你使用一名己方特工进行激活或反应时，使用此交战计谋。改为移动你的方尖碑节点标识，数量任意。它们在水平方向上的合计移动距离最多为 6\"，且距离始终向上取整至最接近的英寸（因此，若你将一枚标识移动 1.5\"，则视为将其移动了 2\"）。例如，你可以将一枚标识移动 6\"、将三枚标识各移动 1\"，或采用总计不超过 6\" 的任意组合。你也可以将它们移动 0\"（从而实际上跳过此次激活）。无论如何，之后你的对手照常激活。"
+        },
+        "fluff": {
+          "en": "Heeding some hidden command, looming obelisk nodes surge into new positions of cosmic conjunction.",
+          "zh": "高耸的方尖碑节点听从某种隐秘的指令，猛然移至新的宇宙交会位置。"
+        }
+      },
+      {
+        "name": {
+          "en": "SACRIFICIAL THRALL",
+          "zh": "可消耗奴仆"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly CANOPTEK CIRCLE GEOMANCER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly CANOPTEK CIRCLE CANOPTEK operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": "当一名己方冥工之环地相技师特工被选为射击行动的有效目标，或在近战行动中被选为近战对象时，使用此交战计谋。选择另一名己方冥工之环冥工特工，该特工须对那名最初的己方特工可见且位于其 3\" 范围内，改为由该特工作为有效目标或近战对象（视情况而定），即使它通常并非此条件下的有效对象。若这是近战行动，则在该行动持续期间，将另一名特工视为位于进行近战的特工的控制范围内。若这是射击行动，则该另一名特工仅在原目标拥有掩护时才拥有掩护，也仅在原目标被遮挡时才被遮挡。若这是射击行动且该远程武器具有“爆炸”或“洪流”武器规则，则此计谋无效。"
+        },
+        "fluff": {
+          "en": "Canoptek constructs are programmed to shield their master at all costs.",
+          "zh": "冥工构装体被设定为不惜一切代价掩护其主人。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "MATRIX MANIPULATOR",
+          "zh": "矩阵操纵器"
+        },
+        "text": {
+          "en": "Once per battle, during a friendly CANOPTEK CIRCLE operative’s activation or counteraction, you can use this rule. If you do, until the end of that activation/counteraction, a friendly CANOPTEK CIRCLE GEOMANCER operative is treated as your fourth OBELISK NODE marker.",
+          "zh": "每场战斗限一次，在一名己方冥工之环特工的激活或反应期间，你可以使用此规则。若你如此做，则直到该激活／反应结束，一名己方冥工之环地相技师特工视为你的第四枚方尖碑节点标识。"
+        },
+        "fluff": {
+          "en": "With a flick of their digits, a skilled Geomancer can use this enhanced geomantic manipulator as a surrogate obelisk node to extend the matrix.",
+          "zh": "一名熟练的地相技师只需轻弹手指，便能将这台增强型 geomantic manipulator 当作代用方尖碑节点，以此延伸矩阵。"
+        }
+      },
+      {
+        "name": {
+          "en": "NANOSCARAB CASKETS",
+          "zh": "纳米甲虫闸"
+        },
+        "text": {
+          "en": "Whenever a friendly CANOPTEK CIRCLE operative is activated, it regains up to D3 lost wounds.",
+          "zh": "每当一名己方冥工之环特工被激活时，其恢复至多 D3 点已失去的生命值。"
+        },
+        "fluff": {
+          "en": "These small devices appear to release wisps of spectral vapour. In truth, they are clouds of tiny repair constructs that seal rents in living metal.",
+          "zh": "这些小装置看似会释放缕缕幽灵般的蒸气。实际上，它们是一团团微小的修复构装体，能封合活体金属上的裂口。"
+        }
+      },
+      {
+        "name": {
+          "en": "AWAKENED OBELISK NODES",
+          "zh": "觉醒的方尖碑节点"
+        },
+        "text": {
+          "en": "After revealing this equipment option, roll one D3. You can use the Animate Obelisk Nodes firefight ploy for 0CP a number of times during the battle equal to the result.",
+          "zh": "公开此装备选项后，掷一枚 D3。在本场战斗中，你可以以 0CP 使用“灵动方尖碑节点”交战计谋，次数等同于该结果。"
+        },
+        "fluff": {
+          "en": "Seeded into place and activated long ago, these obelisk nodes have absorbed huge stores of local data, ready to gift their controller with a superior edge when the time is right.",
+          "zh": "这些方尖碑节点早在很久以前便被安置到位并激活，吸收了海量的本地数据，随时准备在时机适当时赋予其控制者超凡的优势。"
+        }
+      },
+      {
+        "name": {
+          "en": "PHASE SHIFTER",
+          "zh": "移相器"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly CANOPTEK CIRCLE GEOMANCER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+          "zh": "每个转折点限一次，当一名特工射击一名己方冥工之环地相技师特工时，在掷防御骰步骤开始时，你可以使用此规则。若你如此做，则直到该序列结束，使穿刺武器规则的 x 变差 1（若有）。注意，因此穿刺 1 将被忽略。"
+        },
+        "fluff": {
+          "en": "The bearer’s form flits between dimensions like a phantom, rendering it exceedingly difficult to land a telling blow upon them.",
+          "zh": "持有者的形体如幽魂般在维度之间闪掠，使人极难对其施以致命的一击。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Obelisk Node marker",
+        "zh": "方尖碑节点标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Matrix Manipulator token",
+        "zh": "矩阵操纵器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Phase Shifter token",
+        "zh": "移相器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Molecular Breach token",
+        "zh": "分子突破指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Awakened Obelisk Node token",
+        "zh": "觉醒方尖碑节点指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Reanimate token",
+        "zh": "重生指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Obelisk Node Matrix template",
+        "zh": "方尖碑节点矩阵模板"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Claws & tail rulesFallback=true",
+    "解析器备注: 武器 Tesla caster (focused) rulesFallback=true",
+    "解析器备注: 武器 Claws & tail rulesFallback=true",
+    "解析器备注: 武器 Claws rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,1416 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "deathwatch",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/deathwatch",
+    "fetched": "2026-12-28",
+    "sha256_html": "79d6388c8617fa03f9bccb6e7d2822473ab1a150227891b63969ed35ea9ed124",
+    "html_bytes": 1402499,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Deathwatch",
+    "zh": "死亡守望"
+  },
+  "faction": {
+    "en": "Space Marines",
+    "zh": "星际战士"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "tomb-world",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "deathwatch:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Deathwatch Watch Sergeant",
+        "zh": "死亡守望守望军士"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "WATCH SERGEANT"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Plasma pistol (standard)",
+            "zh": "等离子手枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma pistol (supercharge)",
+            "zh": "等离子手枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Hot, Lethal 5+, Piercing 1",
+            "zh": "射程 8\"，过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptable Armoury",
+            "zh": "适应性军火库"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can select one additional equipment option.",
+            "zh": "你可以额外选择一个装备选项。"
+          }
+        },
+        {
+          "name": {
+            "en": "Strategic Command",
+            "zh": "战略指挥"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can do each of the following once per battle if this operative is in the killzone: Use a DEATHWATCH strategy ploy for 0CP. Use a DEATHWATCH firefight ploy for 0CP.",
+            "zh": "每场战斗中，若此特工在杀戮区内，你可以各执行一次以下事项：以0CP使用一项死亡守望战略计谋。以0CP使用一项死亡守望交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Deathwatch Aegis Veteran",
+        "zh": "死亡守望庇护者老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "AEGIS"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "2+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Power maul & storm shield",
+            "zh": "动力槌和风暴盾"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Shield *"
+          ],
+          "rules_text": {
+            "en": "Shock, Shield *",
+            "zh": "震荡，护盾 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Shield",
+            "zh": "护盾 *"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": "每当此特工用此武器进行近战或反击时，你的每个格挡都可以被分配用于格挡两个未结算的成功（而非一个）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Storm Shield",
+            "zh": "风暴盾"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+            "zh": "每当一名特工射击此特工时，令穿刺武器规则的 x 恶化1（若有）。请注意，因此穿刺 1 将被忽略。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Deathwatch Blademaster Veteran",
+        "zh": "死亡守望剑术大师老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "BLADEMASTER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Special issue bolt pistol",
+            "zh": "特种爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Xenophase blade (duel)",
+            "zh": "异形相位剑（决斗）"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": "残暴，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Xenophase blade (phase sweep)",
+            "zh": "异形相位剑（相位横扫）"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+",
+            "Phase Sweep *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+, Phase Sweep *",
+            "zh": "残暴，致命 5+，相位横扫 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Adaptive Swordsmanship",
+            "zh": "适应性剑术"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to the Hit stat of this operative’s xenophase blade. Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": "你可以忽略对此特工的异形相位剑的命中属性所作的任何更改。每当此特工进行近战或反击时，你可以先于通常顺序结算你的其中一个成功。若你如此做，该成功必须用于格挡。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Phase Sweep",
+            "zh": "* 相位横扫"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action with this weapon profile, if it isn’t incapacitated, it can immediately perform a free Fight action afterwards, but you must select this weapon profile and it can only fight against each enemy operative within its control range once per activation or counteraction using this weapon profile. This takes precedence over action restrictions, and you can continue to perform free Fight actions until this operative is incapacitated or has fought against every enemy operative within its control range.",
+            "zh": "每当此特工使用此武器配置执行近战行动时，若其未处于残废状态，则其随后可以立即执行一次免费近战行动，但你必须选择此武器配置，且在每次激活或反应中，其使用此武器配置只能对控制范围内的每名敌方特工各近战一次。此规则优先级高于行动限制，并且你可以持续执行免费近战行动，直到此特工残废或已与其控制范围内的每名敌方特工都进行过近战为止。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Deathwatch Bombard Veteran",
+        "zh": "死亡守望轰击手老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "BOMBARD"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Frag cannon (shell)",
+            "zh": "破片炮（弹头）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 7,
+          "damage_raw": "5/7",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Rending",
+            "zh": "穿刺 1，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Frag cannon (shrapnel)",
+            "zh": "破片炮（弹片）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Torrent 2\"",
+            "zh": "洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Deathwatch Breacher Veteran",
+        "zh": "死亡守望突破手老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "BREACHER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Auxiliary grenade launcher (frag)",
+            "zh": "下挂榴弹发射器（破片）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": "爆炸 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Auxiliary grenade launcher (krak)",
+            "zh": "下挂榴弹发射器（穿甲）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Hellstorm bolt rifle",
+            "zh": "地狱风暴爆矢步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Torrent 1\"",
+            "zh": "洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Melta bomb",
+            "zh": "热熔炸弹"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 3,
+          "damage_raw": "5/3",
+          "range_in": 3,
+          "rules": [
+            "Devastating 3",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Devastating 3, Heavy (Reposition only), Limited 1, Piercing 2",
+            "zh": "射程 3\"，毁灭 3，重型（仅限转移），限量 1，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Deathwatch Demolisher Veteran",
+        "zh": "死亡守望粉碎者老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "DEMOLISHER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy thunder hammer",
+            "zh": "重型雷霆锤"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 7,
+          "damage_raw": "6/7",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Shock, Stun",
+            "zh": "震荡，晕眩"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Brutal Assault",
+            "zh": "残暴突袭"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, its heavy thunder hammer has the Brutal weapon rule. Whenever this operative performs the Charge action, its heavy thunder hammer has the Ceaseless weapon rule until the end of the activation / counteraction.",
+            "zh": "每当此特工进行近战时，其重型雷霆锤具有残暴武器规则。每当此特工执行冲锋行动时，其重型雷霆锤具有无休武器规则，直到这次激活／反应结束。"
+          }
+        },
+        {
+          "name": {
+            "en": "Aggressive Force",
+            "zh": "勇猛好斗"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it. This isn’t cumulative with the Shield that Slays strategy ploy.",
+            "zh": "每当此特工进行近战或反击时，3 或更高的普通与暴击伤害对其少造成 1 点伤害。此效果不与“戮敌坚盾”战略计谋叠加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Deathwatch Disruptor Veteran",
+        "zh": "死亡守望干扰者老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "DISRUPTOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Marksman bolt carbine",
+            "zh": "神射手爆矢卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Advanced Omni-Scrambler",
+            "zh": "先进全相干扰器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Select one enemy operative visible to or within 6\" of this operative, then roll one D6. In the Firefight phase of this turning point, that enemy operative cannot be activated or perform actions until one of the following is true: Your opponent has completed the activation of a number of enemy operatives equal to the result of the D6. It’s the last enemy operative to be activated.",
+            "zh": "战略计划。选择一名对此特工可见或位于其 6\" 范围内的敌方特工，然后掷一枚 D6。在此转折点的交战阶段中，该敌方特工不能激活，也不能执行行动，直到以下任一情况成立：你的对手已完成的敌方特工激活数量等于该 D6 的结果；或它是最后一名被激活的敌方特工。"
+          }
+        },
+        {
+          "name": {
+            "en": "Auspex Triangulation",
+            "zh": "鸟卜仪三角定位"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The Advanced Auspex Scan firefight ploy costs you 0CP when both of the following are true: This operative isn’t within control range of enemy operatives. The target of that Shoot action (primary target, if relevant) is visible to this operative. Note that it doesn’t have to be this operative performing the Shoot action, and that any subsequent Shoot actions during that activation / counteraction must meet these same requirements (or that ploy has no effect on those subsequent Shoot actions).",
+            "zh": "当以下两项均成立时，先进鸟卜扫描交战计谋花费你 0CP：此特工不在敌方特工的控制范围内。该射击行动的目标（如适用，为主要目标）对此特工可见。注意，执行该射击行动的不必是此特工，并且在该次激活／反应期间的任何后续射击行动都必须满足这些相同要求（否则该计谋对这些后续射击行动无效）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Deathwatch Gunner Veteran",
+        "zh": "死亡守望炮手老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GUNNER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy plasma incinerator (standard)",
+            "zh": "重型等离子焚化枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Heavy plasma incinerator (supercharge)",
+            "zh": "重型等离子焚化枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Deathwatch Headtaker Veteran",
+        "zh": "死亡守望夺首者老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HEADTAKER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Special issue bolt pistol",
+            "zh": "特种爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1",
+            "zh": "射程 8\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Combat knives",
+            "zh": "战斗匕首"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grav-chute and Grapnel Launcher",
+            "zh": "重力伞与爪钩发射器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing, treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.",
+            "zh": "每当此特工攀爬时，将垂直距离视为 2\"（无论该特工实际垂直移动了多远）。每当此特工跳落时，忽略垂直距离。"
+          }
+        },
+        {
+          "name": {
+            "en": "Clandestine Headtaker",
+            "zh": "隐秘夺首者"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order. Whenever this operative is fighting against an operative it wasn’t visible to at the start of the activation / counteraction, the first time you strike during that sequence, you can immediately resolve another of your successes as a strike (before your opponent).",
+            "zh": "此特工可以在拥有隐匿命令时执行冲锋行动。每当此特工与一名在本次激活／反应开始时此特工对其不可见的特工近战时，你在该序列中首次出击时，可以立即将你的另一个成功结果作为出击结算（先于你的对手）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deathwatch:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Deathwatch Horde-Slayer Veteran",
+        "zh": "死亡守望兽群屠戮者老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "HORDE-SLAYER"
+      ],
+      "apl": 3,
+      "move_in": 5,
+      "save": "3+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Infernus heavy bolter (flame)",
+            "zh": "地狱火重型爆矢枪（火焰）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\"",
+            "zh": "射程 8\"，集中，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Infernus heavy bolter (focused bolt)",
+            "zh": "地狱火重型爆矢枪（爆矢点射）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1",
+            "zh": "关键穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Infernus heavy bolter (sweeping bolt)",
+            "zh": "地狱火重型爆矢枪（爆矢扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1, Torrent 1\"",
+            "zh": "关键穿刺 1，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "deathwatch:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Deathwatch Marksman Veteran",
+        "zh": "死亡守望神射手老兵"
+      },
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MARKSMAN"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 15,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Stalker bolt rifle (mobile)",
+            "zh": "追猎者爆矢步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Stalker bolt rifle (heavy)",
+            "zh": "追猎者爆矢步枪（重型）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Lethal 5+",
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Lethal 5+, Piercing Crits 1",
+            "zh": "重型(仅限冲刺)，致命 5+，关键穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Vigilant Marksman",
+            "zh": "机警神射手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Guard action during its activation regardless of the killzone (see close quarters rules, Kill Team: Tomb World). When using the close quarters rules, once per turning point, after this operative performs a free Shoot action on guard, it can immediately perform a free Guard action. However, if it does, it cannot counteract during that turning point (nor Guard twice if it’s counteracted).",
+            "zh": "无论杀戮区为何，此特工均可在其激活期间执行戒备行动（参见近距离战斗规则，《杀戮小队：墓穴世界》）。使用近距离战斗规则时，每个转折点一次，在此特工以戒备状态执行一次免费射击行动后，其可以立即执行一次免费戒备行动。然而，若其如此做，则在该转折点中不能反应（若其遭到反应，也不能戒备两次）。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Veteran Astartes",
+        "zh": "阿斯塔特老兵"
+      },
+      "text": {
+        "en": "These genetically modified superhumans are made to wage unending war. Their skills have been honed over long years of battle and further refined with specialist knowledge through their Long Vigil.\nDuring each friendly DEATHWATCH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and an auxiliary grenade launcher, frag cannon, heavy plasma incinerator, infernus heavy bolter, plasma pistol or stalker bolt rifle is selected for both, or if a melta bomb is selected for either, 1 additional AP must be spent for the second action.\nEach friendly DEATHWATCH operative can counteract regardless of its order. Whenever it does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+        "zh": "这些经过基因改造的超级人类生来便是为了进行永无止境的战争。他们的技能在漫长的战斗岁月中历经磨砺，并在漫长警戒中通过专业知识得到进一步精进。\n在每名己方死亡守望特工激活期间，它可以执行两次射击行动或两次近战行动。如果执行的是两次射击行动，且两次都选择了辅助榴弹发射器、破片炮、重型等离子焚烧枪、炼狱重型爆矢枪、等离子手枪或潜猎爆矢步枪，或者任一次选择了热熔炸弹，则第二次行动必须额外花费 1 AP。\n每名己方死亡守望特工无论其命令为何，都可以进行反应。每当它进行反应时，它可以在该次反应中免费执行一次额外的 1AP 行动，但这两次行动必须不同，并且你不能在同一次反应中同时执行近战行动和射击行动。"
+      }
+    },
+    {
+      "name": {
+        "en": "Special Issue Ammunition",
+        "zh": "特制弹药"
+      },
+      "text": {
+        "en": "The Deathwatch utilise a range of specialised ammunition in many of their weapons. Each type is designed to eliminate specific xenos foes.\nOnce per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe",
+        "zh": "死亡守望的许多武器都使用一系列特制弹药。每种类型都旨在消灭特定的异形敌人。\n每个转折点一次，当己方死亡守望特工执行射击行动时，在选择武器步骤中，你可以使用此规则。若你这样做，选择下列武器规则之一，使该特工的远程武器在行动结束前具有所选规则。此规则不能与爆破型手雷（见通用装备）或热熔炸弹一起使用。\n- 爆炸 1\"（若正在使用的武器档案具有洪流武器规则，则不能选择此项）\n- 毁灭 1\n- 致命 5+\n- 关键穿刺 1\n- 集中\n- 严重"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "MISSION TACTICS",
+          "zh": "任务战术"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative’s weapons have the Balanced weapon rule.",
+          "zh": "选择隐匿命令或交战命令。每当一名死亡守望的己方特工对具有该命令的敌方特工进行射击、近战或反击时，该特工的武器具有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "Through collated strategic data and hard-won combat experience, the Deathwatch possess the tactics to combat almost any foe.",
+          "zh": "通过汇集战略数据与来之不易的战斗经验，死亡守望拥有对抗几乎任何敌人的战术。"
+        }
+      },
+      {
+        "name": {
+          "en": "THE SHIELD THAT SLAYS",
+          "zh": "戮敌坚盾"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly DEATHWATCH operative is wholly within your opponent’s territory, Normal Dmg of 4 or more inflicts 1 less damage on it.",
+          "zh": "每当一名己方死亡守望特工完全位于你对手的领地内时，若普通伤害为 4 或更多，则对其造成的伤害减少 1。"
+        },
+        "fluff": {
+          "en": "To enter the infested holds of the xenos is to be assailed by the most inhuman of abominations and technology, a foulness that the Deathwatch are trained to resist.",
+          "zh": "进入异形滋生的底舱，就会遭到最非人的憎恶之物与技术的围攻，而这种污秽正是死亡守望受训要抵抗的。"
+        }
+      },
+      {
+        "name": {
+          "en": "THE LONG VIGIL",
+          "zh": "漫长警戒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly DEATHWATCH operative that’s wholly within your territory, you can re-roll one of your defence dice.",
+          "zh": "每当一名特工射击一名完全位于你的领地内的己方死亡守望特工时，你可以重掷你的一枚防御骰。"
+        },
+        "fluff": {
+          "en": "The Deathwatch guard some of the most dangerous stretches of the Imperium. Their vow to stand firm is at the heart of their vigil; they will see their foes dead before they abandon the Emperor’s realm.",
+          "zh": "死亡守望戒备着帝国最危险的一些地带。坚守不移的誓言是他们警戒的核心；他们必将亲眼看到敌人死去，才会放弃帝皇的国度。"
+        }
+      },
+      {
+        "name": {
+          "en": "AND THEY SHALL KNOW NO FEAR",
+          "zh": "他们无所畏惧"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "You can ignore any changes to the stats of friendly DEATHWATCH operatives from being injured (including their weapons’ stats).",
+          "zh": "你可以忽略己方死亡守望特工因受创而产生的任何属性变化（包括其武器的属性）。"
+        },
+        "fluff": {
+          "en": "Space Marines possess extraordinary courage and are utterly unflinching in the face of terrifying horrors and overwhelming odds.",
+          "zh": "星际战士拥有非凡的勇气，面对可怕的恐怖之物与压倒性的劣势也毫不动摇。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SUFFER NOT THE ALIEN",
+          "zh": "异形，绝不宽恕"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. Until the end of that sequence, that friendly operative’s weapons have the Ceaseless weapon rule, or Relentless instead if the enemy operative also doesn’t have the CHAOS keyword.",
+          "zh": "在为一名己方死亡守望特工掷攻击骰后，若该特工正在对一名不具有帝国关键字的特工进行射击、近战或反击，则使用此交战计谋。直到该序列结束，该己方特工的武器具有无休武器规则；若该敌方特工也不具有混沌关键字，则改为具有毫不留情武器规则。"
+        },
+        "fluff": {
+          "en": "Every tool at their disposal, every scrap of knowledge, is sharpened upon the whetstone of the Deathwatch’s hatred of the alien.",
+          "zh": "他们可支配的每件工具、掌握的每一点知识，都在死亡守望仇恨异形的磨刀石上磨砺得锋利无比。"
+        }
+      },
+      {
+        "name": {
+          "en": "ADVANCED AUSPEX SCAN",
+          "zh": "先进鸟卜扫描"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly DEATHWATCH operative performs the Shoot action. Until the end of the activation / counteraction, its ranged weapons have the Saturate weapon rule and enemy operatives cannot be obscured.",
+          "zh": "当一名己方死亡守望特工执行射击行动时，使用此交战计谋。直到该次激活／反应结束，其远程武器具有集中武器规则，且敌方特工不能被遮挡。"
+        },
+        "fluff": {
+          "en": "Between unstinting sweeps of their bioscryer cuffs, their inbuilt auspexes warning of hostile threats and the augmented instincts of the Deathwatch themselves, no lurking threat can long evade their sights.",
+          "zh": "他们生物监测手环不知疲倦的扫掠、内置鸟卜仪对敌对威胁发出的预警，加上死亡守望自身经过强化的本能，使任何潜伏的威胁都无法长久逃过他们的视线。"
+        }
+      },
+      {
+        "name": {
+          "en": "AUSPICATOR TRACKING",
+          "zh": "占卜仪追踪"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly DEATHWATCH operative is counteracting, before it performs any actions. You can change its order.",
+          "zh": "当一名己方死亡守望特工正在反制时，在其执行任何行动之前，使用此交战计谋。你可以更改其命令。"
+        },
+        "fluff": {
+          "en": "Neurally connected to a battle-brother’s senses, auspicator lenses can improve their data prescience to almost precognitive levels.",
+          "zh": "占卜仪镜片与战斗兄弟的感官神经相连，可将其数据预知力提升至近乎预知的水平。"
+        }
+      },
+      {
+        "name": {
+          "en": "TRANSHUMAN PHYSIOLOGY",
+          "zh": "超人体格"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an operative is shooting a friendly DEATHWATCH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+          "zh": "当一名特工在掷防御骰步骤中射击一名己方死亡守望特工时，使用此交战计谋。你可以改为将其中一个普通成功保留为关键成功。"
+        },
+        "fluff": {
+          "en": "The genetically modified physiology of a Space Marine is capable of resisting wounds that would kill a lesser being.",
+          "zh": "经过基因改造的 Space Marine 生理机能能够抵抗那些足以杀死较弱存在的创伤。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "DIGITAL WEAPONS",
+          "zh": "指间武器"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly DEATHWATCH operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence.",
+          "zh": "每个转折点一次，当一名己方死亡守望特工执行近战行动时，在掷攻击骰步骤开始时，你可以使用此规则。若你如此做，对那次序列中的敌方特工造成1点伤害。"
+        },
+        "fluff": {
+          "en": "Various high-powered lasers, toxic needlers, incineration projectors and more are concealed as bionic implants or in the knuckles of gauntlets. They lack the power to be used at range, but can be triggered up close to exploit a weakness while the enemy fends off the main attack.",
+          "zh": "各种高能激光、毒素针枪、焚化投射器及其他装置，被隐蔽地制成仿生植入物，或藏于臂铠的指节之中。它们威力不足，无法在远距离使用，但可以在近身时触发，趁敌人抵御主攻之际利用其弱点。"
+        }
+      },
+      {
+        "name": {
+          "en": "SANCTUS-V BIOSCRYER CUFFS",
+          "zh": "圣图斯-V型生物监测手环"
+        },
+        "text": {
+          "en": "Once during each friendly DEATHWATCH operative’s activation, before or after it performs an action, if it’s not within control range of enemy operatives, you can use this rule. If you do, select one of the following: That friendly operative regains up to D3 lost wounds. Remove any changes to that friendly operative’s APL stat. Remove one of the following tokens that friendly operative has (before that token’s activation effects are resolved, if relevant): Neutron Fragment, Poison, Terrorchem.",
+          "zh": "每名己方死亡守望特工的激活期间限一次：在其执行一项行动之前或之后，若其不在敌方特工的控制范围内，你可以使用此规则。若你如此做，选择下列一项：该己方特工恢复至多 D3 点已损失的生命值。移除对该己方特工 APL 数值（行动点数上限）的任何改动。移除该己方特工拥有的下列一枚指示物（如适用，在该指示物的激活效果结算之前）：中子碎片、毒素、恐惧化学剂。"
+        },
+        "fluff": {
+          "en": "Developed by Techmarines and Apothecaries of the Castilos Nullifact watch fortress, these vambracemounted monitron relays offer unparalleled analysis and purgation of a range of bio-threats to the wearer’s augmented physiology.",
+          "zh": "由 Castilos Nullifact 守望要塞的 Techmarines 和 Apothecaries 研发，这些安装在前臂甲上的 monitron 中继器，能对佩戴者经过强化的生理机能所面临的一系列生物威胁进行无与伦比的分析与净化。"
+        }
+      },
+      {
+        "name": {
+          "en": "SCRUTAVORE SERVO-THRALL",
+          "zh": "监察伺服机仆"
+        },
+        "text": {
+          "en": "Once per turning point, during a friendly DEATHWATCH operative’s activation, you can use this rule. If you do, during that activation, that operative can perform a mission action for 1 less AP. Having an enemy operative within its control range doesn’t prevent that friendly operative from performing that mission action. However, in such an instance, after it does so, you and your opponent roll-off. If your opponent wins, you cannot use this equipment for the rest of the battle.",
+          "zh": "每个转折点一次，在一名己方死亡守望特工的激活期间，你可以使用此规则。若你如此做，则在该次激活中，该特工可以少花 1 AP 来执行一次任务行动。即使有敌方特工位于其控制范围内，也不能阻止该己方特工执行该任务行动。然而在这种情况下，其执行完之后，你和你的对手进行拼骰。若你的对手获胜，你在本场战斗的剩余时间内不能使用此装备。"
+        },
+        "fluff": {
+          "en": "This specialised servo-skull circles a kill team’s deployment on anti-grav motors, consuming data at a voracious rate before dissecting it and feeding the resultant analyses to the battle-brothers to provide maximum strategic awareness. Many are built upon the skulls of loyal serfs, though some are constructed around the sanctified craniums of defeated xenos.",
+          "zh": "这枚专门的伺服颅骨依靠反重力马达在杀戮小队的部署区域周围盘旋，以极其贪婪的速度吞噬数据，随后将其剖析，并把所得的分析结果输送给战斗兄弟们，以提供最大程度的战略意识。许多伺服颅骨以忠诚农奴的头骨为基底制成，不过也有一些是围绕被击败异形的圣化颅骨建造的。"
+        }
+      },
+      {
+        "name": {
+          "en": "AMMUNITION RESERVE",
+          "zh": "弹药储备"
+        },
+        "text": {
+          "en": "Once per battle, you can use the Special Issue Ammunition faction rule for up to two Shoot actions during one turning point, but you must select different weapon rules for both uses. This takes precedence over the normal Special Issue Ammunition rules.",
+          "zh": "每场战斗一次，你可以在一个转折点内，至多为两次射击行动使用特制弹药的派系规则，但两次使用都必须选择不同的武器规则。此效果的规则优先级高于通常的特制弹药规则。"
+        },
+        "fluff": {
+          "en": "Awarded to kill teams whose marksmanship is as efficient as it is lethal, additional caches of individually crafted shells, fuel canisters and ammunition cells serve to secure victory during the most dangerous missions.",
+          "zh": "这些额外的储备——逐枚精制的弹壳、燃料罐和弹药电池——会被授予那些枪法既高效又致命的杀戮小队，用以在最危险的任务中确保胜利。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Ammunition Reserve token",
+        "zh": "弹药储备指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Digital Weapons token",
+        "zh": "指间武器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Scrutavore Servo-Thrall token",
+        "zh": "监察伺服机仆指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Vigilant Marksman token",
+        "zh": "机警神射手指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Advanced Omni-Scrambler token",
+        "zh": "先进全相干扰器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Melta Bomb token",
+        "zh": "热熔炸弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Strategic Command Strategy Ploy token",
+        "zh": "战略指挥战略计谋指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Strategic Command Firefight Ploy token",
+        "zh": "战略指挥交战计谋指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Combat knives rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Stalker bolt rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,1755 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "pathfinders",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/pathfinders",
+    "fetched": "2026-12-28",
+    "sha256_html": "a228b816a863016bcba5ce71fff324a3edb702b11ad71b6fbf94da266e5de54c",
+    "html_bytes": 1430524,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Pathfinders",
+    "zh": "探路者"
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": "钛帝国"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "octarius",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "pathfinders:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Shas’ui Pathfinder",
+        "zh": "老兵探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "LEADER",
+        "SHAS’UI"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Art of War",
+            "zh": "兵法"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative is in the killzone. Select one of the following and apply its rules until the end of the turning point. You cannot select each option more than once per battle: Mont’ka: Add 1\" to the Move stat of friendly PATHFINDER operatives. Kauyon: Friendly PATHFINDER operatives can perform a free Markerlight action during their activation if they have a Conceal order.",
+            "zh": "战略计划：若此特工位于杀戮区，选择以下一项并在转折点结束前应用其规则。每场战斗中，每个选项不能选择超过一次：Mont’ka：己方探路者特工的移动属性增加 1\"。Kauyon：若己方探路者特工拥有隐匿命令，则其在激活期间可以执行一次无消耗的标记光行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Shas’la Pathfinder",
+        "zh": "探路者战士"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "SHAS’LA"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": "成队激活"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly PATHFINDER SHAS’LA operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+            "zh": "每当此特工待机时，若可行，你必须在对手激活之前，再激活另一名就绪的己方探路者战士特工。当那名其他特工待机时，你的对手随后照常激活（换言之，你不能借此规则连续激活超过两名特工）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Fearless on the Frontline",
+            "zh": "无畏士兵"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Markerlight action while within control range of an enemy operative (taking precedence over the Markerlight action’s normal conditions). In addition, this operative can perform the Fall Back action for 1 less AP.",
+            "zh": "此特工即使位于敌方特工的控制范围内，也可以执行标记光行动（其规则优先级高于标记光行动的常规条件）。此外，此特工可以少花费 1 AP 来执行后撤行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Blooded Pathfinder",
+        "zh": "浴血探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "BLOODED"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Suppressed pulse carbine",
+            "zh": "消声脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": "安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic arm",
+            "zh": "仿生臂"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Veteran",
+            "zh": "浴血老兵"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "During a turning point in which you have used a friendly SHAS’UI operative’s Art of War STRATEGIC GAMBIT and you selected Mont’ka, this operative can use Kauyon instead during its activation (and vice versa).",
+            "zh": "若你在某个转折点中使用了己方老兵特工的兵法战略计划并选择了 Mont’ka，则此特工可以在其激活期间改为使用 Kauyon（反之亦然）。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Drone Controller Pathfinder",
+        "zh": "无人机控制员探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "DRONE CONTROLLER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone Controller",
+            "zh": "无人机控制员"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is in the killzone: Add 2\" to the Move stat of friendly PATHFINDER DRONE operatives. The Saviour Protocols firefight ploy costs you 0CP.",
+            "zh": "每当此特工位于杀戮区时：己方探路者无人机特工的移动属性增加 2\"。拯救协议交战计谋对你而言花费 0CP。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "REMOTE PILOT",
+            "zh": "远程操控"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "One friendly PATHFINDER DRONE operative can immediately perform one free action, but it cannot move more than 2\" during that action. That action can be one that’s normally restricted by its Drone rule (this takes precedence over that rule). This operative cannot perform this action while within control range of an enemy operative. This operative can perform this action more than once during its activation, but if it does, the same DRONE operative cannot perform the same free action more than once per activation.",
+            "zh": "一名己方探路者无人机特工可以立即执行一次无消耗行动，但在该行动期间其移动不能超过 2\"。该行动可以是通常受其无人机规则限制的行动（此时规则优先级高于该规则）。此特工位于敌方特工的控制范围内时不能执行此行动。此特工在其激活期间可以多次执行此行动，但若如此做，同一无人机特工每次激活不能多次执行同一无消耗行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Transpectral Interference Pathfinder",
+        "zh": "超光谱干扰探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "TRANSPECTRAL INTERFERENCE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Multi-Dimensional Vision",
+            "zh": "多次元目镜"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting, enemy operatives cannot be obscured.",
+            "zh": "每当此特工射击时，敌方特工不能被遮挡。"
+          }
+        },
+        {
+          "name": {
+            "en": "SYSTEM JAM",
+            "zh": "系统干扰"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of that operative’s next activation, subtract 1 from its APL stat. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+            "zh": "选择一名此特工可见的敌方特工。直到该特工的下一次激活结束，其行动点数上限减少 1。此特工拥有隐匿命令时，或位于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Assault Grenadier Pathfinder",
+        "zh": "突击掷弹兵探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "ASSAULT GRENADIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Fusion grenade",
+            "zh": "融合手雷"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 2",
+            "Limited 1",
+            "Piercing 2",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 2, Limited 1, Piercing 2, Saturate",
+            "zh": "射程 6\"，毁灭 2，有限 1，穿刺 2，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier Specialist",
+            "zh": "手雷专家"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+            "zh": "此特工可以使用破片手雷和穿甲手雷（见通用装备）。如此使用不会计入你拥有的任何有限使用次数（即如果你还为其他特工从装备中选择那些手雷）。每当其如此使用时，将该武器的命中属性提高 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Comms Specialist Pathfinder",
+        "zh": "通讯专家探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "COMMS SPECIALIST"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "SIGNAL",
+            "zh": "传讯"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly PATHFINDER operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择另一名位于本特工 6\" 内且对本特工可见的己方探路者特工。直到该特工的下一次激活结束，其行动点数上限加 1。本特工处于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Medical Technician Pathfinder",
+        "zh": "医疗技师探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MEDIC",
+        "MEDICAL TECHNICIAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pulse carbine",
+            "zh": "脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": "医疗兵!"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly PATHFINDER operative (excluding DRONE) would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. Subtract 1 from this and that operative’s APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": "在每个转折点中，第一次有另一名己方探路者特工（不包括无人机）即将残废，且其对本特工可见并位于本特工 3\" 内时，你可以使用此规则，前提是本特工和那名特工都不在敌方特工的控制范围内。若你如此做，那名己方特工不会残废，只剩 1 点生命，并且在该行动剩余时间内不能残废。该行动结束后，那名己方特工可以立即执行一次免费的冲刺行动，但必须在本特工的控制范围内结束此次移动。本特工和那名特工的行动点数上限属性各减 1，直至二者各自的下一次激活结束；若此规则是在那名己方特工的激活期间使用的，则该激活结束。若本特工已残废，或若这是一次射击行动且本特工会成为主要目标或次要目标，则你不能使用此规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "MEDIKIT",
+            "zh": "医疗包"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly PATHFINDER operative (excluding DRONE) within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名位于本特工控制范围内的己方探路者特工（不包括无人机），使其恢复至多 2D3 点已失去的生命。该特工不能是在本转折点期间已对其使用过医疗兵!规则的特工。本特工处于敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Weapons Expert Pathfinder",
+        "zh": "武器专家探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "WEAPONS EXPERT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ion rifle (standard)",
+            "zh": "离子步枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Piercing Crits 1"
+          ],
+          "rules_text": {
+            "en": "Piercing Crits 1",
+            "zh": "关键穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Ion rifle (overcharge)",
+            "zh": "离子步枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Rail rifle",
+            "zh": "磁轨步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Lethal 5+, Piercing 1",
+            "zh": "毁灭 2，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "pathfinders:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Marksman Pathfinder",
+        "zh": "神射手探路者"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MARKSMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Marksman rail rifle (standard)",
+            "zh": "神射手磁轨步枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Lethal 5+, Piercing 1",
+            "zh": "毁灭 2，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Marksman rail rifle (dart round)",
+            "zh": "神射手磁轨步枪（尖镖弹）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Piercing 1",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Piercing 1, Silent",
+            "zh": "穿刺 1，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Inertial Dampener",
+            "zh": "惯性减缓器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can ignore any changes to the Hit stat of this operative’s marksman rail rifle.",
+            "zh": "你可以忽略本特工的神射手磁轨步枪的命中属性所受的任何改动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:10",
+      "ordinal": 10,
+      "name": {
+        "en": "MB3 Recon Drone",
+        "zh": "MB3侦察无人机"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MB3 RECON",
+        "DRONE"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 12,
+      "base": "⌀32mm flying base",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Heavy (Reposition only)",
+            "Punishing"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Heavy (Reposition only), Punishing",
+            "zh": "无休，重型（仅限转移），重击"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Heavy (Reposition only)",
+            "Punishing",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Heavy (Reposition only), Punishing, Torrent 1\"",
+            "zh": "无休，重型（仅限转移），重击，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Analyse",
+            "zh": "分析"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Markerlight action, each other enemy operative that’s both visible to this operative and within 3\" of the enemy operative you selected for that action also gains one of your Markerlight tokens.",
+            "zh": "每当本特工执行标记光行动时，其他每名既对本特工可见、又位于你为该行动所选敌方特工 3\" 内的敌方特工，也会获得一枚你的标记光标记。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Markerlight, Reposition and Shoot. It cannot use any weapons that aren’t on its datacard. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战、标记光、转移和射击之外的任何行动。它不能使用不在其数据卡上的任何武器。每当判定目标标识的控制权时，将本特工的行动点数上限视为低 1。注意，这不是对其行动点数上限的改动，因此任何改动都与此累计。每当判定哪些事物对本特工可见时，模型顶部的圆盘就是它的头部。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:11",
+      "ordinal": 11,
+      "name": {
+        "en": "MV1 Gun Drone",
+        "zh": "MV1火炮无人机"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MV1 GUN",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀32mm flying base",
+      "weapons": [
+        {
+          "name": {
+            "en": "Twin pulse carbine",
+            "zh": "双联脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Reposition and Shoot. It cannot use any weapons that aren’t on its datacard. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战、转移和射击之外的任何行动。它不能使用不在其数据卡上的任何武器。每当判定目标标识的控制权时，将本特工的行动点数上限视为低 1。注意，这不是对其行动点数上限的改动，因此任何改动都与此累计。每当判定哪些事物对本特工可见时，模型顶部的圆盘就是它的头部。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:12",
+      "ordinal": 12,
+      "name": {
+        "en": "MV4 Shield Drone",
+        "zh": "MV4护盾无人机"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MV4 SHIELD",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀32mm flying base",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight and Reposition. It cannot use any weapons that aren’t on its datacard. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战和转移之外的任何行动。它不能使用不在其数据卡上的任何武器。每当判定目标标识的控制权时，将本特工的行动点数上限视为低 1。注意，这不是对其行动点数上限的改动，因此任何改动都与此累计。每当判定哪些事物对本特工可见时，模型顶部的圆盘就是它的头部。"
+          }
+        },
+        {
+          "name": {
+            "en": "Shield Generator",
+            "zh": "护盾生成器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative ignores the Piercing weapon rule. Once per turning point, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage. You can use the Saviour Protocols firefight ploy for 0CP if this is the specified DRONE operative.",
+            "zh": "本特工忽略穿刺武器规则。每个转折点一次，当一颗攻击骰对本特工造成普通伤害时，你可以忽略那次造成的伤害。若本特工是指定的无人机特工，你可以以 0CP 使用拯救协议交战计谋。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:13",
+      "ordinal": 13,
+      "name": {
+        "en": "MV7 Marker Drone",
+        "zh": "MV7标记无人机"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MV7 MARKER",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀32mm flying base",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "High-intensity Markerlight",
+            "zh": "高强度标记光"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Markerlight action, the selected enemy operative gains two of your Markerlight tokens (instead of one).",
+            "zh": "每当本特工执行标记光行动时，被选中的敌方特工获得两枚你的标记光标记（而非一枚）。"
+          }
+        },
+        {
+          "name": {
+            "en": "MARKERLIGHT",
+            "zh": "标记光"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "See the Markerlights faction rule.",
+            "zh": "参见标记光阵营规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Markerlight and Reposition. It cannot use any weapons that aren’t on its datacard. When determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. When determining what’s visible to this operative, the round disc at the top of the miniature is its head.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战、标记光、转移之外的任何行动。它不能使用不在其数据卡上的任何武器。当判定目标标识的控制权时，将本特工的行动点数上限视为低 1。注意，这不是对其行动点数上限的改动，因此任何改动都与此累计。当判定哪些事物对本特工可见时，模型顶部的圆盘就是它的头部。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:14",
+      "ordinal": 14,
+      "name": {
+        "en": "MV31 Pulse Accelerator Drone",
+        "zh": "MV31脉冲加速无人机"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MV31 PULSE ACCELERATOR",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀32mm flying base",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Pulse Accelerator and Reposition. It cannot use any weapons that aren’t on its datacard. When determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. When determining what’s visible to this operative, the round disc at the top of the miniature is its head.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战、脉冲加速器和转移之外的任何行动。它不能使用不在其数据卡上的任何武器。当判定目标标识的控制权时，将本特工的行动点数上限视为低 1。注意，这不是对其行动点数上限的改动，因此任何改动都与此累计。当判定哪些事物对本特工可见时，模型顶部的圆盘就是它的头部。"
+          }
+        },
+        {
+          "name": {
+            "en": "PULSE ACCELERATOR",
+            "zh": "脉冲加速器"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever another friendly PATHFINDER operative is shooting with a pulse weapon within 3\" of this operative, that weapon has the Lethal 5+ and Severe weapon rules.",
+            "zh": "直到本特工的下一次激活开始，或直到它残废（以先发生者为准），每当另一名己方探路者特工在本特工 3\" 内使用脉冲武器射击时，该武器具有致命 5+ 和严重武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathfinders:15",
+      "ordinal": 15,
+      "name": {
+        "en": "MV33 Grav-inhibitor Drone",
+        "zh": "MV33重力抑制无人机"
+      },
+      "keywords": [
+        "PATHFINDER",
+        "T'AU EMPIRE",
+        "MV33 GRAV-INHIBITOR",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀32mm flying base",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight and Reposition. It cannot use any weapons that aren’t on its datacard. When determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. When determining what’s visible to this operative, the round disc at the top of the miniature is its head.",
+            "zh": "本特工不能执行冲锋、冲刺、后撤、近战和转移之外的任何行动。它不能使用不在其数据卡上的任何武器。当判定目标标识的控制权时，将本特工的行动点数上限视为低 1。注意，这并不是对其行动点数上限的改动，因此任何改动都与此累计。当判定哪些事物对本特工可见时，模型顶部的圆盘就是它的头部。"
+          }
+        },
+        {
+          "name": {
+            "en": "Grav-inhibitor",
+            "zh": "重力抑制器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative performs an action in which it moves (excluding Dash), if it would move visible to and within 6\" of this operative, treat the distance as an additional 2\" and ignore the additional distances from the Obstructing and Accessible terrain rules. Whenever an enemy operative is fighting or retaliating while visible to and within 6\" of this operative, worsen the Hit stat of that enemy operative’s melee weapons by 1. This is cumulative with being injured.",
+            "zh": "每当一名敌方特工执行包含移动的行动（不包括冲刺）时，若其将移动至对此特工可见且距此特工 6\" 以内的位置，则将该距离视为额外增加 2\"，并忽略阻挡和可穿越地形规则带来的额外距离。每当一名敌方特工对此特工可见且距此特工 6\" 以内进行近战或反击时，将该敌方特工的近战武器的命中属性恶化 1。此效果与受创累计。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Markerlights",
+        "zh": "标记光"
+      },
+      "text": {
+        "en": "Markerlights are laser targeting systems that feed information to the weapon-mounted scopes and helmet targeting systems of nearby T’au units.\nSome PATHFINDER operatives (indicated on their datacard) can perform the Markerlight unique action:",
+        "zh": "标记光是激光瞄准系统，可将信息传送给附近钛族单位的枪载瞄准镜和头盔瞄准系统。\n部分探路者特工（在其数据卡上标明）可以执行标记光独特行动："
+      }
+    },
+    {
+      "name": {
+        "en": "MARKERLIGHT 1AP",
+        "zh": "标记光 1AP"
+      },
+      "text": {
+        "en": "Select one enemy operative visible to this operative. That enemy operative gains one of your Markerlight tokens (to a maximum of five).\nAn operative cannot perform this action while within control range of an enemy operative. If an operative (excluding MB3 RECON DRONE) would perform the Shoot action (excluding Guard) and this action during the same activation, only the target of that Shoot action can be selected for this action (and vice versa).\nOnce during each of their activations, whenever an enemy operative that has any of your Markerlight tokens performs the Dash, Charge, Fall Back or Reposition action, remove one of those tokens.\nWhile only some PATHFINDER operatives can perform the Markerlight action, all PATHFINDER operatives can benefit from its effects. Whenever a friendly PATHFINDER operative is shooting with a weapon from its datacard (excluding ASSAULT GRENADIER ’s fusion grenade), it has additional rules determined by the number of your Markerlight tokens the target has. These are cumulative, so if an enemy operative has two of your Markerlight tokens, the friendly operative shooting it has the rules for 1 and 2 tokens during that sequence.\nMARKER­LIGHT TOKENS ADDITIONAL RULES 1 Saturate and Balanced weapon rules. 2 Improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+). 3 The target cannot be obscured. 4 Seek Light weapon rule. 5 Seek weapon rule if the target is within 8\".",
+        "zh": "选择一名对此特工可见的敌方特工。该敌方特工获得一个你的标记光指示物（最多五个）。\n特工处于敌方特工的控制范围内时不能执行此行动。若一名特工（不包括MB3侦察无人机）将在同一次激活中执行射击行动（不包括戒备）和此行动，则此行动只能选择该射击行动的目标（反之亦然）。\n在每次激活期间一次，当一名拥有你的任意标记光指示物的敌方特工执行冲刺、冲锋、后撤或转移行动时，移除其中一个指示物。\n虽然只有部分探路者特工能够执行标记光行动，但所有探路者特工都能受益于其效果。每当一名己方特工使用其数据卡上的武器进行射击时（该特工为探路者，不包括突击掷弹兵的融合手雷），该特工拥有由目标所拥有的你的标记光指示物数量决定的额外规则。这些规则可以累加，因此若一名敌方特工拥有你的两个标记光指示物，则射击它的己方特工在该序列中同时拥有 1 个和 2 个指示物对应的规则。\n标记光指示物附加规则 1 集中与平衡武器规则。2 将该己方特工的远程武器的命中提高 1（最高为 3+）。3 目标不能被遮挡。4 追踪轻型武器规则。5 若目标位于 8\" 以内，则具有追踪武器规则。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "RECON SWEEP",
+          "zh": "侦察扫描"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one killzone edge (excluding your own). Each friendly PATHFINDER operative that’s wholly within 6\" of that edge can immediately perform a free Dash action in an order of your choice, but each that does so must end that move wholly within 6\" of a killzone edge (excluding your own). You cannot use this ploy during the first turning point.",
+          "zh": "选择一条杀戮区边缘（不包括你自己的）。每名完全位于该边缘 6\" 以内的己方探路者特工可以立即以你选择的顺序执行一次免费的冲刺行动，但每名这样做的特工必须使该次移动结束时完全位于某条杀戮区边缘（不包括你自己的）6\" 以内。你不能在第一转折点使用此计谋。"
+        },
+        "fluff": {
+          "en": "Pathfinders are tasked with reconnaissance roles and are skilled at crossing difficult terrain to outflank unsuspecting targets.",
+          "zh": "探路者担负侦察职责，擅长穿越困难地形，从侧翼包抄毫无防备的目标。"
+        }
+      },
+      {
+        "name": {
+          "en": "SUPPRESSING FIRE",
+          "zh": "火力压制"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an enemy operative is performing the Shoot action, if the target (the primary target if the weapon has the Blast or Torrent weapon rules) isn’t the closest valid target, your opponent cannot re-roll their attack dice. Ignore friendly PATHFINDER operatives that have a Conceal order or are obscured when determining this.",
+          "zh": "每当一名敌方特工正在执行射击行动时，若目标（若武器具有爆炸或洪流武器规则，则为主要目标）不是最近的有效目标，你的对手不能重掷其攻击骰。判定此条件时，忽略拥有隐匿命令或处于遮挡状态的己方探路者特工。"
+        },
+        "fluff": {
+          "en": "T’au Pathfinders lay down a punishing blizzard of fire, forcing their enemies to take cover and fire back in scattered, desperate bursts.",
+          "zh": "钛帝国的探路者倾泻下暴风雪般猛烈的火力，迫使敌人找掩护，并以零散、绝望的短点射还击。"
+        }
+      },
+      {
+        "name": {
+          "en": "BONDED",
+          "zh": "团结一致"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly PATHFINDER operative (excluding DRONE) is shooting or retaliating with a ranged weapon (see Point-Blank Fusillade firefight ploy), if it’s within 3\" of another friendly PATHFINDER operative (excluding DRONE), that first friendly operative’s ranged weapons have the Accurate 1 weapon rule.",
+          "zh": "每当一名己方探路者特工（不包括无人机）使用远程武器进行射击或反击时（见零距离连射交战计谋），若其位于另一名己方探路者特工（不包括无人机）3\" 以内，则该第一名己方特工的远程武器具有精准 1 武器规则。"
+        },
+        "fluff": {
+          "en": "Often trained together from youth and bonded by blood ritual, Fire Warrior teams possess an uncanny degree of coordination.",
+          "zh": "火战士小队往往从年少时便一同受训，并通过鲜血仪式团结一致，拥有不可思议的协调能力。"
+        }
+      },
+      {
+        "name": {
+          "en": "TAKE COVER",
+          "zh": "找掩护"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly PATHFINDER operative, if you can retain any cover saves, improve that friendly operative’s Save stat by 1.",
+          "zh": "每当一名特工射击一名己方探路者特工时，若你可以保留任何掩护豁免，则将该己方特工的豁免提高 1。"
+        },
+        "fluff": {
+          "en": "Pathfinders are lightly armoured and equipped for mobility. They must use surrounding terrain to their advantage in order to survive.",
+          "zh": "探路者护甲轻便，装备侧重于机动力。他们必须利用周围地形为自己谋取优势才能生存。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "A WORTHY CAUSE",
+          "zh": "高上大义"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the start of the Firefight phase. One friendly PATHFINDER operative (excluding DRONE) can immediately perform a free mission action.",
+          "zh": "在交战阶段开始时使用此交战计谋。一名己方探路者特工（不包括无人机）可以立即执行一次免费的任务行动。"
+        },
+        "fluff": {
+          "en": "Any action that furthers the Greater Good must be undertaken swiftly and without question, no matter how dangerous.",
+          "zh": "任何有助于大善的行动都必须迅速且毫不犹豫地执行，无论多么危险。"
+        }
+      },
+      {
+        "name": {
+          "en": "SUPPORTING FIRE",
+          "zh": "支援射击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly PATHFINDER operative is performing the Shoot action and you’re selecting a valid target within 6\" of it. Having other friendly PATHFINDER operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+          "zh": "当一名己方探路者特工正在执行射击行动、而你正在选择其 6\" 以内的有效目标时，使用此交战计谋。其他己方探路者特工位于敌方特工的控制范围内，并不会阻止该敌方特工被选择。"
+        },
+        "fluff": {
+          "en": "T’au Pathfinders are expert sharpshooters and can grant covering fire even to allies engaged in close combat.",
+          "zh": "钛帝国的探路者是神枪手，甚至能为陷入近战的盟友提供掩护射击。"
+        }
+      },
+      {
+        "name": {
+          "en": "SAVIOUR PROTOCOLS",
+          "zh": "拯救协议"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly PATHFINDER operative (excluding DRONE) is selected as the valid target of a Shoot action. Select one friendly PATHFINDER DRONE operative visible to and within 3\" of that first friendly operative to become the valid target instead (even if it wouldn’t normally be valid for this). That friendly DRONE operative is only in cover or obscured if the original target was. This ploy has no effect if the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": "当一名己方探路者特工（不包括无人机）被选为射击行动的有效目标时，使用此交战计谋。选择一名对该第一名己方特工可见且位于其 3\" 以内的己方探路者无人机特工，改为由其成为有效目标（即使它通常并不符合此条件）。该己方无人机特工仅在原目标拥有掩护或处于遮挡状态时，才拥有掩护或处于遮挡状态。若远程武器具有爆炸或洪流武器规则，则此计谋没有效果。"
+        },
+        "fluff": {
+          "en": "T’au drones are hard-coded to prioritise the safety of their operators, and will automatically interpose themselves between a T’au warrior and an incoming attack.",
+          "zh": "钛帝国的无人机被硬编码为优先保障其操作员的安全，会自动挡在钛族战士与袭来的攻击之间。"
+        }
+      },
+      {
+        "name": {
+          "en": "POINT-BLANK FUSILLADE",
+          "zh": "零距离连射"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly PATHFINDER operative (excluding DRONE) is retaliating, if it wasn’t within control range of enemy operatives at the start of that activation / counteraction. You can use one of its ranged weapons as a melee weapon (excluding a weapon that has the word ‘grenade’ in its name) during that sequence. If you do, you cannot block during that sequence, and the following weapon rules have no effect on its weapons until the end of that sequence: Devastating, Piercing, Torrent. If that friendly operative is ready, has an Engage order and is retaliating with a pulse weapon, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": "当一名己方探路者特工（不包括无人机）正在进行反击时，若其在本次激活／反制行动开始时不在敌方特工的控制范围内，可使用此交战计谋。在该序列中，你可以将其一把远程武器当作近战武器使用（不包括名称中含有‘grenade’一词的武器）。若你这样做，你在该序列中不能格挡，且以下武器规则直到该序列结束前对其武器无效：毁灭、穿刺、洪流。若该己方特工已就绪、拥有交战命令，并正使用脉冲武器进行反击，则你结算第一颗攻击骰（即由防御方而非攻击方结算）。"
+        },
+        "fluff": {
+          "en": "Wielding their ranged weapons with practised skill, Pathfinders are capable of utilising them even at close quarters.",
+          "zh": "探路者能以娴熟的技巧运用远程武器，甚至可在近距离战斗中运用它们。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "TARGET ANALYSIS OPTIC",
+          "zh": "目标分析镜"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly PATHFINDER operative (excluding DRONE) is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of that action, if the target has at least one of your Markerlight tokens, it’s treated as having one more. If the ranged weapon has the Blast or Torrent weapon rule, only the primary target is affected.",
+          "zh": "每转折点一次，当一名己方探路者特工（不包括无人机）执行射击行动且你正在选择有效目标时，你可以使用此规则。若你这样做，则直到该行动结束，若该目标拥有至少一个你的标记光指示物，则其被视为多拥有一个该指示物。若该远程武器具有爆炸或洪流武器规则，则只有主要目标会受到影响。"
+        },
+        "fluff": {
+          "en": "Advanced optics enhance the effectiveness of markerlights, ensuring the bearer’s shots find their mark with unerring accuracy.",
+          "zh": "先进的光学设备增强了标记光的效能，确保持有者的射击百发百中、精准无误。"
+        }
+      },
+      {
+        "name": {
+          "en": "HIGH-INTENSITY MARKERLIGHT",
+          "zh": "高强度标记光"
+        },
+        "text": {
+          "en": "Up to twice per turning point, when a friendly PATHFINDER operative (excluding MV7 MARKER DRONE) performs the Markerlight action, you can use this rule. If you do, the enemy operative you select gains two of your Markerlight tokens (instead of one).",
+          "zh": "每转折点最多两次，当一名己方探路者特工（不包括MV7标记无人机）执行标记光行动时，你可以使用此规则。若你这样做，你选择的敌方特工会获得两个你的标记光指示物（而非一个）。"
+        },
+        "fluff": {
+          "en": "This markerlight is exceptionally effective, its beam traceable even through obscuring smoke, debris and soft cover.",
+          "zh": "这种标记光异常有效，即使隔着遮挡视线的烟雾、碎片和软掩护，也能追踪其光束。"
+        }
+      },
+      {
+        "name": {
+          "en": "PHOTON GRENADE",
+          "zh": "光子手雷"
+        },
+        "text": {
+          "en": "Once per turning point, a friendly PATHFINDER operative that has the Markerlight action on their datacard (excluding DRONE) can perform the following unique action: PHOTON GRENADE 1AP Select one enemy operative visible to this operative and roll one D6: on a 3+, until the end of that operative’s next activation, subtract 2\" from its Move stat. An operative cannot perform this action while within control range of an enemy operative.",
+          "zh": "每个转折点一次，一名数据卡上拥有标记光行动的己方探路者特工（不包括无人机）可以执行以下独特行动：光子手雷 1AP 选择一名对此特工可见的敌方特工并掷一颗 D6：掷出 3+ 时，直到该特工的下一次激活结束为止，其移动属性降低 2\"。特工处于敌方特工的控制范围内时不能执行此行动。"
+        },
+        "fluff": {
+          "en": "Upon reaching their destination, photon grenades release bright pulses of multispectrum light that blind and shock those caught in the blast.",
+          "zh": "光子手雷抵达目的地后，会释放明亮的多光谱光脉冲，使被爆炸波及者失明并陷入震荡。"
+        }
+      },
+      {
+        "name": {
+          "en": "ORBITAL SURVEY UPLINK",
+          "zh": "轨道观察协助"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly PATHFINDER operative performs the Markerlight action, you can use this rule. If you do, you can select one enemy operative in the killzone to gain one of your Markerlight tokens instead (it doesn’t need to be visible). This isn’t cumulative with the High-intensity Markerlight or Analyse rules.",
+          "zh": "每转折点一次，当一名己方探路者特工执行标记光行动时，你可以使用此规则。若你这样做，你可以改为选择杀戮区内的一名敌方特工，使其获得一个你的标记光指示物（其不需要可见）。此规则不与高强度标记光或分析规则累积。"
+        },
+        "fluff": {
+          "en": "So effective are the scanning matrices of T’au voidships that they can detect and illuminate a single infantry target, even from orbit.",
+          "zh": "T’au 虚空舰的扫描矩阵如此高效，甚至能够从轨道上探测并照亮单个步兵目标。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Markerlight tokens (Values 1 & 2)",
+        "zh": "标记光指示物（数值 1 与 2）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Saviour Protocols tokens",
+        "zh": "拯救协议指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Fusion Grenade token",
+        "zh": "融合手雷指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Medic token",
+        "zh": "医疗指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Multi-dimensional token",
+        "zh": "多维指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pulse Accelerator token",
+        "zh": "脉冲加速器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Mont’ka token",
+        "zh": "Mont’ka 指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Kauyon token",
+        "zh": "Kauyon 指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Target Analysis Optic token",
+        "zh": "目标分析镜指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Highintensity Markerlight token",
+        "zh": "高强度标记光指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Photon Grenade token",
+        "zh": "光子手雷指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Orbital Survey Uplink token",
+        "zh": "轨道观察协助指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Bionic arm rulesFallback=true",
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Pulse carbine rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

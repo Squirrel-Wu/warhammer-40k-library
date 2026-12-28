@@ -1,0 +1,1356 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "xv26-stealth-battlesuits",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/xv26-stealth-battlesuits",
+    "fetched": "2026-12-28",
+    "sha256_html": "6ea87a88bcb353256bf48844ada0596f5adb619126eda11b6f723463ea28d91d",
+    "html_bytes": 1413762,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "XV26 Stealth Battlesuits",
+    "zh": "XV26隐形战斗服"
+  },
+  "faction": {
+    "en": "T’au Empire",
+    "zh": "钛帝国"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "tomb-world",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "xv26-stealth-battlesuits:0",
+      "ordinal": 0,
+      "name": {
+        "en": "XV26 Shas’Vre",
+        "zh": "XV26火氏英雄"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "LEADER",
+        "SHAS’VRE"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 13,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": "融合炮（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": "融合炮（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": "射程 12\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse pistol (ranged)",
+            "zh": "脉冲手枪（远程）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Pulse pistol (point-blank)",
+            "zh": "脉冲手枪（零距离）"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Accurate 1"
+          ],
+          "rules_text": {
+            "en": "Accurate 1",
+            "zh": "精准 1"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "XV26 Drone Controller",
+            "zh": "XV26无人机控制器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT whenever this operative is in the killzone. Select one friendly DRONE operative in the killzone. Until the end of that operative’s next activation, ignore the first two bullet points of its Drone rule (this takes precedence over that rule).",
+            "zh": "战略计划：每当此特工位于杀戮区内时，选择一名位于杀戮区内的己方无人机特工。直到该特工的下一次激活结束为止，忽略其无人机规则的前两条要点（此效果在规则优先级上高于该规则）。"
+          }
+        },
+        {
+          "name": {
+            "en": "For the Greater Good",
+            "zh": "为了上上善道"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining the value of Accurate X for the Kauyon faction rule, if this operative is in the killzone, add 1 to the result if 2 or more friendly XV26 STEALTH BATTLESUIT operatives (excluding DRONE) are incapacitated (to a maximum of Accurate 3). Note that you must have a minimum of Accurate 1 to use this rule.",
+            "zh": "每当你为考雍阵营规则确定精准x的数值时，若此特工位于杀戮区内，且已有2名或更多己方XV26隐形战斗服特工（不包括无人机）处于残废状态，则结果加1（最大为精准 3）。注意，你必须至少有精准 1 才能使用此规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:1",
+      "ordinal": 1,
+      "name": {
+        "en": "XV26 Designator",
+        "zh": "XV26标记者"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "DESIGNATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": "融合炮（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": "融合炮（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": "射程 12\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Markerlight",
+            "zh": "标记光"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is a valid target for this operative, or is visible to this operative and within 2\" of your Ambush marker (see Prepare Ambush strategy ploy), it’s marked. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s marked, that friendly operative’s ranged weapons have the Severe weapon rule. Note that an operative can be a valid target for this operative even if this operative isn’t the active operative.",
+            "zh": "每当一名敌方特工是此特工的有效目标，或对此特工可见且位于你的埋伏标识2\"以内（见准备埋伏战略计谋）时，该敌方特工即被标记。每当一名己方XV26隐形战斗服特工射击一名被标记的特工时，该己方特工的远程武器具有严重武器规则。注意，即使此特工不是活跃特工，一名特工仍可以是此特工的有效目标。"
+          }
+        },
+        {
+          "name": {
+            "en": "FOCUSED MARKERLIGHT",
+            "zh": "标记光聚焦"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Once during this turning point, when a friendly XV26 STEALTH BATTLESUIT operative is shooting that enemy operative, you can use this effect. If you do, improve the Hit stat of ranged weapons on that friendly operative’s datacard by 1 until the end of that action. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名对此特工可见的敌方特工。在此转折点期间，当一名己方XV26隐形战斗服特工射击该敌方特工时，你可以使用此效果一次。若你这样做，使该己方特工的数据卡上远程武器的命中数值提高1，直到该行动结束。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:2",
+      "ordinal": 2,
+      "name": {
+        "en": "XV26 Infiltrator",
+        "zh": "XV26渗透者"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "INFILTRATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": "融合炮（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": "融合炮（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": "射程 12\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Covert Protocols",
+            "zh": "隐匿协议"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can counteract regardless of its order, but if it has a Conceal order during that counteraction, it cannot perform any actions other than Pick Up Marker, Place Marker or mission actions.",
+            "zh": "无论此特工的命令为何，它都可以进行反应；但如果在这次反应期间它拥有隐匿命令，那么它不能执行除拾取标识、放置标识或任务行动以外的任何行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:3",
+      "ordinal": 3,
+      "name": {
+        "en": "XV26 Liberator",
+        "zh": "XV26解放者"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "LIBERATOR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "EMP bomb",
+            "zh": "EMP炸弹"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 4,
+          "rules": [
+            "Blast 2\"",
+            "Devastating 1",
+            "Heavy (Reposition only)",
+            "Lethal 4+",
+            "Limited 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 4\", Blast 2\", Devastating 1, Heavy (Reposition only), Lethal 4+, Limited 1, Saturate",
+            "zh": "射程 4\"，爆炸 2\"，毁灭 1，重型（仅转移），致命 4+，限制 1，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": "融合炮（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": "融合炮（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": "射程 12\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": "掷弹兵"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag, krak, smoke and stun grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+            "zh": "此特工可以使用破片手雷、穿甲手雷、烟雾手雷和晕眩手雷。这样做不会计入你所拥有的任何有限使用次数（即，如果你还为其他特工从装备中选择了这些手雷）。每当此特工使用破片手雷或穿甲手雷时，将该武器的命中数值提高1。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:4",
+      "ordinal": 4,
+      "name": {
+        "en": "XV26 Lodestar",
+        "zh": "XV26指引者"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "LODESTAR"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": "融合炮（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": "融合炮（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": "射程 12\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Electrochaff Launcher",
+            "zh": "电子干扰发射器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when an enemy operative is performing the Shoot action and your opponent selects a valid target (excluding DRONE), you can use this rule, providing this operative isn’t within control range of enemy operatives. If you do, until the end of that action, whenever an enemy operative is shooting a friendly XV26 STEALTH BATTLESUIT operative that’s both visible to and within 3\" of this operative and more than 2\" from that enemy operative: Ignore the Piercing weapon rule. That friendly operative is obscured.",
+            "zh": "每个转折点一次，当一名敌方特工正在执行射击行动且你的对手选择了一个有效目标（不包括无人机）时，你可以使用此规则，前提是此特工不在敌方特工的控制范围内。若你这样做，则直到该行动结束，每当一名敌方特工射击一名己方XV26隐形战斗服特工，且该己方特工既对此特工可见、又位于此特工3\"以内，并且距离该敌方特工超过2\"时：忽略穿刺武器规则。该己方特工处于遮挡状态。"
+          }
+        },
+        {
+          "name": {
+            "en": "Homing Beacon",
+            "zh": "定位信标"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is carrying your Homing Beacon marker. Operatives (excluding DRONE) can perform the Pick Up Marker action on that marker. The first time an enemy operative performs the Pick Up Marker action on your Homing Beacon marker, discard that marker (remove it from the battle). In the Ready step of each Strategy phase, when you gain CP, if your Homing Beacon marker is placed in the killzone, roll one D6, adding 1 to the result for each objective marker your Homing Beacon marker is within 6\" of. If the result is 5+, you gain 1CP.",
+            "zh": "此特工携带你的定位信标标识。特工（不包括无人机）可以对该标识执行拾取标识行动。敌方特工第一次对你的定位信标标识执行拾取标识行动时，丢弃该标识（将其移出战斗）。在每个战略阶段的就绪步骤中，当你获得CP时，若你的定位信标标识位于杀戮区内，则掷一个D6；你的定位信标标识每与一个目标标识相距6\"以内，结果便加1。若结果为5+，你获得1CP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:5",
+      "ordinal": 5,
+      "name": {
+        "en": "XV26 Neutraliser",
+        "zh": "XV26消除者"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "NEUTRALISER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "3+",
+      "wounds": 12,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Burst cannon (focused)",
+            "zh": "速射炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Burst cannon (sweeping)",
+            "zh": "速射炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Torrent 1\"",
+            "zh": "无休，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (short range)",
+            "zh": "融合炮（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Fusion blaster (long range)",
+            "zh": "融合炮（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 12,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Range 12\", Piercing 1",
+            "zh": "射程 12\"，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Multispectrum Sensor Package",
+            "zh": "多光谱传感器系统"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Once per turning point, when your opponent would activate an enemy operative within 8\" of this operative, you can use this rule. If you do, each friendly XV26 STEALTH BATTLESUIT operative within 3\" of this operative can immediately do one of the following: Perform a free Dash action (in an order of your choice). Change its order. Each friendly operative that performs the Dash action cannot end that move within 3\" of an enemy operative. Note that a Comms Device from universal equipment only affects the second distance of this rule.",
+            "zh": "支援。每个转折点一次，当你的对手将要激活一名距此特工8\"以内的敌方特工时，你可以使用此规则。若你这样做，位于此特工3\"以内的每名己方XV26隐形战斗服特工都可以立即执行以下之一：执行一次免费的冲刺行动（按你选择的先后顺序）。改变其命令。每名执行冲刺行动的己方特工都不能使该次移动在距离敌方特工3\"以内的位置结束。注意，来自通用装备的通讯装置仅影响此规则中的第二个距离。"
+          }
+        },
+        {
+          "name": {
+            "en": "SYSTEM JAM",
+            "zh": "系统干扰"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of that operative’s next activation, subtract 1 from its APL stat. Whenever this operative has a Conceal order, you must spend 1 additional AP to perform this action. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名对此特工可见的敌方特工。直到该特工的下一次激活结束为止，其行动点数上限减1。每当此特工具有隐匿命令时，你必须额外花费1AP来执行此行动。此特工处于敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:6",
+      "ordinal": 6,
+      "name": {
+        "en": "MV15 Gun Drone",
+        "zh": "MV15火炮无人机"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "MV15 GUN",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Twin pulse carbine",
+            "zh": "双联脉冲卡宾枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless"
+          ],
+          "rules_text": {
+            "en": "Ceaseless",
+            "zh": "无休"
+          }
+        },
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "PHOTON GRENADE LAUNCHER",
+            "zh": "光子榴弹发射器"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative and roll one D6: on a 3+, until the end of that operative’s next activation, subtract 2\" from its Move stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名对此特工可见的敌方特工并掷一枚D6：若掷出3+，直到该特工的下次激活结束，其移动属性值减少2\"。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Photon Grenade Launcher, Reposition and Shoot. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot use any weapons that aren’t on its datacard. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. This operative is ignored for your opponent’s kill/ elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘ escape ’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": "此特工不能执行冲锋、冲刺、后撤、近战、光子榴弹发射器、转移和射击以外的任何行动。每当判断目标标识的控制权时，将此特工的行动点数上限属性视作降低1点。注意，这并非对其行动点数上限属性的改变，因此任何改变都与此累计。此特工不能使用其数据卡上没有的任何武器。每当判断对此特工而言何者可见时，微缩模型顶部的圆盘即为它的头部。此特工在对手的击杀／消灭行动中被忽略（当它残废时，以及判断你的起始特工数量时）。若胜利条件或VP得分中的任何一项要求特工“逃脱”、“存活”或被敌方特工残废，则它也被忽略（若它逃脱／存活／残废，在判断必须有多少特工逃脱／存活／残废等时也是如此）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "xv26-stealth-battlesuits:7",
+      "ordinal": 7,
+      "name": {
+        "en": "MV75 Marker Drone",
+        "zh": "MV75标记无人机"
+      },
+      "keywords": [
+        "XV26 STEALTH BATTLESUIT",
+        "T'AU EMPIRE",
+        "MV75 MARKER",
+        "DRONE"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ram",
+            "zh": "撞击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Drone",
+            "zh": "无人机"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Reposition and Shoot. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot use any weapons that aren’t on its datacard. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. This operative is ignored for your opponent’s kill/ elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘ escape ’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": "此特工不能执行冲锋、冲刺、后撤、近战、转移和射击以外的任何行动。每当判断目标标识的控制权时，将此特工的行动点数上限属性视作降低1点。注意，这并非对其行动点数上限属性的改变，因此任何改变都与此累计。此特工不能使用其数据卡上没有的任何武器。每当判断对此特工而言何者可见时，微缩模型顶部的圆盘即为它的头部。此特工在对手的击杀／消灭行动中被忽略（当它残废时，以及判断你的起始特工数量时）。若胜利条件或VP得分中的任何一项要求特工“逃脱”、“存活”或被敌方特工残废，则它也被忽略（若它逃脱／存活／残废，在判断必须有多少特工逃脱／存活／残废等时也是如此）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Markerlight",
+            "zh": "标记光"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is a valid target for this operative, or is visible to this operative and within 2\" of your Ambush marker (see Prepare Ambush strategy ploy), it’s marked. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s marked, that friendly operative’s ranged weapons have the Severe weapon rule. Note that an operative can be a valid target for this operative even if this operative isn’t the active operative.",
+            "zh": "每当一名敌方特工是此特工的有效目标，或对此特工可见且位于你的埋伏标识2\"以内（见准备埋伏战略计谋）时，该敌方特工即被标记。每当一名己方XV26隐形战斗服特工射击一名被标记的特工时，该己方特工的远程武器具有严重武器规则。注意，即使此特工不是活跃特工，一名特工仍可以是此特工的有效目标。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Kauyon",
+        "zh": "考雍"
+      },
+      "text": {
+        "en": "Of all the principal martial philosophies revered by the Fire caste, Kauyon is the oldest, and is greatly favoured by kill teams of XV26 Stealth Battlesuits. Roughly translated as the patient hunter, Kauyon’s tenets emphasise luring the enemy into overreaching before striking at them with coordinated fury. Shas’vres who are expert in this strategy employ multiple mobile assets, layers of contingencies and delaying tactics to draw foes into ambushes or corral them into preprepared fire boxes.\nWhenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an enemy operative, its ranged weapons have the Accurate X weapon rule. X is determined by that enemy operative’s location.\nENEMY OPERATIVE LOCATION ACCURATE X Within 3\" of your territory Accurate 1 Within your territory Accurate 2 Within 3\" of your drop zone Accurate 3",
+        "zh": "在火氏所尊崇的所有主要战斗哲学中，考雍是最古老的一种，也深受XV26隐形战斗服杀戮小队的青睐。考雍大致可译为“耐心的猎人”，其信条强调先诱使敌人冒进，再以协同一致的怒火打击他们。精通此战略的火氏英雄会运用多种机动单位、层层应急预案和拖延战术，引诱敌人进入伏击，或将他们驱赶进预先准备好的火力杀伤区。\n每当一名己方XV26隐形战斗服特工射击一名敌方特工时，其远程武器具有精准x武器规则。X 的数值由该敌方特工所在的位置决定。\n敌方特工位置 精准x 距你的领地 3\" 以内 精准1 位于你的领地内 精准2 距你的降落区 3\" 以内 精准3"
+      }
+    },
+    {
+      "name": {
+        "en": "Stealth Fields",
+        "zh": "隐匿力场"
+      },
+      "text": {
+        "en": "Integral stealth field generators are built into each veteran’s XV26 battlesuit and the specialised drones that accompany them. The camouflaging fields they project mask a team’s operatives, allowing them to move through hazardous territory while evading detection.\nWhenever a friendly XV26 STEALTH BATTLESUIT operative has a Conceal order, it cannot be visible to enemy operatives more than 3\" from it (this takes precedence over all other rules).\nWhenever a friendly XV26 STEALTH BATTLESUIT operative has a Conceal order, it can perform the Fall Back action for 1 less AP.",
+        "zh": "每名老兵的XV26战斗服及伴随他们的专用无人机都内置了一体化的隐匿力场发生器。它们投射的伪装力场可掩护小队的特工，使他们能够穿越危险的领地，同时躲避侦测。\n每当一名己方XV26隐形战斗服特工具有隐匿命令时，它不能对距其超过 3\" 的敌方特工可见（此条规则优先级高于所有其他规则）。\n每当一名己方XV26隐形战斗服特工具有隐匿命令时，它可以少花费 1 AP 来执行后撤行动。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "PATIENT HUNTERS",
+          "zh": "耐心猎手"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting against or fighting against an expended enemy operative, that friendly operative’s weapons have the Balanced weapon rule and its ranged weapons have the Saturate weapon rule.",
+          "zh": "每当一名己方XV26隐形战斗服特工正在对一名待机的敌方特工进行射击或近战时，该己方特工的武器具有平衡武器规则，且其远程武器具有集中武器规则。"
+        },
+        "fluff": {
+          "en": "By allowing the enemy to recklessly show their hand or exhaust themselves, the wise can exploit the foolhardy aggression of the foe.",
+          "zh": "让敌人鲁莽地亮出底牌或耗尽自身，智者便能利用敌人莽撞的进攻。"
+        }
+      },
+      {
+        "name": {
+          "en": "PREPARE AMBUSH",
+          "zh": "准备埋伏"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place one of your Ambush markers wholly within your territory and more than 2\" from enemy operatives. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an enemy operative that’s within 2\" of that marker, you can use this rule. If you do, that friendly operative’s ranged weapons have the Seek weapon rule until the end of the action. Remove that Ambush marker at the end of that action or in the Ready step of the next turning point (whichever comes first).",
+          "zh": "将你的一枚伏击标识放置为完全位于你的领地内，且距离敌方特工超过 2\"。每当一名己方XV26隐形战斗服特工射击一名位于该标识 2\" 范围内的敌方特工时，你可以使用此规则。若你使用，则该己方特工的远程武器直到该行动结束都具有追踪武器规则。在该行动结束时或下一个转折点的就绪步骤中（以先到者为准），移除该伏击标识。"
+        },
+        "fluff": {
+          "en": "The T'au precalculate firing solutions and establish kill field parameters, awaiting their unknowing opponents to enter perfect strike range.",
+          "zh": "T'au 预先计算射击诸元，设定杀戮场参数，等待毫无察觉的对手进入理想的打击范围。"
+        }
+      },
+      {
+        "name": {
+          "en": "BONDS OF UNITY",
+          "zh": "团结一致"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is activated (excluding DRONE), if it’s visible to and within 6\" of another friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE), you can ignore any changes to that first friendly operative’s APL stat and select one of the following: Ignore any changes to that first friendly operative’s Move stat from being injured until the end of that activation. Ignore any changes to the Hit stat of that first friendly operative’s weapons from being injured until the end of that activation.",
+          "zh": "每当一名己方XV26隐形战斗服特工被激活时（不包括无人机），若它对另一名己方XV26隐形战斗服特工（不包括无人机）可见且位于其6\"内，你可以忽略对该第一名己方特工的行动点数上限属性的任何变更，并选择以下一项：忽略该第一名己方特工因受创而对其移动属性造成的任何变更，直到该次激活结束。忽略该第一名己方特工的武器因受创而对其命中属性造成的任何变更，直到该次激活结束。"
+        },
+        "fluff": {
+          "en": "Stealth battlesuit pilots can draw strength and resolve from comrades.",
+          "zh": "隐形战斗服飞行员可以从战友身上汲取力量与决心。"
+        }
+      },
+      {
+        "name": {
+          "en": "HOLOWAVE COUNTERMEASURES",
+          "zh": "立体影像防御系统"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly XV26 STEALTH BATTLESUIT operative more than 6\" from it, in the Roll Attack Dice step, the attacker must discard one of their unresolved normal successes (or one of their critical successes if there are none). This isn’t cumulative with being obscured.",
+          "zh": "每当一名特工射击一名距离其超过 6\" 的己方 XV26隐形战斗服特工时，在掷攻击骰步骤中，攻击方必须丢弃其一个尚未结算的普通成功（若没有尚未结算的普通成功，则丢弃其一个尚未结算的暴击成功）。此效果不与遮挡叠加。"
+        },
+        "fluff": {
+          "en": "Temporary bursts of experimental image-projection technology can throw off advanced targeters and even the aim of experienced snipers.",
+          "zh": "实验性影像投射技术产生的短暂爆发，可以干扰先进的瞄准器，甚至干扰经验丰富的狙击手的瞄准。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "VECTORED RETRO-THRUSTERS",
+          "zh": "反向矢量推进器"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative ends the Charge action within control range of a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE). Interrupt that action to use this rule. If you do, that friendly operative can immediately perform a free Fall Back action, but it cannot move more than 3\" during that action. This action cannot be prevented by your opponent’s rules (taking precedence over all such rules). Then, that enemy operative can immediately perform a free Reposition action using any remaining move distance it had from that first Charge action, and can do so even if it’s performed an action that prevents it from performing the Reposition action.",
+          "zh": "当一名敌方特工在一名己方 XV26隐形战斗服特工（不包括无人机）的控制范围内结束冲锋行动时，使用此交战计谋。打断该行动以使用此规则。若你这样做，该己方特工可以立即执行一次免费的后撤行动，但在该行动期间其移动距离不能超过 3\"。对手的规则不能阻止此行动（其规则优先级高于所有此类规则）。然后，该敌方特工可以立即执行一次免费的转移行动，使用其从那次首次冲锋行动中剩余的任意移动距离；即使它已经执行了某个会阻止其执行转移行动的行动，也仍可这样做。"
+        },
+        "fluff": {
+          "en": "XV26 battlesuit pilots are expert at firing unconventional bursts from their multidirectional thrusters to rapidly disengage from aggressive enemies, leaving their foe vulnerable to the rest of the team.",
+          "zh": "XV26战斗服飞行员擅长从其多向推进器喷出非常规的爆发射流，迅速脱离气势汹汹的敌人，让敌人容易受到小队其余成员的攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "ENGAGE JET PACK",
+          "zh": "启动喷气背包"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE) is activated or counteracts. Until the end of that activation / counteraction, you can ignore the vertical distance it moves during one climb and one drop.",
+          "zh": "当一名己方 XV26隐形战斗服特工（不包括无人机）被激活或进行反制时，使用此交战计谋。直到该次激活/反制结束，你可以忽略其在一次攀爬和一次下落中移动的垂直距离。"
+        },
+        "fluff": {
+          "en": "The potent jet packs built into each XV26 battlesuit provide exceptional mobility, allowing their veteran pilots to secure advantageous positions.",
+          "zh": "每套 XV26战斗服都内置了强劲的喷气背包，赋予其非凡的机动性，让经验丰富的飞行员能够占据有利位置。"
+        }
+      },
+      {
+        "name": {
+          "en": "GHOSTSHROUD",
+          "zh": "隐形幽灵"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of a friendly XV26 STEALTH BATTLESUIT operative’s activation. If that operative has an Engage order, change it to Conceal. You cannot use this ploy for each friendly operative more than once per battle.",
+          "zh": "在一名己方 XV26隐形战斗服特工的激活结束时，使用此交战计谋。若该特工拥有交战命令，则将其改为隐匿命令。每场战斗中，你对每名己方特工使用此计谋的次数不能超过一次。"
+        },
+        "fluff": {
+          "en": "Readily rerouting power from their weapons to their stealth fields, these operatives appear to vanish after sowing sudden death.",
+          "zh": "这些特工能轻易地将能量从武器转供到隐匿力场，在播下突如其来的死亡后似乎便消失无踪。"
+        }
+      },
+      {
+        "name": {
+          "en": "SAVIOUR PROTOCOLS",
+          "zh": "拯救协议"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE) is selected as the valid target of a Shoot action. Select one friendly DRONE operative visible to and within 3\" of that first friendly operative to become the valid target instead (even if it wouldn’t normally be valid for this). That friendly DRONE operative is only in cover or obscured if the original target was. This ploy has no effect if the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": "当一名己方 XV26隐形战斗服特工（不包括无人机）被选为射击行动的有效目标时，使用此交战计谋。选择一名对该第一名己方特工可见且在其 3\" 范围内的己方无人机特工，改为让它成为有效目标（即使它通常并不符合此条件）。该己方无人机特工只有在原目标拥有掩护或受到遮挡时，才拥有掩护或被遮挡。若该远程武器拥有爆炸或洪流武器规则，则此计谋无效。"
+        },
+        "fluff": {
+          "en": "The drones of this kill team are hard-coded to prioritise the safety of their comrades, even at the cost of their own existence.",
+          "zh": "这支杀戮小队的无人机被硬编码为优先考虑战友的安全，即使要付出自身存在的代价。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "XV26 MULTITRACKERS",
+          "zh": "XV26多目标追踪器"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly XV26 STEALTH BATTLESUIT operative is performing the Shoot action and you select a burst cannon (sweeping), you can use this rule. If you do, select one of the following: Until the end of that action, that weapon has the Torrent 2\" weapon rule. Until the end of that action, that weapon has the Torrent 3\" weapon rule, but you cannot select more than one secondary target.",
+          "zh": "每个转折点一次，当一名己方XV26隐形战斗服特工正在执行射击行动且你选择了速射炮（扫射）时，你可以使用此规则。若你如此做，选择以下一项：直到该行动结束，该武器具有洪流2\"武器规则。直到该行动结束，该武器具有洪流3\"武器规则，但你不能选择多于一个的次要目标。"
+        },
+        "fluff": {
+          "en": "These support systems rapidly generate targeting solutions, enabling warriors to engage multiple targets with their rapid-firing burst cannons.",
+          "zh": "这些支援系统能迅速生成瞄准方案，使战士们能够用可快速连射的速射炮与多个目标交战。"
+        }
+      },
+      {
+        "name": {
+          "en": "ADVANCED BLACKSUN FILTERS",
+          "zh": "先进黑日目镜"
+        },
+        "text": {
+          "en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s obscured, you don’t have to discard one success as a result of that rule. All other effects of obscured apply as normal.",
+          "zh": "每当一名己方 XV26隐形战斗服特工射击一名受到遮挡的特工时，你不必因该规则而丢弃一个成功。遮挡的所有其他效果照常生效。"
+        },
+        "fluff": {
+          "en": "Battlesuit and drone bodies augmented with these advanced optical systems are granted incredible target identification clarity, even if confronted by the most unnatural and blinding of conditions.",
+          "zh": "加装了这些先进光学系统的战斗服与无人机机体，即使面对最异常、最令人目眩的状况，也能获得惊人的目标识别清晰度。"
+        }
+      },
+      {
+        "name": {
+          "en": "COUNTER-NETWORK JAMMERS",
+          "zh": "网络反制干扰器"
+        },
+        "text": {
+          "en": "STRATEGIC GAMBIT. Select one objective marker or mission marker. Until the end of the turning point, whenever determining control of that marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of friendly XV26 STEALTH BATTLESUIT operatives. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+          "zh": "战略计划。选择一枚目标标识或任务标识。直到该转折点结束，每当确定对该标识的控制权时，若这些敌方特工中至少有一名位于己方 XV26隐形战斗服特工 3\" 范围内，则将争夺该标识的敌方特工的行动点数上限属性总和按低 1 计算。注意，这并不是对行动点数上限属性的改变，因此任何改变都与此累计。"
+        },
+        "fluff": {
+          "en": "Closely packed enemies can be thrown into disarray with a burst of multiwave infrasound from these devices. With the foe's senses and communications equipment disrupted, even outnumbered battlesuit pilots can exploit the resultant confusion to devastating effect.",
+          "zh": "这些装置释放的一阵多波形次声波，能让密集聚集的敌人陷入混乱。敌人的感官和通信装备受到干扰后，即使战斗服飞行员在人数上处于劣势，也能利用由此产生的混乱造成毁灭性效果。"
+        }
+      },
+      {
+        "name": {
+          "en": "HARDWIRED TARGET LOCKS",
+          "zh": "内置目标锁定系统"
+        },
+        "text": {
+          "en": "Whenever you would counteract, you can do so with one friendly XV26 STEALTH BATTLESUIT operative that has a Conceal order and is more than 3\" from enemy operatives, but before it counteracts, you must change its order to Engage and it cannot perform any actions other than Shoot during that counteraction.",
+          "zh": "每当你将进行反应时，你可以让一名具有隐匿命令且距离敌方特工超过3\"的己方XV26隐形战斗服特工进行反应，但在其进行反应前，你必须将其命令改为交战命令，且在该次反应中它不能执行除射击以外的任何行动。"
+        },
+        "fluff": {
+          "en": "These target-acquisition systems prioritise the parameters of enemy threats and provide their user with automatic locks. They may be embedded into neural interfaces or implanted into pilots' bodies.",
+          "zh": "这些目标捕获系统会优先考虑敌方威胁的参数，并为使用者提供自动锁定。它们可以嵌入神经接口，也可以植入飞行员体内。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Photon Grenade Launcher token",
+        "zh": "光子榴弹发射器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Electrochaff Launcher token",
+        "zh": "电子干扰发射器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "EMP Bomb token",
+        "zh": "EMP炸弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Multitracker token",
+        "zh": "Multitracker 指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Ambush marker",
+        "zh": "伏击标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Multispectrum Sensor Package token",
+        "zh": "多光谱传感器系统指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Homing Beacon marker",
+        "zh": "定位信标标识"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "解析器备注: 武器 Ram rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

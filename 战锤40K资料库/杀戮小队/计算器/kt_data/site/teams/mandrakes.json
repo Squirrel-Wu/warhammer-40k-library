@@ -1,0 +1,900 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "mandrakes",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/mandrakes",
+    "fetched": "2026-12-28",
+    "sha256_html": "47bf4b503991d467f0d37c4640bffbd8e4353bb327db3eb1bbdb1910da0de2df",
+    "html_bytes": 1398707,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Mandrakes",
+    "zh": "曼德拉"
+  },
+  "faction": {
+    "en": "Drukhari",
+    "zh": "黑暗灵族"
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": "艾达灵族"
+  },
+  "season": "bheta-decima",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "mandrakes:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Mandrake Nightfiend",
+        "zh": "曼德拉暗夜恶魔"
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "LEADER",
+        "NIGHTFIEND"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": "荒火爆焰"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Soulstrike *",
+            "zh": "灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Huskblade",
+            "zh": "虚壳利刃"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock",
+            "zh": "致命 5+、震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Harrowing Whispers",
+            "zh": "磨难耳语"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent would activate an enemy operative within 6\" of this operative, you can roll one D6 (you cannot do so if you already interrupted that operative’s activation with this rule or the DIRGEMAW operative’s Haunting Focus additional rule during this turning point): if the result is higher than that enemy operative’s APL stat, your opponent cannot activate it during this activation. If there are no other enemy operatives eligible to be activated, this rule has no effect.",
+            "zh": "每当你的对手将要激活一名位于此特工 6\" 范围内的敌方特工时，你可以掷一枚 D6（如果你在此转折点期间已经用此规则或挽歌之喉特工的阴魂不散的注视附加规则打断过该特工的激活，则不能这样做）：如果结果高于该敌方特工的行动点数上限属性，你的对手不能在此次激活期间激活它。如果没有其他有资格被激活的敌方特工，则此规则无效。"
+          }
+        },
+        {
+          "name": {
+            "en": "Oubliex",
+            "zh": "欧伯列斯"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is readied, or if this operative incapacitates an enemy operative with its huskblade, its oubliex becomes active. Whenever its oubliex is active and an attack dice would inflict damage on this operative, you can roll one D6: on a 5+, ignore the damage inflicted from that attack dice and its oubliex is no longer active.",
+            "zh": "每当此特工进入就绪状态时，或若此特工用其虚壳利刃使一名敌方特工残废，其欧伯列斯便进入激活状态。每当其欧伯列斯处于激活状态且一枚攻击骰将对此特工造成伤害时，你可以掷一枚 D6：若掷出 5+，忽略该攻击骰造成的伤害，且其欧伯列斯不再处于激活状态。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Mandrake Abyssal",
+        "zh": "曼德拉潜渊者"
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "ABYSSAL"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Balesurge (blast)",
+            "zh": "荒火喷涌（喷涌）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Blast 2\"",
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Blast 2\", Soulstrike *",
+            "zh": "爆炸 2\"、灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Balesurge (burn)",
+            "zh": "荒火喷涌（灼烧）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Soulstrike *",
+            "zh": "致命 5+、灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": "幽钢利刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Balefire",
+            "zh": "荒火"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly MANDRAKE operative is shooting an enemy operative that has one of your Balefire tokens, add 1 to both Dmg stats of that friendly operative’s ranged weapons, and those weapons have the Saturate weapon rule. Whenever an operative is shooting a friendly MANDRAKE operative that has one of your Balefire tokens, subtract 1 from both Dmg stats of that operative’s ranged weapons (to a minimum of 1).",
+            "zh": "每当一名己方曼德拉特工正在射击一名拥有你的一个荒火指示物的敌方特工时，该己方特工的远程武器的两项伤害属性各加 1，且那些武器具有集中武器规则。每当一名特工正在射击一名拥有你的一个荒火指示物的己方曼德拉特工时，该特工的远程武器的两项伤害属性各减 1（最低为 1）。"
+          }
+        },
+        {
+          "name": {
+            "en": "WREATHE IN BALEFIRE",
+            "zh": "荒火萦绕"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one operative visible to this operative that doesn’t have one of your Balefire tokens. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), that selected operative gains one of your Balefire tokens. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名对此特工可见、且没有你的一个荒火指示物的特工。直到此特工的下一次激活开始前、直到它陷入残废，或直到它再次执行此行动（以先发生者为准），被选中的该特工获得你的一个荒火指示物。此特工处于敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Mandrake Chooser of The Flesh",
+        "zh": "曼德拉夺肢者"
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "CHOOSER OF THE FLESH"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": "荒火爆焰"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Soulstrike *",
+            "zh": "灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Baleblade",
+            "zh": "荒火利刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": "残暴、致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Soul Harvest",
+            "zh": "灵魂收割"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is incapacitated as a result of this operative’s Part Collector rule or baleblade, you gain 1 Soul Harvest point, or two if that enemy operative had an APL stat of 3 or more. Whenever a friendly MANDRAKE operative is activated, you can spend 1 of your Soul Harvest points to either add 1 to its APL stat until the end of the battle, or have it regain up to 2D3 lost wounds. Note you can spend your Soul Harvest points even if this operative is incapacitated.",
+            "zh": "每当一名敌方特工因此特工的肢体收集规则或荒火利刃而陷入残废时，你获得 1 点灵魂收割点数；如果该敌方特工的行动点数上限为 3 或更高，则改为获得两点。每当一名己方曼德拉特工被激活时，你可以花费你的 1 点灵魂收割点数，使该特工的行动点数上限加 1，直到战斗结束；或使其恢复至多 2D3 点已失去的伤口。注意，即使此特工陷入残废，你仍然可以花费你的灵魂收割点数。"
+          }
+        },
+        {
+          "name": {
+            "en": "Part Collector",
+            "zh": "肢体收集"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative performs the Fall Back action while within control range of this operative, you can use this rule. If you do, inflict 2D3 damage on that enemy operative before it moves.",
+            "zh": "每当一名敌方特工处于此特工的控制范围内时执行后撤行动，你可以使用此规则。若你如此做，则在该敌方特工移动之前对其造成 2D3 点伤害。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Mandrake Dirgemaw",
+        "zh": "曼德拉挽歌之喉"
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "DIRGEMAW"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": "荒火爆焰"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Soulstrike *",
+            "zh": "灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Horrifying scream",
+            "zh": "生惧尖叫"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "2+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": 6,
+          "rules": [
+            "Devastating 2",
+            "Seek Light",
+            "Stun",
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 2, Seek Light, Stun, Soulstrike *",
+            "zh": "射程 6\"、毁灭 2、追踪轻型、晕眩、灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": "幽钢利刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Haunting Focus",
+            "zh": "阴魂不散的注视"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Select one enemy operative. Until the Ready step of the next Strategy phase, it gains your Haunting Focus token. The next time your opponent would activate an enemy operative that has your Haunting Focus token, if this operative is ready, you can activate this operative first (you cannot do so if you also rolled to prevent that operative’s activation with the NIGHTFIEND operative’s Harrowing Whispers additional rule during this turning point). If you do, during that activation, this operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, this operative’s activation is cancelled). After completing this operative’s activation, your opponent activates that enemy operative (if possible), or activates a different enemy operative if they can’t.",
+            "zh": "战略计划。选择一名敌方特工。直到下一个战略阶段的就绪步骤为止，它获得你的阴魂不散的注视指示物。下一次你的对手将要激活一名拥有你的阴魂不散的注视指示物的敌方特工时，如果此特工就绪，你可以先激活此特工（若你在此转折点期间还用暗夜恶魔特工的磨难耳语附加规则掷骰阻止过该特工的激活，则不能这样做）。如果你这样做，则在该次激活期间，此特工必须对那名敌方特工射击或近战，并且在它这样做之前不能对其他任何敌方特工这样做（若无法做到，则取消此特工的激活）。完成此特工的激活后，你的对手激活那名敌方特工（如果可能）；若不能，则激活一名不同的敌方特工。"
+          }
+        },
+        {
+          "name": {
+            "en": "PAREIDOLIC PROJECTION",
+            "zh": "投射空想幻视"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative that’s a valid target for this operative or is WITHIN SHADOW. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 and subtract 2\" from its Move stat (these aren’t cumulative with being injured). This operative cannot perform this action while within control range of an enemy operative, unless the only enemy operative it’s within control range of is selected for this action.",
+            "zh": "选择一名敌方特工，该敌方特工是此特工的有效目标或处于阴影。直到此特工的下一次激活开始、直到此特工陷入残废或直到此特工再次执行此行动为止（以最先发生者为准），将该敌方特工武器的命中属性恶化 1，并使该敌方特工的移动属性减去 2\"（这些效果不与受创状态累计）。此特工处于敌方特工的控制范围内时不能执行此行动，除非此特工仅处于一名敌方特工的控制范围内，且该敌方特工正是为此行动选中的对象。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Mandrake Shadeweaver",
+        "zh": "曼德拉织影者"
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "SHADEWEAVER"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": "荒火爆焰"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Soulstrike *",
+            "zh": "灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": "幽钢利刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shadow Portal",
+            "zh": "暗影传送门"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Reposition action using a SHADOW PASSAGE, you can use this rule. If you do, remove your Shadow Portal markers from the killzone (if any), then place one of your Shadow Portal markers within this operative’s control range before it’s removed and one within its control range after it’s set up. Each friendly MANDRAKE operative can use a SHADOW PASSAGE each turning point (taking precedence over one operative once per turning point) if one of your Shadow Portal markers is within that operative’s control range when it’s removed, and the other is when it’s set up. Note that friendly operatives can do so even if this operative has been incapacitated, and doing so doesn’t prevent one operative from using a SHADOW PASSAGE in the normal manner.",
+            "zh": "每当此特工使用暗影通道执行转移行动时，你可以使用此规则。若你如此做，将你的暗影传送门标识从杀戮区移除（若有），然后在此特工被移除之前，在其控制范围内放置你的一枚暗影传送门标识，并在其被设置后，在其控制范围内放置另一枚。每个转折点，每名己方曼德拉特工都可以使用暗影通道（其规则优先级高于“每个转折点一名特工”的规则），前提是：当该特工被移除时，你的一枚暗影传送门标识位于该特工的控制范围内，并且当其被设置时，另一枚标识位于该特工的控制范围内。请注意，即使此特工已经残废，己方特工仍可以这样做，而这样做并不会阻止一名特工以通常方式使用暗影通道。"
+          }
+        },
+        {
+          "name": {
+            "en": "WEAVE DARKNESS",
+            "zh": "编织暗影"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Remove your Weave Darkness marker from the killzone (if any). Then place your Weave Darkness marker visible to this operative, or on Vantage terrain of a terrain feature visible to this operative. That marker creates an area of smoke with the same size and effects as a smoke grenade (see universal equipment), except you don’t remove it during the following turning point. If this operative is incapacitated, remove your Weave Darkness marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "将你的编织暗影标识从杀戮区移除（若有）。然后，将你的编织暗影标识放置在此特工可见的位置，或放置在此特工可见的一座地形模型的制高点地形上。该标识创造一个烟雾区域，其大小和效果与烟雾手雷相同（见通用装备），只不过你不会在下一个转折点期间移除它。如果此特工陷入残废，将你的编织暗影标识从杀戮区移除。此特工处于敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mandrakes:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Mandrake Warrior",
+        "zh": "曼德拉战士"
+      },
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "WARRIOR"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Baleblast",
+            "zh": "荒火爆焰"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Soulstrike *"
+          ],
+          "rules_text": {
+            "en": "Soulstrike *",
+            "zh": "灵魂打击 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Glimmersteel blade",
+            "zh": "幽钢利刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shadow Warrior",
+            "zh": "暗影战士"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is WITHIN SHADOW, add 1 to the Critical Dmg stat of its glimmersteel blade.",
+            "zh": "每当此特工处于阴影时，其幽钢利刃的暴击伤害加 1。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Soulstrike",
+        "zh": "灵魂打击"
+      },
+      "text": {
+        "en": "The balefire hurled by the Mandrakes burns cold and fierce, fed by the tinder of their victim’s life force and animus. Conventional armour offers little protection against this insidious force.\nSome weapons in this team’s rules have the Soulstrike weapon rule below.\n* Soulstrike: Successful defence dice are determined differently. Each result that’s equal to or less than the target’s APL stat is a success and is retained. Each result that’s higher than the target’s APL stat is a fail and is discarded. Each result of 1 is always a critical success. Each other success is a normal success. Each result of 6 is always a fail.\nDesigner’s Note: Many of this kill team’s rules refer to an enemy operative’s APL stat. This would be the APL stat at the time the rule takes effect (i.e. including changes). For these rules, treat operatives without an APL stat, such as NEMESIS operatives, as having APL 4.",
+        "zh": "曼德拉掷出的荒火燃烧得冰冷而猛烈，以其受害者的生命力与灵魂为薪柴。常规护甲对这种阴险的力量几乎提供不了防护。\n本队规则中的一些武器具有下述灵魂打击武器规则。\n* 灵魂打击：判定防御骰是否成功的方式有所不同。每个等于或小于目标行动点数上限属性的结果都是成功，并被保留。每个高于目标行动点数上限属性的结果都是失败，并被丢弃。结果为 1 时始终是关键成功。其他每个成功都是普通成功。结果为 6 时始终是失败。\n设计师注：本杀戮小队的许多规则都会提及敌方特工的行动点数上限属性。这里指的是规则生效时的行动点数上限属性（即包括各项变化）。对于这些规则，将没有行动点数上限属性的特工（例如 NEMESIS 特工）视为具有 4 点行动点数上限。"
+      }
+    },
+    {
+      "name": {
+        "en": "Shadow Passage",
+        "zh": "暗影通道"
+      },
+      "text": {
+        "en": "Mandrakes can slip into the slightest patch of shadow as if vanishing into dark waters, only to crawl forth from another patch of gloom as though the intervening distance doesn’t exist. This sinister ability allows them to bypass sentries and defences unseen, and to pounce upon their victims from unexpected quarters.\nOnce per turning point, one friendly MANDRAKE operative WITHIN SHADOW can use a SHADOW PASSAGE when it performs the Reposition action. If it does, don’t move it. Instead, remove it from the killzone and set it back up WITHIN SHADOW in a location it can be placed. When you set it back up, it cannot:\n- Be within control range of an enemy operative.\n- Be a valid target for an enemy operative.\n- Perform the Shoot or Fight action until the start of the next turning point.",
+        "zh": "曼德拉可以滑入最细微的一片阴影，仿佛消失在黑暗的水中，再从另一片幽暗中爬出，仿佛横亘于其间的阻碍——距离——并不存在。这种阴险的能力使他们能够不被察觉地绕过哨兵和防御，并从意想不到的方向扑向受害者。\n每个转折点一次，当一名处于阴影的己方曼德拉特工执行转移行动时，它可以使用暗影通道。若它这样做，不要移动它。改为将其移出杀戮区，并重新设置它，使其处于阴影中的一处可放置位置。当你重新设置它时，它不能：\n- 处于一名敌方特工的控制范围内。\n- 成为一名敌方特工的有效目标。\n- 在下一个转折点开始之前执行射击或近战行动。"
+      }
+    },
+    {
+      "name": {
+        "en": "Umbral Entities",
+        "zh": "幽影存在"
+      },
+      "text": {
+        "en": "The Mandrakes’ physical forms shift and shudder like shadows smothering the last light of a guttering torch. Those rare survivors of their attacks describe the Mandrakes blending with the encroaching darkness, or even vanishing from sight altogether, confounding the increasingly panicked aim of their prey as they flitter ever closer.\nWhenever an operative is shooting a friendly MANDRAKE operative, ignore the Piercing weapon rule. Whenever a friendly MANDRAKE operative is WITHIN SHADOW, improve its Save stat by 1.",
+        "zh": "曼德拉的实体形态不断变换、颤抖，如同阴影吞没摇曳火把最后一丝轻型的光芒。那些罕见的攻击幸存者描述道，曼德拉会与不断逼近的黑暗融为一体，甚至完全从视野中消失；当它们越飘越近时，会让猎物愈发惊慌的瞄准失去准头。\n每当一名特工射击一名己方曼德拉特工时，忽略穿刺武器规则。每当一名己方曼德拉特工处于阴影中时，将其豁免属性提升 1。"
+      }
+    },
+    {
+      "name": {
+        "en": "Within Shadow",
+        "zh": "处于阴影"
+      },
+      "text": {
+        "en": "Mandrakes are creatures of shadow, using the darkness to conceal their movements and close in upon their unsuspecting prey.\nAn operative is WITHIN SHADOW if any of the following are true:\n- It’s within 1\" of Heavy terrain that’s not lower than it.\n- Any part of its base is underneath Vantage terrain.\n- A Shadow Portal marker is within its control range (see SHADEWEAVER).",
+        "zh": "曼德拉是阴影生物，利用黑暗来实行隐匿命令、隐藏自己的行动，并逼近毫无防备的猎物。\n如果以下任意一项为真，则特工处于阴影中：\n- 它处于不低于它的重型地形 1\" 范围内。\n- 其底座的任何部分位于制高点地形下方。\n- 一个暗影传送门标识处于其控制范围内（见织影者）。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "CREEPING HORROR",
+          "zh": "恐惧蔓延"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "After each enemy operative’s activation, before the next operative is activated, one friendly MANDRAKE operative that has a Conceal order can perform a free Dash action if it starts and ends that action WITHIN SHADOW. You cannot use this ploy during the first turning point, and you cannot select each friendly operative for this ploy more than once per turning point.",
+          "zh": "在每名敌方特工激活之后、下一名特工激活之前，一名拥有隐匿命令的己方曼德拉特工如果能以处于阴影的状态开始并结束该行动，就可以免费执行一次冲刺行动。你不能在第一转折点期间使用此计谋，并且每名己方特工在每个转折点中最多只能被选择一次来使用此计谋。"
+        },
+        "fluff": {
+          "en": "Flitting in and out of the shadows, Mandrakes advance with unsettling speed.",
+          "zh": "曼德拉在阴影中闪进闪出，以令人不安的速度推进。"
+        }
+      },
+      {
+        "name": {
+          "en": "GLOAMING SHROUD",
+          "zh": "阴暗尸布"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly MANDRAKE operative that’s WITHIN SHADOW, you can retain one of your defence dice as a normal success without rolling it (in addition to a cover save, if any).",
+          "zh": "每当一名特工射击一名处于阴影中的己方曼德拉特工时，你可以不掷骰，直接将其中的一枚防御骰作为普通成功保留（若有掩护豁免，则还可额外保留）。"
+        },
+        "fluff": {
+          "en": "Cloaked in shadows, a Mandrake’s form is indistinct, rendering it particularly difficult to strike from range.",
+          "zh": "披着阴影的曼德拉身形模糊不清，因而特别难以从远处对其实施出击。"
+        }
+      },
+      {
+        "name": {
+          "en": "BLADE IN THE DARK",
+          "zh": "暗影利刃"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly MANDRAKE operative can perform the Charge action while it has a Conceal order if it starts or ends that action WITHIN SHADOW.",
+          "zh": "每名己方曼德拉特工在拥有隐匿命令时，如果它以处于阴影的状态开始或结束该行动，就可以执行冲锋行动。"
+        },
+        "fluff": {
+          "en": "Leaping from shadow to shadow, Mandrakes appear beside unsuspecting foes with blades raised to strike.",
+          "zh": "曼德拉跃过一片片阴影，手持利刃出现在毫无防备的敌人身旁，随时准备出击。"
+        }
+      },
+      {
+        "name": {
+          "en": "INESCAPABLE NIGHTMARE",
+          "zh": "梦魇，无法逃脱"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly MANDRAKE operative is shooting, fighting or retaliating, if it’s WITHIN SHADOW, you can re-roll one of your attack dice.",
+          "zh": "每当一名友方曼德拉特工进行射击、近战或反击时，如果它处于阴影，你可以重掷你的一个攻击骰。"
+        },
+        "fluff": {
+          "en": "The nightmarish appearance of a Mandrake is matched by its terrifying speed and accuracy.",
+          "zh": "曼德拉那梦魇般的外表，与其骇人的速度和精准度不相上下。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SLITHER OUT OF SIGHT",
+          "zh": "淡出视线"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy at the end of any operative’s activation. Select one friendly MANDRAKE operative that has an Engage order and is WITHIN SHADOW. Change that operative’s order to Conceal.",
+          "zh": "在任意特工的激活结束时使用此交战计谋。选择一名拥有交战命令且处于阴影的友方曼德拉特工。将该特工的命令改为隐匿命令。"
+        },
+        "fluff": {
+          "en": "Beings of umbral malice, Mandrakes may slip into shadow to evade the attentions of their confounded foes.",
+          "zh": "曼德拉是心怀幽暗恶意的生物，它们会溜入阴影，以避开困惑的敌人对它们的关注。"
+        }
+      },
+      {
+        "name": {
+          "en": "SOUL FEAST",
+          "zh": "灵魂盛宴"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly MANDRAKE operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, at the end of the Resolve Attack Dice step. That friendly operative regains a number of lost wounds equal to that enemy operative’s APL stat, multiplied by the number of your attack dice that inflicted damage during that sequence. Excess attack dice are ignored (i.e. if the enemy operative is incapacitated before remaining attack dice are resolved). You cannot use this ploy if that friendly MANDRAKE operative is incapacitated.",
+          "zh": "当一名友方曼德拉特工对位于其 6\" 内的一名敌方特工进行射击、近战或反击时，在结算攻击骰步骤结束时使用此交战计谋。该己方特工恢复若干点已失去的耐伤，其数值等于该敌方特工的行动点数上限乘以你在该序列中造成伤害的攻击骰数量。多余的攻击骰会被忽略（即，如果该敌方特工在剩余攻击骰被结算之前已残废）。如果该友方曼德拉特工已残废，你不能使用此计谋。"
+        },
+        "fluff": {
+          "en": "Mandrakes subsist on the agonies of their victims, gaining vigour with each torturous blow inflicted upon their prey.",
+          "zh": "曼德拉以受害者的极度痛苦为生，每向猎物施以一次折磨性的打击，便会增添一分活力。"
+        }
+      },
+      {
+        "name": {
+          "en": "NOWHERE TO HIDE",
+          "zh": "无处可藏"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly MANDRAKE operative’s activation, when it performs an action in which it moves. Until the end of that activation, that operative can move through parts of terrain features as if they weren’t there, but it cannot move more than its Move stat if it’s the Charge action and must end those moves in a location it can be placed.",
+          "zh": "在一名友方曼德拉特工的激活期间，当它执行一项会使其移动的行动时，使用此交战计谋。直到该次激活结束，该特工可以穿过地形模型的某些部分，就好像它们不存在一样；但若这是冲锋行动，它的移动距离不能超过其移动值，并且这些移动必须结束在能够放置它的位置。"
+        },
+        "fluff": {
+          "en": "Walls and other obstructions are of no concern to Mandrakes, who fade in and out of the physical realm at their own whim.",
+          "zh": "墙壁和其他障碍物对曼德拉来说无关紧要，它们会随心所欲地在物质领域中淡入淡出。"
+        }
+      },
+      {
+        "name": {
+          "en": "SHADOW’S BITE",
+          "zh": "暗影咬啮"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this fire fight ploy when an enemy operative performs the Fight action during an activation in which it performed the Charge action, and selects a friendly MANDRAKE operative WITHIN SHADOW to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": "当一名敌方特工在一次激活期间执行了近战行动，且已在同一次激活中执行过冲锋行动，并选择一名处于阴影的友方曼德拉特工作为近战对象，与其进行近战时，使用此交战计谋。在该序列的结算攻击骰步骤中，你结算第一个攻击骰（即由防御方而非攻击方结算）。"
+        },
+        "fluff": {
+          "en": "When suffused with shadow, a Mandrake moves with unnatural speed and grace, lashing out preemptively with its glimmersteel blade.",
+          "zh": "当被阴影浸透时，曼德拉以反常的速度与优雅移动，并以幽钢利刃先发制人地挥击。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHAIN SNARE",
+          "zh": "链缚陷阱"
+        },
+        "text": {
+          "en": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly MANDRAKE operative, if no other enemy operatives are within that friendly operative’s control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative. If any result is a 4+, that enemy operative cannot perform that action during that activation / counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.",
+          "zh": "每当一名敌方特工位于一名友方曼德拉特工的控制范围内并即将执行后撤行动时，如果该己方特工的控制范围内没有其他敌方特工，你可以使用此规则。如果你这样做，掷两枚 D6；如果该敌方特工的耐伤高于该己方特工，则改为掷一枚 D6。如果任一结果为 4+，则该敌方特工在该激活／反应期间不能执行该行动（不会为此花费 AP），并且你在本转折点期间不能再次使用此规则。"
+        },
+        "fluff": {
+          "en": "Composed of hooked blades attached to a length of chain, this weapon bites into the flesh or armour of the wielder’s target, preventing them from fleeing.",
+          "zh": "由固定在一条锁链上的带钩刀刃组成，这种武器会咬入持用者目标的血肉或盔甲，使其无法逃脱。"
+        }
+      },
+      {
+        "name": {
+          "en": "SHADOW GLYPH",
+          "zh": "暗影铭文"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly MANDRAKE operative is activated WITHIN SHADOW, you can use this rule. If you do, until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": "每个转折点一次，当一名处于阴影的友方曼德拉特工被激活时，你可以使用此规则。如果这样做，直到其下一次激活开始为止，当该特工具有隐匿命令且拥有掩护时，它不能被选为有效目标，其规则优先级高于所有其他规则（例如追踪、制高点地形），但处于 2\" 范围内的情况除外。"
+        },
+        "fluff": {
+          "en": "Etched into the inky skin of the Mandrake, this glyph glows when activated, causing the creature to fade utterly from sight.",
+          "zh": "蚀刻在曼德拉墨色皮肤上的这一铭文在激活时会发光，使该生物彻底从视线中淡去。"
+        }
+      },
+      {
+        "name": {
+          "en": "SOUL GEM",
+          "zh": "魂之宝石"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly MANDRAKE operative is performing the Shoot action and you select a baleblast, you can use this rule. If you do, until the end of that action, that weapon has the Blast 1\" weapon rule.",
+          "zh": "每个转折点一次，当一名友方曼德拉特工正在执行射击行动且你选择了荒火爆焰时，你可以使用此规则。如果这样做，直到该行动结束，该武器具有爆炸 1\" 武器规则。"
+        },
+        "fluff": {
+          "en": "Containing the life force of a tortured victim, this shimmering crystal emits an eerie glow and enhances the supernatural might of the bearer.",
+          "zh": "这颗闪烁的水晶蕴含一名受尽折磨的受害者的生命力，发出诡异的光芒，并增强持有者的超自然力量。"
+        }
+      },
+      {
+        "name": {
+          "en": "BONE DARTS",
+          "zh": "骨镖"
+        },
+        "text": {
+          "en": "Once per turning point, a friendly MANDRAKE operative can use the following ranged weapon: Bone dart NAME ATK HIT DMG Bone dart 4 3+ 2/4 WR Range 6\", Rending, Silent",
+          "zh": "每个转折点一次，一名己方曼德拉特工可以使用以下远程武器：骨镖。名称：骨镖；攻击：4；命中：3+；伤害：2/4；武器规则：射程 6\"、撕裂、安静。"
+        },
+        "fluff": {
+          "en": "Delicately carved from the bones of the Mandrakes’ victims, these brittle but sharp projectiles are deadly when hurled accurately.",
+          "zh": "这些投射物由曼德拉受害者的骨骼精细雕琢而成，脆弱却锋利，准确掷出时会极具杀伤力。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Shadow Passage Token",
+        "zh": "暗影通道指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Haunting Focus Token",
+        "zh": "阴魂不散的注视指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Shadow Portal Marker",
+        "zh": "暗影传送门标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Weave Darkness Marker",
+        "zh": "编织暗影标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Oubliex Token",
+        "zh": "欧伯列斯指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Pareidolic Projection Token",
+        "zh": "投射空想幻视指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Shadow Glyph Token",
+        "zh": "暗影铭文指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Balefire Token",
+        "zh": "荒火指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Soul Harvest Points (Values 1 & 2)",
+        "zh": "灵魂收割点数（数值 1 和 2）"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Soul Gem Token",
+        "zh": "魂之宝石指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "页面无 FAQ 区块"
+  ]
+}

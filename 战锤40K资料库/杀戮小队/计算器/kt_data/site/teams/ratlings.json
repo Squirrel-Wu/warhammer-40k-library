@@ -1,0 +1,1632 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "ratlings",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/ratlings",
+    "fetched": "2026-12-28",
+    "sha256_html": "765563006c49c15346f32224841437e244ec73371dec98da1cc4915a6000eb11",
+    "html_bytes": 1409902,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Ratlings",
+    "zh": "莱特林"
+  },
+  "faction": {
+    "en": "Astra Militarum",
+    "zh": "星界军"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    },
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "ratlings:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Ratling Fixer",
+        "zh": "莱特林安排人"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "FIXER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Battle rifle",
+            "zh": "战斗步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Munitorum Contacts",
+            "zh": "军务部联系人"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You can select one additional equipment option.",
+            "zh": "你可以选择一项额外的装备选项。"
+          }
+        },
+        {
+          "name": {
+            "en": "Target Designation",
+            "zh": "指定目标"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT. Select one enemy operative. Until the end of the turning point, whenever a friendly RATLING operative is shooting that enemy operative with a rifle, that weapon has the Lethal 5+ weapon rule.",
+            "zh": "战略计划。选择一名敌方特工。直到该转折点结束，每当一名友方莱特林特工用步枪射击该敌方特工，该武器具有致命 5+ 武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Ratling Battlemutt",
+        "zh": "莱特林战斗恶犬"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BATTLEMUTT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 4,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bite",
+            "zh": "啃咬"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Early Warning",
+            "zh": "提前预警"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after an enemy operative performs an action in which it moves or is set up, you can interrupt to use this rule. If you do, each friendly RATLING operative (excluding OGRYN and BULLGRYN) within 6\" of this operative and within 2\" of that enemy operative can immediately perform a free Dash or Fall Back action in an order of your choice (choose separately for each), but it cannot move more than 3\" during that action. In either case, each one cannot end that move within 2\" of an enemy operative unless it’s not visible to every enemy operative when it ends that move (if this isn’t possible for an operative, it cannot move).",
+            "zh": "每个转折点一次，在一名敌方特工执行了使其移动或被部署的行动后，你可以打断以使用此规则。若你这么做，位于此特工 6\" 内且位于该敌方特工 2\" 内的每名友方莱特林特工（不包括欧格林和牛格林）可以立即执行一次免费的冲刺或后撤行动，顺序由你选择（各自单独选择），但其在该行动期间移动不能超过 3\"。无论哪种情况，每名特工都不能在距离一名敌方特工 2\" 内结束该次移动，除非它在结束该次移动时对所有敌方特工均不可见（若某名特工无法做到这一点，则它不能移动）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Beast",
+            "zh": "野兽"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight and Reposition. It cannot use any weapons that aren’t on its datacard.",
+            "zh": "此特工不能执行除冲锋、冲刺、后撤、近战和转移以外的任何行动。它不能使用任何不在其数据卡上的武器。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Bullgryn",
+        "zh": "牛格林"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BULLGRYN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 16,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Grenadier gauntlet",
+            "zh": "掷弹拳套"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Blast 2\""
+          ],
+          "rules_text": {
+            "en": "Blast 2\"",
+            "zh": "爆炸 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Power maul",
+            "zh": "动力槌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        },
+        {
+          "name": {
+            "en": "Brute shield",
+            "zh": "简易护盾"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Slabshield",
+            "zh": "厚重盾牌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Shield",
+            "zh": "护盾"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative has a slabshield, it has a 3+ Save stat; if it has a brute shield, whenever it’s fighting or retaliating, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": "若此特工拥有厚重盾牌，则其豁免属性为 3+；若其拥有简易护盾，则每当它进行近战或反击时，你的每个格挡都可以被分配来格挡两个未解决的成功（而非一个）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Brute",
+            "zh": "粗野"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": "每当你的对手正在选择有效目标时，若此特工具有隐匿命令，则它不能使用轻型地形作为掩护。虽然这可能使此特工成为可被选为目标的对象（假设它可见），但这不会移除它的掩护豁免（若有）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Slow-witted",
+            "zh": "迟钝"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": "此特工执行拾取标识和任务行动（不包括破拆和操作舱门）时，你必须额外花费 1 AP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Ogryn",
+        "zh": "欧格林"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "OGRYN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 16,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Ripper gun",
+            "zh": "撕裂枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Punishing"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Punishing",
+            "zh": "射程 8\"，重击"
+          }
+        },
+        {
+          "name": {
+            "en": "Bayonet",
+            "zh": "刺刀"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Bayonet Charge",
+            "zh": "刺刀冲锋"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative finishes moving during the Charge action, you can inflict D3+1 damage on one enemy operative within its control range.",
+            "zh": "每当此特工在冲锋行动期间完成移动时，你可以对位于其控制范围内的一名敌方特工造成 D3+1 点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Brute",
+            "zh": "粗野"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+            "zh": "每当你的对手正在选择有效目标时，若此特工具有隐匿命令，则它不能使用轻型地形作为掩护。虽然这可能使此特工成为可被选为目标的对象（假设它可见），但这不会移除它的掩护豁免（若有）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Slow-witted",
+            "zh": "迟钝"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Breach and Operate Hatch).",
+            "zh": "此特工执行拾取标识和任务行动（不包括破拆和操作舱门）时，你必须额外花费 1 AP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Ratling Big Shot",
+        "zh": "莱特林强射手"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BIG SHOT"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tankstopper rifle (mobile)",
+            "zh": "反坦克步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Devastating 1",
+            "Heavy (Dash only)",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Devastating 1, Heavy (Dash only), Piercing 1",
+            "zh": "毁灭 1，重型(仅限冲刺)，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Tankstopper rifle (stationary)",
+            "zh": "反坦克步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 2,
+          "damage_raw": "4/2",
+          "range_in": null,
+          "rules": [
+            "Devastating 4",
+            "Heavy",
+            "Piercing 1",
+            "Severe"
+          ],
+          "rules_text": {
+            "en": "Devastating 4, Heavy, Piercing 1, Severe",
+            "zh": "毁灭 4，重型，穿刺 1，严重"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "ratlings:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Ratling Bomber",
+        "zh": "莱特林爆破手"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BOMBER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "4+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Explosive arsenal",
+            "zh": "军用爆破物"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 3,
+          "rules": [
+            "Blast 1\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Blast 1\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate",
+            "zh": "射程 3\"，爆炸 1\"，重型（仅限转移），有限 1，穿刺 1，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Bionic arm",
+            "zh": "仿生臂"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Tripwire",
+            "zh": "绊线雷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "When setting up equipment before the battle, you can set up to two of your Tripwire markers up wholly within your territory and more than 2\" from other markers, access points and Accessible terrain. The first time that marker is within an enemy operative’s control range, remove that marker, subtract 1 from that operative’s APL stat until the end of its next activation and end its action (if any), even if that action’s effects aren’t fulfilled. If it cannot be placed, move it the minimum amount to do so.",
+            "zh": "在战斗前设置装备时，你可以设置至多两个属于你的绊线雷标识，使其完全位于你的领地内，且距离其他标识、接入点和可穿越地形超过 2\"。当该标识首次处于一名敌方特工的控制范围内时，移除该标识，将该特工的行动点数上限减 1，直到其下次激活结束，并结束其行动（若有），即使该行动的效果并未实现。若它无法被放置，则将其移动最短距离以完成放置。"
+          }
+        },
+        {
+          "name": {
+            "en": "Mine",
+            "zh": "地雷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Mines you select from universal equipment inflict 2D3+3 damage instead, and friendly RATLING operatives (excluding OGRYN and BULLGRYN) are ignored for your mines’ effects (i.e. they cannot trigger or take damage from them). This takes precedence over the normal mines rules.",
+            "zh": "你从通用装备中选择的地雷改为造成 2D3+3 伤害，且你的地雷效果会无视友方莱特林特工（不包括欧格林和牛格林）——即它们不能触发地雷，也不会从中受到伤害。这相较于正常的地雷规则具有更高的规则优先级。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Ratling Hardbit",
+        "zh": "莱特林硬汉"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "HARDBIT"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Battle rifle",
+            "zh": "战斗步枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Combat knife",
+            "zh": "格斗刀"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": null,
+          "rules": [
+            "Balanced"
+          ],
+          "rules_text": {
+            "en": "Balanced",
+            "zh": "平衡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Hunter",
+            "zh": "猎人"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order. If it does so during its activation, until the end of that activation, add 1 to the Atk stat of its combat knife and that melee weapon has the Brutal weapon rule.",
+            "zh": "此特工在拥有隐匿命令时可以执行冲锋行动。若它在自己的激活期间这样做，则直到该激活结束，其格斗刀的攻击属性加 1，且该近战武器具有残暴武器规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Lie in Wait",
+            "zh": "潜伏静候"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is retaliating while Light or Heavy terrain is within its control range, you resolve the first attack dice (i.e. defender instead of attacker).",
+            "zh": "每当本特工进行反击时，若其控制范围内有轻型或重型地形，则由你结算第一颗攻击骰（即由防御方而非攻击方结算）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Ratling Raider",
+        "zh": "莱特林突袭手"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "RAIDER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (mobile)",
+            "zh": "消声狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": "安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (stationary)",
+            "zh": "消声狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy, Silent",
+            "zh": "毁灭 2，重型，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Dagger",
+            "zh": "匕首"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SLINGSHOT",
+            "zh": "索荡"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select a point on a terrain feature; that point must be visible to and within 6\" of this operative. Remove this operative from the killzone and set it back up in a location it can be placed wholly within 6\" horizontally of that point, not within control range of enemy operatives, and with that point visible to it. This action is treated as a Reposition action. This operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge, Fall Back or Shoot action (or vice versa).",
+            "zh": "选择一处地形模型上的一点；该点必须对本特工可见，且距离本特工不超过 6\"。将本特工从杀戮区中移出，并在一个位置将其重新布设：它必须能够完全位于该点水平方向 6\" 以内，不在敌方特工的控制范围内，且该点对它可见。此行动视为一次转移行动。本特工不能在敌方特工的控制范围内执行此行动，也不能在它执行了冲锋、后撤或射击行动的激活中执行此行动（反之亦然）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Grappling Hook",
+            "zh": "抓钩"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+            "zh": "每当本特工向上攀爬时，你可以将垂直距离视为 2\"（无论该特工实际垂直移动了多远）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Ratling Sneak",
+        "zh": "莱特林潜行客"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNEAK"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (mobile)",
+            "zh": "消声狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Silent",
+            "zh": "安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Suppressed sniper rifle (stationary)",
+            "zh": "消声狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 2",
+            "Heavy",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Devastating 2, Heavy, Silent",
+            "zh": "毁灭 2，重型，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "OPTICS",
+            "zh": "瞄准"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "直到本特工的下一次激活开始前，每当它射击时，敌方特工不能被遮挡，且本特工这名狙击手的消声狙击步枪的静止档案具有致命 5+ 武器规则。本特工不能在敌方特工的控制范围内执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Evade",
+            "zh": "躲避"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, after an enemy operative performs an action, you can interrupt and perform a free Dash action with this operative. Note this operative cannot use the Scarper faction rule (it has this rule instead).",
+            "zh": "每转折点一次，在敌方特工执行一次行动后，你可以打断并令本特工执行一次免费的冲刺行动。注意：本特工不能使用“小巧灵敏”阵营规则（它改为拥有此规则）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Ratling Sniper",
+        "zh": "莱特林狙击手"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNIPER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "ratlings:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Ratling Spotter",
+        "zh": "莱特林观察手"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SPOTTER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": "侦测"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择一名对本特工可见的敌方特工。直到转折点结束，每当一名位于本特工 3\" 以内的己方特工（莱特林）正在射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器具有追踪轻型武器规则。该敌方特工不能被遮挡。本特工不能在敌方特工的控制范围内执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:11",
+      "ordinal": 11,
+      "name": {
+        "en": "Ratling Stashmaster",
+        "zh": "莱特林贮藏大师"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "STASHMASTER"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Light-fingered",
+            "zh": "灵巧手活"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+            "zh": "在本特工的每次激活中限一次，它可以少花费 1 AP 执行拾取标识、放置标识或一项任务行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Well Stocked",
+            "zh": "库存充裕"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If you select an Ammo Cache from universal equipment, you can set up an additional Ammo Cache marker.",
+            "zh": "如果你从通用装备中选择弹药储备，你可以额外设置一枚弹药储备标识。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ratlings:12",
+      "ordinal": 12,
+      "name": {
+        "en": "Ratling Vox-Thief",
+        "zh": "莱特林窃讯贼"
+      },
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-THIEF"
+      ],
+      "apl": 2,
+      "move_in": 5,
+      "save": "5+",
+      "wounds": 6,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Sniper rifle (mobile)",
+            "zh": "狙击步枪（机动）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Sniper rifle (stationary)",
+            "zh": "狙击步枪（静止）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": null,
+          "rules": [
+            "Devastating 3",
+            "Heavy"
+          ],
+          "rules_text": {
+            "en": "Devastating 3, Heavy",
+            "zh": "毁灭 3，重型"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "INTERCEPT COMMUNICATIONS",
+            "zh": "截断通讯"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly RATLING operative visible to and within 6\" of this operative. Until the end of its next activation, add 1 to that operative’s APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择另一名对本特工可见且位于本特工 6\" 以内的己方莱特林特工。直到该特工的下一次激活结束，该特工的行动点数上限加 1。本特工不能在敌方特工的控制范围内执行此行动。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Scarper",
+        "zh": "小巧灵敏"
+      },
+      "text": {
+        "en": "Despite their small stature, Ratlings are fleet of foot, using their speed and agility to outpace and evade their foes.\nAfter each enemy operative’s activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN and SNEAK), but it cannot end that move within 3\" of an enemy operative unless it’s not visible to every enemy operative when it ends that move.\nEach friendly operative can only do this once per turning point, and cannot do so after the final activation of the turning point.",
+        "zh": "尽管身材矮小，莱特林却步履迅捷，凭借速度和敏捷甩开并躲避敌人。\n在每名敌方特工激活后、下一名特工激活前，你可以用一名己方莱特林特工执行一次免费的冲刺行动（不包括牛格林、欧格林和潜行客），但该次移动不能在距离一名敌方特工3\"以内结束，除非它在结束该次移动时对所有敌方特工均不可见。\n每名己方特工每个转折点只能这样做一次，且不能在转折点的最后一次激活之后这样做。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "SNIPER POSITIONS",
+          "zh": "狙击阵位"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING operative is more than 6\" from enemy operatives and within 1\" of Heavy terrain, the stationary profile of its rifle (if any) has the Silent weapon rule.",
+          "zh": "每当一名己方莱特林特工距离敌方特工超过6\"且位于重型地形1\"以内时，其步枪的静止档案（若有）具有安静武器规则。"
+        },
+        "fluff": {
+          "en": "Ratlings spend hours or even days selecting vantage points, ensuring that any position they take affords them effective cover and clear sight lines from which to pick off the advancing foe.",
+          "zh": "莱特林会花上数小时甚至数天来挑选制高点，确保他们占据的任何位置都能为他们提供有效的掩护和清晰的视线，好让他们从那里狙杀正在逼近的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "SHIFTY",
+          "zh": "闪转腾挪"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING operative (excluding OGRYN or BULLGRYN) has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": "每当一名己方莱特林特工（不包括欧格林或牛格林）具有隐匿命令且拥有掩护时，它不能被选为有效目标；此规则优先级高于所有其他规则（例如追踪、制高点地形），但位于2\"以内的情况除外。"
+        },
+        "fluff": {
+          "en": "Small of stature and well used to hiding from larger foes, Ratlings use terrain and shadow to their advantage.",
+          "zh": "莱特林身材矮小，又惯于躲避身形更大的敌人，因此会利用地形和阴影为自己谋取优势。"
+        }
+      },
+      {
+        "name": {
+          "en": "CRACK SHOTS",
+          "zh": "精准射击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING operative is shooting an enemy operative more than 6\" from it, if that friendly operative hasn’t performed the Charge, Fall Back or Reposition action during the activation, or if it’s a counteraction, its rifle (if any) has the Balanced weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+          "zh": "每当一名己方莱特林特工对距离其超过6\"的一名敌方特工进行射击时，如果该己方特工在该次激活期间未执行过冲锋、后撤或转移行动，或者这是一次反击行动，则其步枪（若有）具有平衡武器规则。请注意，该特工在射击后并不受限制，仍可执行这些行动。"
+        },
+        "fluff": {
+          "en": "It is said that a Ratling can put a bullet through an opponent’s eye socket from more than a thousand yards away.",
+          "zh": "据说，莱特林能从一千多码之外将一颗子弹射穿对手的眼窝。"
+        }
+      },
+      {
+        "name": {
+          "en": "FRONTLINE ASSAULT",
+          "zh": "前线突袭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative within your opponent’s territory or within 3\" of an objective marker is shooting, fighting or retaliating, its weapons have the Balanced weapon rule.",
+          "zh": "每当一名位于你对手领地内或目标标识3\"以内的己方莱特林牛格林或己方莱特林欧格林特工进行射击、近战或反击时，其武器具有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "Ogryns are brutish, muscular soldiers who are most effective when deployed as close combat troops.",
+          "zh": "欧格林是粗野、肌肉发达的士兵，作为近战部队部署时能发挥最大效力。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SURVIVAL INSTINCTS",
+          "zh": "生存本能"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative is shooting against or fighting against a friendly RATLING operative (excluding OGRYN or BULLGRYN) and you’re allocating a dice to block. If it’s a normal success, it can block one unresolved critical success; if it’s a critical success, it can block two unresolved successes (normal or critical).",
+          "zh": "当一名敌方特工正在对一名己方莱特林特工（不包括欧格林或牛格林）进行射击或近战，且你正在分配一枚骰子用于格挡时，使用此交战计谋。若它是普通成功，它可以格挡一个未结算的关键成功；若它是关键成功，它可以格挡两个未结算的成功（普通或关键）。"
+        },
+        "fluff": {
+          "en": "Lacking physical strength and fortitude, Ratlings rely upon their reflexes and natural instincts to save themselves from harm.",
+          "zh": "莱特林缺乏体力和坚韧，依靠自己的反应能力和天生本能来保护自己免受伤害。"
+        }
+      },
+      {
+        "name": {
+          "en": "LARCENOUS",
+          "zh": "偷窃成性"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly RATLING operative’s activation (excluding OGRYN or BULLGRYN). Until the end of that activation, that operative doesn’t have to control a marker to perform the Pick Up Marker or mission actions that usually require this (taking precedence over that action’s conditions – it only needs to contest the marker), and having an enemy operative within its control range doesn’t prevent it from doing so.",
+          "zh": "在一名己方莱特林特工激活期间（不包括欧格林或牛格林），使用此交战计谋。直到该次激活结束，该特工不必控制标识即可执行通常需要此条件的拾取标识或任务行动（此规则优先级高于该行动的条件——它只需争夺该标识），并且其控制范围内有敌方特工也不会妨碍它这样做。"
+        },
+        "fluff": {
+          "en": "Their diminutive size and gift for stealth makes Ratlings naturally skilled thieves.",
+          "zh": "莱特林身材瘦小，又天生擅长潜行，因此自然而然地成了技艺娴熟的窃贼。"
+        }
+      },
+      {
+        "name": {
+          "en": "SHARPSHOT",
+          "zh": "精妙狙击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly RATLING operative is performing the Shoot action with a rifle and you’re selecting a valid target. Having other friendly RATLING operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+          "zh": "当一名己方莱特林特工正在用步枪执行射击行动，且你正在选择有效目标时，使用此交战计谋。其他己方莱特林特工位于一名敌方特工的控制范围内，不会妨碍该敌方特工被选中。"
+        },
+        "fluff": {
+          "en": "Ratlings can pick out enemies in the thick of even the most chaotic battles. Many soldiers have been saved from certain death by their precise fire.",
+          "zh": "即便身处最混乱的战斗之中，莱特林也能辨认出敌人。许多士兵都因他们精准的射击而从必死之境获救。"
+        }
+      },
+      {
+        "name": {
+          "en": "SHOOT AND HIDE",
+          "zh": "射击后隐蔽"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after a friendly RATLING operative that has an Engage order performs the Shoot action with a rifle. If it’s more than 3\" from enemy operatives, or not visible to every enemy operative, you can change its order to Conceal. Alternatively, use this firefight ploy while a friendly RATLING operative on Vantage terrain is shooting. When determining visibility for that action, ignore ramparts less than 2\" tall within that operative’s control range.",
+          "zh": "在一名具有交战命令的己方莱特林特工使用步枪执行射击行动后，使用此交战计谋。如果它与敌方特工的距离超过 3\"，或并非对每个敌方特工都可见，你可以将其命令改为隐匿命令。或者，在一名位于制高点地形上的己方莱特林特工正在射击时使用此交战计谋。在确定该行动的视野时，忽略该特工控制范围内高度低于 2\" 的壁垒。"
+        },
+        "fluff": {
+          "en": "A sniper is vulnerable once their position has been detected, thus Ratling sharpshooters are constantly sneaking away.",
+          "zh": "狙击手一旦位置被发现就十分脆弱，因此莱特林神射手总是不断悄悄溜走。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "PURLOINED RATIONS",
+          "zh": "赃物口粮"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you’ve rolled your attack dice, you can use this rule. If you do, improve the Hit stat of its rifle by 1 until the end of that sequence. This can allow you to apply the Hit stat change during an action (this takes precedence over the core rules).",
+          "zh": "每个转折点一次，当一名己方莱特林特工正在用步枪射击且你已经掷出攻击骰时，你可以使用此规则。若你这样做，其步枪的命中属性提升1，直到该序列结束。这可以让你在行动期间应用命中属性的变化（此规则优先级高于核心规则）。"
+        },
+        "fluff": {
+          "en": "Ratlings have a well-earned reputation for greed. No field kitchen is safe from their thieving hands. It is not uncommon for a Ratling to settle a rumbling belly with a link of freshly liberated protein reconstitution prior to firing a killing shot.",
+          "zh": "莱特林贪得无厌的名声可谓实至名归。没有哪个野战厨房能逃过他们那双贼手。莱特林在射出致命一枪之前，用一截刚刚‘解放’的蛋白质重组食品填饱咕咕叫的肚子，这并不少见。"
+        }
+      },
+      {
+        "name": {
+          "en": "STOLEN GOODS",
+          "zh": "窃取资财"
+        },
+        "text": {
+          "en": "At the end of the Select Operatives step, roll one D3. If the result is: 1, you lose 1CP. 2, you gain 1CP. 3, your opponent loses 1CP.",
+          "zh": "在选择特工步骤结束时，掷一枚 D3。若结果为：1，你失去 1CP。2，你获得 1CP。3，你的对手失去 1CP。"
+        },
+        "fluff": {
+          "en": "Ratlings are notoriously light-fingered, capable of seizing intel and equipment from under the noses of their foes.",
+          "zh": "莱特林以灵巧手活著称，能够从敌人的鼻子底下夺取情报和装备。"
+        }
+      },
+      {
+        "name": {
+          "en": "LUCKY ROUND",
+          "zh": "好运子弹"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you’ve rolled your attack dice, you can use this rule. If you do, that weapon has the Severe weapon rule until the end of that sequence.",
+          "zh": "每个转折点一次，当一名友方莱特林特工用步枪射击且你已掷出攻击骰后，你可以使用此规则。若你这么做，直到该序列结束，该武器具有严重武器规则。"
+        },
+        "fluff": {
+          "en": "Superstitious by nature, many Ratlings hold back a lucky round with which to target a large or power ful foe, kill an enemy that’s wronged them, or make a particularly tricky shot.",
+          "zh": "许多莱特林生性迷信，会留出一发好运子弹，用来瞄准体型庞大或实力强大的敌人、杀死曾亏待自己的敌人，或完成一次特别棘手的射击。"
+        }
+      },
+      {
+        "name": {
+          "en": "IMPROVISED ARMOUR",
+          "zh": "粗糙护甲"
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative, defence dice results of 5+ are critical successes.",
+          "zh": "每当一名特工射击一名友方莱特林牛格林或友方莱特林欧格林特工时，结果为 5+ 的防御骰即为关键成功。"
+        },
+        "fluff": {
+          "en": "Such is the size of Ogryns that precious little standard-issue armour fits their bulky frames. Most are outfitted instead with makeshift plates forged from thick armour and tank tracks ripped from destroyed vehicles.",
+          "zh": "欧格林的体型如此之大，以至于几乎没有什么标准配发的盔甲能适合他们笨重的身躯。因此，他们大多改穿用厚重装甲和从被毁载具上扯下的坦克履带锻造而成的临时甲片。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Target Designation token",
+        "zh": "指定目标指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spot token",
+        "zh": "侦测指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Scarper token",
+        "zh": "小巧灵敏指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Early Warning token",
+        "zh": "提前预警指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Explosive Arsenal token",
+        "zh": "军用爆破物指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Evade token",
+        "zh": "躲避指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Optics token",
+        "zh": "瞄准指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tripwire marker",
+        "zh": "绊线雷标识"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lucky Round token",
+        "zh": "好运子弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Purloined Rations token",
+        "zh": "赃物口粮指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Battle rifle rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Bite rulesFallback=true",
+    "解析器备注: 武器 Brute shield rulesFallback=true",
+    "解析器备注: 武器 Slabshield rulesFallback=true",
+    "解析器备注: 武器 Bayonet rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Bionic arm rulesFallback=true",
+    "解析器备注: 武器 Battle rifle rulesFallback=true",
+    "解析器备注: 武器 Dagger rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Sniper rifle (mobile) rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "schema_version": "kt-universal/1",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/rules/universal-equipment",
+    "fetched": "2026-12-28",
+    "sha256_html": "53cbf47655521a717c5ae40f5fe26c5f94fca8a4e817bc865194153b5a04c7e2",
+    "html_bytes": 1391189,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Universal Equipment",
+    "zh": "通用装备"
+  },
+  "intro": {
+    "en": "The following equipment options are available to all kill teams, alongside their faction equipment. You cannot select each option more than once per battle.",
+    "zh": "以下装备选项可供所有杀戮小队使用，同时还可选用其阵营装备。每场战斗中，每个选项你都不能选择超过一次。"
+  },
+  "items": [
+    {
+      "name": {
+        "en": "1X AMMO CACHE",
+        "zh": "1X 弹药储备"
+      },
+      "text": {
+        "en": "Whether stockpiles deliberately set out for warriors to access quickly, or the abandoned munitions of the slain, these caches can prove vital for a swift reload in the heat of battle.\nBefore the battle, you can set up one of your Ammo Cache markers wholly within your territory. Friendly operatives can perform the following mission action during the battle.",
+        "zh": "无论是有意为战士快速取用而事先储备的物资，还是阵亡者遗留的军火，这些储备都能在战斗的激烈时刻成为迅速重新装填的关键。\n战斗前，你可以将你的一个弹药储备标识放置在完全位于你的领地内的位置。己方特工可以在战斗期间执行以下任务行动。"
+      },
+      "actions": [
+        {
+          "name": {
+            "en": "AMMO RESUPPLY 0AP",
+            "zh": "补充弹药 0AP"
+          },
+          "text": {
+            "en": "One of your Ammo Cache markers the active operative controls is used during this turning point.\nUntil the start of the next turning point, whenever this operative is shooting with a weapon from its datacard, you can re-roll one of your attack dice.\nAn operative cannot perform this action while within control range of an enemy operative, if that marker isn’t yours, or if that marker has been used this turning point.",
+            "zh": "在本次转折点期间，使用一个由活跃特工控制的你的弹药储备标识。\n直到下一个转折点开始前，每当该特工使用其数据卡上的武器射击时，你可以重掷一枚你的攻击骰。\n如果该标识不属于你，或该标识在本转折点已被使用过，又或者该特工处于敌方特工的控制范围内，则该特工不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "1X RAZOR WIRE",
+        "zh": "1X 铁丝网"
+      },
+      "text": {
+        "en": "Spooled rapidly out and affixed to jutting posts, razor wire acts as an easily deployed barrier and a painful deterrent to enemy operatives seeking to attack along particular routes.\nRazor wire is Exposed and Obstructing terrain. Before the battle, you can set it up wholly within your territory, on the killzone floor and more than 2\" from other equipment terrain features, access points and Accessible terrain.\nObstructing: Whenever an operative would cross over this terrain feature within 1\" of it, treat the distance as an additional 1\".",
+        "zh": "铁丝网可被迅速展开并固定在突出的立柱上，可作为易于部署的屏障，也是威慑企图沿特定路线发动攻击的敌方特工的痛苦阻碍。\n铁丝网是暴露且阻挡的地形。战斗前，你可以将其放置在完全位于你的领地内、杀戮区地面上，且距离其他装备地形模型、接入点和可穿越地形超过 2\" 的位置。\n阻挡：每当特工在距离该地形模型 1\" 范围内越过它时，将距离视为额外增加 1\"。"
+      }
+    },
+    {
+      "name": {
+        "en": "1X COMMS DEVICE",
+        "zh": "1X 通讯装置"
+      },
+      "text": {
+        "en": "Communications devices can be swiftly hijacked and employed to coordinate operations or call in support during a firefight.\nBefore the battle, you can set up one of your Comms Device markers wholly within your territory. While a friendly operative controls this marker, add 3\" to the distance requirements of its SUPPORT rules that refer to friendly operatives (e.g. ‘select one friendly operative within 6\"’ would be 9\" instead). Note that you cannot benefit from your opponent’s Comms Device markers.",
+        "zh": "通讯装置可被迅速夺取利用，用于在交火中协调行动或呼叫支援。\n战斗前，你可以将一个你的通讯装置标识放置在完全位于你的领地内的位置。当一名己方特工控制该标识时，对于其 SUPPORT 规则中涉及己方特工的距离要求，增加 3\"（例如“选择 6\" 范围内的一名己方特工”将变为 9\"）。注意，你不能受益于对手的通讯装置标识。"
+      }
+    },
+    {
+      "name": {
+        "en": "1X MINES",
+        "zh": "1X 地雷"
+      },
+      "text": {
+        "en": "The battlefields of the 41st Millennium are plagued by myriad types of mine, from simple frag charges to monofilament web-snares and microplasma charges. Ultimately, all serve a similar, horrible purpose.\nBefore the battle, you can set up one of your Mines markers wholly within your territory and more than 2\" from other markers, access points and Accessible terrain. The first time that marker is within an operative’s control range, remove that marker and inflict D3+3 damage on that operative.",
+        "zh": "第 41 个千年的战场饱受各种类型地雷的困扰，从简单的破片炸药到单分子网索和微型等离子炸药。归根结底，它们都服务于一个相似而可怕的目的。\n在战斗前，你可以将一个地雷标识设置成完全位于你的领地内，且距离其他标识、出入口和可穿越地形超过 2\"。该标识第一次处于某名特工的控制范围内时，移除该标识，并对该特工造成 D3+3 伤害。"
+      }
+    },
+    {
+      "name": {
+        "en": "2X LIGHT BARRICADES",
+        "zh": "2X 轻型路障"
+      },
+      "text": {
+        "en": "Designed to be lugged into place and then deployed by operatives and combat engineers, these barriers are proof against small arms fire.\nLight barricades are Light terrain, except the feet, which are Insignificant and Exposed. Before the battle, you can set up any of them wholly within your territory, on the killzone floor and more than 2\" from other equipment terrain features, access points and Accessible terrain.",
+        "zh": "这些路障被设计为由特工和战斗工程师拖拽就位后部署，能够抵御轻武器的射击。\n轻型路障是轻型地形，但脚部除外，脚部不重要且暴露。在战斗前，你可以将其中的任意一个或多个设置成完全位于你的领地内、位于杀戮区地面上，并且距离其他装备地形模型、出入口和可穿越地形超过 2\"。"
+      }
+    },
+    {
+      "name": {
+        "en": "1X HEAVY BARRICADE",
+        "zh": "1X 重型掩体"
+      },
+      "text": {
+        "en": "A redoubtable slab of plasteel and adamantine, this layered protective barrier provides shelter amidst the fiercest firefights.\nA heavy barricade is Heavy terrain. Before the battle, you can set it up wholly within 4\" of your drop zone, on the killzone floor and more than 2\" from other equipment terrain features, access points and Accessible terrain.",
+        "zh": "这块由塑钢和精金制成的坚固板状物是一道分层的保护屏障，在最激烈的交火中提供庇护。\n重型掩体是重型地形。在战斗前，你可以将其设置成完全位于你的降落区 4\" 以内、处于杀戮区地面上，并且距离其他装备地形模型、出入口和可穿越地形超过 2\"。"
+      }
+    },
+    {
+      "name": {
+        "en": "2X LADDERS",
+        "zh": "2X 爬梯"
+      },
+      "text": {
+        "en": "Carried into battle in their compacted forms, these ladders provide a rapid route of ingress to strongholds, or access to vital vantage points.\nLadders are Insignificant and Exposed terrain. Before the battle, you can set up any of them as follows:\n- Wholly within your territory.\n- Upright against terrain that’s at least 2\" tall.\n- More than 2\" from other equipment terrain features.\n- More than 1\" from doors and access points.\nIn addition, an operative can either move through ladders as if they aren’t there (but cannot finish on them), or climb them. Once per action, whenever an operative is climbing the terrain feature a ladder is placed against, treat the vertical distance as 1\" if the ladder is within that operative’s control range during that entire climb. Note that if an operative then continues climbing another terrain feature during that action (including another ladder), that distance is determined as normal.",
+        "zh": "这些爬梯以紧凑形态被携带进入战斗，为进入坚固据点提供了快速通道，或可用于到达重要的制高点。\n爬梯是不重要且暴露的地形。在战斗前，你可以按以下方式设置其中任意数量的爬梯：\n- 完全位于你的领地内。\n- 竖立靠在至少 2\" 高的地形上。\n- 距离其他装备地形模型超过 2\"。\n- 距离门和出入口超过 1\"。\n此外，特工可以像爬梯不存在一样穿过它们（但不能在爬梯上结束移动），也可以攀爬它们。每次行动一次，每当特工正在攀爬某个靠着爬梯的地形模型时，如果在该次攀爬的整个过程中该爬梯都处于该特工的控制范围内，则将垂直距离视为 1\"。请注意，如果特工随后在该行动中继续攀爬另一个地形模型（包括另一个爬梯），则该距离照常确定。"
+      }
+    },
+    {
+      "name": {
+        "en": "1X PORTABLE BARRICADE",
+        "zh": "1X 可移动掩体"
+      },
+      "text": {
+        "en": "A suppression shield with armoured feet that provides mobile cover.\nA portable barricade is Light, Protective and Portable terrain, except the feet which are Insignificant and Exposed. Before the battle, you can set it up wholly within your territory, on the killzone floor and more than 2\" from other equipment terrain features, access points and Accessible terrain.\nProtective: While an operative is in cover from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).\nPortable: This terrain feature only provides cover while an operative is connected to it and if the shield is intervening (ignore its feet). Operatives connected to the inside of it can perform the following unique action during the battle.",
+        "zh": "一面带有装甲脚部的压制盾牌，可提供移动掩护。\n可移动掩体是轻型、保护性和可移动的地形，但脚部除外，脚部不重要且暴露。在战斗前，你可以将其设置成完全位于你的领地内、处于杀戮区地面上，并且距离其他装备地形模型、出入口和可穿越地形超过 2\"。\n保护：当特工因该地形模型而拥有掩护时，将其豁免提高 1（最高为 2+）。\n可移动：该地形模型仅在特工与其相连且盾牌构成阻碍时才提供掩护（忽略其脚部）。与其内侧相连的特工在战斗期间可以执行以下独特行动。"
+      },
+      "actions": [
+        {
+          "name": {
+            "en": "MOVE WITH BARRICADE 1AP",
+            "zh": "与掩体移动 1AP"
+          },
+          "text": {
+            "en": "The same as the Reposition action, except the active operative can move no more than its Move stat minus 2\" and cannot climb, drop, jump or use any kill team’s rules that remove it and set it back up again (e.g. HEARTHKYN SALVAGER FLY, MANDRAKE SHADOW PASSAGE).\nBefore this operative moves, remove the portable barricade it’s connected to. After it moves, set up the portable barricade so it’s connected again, but the portable barricade cannot be set up within 2\" of other equipment terrain features, access points or Accessible terrain. If this is not possible, the portable barricade is not set up again.\nThis action is treated as a Reposition action. An operative cannot perform this action while within control range of an enemy operative, or during the same activation in which it performed the Fall Back or Charge action.",
+            "zh": "与转移行动相同，但活跃特工的移动距离不能超过其移动属性减去 2\"，并且不能攀爬、下落、跳跃或使用任何会将其移除并重新设置的杀戮小队规则（例如 HEARTHKYN SALVAGER 的 FLY、MANDRAKE 的 SHADOW PASSAGE）。\n在该特工移动之前，移除与其相连的可移动掩体。在它移动之后，重新设置该可移动掩体，使其再次相连，但该可移动掩体不能设置在距离其他装备地形模型、访问点或可穿越地形 2\" 范围内。如果无法做到这一点，则不重新设置该可移动掩体。\n此行动被视为一次转移行动。特工处于敌方特工的控制范围内时，或在执行了后撤或冲锋行动的同一激活中，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "UTILITY GRENADES",
+        "zh": "功能型手雷"
+      },
+      "text": {
+        "en": "From neuro-suppressant psybombs to smoke-belching chemical charges, grenades of this sort can suppress the enemy and be the difference between life and death.\nWhen you select this equipment, select two utility grenades (2 smoke, 2 stun, or 1 smoke and 1 stun). Each selection is a unique action your operatives can perform, but your kill team can only perform that action a total number of times during the battle equal to your selection.",
+        "zh": "从抑制神经的灵能炸弹到喷吐烟雾的化学装药，这类手雷可以压制敌人，并可能成为生死存亡的关键。\n当你选择此装备时，选择两枚功能型手雷（2 枚烟雾手雷、2 枚晕眩手雷，或 1 枚烟雾手雷和 1 枚晕眩手雷）。每项选择都是你的特工可以执行的一项独特行动，但你的杀戮小队在战斗期间执行该行动的总次数只能等于你的选择次数。"
+      },
+      "actions": [
+        {
+          "name": {
+            "en": "SMOKE GRENADE 1AP",
+            "zh": "烟雾手雷 1AP"
+          },
+          "text": {
+            "en": "Place one of your Smoke Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. The marker creates an area of smoke 1\" horizontally and unlimited height vertically from (but not below) it.\nWhile an operative is wholly within an area of smoke, it’s obscured to operatives more than 2\" from it, and vice versa. In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2\" of each other\nIn the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).\nAn operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.",
+            "zh": "在此特工 6\" 范围内放置你的一个烟雾手雷标识。该标识必须对此特工可见，或位于对此特工可见的一个地形模型的制高点地形上。该标识创造一片烟雾区域：从该标识起（但不包括其下方），水平方向为 1\"，垂直方向高度无限。\n当一名特工完全位于一片烟雾区域内时，对于距离它超过 2\" 的特工而言，它处于遮挡状态，反之亦然。此外，每当一名特工射击一名完全位于一片烟雾区域内的敌方特工，具有穿刺 2 或关键穿刺 2 武器规则的武器将改为具有穿刺 1 或关键穿刺 1 武器规则（分别对应），除非它们彼此相距 2\" 以内。\n在下一个战略阶段的就绪步骤中，掷一个 D3。在完成与该 D3 数量相同的激活后，或在转折点结束时（以先到者为准），移除该烟雾手雷标识。\n特工处于敌方特工的控制范围内时，或者你已达到你的杀戮小队可以执行此行动的总次数时，不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "STUN GRENADE 1AP",
+            "zh": "震荡手雷 1AP"
+          },
+          "text": {
+            "en": "Select one enemy operative visible to and within 6\" of this operative. That operative and each other operative within 1\" of it takes a stun test. For an operative to take a stun test, roll one D6: on a 3+, or a 2+ if it’s a valid target to this operative, subtract 1 from its APL stat until the end of its next activation.\nAn operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.",
+            "zh": "选择一名对此特工可见且处于此特工 6\" 范围内的敌方特工。该特工以及距离它 1\" 范围内的每一名其他特工都要进行震荡测试。特工进行震荡测试时，掷一个 D6：掷出的结果为 3+（如果它是此特工的有效目标，则为 2+）时，将其行动点数上限属性减去 1，直到其下一次激活结束。\n特工处于敌方特工的控制范围内时，或者你已达到你的杀戮小队可以执行此行动的总次数时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "EXPLOSIVE GRENADES",
+        "zh": "爆破型手雷"
+      },
+      "text": {
+        "en": "A variety of offensive grenades are employed by the forces of the 41st Millennium. These range from simple fragmentation grenades to plasma and gravitic concussion grenades, while even more exotic devices are used to crack open enemy armour.\nWhen you select this equipment, select two explosive grenades (2 frag, 2 krak, or 1 frag and 1 krak). Each selection is a ranged weapon your operatives can use, but your kill team can only use that weapon a total number of times during the battle equal to your selection.",
+        "zh": "第41个千年的军队使用着各式各样的进攻型手雷：从简单的破片手雷，到等离子手雷和重力震荡手雷，而更奇特的装置则被用来打开敌方装甲。\n当你选择此装备时，选择两枚爆破型手雷（2 枚破片手雷、2 枚穿甲手雷，或 1 枚破片手雷和 1 枚穿甲手雷）。每项选择都是你的特工可以使用的一种远程武器，但你的杀戮小队在战斗期间使用该武器的总次数只能等于你的选择次数。"
+      },
+      "weapons": [
+        {
+          "name": {
+            "en": "Frag grenade",
+            "zh": "破片手雷"
+          },
+          "kind": null,
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 6,
+          "rules": [
+            "Blast 2\"",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Blast 2\", Saturate",
+            "zh": "射程 6\"，爆炸 2\"，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Krak grenade",
+            "zh": "穿甲手雷"
+          },
+          "kind": null,
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 6,
+          "rules": [
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Piercing 1, Saturate",
+            "zh": "射程 6\"，穿刺 1，集中"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "BREACHING CHARGE",
+        "zh": "破拆炸药"
+      },
+      "text": {
+        "en": "This explosive device can blast a tactical insertion point through even the most formidable bulkhead or bunker wall.\nOnce per battle, when a friendly operative performs the Breach action, you can use this rule. If you do, that operative can perform that action for 1 less AP (to a minimum of 1AP) as though it had the word ‘breach marker’ on its datacard.",
+        "zh": "这种爆炸装置即使在最坚固的舱壁或碉堡墙上，也能炸出一个战术突入点。\n每场战斗一次，当一名己方特工执行破拆行动时，你可以使用此规则。若你这样做，该特工可以少花费 1 AP 执行该行动（最低为 1AP），就如同其数据卡上带有“breach marker”字样一样。"
+      }
+    }
+  ],
+  "notes": [
+    "段落/表格原文按条目聚合；配图（ resourceId ）未导出"
+  ]
+}

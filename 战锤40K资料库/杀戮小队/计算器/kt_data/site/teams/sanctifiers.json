@@ -1,0 +1,1355 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "sanctifiers",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/sanctifiers",
+    "fetched": "2026-12-28",
+    "sha256_html": "17620c3effa6c6bc918d0ca2e7e2bebb120369a3d91f42c9ea5fcdde03a1fcbb",
+    "html_bytes": 1419157,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Sanctifiers",
+    "zh": "净化者"
+  },
+  "faction": {
+    "en": "Agents of the Imperium",
+    "zh": "帝国特勤"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "sanctifiers:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Sanctifier Confessor",
+        "zh": "净化者忏悔士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "LEADER",
+        "CONFESSOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 10,
+      "base": "⌀32mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Mace of Censure",
+            "zh": "责罪之槌"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 5,
+          "damage_raw": "5/5",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": "残暴、震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Lead the Procession",
+            "zh": "队列之首"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In each turning point after the first, whenever this operative is an ORATOR and performs the Charge, Fall Back or Reposition action during its activation, you can use this rule before it moves. If you do, determine each other friendly SANCTIFIER operative that’s benefitting from the SERMON and is visible to this operative (or vice versa). After this operative ends that action, each of those friendly SANCTIFIER operatives can immediately perform a free Charge, Fall Back or Reposition action in an order of your choice (choose separately for each), but each cannot move more than or be removed and set up more than 3\" and must end that move in a location where they are still benefitting from the SERMON. If this operative is incapacitated before this rule is fully resolved, e.g. from the Guard action’s interruption (see close quarters rules, Kill Team Core Book), don’t remove it from the killzone until this rule has been resolved.",
+            "zh": "在首个转折点之后的每个转折点中，每当本特工是 ORATOR 且在其激活期间执行冲锋、后撤或转移行动时，你可以在此特工移动前使用本规则。若你这样做，确定每一名其他受益于 SERMON 且对本特工可见（或反过来）的友方净化者特工。在本特工结束该行动后，那些友方净化者特工中的每一名都可以立即按你选择的顺序执行一次免费的冲锋、后撤或转移行动（为每一名分别选择），但每一名移动的距离，以及被移出并重新布置的距离，都不能超过 3\"，且必须在仍受益于 SERMON 的位置结束该次移动。若本特工在本规则完全结算之前残废，例如因戒备行动的打断（见近距离战斗规则，《杀戮小队核心规则书》），则在本规则结算完毕前不要将其移出杀戮区。"
+          }
+        },
+        {
+          "name": {
+            "en": "Commanding Declamation",
+            "zh": "激昂宣令"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative would perform an action during an activation or counteraction while visible to and within 6\" of this operative, you can use this rule. If you do, roll one D6: if the result is higher than that enemy operative’s APL stat: It cannot perform that action during that activation/counteraction (the AP spent on it isn’t refunded). If it’s a counteraction, that counteraction ends. You cannot use this rule again during the battle.",
+            "zh": "每当一名敌方特工在某次激活或反制期间将要执行行动，且对本特工可见并位于本特工 6\" 内时，你可以使用本规则。若你这样做，投掷一枚 D6：如果结果高于该敌方特工的行动点数上限属性：它在该次激活／反制期间不能执行该行动（为此花费的 AP 不予退还）。如果这是一次反制，则该次反制结束。你在本次战斗期间不能再次使用本规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Sanctifier Cherub",
+        "zh": "净化者智天使"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "CHERUB"
+      ],
+      "apl": 2,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Incentiviser",
+            "zh": "激励器"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 3,
+          "damage_raw": "1/3",
+          "range_in": null,
+          "rules": [
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Shock",
+            "zh": "震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "INCENTIVISE",
+            "zh": "激励"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly SANCTIFIER operative (excluding CONFESSOR, DEATH CULT ASSASSIN, MIRACULIST and ORATOR) visible to and within 2\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择一名其他友方净化者特工（不包括忏悔士、死亡教派刺客、圣迹士和 ORATOR），该特工必须对本特工可见且位于本特工 2\" 内。直到该特工的下次激活结束为止，其行动点数上限属性增加 1。本特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Fly",
+            "zh": "飞行"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is performing the Charge, Fall Back or Reposition action, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance cannot be measured over or through Wall terrain). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.",
+            "zh": "每当本特工执行冲锋、后撤或转移行动时，它可以飞行。若它这样做，不要移动它。改为将其移出杀戮区，并重新布置在完全位于距其原始位置水平距离不超过其移动属性的范围内的位置（在使用近距离战斗规则的杀戮区中，例如杀戮区：墓穴世界，该距离不能越过或穿过墙壁地形测量）。注意，它在执行冲锋行动时不会获得额外距离。它必须被布置在可以放置它的位置，并且除非是冲锋行动，否则不能布置在敌方特工的控制范围内。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Sanctifier Conflagrator",
+        "zh": "净化者烈火士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "CONFLAGRATOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Twin hand flamers (focused)",
+            "zh": "双持喷火手枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 2\"",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 2\", Blaze *",
+            "zh": "射程 6\"，集中，涌流 2\"，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Twin hand flamers (twin torrent)",
+            "zh": "双持喷火手枪（双重涌流）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 0\"",
+            "Twin Torrent 1",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 0\", Twin Torrent 1, Blaze *",
+            "zh": "射程 6\"，集中，涌流 0\"，双重涌流 1，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butts",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "1 Twin Torrent",
+            "zh": "1双重涌流"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Select up to two different valid targets that aren’t within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately). Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+            "zh": "选择至多两个不同的有效目标，这些目标不能位于友方特工的控制范围内。按你选择的顺序用此武器向它们两者射击（分别投掷每个序列）。涌流 0\" 意味着你不能选择次要目标，但就所有其他规则目的而言，此武器仍具有涌流武器规则，例如拥挤堡垒规则（见杀戮区：沃库斯，《杀戮小队核心规则书》）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Sanctification Rack",
+            "zh": "圣珠架"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Sanctification Orb action (see faction equipment). Doing so in this manner doesn’t count towards the once per turning point limit (i.e. if you also select that equipment for other operatives).",
+            "zh": "本特工可以执行圣化宝球行动（见阵营装备）。以此方式执行该行动不计入每转折点一次的限制（即，如果你还为其他特工选择了该装备）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Sanctifier Death Cult Assassin",
+        "zh": "净化者死亡教派刺客"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "DEATH CULT ASSASSIN"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Throwing knives",
+            "zh": "飞刀"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 5,
+          "damage_raw": "2/5",
+          "range_in": 6,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Silent",
+            "zh": "射程 6\"，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Ritual blades",
+            "zh": "仪式双刃"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "sanctifiers:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Sanctifier Drill Abbot",
+        "zh": "净化者训诫士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "DRILL ABBOT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Great hammer",
+            "zh": "巨锤"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shock"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shock",
+            "zh": "残暴、震荡"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Schola Progenium Disciplinarian",
+            "zh": "忠嗣苛律"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly SANCTIFIER operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+            "zh": "每当一名友方净化者特工位于本特工 6\" 内时，你可以忽略该特工因受创而产生的任何属性变化（包括其武器的属性）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Null Skull",
+            "zh": "归空颅骨"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative is within 4\" of this operative, that enemy operative’s APL stat cannot be added to (remove all positive APL stat changes it has). If an enemy operative that’s more than 4\" from this operative has a positive APL stat change and your opponent spends its final AP to move that operative within 4\" of this operative, this can cause your opponent to have spent more AP than its APL stat – this is permitted in this situation.",
+            "zh": "每当一名敌方特工位于本特工 4\" 内时，该敌方特工的行动点数上限属性无法被增加（移除其已有的所有正向行动点数上限属性变化）。如果一名距本特工超过 4\" 的敌方特工具有正向的行动点数上限属性变化，且你的对手花费其最后的 AP 将该特工移动至距本特工 4\" 内，这可能导致你的对手花费的 AP 超过其行动点数上限——在这种情况下这是允许的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Sanctifier Persecutor",
+        "zh": "净化者控诉士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "PERSECUTOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hand flamer",
+            "zh": "喷火手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 1\"",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 1\", Blaze *",
+            "zh": "射程 6\"，集中，涌流 1\"，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Eviscerator",
+            "zh": "开膛剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal"
+          ],
+          "rules_text": {
+            "en": "Brutal",
+            "zh": "残暴"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Merciless Castigation",
+            "zh": "无情苛责"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative performs the Fight action during each of its activations, if neither it nor the enemy operative in that sequence is incapacitated, this operative can immediately perform a free Fight action afterwards, but you cannot select any other enemy operative to fight against during that action (and only if it’s still valid to fight against). This takes precedence over action restrictions.",
+            "zh": "本特工在其每次激活中首次执行近战行动时，如果它和该序列中的敌方特工都未残废，则本特工可以在之后立即执行一次免费的近战行动，但在该行动期间你不能选择任何其他敌方特工进行近战（且仅当仍可对其发起近战时才能这样做）。本规则优先级高于行动限制。"
+          }
+        },
+        {
+          "name": {
+            "en": "Fanatical Retribution",
+            "zh": "狂热报复"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": "如果本特工在近战行动期间残废，则在本特工被移出杀戮区之前，你可以用你一项尚未结算的成功结果对该序列中的敌方特工出击。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Sanctifier Miraculist",
+        "zh": "净化者圣迹士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "MIRACULIST"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Holy light",
+            "zh": "圣光"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 3,
+          "damage_raw": "4/3",
+          "range_in": 8,
+          "rules": [
+            "Devastating 3",
+            "Limited 1",
+            "Piercing 1",
+            "Saturate",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Devastating 3, Limited 1, Piercing 1, Saturate, Blaze *",
+            "zh": "射程 8\"，毁灭 3，有限 1，穿刺 1，集中，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Wreathe in fire",
+            "zh": "焰火萦绕"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Limited 1",
+            "Wreathed 1",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Limited 1, Wreathed 1, Blaze *",
+            "zh": "爆炸 1\"，有限 1，萦绕 1，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Burning hands",
+            "zh": "燃火双手"
+          },
+          "kind": "melee",
+          "attacks": 1,
+          "hit": "2+",
+          "dmg_normal": 7,
+          "dmg_crit": 8,
+          "damage_raw": "7/8",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Limited 1",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Limited 1, Blaze *",
+            "zh": "残暴，有限 1，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 2,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "1 Wreathed",
+            "zh": "1萦绕"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don’t select a valid target. Instead, this operative is always the primary target, but only shoot against secondary targets and they cannot be in cover or obscured (in other words, determine Blast from this operative, but this operative isn’t affected).",
+            "zh": "当本特工处于敌方特工的控制范围内时，仍可使用此武器执行射击行动。不要选择有效目标。取而代之的是，本特工始终是主要目标，但只能对次要目标进行射击，且这些次要目标不能拥有掩护或处于遮挡状态（换言之，从本特工确定爆炸，但本特工不受影响）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Miracle",
+            "zh": "圣迹"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative would be incapacitated during the battle, it’s not incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating), then this operative can immediately perform a free Dash or Fall Back action (for the latter, it cannot move more than 3\"), even if it’s performed an action that prevents it from performing those actions.",
+            "zh": "本特工在战斗期间第一次将要残废时，它不会残废，剩余 1 点耐伤，且在该行动剩余时间内不能残废。所有剩余的攻击骰均被弃置（若本特工正在进行近战或反击，也包括你的攻击骰），随后本特工可以立即执行一次免费的冲刺或后撤行动（对于后者，其移动距离不能超过 3\"），即使它已执行过某个会阻止其执行这些行动的行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Sanctifier Missionary",
+        "zh": "净化者传教士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "MISSIONARY"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Brazier of holy fire",
+            "zh": "圣火火盆"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 4,
+          "rules": [
+            "Saturate",
+            "Torrent 1\"",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 4\", Saturate, Torrent 1\", Blaze *",
+            "zh": "射程 4\"，集中，洪流 1\"，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": "热熔枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程 6\"，毁灭 4，穿刺 2"
+          }
+        },
+        {
+          "name": {
+            "en": "Ministorum flamer",
+            "zh": "教廷火焰喷射器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 8,
+          "rules": [
+            "Saturate",
+            "Torrent 2\"",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Saturate, Torrent 2\", Blaze *",
+            "zh": "射程 8\"，集中，洪流 2\"，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": "等离子枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": "等离子枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命 5+，穿刺 1"
+          }
+        },
+        {
+          "name": {
+            "en": "Brazier of holy fire",
+            "zh": "圣火火盆"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": null,
+          "rules": [
+            "Shock",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Shock, Blaze *",
+            "zh": "震荡，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Holy Relic",
+            "zh": "圣器"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative has a holy relic, it’s always benefitting from the SERMON.",
+            "zh": "若本特工拥有一件圣器，它便始终受益于布道。"
+          }
+        },
+        {
+          "name": {
+            "en": "Spread the Word of the God-Emperor",
+            "zh": "散播帝皇教诲"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is more than 6\" from other friendly operatives, its weapons have the Severe weapon rule.",
+            "zh": "每当本特工距离其他己方特工超过 6\" 时，其武器拥有严重武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Sanctifier Preacher",
+        "zh": "净化者布道士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "PREACHER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hand flamer",
+            "zh": "喷火手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 1\"",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 1\", Blaze *",
+            "zh": "射程 6\"，集中，涌流 1\"，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Defend the Faith",
+            "zh": "守护信仰"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative controls an objective marker, it’s benefitting from the SERMON.",
+            "zh": "每当本特工控制一个目标标识时，它便受益于布道。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Sanctifier Reliquant",
+        "zh": "净化者持圣士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "RELIQUANT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Hand flamer",
+            "zh": "喷火手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "2+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Saturate",
+            "Torrent 1\"",
+            "Blaze *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Saturate, Torrent 1\", Blaze *",
+            "zh": "射程 6\"，集中，涌流 1\"，烈焰 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Cult Icon",
+            "zh": "教派徽记"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker within 4\" of this operative, treat the total APL stat of friendly SANCTIFIER operatives that contest it as 1 higher if at least one friendly SANCTIFIER operative contests that marker. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+            "zh": "每当确定距离本特工 4\" 内的一个标识的控制权时，若至少有一名己方净化者特工争夺该标识，则将争夺该标识的己方净化者特工的行动点数上限总值视为高 1。注意这并不是对行动点数上限的更改，因此任何更改都与此累加。"
+          }
+        },
+        {
+          "name": {
+            "en": "Imperial Cult Devotion",
+            "zh": "献身国教"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, when a ready friendly SANCTIFIER operative is incapacitated while visible to and within 6\" of this operative, you can use this rule. If you do, before that operative is removed from the killzone, it can perform one free action (excluding Fight), and you can change its order to do so. It’s then removed from the killzone as normal.",
+            "zh": "每个转折点一次，当一名就绪的己方净化者特工残废时，若其对本特工可见且距离本特工 6\" 内，你可以使用此规则。若你如此做，在该特工被移出杀戮区之前，它可以执行一次无消耗行动（不包括近战），并且你可以为此改变其命令。然后它照常被移出杀戮区。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sanctifiers:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Sanctifier Salvationist",
+        "zh": "净化者救赎士"
+      },
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "MEDIC",
+        "SALVATIONIST"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Soulstave",
+            "zh": "慰魂之杖"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Blaze",
+        "zh": "烈焰"
+      },
+      "text": {
+        "en": "Only in holy fire can deviance be absolved. With flamer and burning hands the faithful purge the malignant taint of heresy.\nSome weapons in this team’s rules have the Blaze weapon rule below.\n* Blaze: If you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Blaze tokens (if it doesn’t already have one). Whenever an operative that has one of your Blaze tokens is activated, inflict D3 damage on it. Then that operative’s controlling player selects one of the following:\n- Roll one D6: on a 3+, remove that token.\n- Subtract 1 from the operative’s APL stat until the end of that activation to remove that token.",
+        "zh": "唯有在圣火之中，离经叛道才能得到赦免。信徒凭借火焰喷射器与燃火双手，涤净异端那恶性的污秽。\n本队规则中的一些武器具有如下的烈焰武器规则。\n* 烈焰：如果你以任意暴击成功造成伤害，该武器所针对的特工会获得一个你的烈焰指示物（如果它还没有的话）。每当一名拥有你的烈焰指示物的特工被激活时，对其造成D3点伤害。然后该特工的控制玩家选择下列之一：\n- 掷一枚D6：若结果为3+，移除该指示物。\n- 将该特工的行动点数上限属性减1，直到该次激活结束，以移除该指示物。"
+      }
+    },
+    {
+      "name": {
+        "en": "Ministorum Sermon",
+        "zh": "国教布道"
+      },
+      "text": {
+        "en": "A mighty orator booms out an impassioned sermon. The fire and brimstone words inflame the zeal of their followers, enabling them to shrug off wounds and remain in the fight.\nSTRATEGIC GAMBIT. Select one friendly SANCTIFIER operative. If a friendly CONFESSOR operative hasn’t been incapacitated, you must select it. Until you use this STRATEGIC GAMBIT again during the battle, that operative has the ORATOR keyword.\nWhenever a friendly SANCTIFIER operative is within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR), that friendly SANCTIFIER operative is benefitting from the SERMON.\nWhenever a friendly SANCTIFIER operative is activated within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR), that friendly SANCTIFIER operative is benefitting from the SERMON until the end of that activation (i.e. even if it then moves more than the distance requirement from the ORATOR operative).\nWhenever a friendly SANCTIFIER operative is benefitting from the SERMON, Normal and Critical Dmg of 4 or more inflicts 1 less damage on it.",
+        "zh": "一位威严的演说家发出慷慨激昂的布道。那些如烈火与硫磺般的言辞点燃了追随者的热忱，使他们能够对伤痛不以为意，继续战斗。\n战略计划。选择一名友方净化者特工。若一名友方忏悔士特工尚未陷入残废状态，你必须选择该特工。直到你在本场战斗中再次使用此战略计划为止，该特工拥有 ORATOR 关键词。\n每当一名友方净化者特工位于一名友方 ORATOR 特工的 3\" 范围内（若该 ORATOR 为忏悔士，则为 6\" 范围内），该友方净化者特工即受益于 SERMON。\n每当一名友方净化者特工在距离一名友方 ORATOR 特工 3\" 以内被激活时（若该 ORATOR 为忏悔士，则为 6\" 以内），该友方净化者特工受益于 SERMON，直到该次激活结束为止（即，即使它随后移动到与 ORATOR 特工的距离超出该距离要求的位置）。\n每当一名友方净化者特工受益于 SERMON 时，4 或更高的普通和暴击伤害值对其造成的伤害减少 1。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "THE EMPEROR PROTECTS",
+          "zh": "帝皇佑护"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly SANCTIFIER operative that’s benefitting from the SERMON, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+          "zh": "每当一名特工射击一名受益于 SERMON 的友方净化者特工时，你可以重掷你的防御骰中任意一种结果的骰子（例如结果为 2 的骰子）。"
+        },
+        "fluff": {
+          "en": "The most dedicated adherents to the Imperial Creed believe that the Emperor protects. They hurl themselves into battle, confident that their faith will shield them.",
+          "zh": "帝国信条最虔诚的信徒坚信帝皇佑护。他们投身战斗，坚信自己的信仰会庇护他们。"
+        }
+      },
+      {
+        "name": {
+          "en": "FERVENT BRAWL",
+          "zh": "虔诚击打"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly SANCTIFIER operative that’s benefitting from the SERMON is fighting or retaliating, its melee weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名正从 SERMON 中获益的友方净化者特工进行近战或反击时，其近战武器具有“无休”武器规则。"
+        },
+        "fluff": {
+          "en": "With the intolerant diatribes of the priesthood ringing in their ears, the Sanctifiers fight with a tireless fury.",
+          "zh": "耳边回响着神职人员不宽容的痛斥，净化者怀着不知疲倦的狂怒战斗。"
+        }
+      },
+      {
+        "name": {
+          "en": "ZEALOUS PERSECUTION",
+          "zh": "狂热控诉"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly SANCTIFIER operative is fighting during an activation in which it performed the Charge action, its melee weapons have the Lethal 5+ weapon rule.",
+          "zh": "每当一名友方净化者特工在进行近战时，若其在该次激活中执行过冲锋行动，其近战武器具有“致命 5+”武器规则。"
+        },
+        "fluff": {
+          "en": "The longer that heresy is allowed to persist, the more indelible the mark it leaves. It must be scoured swiftly and without mercy.",
+          "zh": "异端被容许存续得越久，其留下的印记就越难以磨灭。必须迅速而无情地将其清除。"
+        }
+      },
+      {
+        "name": {
+          "en": "RALLY THE FLOCK",
+          "zh": "召集信徒"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Each friendly SANCTIFIER operative (excluding ORATOR) that’s benefitting from the SERMON can immediately perform a free Dash or Fall Back action in an order of your choice (choose separately for each and, for the latter, it cannot move more than 3\"). Each that does so must end that move closer and visible to (or vice versa) a friendly ORATOR operative. You cannot use this ploy during the first turning point.",
+          "zh": "每名正从 SERMON 中获益的友方净化者特工（不包括 ORATOR）都可以立即执行一次免费的冲刺或后撤行动，顺序由你选择（逐名分别选择；若选择后者，其移动距离不能超过 3\"）。每名这样做的特工都必须在该次移动结束时更靠近一名友方 ORATOR 特工并对其可见（或反之）。你无法在第一转折点使用此计谋。"
+        },
+        "fluff": {
+          "en": "An orator’s voice booms above the thunderous din of combat, drawing the faithful back into formation.",
+          "zh": "演说者的嗓音盖过雷鸣般的战斗喧嚣，将信徒们唤回阵型。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "ROSARIUS",
+          "zh": "玫瑰念珠"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly SANCTIFIER operative. Ignore that inflicted damage.",
+          "zh": "当一颗攻击骰对一名友方净化者特工造成普通伤害时，使用此交战计谋。忽略该次造成的伤害。"
+        },
+        "fluff": {
+          "en": "A sacred symbol of office, the Rosarius contains a powerful conversion field generator capable of turning aside incoming blows.",
+          "zh": "作为神圣职位的象征，玫瑰念珠内含一个强大的转换场发生器，能够挡开来袭的攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "ARDENT ERADICATION",
+          "zh": "狂热根除"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly SANCTIFIER operative, if it’s shooting against or fighting against an enemy operative that’s within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR). You can re-roll any of your attack dice.",
+          "zh": "在为你的一名友方净化者特工掷攻击骰后，若其正在以射击或近战方式对抗一名敌方特工，而该敌方特工位于一名友方 ORATOR 特工 3\" 以内（若该 ORATOR 是忏悔士，则为 6\" 以内），你可以使用此交战计谋。你可以重掷你的任意攻击骰。"
+        },
+        "fluff": {
+          "en": "For those who stand against the Imperial faith there is only one punishment: death.",
+          "zh": "对于那些与帝国信仰为敌的人，只有一种惩罚：死亡。"
+        }
+      },
+      {
+        "name": {
+          "en": "REDEEMED THROUGH FIRE",
+          "zh": "烈火救赎"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly SANCTIFIER operative that has a weapon with the Blaze weapon rule is incapacitated, before it’s removed from the killzone. Each enemy operative visible to and within 2\" of it gains one of your Blaze tokens (if it doesn’t already have one).",
+          "zh": "当一名拥有带烈焰武器规则的武器的友方净化者特工陷入残废时，在其被移出杀戮区之前，使用此交战计谋。每名对它可见且位于其 2\" 以内的敌方特工获得你的一枚烈焰指示物（若其尚未拥有一枚）。"
+        },
+        "fluff": {
+          "en": "There are few more blessed deaths than fiery martyrdom. Such a sacrifice stokes smouldering resolve in the hearts of fellow Sanctifiers.",
+          "zh": "很少有死亡比火中殉道更有福。这样的牺牲会点燃同为净化者的战友心中暗燃的决心。"
+        }
+      },
+      {
+        "name": {
+          "en": "UNWAVERING DEVOTION",
+          "zh": "献身！绝不动摇"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly SANCTIFIER ORATOR or SANCTIFIER MIRACULIST operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly SANCTIFIER operative (excluding CONFESSOR, MIRACULIST and ORATOR) visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+          "zh": "当一名己方净化者演说家或净化者圣迹士特工被选为射击行动的有效目标，或在近战行动中被选为对抗对象时，使用此交战计谋。选择另一名在此前那名己方特工 3\" 内且对其可见的己方净化者特工（不包括忏悔士、圣迹士和演说家），改由它成为有效目标或对抗对象（视情况而定），即使它通常不符合条件。若这是近战行动，则在本次行动持续期间，将该另一名特工视为处于进行近战的特工的控制范围内。若这是射击行动，则仅当原目标拥有掩护或处于遮挡状态时，该另一名特工才拥有掩护或处于遮挡状态。若这是射击行动且该远程武器拥有爆炸或洪流武器规则，则此计谋无效。"
+        },
+        "fluff": {
+          "en": "Low ranking Sanctifiers will gladly hurl themselves into the path of bullet or blade if doing so will preserve their blessed superiors and ensure victory.",
+          "zh": "低阶净化者会欣然扑向子弹或利刃，只要这样做能保全他们蒙福的上级并确保胜利。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "SANCTIFICATION ORBS",
+          "zh": "圣珠"
+        },
+        "text": {
+          "en": "Once per turning point, one friendly SANCTIFIER operative (excluding CHERUB, DEATH CULT ASSASSIN and MIRACULIST) can perform the following unique action: SANCTIFICATION ORB 1AP Select one enemy operative visible to and within 6\" of this operative. That operative and each other enemy operative within 1\" of it takes a doused test. For an operative to take a doused test, roll one D6: on a 3+, it gains one of your Doused tokens. Whenever a friendly SANCTIFIER operative is shooting an operative that has one of your Doused tokens with a weapon that has the Blaze weapon rule, that weapon also has the Seek weapon rule. After a friendly SANCTIFIER operative uses a weapon that has the Blaze weapon rule against an enemy operative that has one of your Doused tokens, remove that token (even if the Seek weapon rule wasn’t used). This operative cannot perform this action while within control range of an enemy operative.",
+          "zh": "每个转折点一次，一名己方净化者特工（不包括智天使、死亡教派刺客和圣迹士）可以执行以下独特行动：圣珠 1AP 选择一名对本特工可见且距离本特工不超过 6\" 的敌方特工。该特工以及距离它 1\" 内的每名其他敌方特工各进行一次浸湿测试。特工进行浸湿测试时，掷一枚 D6：掷出 3+ 即获得一枚你的浸湿指示物。每当一名己方净化者特工使用拥有烈焰武器规则的武器射击拥有一枚你的浸湿指示物的特工时，该武器还拥有追踪武器规则。在一名己方净化者特工使用拥有烈焰武器规则的武器对付一名拥有一枚你的浸湿指示物的敌方特工后，移除该指示物（即使未使用追踪武器规则）。本特工处于敌方特工的控制范围内时不能执行此行动。"
+        },
+        "fluff": {
+          "en": "These spherical devices contain flammable oils. They shatter, ignite and detonate upon impact with their target, coating the foe in burning liquid.",
+          "zh": "这些球形装置内装有易燃油脂。它们在撞击目标时碎裂、点燃并爆炸，用燃烧的液体覆盖敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "PURITY SEALS",
+          "zh": "纯洁印章"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly SANCTIFIER operative is shooting or fighting, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": "每转折点一次，当一名友方净化者特工进行射击或近战时，若你掷出两个或更多失败结果，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Affixed to clothing, armour and wargear by way of wax seals, these pieces of parchment are inscribed with holy prayers and blessings.",
+          "zh": "这些羊皮纸片以蜡封固定在衣物、盔甲和战争装备上，上面写有神圣的祈祷文与祝福。"
+        }
+      },
+      {
+        "name": {
+          "en": "ECCLESIARCHY TEXTS",
+          "zh": "国教经文"
+        },
+        "text": {
+          "en": "In the Ready step of each Strategy phase, roll 3D6: if the result is less than the remaining wounds of a friendly ORATOR operative, you gain 1CP. Note that this is done before the Gambit step, so if there isn’t a valid ORATOR operative, you cannot use this rule during that turning point (e.g. during the first turning point).",
+          "zh": "在每个战略阶段的就绪步骤中，掷 3D6：若结果小于一名友方 ORATOR 特工的剩余生命值，你获得 1CP。注意，这一掷骰在计划步骤之前进行，因此若没有有效的 ORATOR 特工，你在该转折点（例如第一转折点）期间不能使用此规则。"
+        },
+        "fluff": {
+          "en": "The orators of the Adeptus Ministorum carry with them many a fiery prayer and excoriating psalm scribed on tattered vellum, designed to inspire their allies and diminish the foe.",
+          "zh": "国教教会的演说者携带许多写在破旧羊皮纸上的炽热祷文与痛斥性的诗篇，旨在激励盟友并削弱敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "IMPERIAL CULT SYMBOLS",
+          "zh": "帝国国教标志"
+        },
+        "text": {
+          "en": "Once per turning point, when an operative is shooting a friendly SANCTIFIER operative that’s benefitting from the SERMON, when you collect your defence dice, you can use this rule. If you do, change one of the attacker’s retained critical successes to a normal success (any weapon rules they’ve already resolved aren’t affected, e.g. Piercing Crits).",
+          "zh": "每个转折点一次，当一名特工正在射击一名正受益于 SERMON 的友方净化者特工时，在你收集防御骰时，你可以使用此规则。若你这样做，将攻击方保留的一个暴击成功改为普通成功（其已结算的任何武器规则不受影响，例如 Piercing Crits）。"
+        },
+        "fluff": {
+          "en": "Whether carved from stone or wrought in solid gold, blessed religious symbols bestow upon their bearers both fortune and favour.",
+          "zh": "无论是用石头雕成，还是用纯金铸成，受祝福的宗教标志都会为其佩戴者带来好运与恩宠。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Blaze token",
+        "zh": "烈焰指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Commanding Declamation token",
+        "zh": "激昂宣令指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Burning Hands token",
+        "zh": "燃火双手指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Orator token",
+        "zh": "Orator 指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Holy Light token",
+        "zh": "圣光指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Miracle token",
+        "zh": "圣迹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Doused token",
+        "zh": "熄灭指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Wreathe in Fire token",
+        "zh": "焰火萦绕指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Imperial Cult Devotion token",
+        "zh": "献身国教指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Purity Seals",
+        "zh": "纯洁印章"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Imperial Cult Symbols token",
+        "zh": "帝国国教标志指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Sanctification Orbs token",
+        "zh": "圣珠指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Gun butts rulesFallback=true",
+    "解析器备注: 武器 Ritual blades rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Soulstave rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

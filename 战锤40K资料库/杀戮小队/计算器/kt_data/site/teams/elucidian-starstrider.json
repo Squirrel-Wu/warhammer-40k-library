@@ -1,0 +1,1069 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "elucidian-starstrider",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/elucidian-starstrider",
+    "fetched": "2026-12-28",
+    "sha256_html": "c92b46302a5b490531f9832c7cb3e09ae3bcdef1eead52c92da5e03fbc94197b",
+    "html_bytes": 1402079,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Elucidian Starstrider",
+    "zh": "艾露西亚星行者"
+  },
+  "faction": {
+    "en": "Agents of the Imperium",
+    "zh": "帝国特勤"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "octarius",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    },
+    {
+      "en": "Recon",
+      "zh": "侦察"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "elucidian-starstrider:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Elucia Vhane",
+        "zh": "艾露西亚·范雯"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "LEADER",
+        "ELUCIA VHANE"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Heirloom relic pistol",
+            "zh": "家传圣物手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing Crits 1",
+            "Seek Light"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing Crits 1, Seek Light",
+            "zh": "射程 8\"，关键穿刺 1，追踪轻型"
+          }
+        },
+        {
+          "name": {
+            "en": "Monomolecular cane-rapier",
+            "zh": "单分子杖剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 6,
+          "damage_raw": "3/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Digital Lasers",
+            "zh": "微型激光"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence.",
+            "zh": "每当此特工执行近战行动时，在掷攻击骰步骤开始时，你可以使用此规则。若你这样做，在该序列中对敌方特工造成1点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Merciless",
+            "zh": "冷酷"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting against, fighting against or retaliating against an enemy operative that was already wounded when the action started, this operative’s weapons have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+            "zh": "每当此特工对一名在行动开始时已受伤的敌方特工进行射击、近战或反击时，此特工的武器具有平衡武器规则；若该武器已具有该武器规则，则其具有无休武器规则，而非平衡。"
+          }
+        },
+        {
+          "name": {
+            "en": "Disruption Field",
+            "zh": "干扰立场"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+            "zh": "每当一名特工射击此特工时，忽略穿刺武器规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Reputation to Maintain",
+            "zh": "维护声誉"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time this operative incapacitates an enemy operative during the battle, you can either gain 1 additional CP or use an additional WARRANT OF TRADE rule (up to five uses per battle, instead of four). Note that you still cannot use the same WARRANT OF TRADE rule more than once per battle.",
+            "zh": "此特工在战斗中首次使一名敌方特工残废时，你可以选择获得 1 点额外 CP，或额外使用一项贸易许可规则（每场战斗最多五次，而非四次）。注意，你仍然不能在同一场战斗中多次使用同一项贸易许可规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elucidian-starstrider:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Canid",
+        "zh": "猎犬"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "CANID"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Vicious bite",
+            "zh": "恶毒撕咬"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Beast",
+            "zh": "野兽"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Gather, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren’t on its datacard.",
+            "zh": "此特工不能执行除冲锋、冲刺、后撤、近战、捡回、戒备、转移、拾取标识和放置标识之外的任何行动。它不能使用其数据卡上没有的任何武器。"
+          }
+        },
+        {
+          "name": {
+            "en": "Loyal Companion",
+            "zh": "忠诚伙伴"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force them to select this operative to fight against instead. Whenever an enemy operative ends the Charge action within control range of another friendly ELUCIDIAN STARSTRIDER operative within 3\" of this operative, if this operative isn’t within control range of enemy operatives, this operative can immediately perform a free Charge action (you can change its order to Engage to do so), but must end that move within control range of that enemy operative.",
+            "zh": "每当一名敌方特工执行近战行动时，如果此特工是有效的近战对象，你可以强迫其改为选择此特工作为近战对象。每当一名敌方特工在与此特工相距 3\" 以内的另一名己方艾露西亚星行者特工的控制范围内结束冲锋行动时，如果此特工不在敌方特工的控制范围内，此特工可以立即执行一次免费冲锋行动（你可以为此将其命令改为交战命令），但必须在该次移动结束时处于该敌方特工的控制范围内。"
+          }
+        },
+        {
+          "name": {
+            "en": "GATHER",
+            "zh": "捡回"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform a free Dash or Reposition action with this operative. During that move, it can perform a free Pick Up Marker or Place Marker action (you can determine control during that action to do so), and any remaining move distance it had from the Dash or Reposition action can be used after it does so.",
+            "zh": "让此特工执行一次免费的冲刺或转移行动。在该次移动期间，它可以执行一次免费的拾取标识或放置标识行动（你可以为此在该行动期间确定控制），并且它在冲刺或转移行动中剩余的任何移动距离都可以在这样做之后使用。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elucidian-starstrider:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Death Cult Executioner",
+        "zh": "死亡教派处刑者"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "DEATH CULT EXECUTIONER"
+      ],
+      "apl": 3,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Dartmask",
+            "zh": "毒镖面具"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 1,
+          "dmg_crit": 1,
+          "damage_raw": "1/1",
+          "range_in": 6,
+          "rules": [
+            "Lethal 5+",
+            "Silent",
+            "Stun"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Lethal 5+, Silent, Stun",
+            "zh": "射程 6\"，致命 5+，安静，晕眩"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Rapid Reflexes",
+            "zh": "快速反应"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+            "zh": "每当一名特工射击此特工时，忽略穿刺武器规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Bladed Stance",
+            "zh": "横刀招架"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+            "zh": "每当此特工近战或反击时，你可以在正常顺序之前结算你的一个成功。若你这么做，该成功必须用于格挡。"
+          }
+        },
+        {
+          "name": {
+            "en": "Zealot",
+            "zh": "狂信徒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+            "zh": "如果此特工在近战行动期间残废，你可以在此特工被移出杀戮区之前，用你一个未结算的成功，对位于该序列中的敌方特工发动出击。"
+          }
+        },
+        {
+          "name": {
+            "en": "TRAINED ASSASSIN",
+            "zh": "历练刺客"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Change this operative’s order. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "改变此特工的命令。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elucidian-starstrider:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Lectro-Maester",
+        "zh": "驭电大师"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "LECTRO-MAESTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Voltaic pistol",
+            "zh": "伏打手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 8,
+          "rules": [
+            "1\" Devastating 1",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", 1\" Devastating 1, Rending",
+            "zh": "射程 8\"，1\" 毁灭 1，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Missionary of the Martian Creed",
+            "zh": "火星教条的传教士"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once during each of this operative’s activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+            "zh": "在此特工的每次激活期间，它可以执行一次拾取标识、放置标识或任务行动，所需 AP 少 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "Voltaghiest Array",
+            "zh": "电光幽魂阵列"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative that’s within 4\" of this operative, you can re-roll one of your defence dice.",
+            "zh": "每当一名特工射击一名与此特工相距 4\" 以内的己方艾露西亚星行者特工时，你可以重掷你的一颗防御骰。"
+          }
+        },
+        {
+          "name": {
+            "en": "CALIBRATE VOLTAGHEIST",
+            "zh": "校准电光幽魂"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one of the following effects to last until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first): Charge: This operative’s voltaic pistol has the Lethal 4+ weapon rule. Field: Whenever an enemy operative ends the Charge, Dash, Fall Back or Reposition action visible to and within 4\" of this operative, inflict D6 damage on that enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择以下效果之一，持续至此特工的下次激活开始、其残废或再次执行此行动为止（以先发生者为准）：充能：此特工的伏打手枪具有致命 4+ 武器规则。力场：每当一名敌方特工在对此特工可见且相距 4\" 以内结束冲锋、冲刺、后撤或转移行动时，对该敌方特工造成 D6 点伤害。此特工在敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elucidian-starstrider:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Rejuvenat Adept",
+        "zh": "医疗专家"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "MEDIC",
+        "REJUVENAT ADEPT"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Laspistol",
+            "zh": "激光手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Scalpel claw",
+            "zh": "手术刀爪"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Medic!",
+            "zh": "医疗兵!"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "The first time during each turning point that another friendly ELUCIDIAN STARSTRIDER operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn’t incapacitated, has 3 wounds remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative’s control range. If this rule was used during that friendly operative’s activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it’s a Shoot action and this operative would be a primary or secondary target.",
+            "zh": "在每个转折点中，首次有另一名己方艾露西亚星行者特工在对此特工可见且与其相距 3\" 以内时将残废，你可以使用此规则，前提是此特工和那名特工均不处于敌方特工的控制范围内。若你这样做，那名己方特工不会残废，还剩 3 点耐伤，并在该行动剩余时间内不能残废。在该行动结束后，那名己方特工可以立即执行一次免费的冲刺行动，但必须在该次移动结束时处于此特工的控制范围内。若此规则是在那名己方特工的激活期间使用的，则该激活结束。若此特工已残废，或者这是一次射击行动且此特工会成为主要目标或次要目标，则你不能使用此规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Normaliser Helm",
+            "zh": "医护头盔"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+            "zh": "每当一名友方艾露西亚星行者特工位于此特工 6\" 内时，你可以忽略该特工因受创而导致的任何属性变化（包括其武器的属性）。"
+          }
+        },
+        {
+          "name": {
+            "en": "HEALING SERUM",
+            "zh": "治疗血清"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly ELUCIDIAN STARSTRIDER operative within this operative’s control range to regain up to D3+3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择此特工控制范围内的一名友方艾露西亚星行者特工，令其恢复至多 D3+3 点已失去的伤势。不能选择在此转折点期间已对其使用过医疗兵!规则的特工。此特工处于敌方特工的控制范围内时，不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elucidian-starstrider:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Voidmaster",
+        "zh": "船兵队长"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "NAVIS",
+        "VOIDMASTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Artificer shotgun (close range)",
+            "zh": "精工霰弹枪（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 4,
+          "damage_raw": "4/4",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Artificer shotgun (long range)",
+            "zh": "精工霰弹枪（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 2,
+          "dmg_crit": 2,
+          "damage_raw": "2/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Relic laspistol",
+            "zh": "圣物激光手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": "射程 8\"，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Disciplinarian",
+            "zh": "纪律严明"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Whenever another friendly NAVIS operative is within 3\" of this operative, that friendly operative’s ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+            "zh": "支援。每当另一名友方海军特工位于此特工 3\" 内时，该己方特工的远程武器（不包括 PRIVATEER SUPPORT ASSET 武器）获得平衡武器规则；若该武器已具有该武器规则，则改为具有无休武器规则，而非平衡。"
+          }
+        },
+        {
+          "name": {
+            "en": "Hardy",
+            "zh": "硬汉"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+            "zh": "每场战斗一次，当一颗攻击骰对此特工造成普通伤害时，你可以忽略该次造成的伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "UNCOMPROMISING FIRE",
+            "zh": "无息枪火"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select its relic laspistol for one action and its artificer shotgun (close range) for the other (in any order). This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+            "zh": "令此特工执行两次免费的射击行动（此效果的规则优先级高于行动限制）。你必须为其中一次行动选择其圣物激光手枪，为另一次行动选择其精工霰弹枪（近距离）（顺序任意）。此特工具有隐匿命令时，或在执行了射击行动的激活期间，不能执行此行动（反之亦然）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elucidian-starstrider:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Voidsman",
+        "zh": "武装船兵"
+      },
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "NAVIS",
+        "VOIDSMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "5+",
+      "wounds": 7,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Lasgun",
+            "zh": "激光枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Rotor cannon (focused)",
+            "zh": "转轮炮（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Rending",
+            "zh": "重型(仅限冲刺)，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Rotor cannon (sweeping)",
+            "zh": "转轮炮（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Rending",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Rending, Torrent 1\"",
+            "zh": "重型(仅限冲刺)，撕裂，洪流 1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Crewmen",
+            "zh": "船员"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point, whenever you would counteract, if you haven’t used a PRIVATEER SUPPORT ASSET during this turning point, you can use this rule. If you do, you can counteract with one friendly VOIDSMAN operative that has a Conceal order, but during that counteraction you cannot perform any actions other than Shoot, and you must use a PRIVATEER SUPPORT ASSET to do so.",
+            "zh": "每个转折点一次，每当你将进行反应时，如果在此转折点期间尚未使用过 PRIVATEER SUPPORT ASSET，你可以使用此规则。若你如此做，你可以用一名具有隐匿命令的友方武装船兵特工进行反应，但在该次反应期间，除射击外你不能执行任何其他行动，并且必须使用 PRIVATEER SUPPORT ASSET 才能如此做。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Warrant of Trade",
+        "zh": "贸易许可"
+      },
+      "text": {
+        "en": "The writ of a Rogue Trader allows them incredible access across the Imperium. With more flexibility than almost any other agents of the Imperium, they bar ter, intimidate and ’borrow’ to gain valuable resources that allow them to enter any engagement with the upper hand.\nUp to four times per battle, you can use a WARRANT OF TRADE rule (below). Each one specifies when it can be used, and you cannot use the same WARRANT OF TRADE rule more than once per battle.",
+        "zh": "一纸 Rogue Trader 特许状让他们在帝国境内享有惊人的通行权。他们几乎比任何其他帝国特勤都更灵活，通过以物易物、恐吓和“借用”来获取宝贵资源，从而能够在任何交战中占据上风。\n每场战斗至多四次，你可以使用一项贸易许可规则（见下文）。每一项都规定了它可以使用的时机，并且同一项贸易许可规则每场战斗不能使用超过一次。"
+      }
+    },
+    {
+      "name": {
+        "en": "Consideration",
+        "zh": "斟酌"
+      },
+      "text": {
+        "en": "When: In the Select Operatives step, after revealing your equipment options.\nEffect: Select one additional equipment option. It cannot be an option you have previously selected.",
+        "zh": "时机：在选择特工步骤中，揭示你的装备选项之后。\n效果：选择一项额外的装备选项。它不能是你之前已经选择过的选项。"
+      }
+    },
+    {
+      "name": {
+        "en": "Coordinate",
+        "zh": "协调"
+      },
+      "text": {
+        "en": "When: At the end of the Select Operatives step.\nEffect: You gain 1 additional CP.",
+        "zh": "时机：在选择特工步骤结束时。\n效果：你获得 1 点额外 CP。"
+      }
+    },
+    {
+      "name": {
+        "en": "Coerce",
+        "zh": "胁迫"
+      },
+      "text": {
+        "en": "When: At the start of the Set Up Operatives step.\nEffect: Your opponent must set up all of their operatives before you set up any. Additionally, select one of the following options:\n- Your opponent must set up all of their equipment before you set up any.\n- You can set up all of your equipment before your opponent sets up any.",
+        "zh": "时机：在部署特工步骤开始时。\n效果：你的对手必须先部署其所有特工，之后你才能部署任何特工。此外，选择以下选项之一：\n- 你的对手必须先布置完其所有装备，之后你才能布置任何装备。\n- 你可以在你的对手布置任何装备之前，先布置完自己的所有装备。"
+      }
+    },
+    {
+      "name": {
+        "en": "Explore",
+        "zh": "探索"
+      },
+      "text": {
+        "en": "When: STRATEGIC GAMBIT in the first turning point.\nEffect: Perform a free Reposition action with D3 friendly ELUCIDIAN STARSTRIDER operatives that are wholly within your drop zone. Each that does so must end that move wholly within 4\" of your drop zone.",
+        "zh": "时机：第一转折点中的战略计划。\n效果：让 D3 名完全位于你的降落区内的己方艾露西亚星行者特工各自执行一次免费的转移行动。每名这样做的特工都必须使其移动结束时完全位于距你的降落区 4\" 以内。"
+      }
+    },
+    {
+      "name": {
+        "en": "Bribe",
+        "zh": "收买"
+      },
+      "text": {
+        "en": "When: It’s your turn to activate an operative.\nEffect: You can skip that activation.",
+        "zh": "时机：轮到你激活一名特工时。\n效果：你可以跳过那次激活。"
+      }
+    },
+    {
+      "name": {
+        "en": "Seize",
+        "zh": "争取"
+      },
+      "text": {
+        "en": "When: In the Strategy phase, after rolling off to decide initiative.\nEffect: You can re-roll your dice.",
+        "zh": "时机：在战略阶段中，掷骰决定先手权之后。\n效果：你可以重掷你的骰子。"
+      }
+    },
+    {
+      "name": {
+        "en": "Adaptable Terms (Approved Ops only)",
+        "zh": "灵活条款（仅限认证行动）"
+      },
+      "text": {
+        "en": "When: At the end of the second turning point.\nEffect: Select a new tac op or a new primary op. If you select a new tac op, any points scored from the previous tac op are discarded.",
+        "zh": "时机：在第二个转折点结束时。\n效果：选择一项新的战术行动或一项新的主要行动。如果你选择一项新的战术行动，则先前战术行动所得的任何分数都会被舍弃。"
+      }
+    },
+    {
+      "name": {
+        "en": "Privateer Support Assets",
+        "zh": "私掠者支援资产"
+      },
+      "text": {
+        "en": "The Starstriders never stray too far from the New Dawn. Overhead, its massive batteries of ship-based artillery rain down on enemies, providing invaluable air support.\nOnce per Firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.\nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target’s cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\nArcheotech beam\nNAME ATK HIT DMG\nArcheotech beam 4 3+ 6/7\nWR\nHeavy (Reposition only), Piercing 2, Silent\nPlasma battery\nNAME ATK HIT DMG\nPlasma battery 5 4+ 5/6\nWR\nHeavy (Reposition only), Lethal 5+, Piercing 1, Silent\nMacrocannon\nNAME ATK HIT DMG\nMacrocannon 5 4+ 4/5\nWR\nHeavy (Reposition only), Piercing Crits 1, Saturate, Silent, Torrent 2\"\nGuided shell\nNAME ATK HIT DMG\nGuided shell 5 4+ 3/4\nWR\nBlast 2\", Heavy (Reposition only), Silent\nCluster bomb\nNAME ATK HIT DMG\nCluster bomb 5 4+ 2/3\nWR\nBlast 3\", Heavy (Reposition only), Silent",
+        "zh": "星行者们从不离 New Dawn 太远。在头顶上方，它庞大的舰载火炮炮组向敌人倾泻弹雨，提供无比宝贵的空中支援。\n每个交战阶段一次，当一名己方的艾露西亚星行者海军或艾露西亚星行者艾露西亚·范雯特工执行射击行动时，你可以为其选择以下私掠者支援资产远程武器中的一种供其使用。每场战斗中，每项私掠者支援资产你都不能使用超过一次。\n每当一名己方的艾露西亚星行者特工使用私掠者支援资产时，掩护豁免的判定方式有所不同。取而代之的是，只要目标的底座有任何一部分位于制高点地形下方，该目标就拥有掩护豁免。请注意，虽然这可能会影响目标的掩护豁免，但你仍必须照常选择有效目标。换言之，这一枪由杀戮区中的一名特工引导，但它来自上方。\n远古科技光束\n名称 攻击 命中 伤害\n远古科技光束\n武器规则\n重型（仅限转移），穿刺 2，安静\n等离子炮组\n名称 攻击 命中 伤害\n等离子炮组\n武器规则\n重型（仅限转移），致命 5+，穿刺 1，安静\n宏炮\n名称 攻击 命中 伤害\n宏炮\n武器规则\n重型（仅限转移），关键穿刺 1，集中，安静，洪流 2\"\n制导炮弹\n名称 攻击 命中 伤害\n制导炮弹\n武器规则\n爆炸 2\"，重型（仅限转移），安静\n集束炸弹\n名称 攻击 命中 伤害\n集束炸弹\n武器规则\n爆炸 3\"，重型（仅限转移），安静"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "LETHAL PROXIMITY",
+          "zh": "致命距离"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is shooting an operative within 6\" of it, that friendly operative’s ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule.",
+          "zh": "每当一名己方的艾露西亚星行者特工正在射击一名位于其 6\" 内的特工的时候，该己方特工的远程武器（不包括私掠者支援资产武器）拥有平衡武器规则。"
+        },
+        "fluff": {
+          "en": "Well-drilled in boarding actions and combat in cramped conditions, the Starstriders truly excel in closequarters firefights.",
+          "zh": "星行者们在登舰行动以及狭窄环境下的战斗中训练有素，在近距离交火中确实出类拔萃。"
+        }
+      },
+      {
+        "name": {
+          "en": "STAKE CLAIM",
+          "zh": "权益声明"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Claim marker in the killzone. Whenever a friendly ELUCIDIAN STARSTRIDER operative is shooting against (excluding with PRIVATEER SUPPORT ASSET weapons), fighting against or retaliating against an enemy operative that’s within 3\" of that marker, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. At the end of the turning point, remove your Claim marker from the killzone.",
+          "zh": "将你的 Claim 标记放置在杀戮区中。每当一名己方的艾露西亚星行者特工对一名位于该标记 3\" 内的敌方特工进行射击（不包括使用私掠者支援资产武器）、近战或反击时，在掷攻击骰步骤中，你可以不丢弃自己的一枚失败结果，而是将其保留为普通成功；或者改为将自己的一枚普通成功保留为关键成功。在转折点结束时，将你的 Claim 标记从杀戮区中移除。"
+        },
+        "fluff": {
+          "en": "When Elucia Vhane stakes her claim upon a prize, the Starstriders will strive to ensure it is delivered into her hands.",
+          "zh": "当艾露西亚·范雯对一件战利品提出权益声明时，星行者们将竭力确保它被交到她的手中。"
+        }
+      },
+      {
+        "name": {
+          "en": "UNDAUNTED EXPLORERS",
+          "zh": "无畏探险家"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "The first time an attack dice inflicts damage on each friendly ELUCIDIAN STARSTRIDER operative during the turning point in the Resolve Attack Dice step, you can halve that inflicted damage (rounding up, to a minimum of 2).",
+          "zh": "在该转折点期间，每名己方艾露西亚星行者特工在结算攻击骰步骤中首次被攻击骰造成伤害时，你可以将该次造成的伤害减半（向上取整，最低为 2）。"
+        },
+        "fluff": {
+          "en": "The Starstriders have weathered many terrible storms in their journeys through the void, and are capable of shrugging off wounds that would fell lesser soldiers.",
+          "zh": "星行者们在穿越虚空的旅途中熬过了无数可怕的风暴，能够承受足以令较弱士兵倒下的创伤。"
+        }
+      },
+      {
+        "name": {
+          "en": "QUICK MARCH",
+          "zh": "迅捷行军"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative performs the Reposition action during its activation, you can use this rule. If you do, add 1\" to its Move stat until the end of that activation, but it must end that move closer to your opponent’s drop zone and cannot use a PRIVATEER SUPPORT ASSET during that activation.",
+          "zh": "每当己方艾露西亚星行者特工在其激活期间执行转移行动时，你可以使用此规则。若你这样做，其移动属性增加 1\"，直到该激活结束；但该次移动结束时必须比开始时更靠近你对手的降落区，且其在该激活期间不能使用 PRIVATEER SUPPORT ASSET。"
+        },
+        "fluff": {
+          "en": "As fearless as any elite Astra Militarum regiment, the Elucidian Starstriders advance swiftly to outflank and isolate their enemies.",
+          "zh": "艾露西亚星行者如同任何精锐的星界军兵团一样无畏，他们迅速推进，从侧翼包抄并孤立敌人。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "COMBINED ARMS",
+          "zh": "联合作战"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy after rolling your attack dice for a friendly ELUCIDIAN STARSTRIDER operative, if it’s shooting an enemy operative that’s been shot by another friendly ELUCIDIAN STARSTRIDER operative during this turning point. You can re-roll any of your attack dice. You cannot use this ploy while shooting with a PRIVATEER SUPPORT ASSET.",
+          "zh": "在为你的一名己方艾露西亚星行者特工掷完攻击骰后，若该特工正在射击一名在本转折点期间曾被另一名己方艾露西亚星行者特工射击过的敌方特工，使用此交战计谋。你可以重掷你的任意攻击骰。在使用 PRIVATEER SUPPORT ASSET 进行射击时，你不能使用此计谋。"
+        },
+        "fluff": {
+          "en": "The standard training of the Navis Imperialis allows the Starstriders to rain fury down upon the enemy with rapid volleys. In great enough volume, even the humble lasgun can shatter formidable defences.",
+          "zh": "帝国海军的标准训练使星行者们能够以迅猛的齐射将怒火倾泻到敌人身上。只要数量足够多，即便是并不起眼的激光枪也能击碎坚固的防御。"
+        }
+      },
+      {
+        "name": {
+          "en": "SURVIVALIST",
+          "zh": "求生专家"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly ELUCIDIAN STARSTRIDER operative is activated. That friendly operative regains up to D3+2 lost wounds and during that activation you can ignore any changes to its APL stat.",
+          "zh": "当一名己方艾露西亚星行者特工被激活时，使用此交战计谋。该己方特工恢复至多 D3+2 点已损失的生命值，且在该激活期间，你可以忽略其行动点数上限属性的任何变化。"
+        },
+        "fluff": {
+          "en": "Ducking into cover for a brief moment, the Starstrider bandages their wounds, applies stimms and prepares to rejoin the fight.",
+          "zh": "星行者短暂躲入掩护，包扎伤口、施用兴奋剂，准备重新投入战斗。"
+        }
+      },
+      {
+        "name": {
+          "en": "GREAT ENDURANCE",
+          "zh": "饱经考验"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly ELUCIDIAN STARSTRIDER NAVIS operative’s activation. Until the end of the activation, add 1 to its APL stat.",
+          "zh": "在己方艾露西亚星行者海军特工激活期间，使用此交战计谋。直到该激活结束，其行动点数上限属性增加1。"
+        },
+        "fluff": {
+          "en": "Each member of the Navis Imperialis assigned to a Rogue Trader is elite and prepared to endure the most testing of circumstances to perform their duties.",
+          "zh": "被指派给一名行商浪人的帝国海军每位成员都是精英，并做好了为履行职责而经受最严峻考验的准备。"
+        }
+      },
+      {
+        "name": {
+          "en": "WELL-DRILLED",
+          "zh": "训练有素"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly ELUCIDIAN STARSTRIDER NAVIS operative is activated. Select one other ready friendly ELUCIDIAN STARSTRIDER NAVIS operative visible to and within 3\" of that operative. When that first friendly operative is expended, you can activate that other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+          "zh": "当一名己方艾露西亚星行者海军特工被激活时，使用此交战计谋。选择另一名就绪的己方艾露西亚星行者海军特工，该特工须对第一名特工可见，且位于其 3\" 范围内。当第一名己方特工待机时，你可以在对手激活之前激活该另一名己方特工。当该另一名特工待机时，你的对手随后照常激活。"
+        },
+        "fluff": {
+          "en": "Trained regularly and vigorously in the art of boarding actions, members of the Navis Imperialis are expected to precisely coordinate their strikes, working in tandem to complete the goals of the mission at hand.",
+          "zh": "帝国海军成员定期接受高强度训练，精通登舰作战技艺，他们被期望精确协调各自的攻击，协同配合以完成手头任务的目标。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "ARMOURED UNDERSUIT",
+          "zh": "装甲内衬"
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative (excluding CANID) that has a 5+ Save stat, you can retain one of your defence dice results of 4 as a normal success.",
+          "zh": "每当一名特工射击一名具有 5+ 豁免属性的己方艾露西亚星行者特工（不包括猎犬）时，你可以将你的防御骰中一枚结果为 4 的骰子保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Ablative plates and steel reinforcements are woven into naval fatigues, providing an additional layer of protection.",
+          "zh": "烧蚀板和钢制加固件被织入海军作训服，提供额外一层防护。"
+        }
+      },
+      {
+        "name": {
+          "en": "HOT SHOT CAPACITOR PACKS",
+          "zh": "高能电容包"
+        },
+        "text": {
+          "en": "Up to twice per turning point, whenever a friendly ELUCIDIAN STARSTRIDER operative is performing the Shoot action and you select a laspistol, lasgun or relic laspistol, you can use this rule. If you do, until the end of the turning point, add 1 to both Dmg stats of that weapon and it has the Hot and Piercing Crits 1 weapon rules.",
+          "zh": "每个转折点至多两次，每当一名己方艾露西亚星行者特工正在执行射击行动且你选择了一把激光手枪、激光枪或圣物激光手枪时，你可以使用此规则。若你这样做，直到该转折点结束，该武器的两项伤害属性均增加1，且其具有过热与关键穿刺 1 武器规则。"
+        },
+        "fluff": {
+          "en": "Dangerous but lethal modification of lasguns and laspistols provide the Starstriders with additional killing power, albeit with the risk of injury.",
+          "zh": "对激光枪和激光手枪进行的危险却致命的改装，为星行者带来了额外的杀伤力，不过也伴随着受伤的风险。"
+        }
+      },
+      {
+        "name": {
+          "en": "IMPROVED COORDINATES UPLINK",
+          "zh": "改良型坐标链路"
+        },
+        "text": {
+          "en": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, if the target is within 6\" of a friendly ELUCIDIAN STARSTRIDER NAVIS operative, the target cannot be obscured and that weapon has the Saturate weapon rule.",
+          "zh": "每当一名己方艾露西亚星行者特工正在使用 PRIVATEER SUPPORT ASSET 时，若目标位于一名己方艾露西亚星行者海军特工的 6\" 范围内，则目标不能被遮挡，且该武器具有集中武器规则。"
+        },
+        "fluff": {
+          "en": "Coordinated triangulation undertaken by Navis Imperialis operatives allows the New Dawn’s weapon batteries to more accurately target the foe.",
+          "zh": "由帝国海军特工执行的协同三角测量，使 New Dawn 号的武器炮组能够更精准地瞄准敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "RAPID GUNNERY",
+          "zh": "速射炮阵"
+        },
+        "text": {
+          "en": "Once per battle, when selecting a PRIVATEER SUPPORT ASSET, you can select one that’s already been used during the battle. This takes precedence over the normal PRIVATEER SUPPORT ASSET rules.",
+          "zh": "每场战斗一次，在选择 PRIVATEER SUPPORT ASSET 时，你可以选择一个已在本次战斗中使用过的资产。此效果在规则优先级上高于常规的 PRIVATEER SUPPORT ASSET 规则。"
+        },
+        "fluff": {
+          "en": "The New Dawn’s colossal batteries are slow to reload and recharge. Only veteran gun crews possess the expertise and coordination to fire a rapid salvo.",
+          "zh": "New Dawn 号庞大的武器炮组装填与充能都很缓慢。只有经验丰富的炮组才具备所需的技术与配合，以打出快速的齐射。"
+        }
+      }
+    ]
+  },
+  "tokens": [],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Artificer shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Lasgun rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

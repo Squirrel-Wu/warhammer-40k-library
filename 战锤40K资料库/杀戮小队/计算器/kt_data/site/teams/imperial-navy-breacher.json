@@ -1,0 +1,1468 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "imperial-navy-breacher",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/imperial-navy-breacher",
+    "fetched": "2026-12-28",
+    "sha256_html": "13a643629418bd31e3dcc21ec033228fa32a1f4265e6b275a459c562cfd52301",
+    "html_bytes": 1418516,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Imperial Navy Breacher",
+    "zh": "帝国海军跳帮队"
+  },
+  "faction": {
+    "en": "Agents of the Imperium",
+    "zh": "帝国特勤"
+  },
+  "grandFaction": {
+    "en": "Imperium",
+    "zh": "帝国"
+  },
+  "season": "gallowdark",
+  "classified": false,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Security",
+      "zh": "安全保护"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "imperial-navy-breacher:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Navis Sergeant-At-Arms",
+        "zh": "海军武装军士"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "LEADER",
+        "SERGEANT-AT-ARMS"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bolt pistol",
+            "zh": "爆矢手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Heirloom autopistol",
+            "zh": "家传自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": 8,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Lethal 5+",
+            "zh": "射程 8\"，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": "海军霰弹枪(近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": "海军霰弹枪(远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": "海军手斧"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Command Breach",
+            "zh": "指挥突破"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever you would use the Attack Order or Defence Order strategy ploy, if this operative is in the killzone, it costs you 0CP. Once during each of this operative’s activations, before or after it performs an action, if your Attack Order or Defence Order marker is in the killzone (see relevant strategy ploy), you can either: Remove that marker and place it again. Change the selected ploy to the other (e.g. your Attack Order becomes a Defence Order). You cannot do both, and you don’t need to spend any CP to change the ploy.",
+            "zh": "每当你要使用进攻命令或防御命令战略计谋时，若此特工位于杀戮区内，则它花费你 0CP。在此特工的每次激活期间限一次，在其执行一项行动之前或之后，若你的进攻命令或防御命令标识位于杀戮区内（见相关战略计谋），你可以选择以下一项：移除该标识并重新放置它；或将所选的计谋改为另一个（例如，你的进攻命令变为防御命令）。你不能两者都做，并且更改计谋无需花费任何 CP。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Navis Armsman",
+        "zh": "海军船兵"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "ARMSMAN"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": "海军霰弹枪(近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": "海军霰弹枪(远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": "海军手斧"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Group Activation",
+            "zh": "成队激活"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is expended, you must then activate one other ready friendly IMPERIAL NAVY BREACHER ARMSMAN operative (if able) before your opponent activates. When that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule). Ignore this rule when you are using the Breach and Clear faction rule.",
+            "zh": "每当此特工待机时，你必须在对手激活之前，再激活另一名就绪的己方帝国海军跳帮队船兵特工（若能够）。当那名特工待机时，你的对手便照常激活（换言之，利用此规则，你不能连续激活超过两名特工）。当你使用突破扫荡阵营规则时，忽略此规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Navis Axejack",
+        "zh": "海军巨斧手"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "AXEJACK"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命 5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Emboldened",
+            "zh": "勇猛"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an attack dice inflicts damage of 3 or more on this operative during a turning point in which it performed the Charge action, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+            "zh": "每当一个攻击骰在某个本特工执行过冲锋行动的转折点中，对本特工造成3点或更多伤害时，掷一颗D6：掷出5+，则从该次造成的伤害中减去1。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Navis C.A.T. Unit",
+        "zh": "海军C.A.T.单位"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "C.A.T. UNIT"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [],
+      "abilities": [
+        {
+          "name": {
+            "en": "Machine",
+            "zh": "机械"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot be activated or perform actions if it’s within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER SURVEYOR operative has been incapacitated. The turning point can end even if this operative is still ready. This operative cannot perform any actions other than Charge, Dash, Fall Back, Reposition and Spot. It cannot retaliate, assist in a fight, climb or jump. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever determining what’s visible to this operative, draw the line from any part of the miniature.",
+            "zh": "若此特工位于敌方特工的控制范围内，或一名己方帝国海军跳帮队侦测员特工已残废，则此特工不能被激活或执行行动。即使此特工仍就绪，转折点也可以结束。此特工不能执行冲锋、冲刺、后撤、转移和侦测之外的任何行动。它不能反击、协助近战、攀爬或跳跃。每当判定标记的控制权时，将此特工的行动点数上限属性视为低1。注意，这不是对其行动点数上限属性的变更，因此任何变更都与此累计。每当此特工拥有隐匿命令且拥有掩护时，它不能被选为有效目标，在规则优先级上高于所有其他规则（例如追踪、制高点地形），但在2\"以内除外。每当判定对此特工而言何者可见时，从微缩模型上的任意部位画线。"
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": "消耗品"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill / elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/ is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": "在你的对手的击杀/消灭行动中，此特工会被忽略（当其残废时，以及判定你的起始特工数量时）。若胜利条件或VP计分要求特工‘逃脱’、‘存活’或被敌方特工残废，此特工同样会被忽略（若它逃脱/存活/残废，则判定需要有多少名特工逃脱/存活/残废等）。"
+          }
+        },
+        {
+          "name": {
+            "en": "SPOT",
+            "zh": "侦测"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to this operative. Until the end of the turning point, until that enemy operative is no longer visible to this operative or until this operative performs this action again (whichever comes first), whenever a friendly IMPERIAL NAVY BREACHER operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "选择一名对此特工可见的敌方特工。直到该转折点结束，直到该敌方特工不再对此特工可见，或直到此特工再次执行此行动（以最先发生者为准），每当一名己方帝国海军跳帮队特工射击该敌方特工时，你可以使用此效果。若你如此做：该己方特工的远程武器拥有追踪轻型武器规则。该敌方特工不能被遮挡。此特工位于敌方特工的控制范围内时不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Navis Endurant",
+        "zh": "海军盾手"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "ENDURANT"
+      ],
+      "apl": 2,
+      "move_in": 4,
+      "save": "2+",
+      "wounds": 11,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Navis heavy shotgun (close range)",
+            "zh": "海军重型霰弹枪（近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Relentless",
+            "zh": "射程6\"，毫不留情"
+          }
+        },
+        {
+          "name": {
+            "en": "Navis heavy shotgun (long range)",
+            "zh": "海军重型霰弹枪（远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Relentless"
+          ],
+          "rules_text": {
+            "en": "Relentless",
+            "zh": "毫不留情"
+          }
+        },
+        {
+          "name": {
+            "en": "Shield bash",
+            "zh": "盾击"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Shield *"
+          ],
+          "rules_text": {
+            "en": "Brutal, Shield *",
+            "zh": "残暴，护盾 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Breachwall",
+            "zh": "破袭盾墙"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever your opponent is selecting a valid target, they cannot select another friendly IMPERIAL NAVY BREACHER operative whose base is touching this operative’s if this operative has an Engage order and is intervening. This rule has no effect if more than one other friendly operative’s base is touching this operative’s.",
+            "zh": "每当你的对手选择有效目标时，若此特工拥有交战命令且处于阻碍状态，他们不能选择另一名底座与此特工底座接触的己方帝国海军跳帮队特工。若有多于一名其他己方特工的底座与此特工底座接触，此规则无效。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Shield",
+            "zh": "护盾"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+            "zh": "每当此特工使用此武器进行近战或反击时，你的每个格挡都可以分配来格挡两个未结算的成功（而非一个）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Disengage",
+            "zh": "脱战"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Fall Back action for 1 less AP.",
+            "zh": "此特工可以少花费1点AP来执行后撤行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Navis Gheistskull",
+        "zh": "海军幽魂颅骨"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "GHEISTSKULL"
+      ],
+      "apl": 2,
+      "move_in": 8,
+      "save": "5+",
+      "wounds": 5,
+      "base": "⌀25mm",
+      "weapons": [],
+      "abilities": [
+        {
+          "name": {
+            "en": "Machine",
+            "zh": "机械"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative cannot perform any actions other than Boost, Charge, Dash, Fall Back and Reposition. It cannot retaliate or assist in a fight. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+            "zh": "此特工不能执行推进、冲锋、冲刺、后撤和转移之外的任何行动。它不能反击或协助近战。每当判定标记的控制权时，将此特工的行动点数上限属性视为低1。注意，这不是对其行动点数上限属性的变更，因此任何变更都与此累计。每当此特工拥有隐匿命令且拥有掩护时，它不能被选为有效目标，在规则优先级上高于所有其他规则（例如追踪、制高点地形），但在2\"以内除外。"
+          }
+        },
+        {
+          "name": {
+            "en": "Expendable",
+            "zh": "消耗品"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative is ignored for your opponent’s kill / elimination op (when it’s incapacitated, and when determining your starting number of operatives). It’s also ignored for victory conditions and scoring VPs if either require operatives to ‘escape’, ‘survive’ or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+            "zh": "在你的对手的击杀/消灭行动中，此特工会被忽略（当其残废时，以及判定你的起始特工数量时）。若胜利条件或VP计分要求特工‘逃脱’、‘存活’或被敌方特工残废，此特工同样会被忽略（若它逃脱/存活/残废，则判定需要有多少名特工逃脱/存活/残废等）。"
+          }
+        },
+        {
+          "name": {
+            "en": "BOOST",
+            "zh": "推进"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "The next time this operative performs a Charge action during this activation, add 4\" to the distance it can move (instead of 2\"). This operative cannot perform this action more than once per battle, and cannot perform it during the first turning point.",
+            "zh": "此特工在此次激活中下次执行冲锋行动时，其可移动的距离增加4\"（而非2\"）。此特工每场战斗不能执行此行动超过一次，且不能在第一转折点执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:6",
+      "ordinal": 6,
+      "name": {
+        "en": "Navis Grenadier",
+        "zh": "海军掷弹兵"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "GRENADIER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Demolition charge",
+            "zh": "爆破炸药"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": 3,
+          "rules": [
+            "Blast 2\"",
+            "Heavy (Reposition only)",
+            "Limited 1",
+            "Piercing 1",
+            "Saturate"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Blast 2\", Heavy (Reposition only), Limited 1, Piercing 1, Saturate",
+            "zh": "射程3\"，爆炸2\"，重型（仅限转移），有限1，穿刺1，集中"
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": "海军霰弹枪(近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": "海军霰弹枪(远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": "海军手斧"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Grenadier",
+            "zh": "掷弹兵"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can use frag, krak and stun grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+            "zh": "此特工可以使用破片手雷、穿甲手雷和晕眩手雷。这样做不会计入你所拥有的任何有限使用次数（即若你同时从装备中为其他特工选择了这些手雷）。每当此特工使用破片手雷或穿甲手雷时，将该武器的命中属性提高1。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:7",
+      "ordinal": 7,
+      "name": {
+        "en": "Navis Gunner",
+        "zh": "海军炮手"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "GUNNER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Meltagun",
+            "zh": "热熔枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 6,
+          "dmg_crit": 3,
+          "damage_raw": "6/3",
+          "range_in": 6,
+          "rules": [
+            "Devastating 4",
+            "Piercing 2"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Devastating 4, Piercing 2",
+            "zh": "射程6\"，毁灭4，穿刺2"
+          }
+        },
+        {
+          "name": {
+            "en": "Navis las-volley (focused)",
+            "zh": "海军激光齐射枪（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Rending",
+            "zh": "重型(仅限冲刺)，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Navis las-volley (sweeping)",
+            "zh": "海军激光齐射枪（扫射）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Heavy (Dash only)",
+            "Rending",
+            "Torrent 1\""
+          ],
+          "rules_text": {
+            "en": "Heavy (Dash only), Rending, Torrent 1\"",
+            "zh": "重型(仅限冲刺)，撕裂，洪流1\""
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (standard)",
+            "zh": "等离子枪（标准）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Piercing 1",
+            "zh": "穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Plasma gun (supercharge)",
+            "zh": "等离子枪（过载）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Hot",
+            "Lethal 5+",
+            "Piercing 1"
+          ],
+          "rules_text": {
+            "en": "Hot, Lethal 5+, Piercing 1",
+            "zh": "过热，致命5+，穿刺1"
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butt",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "id": "imperial-navy-breacher:8",
+      "ordinal": 8,
+      "name": {
+        "en": "Navis Hatchcutter",
+        "zh": "海军破舱手"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "HATCHCUTTER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Autopistol",
+            "zh": "自动手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 8\"",
+            "zh": "射程 8\""
+          }
+        },
+        {
+          "name": {
+            "en": "Chainfist",
+            "zh": "链锯拳套"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Brutal, Rending",
+            "zh": "残暴，撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "WELD SHUT",
+            "zh": "焊死"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select a closed hatchway (e.g. Killzone: Tomb World) within this operative’s control range. 1 additional AP must be spent for other operatives to perform the Operate Hatch action to open that hatchway. This effect ends when that hatchway is opened. Note this operative isn’t affected by this effect. This operative cannot perform this action while within control range of an enemy operative, or if it isn’t within 1\" of a closed hatchway.",
+            "zh": "选择本特工控制范围内的一个关闭的舱门（例如杀戮区：墓穴世界）。其他特工若要执行操作舱门行动来打开该舱门，必须额外花费1 AP。该舱门被打开时，此效果结束。注意，本特工不受此效果影响。若本特工位于敌方特工的控制范围内，或不在某个关闭的舱门1\"以内，则本特工不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "BREACH POINT",
+            "zh": "突破点"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Place one of your Breach markers within this operative’s control range as close as possible to a terrain feature within control range of it. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain. This operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn’t within its control range.",
+            "zh": "放置一个你方的破拆标识，使其位于本特工的控制范围内，并尽可能靠近一个位于本特工控制范围内的地形模型。每当一名特工位于该标识1\"以内时，其将该地形模型中厚度不超过1\"的部分视为可穿越地形。若本特工位于敌方特工的控制范围内，或其控制范围内没有地形模型，则本特工不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:9",
+      "ordinal": 9,
+      "name": {
+        "en": "Navis Surveyor",
+        "zh": "海军侦测员"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "SURVEYOR"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": "海军霰弹枪(近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": "海军霰弹枪(远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": "海军手斧"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "WAYFIND",
+            "zh": "导航"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "SUPPORT. Select one other friendly IMPERIAL NAVY BREACHER operative (excluding C.A.T. UNIT or GHEISTSKULL) visible to and within 6\" of this operative, or visible to and within 6\" of a friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative. Until the end of that operative’s next activation, add 1 to its APL stat. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker. This operative cannot perform this action while within control range of an enemy operative.",
+            "zh": "支援。选择一名其他友方帝国海军跳帮队特工（不包括 C.A.T.单位或幽魂颅骨），该特工须对本特工可见且位于本特工6\"以内，或对一名友方帝国海军跳帮队 C.A.T.单位特工可见且位于其6\"以内。直到该特工的下一次激活结束为止，其行动点数上限属性加1。就通讯装置通用装备而言，测量距离时作为基准的特工必须控制该标识。若本特工位于敌方特工的控制范围内，则本特工不能执行此行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "REMOTE CONTROL",
+            "zh": "远程遥控"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative. That operative can immediately perform one free action, but it cannot move more than 3\" during that action. This operative cannot perform this action while within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative isn’t in the killzone.",
+            "zh": "选择一名友方帝国海军跳帮队 C.A.T.单位特工。该特工可以立即执行一次无消耗行动，但在该行动期间其移动距离不能超过3\"。若本特工位于敌方特工的控制范围内，或杀戮区内没有友方帝国海军跳帮队 C.A.T.单位特工，则本特工不能执行此行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperial-navy-breacher:10",
+      "ordinal": 10,
+      "name": {
+        "en": "Navis Void-Jammer",
+        "zh": "海军干扰员"
+      },
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "VOID-JAMMER"
+      ],
+      "apl": 2,
+      "move_in": 6,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀25mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Gheistskull detonator",
+            "zh": "幽魂颅骨引爆器"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Blast 1\"",
+            "Lethal 4+",
+            "Limited 1",
+            "Silent",
+            "Stun",
+            "Detonate *"
+          ],
+          "rules_text": {
+            "en": "Blast 1\", Lethal 4+, Limited 1, Silent, Stun, Detonate *",
+            "zh": "爆炸 1\"，致命 4+，限制 1，安静，晕眩，引爆 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (close range)",
+            "zh": "海军霰弹枪(近距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 3,
+          "damage_raw": "3/3",
+          "range_in": 6,
+          "rules": [],
+          "rules_text": {
+            "en": "Range 6\"",
+            "zh": "射程 6\""
+          }
+        },
+        {
+          "name": {
+            "en": "Navis shotgun (long range)",
+            "zh": "海军霰弹枪(远距离）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "5+",
+          "dmg_normal": 1,
+          "dmg_crit": 2,
+          "damage_raw": "1/2",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Navis hatchet",
+            "zh": "海军手斧"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Detonate",
+            "zh": "* 引爆"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Don’t select a valid target. Instead, a friendly IMPERIAL NAVY BREACHER GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn’t in the killzone, you cannot select this weapon.",
+            "zh": "不要选择有效目标。取而代之的是，一名友方帝国海军跳帮队幽魂颅骨特工始终是主要目标，且不能拥有掩护或被遮挡。若该特工不在杀戮区内，则你不能选择此武器。"
+          }
+        },
+        {
+          "name": {
+            "en": "INTERFERENCE PULSE",
+            "zh": "干扰脉冲"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to and within 8\" of a friendly GHEISTSKULL operative. Roll one D6, adding 1 to the result if that enemy operative is a valid target for that friendly GHEISTSKULL operative: on a 3+, subtract 1 from that enemy operative’s APL stat until the end of its next activation. This operative cannot perform this action while within control range of an enemy operative, or if a friendly GHEISTSKULL operative isn’t in the killzone.",
+            "zh": "选择一名对一名友方幽魂颅骨特工可见、且位于其8\"以内的敌方特工。掷一个D6：若该敌方特工是那名友方幽魂颅骨特工的有效目标，则结果加1；掷出3+时，该敌方特工的行动点数上限属性减1，直到其下一次激活结束。若本特工位于敌方特工的控制范围内，或杀戮区内没有友方幽魂颅骨特工，则本特工不能执行此行动。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Void Armour",
+        "zh": "虚空护甲"
+      },
+      "text": {
+        "en": "The armour worn by Imperial Navy Armsmen is void-sealed, meaning that they can fight in environments devoid of gravity or atmosphere. Such armour also serves to protect them from explosive blasts and flaming torrents.\nWhenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.\nFriendly IMPERIAL NAVY BREACHER operatives aren’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+        "zh": "帝国海军船兵所穿的护甲为真空密封，这意味着他们可以在没有重力或大气的环境中作战。此类护甲还能保护他们免受爆炸冲击和烈焰洪流的伤害。\n每当一名特工射击一名己方的帝国海军跳帮队特工，如果该序列中的远程武器具有爆炸或洪流武器规则（不包括拥有横扫配置的武器），你可以重掷一颗防御骰；若该己方特工是掷弹兵，则可重掷至多两颗防御骰。\n己方的帝国海军跳帮队特工不受 x\" 毁灭x 武器规则（即带有距离的毁灭）影响，除非他们在该序列中是目标。"
+      }
+    },
+    {
+      "name": {
+        "en": "Breach and Clear",
+        "zh": "突破扫荡"
+      },
+      "text": {
+        "en": "Methodical, professional and well-drilled, Imperial Navy Breachers work as a unit to breach and clear the corridors and chambers of enemy voidcraft, space hulks, orbital stations and more.\nOnce per turning point, when a ready friendly IMPERIAL NAVY BREACHER operative is activated, you can use this rule. If you do, select one other ready friendly IMPERIAL NAVY BREACHER operative visible to and within 3\" of that operative. When that first friendly operative is expended, you can activate that other friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+        "zh": "帝国海军跳帮队行事有条不紊、专业且训练有素，他们作为一个整体，对敌方虚空舰船、太空废船、轨道站等目标的走廊与舱室执行突破扫荡。\n每个转折点一次，当一名就绪的己方帝国海军跳帮队特工被激活时，你可以使用此规则。若你这么做，选择另一名就绪的己方帝国海军跳帮队特工，该特工须对那名特工可见且位于其 3\" 内。当那第一名己方特工进入待机状态时，你可以在你的对手激活之前激活那另一名己方特工。当那另一名特工进入待机状态时，你的对手随后照常激活。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "ATTACK ORDER",
+          "zh": "进攻命令"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Attack Order marker in the killzone. Whenever a friendly IMPERIAL NAVY BREACHER operative within 3\" of that marker is shooting, fighting or retaliating, its weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker. You cannot use this ploy and the Defence Order strategy ploy during the same Strategy phase",
+          "zh": "将你的进攻命令标记放置在杀戮区中。每当一名位于该标记 3\" 内的己方帝国海军跳帮队特工正在射击、近战或反击时，其武器具有无休武器规则。在下个战略阶段的就绪步骤中，移除该标记。你无法在同一个战略阶段中使用此计谋和防御命令战略计谋。"
+        },
+        "fluff": {
+          "en": "When directed to assault a designated position, Imperial Navy Breachers achieve their goal through coordination and determination.",
+          "zh": "当受命突击指定位置时，帝国海军跳帮队凭借协调与决心达成目标。"
+        }
+      },
+      {
+        "name": {
+          "en": "DEFENCE ORDER",
+          "zh": "防御命令"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Place your Defence Order marker in the killzone. Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative that’s within 3\" of that marker, you can re-roll any of your defence dice results of one result (e.g. results of 2). In the Ready step of the next Strategy phase, remove that marker. You cannot use this ploy and the Attack Order strategy ploy during the same Strategy phase.",
+          "zh": "将你的防御命令标记放置在杀戮区中。每当一名特工射击一名位于该标记 3\" 内的己方帝国海军跳帮队特工，你可以重掷任意数量结果相同的防御骰（例如结果为 2 的骰子）。在下个战略阶段的就绪步骤中，移除该标记。你无法在同一个战略阶段中使用此计谋和进攻命令战略计谋。"
+        },
+        "fluff": {
+          "en": "When called upon to hold a position, Imperial Navy Breachers move into tight formation, creating an impenetrable wall of shields and guns.",
+          "zh": "当受命据守阵地时，帝国海军跳帮队会结成紧密阵型，筑起一道由盾牌与枪械组成的坚不可摧的壁垒。"
+        }
+      },
+      {
+        "name": {
+          "en": "CLOSE ASSAULT",
+          "zh": "近战突袭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly IMPERIAL NAVY BREACHER operative is fighting or shooting an operative within 3\" of it: Add 1 to both Dmg stats of all profiles of its Navis shotguns or Navis heavy shotguns (if any). If you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": "每当一名友方帝国海军跳帮队特工正在近战或射击一名位于其3\"以内的特工：将其海军霰弹枪或海军重型霰弹枪（若有）的所有档案的两个伤害属性各加1。若你掷出两个或更多失败结果，可以丢弃其中一个，改为将另一个保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Breachers are used to fighting in the close confines of a voidship's decks and are devastatingly effective when engaging foes at close range.",
+          "zh": "跳帮队员习惯于在虚空舰甲板的狭窄封闭空间内进行近战，在近距离与敌人交战时能发挥毁灭性的效力。"
+        }
+      },
+      {
+        "name": {
+          "en": "BRACE FOR COUNTERATTACK",
+          "zh": "抵挡反击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting against, fighting against or retaliating against a friendly IMPERIAL NAVY BREACHER operative that’s within your territory or that hasn’t performed the Charge, Fall Back or Reposition action during this turning point, Normal and Critical Dmg of 3 or more inflicts 1 less damage on that friendly operative.",
+          "zh": "每当一名特工对一名位于你的领地内，或在本转折点期间尚未执行冲锋、后撤或转移行动的己方帝国海军跳帮队特工进行射击、近战或反击时，若普通与暴击伤害为 3 或以上，则对该己方特工造成的伤害减少 1。"
+        },
+        "fluff": {
+          "en": "Taking up a defensive stance, the Breachers prepare to repel the oncoming enemy.",
+          "zh": "跳帮队员摆出防御姿态，准备击退来袭的敌人。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "OVERWHELM TARGET",
+          "zh": "压垮目标"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when you activate either friendly IMPERIAL NAVY BREACHER operative while using the Breach and Clear faction rule. Until the end of that operative’s activation, add 1 to its APL stat.",
+          "zh": "当你在使用突破扫荡阵营规则期间激活任一己方帝国海军跳帮队特工时，使用此交战计谋。直到该特工的激活结束，其行动点数上限属性加 1。"
+        },
+        "fluff": {
+          "en": "As some Breachers lay down pinning fire, others break cover in at attempt to outflank the foe.",
+          "zh": "当一些跳帮队员以压制火力牵制敌人时，另一些则离开掩护，试图包抄敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "BLITZ",
+          "zh": "闪击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly IMPERIAL NAVY BREACHER operative performs the Shoot or Fight action, and you select an enemy operative within 6\" of it as a valid target or to fight against. If it’s the first friendly operative to perform either of those actions during this turning point, its weapons have the Accurate 1 weapon rule for that action. If it’s the first friendly operative to be activated during this turning point, its weapons also have the Severe weapon rule for that action.",
+          "zh": "当一名己方帝国海军跳帮队特工执行射击或近战行动，并且你选择其 6\" 内的一名敌方特工作为有效目标或近战对象时，使用此交战计谋。如果它是本转折点期间首名执行上述任一行动的己方特工，其武器在该行动中具有精准 1 武器规则。如果它是本转折点期间首名被激活的己方特工，其武器在该行动中也具有严重武器规则。"
+        },
+        "fluff": {
+          "en": "The keys to a successful boarding action are speed and violence. Breachers advance quickly, maintaining a rapid rate of fire and cutting down any who block their progress.",
+          "zh": "成功跳帮行动的关键在于速度与暴力。跳帮队员迅速推进，保持高射速，并砍倒任何阻挡他们前进的人。"
+        }
+      },
+      {
+        "name": {
+          "en": "LOCK IT DOWN",
+          "zh": "封锁"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly IMPERIAL NAVY BREACHER operative is activated. Select one objective marker. Until the end of the battle or until you use this ploy again (whichever comes first), when determining control of that objective marker, treat that friendly operative’s APL stat as 1 higher. Note this isn’t a change to the APL stat, so any changes are cumulative with this.",
+          "zh": "当一名己方帝国海军跳帮队特工被激活时，使用此交战计谋。选择一个目标标识。直到战斗结束或直至你再次使用此计谋（以先发生者为准），在确定该目标标识的控制权时，将该己方特工的行动点数上限属性视为高 1。注意，这并非对行动点数上限属性的改变，因此任何改变都与此累计。"
+        },
+        "fluff": {
+          "en": "Heavily armed and armoured, Breachers are adept at holding the positions they seize.",
+          "zh": "跳帮队员全副武装、身披重甲，擅长坚守他们夺取的阵地。"
+        }
+      },
+      {
+        "name": {
+          "en": "DECK HAND",
+          "zh": "资深船员"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly IMPERIAL NAVY BREACHER operative’s activation, before or after it performs an action. That operative can move through one Accessible terrain feature without it counting as an additional 1\" and/or perform a free Operate Hatch action during its activation, and can do so during the Charge or Fall Back action. You cannot use this ploy if the access point has been welded shut (see HATCHCUTTER) unless it’s a friendly HATCHCUTTER operative’s activation.",
+          "zh": "在一名己方帝国海军跳帮队特工的激活期间，在其执行一项行动之前或之后，使用此交战计谋。该特工可以穿越一个可穿越地形模型，而不将其计为额外的 1\"，并且/或者在其激活期间免费执行一次操作舱门行动；它可以在冲锋或后撤行动期间这样做。如果访问点已被焊接封死（见破舱手），则你不能使用此计谋，除非这是一名己方破舱手特工的激活。"
+        },
+        "fluff": {
+          "en": "Spending the vast majority of their lives aboard voidships, Breachers are used to fighting their way across decks and through cramped hatchways and bulkheads.",
+          "zh": "跳帮队员一生的大部分时间都在虚空舰上度过，习惯了在甲板上近战开道，穿过狭窄的舱口和舱壁。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "REBREATHERS",
+          "zh": "呼吸面罩"
+        },
+        "text": {
+          "en": "You can ignore any changes to the APL stat of friendly IMPERIAL NAVY BREACHER operatives, and they aren’t affected by enemy operatives’ Shock weapon rule.",
+          "zh": "你可以忽略己方帝国海军跳帮队特工的行动点数上限属性的任何变化，并且他们不受敌方特工的震荡武器规则影响。"
+        },
+        "fluff": {
+          "en": "These masks recycle a supply of oxygen, allowing the bearer to survive for extended periods in poisonous atmospheres, underwater or in the vacuum of space.",
+          "zh": "这些面罩可循环利用供应的氧气，使佩戴者能够在有毒气体环境、水下或太空真空中长时间存活。"
+        }
+      },
+      {
+        "name": {
+          "en": "SLUGS",
+          "zh": "独头弹"
+        },
+        "text": {
+          "en": "Up to three times per turning point, whenever a friendly IMPERIAL NAVY BREACHER operative is performing the Shoot action and you select a Navis shotgun (long range), you can use this rule. If you do, until the end of that action, improve the Hit stat of that weapon by 1 and add 1 to both of its Dmg stats, and that weapon has the Accurate 1 weapon rule.",
+          "zh": "每转折点最多三次，当一名己方帝国海军跳帮队特工正在执行射击行动，并且你选择海军霰弹枪(远距离）时，你可以使用此规则。若你如此做，直到该行动结束，该武器的命中属性提高 1，其两项伤害属性各加 1，且该武器具有精准 1 武器规则。"
+        },
+        "fluff": {
+          "en": "These heavy projectiles can be fired from a shotgun, trading close-quarters impact for increased range and lethality against a single target.",
+          "zh": "这些重型弹丸可从霰弹枪发射，以牺牲近距离冲击力来换取更远的射程和对单个目标更强的杀伤力。"
+        }
+      },
+      {
+        "name": {
+          "en": "COMBAT STIMMS",
+          "zh": "战斗激素"
+        },
+        "text": {
+          "en": "You can ignore any changes to the Move stat of friendly IMPERIAL NAVY BREACHER operatives from being injured.",
+          "zh": "你可以忽略己方帝国海军跳帮队特工的移动属性因受创而产生的任何变化。"
+        },
+        "fluff": {
+          "en": "Many Imperial soldiers carry combat stimms designed to stave off fatigue, dull pain and enhance concentration.",
+          "zh": "许多帝国士兵携带旨在抵御疲劳、减轻疼痛并增强专注力的战斗激素。"
+        }
+      },
+      {
+        "name": {
+          "en": "SYSTEM OVERRIDE DEVICE",
+          "zh": "系统覆盖装置"
+        },
+        "text": {
+          "en": "Once per turning point, one friendly IMPERIAL NAVY BREACHER operative can perform the Breach or Operate Hatch action for 1 less AP.",
+          "zh": "每转折点一次，一名己方帝国海军跳帮队特工可以少花费 1 AP 来执行破拆或操作舱门行动。"
+        },
+        "fluff": {
+          "en": "This device, when attached to cogitator panels, reroutes power away from locking mechanisms, allowing Breachers to force entry.",
+          "zh": "这种装置附接到沉思者面板上时，会重新引导电力，使其远离锁定机构，从而让跳帮队员能够强行进入。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Emboldened token",
+        "zh": "勇猛指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Spot token",
+        "zh": "侦测指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Attack Order marker",
+        "zh": "进攻命令标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Demolition Charge token",
+        "zh": "爆破炸药指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Gheistskull Detonator token",
+        "zh": "幽魂颅骨引爆器指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Defence Order marker",
+        "zh": "防御命令标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Lock it Down token",
+        "zh": "封锁指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Weld Shut marker",
+        "zh": "焊死标记"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "System Override Device token",
+        "zh": "系统覆盖装置指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Slugs token",
+        "zh": "独头弹指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Breach marker",
+        "zh": "破拆标记"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "完整性: Navis C.A.T. Unit 无武器",
+    "完整性: Navis Gheistskull 无武器",
+    "解析器备注: 武器 Navis shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Chainsword rulesFallback=true",
+    "解析器备注: 武器 Navis hatchet rulesFallback=true",
+    "解析器备注: 武器 Navis shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Navis hatchet rulesFallback=true",
+    "解析器备注: 武器 Navis shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Navis hatchet rulesFallback=true",
+    "解析器备注: 武器 Gun butt rulesFallback=true",
+    "解析器备注: 武器 Navis shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Navis hatchet rulesFallback=true",
+    "解析器备注: 武器 Navis shotgun (long range) rulesFallback=true",
+    "解析器备注: 武器 Navis hatchet rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

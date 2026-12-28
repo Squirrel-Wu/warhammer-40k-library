@@ -1,0 +1,911 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "raveners",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/raveners",
+    "fetched": "2026-12-28",
+    "sha256_html": "af0824f5270e15f985d05b6781a419ff8fee148a0492a90dbbff72990dbe482e",
+    "html_bytes": 1392589,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Raveners",
+    "zh": "蛇虫"
+  },
+  "faction": {
+    "en": "Tyranids",
+    "zh": "泰伦虫族"
+  },
+  "grandFaction": {
+    "en": "Xenos",
+    "zh": "异形"
+  },
+  "season": "volkus",
+  "classified": true,
+  "archetypes": [
+    {
+      "en": "Seek & Destroy",
+      "zh": "搜索与摧毁"
+    },
+    {
+      "en": "Infiltration",
+      "zh": "渗透"
+    }
+  ],
+  "operatives": [
+    {
+      "id": "raveners:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Ravener Prime",
+        "zh": "蛇虫王虫"
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "LEADER",
+        "PRIME"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 19,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Tail blade",
+            "zh": "尾刃"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Rending",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Rending, Silent",
+            "zh": "射程 3\"，撕裂，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons & rending claws",
+            "zh": "镰爪与撕裂爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Neuropredatory Crest",
+            "zh": "掠食神经头冠"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of this operative. Note this isn’t a change to the APL stat, so any changes are cumulative with this. Whenever an enemy operative is within 3\" of this operative: Your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Your opponent cannot re-roll their attack or defence dice for that operative.",
+            "zh": "每当判定一枚标识的控制权时，若争夺该标识的敌方特工中至少有一名位于此特工 3\" 之内，则将这些敌方特工的行动点数上限总和视为低 1。注意，这并不是对行动点数上限属性的改变，因此任何改变都与此累计。每当一名敌方特工位于此特工 3\" 之内时：你的对手必须为该敌方特工多花费 1 AP 来执行拾取标识与任务行动。你的对手不能为该特工重掷其攻击骰或防御骰。"
+          }
+        },
+        {
+          "name": {
+            "en": "Synaptic Link",
+            "zh": "突触链接"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "STRATEGIC GAMBIT if this operative isn’t incapacitated. Roll one D6 and compare the result to the number of the current turning point; if the result is: Twice as high or higher, you gain 1CP. Less, inflict damage on this operative equal to the result. Any other result, nothing happens.",
+            "zh": "若此特工未残废，可发动战略计划。掷一颗 D6，将结果与当前转折点的数字进行比较；若结果为：达到其两倍或更高，你获得 1CP。若更低，则对此特工造成等同于该结果的伤害。任何其他结果，无事发生。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Ravener Felltalon",
+        "zh": "毒爪蛇虫"
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "FELLTALON"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": "螯尾"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": "射程 3\"，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Toxic glands",
+            "zh": "毒囊"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 6,
+          "rules": [
+            "Silent",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Range 6\", Silent, Poison *",
+            "zh": "射程 6\"，安静，中毒 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Toxic scythes",
+            "zh": "剧毒镰爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Shock",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Shock, Poison *",
+            "zh": "致命 5+，震荡，中毒 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Poison",
+            "zh": "中毒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it.",
+            "zh": "在结算攻击骰步骤中，若你以任何暴击造成伤害，则此武器所针对的特工获得一枚你的中毒标记（若其尚未拥有）。每当拥有你的一枚中毒标记的特工被激活时，对其造成 D3 伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "TOXIC LUNGE",
+            "zh": "剧毒扑袭"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Select one enemy operative visible to and within 2\" of this operative. If enemy operatives are within control range of this operative, you cannot select an enemy operative that isn’t. Alternatively, if this operative is underground, select one enemy operative on your TUNNEL. Inflict D3+2 damage on that enemy operative and it gains one of your Poison tokens (if it doesn’t already have one). This operative can perform this action while underground (this takes precedence over the normal Burrow rules).",
+            "zh": "选择一名对此特工可见且位于其 2\" 之内的敌方特工。若敌方特工位于此特工的控制范围内，你不能选择不在此范围内的敌方特工。或者，若此特工处于地下，则选择一名位于你的隧道上的敌方特工。对该敌方特工造成 D3+2 伤害，并使其获得一枚你的中毒标记（若其尚未拥有）。此特工可以在处于地下时执行此行动（这相对于正常的钻地规则具有规则优先级）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Ravener Tremorscythe",
+        "zh": "颤镰蛇虫"
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "TREMORSCYTHE"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": "螯尾"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": "射程 3\"，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons & rending claws",
+            "zh": "镰爪与撕裂爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Subterranean Ambush",
+            "zh": "地底伏击"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Once per turning point in the Firefight phase, after an enemy operative performs an action in which it moves more than 2\" and ends within 2\" of your TUNNEL, if this operative is underground and is either ready or hasn’t counteracted during this turning point, you can interrupt to use this rule. If you do, activate or counteract with this operative (as appropriate), but during its activation /counteraction it must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, this operative’s activation/counteraction is cancelled and this rule hasn’t been used). After completing this operative’s activation/counteraction, continue that enemy operative’s activation/counteraction (if possible and relevant).",
+            "zh": "在交战阶段中，每个转折点一次，在一名敌方特工执行使其移动超过 2\" 并最终位于你的隧道 2\" 之内的行动后，若此特工处于地下，且处于就绪状态或在本转折点期间尚未反应，你可以打断以使用此规则。若你如此做，则激活此特工或令其进行反应（视情况而定），但在其激活/反应期间，它必须对那名敌方特工进行射击或近战，且在此之前不能对其他任何敌方特工这么做（若无法做到，则此特工的激活/反应被取消，且此规则视为未被使用）。在完成此特工的激活/反应后，继续该敌方特工的激活/反应（若可能且相关）。"
+          }
+        },
+        {
+          "name": {
+            "en": "Hypersensory Hunter",
+            "zh": "超感官猎手"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform the Charge action while it has a Conceal order if it performed the Burrow action during the same activation / counteraction.",
+            "zh": "若此特工在同一次激活/反应期间执行过钻地行动，则它可以在拥有隐匿命令时执行冲锋行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Ravener Venomspitter",
+        "zh": "喷毒蛇虫"
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "VENOMSPITTER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": "螯尾"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": "射程 3\"，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Venom bolt (blast)",
+            "zh": "毒镖（爆炸）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 5,
+          "damage_raw": "3/5",
+          "range_in": 8,
+          "rules": [
+            "Blast 2\"",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Blast 2\", Poison *",
+            "zh": "射程 8\"，爆炸 2\"，毒素 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Venom bolt (focused)",
+            "zh": "毒镖（集中）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": 8,
+          "rules": [
+            "Piercing 1",
+            "Poison *"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Piercing 1, Poison *",
+            "zh": "射程 8\"，穿刺 1，毒素 *"
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons",
+            "zh": "镰爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "* Poison",
+            "zh": "中毒"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Poison tokens (if it doesn’t already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it.",
+            "zh": "在结算攻击骰步骤中，若你以任何暴击造成伤害，则此武器所针对的特工获得一枚你的中毒标记（若其尚未拥有）。每当拥有你的一枚中毒标记的特工被激活时，对其造成 D3 伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "DISTEND DORSAL SAC",
+            "zh": "膨胀背部囊体"
+          },
+          "kind": "unique_action",
+          "ap_cost": null,
+          "text": {
+            "en": "Until this operative has shot with its venom bolt, until it performs this action again or until it performs the Burrow action (whichever comes first), all profiles of its venom bolt have the Lethal 5+ weapon rule, have 1 added to their Atk stat and the Range 8\" weapon rule removed.",
+            "zh": "直到该特工使用其毒镖射击过、再次执行此行动，或执行钻地行动为止（以先发生者为准），其毒镖的所有档案都具有致命 5+ 武器规则，其攻击属性加 1，且移除射程 8\" 武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Ravener Warrior",
+        "zh": "蛇虫武士"
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "5+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Pincer tail",
+            "zh": "螯尾"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Silent",
+            "zh": "射程 3\"，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons",
+            "zh": "镰爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Instinctive Behaviour",
+            "zh": "本能行动"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, or an enemy operative that performed the Fall Back action during this turning point, this operative’s weapons have the Lethal 5+ weapon rule.",
+            "zh": "每当该特工对一名受伤的敌方特工、或一名在本转折点执行了后撤行动的敌方特工进行射击、近战或反击时，该特工的武器均具有致命 5+ 武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "raveners:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Ravener Wrecker",
+        "zh": "破袭蛇虫"
+      },
+      "keywords": [
+        "RAVENER",
+        "GREAT DEVOURER",
+        "TYRANID",
+        "WRECKER"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 18,
+      "base": "⌀40mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Bone mace",
+            "zh": "坚骨槌"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 3,
+          "rules": [
+            "Piercing 1",
+            "Silent"
+          ],
+          "rules_text": {
+            "en": "Range 3\", Piercing 1, Silent",
+            "zh": "射程 3\"，穿刺 1，安静"
+          }
+        },
+        {
+          "name": {
+            "en": "Scything talons & crushing claws",
+            "zh": "镰爪与粉碎爪"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Crush *"
+          ],
+          "rules_text": {
+            "en": "Crush *",
+            "zh": "粉碎 *"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Reinforced Carapace",
+            "zh": "加固甲壳"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Normal and Critical Dmg of 4 or more inflicts 1 less damage on this operative.",
+            "zh": "普通和暴击伤害值为 4 或更高时，对该特工造成的伤害减少 1。"
+          }
+        },
+        {
+          "name": {
+            "en": "* Crush",
+            "zh": "* 粉碎"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever you strike, you and your opponent roll-off, adding 1 to your result if the operative this weapon is being used against has a Wounds stat of 9 or less. If you win, inflict additional damage on that operative equal to the difference between the dice results (to a maximum of 3 additional damage).",
+            "zh": "每当你出击时，你与对手进行拼骰；如果此武器所针对的特工耐伤为 9 或更低，则你的结果加 1。若你获胜，则对该特工造成额外伤害，数值等于双方骰子结果之差（最多额外造成 3 点伤害）。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Burrow",
+        "zh": "钻地"
+      },
+      "text": {
+        "en": "Raveners will emerge from their tunnels to strike at unsuspecting victims, then disappear again before their foe can properly react.\nWhen setting up a RAVENER kill team before the battle, your first two operatives must be set up as normal. Each other friendly RAVENER operative thereafter can be set up underground: place it to one side instead of in the killzone.\nIn the Firefight phase, friendly RAVENER operatives set up underground are activated and can counteract as normal. Whenever a friendly RAVENER operative is underground, it cannot perform any actions other than Burrow. At the end of the battle, each friendly RAVENER operative that’s underground is incapacitated.\nFriendly RAVENER operatives can perform the following unique action:",
+        "zh": "蛇虫会从它们的隧道中现身，向毫无戒心的受害者出击，然后在它们的敌人能够妥善反应之前再次消失。\n在战斗前部署蛇虫杀戮小队时，你的前两名特工必须正常部署。此后，其他每名己方蛇虫特工都可以被部署在地下：将其放在一旁，而不是放在杀戮区内。\n在交战阶段，部署在地下的己方蛇虫特工会被激活，并且可以正常进行反应。每当一名己方蛇虫特工位于地下时，它除了钻地之外不能执行任何行动。在战斗结束时，每名位于地下的己方蛇虫特工都会残废。\n己方蛇虫特工可以执行以下独特行动："
+      }
+    },
+    {
+      "name": {
+        "en": "BURROW 1AP",
+        "zh": "钻地 1AP"
+      },
+      "text": {
+        "en": "If this operative is underground, set it up on your TUNNEL in a location it can be placed (it’s no longer underground, and it can be set up within control range of enemy operatives). Until the end of the activation / counteraction, subtract 2\" from its Move stat.\nAlternatively, instead of resolving the above effect, if this operative is in the killzone and on your TUNNEL, remove it from the killzone: it’s now underground.\nAn operative cannot perform this action while carrying a marker, or if it isn’t either underground or on your TUNNEL.",
+        "zh": "如果此特工位于地下，将其部署在你的隧道上，放在可以放置它的位置（它不再位于地下，并且可以部署在敌方特工的控制范围内）。直到该激活／反应结束为止，其移动属性减少 2\"。\n又或者，你可以不结算上述效果：如果此特工位于杀戮区且在你的隧道上，则将其从杀戮区移除：它现在位于地下。\n特工携带标识时，或当它既不位于地下、也不在你的隧道上时，不能执行此行动。"
+      }
+    },
+    {
+      "name": {
+        "en": "Tunnel",
+        "zh": "隧道"
+      },
+      "text": {
+        "en": "Raveners dig extensive tunnel networks in the ground and foundations beneath their prey’s feet, enabling the Hive Mind’s elite creations to outmanoeuvre and ambush their prey.\nAt the end of the Set Up Operatives step, place your Tunnel marker numbered ‘0’ on the killzone floor, wholly within your drop zone and touching your killzone edge. As a STRATEGIC GAMBIT in the first four turning points, you can place your next numbered Tunnel marker on the killzone floor wholly within 5\" of your preceding Tunnel marker. This means that, as the battle progresses, you can have a series of sequentially numbered Tunnel markers (0, 1, 2, 3 and 4). Once you have placed five Tunnel markers, don’t place any more (i.e. if your battle lasts more than four turning points).\nYour Tunnel markers and the area between your sequentially numbered markers (i.e. between 0 and 1, 1 and 2, etc.), create your TUNNEL.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), your\nTUNNEL\nand the distance between your Tunnel markers can be measured through Wall terrain.In a killzone that uses the hazardous areas rules (e.g. Killzone: Bheta Decima), for the purposes of the Restricted Movement rule, parts of a Tunnel marker that are touching a hazardous area are treated as a hazardous area.\nIn this example, operative A is on your TUNNEL as it’s on the area between markers 0 and 1. Operative B is also on your TUNNEL as it’s touching one of your Tunnel markers. Operative C is not on your TUNNEL as markers 1 and 3 are not sequential, so the area between those markers is not part of your TUNNEL.",
+        "zh": "蛇虫在猎物脚下的土地和地基中挖掘庞大的隧道网络，使虫巢意志的精锐造物能够智胜并伏击猎物。\n在部署特工步骤结束时，将你编号为‘0’的隧道标识放置在杀戮区地面上，完全位于你的降落区内并与你的杀戮区边缘相接。在前四个转折点中，作为战略计划，你可以将你的下一个编号的隧道标识放置在杀戮区地面上，使其完全位于你前一个隧道标识 5\" 以内。这意味着，随着战斗的推进，你可以拥有一系列按顺序编号的隧道标识（0、1、2、3 和 4）。一旦你放置了五个隧道标识，就不要再放置更多（即，如果你的战斗持续超过四个转折点）。\n你的隧道标识以及顺序编号的标识之间的区域（即 0 与 1 之间、1 与 2 之间等）构成了你的隧道。\n在使用近距离战斗规则的杀戮区中（例如杀戮区：墓穴世界），你的\n隧道\n以及你的隧道标识之间的距离可以穿过墙体地形测量。在使用危险区域规则的杀戮区中（例如杀戮区：Bheta Decima），为移动限制规则之目的，隧道标识中与危险区域接触的部分视为危险区域。\n在本例中，特工 A 位于你的隧道上，因为它处于标识 0 与 1 之间的区域。特工 B 也位于你的隧道上，因为它正接触你的其中一枚隧道标识。特工 C 不在你的隧道上，因为标识 1 与 3 并不连续，所以那些标识之间的区域不属于你的隧道。"
+      }
+    },
+    {
+      "name": {
+        "en": "Predatory Instincts",
+        "zh": "掠食本能"
+      },
+      "text": {
+        "en": "Seemingly driven by an all-consuming hunger, and with hyper-adapted reflexes, Raveners are deadly blurs of muscle, talons and fangs.\nDuring each friendly RAVENER operative’s activation, it can perform two Fight actions.\nEach friendly RAVENER operative can counteract regardless of its order. Whenever it does:\n- You can change its order first, or change its order instead of performing an action (for the latter, still treat it as having counteracted this turning point).\n- During that counteraction, if it doesn’t perform a mission action it can perform a free Burrow action.",
+        "zh": "看似被吞噬一切的饥饿所驱使，并拥有极度适应的反射，蛇虫是肌肉、利爪与獠牙构成的致命残影。\n在每名己方蛇虫特工的激活期间，它可以执行两次近战行动。\n每名己方蛇虫特工无论其命令为何都可以进行反应。每当它进行反应时：\n- 你可以先改变其命令，或改变其命令来代替执行行动（对于后者，仍将其视为在本转折点已经进行过反应）。\n- 在该次反应期间，如果它没有执行任务行动，它可以执行一次免费的钻地行动。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "DEATH FROM BELOW",
+          "zh": "掘地突袭"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is fighting: If it’s performed the Burrow action during that activation / counteraction, its melee weapons have the Balanced weapon rule. If it’s on your TUNNEL, its melee weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名己方蛇虫特工进行近战时：若它在该次激活／反应期间执行过钻地行动，则其近战武器具有平衡武器规则。若它位于你的隧道上，则其近战武器具有无休武器规则。"
+        },
+        "fluff": {
+          "en": "Spurred by an imperative from the Hive Mind, Raveners will coordinate lunges from the depths of their tunnel network to eviscerate unwary prey that have strayed too close.",
+          "zh": "在虫巢意志的指令驱使下，蛇虫会从隧道网络深处协同猛扑，将走得太近的粗心猎物开膛破肚。"
+        }
+      },
+      {
+        "name": {
+          "en": "WHIPCORD EMERGENCE",
+          "zh": "极速现身"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a friendly RAVENER operative: If that friendly operative has performed the Burrow action during that turning point, you can re-roll one of your defence dice. If that friendly operative is on your TUNNEL, you can re-roll any of your defence dice results of one result..",
+          "zh": "每当一名特工射击一名己方蛇虫特工时：若该己方特工在该转折点期间执行过钻地行动，则你可以重掷一颗防御骰。若该己方特工位于你的隧道上，则你可以重掷任意颗结果相同的防御骰。"
+        },
+        "fluff": {
+          "en": "Whether lunging from a rubble-strewn entrance to their network of tunnels or bursting forth in a shower of debris to snatch at prey, Raveners can surprise even elite sentinels.",
+          "zh": "无论是从布满碎石的隧道网络入口猛扑而出，还是在漫天碎屑中猛然现身抓向猎物，蛇虫甚至能让精锐的哨兵措手不及。"
+        }
+      },
+      {
+        "name": {
+          "en": "WRITHE OUT OF SIGHT",
+          "zh": "钻出视线"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select one friendly RAVENER operative in the killzone. That friendly operative can immediately perform a free Burrow action. If it’s within 2\" of your TUNNEL, it can immediately perform a free Fall Back or Reposition action before it does so.",
+          "zh": "选择杀戮区内的一名己方蛇虫特工。该己方特工可以立即执行一次免费的钻地行动。如果它位于你的隧道 2\" 以内，它可以在这样做之前立即执行一次免费的后撤或转移行动。"
+        },
+        "fluff": {
+          "en": "Few organisms are as capable of slithering away into darkness in the blink of an eye as Raveners. The question then is, where did they go…?",
+          "zh": "很少有生物能像蛇虫那样，在一眨眼间溜入黑暗之中。那么问题来了，它们去了哪里……？"
+        }
+      },
+      {
+        "name": {
+          "en": "TUNNEL LURKERS",
+          "zh": "隧道潜伏"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is on your TUNNEL it’s in cover, unless it’s within 2\" of the active operative. Treat this as cover provided by Light terrain (therefore it’s affected by rules that prevent this, e.g. Seek Light and Vantage terrain).",
+          "zh": "每当一名己方蛇虫特工位于你的隧道上时，它拥有掩护，除非它位于活跃特工 2\" 之内。将其视为轻型地形提供的掩护（因此它会受到阻止此事的规则影响，例如追踪轻型与制高点地形）。"
+        },
+        "fluff": {
+          "en": "Raveners are horrifically adept at remaining all but invisible, partially submerged amidst broken terrain, until the moment they lunge.",
+          "zh": "蛇虫令人恐惧地擅长保持几乎完全隐形，半掩于破碎地形之中，直到猛扑而出的那一刻。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "SLITHERING EVASION",
+          "zh": "蛇身闪避"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy during a friendly RAVENER operative’s activation or counteraction, before or after it performs an action. During that activation/ counteraction, that operative can: Perform the Fall Back action for 1 less AP. Perform the Charge action while within control range of an enemy operative, and can leave that operative’s control range to do so (but then normal requirements for that move apply).",
+          "zh": "在一名己方蛇虫特工激活或反应期间，在其执行行动之前或之后使用此交战计谋。在该次激活／反应期间，该特工可以：以少 1AP 的消耗执行后撤行动。在敌方特工的控制范围内时执行冲锋行动，并可为此离开该特工的控制范围（但此时须满足该次移动的正常要求）。"
+        },
+        "fluff": {
+          "en": "The secretion-slick carapace and unholy speed of a Ravener enables them to avoid becoming bogged down against dangerous prey.",
+          "zh": "蛇虫那覆满分泌物的滑腻甲壳，以及邪异的速度，使它们能够避免在与危险猎物交锋时陷入缠斗。"
+        }
+      },
+      {
+        "name": {
+          "en": "SUBTERRANEAN HORROR",
+          "zh": "地下恐惧"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when an enemy operative is performing the Fight action and selects a friendly RAVENER operative on your TUNNEL to fight against. In the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "zh": "当一名敌方特工执行近战行动，并选择一名位于你隧道上的己方蛇虫特工作为近战对象时，使用此交战计谋。在该序列的结算攻击骰步骤中，由你结算第一颗攻击骰（即由防御方而非攻击方结算）。"
+        },
+        "fluff": {
+          "en": "Those who think to trap a Ravener by tackling it at its brood burrow invite only their own demise, as the bioform uses hidden tunnels to encircle its prey before striking from an unexpected angle.",
+          "zh": "那些以为在蛇虫族群钻地的巢穴中将其扑倒便能困住它的人，只会自取灭亡，因为这种生物形态会利用隐秘的隧道包围猎物，再从意想不到的角度发动攻击。"
+        }
+      },
+      {
+        "name": {
+          "en": "BURROWING STRIKE",
+          "zh": "钻地攻击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly RAVENER operative performs the Burrow action. Before that operative is removed from the killzone, or after setting it up on your TUNNEL, inflict D3+1 damage on each enemy operative within its control range (roll separately for each). You cannot use this ploy in the Strategy phase, or during a FELLTALON operative’s activation or counteraction if it performs the Toxic Lunge action (and vice versa).",
+          "zh": "当一名己方蛇虫特工执行钻地行动时，使用此交战计谋。在该特工被移出杀戮区之前，或将其布置在你的隧道上之后，对其控制范围内的每名敌方特工造成 D3+1 伤害（对每名分别掷骰）。你不能在战略阶段使用此计谋，也不能在一名毒爪特工执行剧毒扑袭行动时，于其激活或反应期间使用此计谋（反之亦然）。"
+        },
+        "fluff": {
+          "en": "The last sight for many operatives fighting Raveners is a blur of their own uniform as they disappear into the depths of a xenos burrow.",
+          "zh": "对许多与蛇虫近战的特工来说，他们最后见到的景象，是被拖入异形钻地洞穴深处时，自己制服闪过的一团模糊残影。"
+        }
+      },
+      {
+        "name": {
+          "en": "DEATH FRENZY",
+          "zh": "死亡狂暴"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this firefight ploy when a friendly RAVENER operative is incapacitated. Before that operative is removed from the killzone, inflict D3 damage on each enemy operative within its control range (roll separately for each). If that friendly operative is a VENOMSPITTER that’s currently benefitting from the effects of its Distend Dorsal Sac action, inflict 2D3 damage instead.",
+          "zh": "当一名己方蛇虫特工残废时，使用此交战计谋。在该特工被移出杀戮区之前，对其控制范围内的每名敌方特工造成 D3 伤害（对每名分别掷骰）。若该己方特工是喷毒，且当前正受益于其膨胀背部囊体行动的效果，则改为造成 2D3 伤害。"
+        },
+        "fluff": {
+          "en": "Raveners can be compelled by the Hive Mind to fight in a last surge of biostimulated aggression, even as their own bodies fail.",
+          "zh": "即使自身肉体注定失败，蛇虫仍可被虫巢意志驱使，在最后一波生物刺激引发的侵略冲动中投入战斗。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "CHROMATOSPORE CAMOUFLAGE",
+          "zh": "变色孢子迷彩"
+        },
+        "text": {
+          "en": "Whenever an operative is shooting a friendly RAVENER operative, if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+          "zh": "每当一名特工射击一名己方蛇虫特工时，若你可以保留任何掩护豁免，便可额外保留一个掩护豁免。这与制高点地形提供的改良掩护豁免不叠加。"
+        },
+        "fluff": {
+          "en": "Chameleonic adaptations enable these bioforms to virtually disappear.",
+          "zh": "变色般的适应能力使这些生物形态几乎彻底消失。"
+        }
+      },
+      {
+        "name": {
+          "en": "ACID BLOOD",
+          "zh": "酸血"
+        },
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is fighting or retaliating, whenever an attack dice inflicts damage on it, roll one D6: on a 5+, inflict 1 damage on the enemy operative in that sequence.",
+          "zh": "每当一名己方蛇虫特工进行近战或反击时，每当一颗攻击骰对其造成伤害时，掷一颗 D6：若结果为 5+，则对该序列中的敌方特工造成 1 伤害。"
+        },
+        "fluff": {
+          "en": "Corrosive viscera and caustic fluids spray from these creatures’ wounds.",
+          "zh": "腐蚀性的内脏与苛性液体从这些生物的伤口中喷溅而出。"
+        }
+      },
+      {
+        "name": {
+          "en": "METAMORPHIC FLESH",
+          "zh": "畸变血肉"
+        },
+        "text": {
+          "en": "Whenever a friendly RAVENER operative is activated, it regains up to D3 lost wounds.",
+          "zh": "每当一名己方蛇虫特工被激活时，它恢复至多 D3 点已失去的伤口。"
+        },
+        "fluff": {
+          "en": "Some Raveners are reported to have recovered from injuries that should have been fatal, their flesh and chitin reknitting in rapid regeneration.",
+          "zh": "据报道，有些蛇虫从本应致命的伤势中痊愈，其血肉与几丁质在快速再生中重新愈合。"
+        }
+      },
+      {
+        "name": {
+          "en": "HEIGHTENED SENSES",
+          "zh": "敏锐感官"
+        },
+        "text": {
+          "en": "Once per battle, after rolling off to decide initiative, if a friendly RAVENER operative is underground and an enemy operative is within 5\" of your TUNNEL, you can re-roll your dice.",
+          "zh": "每场战斗一次，在掷骰决定先手权之后，若一名己方蛇虫特工处于地下，且一名敌方特工位于你的隧道 5\" 之内，你可以重掷你的骰子。"
+        },
+        "fluff": {
+          "en": "Even burrowing, Raveners can detect enemy pheromones, esoteric energies and the whirr of servos,enabling them to land sudden ambushes.",
+          "zh": "即便在钻地时，蛇虫也能侦测到敌方信息素、秘奥能量以及伺服系统的嗡鸣，从而发动突然的伏击。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Poison token",
+        "zh": "中毒指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Distend Dorsal Sac token",
+        "zh": "膨胀背部囊体指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Subterranean Ambush token",
+        "zh": "地底伏击指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Heightened Senses token",
+        "zh": "敏锐感官指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 0",
+        "zh": "隧道标识 0"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 1",
+        "zh": "隧道标识 1"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 2",
+        "zh": "隧道标识 2"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 3",
+        "zh": "隧道标识 3"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Tunnel marker 4",
+        "zh": "隧道标识 4"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "解析器备注: 武器 Scything talons rulesFallback=true",
+    "解析器备注: 武器 Scything talons rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}

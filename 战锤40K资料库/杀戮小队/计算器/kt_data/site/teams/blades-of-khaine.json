@@ -1,0 +1,1233 @@
+{
+  "schema_version": "kt-team/1",
+  "slug": "blades-of-khaine",
+  "source": "site",
+  "provenance": {
+    "url": "https://killteam.cn/lookup/team/blades-of-khaine",
+    "fetched": "2026-12-28",
+    "sha256_html": "0619e0819b7171a58c56db9eda8d8bdb77e259eec5cb4bb7c5547649d8c0cc34",
+    "html_bytes": 1417327,
+    "parser": "fetch_site.py/1"
+  },
+  "name": {
+    "en": "Blades of Khaine",
+    "zh": "凯恩之刃"
+  },
+  "faction": {
+    "en": "Craftworlds",
+    "zh": "方舟灵族"
+  },
+  "grandFaction": {
+    "en": "Aeldari",
+    "zh": "艾达灵族"
+  },
+  "season": "bheta-decima",
+  "classified": true,
+  "archetypes": [],
+  "operatives": [
+    {
+      "id": "blades-of-khaine:0",
+      "ordinal": 0,
+      "name": {
+        "en": "Dire Avenger Exarch",
+        "zh": "凶暴复仇者神官"
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "DIRE AVENGER",
+        "EXARCH"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken catapult",
+            "zh": "星镖枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": "星镖手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": "射程8\"，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Twin shuriken catapult",
+            "zh": "双联星镖枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Rending",
+            "zh": "无休，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Diresword",
+            "zh": "凶暴之剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+, Rending",
+            "zh": "致命5+，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Gun butts",
+            "zh": "枪托"
+          },
+          "kind": "melee",
+          "attacks": 3,
+          "hit": "4+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Defence Tactics",
+            "zh": "防御战术"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it’s shooting an enemy operative that does, this operative’s weapons have the Balanced weapon rule.",
+            "zh": "每当此特工争夺一个目标标识或你的一个任务标识时，或每当它射击一个也在争夺此类标识的敌方特工时，此特工的武器拥有平衡武器规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Exarch",
+            "zh": "神官"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot or two Fight actions during its activation.",
+            "zh": "此特工在其激活期间可以执行两次射击或两次近战行动。"
+          }
+        },
+        {
+          "name": {
+            "en": "Shimmershield",
+            "zh": "微光护盾"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever an operative is shooting a friendly BLADES OF KHAINE operative that’s visible to and within 2\" of this operative, ignore the Piercing weapon rule. This operative only has this rule if you select the shimmershield weapon option.",
+            "zh": "每当一名特工射击一名对此特工可见且在其2\"以内的己方凯恩之刃特工时，忽略穿刺武器规则。只有当你选择微光护盾武器选项时，此特工才拥有此规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:1",
+      "ordinal": 1,
+      "name": {
+        "en": "Dire Avenger Warrior",
+        "zh": "凶暴复仇者战士"
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "DIRE AVENGER",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken catapult",
+            "zh": "星镖枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Fists",
+            "zh": "双拳"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 4,
+          "damage_raw": "2/4",
+          "range_in": null,
+          "rules": [],
+          "rules_text": {
+            "en": "",
+            "zh": null
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Defence Tactics",
+            "zh": "防御战术"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it’s shooting an enemy operative that does, this operative’s weapons have the Balanced weapon rule.",
+            "zh": "每当此特工争夺一个目标标识或你的一个任务标识时，或每当它射击一个也在争夺此类标识的敌方特工时，此特工的武器拥有平衡武器规则。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:2",
+      "ordinal": 2,
+      "name": {
+        "en": "Howling Banshee Exarch",
+        "zh": "狂嚎女妖神官"
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "HOWLING BANSHEE",
+        "EXARCH"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": "星镖手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": "射程8\"，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Triskele (throw)",
+            "zh": "三刃飞镖（投掷）"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 2,
+          "dmg_crit": 3,
+          "damage_raw": "2/3",
+          "range_in": 8,
+          "rules": [
+            "Rending",
+            "Torrent 2\""
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending, Torrent 2\"",
+            "zh": "射程 8\"，撕裂，洪流 2\""
+          }
+        },
+        {
+          "name": {
+            "en": "Executioner",
+            "zh": "处刑长戟"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 7,
+          "damage_raw": "3/7",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Mirrorswords",
+            "zh": "镜像双剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Lethal 5+",
+            "zh": "无休，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Triskele (slice)",
+            "zh": "三刃飞镖（切割）"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Banshee Mask",
+            "zh": "女妖面具"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, worsen the Hit stat of the enemy operative’s melee weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当此特工近战时，使敌方特工的近战武器的命中属性恶化 1。此效果不与受创叠加。"
+          }
+        },
+        {
+          "name": {
+            "en": "Exarch",
+            "zh": "神官"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot or two Fight actions during its activation.",
+            "zh": "此特工在其激活期间可以执行两次射击或两次近战行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:3",
+      "ordinal": 3,
+      "name": {
+        "en": "Howling Banshee Warrior",
+        "zh": "狂嚎女妖战士"
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "HOWLING BANSHEE",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "4+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": "星镖手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": "射程8\"，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Power weapon",
+            "zh": "动力武器"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Lethal 5+",
+            "zh": "致命5+"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Banshee Mask",
+            "zh": "女妖面具"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative is fighting, worsen the Hit stat of the enemy operative’s melee weapons by 1. This isn’t cumulative with being injured.",
+            "zh": "每当此特工近战时，使敌方特工的近战武器的命中属性恶化 1。此效果不与受创叠加。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:4",
+      "ordinal": 4,
+      "name": {
+        "en": "Striking Scorpion Exarch",
+        "zh": "突击战蝎神官"
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "STRIKING SCORPION",
+        "EXARCH"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 9,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": "星镖手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": "射程8\"，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Twin shuriken pistols",
+            "zh": "双联星镖手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "4+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Ceaseless, Rending",
+            "zh": "射程 8\"，无休，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Biting blade",
+            "zh": "撕咬之刃"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 5,
+          "dmg_crit": 6,
+          "damage_raw": "5/6",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Scorpion's claw and chainsword",
+            "zh": "战蝎之爪和链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 6,
+          "damage_raw": "4/6",
+          "range_in": null,
+          "rules": [
+            "Brutal",
+            "Lethal 5+"
+          ],
+          "rules_text": {
+            "en": "Brutal, Lethal 5+",
+            "zh": "残暴，致命 5+"
+          }
+        },
+        {
+          "name": {
+            "en": "Twin chainswords",
+            "zh": "双持链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 5,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Ceaseless",
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Ceaseless, Rending",
+            "zh": "无休，撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Mandiblasters",
+            "zh": "战蝎激光"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 2 damage on the enemy operative in that sequence.",
+            "zh": "每当此特工执行近战行动时，在掷攻击骰步骤开始时，你可以使用此规则。若你如此做，对该序列中的敌方特工造成 2 点伤害。"
+          }
+        },
+        {
+          "name": {
+            "en": "Exarch",
+            "zh": "神官"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "This operative can perform two Shoot or two Fight actions during its activation.",
+            "zh": "此特工在其激活期间可以执行两次射击或两次近战行动。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blades-of-khaine:5",
+      "ordinal": 5,
+      "name": {
+        "en": "Striking Scorpion Warrior",
+        "zh": "突击战蝎战士"
+      },
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "STRIKING SCORPION",
+        "WARRIOR"
+      ],
+      "apl": 3,
+      "move_in": 7,
+      "save": "3+",
+      "wounds": 8,
+      "base": "⌀28mm",
+      "weapons": [
+        {
+          "name": {
+            "en": "Shuriken pistol",
+            "zh": "星镖手枪"
+          },
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 3,
+          "dmg_crit": 4,
+          "damage_raw": "3/4",
+          "range_in": 8,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Range 8\", Rending",
+            "zh": "射程8\"，撕裂"
+          }
+        },
+        {
+          "name": {
+            "en": "Chainsword",
+            "zh": "链锯剑"
+          },
+          "kind": "melee",
+          "attacks": 4,
+          "hit": "3+",
+          "dmg_normal": 4,
+          "dmg_crit": 5,
+          "damage_raw": "4/5",
+          "range_in": null,
+          "rules": [
+            "Rending"
+          ],
+          "rules_text": {
+            "en": "Rending",
+            "zh": "撕裂"
+          }
+        }
+      ],
+      "abilities": [
+        {
+          "name": {
+            "en": "Mandiblasters",
+            "zh": "战蝎激光"
+          },
+          "kind": "ability",
+          "ap_cost": null,
+          "text": {
+            "en": "Whenever this operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 2 damage on the enemy operative in that sequence.",
+            "zh": "每当此特工执行近战行动时，在掷攻击骰步骤开始时，你可以使用此规则。若你如此做，对该序列中的敌方特工造成 2 点伤害。"
+          }
+        }
+      ]
+    }
+  ],
+  "faction_rules": [
+    {
+      "name": {
+        "en": "Aspect Techniques",
+        "zh": "支派技艺"
+      },
+      "text": {
+        "en": "Aspect Warriors are trained in myriad killing techniques, parrying blows and acrobatic movements. These are as breathtaking to behold as they are lethal to their foes.\nEach ASPECT TECHNIQUE is in a category: Dire Avenger, Howling Banshee and Striking Scorpion. Each ASPECT TECHNIQUE can only be used with a friendly operative that has the matching Aspect keyword, and each will specify when it can be used and what its effects are. In addition:\n- You cannot use more than one ASPECT TECHNIQUE per activation or counteraction.\n- You cannot use each ASPECT TECHNIQUE more than once per turning point.\n- If every friendly BLADES OF KHAINE operative selected for deployment has the same Aspect keyword (e.g. STRIKING SCORPION), you cannot use each ASPECT TECHNIQUE more than twice per turning point (instead of once).",
+        "zh": "支派战士受训掌握无数杀戮技巧，包括招架攻击与灵巧的动作。这些技艺观之令人叹为观止，对敌人而言也同样致命。\n每种支派技艺都归属于一个类别：凶暴复仇者、狂嚎女妖和突击战蝎。每种支派技艺只能由具有相符支派关键词的己方特工使用，且每种技艺都会说明其使用时机与效果。此外：\n- 每次激活或反制行动中，你不能使用超过一种支派技艺。\n- 每个转折点中，每种支派技艺你都不能使用超过一次。\n- 若你选中部署的每名己方凯恩之刃特工都具有相同的支派关键词（例如突击战蝎），则每个转折点中，每种支派技艺你都不能使用超过两次（而非一次）。"
+      }
+    }
+  ],
+  "ploys": {
+    "strategy": [
+      {
+        "name": {
+          "en": "FOREWARNED",
+          "zh": "预警"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever an operative is shooting a ready friendly BLADES OF KHAINE operative, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+          "zh": "每当一名特工射击一名就绪的己方凯恩之刃特工时，你可以重掷任意数量结果相同的防御骰（例如结果均为2）。"
+        },
+        "fluff": {
+          "en": "Aspect Warriors go to battle armed with the foresight of their Craftworld’s seers.",
+          "zh": "支派战士携带着他们方舟世界先知的远见踏入战斗。"
+        }
+      },
+      {
+        "name": {
+          "en": "RUTHLESS POISE",
+          "zh": "无情冷静"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BLADES OF KHAINE operative is fighting a ready enemy operative, that friendly operative’s melee weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名凯恩之刃己方特工正在近战一名就绪的敌方特工时，该己方特工的近战武器拥有无休武器规则。"
+        },
+        "fluff": {
+          "en": "Centuries of combat experience coupled with lightning reactions and exceptional grace render Aspect Warriors utterly lethal.",
+          "zh": "数个世纪的战斗经验，加上闪电般的反应与非凡的优雅，使支派战士致命无比。"
+        }
+      },
+      {
+        "name": {
+          "en": "KHAINE'S VENGEANCE",
+          "zh": "凯恩的复仇"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Whenever a friendly BLADES OF KHAINE operative is shooting an expended enemy operative, that friendly operative’s ranged weapons have the Ceaseless weapon rule.",
+          "zh": "每当一名凯恩之刃己方特工正在射击一名处于待机状态的敌方特工时，该己方特工的远程武器拥有无休武器规则。"
+        },
+        "fluff": {
+          "en": "The Aspect Warriors draw upon the Bloody-Handed God’s merciless example to dispatch their foes.",
+          "zh": "支派战士以血手之神无情的榜样为鉴，消灭他们的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "DANCE OF DEATH",
+          "zh": "死亡之舞"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Select two friendly BLADES OF KHAINE operatives visible to and within 6\" of each other. Remove them both from the killzone and set them back up in each other’s previous locations (in other words, swap their positions).",
+          "zh": "选择两名彼此可见且相互距离在6\"以内的己方凯恩之刃特工。将二者从杀戮区移除，并将他们重新部署在彼此先前的位置（换言之，交换他们的位置）。"
+        },
+        "fluff": {
+          "en": "Lithe, acrobatic and utterly deadly, Aeldari Aspect Warriors exchange tactical positions with flawless grace.",
+          "zh": "艾达灵族支派战士轻盈、擅长特技且致命无比，以无懈可击的优雅互换战术位置。"
+        }
+      }
+    ],
+    "firefight": [
+      {
+        "name": {
+          "en": "BLADEWIND",
+          "zh": "刃风"
+        },
+        "cp_cost": "1",
+        "text": {
+          "en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation. During that activation, that operative can perform two Fight actions.",
+          "zh": "在一名己方凯恩之刃特工激活期间使用此交战计谋。在该激活期间，该特工可以执行两次近战行动。"
+        },
+        "fluff": {
+          "en": "Aspect Warriors strike with speed and precision, their shining blades scything through the foe in a storm of steel.",
+          "zh": "支派战士以速度与精准出击，他们闪耀的刀刃在钢铁风暴中横扫敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "STARFALL",
+          "zh": "星陨"
+        },
+        "cp_cost": "1",
+        "text": {
+          "en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation. During that activation, that operative can perform two Shoot actions.",
+          "zh": "在一名己方凯恩之刃特工激活期间使用此交战计谋。在该激活期间，该特工可以执行两次射击行动。"
+        },
+        "fluff": {
+          "en": "With punishing fusillades of accurate shuriken fire do the Aspect Warriors fell their enemies.",
+          "zh": "支派战士以毁灭性的精准星镖火力连续齐射，击倒他们的敌人。"
+        }
+      },
+      {
+        "name": {
+          "en": "FADING LIGHT",
+          "zh": "光芒消退"
+        },
+        "cp_cost": "1",
+        "text": {
+          "en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+          "zh": "在一名己方凯恩之刃特工激活期间，在其执行某次行动之前或之后，使用此交战计谋。在该激活期间，该特工可以少花1 AP执行后撤行动。"
+        },
+        "fluff": {
+          "en": "The Aspect Warrior slips away into darkness, leaving their foe striking at nothing but shadow.",
+          "zh": "该支派战士悄然溜入黑暗，只留下敌人对着一片阴影徒劳挥击。"
+        }
+      },
+      {
+        "name": {
+          "en": "CONTEMPT",
+          "zh": "蔑视"
+        },
+        "cp_cost": "1",
+        "text": {
+          "en": "Use this firefight ploy when a friendly BLADES OF KHAINE operative is retaliating or an enemy operative is shooting it, after your opponent rolls their attack dice, but before re-rolls. Until the end of the sequence, your opponent cannot re-roll their attack dice (if your opponent declared the use of any firefight ploys during that sequence that would allow them to re-roll, that ploy is cancelled and the CP spent on it is refunded).",
+          "zh": "当一名己方凯恩之刃特工正在进行反击，或一名敌方特工正在射击它时，在你的对手掷完其攻击骰之后、但在重掷之前，使用此交战计谋。直到该序列结束，你的对手不能重掷其攻击骰（如果你的对手在该序列中宣布使用了任何可让其重掷的交战计谋，则该计谋被取消，且花费在其上的CP被退还）。"
+        },
+        "fluff": {
+          "en": "The martial superiority of the Aeldari species is expressed by their Aspect Warriors, who dance through incoming fire and heavy strikes with contemptuous ease.",
+          "zh": "艾达灵族在武艺上的优越性由其支派战士彰显：他们以轻蔑的从容，在袭来的火力与重型打击中翩然起舞。"
+        }
+      }
+    ],
+    "strategic_asset": [
+      {
+        "name": {
+          "en": "THE SLICING HURRICANE",
+          "zh": "切刀飓风"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Reposition action. That operative can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Reposition action can be used after it does so). You must select its shuriken catapult, shuriken pistol or twin shuriken catapult for that Shoot action.",
+          "zh": "当一名己方凶暴复仇者特工正在执行转移行动时，使用此支派技艺。该特工可以在该行动期间执行射击行动（它必须在某个可以放置它的位置执行该射击，且它从该次转移行动中剩余的任意移动距离，均可在其完成射击后使用）。你必须为该次射击行动选择其星镖枪、星镖手枪或双联星镖枪。"
+        },
+        "fluff": {
+          "en": "Trained to embrace supreme tactical flexibility, Dire Avengers are capable of unleashing clouds of razor-sharp shuriken while moving to secure ground or slipping out of reach of the foe.",
+          "zh": "凶暴复仇者受训具备极致的战术灵活性，能够在移动占领阵地或抽身脱离敌人触及范围时，释放出大片锋利如剃刀的星镖。"
+        }
+      },
+      {
+        "name": {
+          "en": "DEATH OF A THOUSAND BLADES",
+          "zh": "千刃之死"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Shoot action and you select a shuriken catapult or twin shuriken catapult. Until the end of that action, that weapon has the Torrent 2\" weapon rule, but you cannot select more than one secondary target.",
+          "zh": "当一名己方凶暴复仇者特工正在执行射击行动，且你选择了星镖枪或双联星镖枪时，使用此支派技艺。直到该行动结束前，该武器具有洪流 2\" 武器规则，但你不能选择超过一个次要目标。"
+        },
+        "fluff": {
+          "en": "Dire Avengers can unleash great deluges of monomolecular shuriken from their weapons. These lethal volleys echo the Death of a Thousand Blades – the punishment that Khaine meted out upon traitors, cheats and others he deemed unworthy of a clean kill.",
+          "zh": "凶暴复仇者能够从他们的武器中倾泻出大片由单分子星镖组成的洪流。这些致命的齐射与千刃之死如出一辙——那是凯恩施加于叛徒、骗子以及其他被他认为不配死得痛快之人身上的惩罚。"
+        }
+      },
+      {
+        "name": {
+          "en": "VIGILANCE OF THE AVENGER",
+          "zh": "复仇者的守望"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Shoot action and you select a shuriken catapult or twin shuriken catapult. Until the end of that action, that weapon has the Lethal 5+ weapon rule.",
+          "zh": "当一名己方凶暴复仇者特工正在执行射击行动，且你选择了星镖枪或双联星镖枪时，使用此支派技艺。直到该行动结束前，该武器具有致命 5+ 武器规则。"
+        },
+        "fluff": {
+          "en": "The noble warrior who is tasked with punishing the unjust and the criminal must be ever vigilant. Their eyes must be keen and their aim must be true.",
+          "zh": "肩负惩罚不义之徒与罪犯之责的高贵战士，必须时刻保持警惕。他们的目光必须敏锐，瞄准必须精准。"
+        }
+      },
+      {
+        "name": {
+          "en": "UNSTINTING, IMMOVABLE",
+          "zh": "灵活且坚固"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when an operative is shooting a friendly DIRE AVENGER operative, and you’ve rolled two or more fails. You can discard one of them to retain the other as a normal success instead.",
+          "zh": "当一名特工射击一名己方凶暴复仇者特工时，若你掷出两个或更多失败结果，可使用此支派技艺。你可以丢弃其中一个，改为将另一个保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Dire Avengers wear armour fashioned from psycho-sensitive thermoplas scales that are reactive to impact. When suffering a blow, the armour stiffens to spread the energy across the wearer. On top of this flexible suit, these Aspect Warriors wear bone-like plates over the most vulnerable areas of their body.",
+          "zh": "凶暴复仇者穿着由对冲击有反应的精神感应热塑鳞片制成的盔甲。当遭受打击时，盔甲会变硬，将冲击能量分散到穿戴者全身。在这层灵活的护甲之上，这些支派战士还在身体最脆弱的部位覆盖着骨状甲板。"
+        }
+      },
+      {
+        "name": {
+          "en": "RAGING HEAT OF THE DYING FLAME",
+          "zh": "炽热亡火"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE during a friendly DIRE AVENGER operative’s activation. Until the start of that operative’s next activation, you can ignore any changes to its stats from being injured (including its weapons’ stats).",
+          "zh": "在己方凶暴复仇者特工激活期间，可使用此支派技艺。直到该特工的下次激活开始为止，你可以忽略其因受创而产生的任何属性变化（包括其武器的属性）。"
+        },
+        "fluff": {
+          "en": "The flames upon shrines of Asuryan possess a searing heat and never burn out, even if they dwindle. Thus does the Dire Avenger strive to imitate these flames, equally dangerous to the foe regardless of the injuries they sustain.",
+          "zh": "Asuryan 神殿上的火焰拥有灼热的高温，即使火势衰微也永不熄灭。因此，凶暴复仇者竭力效仿这些火焰——无论自身遭受何种创伤，对敌人而言都同样危险。"
+        }
+      },
+      {
+        "name": {
+          "en": "THE WOE",
+          "zh": "灾难"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE during a friendly HOWLING BANSHEE operative’s activation, after it’s performed the Charge action and incapacitated an enemy operative during the Fight action, and is no longer within control range of enemy operatives. That friendly operative can immediately perform a free Charge action using any remaining move distance it had from that first Charge action. That operative can perform two Charge actions during its activation to do so. The operative cannot have performed any other actions during this activation (but can do so after resolving this ASPECT TECHNIQUE).",
+          "zh": "在己方狂嚎女妖特工的激活期间，若其已执行冲锋行动，并在近战行动中使一名敌方特工残废，且不再位于敌方特工的控制范围内，可使用此支派技艺。该己方特工可以立即执行一次免费的冲锋行动，使用其第一次冲锋行动剩余的任意移动距离。为做到这一点，该特工在其激活期间可以执行两次冲锋行动。该特工在此次激活期间不得执行过任何其他行动（但可在结算此支派技艺后执行）。"
+        },
+        "fluff": {
+          "en": "Howling Banshees are woe given form. Emitting sonic screeches from their helms, they hurl themselves into the stunned foe, the lightning speed of their swordplay cutting through the enemy before a blow can be landed in return.",
+          "zh": "狂嚎女妖是具象化的灾祸。她们从头盔发出声波尖啸，猛冲向被尖啸震慑的敌人；剑术快如闪电，在对方来得及回击之前便将敌人斩倒。"
+        }
+      },
+      {
+        "name": {
+          "en": "RAIN OF TEARS",
+          "zh": "泪雨"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is fighting, after you strike with a critical success, if the enemy operative isn’t incapacitated. End that sequence (any remaining attack dice are discarded) and immediately perform a free Fall Back action up to 3\" with that operative (then the Fight action ends). That operative can do so even if it’s performed an action that prevents it from performing the Fall Back action.",
+          "zh": "当己方狂嚎女妖特工正在进行近战时，在你以关键成功出击后，若该敌方特工未残废，可使用此支派技艺。结束该序列（所有剩余的攻击骰均被丢弃），并立即让该特工执行一次免费的、最多 3\" 的后撤行动（随后近战行动结束）。即使该特工已执行过会阻止其执行后撤行动的行动，它仍可如此做。"
+        },
+        "fluff": {
+          "en": "Howling Banshees dive in and out of combat with infuriating speed and agility, making it almost impossible for those few who survive their most brutal attacks to strike in return.",
+          "zh": "狂嚎女妖以令人恼火的速度与敏捷冲入战团又抽身而出；那些在她们最残暴的攻击下幸存的极少数人，几乎不可能反过来出击。"
+        }
+      },
+      {
+        "name": {
+          "en": "ACROBATIC",
+          "zh": "特技"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative performs an action in which it moves. Until the end of the action, that operative: Can ignore all vertical distances whenever it drops and climbs. Can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move). Cannot move more than its Move stat if it’s the Charge action.",
+          "zh": "当一名己方狂嚎女妖特工执行包含移动的行动时，使用此支派技巧。直到该行动结束，该特工可以：每当下落或攀爬时，忽略所有垂直距离；穿过敌方特工，在其控制范围内移动，并在冲锋行动期间离开其控制范围（其仍须遵循该次移动的所有要求来结束此次移动）；若执行的是冲锋行动，则其移动距离不能超过其移动属性。"
+        },
+        "fluff": {
+          "en": "When Howling Banshees traverse the battlefield, little slows them down. With effortless grace they leap and flip over intervening obstacles, landing with peerless poise and balance to drive their blades into the foe.",
+          "zh": "狂嚎女妖穿越战场时，几乎没有什么能拖慢她们。她们以毫不费力的优雅身姿腾跃翻转，越过途中的阻碍物，以无与伦比的沉稳与平衡落地，随即将利刃刺入敌人体内。"
+        }
+      },
+      {
+        "name": {
+          "en": "SCREAM-THAT-STEALS",
+          "zh": "失能尖啸"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is fighting or retaliating, at the start of the Resolve Attack Dice step. You can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "zh": "当己方狂嚎女妖特工正在进行近战或反击时，在结算攻击骰步骤开始时，可使用此支派技艺。你可以在正常顺序之前结算自己的一个成功。若你这样做，该成功必须用于格挡。"
+        },
+        "fluff": {
+          "en": "Any hope the foe has of retaining the upper hand over a Howling Banshee is lost the moment the leaping Aspect Warrior activates their Banshee mask. Their senses overwhelmed, the enemy are all but helpless against the merciless melee attacks that follow.",
+          "zh": "敌人想要对一名狂嚎女妖保持上风的任何希望，都在那跃起的支派战士启动女妖面具的一刻化为泡影。敌人的感官被彻底淹没，面对随之而来的无情近战攻击几乎毫无还手之力。"
+        }
+      },
+      {
+        "name": {
+          "en": "SHRIEK-THAT-KILLS",
+          "zh": "杀戮尖叫"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is performing the Shoot action. Until the end of that action, that operative can use the following ranged weapon: NAME ATK HIT DMG Shriek-that-kills 5 3+ 1/2 WR Range 6\", Saturate, Seek Light, Stun, Torrent 1\"",
+          "zh": "当一名己方狂嚎女妖特工正在执行射击行动时，使用此支派技巧。直到该行动结束，该特工可以使用以下远程武器：名称 攻击 命中 伤害 杀戮尖叫 5 3+ 1/2 武器规则 射程 6\"，集中，追踪轻型，晕眩，洪流 1\""
+        },
+        "fluff": {
+          "en": "Those Howling Banshees who have learned how to focus their vocal chords correctly can emit a shriek so piercing and deafening that it can not only stun a foe, but liquefy their brain.",
+          "zh": "那些学会正确运用声带的狂嚎女妖，能够发出如此尖锐、震耳欲聋的尖啸，以至于不仅能令一名敌人晕眩，甚至能将其大脑液化。"
+        }
+      },
+      {
+        "name": {
+          "en": "PATIENT STALK, SUDDEN BLOW",
+          "zh": "耐心追踪，突然出手"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative that has a Conceal order performs the Reposition action. During that action, that operative can move within control range of enemy operatives (it cannot end the move there), and you can inflict D3+2 damage on one enemy operative it moved within control range of after it’s moved.",
+          "zh": "当一名拥有隐匿命令的己方突击战蝎特工执行转移行动时，可使用此支派技艺。在该行动期间，该特工可以在敌方特工的控制范围内移动（但不能在该处结束移动）；在该特工移动后，你可以对一名该特工曾进入其控制范围的敌方特工造成 D3+2 点伤害。"
+        },
+        "fluff": {
+          "en": "Carefully concealed in cover or in shadows, Striking Scorpions stalk their oblivious prey, manoeuvring around their targets in complete silence to select the optimum position to launch their killing strike.",
+          "zh": "突击战蝎谨慎地隐蔽在拥有掩护之处或阴影中，潜行接近浑然不觉的猎物，在完全寂静中绕行于目标周围，挑选发动致命出击的最佳位置。"
+        }
+      },
+      {
+        "name": {
+          "en": "STRIKE AND FADE",
+          "zh": "突击并消匿"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative incapacitates an enemy operative while fighting or retaliating, and is no longer within 3\" of enemy operatives. Change that friendly operative’s order to Conceal and it can immediately perform a free Dash action, even if it’s performed an action that prevents it from performing the Dash action.",
+          "zh": "当一名己方突击战蝎特工在近战或反击中使一名敌方特工残废，且不再位于任何敌方特工的 3\" 范围内时，可使用此支派技艺。将该己方特工的命令改为隐匿命令，它便可立即执行一次免费的冲刺行动，即使它已执行过会阻止其执行冲刺行动的行动。"
+        },
+        "fluff": {
+          "en": "Masters of the hit and run attack, Striking Scorpions withdraw from combat as suddenly as they strike, disappearing into shadow like murderous spirits.",
+          "zh": "突击战蝎精通打了就跑的袭扰，撤离战斗时与出击时同样突然，如同索命幽灵般消失在阴影之中。"
+        }
+      },
+      {
+        "name": {
+          "en": "SCORPION’S EYE",
+          "zh": "战蝎之眼"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative is performing the Shoot action and you select a shuriken pistol. Until the end of that action, that weapon has the Seek Light weapon rule.",
+          "zh": "当一名己方突击战蝎特工正在执行射击行动且你选择星镖手枪时，使用此支派技巧。直到该行动结束，该武器拥有追踪轻型武器规则。"
+        },
+        "fluff": {
+          "en": "A Striking Scorpion’s shuriken pistol has a viewfinder psychically linked to its bearer. With it, the Aspect Warrior can see through multiple spectra as well as swiftly identify friend from foe.",
+          "zh": "突击战蝎的星镖手枪配有与持有者灵能相连的观瞄器。借助它，这位支派战士能够透视多种光谱，并迅速分辨敌友。"
+        }
+      },
+      {
+        "name": {
+          "en": "MERCILESS STRIKES",
+          "zh": "无情突击"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative is fighting, the first time you strike with a critical success during that sequence. Until the end of that sequence, that operative’s melee weapon has the Shock weapon rule.",
+          "zh": "当一名己方突击战蝎特工进行近战，且你在该序列中首次以关键成功出击时，使用此支派技巧。直到该序列结束，该特工的近战武器拥有震荡武器规则。"
+        },
+        "fluff": {
+          "en": "When Striking Scorpions launch their assault, they attack with relentless ferocity, landing blow after blow to grant the enemy no moment or reprieve.",
+          "zh": "当突击战蝎发动攻势时，它们以无情的凶猛发起攻击，一击接一击，不给敌人任何喘息或暂歇之机。"
+        }
+      },
+      {
+        "name": {
+          "en": "ONE WITH THE GLOOM",
+          "zh": "伴影之裔"
+        },
+        "cp_cost": null,
+        "text": {
+          "en": "Use this ASPECT TECHNIQUE during a friendly STRIKING SCORPION operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "zh": "在一名己方突击战蝎特工激活期间使用此支派技巧。直到其下次激活开始，只要该特工拥有隐匿命令且拥有掩护，它就不能被选为有效目标，此效果在规则优先级上高于所有其他规则（例如追踪、制高点地形），但在2\"以内除外。"
+        },
+        "fluff": {
+          "en": "Years of strict training render Striking Scorpions capable of blending uncannily with the shadows, waiting for the perfect moment to attack their unsuspecting foes with terrifying accuracy.",
+          "zh": "多年的严格训练使突击战蝎能够不可思议地融入阴影，等待完美时机，以骇人的精准袭击毫无戒备的敌人。"
+        }
+      }
+    ]
+  },
+  "equipment": {
+    "faction": [
+      {
+        "name": {
+          "en": "RUNE OF PROPHECY",
+          "zh": "预知符文"
+        },
+        "text": {
+          "en": "Once per battle, after rolling off to decide initiative, you can add D3 to, or subtract D3 from, your result.",
+          "zh": "每场战斗一次，在掷骰决定先手权之后，你可以将D3加到你的结果上，或从中减去D3。"
+        },
+        "fluff": {
+          "en": "Affixed to an Aspect Warrior’s armour by a powerful seer, this warp-charged rune provides the bearer with a sliver of its creator’s prophetic vision.",
+          "zh": "这枚由强大先知附着于支派战士盔甲上的符文充满亚空间能量，为佩戴者提供其制作者预知幻象的一丝片段。"
+        }
+      },
+      {
+        "name": {
+          "en": "RUNE OF SHIELDING",
+          "zh": "守护符文"
+        },
+        "text": {
+          "en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly BLADES OF KHAINE operative, you can ignore that inflicted damage.",
+          "zh": "每场战斗一次，当一颗攻击骰对一名己方凯恩之刃特工造成普通伤害时，你可以忽略该次造成的伤害。"
+        },
+        "fluff": {
+          "en": "Shimmering with empyric energy, this rune flares brightly when it suffers impact from an enemy weapon, turning aside bullet, bolt or blade.",
+          "zh": "这枚符文闪烁着灵能能量，当遭到敌方武器撞击时便会炽亮闪耀，挡开子弹、爆弹或刀锋。"
+        }
+      },
+      {
+        "name": {
+          "en": "RUNE OF FORESIGHT",
+          "zh": "先见符文"
+        },
+        "text": {
+          "en": "When this equipment is revealed, roll one D3. In the Strategy phase of the turning point equal to the result, you gain 1 additional CP.",
+          "zh": "当此装备被揭示时，掷一个D3。在数值等于该结果的转折点的战略阶段，你获得1点额外CP。"
+        },
+        "fluff": {
+          "en": "The bearer foresees the battle to come, anticipating the movements of the foe and positioning their warriors with uncanny guile.",
+          "zh": "佩戴者预见即将到来的战斗，预判敌人的动向，并以不可思议的狡黠部署其战士。"
+        }
+      },
+      {
+        "name": {
+          "en": "WRAITHBONE TALISMAN",
+          "zh": "灵骨护符"
+        },
+        "text": {
+          "en": "Once per turning point, when a friendly BLADES OF KHAINE operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+          "zh": "每个转折点一次，当一名己方凯恩之刃特工正在射击、近战或反击时，若你掷出两个或更多失败，你可以丢弃其中一个，改为将另一个保留为普通成功。"
+        },
+        "fluff": {
+          "en": "Grown from living wraithbone material, this talisman lends the bearer strength and determination in the midst of battle.",
+          "zh": "这枚护符由活性灵骨材料生长而成，在战斗之中为佩戴者赋予力量与决心。"
+        }
+      }
+    ]
+  },
+  "tokens": [
+    {
+      "name": {
+        "en": "Wraithbone Talisman token",
+        "zh": "灵骨护符指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rune of Shielding token",
+        "zh": "守护符文指示物"
+      },
+      "text": null
+    },
+    {
+      "name": {
+        "en": "Rune of Prophecy token",
+        "zh": "预知符文指示物"
+      },
+      "text": null
+    }
+  ],
+  "faq": [],
+  "notes": [
+    "发现 strategic_asset 计谋 15 条（schema 外附加键）",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "解析器备注: 武器 Gun butts rulesFallback=true",
+    "解析器备注: 武器 Fists rulesFallback=true",
+    "页面无 FAQ 区块"
+  ]
+}
