@@ -81,7 +81,8 @@
         "limit": "每个转折点一次"
       },
       "timing": "执行射击动作时",
-      "notes": "标注STRATEGIC GAMBIT的战略诡计，不花CP。标记失能后可选新标记。近战与反击分支不建模。惩戒＝保留到暴成时1颗失败改按普通成功保留。"
+      "notes": "标注STRATEGIC GAMBIT的战略诡计，不花CP。标记失能后可选新标记。近战与反击分支不建模。惩戒＝保留到暴成时1颗失败改按普通成功保留。",
+      "duration": "turning_point"
     },
     {
       "id": "exaction-squad:guilt-reveals-itself",
@@ -124,7 +125,7 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "INVIOLATE JURISDICTION",
-        "name_zh": "不可侵犯的权威",
+        "name_zh": "不可侵犯管辖",
         "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/1"
       },
       "text_en": "Whenever an operative is shooting a friendly EXACTION SQUAD operative that’s within 2\" of an objective marker or an enemy operative, you can re-roll one of your defence dice.",
@@ -161,7 +162,7 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "TERMINAL DECREE",
-        "name_zh": "最终判决",
+        "name_zh": "终极判决",
         "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/3"
       },
       "text_en": "Whenever a friendly EXACTION SQUAD operative is shooting an enemy operative within 6\" of it, or whenever a friendly EXACTION SQUAD GUNNER operative is shooting, that friendly operative’s ranged weapons have the Balanced weapon rule.",
@@ -221,7 +222,7 @@
       "source": {
         "type": "firefight_ploy",
         "name_en": "LONG ARM OF THE EMPEROR'S LAW",
-        "name_zh": "帝皇律法的长臂",
+        "name_zh": "帝王律法之长臂",
         "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/0"
       },
       "text_en": "Use this firefight ploy when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a weapon with the Range x weapon rule (excluding frag or krak grenade). Until the end of that action, add 3\" to x.",
@@ -249,7 +250,7 @@
       "source": {
         "type": "firefight_ploy",
         "name_en": "EXACT PUNISHMENT",
-        "name_zh": "实行制裁",
+        "name_zh": "精准惩戒",
         "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/1"
       },
       "text_en": "Use this firefight ploy after an enemy operative shoots against or fights against a friendly EXACTION SQUAD operative within 6\" of it, and that friendly operative isn’t incapacitated as a result. That friendly operative can immediately perform either a free Shoot or a free Fight action, but you cannot select any other enemy operative as a valid target or to fight against during that action (note that secondary targets from the Blast weapon rule can still be targeted).",
@@ -277,7 +278,7 @@
       "source": {
         "type": "firefight_ploy",
         "name_en": "EXECUTION ORDER",
-        "name_zh": "处刑命令",
+        "name_zh": "执行令",
         "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/3"
       },
       "text_en": "Use this firefight ploy when an enemy operative performs a mission action (excluding Breach and Operate Hatch). Alternatively, use it at the end of the Firefight phase and select one enemy operative that controls an objective marker. In either case, the next time your opponent would activate that enemy operative, you can interrupt that activation and activate a ready friendly EXACTION SQUAD operative. If you do, during that activation, that friendly operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, that friendly operative’s activation is cancelled). After completing that friendly operative’s activation, continue that enemy operative’s activation (if possible). You cannot use this ploy again until that enemy operative is activated or incapacitated.",
@@ -305,7 +306,7 @@
       "source": {
         "type": "equipment",
         "name_en": "SPECIAL ISSUE SHELLS",
-        "name_zh": "特殊弹药",
+        "name_zh": "特制弹药",
         "anchor": "kt_data/site/teams/exaction-squad.json#/equipment/faction/3"
       },
       "text_en": "Up to twice per turning point, when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a combat shotgun, executioner shotgun, scoped shotpistol or shotpistol, you can use this rule. If you do, select one of the following weapon rules for that weapon to have until the end of that action: Saturate. Piercing 1, but only if the target has a Save stat of 3+ or better. Torrent 1\", but you cannot select more than one secondary target.",
@@ -371,7 +372,7 @@
       "choice": {
         "group": "equipment",
         "name": "special-issue-shells",
-        "prompt": "是否选派了〈特殊弹药〉？"
+        "prompt": "是否选派了〈特制弹药〉？"
       }
     },
     {
@@ -379,7 +380,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "Engendered Focus",
-        "name_zh": "专心致志",
+        "name_zh": "强化专注",
         "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/1/abilities/0"
       },
       "text_en": "You can ignore any changes to this operative’s stats (including its weapons’ stats, but excluding its Save stat).",
@@ -453,7 +454,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "APPREHEND",
-        "name_zh": "扣押",
+        "name_zh": "逮捕",
         "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/5/abilities/1"
       },
       "text_en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
@@ -483,7 +484,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "APPREHEND",
-        "name_zh": "扣押",
+        "name_zh": "逮捕",
         "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/5/abilities/1"
       },
       "text_en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
@@ -521,7 +522,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "Attack Pattern",
-        "name_zh": "攻击模式",
+        "name_zh": "攻击形态",
         "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/4/abilities/1"
       },
       "text_en": "STRATEGIC GAMBIT in the first turning point. Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle: Aggressive: Its melee weapons have the Relentless weapon rule. Swift: Add 2\" to its Move stat. Defensive: Improve its Save stat by 1.",

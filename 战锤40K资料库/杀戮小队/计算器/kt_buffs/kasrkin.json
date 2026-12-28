@@ -38,7 +38,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "AUSPEX SCAN",
-        "name_zh": "占卜仪扫描",
+        "name_zh": "全向扫描",
         "anchor": "kt_data/site/teams/kasrkin.json#/operatives/4/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever an enemy operative is within 8\" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that’s being scanned, that enemy operative cannot be obscured This operative cannot perform this action while within control range of an enemy operative.",
@@ -68,7 +68,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "AUSPEX SCAN",
-        "name_zh": "占卜仪扫描",
+        "name_zh": "全向扫描",
         "anchor": "kt_data/site/teams/kasrkin.json#/operatives/4/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever an enemy operative is within 8\" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that’s being scanned, that enemy operative cannot be obscured This operative cannot perform this action while within control range of an enemy operative.",
@@ -129,10 +129,16 @@
       "cost": {
         "cp": 0,
         "ap": 0,
-        "limit": "每个转折点一次"
+        "limit": "每个转折点一次（战略诡计，在战略阶段选定）"
       },
       "timing": "选择该熟练技巧后的射击时",
-      "notes": "用熟练技巧（战略诡计）选择，持续到下一战略阶段就绪步骤；战术指挥与精锐领袖可另授一项。严酷＝无暴成时1颗普成升暴。"
+      "notes": "熟练技巧（战略诡计）在战略阶段选定，持续到下一战略阶段就绪步骤，每转折点可重选；战术指挥与精锐领袖可另授一项（另授见 kasrkin:veteran-leadership）。严酷＝无暴成时1颗普成升暴。",
+      "duration": "turning_point",
+      "choice": {
+        "group": "skill_at_arms",
+        "name": "light-em-up",
+        "prompt": "本转折点的战略诡计'熟练技巧'选的是'开火射击'吗？"
+      }
     },
     {
       "id": "kasrkin:ice-in-your-veins",
@@ -167,17 +173,53 @@
       "cost": {
         "cp": 0,
         "ap": 0,
-        "limit": "每个转折点一次"
+        "limit": "每个转折点一次（战略诡计，在战略阶段选定）"
       },
       "timing": "被射击结算伤害时",
-      "notes": "近战与反击分支不建模。引擎按武器面板普伤≥3判定触发、每条射击序列只减一次，与原文该序列首次一致；若伤害被加成到3以上，引擎口径不触发，取面板口径。"
+      "notes": "熟练技巧（战略诡计）在战略阶段选定，持续到下一战略阶段就绪步骤，每转折点可重选；战术指挥与精锐领袖可另授一项（另授见 kasrkin:veteran-leadership）。近战与反击分支不建模。引擎按武器面板普伤≥3判定触发、每条射击序列只减一次，与原文该序列首次一致；若伤害被加成到3以上，引擎口径不触发，取面板口径。",
+      "duration": "turning_point",
+      "choice": {
+        "group": "skill_at_arms",
+        "name": "ice-in-your-veins",
+        "prompt": "本转折点的战略诡计'熟练技巧'选的是'血脉如冰'吗？"
+      }
+    },
+    {
+      "id": "kasrkin:veteran-leadership",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Veteran Leadership",
+        "name_zh": "精锐领袖",
+        "anchor": "kt_data/site/teams/kasrkin.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Whenever this operative is in the killzone and you use the SKILL AT ARMS STRATEGIC GAMBIT, you can select one additional SKILL AT ARMS but they cannot be the same.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "kasrkin:0"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "使用熟练技巧战略诡计选定技巧时",
+      "notes": "选择层：军士在杀戮区内时，使用熟练技巧战略诡计可同时点亮两条技巧（不能相同），与 kasrkin:light-em-up、kasrkin:ice-in-your-veins 互相配合；军士的战术指挥（TACTICAL COMMAND，0AP独特行动）也能给单个特工另授一条（见 not_for_shooting，替代用法为重放清场扫荡标记）。"
     },
     {
       "id": "kasrkin:elimination-pattern",
       "source": {
         "type": "strategy_ploy",
         "name_en": "ELIMINATION PATTERN",
-        "name_zh": "灭敌弹幕",
+        "name_zh": "处决模式",
         "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/0"
       },
       "text_en": "Whenever a friendly KASRKIN operative is shooting with a hot-shot weapon against an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER), that weapon has the Piercing Crits 1 weapon rule, or Piercing 1 instead if it’s a hot-shot volley gun.",
@@ -247,7 +289,7 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "ELIMINATION PATTERN",
-        "name_zh": "灭敌弹幕",
+        "name_zh": "处决模式",
         "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/0"
       },
       "text_en": "Whenever a friendly KASRKIN operative is shooting with a hot-shot weapon against an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER), that weapon has the Piercing Crits 1 weapon rule, or Piercing 1 instead if it’s a hot-shot volley gun.",
@@ -315,7 +357,7 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "ENGAGE FROM COVER",
-        "name_zh": "利用掩体",
+        "name_zh": "掩体接敌",
         "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/1"
       },
       "text_en": "Whenever an operative is shooting a friendly KASRKIN operative that’s in cover, you can re-roll one of your defence dice.",
@@ -351,7 +393,7 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "CLEARANCE SWEEP",
-        "name_zh": "肃清扫荡",
+        "name_zh": "清场扫荡",
         "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/2"
       },
       "text_en": "Place your Clearance Sweep marker in the killzone. Whenever a friendly KASRKIN operative within 5\" horizontally of that marker is shooting an operative also within 5\" horizontally of that marker, that friendly operative’s weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker.",
@@ -390,7 +432,7 @@
       "source": {
         "type": "firefight_ploy",
         "name_en": "SEIZE THE INITIATIVE",
-        "name_zh": "把握先机",
+        "name_zh": "抢占先机",
         "anchor": "kt_data/site/teams/kasrkin.json#/ploys/firefight/0"
       },
       "text_en": "Use this firefight ploy at the start of the Firefight phase. One friendly KASRKIN operative can immediately perform a 1AP action for free, but it cannot move during that action. You cannot use this ploy if you’re the player with initiative.",
@@ -418,7 +460,7 @@
       "source": {
         "type": "firefight_ploy",
         "name_en": "NEUTRALISE TARGET",
-        "name_zh": "消灭目标",
+        "name_zh": "压制目标",
         "anchor": "kt_data/site/teams/kasrkin.json#/ploys/firefight/1"
       },
       "text_en": "Use this firefight ploy after rolling your attack dice for a friendly KASRKIN operative, if it’s shooting an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER). You can re-roll any of your attack dice.",
@@ -471,7 +513,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "掷完攻击骰后",
-      "notes": "重掷任意攻击骰＝无情。两条件为或，都不成立则无效果；被扫描分支需侦察兵先执行占卜仪扫描。"
+      "notes": "重掷任意攻击骰＝无情。两条件为或，都不成立则无效果；被扫描分支需侦察兵先执行全向扫描。两读：原文'掷攻击骰后使用、每转折点一次'，严格读法只作用于一个射击序列（本登记维持）；旧手册的 35.1%／68.8% 是双射两发同享的读法。"
     },
     {
       "id": "kasrkin:cover-retreat",
@@ -561,7 +603,7 @@
       "source": {
         "type": "equipment",
         "name_en": "RELICS OF CADIA",
-        "name_zh": "卡迪亚圣物",
+        "name_zh": "卡迪亚遗物",
         "anchor": "kt_data/site/teams/kasrkin.json#/equipment/faction/1"
       },
       "text_en": "Once per turning point, when a friendly KASRKIN operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
@@ -597,7 +639,7 @@
       "source": {
         "type": "equipment",
         "name_en": "LONG-RANGE SCOPE",
-        "name_zh": "长距离瞄具",
+        "name_zh": "远程瞄具",
         "anchor": "kt_data/site/teams/kasrkin.json#/equipment/faction/2"
       },
       "text_en": "Whenever a friendly KASRKIN operative is shooting an operative more than 6\" from it, that friendly operative’s hot-shot weapons have the Saturate weapon rule.",
@@ -681,7 +723,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "Camo Cloak",
-        "name_zh": "迷彩斗篷",
+        "name_zh": "变色斗篷",
         "anchor": "kt_data/site/teams/kasrkin.json#/operatives/5/abilities/0"
       },
       "text_en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
@@ -722,11 +764,7 @@
     },
     {
       "name_en": "TACTICAL COMMAND",
-      "why": "只授予额外一项熟练技巧（选择层），本身不改射击数值"
-    },
-    {
-      "name_en": "Veteran Leadership",
-      "why": "只授予额外一项熟练技巧（选择层）"
+      "why": "只授予额外一项熟练技巧（选择层，0AP独特行动：持续到下一战略阶段就绪步骤、不能与已有的相同；替代用法为移除并重放清场扫荡标记），本身不改射击数值"
     },
     {
       "name_en": "Reconnoitre Killzone",
