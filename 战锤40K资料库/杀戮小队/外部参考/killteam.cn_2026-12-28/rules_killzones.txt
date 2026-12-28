@@ -1,0 +1,948 @@
+来源URL: https://killteam.cn/rules/killzones
+抓取日期: 2026-12-28
+抓取方式: curl 抓 HTML 后解析 Next.js RSC flight 载荷, 按文档顺序抽取 en/zh 双语正文
+
+[HEADING] KILLZONES
+[HEADING] 杀戮区
+[PARAGRAPH] Killzones provide an immersive experience and a tactically engaging battlefield for your operatives. There are specific killzones available on this page — simply use the game board and terrain features a killzone includes. You can also create your own killzone from the game boards and terrain features in your collection. Unless otherwise specified, a killzone game board is 30" x 22".
+[PARAGRAPH] 杀戮区为你的特工提供沉浸式体验和富有战术趣味的战场。本页提供了特定的杀戮区——只需使用某个杀戮区所包含的游戏板和地形模型即可。你也可以用自己收藏中的游戏板和地形模型创建自己的杀戮区。除非另有说明，杀戮区的游戏板尺寸为 30" x 22"。
+[PARAGRAPH] If you are new to Kill Team, select one killzone to start with. Then, as you become more experienced, you’ll soon relish the diverse gameplay that different killzones provide.
+[PARAGRAPH] 如果你是杀戮小队的新手，请选择一个杀戮区开始。之后，随着你变得越来越有经验，你很快会享受不同杀戮区带来的多样化游戏体验。
+[HEADING] Terrain and Movement
+[HEADING] 地形与移动
+[PARAGRAPH] Operatives cannot move through terrain — they must move around, climb over or drop/jump off it.
+[PARAGRAPH] 特工不能穿过地形——他们必须绕过、攀越，或从其上面跳落／跳跃离开。
+[HEADING] Climbing
+[HEADING] 攀爬
+[PARAGRAPH] An operative must be within 1" horizontally and 3" vertically of terrain that’s visible to them to climb it. Each climb is treated as a minimum of 2" vertically (e.g. a 1" distance is treated as 2").
+[PARAGRAPH] 特工与要攀爬的地形之间必须在水平方向 1" 以内、垂直方向 3" 以内，且该地形对特工可见。每次攀爬在垂直方向上至少按 2" 计算（例如 1" 的距离按 2" 计算）。
+[EN] Q:
+[ZH] 问：
+[EN] Does the additional movement cost to climb or move through Accessible terrain features count towards distance restrictions of rules (e.g. PLAGUE MARINE Lumbering Death)?
+[ZH] 攀爬或穿过可穿越地形模型所需的额外移动消耗，是否计入规则的距离限制（例如 PLAGUE MARINE 的 Lumbering Death）？
+[EN] A:
+[ZH] 答：
+[EN] Yes.
+[ZH] 是。
+[EN] Q:
+[ZH] 问：
+[EN] How does climbing and dropping work across different parts of terrain or different terrain features during one action?
+[ZH] 在一次行动期间，攀爬和跳落如何跨过地形的不同部分或不同的地形模型来进行？
+[EN] A:
+[ZH] 答：
+[EN] Total up the combined vertical distance during the action before rounding increments. For climbing, an operative can continue its climb so long as the next terrain is within 1" horizontally and 3" vertically. In example 1, the operative moves over two different terrain features and moves a total of 2½" vertically up before dropping 1" once. It can climb the second terrain feature without dropping, as it’s within 1" of it before it needs to drop from the first. In example 2, the operative climbs one section of the terrain feature 2" up, then continues its climb another 1½" vertically. The distance is only rounded up once, meaning the operative uses 4" of its movement allowance towards the vertical distance of the climb.
+[ZH] 在按增量取整之前，先将该行动期间的垂直距离合计起来。进行攀爬时，只要下一处地形位于水平方向 1" 以内、垂直方向 3" 以内，特工就可以继续攀爬。在示例 1 中，特工越过两处不同的地形模型，并在跳落 1" 一次之前，总共向上移动了 2½" 的垂直距离。它可以在不跳落的情况下攀上第二处地形模型，因为在它需要从第一处地形模型跳落之前，它已位于该地形模型 1" 范围内。在示例 2 中，特工攀爬某地形模型的一段，向上 2"，然后继续向上攀爬 1½" 的垂直距离。该距离只向上取整一次，这意味着特工为攀爬的垂直距离使用了其 4" 的移动力额度。
+[PARAGRAPH] Operatives must finish a move in a location they can be placed — they cannot finish midway through a climb, drop or jump. If this isn’t possible, they cannot begin the move.
+[PARAGRAPH] 特工必须在可以放置它们的位置结束移动——它们不能在攀爬、跳落或跳跃途中结束移动。如果无法做到这一点，它们就不能开始这次移动。
+[HEADING] Dropping
+[HEADING] 跳落
+[PARAGRAPH] Operatives drop down when they move off terrain or after they’ve jumped. Ignore 2" of vertical distance that they drop during each action. This means a vertical drop of 2" or less is ignored. If they drop multiple times during an action, only 2" total is ignored, not 2" from each drop.
+[PARAGRAPH] 特工在从地形上移动离开时或跳跃之后会跳落。忽略它们在每次行动期间跳落的 2" 垂直距离。这意味着 2" 或更少的垂直跳落会被忽略。如果它们在一次行动期间多次跳落，则总共只忽略 2"，而不是每次跳落各忽略 2"。
+[HEADING] Jumping
+[HEADING] 跳跃
+[PARAGRAPH] Operatives can jump from Vantage terrain higher than 2" from the killzone floor when they move off it. You can move them up to 4" horizontally from the edge when they jump, done like any other move except in one straight-line increment. The operative must then drop or climb from there.
+[PARAGRAPH] 当特工从距杀戮区地面高于 2" 的制高点地形上移动离开时，它可以跳跃。当它们跳跃时，你可以让它们从边缘起水平移动至多 4"，这和其他任何移动一样，只是以一次直线增量完成。随后该特工必须从那里跳落或攀爬。
+[PARAGRAPH] When jumping from Vantage terrain, if there is a terrain part such as a rampart at the edge the operative would jump from, the operative must climb it first then jump from the highest point it must climb over. When jumping to a terrain feature, you can ignore its height difference of 1" or less, including its rampart (if any). However, when jumping from a terrain feature, if it has a rampart, you must climb it first.
+[PARAGRAPH] 当从制高点地形跳跃离开时，如果特工将要跳下的边缘处有护墙之类的地形部件，该特工必须先攀爬它，然后从它必须攀越的最高点跳跃。当跳跃到一处地形模型时，你可以忽略其 1" 或更小的高度差，包括其护墙（若有）。然而，当从一处地形模型跳跃离开时，如果它有护墙，你必须先攀爬它。
+[PARAGRAPH] Jumping means operatives can move across gaps in terrain up to 4" wide, and can jump up to 4" over things lower than them.
+[PARAGRAPH] 跳跃意味着特工可以跨过地形中宽至多 4" 的间隙，并且可以跃过比他们低的物体，距离至多 4"。
+[PARAGRAPH] The operative moves up 4" until it’s above the highest point it must climb over. It moves across 2" until its base is fully past the rampart, then drops down for 0" (as the drop is less than 2").
+[PARAGRAPH] 该特工向上移动 4"，直到它高于其必须攀越的最高点。它横向移动 2"，直到它的底座完全越过壁垒，然后向下跳落 0"（因为落差小于 2"）。
+[PARAGRAPH] Remember that increments are rounded up, so if the operative moves 3.5", this is treated as 4".
+[PARAGRAPH] 请记住，增量会向上取整，因此如果该特工移动 3.5"，这会被视为 4"。
+[PARAGRAPH] The operative moves across 2" until it’s fully off the ledge, then drops down for 2" (a 4" distance, but the first 2" is ignored). The operative could also jump off the terrain, moving 4" from one edge before it drops down.
+[PARAGRAPH] 该特工横向移动 2"，直到它完全离开台沿，然后向下跳落 2"（距离为 4"，但前 2" 被忽略）。该特工也可以从地形上跳离，从一条边缘起移动 4"，然后再向下跳落。
+[PARAGRAPH] The operative moves up for 2" (a 1" distance, but treated as the minimum 2") until it’s above the highest point it must climb over. It moves across 3" until its base is fully past the terrain feature, then drops down for 0" (as the drop is less than 2").
+[PARAGRAPH] 该特工向上移动 2"（距离为 1"，但按最低 2" 处理），直到它高于其必须攀越的最高点。它横向移动 3"，直到它的底座完全越过该地形模型，然后向下跳落 0"（因为落差小于 2"）。
+[HEADING] Terrain Types
+[HEADING] 地形类型
+[PARAGRAPH] A terrain feature is composed of different parts, each of which is a type of terrain (one part can be more than one type). If you are using a terrain feature from a specific killzone, the type of each part of that terrain feature will be specified. If you are using a terrain feature from a killzone of your own creation, you must specify the type of each part of that terrain feature before the battle. The most common types of terrain are below, but some killzones have their own types.
+[PARAGRAPH] 地形模型由不同的部分组成，每个部分都是一种地形（同一个部分可以属于一种以上的类型）。如果你使用的是特定杀戮区中的地形模型，则该地形模型每个部分的类型都会被指明。如果你使用的是你自己创造的杀戮区中的地形模型，则你必须在战斗前指明该地形模型每个部分的类型。最常见的地形类型列于下文，但一些杀戮区有它们自己的类型。
+[PARAGRAPH] Always view terrain features in parts, rather than as one large terrain feature where everything is the same. For example, if a rule says ignore Light terrain, only ignore the parts of a terrain feature that are the Light type, not the whole terrain feature.
+[PARAGRAPH] 始终把地形模型看作由各个部分组成，而不是把它当作各部分全都相同的一整块地形模型。例如，如果一项规则说要忽略轻型地形，只忽略该地形模型中属于轻型类型的部分，而不是整个地形模型。
+[HEADING] Heavy
+[HEADING] 重型
+[PARAGRAPH] Larger terrain is Heavy. It can obscure operatives.
+[PARAGRAPH] 较大的地形是重型。它可以遮挡特工。
+[PARAGRAPH] It’s good to have a mixture of Light and Heavy terrain in your killzone, as some other rules interact with each type differently.
+[PARAGRAPH] 在你的杀戮区中同时混有轻型地形与重型地形是好事，因为某些其他规则会以不同方式与每种类型互动。
+[HEADING] Light
+[HEADING] 轻型
+[PARAGRAPH] Smaller terrain is Light. It doesn’t have any additional rules, but other rules interact with it differently (e.g. Vantage terrain).
+[PARAGRAPH] 较小的地形是轻型。它没有任何额外规则，但其他规则会以不同方式与它互动（例如制高点地形）。
+[HEADING] Blocking
+[HEADING] 封闭
+[PARAGRAPH] Blocking terrain is usually attributed to gaps between or underneath a terrain feature. Visibility cannot be drawn through such gaps, and for the purposes of cover and obscured, the gaps are intervening like the terrain around it.
+[PARAGRAPH] 封闭地形通常指地形模型之间或其下方的间隙。无法透过此类间隙绘制视野，并且就掩护和遮挡而言，这些间隙与其周围的地形一样构成阻碍。
+[PARAGRAPH] Technically, Blocking terrain isn’t actually physical terrain, but rather the gaps operatives shouldn’t be able to see through.
+[PARAGRAPH] 严格来说，封闭地形实际上并不是实体地形，而是特工不应能看穿的间隙。
+[PARAGRAPH] Blocking terrain is rare, but it exists for the necessary instances.
+[PARAGRAPH] 封闭地形很少见，但它会为必要的场合而存在。
+[HEADING] Vantage
+[HEADING] 制高点
+[PARAGRAPH] Vantage terrain is the upper levels of the killzone — areas operatives can be placed upon above the game board. If terrain is not Vantage terrain, then operatives can move over it, but they cannot finish a move or be set up on it. Vantage terrain is also Light terrain. Vantage terrain has the following main features.
+[PARAGRAPH] 制高点地形是杀戮区的上层区域——即游戏版图之上可以放置特工的区域。如果地形不是制高点地形，那么特工可以越过它移动，但不能在其上结束移动或在其上设置。制高点地形也是轻型地形。制高点地形具有以下主要特征。
+[PARAGRAPH] Firstly, whenever an operative on Vantage terrain is shooting an operative that has an Engage order, its ranged weapon has the Accurate 1 weapon rule if the target operative is at least 2" lower than it, or Accurate 2 if the target operative is at least 4" lower than it.
+[PARAGRAPH] 首先，每当一名位于制高点地形上的特工射击一名拥有交战命令的特工时，如果目标特工比它低至少 2"，则其远程武器拥有 Accurate 1 武器规则；如果目标特工比它低至少 4"，则拥有 Accurate 2 武器规则。
+[PARAGRAPH] Secondly, whenever you are selecting a valid target for an operative on Vantage terrain, operatives at least 2" lower than that operative with a Conceal order cannot use Light terrain for cover. Whilst this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save, and the defender can retain it as a critical success instead, or retain one additional cover save.
+[PARAGRAPH] 其次，每当你为一名位于制高点地形上的特工选择有效目标时，比该特工低至少 2" 且拥有隐匿命令的特工不能利用轻型地形获得掩护。虽然这可能使此类特工能被选为目标（前提是他们可见），但这并不会移除他们的掩护豁免，而防御方可以改为将其保留为关键成功，或额外保留一个掩护豁免。
+[PARAGRAPH] Thirdly, for the purposes of obscured, ignore Heavy terrain connected to Vantage terrain the active operative or the intended target is on.
+[PARAGRAPH] 第三，就遮挡而言，忽略与活跃特工或预定目标所在的制高点地形相连的重型地形。
+[PARAGRAPH] Fourthly, for the purposes of cover and intervening, when targeting an operative on Vantage terrain from below, if a rampart that’s above the targeting line is within the target’s control range, it’s intervening.
+[PARAGRAPH] 第四，就掩护和阻碍而言，当从下方瞄准一名位于制高点地形上的特工时，如果一段高于瞄准线的壁垒处于目标的控制范围内，它便构成阻碍。
+[PARAGRAPH] As Vantage terrain is also Light, an operative on Vantage terrain will often be in cover from operatives lower than them — imagine them crouching down to gain a cover save or avoid being a valid target.
+[PARAGRAPH] 由于制高点地形也是轻型地形，位于制高点地形上的特工常常会对低于他们的特工拥有掩护——想象他们蹲下身子，以获得掩护豁免或避免成为有效目标。
+[PARAGRAPH] An operative on Vantage terrain can target an operative with a Conceal order that’s 2" lower than them and only in cover from Light terrain.
+[PARAGRAPH] 位于制高点地形上的特工可以瞄准一名比它低 2"、拥有隐匿命令且仅因轻型地形而拥有掩护的特工。
+[PARAGRAPH] If an operative is obstructed from moving across Vantage terrain by enemy operatives or other terrain features, it can move around these obstructions (without dropping off) so long as part of its base is always on the Vantage terrain.
+[PARAGRAPH] 如果一名特工在横向移动穿过制高点地形时受到敌方特工或其他地形模型的阻挡，只要其底座始终有一部分位于制高点地形上，它就可以绕过这些障碍物移动（而不用跳落）。
+[PARAGRAPH] In example 1, the targeting lines pass through the Heavy terrain. However, it’s not within the target’s control range as it’s not visible, so the target is in Light cover from the Vantage and rampart.
+[PARAGRAPH] 在示例 1 中，瞄准线穿过了重型地形。然而，它不在目标的控制范围内，因为它不可见，所以目标因制高点与壁垒而拥有轻型掩护。
+[PARAGRAPH] In example 2, the Heavy terrain rampart is both above the targeting line and within the target’s control range, so it is treated as intervening, meaning the target is in Heavy cover.
+[PARAGRAPH] 在示例 2 中，重型地形城墙既高于瞄准线，又位于目标的控制范围内，因此它被视为阻碍，这意味着目标处于重型掩护中。
+[PARAGRAPH] Operative B has a Conceal order and is in cover from Light terrain, so it wouldn’t normally be a valid target for operative A. However, as operative A is on Vantage terrain and at least 2" higher than it, operative B is a valid target, but it gets an improved cover save.
+[PARAGRAPH] 特工 B 拥有隐匿命令，并因轻型地形而拥有掩护，因此通常不会是特工 A 的有效目标。然而，由于特工 A 位于制高点地形上，且比它至少高 2"，特工 B 是有效目标，但它获得改善的掩护豁免。
+[EN] Q:
+[ZH] 问：
+[EN] If my operative is on Vantage terrain and shooting with a weapon with the Seek Light weapon rule against an operative in cover from Light terrain, can I elect to only use the Seek weapon rule, denying the improved cover saves from the Vantage terrain rule?
+[ZH] 如果我的特工位于制高点地形上，并使用具有追踪轻型武器规则的武器，对一名因轻型地形而拥有掩护的特工进行射击，我能否选择只使用追踪武器规则，从而放弃来自制高点地形规则的改善掩护豁免？
+[EN] A:
+[ZH] 答：
+[EN] Yes.
+[ZH] 是。
+[EN] Q:
+[ZH] 问：
+[EN] In the third main feature of Vantage terrain, for the purposes of obscured, what does ‘ Heavy terrain connected to Vantage terrain’ mean?
+[ZH] 在制高点地形的第三个主要特性中，就遮挡而言，‘与制高点地形相连的重型地形’是什么意思？
+[EN] A:
+[ZH] 答：
+[EN] ‘Connected’ here refers to any part of the same terrain feature.
+[ZH] 这里的‘相连’是指同一地形模型的任何部分。
+[EN] Q:
+[ZH] 问：
+[EN] There are secondary targets of a Shoot action as a result of the Blast weapon rule. The primary target had a Conceal order and was in cover from Light terrain, but was selected as a valid target as a result of the Vantage terrain rule so it received an improved cover save. Does each secondary target receive an improved cover save too?
+[ZH] 由于爆炸武器规则，一次射击行动会产生次要目标。主要目标拥有隐匿命令，并因轻型地形而拥有掩护，但由于制高点地形规则，它被选为有效目标，因此获得了改善的掩护豁免。每个次要目标是否也会获得改善的掩护豁免？
+[EN] A:
+[ZH] 答：
+[EN] Yes.
+[ZH] 是。
+[HEADING] Accessible
+[HEADING] 可穿越
+[PARAGRAPH] Operatives can move through Accessible terrain (this takes precedence over Bases, and Terrain and Movement), but it counts as an additional 1" to do so. Only the centre of an operative’s base needs to move through Accessible terrain, so base sizes are irrelevant.
+[PARAGRAPH] 特工可以穿过可穿越地形（在规则优先级上，这高于底座以及地形与移动），但这样做要额外计入 1"。只有特工底座的中央需要穿过可穿越地形，因此底座尺寸无关紧要。
+[PARAGRAPH] It’s particularly important to identify Insignificant and Exposed terrain before the battle, to prevent misunderstandings later on.
+[PARAGRAPH] 在战斗开始前辨认出不重要与暴露地形尤为重要，以避免之后产生误解。
+[HEADING] Insignificant
+[HEADING] 不重要
+[PARAGRAPH] Insignificant terrain is usually very small. For the purposes of climbing and dropping, ignore it.
+[PARAGRAPH] 不重要地形通常非常小。就攀爬和跳落而言，忽略它。
+[PARAGRAPH] An operative can move over and across Insignificant terrain without going up and down.
+[PARAGRAPH] 特工可以越过并穿过不重要地形，而无需上升和下降。
+[HEADING] Exposed
+[HEADING] 暴露
+[PARAGRAPH] Exposed terrain is usually very small, or terrain with large gaps that operatives shouldn’t be able to take cover behind. For the purposes of cover and obscured, it’s never intervening.
+[PARAGRAPH] 暴露地形通常非常小，或者是带有大型缺口、特工不应能在其后取得掩护的地形。就掩护和遮挡而言，它从来都不是阻碍。
+[HEADING] Ceiling
+[HEADING] 天花板
+[PARAGRAPH] Operatives with a round base of 50mm or less, or an oval base of 60x35mm, can move underneath Ceiling terrain regardless of the operative’s height (this takes precedence over Terrain and Movement). The operative must still finish the action in a location it can be placed.
+[PARAGRAPH] 圆形底座为 50mm 或更小，或椭圆形底座为 60x35mm 的特工，无论该特工的高度如何，都可以在天花板地形下方移动（在规则优先级上，这高于地形与移动）。该特工仍必须在可以将其放置的位置结束该行动。
+[HEADING] KILLZONE: VOLKUS
+[HEADING] 杀戮区：沃库斯
+[PARAGRAPH] Killzone: Volkus has 2x strongholds, 2x large ruins, 2x small ruins, 2x heavy rubble and 3x light rubble.
+[PARAGRAPH] 杀戮区：沃库斯有 2x 座堡垒、2x 座大型废墟、2x 座小型废墟、2x 处重型瓦砾和 3x 处轻型瓦砾。
+[EN] Q:
+[ZH] 问：
+[EN] In Killzone: Volkus, if an operative is on the fire step of a stronghold, should the rest of the stronghold terrain feature be ignored for the purposes of determining if that operative or its target is obscured?
+[ZH] 在杀戮区：沃库斯中，如果一名特工位于堡垒的射击踏台上，那么在判定该特工或其目标是否被遮挡时，是否应忽略该堡垒地形模型的其余部分？
+[EN] A:
+[ZH] 答：
+[EN] No.
+[ZH] 否。
+[HEADING] Stronghold
+[HEADING] 堡垒
+[EN] A The upper level(s) of a stronghold terrain feature is Ceiling and Vantage terrain.
+[ZH] A 堡垒地形模型的上层（一层或多层）是天花板与制高点地形。
+[EN] B The door is Accessible and Heavy terrain.
+[ZH] B 这扇门是可穿越的重型地形。
+[EN] C The fire steps are Vantage, Insignificant and Exposed terrain.
+[ZH] C 射击踏台是制高点地形、不重要地形和暴露地形。
+[EN] D The broken vent and all gaps in the floors of the upper levels are Blocking terrain.
+[ZH] D 破损的通风口以及上层地板上的所有缺口都是封闭地形。
+[EN] E The three barrel containers on Stronghold A are Blocking and Heavy terrain.
+[ZH] E 位于堡垒 A 上的三个桶状容器是封闭且重型的地形。
+[EN] F The small broken ramparts on the edge of the Vantage terrain of Stronghold A are Insignificant and Exposed terrain.
+[ZH] F 堡垒 A 的制高点地形边缘的小型破损城墙是不重要且暴露的地形。
+[EN] G The gap on the lower Vantage terrain of Stronghold B is Accessible terrain.
+[ZH] G 堡垒 B 的下层制高点地形上的缺口是可穿越地形。
+[EN] H You cannot have more than one friendly operative on the highest upper level of Stronghold B at once, and that operative must be placed on one side or the other of that level, it cannot be placed in the middle (this means an enemy operative cannot be prevented from moving onto or being set up on the other side). If an operative’s base is too big to be placed there, it must move (or be set up) on as far as possible (otherwise it cannot complete that move), then place it to one side instead and treat it as being there. Hold it as far on that level as possible when it matters for checking other rules (e.g. control range, visibility, distance to other operatives, etc.). This takes precedence over the rules for bases and being in a location it can be placed.
+[ZH] H 你不能同时在堡垒 B 的最高上层拥有超过一名己方特工，并且该特工必须被放置在该层的一侧或另一侧，不能放在中间（这意味着不能阻止一名敌方特工移动到另一侧或在另一侧设置）。如果一名特工的底座太大而无法放置在该处，则它必须尽可能远地移动（或被设置）到该层上（否则它无法完成该次移动），然后改为将其放置在一侧，并视为它位于该处。当检查其他规则（例如控制范围、视野、到其他特工的距离等）时，若位置有影响，应将其保持在该层上尽可能远的位置。在规则优先级上，这高于关于底座以及位于可将其放置的位置的规则。
+[EN] All other parts of it are Heavy terrain.
+[ZH] 它的其余所有部分都是重型地形。
+[EN] For the purposes of control range, ignore the door and parts of this terrain feature less than 2" high when determining visibility.
+[ZH] 就控制范围而言，在确定视野时，忽略门以及此地形模型中高度不足 2" 的部分。
+[PARAGRAPH] KILLZONE: VOLKUS
+[PARAGRAPH] 杀戮区：沃库斯
+[PARAGRAPH] STRONGHOLD A
+[PARAGRAPH] 堡垒 A
+[PARAGRAPH] KILLZONE: VOLKUS
+[PARAGRAPH] 杀戮区：沃库斯
+[PARAGRAPH] STRONGHOLD B
+[PARAGRAPH] 堡垒 B
+[HEADING] Large Ruin
+[HEADING] 大型废墟
+[EN] A The upper level of a large ruin terrain feature is Ceiling and Vantage terrain. For the purposes of intervening and targeting lines, treat this level as the same height as the first upper level of a stronghold terrain feature.
+[ZH] A 大型废墟地形模型的上层是天花板与制高点地形。就阻碍和瞄准线而言，应将此层视为与堡垒地形模型的第一个上层高度相同。
+[EN] B The upper rampart is Light terrain.
+[ZH] B 上层城墙是轻型地形。
+[EN] C The door is Accessible and Heavy terrain. For the purposes of control range, ignore the door when determining visibility.
+[ZH] C 这扇门是可穿越的重型地形。就控制范围而言，在确定视野时忽略这扇门。
+[EN] D The door’s viewpoint is Blocking terrain.
+[ZH] D 这扇门的视点属于封闭地形。
+[EN] E Unbroken windows are Barred and Heavy terrain. Barred terrain: Visibility cannot be drawn through this terrain unless the operative or what they’re trying to see is horizontally within 1" of it.
+[ZH] E 未破损的窗户属于受阻地形与重型地形。受阻地形：除非特工或它试图看见的东西在水平方向上位于其 1" 以内，否则视野不能穿过此地形。
+[EN] All other parts of it are Heavy terrain.
+[ZH] 它的其余所有部分都是重型地形。
+[HEADING] Small Ruin
+[HEADING] 小型废墟
+[EN] This is Heavy terrain.
+[ZH] 这是重型地形。
+[HEADING] Heavy Rubble
+[HEADING] 重型瓦砾
+[EN] This is Heavy terrain.
+[ZH] 这是重型地形。
+[HEADING] Light Rubble
+[HEADING] 轻型瓦砾
+[EN] This is Light terrain.
+[ZH] 这是轻型地形。
+[HEADING] COMPOUND SIEGE
+[HEADING] 复合围城
+[PARAGRAPH] Killzone Upgrade: Compound Siege has 6x stockades, 2x bunkers and 6x fire steps; their rules are found over the following pages. This killzone is an upgrade to Killzone: Volkus (Kill Team Core Book).
+[PARAGRAPH] 杀戮区升级：复合围城拥有 6x 栅墙、2x 碉堡和 6x 射击踏台；它们的规则见后续页面。此杀戮区是《杀戮区：沃库斯》（《杀戮小队核心规则书》）的升级。
+[HEADING] Stockade
+[HEADING] 栅墙
+[PARAGRAPH] A stockade terrain feature has a breach point that has two statuses: closed and open. Its terrain types depend upon that status. A stockade’s breach point begins the battle closed, and can be opened during the battle (at which point it cannot be closed again).
+[PARAGRAPH] 栅墙地形模型有一个突破点，该突破点有两种状态：关闭和打开。其地形类型取决于该状态。栅墙的突破点在战斗开始时处于关闭状态，并可在战斗期间被打开（此时便无法再次关闭）。
+[PARAGRAPH] Closed
+[PARAGRAPH] 关闭
+[PARAGRAPH] While a stockade’s breach point is closed:
+[PARAGRAPH] 当栅墙的突破点处于关闭状态时：
+[EN] The removable part of the stockade must be attached.
+[ZH] 栅墙的可拆卸部分必须安装就位。
+[EN] The whole stockade is Heavy terrain.
+[ZH] 整座栅墙都是重型地形。
+[PARAGRAPH] Operatives can perform the Open Stockade Door action at this stockade.
+[PARAGRAPH] 特工可以在此栅墙执行打开栅墙门行动。
+[PARAGRAPH] Open
+[PARAGRAPH] 打开
+[PARAGRAPH] While a stockade’s breach point is open:
+[PARAGRAPH] 当栅墙的突破点为打开状态时：
+[EN] The removable part of the stockade must be removed from the killzone.
+[ZH] 栅墙的可拆卸部分必须被移出杀戮区。
+[EN] Its breach point is Accessible, Insignificant and Exposed terrain.
+[ZH] 其突破点属于可穿越、不重要且暴露的地形。
+[EN] The rest of the stockade is Heavy terrain.
+[ZH] 栅墙的其余部分是重型地形。
+[HEADING] Bunker
+[HEADING] 碉堡
+[PARAGRAPH] A bunker terrain feature is Heavy terrain. While an operative is on the inside of a bunker that’s within its control range, it can perform the Guard action, but you can only interrupt an enemy operative when that enemy operative is on the outside of this bunker, and when you do, that friendly operative can only shoot against or fight against an enemy operative on the outside.
+[PARAGRAPH] 碉堡地形模型是重型地形。当特工位于一座在其控制范围内的碉堡内部时，它可以执行戒备行动；但你只有在敌方特工位于此碉堡外部时，才能打断该敌方特工；而当你这样做时，该己方特工只能对位于外部的敌方特工进行射击或近战。
+[PARAGRAPH] If small gaps accidentally develop between bunkers and stockades, or the strongholds they should be connected to, treat these gaps as Blocking terrain.
+[PARAGRAPH] 如果碉堡和栅墙之间，或它们本应连接的堡垒之间意外出现小缝隙，请将这些缝隙视为封闭地形。
+[HEADING] Fire Step
+[HEADING] 射击踏台
+[PARAGRAPH] A fire step is Vantage, Insignificant and Exposed terrain.
+[PARAGRAPH] 射击踏台是制高点、不重要且暴露的地形。
+[HEADING] Fortified Position
+[HEADING] 加固阵地
+[PARAGRAPH] Bunker and stockade terrain features create a fortified position that makes it harder for operatives to attack those on the other side of them.
+[PARAGRAPH] 碉堡和栅墙地形模型会形成加固阵地，使特工更难攻击位于它们另一侧的目标。
+[HEADING] Visibility
+[HEADING] 视野
+[EN] Visibility cannot be drawn over Heavy terrain of a bunker or stockade terrain feature unless the operative, or what they’re trying to see, is at least 2" higher than the bottom of that bunker or stockade (for an operative, remember to measure from its base). Note this has no effect when drawing visibility through an open breach point or window.
+[ZH] 绘制视野时，不能越过碉堡或栅墙地形模型的重型地形，除非特工或它试图看见的东西至少比该碉堡或栅墙的底部高 2"（对于特工，请记得从其底座测量）。注意，当透过打开的突破点或窗户绘制视野时，这没有效果。
+[EN] Visibility cannot be drawn through the windows of a bunker or stockade terrain feature unless the operative or what they’re trying to see is horizontally within 1" of that window.
+[ZH] 视野不能穿过碉堡或栅墙地形模型的窗户，除非特工或它试图看见的东西在水平方向上位于该窗户 1" 以内。
+[PARAGRAPH] Operative B cannot see Operative A over the stockade terrain feature (and there’s no window to see through it). However, operative C is at least 2" higher than the bottom of the stockade, so it can see Operative A over it (and vice versa).
+[PARAGRAPH] 特工 B 无法越过栅墙地形模型看见特工 A（而且没有可以看穿的窗户）。然而，特工 C 至少比栅墙的底部高 2"，因此它可以越过栅墙看见特工 A（反之亦然）。
+[HEADING] Shooting
+[HEADING] 射击
+[EN] Whenever an enemy operative is shooting a friendly operative that’s on the other side of a bunker or stockade terrain feature and in cover from it (e.g. at its window), that friendly operative ignores the Piercing weapon rule.
+[ZH] 每当一名敌方特工射击一名位于碉堡或栅墙地形模型另一侧、且因该地形模型而拥有掩护的己方特工时（例如在该模型的窗户处），该己方特工忽略穿刺武器规则。
+[EN] For the Blast and Torrent weapon rules, secondary targets must be on the same side of the bunker or stockade terrain feature as the primary target.
+[ZH] 对于爆炸和洪流武器规则，次要目标必须与主要目标位于碉堡或栅墙地形模型的同一侧。
+[EN] x" Devastating can only affect operatives on the same side of the bunker or stockade terrain feature as the target.
+[ZH] x" 毁灭只能影响与目标位于碉堡或栅墙地形模型同一侧的特工。
+[EN] These have no effect when visibility / intervening for each of the above is through an open breach point.
+[ZH] 当以上各项的视野／阻碍是透过打开的突破点确定时，这些均无效。
+[HEADING] Fighting
+[HEADING] 近战
+[PARAGRAPH] Whenever an operative on one side of a bunker or stockade terrain feature is retaliating against an operative on the other, the defender resolves first (this takes precedence over all other rules). This has no effect if either operative’s visibility is drawn through an open stockade’s breach point (in other words, it’s only relevant when operatives are fighting through a bunker or stockade’s window).
+[PARAGRAPH] 每当位于碉堡或栅墙地形模型一侧的特工对位于另一侧的特工进行反击时，由防御方先结算（其规则优先级高于所有其他规则）。如果任一特工的视野是穿过打开的栅墙的突破点拉出的，则此规则无效（换言之，它只适用于特工透过碉堡或栅墙的窗户进行近战的情形）。
+[HEADING] Climbing
+[HEADING] 攀爬
+[PARAGRAPH] When climbing Heavy terrain of a bunker or stockade terrain feature, treat the vertical distance as 4" (even though the operative moves less). Note this has no effect when moving through an open breach point.
+[PARAGRAPH] 当攀爬碉堡或栅墙地形模型的重型地形时，将垂直距离视为 4"（即使该特工实际移动的距离更少）。请注意，在穿过打开的突破点时，此规则不生效。
+[HEADING] Opening a Stockade
+[HEADING] 破开栅墙
+[PARAGRAPH] Whenever a friendly operative is performing the Shoot action:
+[PARAGRAPH] 每当一名己方特工执行射击行动时：
+[EN] You can select a stockade terrain feature as a valid target, as long as its removable part is visible to the active operative.
+[ZH] 你可以将一个栅墙地形模型选为有效目标，只要其可移除部分对活跃特工可见。
+[EN] The stockade can be obscured (treat its breach point as its base), but cannot be in cover.
+[ZH] 栅墙可以被遮挡（将其突破点视为其底座），但不能拥有掩护。
+[EN] Treat the Hit stat of the active operative’s weapons as 2+, then apply any other changes to these stats as normal (e.g. injured).
+[ZH] 将活跃特工武器的命中属性视为 2+，然后照常应用对这些属性的任何其他更改（例如受创）。
+[EN] Your opponent rolls an additional defence dice for the stockade (usually four, unless the weapon has Piercing), but defence dice cannot be re-rolled.
+[ZH] 你的对手为栅墙额外掷一枚防御骰（通常为四枚，除非该武器具有穿刺），但这些防御骰不能重掷。
+[EN] The stockade has a Save stat of 4+.
+[ZH] 栅墙的豁免属性为 4+。
+[EN] Whenever damage of 3 or less would be inflicted on the stockade, ignore that inflicted damage. Note this is for each instance of damage, not total damage.
+[ZH] 每当将对栅墙造成 3 或更少的伤害时，忽略该次造成的伤害。请注意，这是针对每一次伤害，而不是总伤害。
+[PARAGRAPH] Whenever a friendly operative is performing the Fight action:
+[PARAGRAPH] 每当一名己方特工执行近战行动时：
+[EN] You can select a stockade terrain feature to fight against, as long as its removable part is within the active operative’s control range.
+[ZH] 你可以选择一个栅墙地形模型作为近战对象，只要其可移除部分处于活跃特工的控制范围内。
+[EN] The stockade cannot retaliate.
+[ZH] 栅墙不能反击。
+[EN] Treat the Hit stat of the active operative’s weapons as 2+, then apply any other changes to these stats as normal (e.g. injured).
+[ZH] 将活跃特工武器的命中属性视为 2+，然后照常应用对这些属性的任何其他更改（例如受创）。
+[EN] Whenever damage of 5 or less would be inflicted on the stockade, ignore that inflicted damage. Note this is for each instance of damage, not total damage.
+[ZH] 每当将对栅墙造成 5 或更少的伤害时，忽略该次造成的伤害。请注意，这是针对每一次伤害，而不是总伤害。
+[PARAGRAPH] Each stockade terrain feature has a Wounds stat of 8. If its wounds are reduced to 0 or less, its status is changed to open.
+[PARAGRAPH] 每个栅墙地形模型都具有 8 点耐伤属性。如果其耐伤降至 0 或更低，其状态将变为打开。
+[PARAGRAPH] Operatives can perform the following mission action.
+[PARAGRAPH] 特工可以执行以下任务行动。
+[HEADING] OPEN STOCKADE DOOR 1AP
+[HEADING] 开启栅墙门 1AP
+[PARAGRAPH] Open a stockade terrain feature that has a door, if the inside of its breach point is within the operative’s control range.
+[PARAGRAPH] 打开一个带有门的栅墙地形模型，条件是其突破点的内侧处于该特工的控制范围内。
+[PARAGRAPH] An operative cannot perform this action if it’s on the outside of the stockade, if that stockade is already open or it doesn’t have a door.
+[PARAGRAPH] 如果特工位于栅墙的外侧、该栅墙已经打开，或者它没有门，则该特工不能执行此行动。
+[HEADING] Cityfight
+[HEADING] 城市战
+[PARAGRAPH] Killzone: Volkus has the following additional rules.
+[PARAGRAPH] 杀戮区：沃库斯具有以下额外规则。
+[HEADING] Condensed Stronghold
+[HEADING] 拥挤堡垒
+[PARAGRAPH] Whenever an operative is shooting with a weapon that has the Blast, Torrent and/or x" Devastating (i.e. Devastating with a distance requirement) weapon rule, it also has the Lethal 5+ weapon rule if the target is wholly within a stronghold terrain feature and on the killzone floor or a fire step.
+[PARAGRAPH] 每当一名特工使用具有爆炸、洪流和/或 x" 毁灭（即具有距离要求的毁灭）武器规则的武器射击时，如果目标完全位于一个堡垒地形模型内，并且位于杀戮区地面或射击踏台上，则该武器还具有致命 5+ 武器规则。
+[PARAGRAPH] The Condensed Stronghold rule always relates to the target’s location, so if the primary target is wholly within a stronghold, but the secondary target isn’t, then this rule doesn’t apply to that secondary target.
+[PARAGRAPH] 拥挤堡垒规则始终与目标的位置相关，因此如果主要目标完全位于一个堡垒内，但次要目标并非如此，那么此规则不适用于该次要目标。
+[HEADING] Garrisoned Stronghold
+[HEADING] 驻防堡垒
+[PARAGRAPH] When an operative wholly within a stronghold terrain feature is retaliating against an operative that isn’t, the defender resolves first (this takes precedence over the normal fight resolution order).
+[PARAGRAPH] 当一名完全位于堡垒地形模型内的特工对一名并非完全位于其内的特工进行反击时，由防御方先结算（这一点具有高于通常近战结算顺序的规则优先级）。
+[HEADING] Action
+[HEADING] 行动
+[PARAGRAPH] Operatives can perform the following universal action.
+[PARAGRAPH] 特工可以执行以下通用行动。
+[HEADING] DOOR FIGHT 1AP
+[HEADING] 门间争斗 1AP
+[PARAGRAPH] Fight with the active operative (see fight sequence).
+[PARAGRAPH] 与活跃特工进行近战（见近战序列）。
+[PARAGRAPH] In the Select Enemy Operative step, instead select an enemy operative on the killzone floor and within 2" of, and on the other side of, a door the active operative is touching. For the duration of that action, those operatives are treated as being within each other’s control range.
+[PARAGRAPH] 在选择敌方特工步骤中，改为选择一名位于杀戮区地面上、处于活跃特工所触碰的门另一侧且距离该门 2" 范围内的敌方特工。在该行动持续期间，这些特工被视为处于彼此的控制范围内。
+[PARAGRAPH] This action is treated as a Fight action. An operative cannot perform this action while within control range of an enemy operative, or if its base isn’t touching a door.
+[PARAGRAPH] 此行动被视为一次近战行动。特工处于敌方特工的控制范围内时，或其底座没有接触门时，不能执行此行动。
+[PARAGRAPH] This action allows an operative to fight through a door — useful if the enemy is obstructing it and preventing your operatives from moving through.
+[PARAGRAPH] 此行动允许一名特工隔着门进行近战——如果敌人正阻挡着门，使你的特工无法通过，这会很有用。
+[HEADING] TYRANID INFESTATION
+[HEADING] 泰伦虫灾
+[PARAGRAPH] Killzone Upgrade: Tyranid Infestation has 2x gestation sacs, 2x shardspewer growths, 2x capillary towers, 1x brood nest, 2x underbrood mounds, 2x capillary roots and 2x spore vents. It also has one additional brood nest or one spore chimney, depending on how you construct it for each battle.
+[PARAGRAPH] 杀戮区升级：泰伦虫灾拥有 2x 孕育囊、2x 碎晶喷射增生体、2x 毛细塔、1x 育巢、2x 下层虫巢丘、2x 毛细根和 2x 孢子喷口。它还拥有一个额外的育巢或一个孢子烟囱，取决于你在每场战斗中如何构建它。
+[PARAGRAPH] This killzone upgrade allows you to create a Tyranid infestation in your killzone. The missions in this publication are designed around using Killzone Upgrade: Tyranid Infestation with Killzone: Volkus (Kill Team Core Book), but with a bit of creativity, you could repurpose it to use with other killzones.
+[PARAGRAPH] 此杀戮区升级允许你在你的杀戮区中制造一场泰伦虫灾。本出版物中的任务围绕如何将杀戮区升级：泰伦虫灾与杀戮区：沃库斯（《杀戮小队核心规则书》）配合使用而设计，但只要稍加创意，你也可以改变它的用途，将其用于其他杀戮区。
+[PARAGRAPH] Each of the Tyranid Infestation terrain features are specified here. They don’t provide additional rules (other than the usual Light and Heavy) as they are intended to be used with Typhon’s NPOs and NPO STRATEGIC GAMBIT cards, which provide additional rules.
+[PARAGRAPH] 泰伦虫灾的各个地形模型均在此列明。它们不提供额外规则（通常的轻型与重型规则除外），因为它们旨在与提丰的非玩家特工及其 NPO 战略计划卡配合使用，后者会提供额外规则。
+[HEADING] KILLZONE: GALLOWDARK
+[HEADING] 杀戮区：绞架暗渊
+[PARAGRAPH] Killzone: Gallowdark uses a 606mm x 703mm game board with a 6x7 grid system for setting up. It has 4x short walls with hatchway and pillars and 2x each other terrain feature specified here. It also has 8x left and 8x right pillars, and 30x pillar caps to complete terrain configuration. Note that some mission maps use less than this.
+[PARAGRAPH] 杀戮区：绞架暗渊使用一块 606mm x 703mm 的游戏棋盘，并采用 6x7 网格系统进行布置。它包含 4x 带舱门的短墙和支柱，以及此处列明的每种其他地形模型各 2x。它还有 8x 左侧支柱和 8x 右侧支柱，以及 30x 支柱帽，用于完成地形配置。请注意，有些任务地图使用的数量少于此数。
+[HEADING] Gallowdark Wall
+[HEADING] 绞架暗渊墙壁
+[PARAGRAPH] Gallowdark wall terrain feature is Heavy and Wall terrain. Some walls include a hatchway, which is explained separately.
+[PARAGRAPH] 绞架暗渊墙壁地形模型是重型地形和墙壁地形。有些墙壁包含一个舱门，该舱门将另行说明。
+[PARAGRAPH] Wall terrain:
+[PARAGRAPH] 墙壁地形：
+[EN] Operatives cannot move over or through Wall terrain (this takes precedence over all other rules).
+[ZH] 特工不能越过或穿过墙壁地形移动（这具有规则优先级，高于所有其他规则）。
+[EN] Visibility cannot be determined over or through Wall terrain.
+[ZH] 不能越过或穿过墙壁地形来确定视野。
+[EN] Other than to areas of the killzone (centre of the killzone, drop zones, etc.), distances cannot be measured over or through Wall terrain; they must be measured around it using the shortest possible route.
+[ZH] 除了到杀戮区区域（杀戮区中心、降落区等）之外，不能越过或穿过墙壁地形测量距离；必须沿着墙壁地形绕行，使用最短的可能路线来测量。
+[EN] For the purposes of cover and obscured, only the corners and ends of Wall terrain can intervene, unless the active operative has passed it (see examples below).
+[ZH] 就掩护和遮挡而言，只有墙壁地形的拐角和末端可以构成阻碍，除非活跃特工已经越过了它（参见下方示例）。
+[PARAGRAPH] Operative A would usually be within 3" of operative B, but as distances cannot be measured over or through Wall terrain, it must be measured around the Gallowdark wall. This would make operative A more than 3" from operative B.
+[PARAGRAPH] 特工 A 通常会在特工 B 的 3" 以内，但由于不能越过或穿过墙壁地形测量距离，必须沿着绞架暗渊墙壁绕行测量。这将使特工 A 距离特工 B 超过 3"。
+[PARAGRAPH] Operative B is not in cover as a corner or end of the wall is not intervening. Note that minor parts of the wall that protrude do not make a corner or end alone; it must be the main structure of the wall that turns a corner or ends, as shown in the following diagrams.
+[PARAGRAPH] 特工 B 不拥有掩护，因为墙壁的拐角或末端没有构成阻碍。请注意，墙壁上突出的微小部分本身并不构成拐角或末端；必须是墙壁的主体结构转过拐角或终止，如下列图示所示。
+[PARAGRAPH] A corner of the wall is intervening, therefore operative B is in cover.
+[PARAGRAPH] 墙壁的一个拐角构成阻碍，因此特工 B 拥有掩护。
+[PARAGRAPH] Operative A has passed the corner of the wall, therefore it’s not intervening and operative B is not in cover. Note that if operative A was wholly on the left side of the dotted black line, the wall would be intervening and operative B would be in cover.
+[PARAGRAPH] 特工 A 已经越过墙壁的拐角，因此它不构成阻碍，特工 B 不拥有掩护。请注意，如果特工 A 完全位于黑色虚线的左侧，那么墙壁将构成阻碍，特工 B 将拥有掩护。
+[PARAGRAPH] An end of the wall is intervening, therefore operative B is in cover.
+[PARAGRAPH] 墙壁的一个末端构成阻碍，因此特工 B 拥有掩护。
+[PARAGRAPH] As the hatchway is open, an end of the wall is intervening. It’s more than 1" from both operatives, therefore operative B is obscured.
+[PARAGRAPH] 由于舱门是打开的，墙壁的一个末端构成阻碍。它距离两名特工都超过 1"，因此特工 B 被遮挡。
+[EN] Q:
+[ZH] 问：
+[EN] Does the fact that the first bullet point in the rules for Wall terrain in Killzone: Gallowdark and Killzone: Tomb World takes precedence over all other rules really mean that operatives cannot ever move through it, including as a result of Breach markers (IMPERIAL NAVY BREACHER S, WRECKA KREW)?
+[ZH] 《杀戮区：绞架暗渊》和《杀戮区：墓穴世界》中关于墙壁地形的规则第一条项目符号具有规则优先级，高于所有其他规则，这是否真的意味着特工永远不能穿过它移动，包括由于破拆标识（IMPERIAL NAVY BREACHER S、WRECKA KREW）而产生的结果？
+[EN] A:
+[ZH] 答：
+[EN] Yes, it really means that operatives cannot ever move through it, regardless of the rule. Wall terrain being impassible is a core feature of these killzones, and Breach markers or similar rules can eliminate much of the intent of map design.
+[ZH] 是的，这确实意味着无论规则如何，特工永远不能穿过它移动。墙壁地形不可通行是这些杀戮区的核心特征，而破拆标识或类似规则会消除地图设计的大部分意图。
+[HEADING] Hatchway
+[HEADING] 舱门
+[PARAGRAPH] A hatchway has two statuses: closed and open. It has two parts — an access point and a hatch — and their terrain types depend upon the hatchway’s status. Operatives can perform the Operate Hatch mission action to change its status. Hatchways begin the battle closed.
+[PARAGRAPH] 舱门有两种状态：关闭和打开。它有两个部分——访问点和舱盖——它们的地形类型取决于舱门的状态。特工可以执行操作舱门任务行动来改变其状态。舱门在战斗开始时处于关闭状态。
+[HEADING] Closed
+[HEADING] 关闭
+[PARAGRAPH] While a hatchway is closed:
+[PARAGRAPH] 当舱门处于关闭状态时：
+[EN] Its hatch must be fully shut.
+[ZH] 其舱盖必须完全合上。
+[EN] The access point and hatch are Heavy and Wall terrain.
+[ZH] 访问点和舱盖属于重型墙壁地形。
+[HEADING] Open
+[HEADING] 打开
+[PARAGRAPH] While a hatchway is open:
+[PARAGRAPH] 当舱门处于打开状态时：
+[EN] Its hatch must be fully open (it cannot be ajar).
+[ZH] 其舱盖必须完全打开（不能半开）。
+[EN] Its access point is Accessible, Insignificant and Exposed terrain.
+[ZH] 其访问点是可穿越、不重要且暴露的地形。
+[EN] Its hatch is Heavy and Wall terrain, and the gap directly underneath it is Blocking terrain.
+[ZH] 其舱盖是重型墙壁地形，而其正下方的间隙是封闭地形。
+[HEADING] Operate Hatch 1AP
+[HEADING] 操作舱门 1AP
+[PARAGRAPH] Open or close a hatchway that’s access point is within the operative’s control range.
+[PARAGRAPH] 打开或关闭一个访问点处于该特工控制范围内的舱门。
+[PARAGRAPH] An operative can perform this action during a Dash or Reposition action, and any remaining move distance can be used after it does so.
+[PARAGRAPH] 特工可以在冲刺或转移行动期间执行此行动，执行后可以使用任何剩余的移动距离。
+[PARAGRAPH] An operative cannot perform this action while within control range of an enemy operative, or if that hatchway is open and its access point is within an enemy operative’s control range.
+[PARAGRAPH] 特工不能在其处于敌方特工的控制范围内时，或当该舱门处于打开状态且其访问点处于敌方特工的控制范围内时执行此行动。
+[PARAGRAPH] As an open hatchway’s access point is Exposed terrain, the walls either side of it must be used for cover and obscuring instead of the access point.
+[PARAGRAPH] 由于打开的舱门的访问点是暴露地形，因此必须使用其两侧的墙壁来提供掩护和遮挡，而不是使用该访问点。
+[PARAGRAPH] If operatives would prevent the hatch from fully opening or closing, temporarily remove them from the killzone, open or close the hatch, then return the operatives as close as possible to their original location. If an operative is within an enemy operative’s control range before a hatch is opened, it must be returned there.
+[PARAGRAPH] 如果特工会妨碍舱盖完全打开或关闭，暂时将它们从杀戮区移除，打开或关闭舱盖，然后将特工们放回尽可能接近其原位置的地方。如果特工在舱盖被打开之前处于敌方特工的控制范围内，则必须将其放回那里。
+[PARAGRAPH] Opening a hatchway can cause the operative to be within control range of an enemy operative, in which case its Dash or Reposition action would immediately end (unless it has rules that allow it to move within control range of an enemy operative).
+[PARAGRAPH] 打开舱门可能导致特工处于敌方特工的控制范围内，在这种情况下，其冲刺或转移行动将立即结束（除非它具有允许其在敌方特工的控制范围内移动的规则）。
+[HEADING] KILLZONE: TOMB WORLD
+[HEADING] 杀戮区：墓穴世界
+[PARAGRAPH] Killzone: Tomb World uses a 606mm x 703mm game board with a 6x7 grid system for setting up. It has a sarcophagus, 4x debris and 2x each other terrain feature specified here. It also has 16x half pillars to complete terrain configuration. Note that some mission maps use less than this.
+[PARAGRAPH] 杀戮区：墓穴世界使用一块 606mm x 703mm 的游戏板，并采用 6x7 的网格系统进行设置。它有一个棺椁、4x 残骸以及此处指定的其他每种地形模型各 2x。它还有 16x 半支柱，用于完成地形配置。请注意，有些任务地图使用的数量少于这些。
+[PARAGRAPH] Designer’s Note: This killzone is similar to Killzone: Gallowdark from the Kill Team Core Book. To maintain consistency of rules – especially for those printed elsewhere – we’ve kept the terms the same. For example, even though Killzone: Tomb World uses portals rather than hatches, we still call it a hatchway and operatives perform the Operate Hatch action.
+[PARAGRAPH] 设计者注：这个杀戮区与《杀戮小队核心书》中的杀戮区：绞架暗渊相似。为了保持规则的一致性——尤其是对于那些在其他地方印刷的规则——我们保留了相同的术语。例如，尽管杀戮区：墓穴世界使用的是传送门而非舱盖，我们仍然称其为舱门，并且特工执行操作舱门行动。
+[HEADING] Tomb World Wall
+[HEADING] 墓穴世界墙壁
+[PARAGRAPH] A Tomb World wall terrain feature is Heavy and Wall terrain. Some walls include a hatchway or a breach point (explained later).
+[PARAGRAPH] 墓穴世界墙壁地形模型属于重型、墙壁地形。有些墙壁包含舱门或突破点（稍后解释）。
+[PARAGRAPH] Wall terrain:
+[PARAGRAPH] 墙壁地形：
+[EN] Operatives cannot move over or through Wall terrain (this takes precedence over all other rules).
+[ZH] 特工不能越过或穿过墙壁地形移动（这具有规则优先级，高于所有其他规则）。
+[EN] Visibility cannot be determined over or through Wall terrain.
+[ZH] 不能越过或穿过墙壁地形来确定视野。
+[EN] Other than to areas of the killzone (centre of the killzone, drop zone s, etc.), distances cannot be measured over or through Wall terrain; they must be measured around it using the shortest possible route.
+[ZH] 除了量至杀戮区各区域（杀戮区中心、降落区等）的距离外，距离不能越过或穿过墙壁地形测量；必须使用最短的可能路线绕过它测量。
+[PARAGRAPH] Operative A would usually be within 3" of operative B, but as distances cannot be measured over or through Wall terrain, it must be measured around the Tomb World wall. This would make operative A more than 3" from operative B.
+[PARAGRAPH] 特工 A 通常本应位于特工 B 的 3" 范围内，但由于距离不能越过或穿过墙壁地形来测量，必须绕过墓穴世界墙壁来测量。这将使特工 A 与特工 B 的距离超过 3"。
+[HEADING] Hatchway
+[HEADING] 舱门
+[PARAGRAPH] A hatchway has two statuses: closed and open. It has two parts – an access point and a hatch – and their terrain types depend upon the hatchway’s status. Operatives can perform the Operate Hatch mission action to change its status. Hatchways begin the battle closed.
+[PARAGRAPH] 舱门有两种状态：关闭和打开。它有两个部分——访问点和舱盖——其地形类型取决于舱门的状态。特工可以执行操作舱门任务行动来改变其状态。舱门在战斗开始时处于关闭状态。
+[HEADING] Closed
+[HEADING] 关闭
+[PARAGRAPH] While a hatchway is closed:
+[PARAGRAPH] 当舱门处于关闭状态时：
+[EN] Its hatch must be within its access point.
+[ZH] 其舱盖必须位于其访问点内。
+[EN] The access point and hatch are Heavy and Wall terrain.
+[ZH] 访问点和舱盖属于重型墙壁地形。
+[HEADING] Open
+[HEADING] 打开
+[PARAGRAPH] While a hatchway is open:
+[PARAGRAPH] 当舱门处于打开状态时：
+[EN] Its hatch must be removed from the killzone.
+[ZH] 其舱盖必须移出杀戮区。
+[EN] Its access point is Accessible and Insignificant terrain.
+[ZH] 其访问点属于可穿越、不重要地形。
+[EN] Its access point is also Exposed terrain. This means the walls either side of it must be used for cover and obscuring instead.
+[ZH] 其访问点也是暴露地形。这意味着必须改用其两侧的墙壁来获得掩护和遮挡。
+[HEADING] OPERATE HATCH 1AP
+[HEADING] 操作舱门 1AP
+[PARAGRAPH] Open or close a hatchway thats access point is within the operative’s control range.
+[PARAGRAPH] 打开或关闭一个其访问点位于该特工控制范围内的舱门。
+[PARAGRAPH] An operative can perform this action during the Dash or Reposition action, and any remaining move distance can be used after it does so.
+[PARAGRAPH] 特工可以在冲刺或转移行动期间执行此行动，并且在其这样做后可以使用任何剩余的移动距离。
+[PARAGRAPH] An operative cannot perform this action while within control range of an enemy operative, or if that hatchway is open and its access point is within an enemy operative’s control range.
+[PARAGRAPH] 特工不能在其处于敌方特工的控制范围内时，或当该舱门处于打开状态且其访问点处于敌方特工的控制范围内时执行此行动。
+[HEADING] Breach Point
+[HEADING] 突破点
+[PARAGRAPH] A breach point has two statuses: closed and open. It has two parts – an access point and a breach wall – and their terrain types depend upon the breach point’s status. Breach points begin the battle closed. To open a breach point, operatives can perform the Breach mission action (at which point it cannot be closed again).
+[PARAGRAPH] 突破点有两种状态：关闭和打开。它有两个部分——访问点和破拆墙——它们的地形类型取决于突破点的状态。突破点在战斗开始时处于关闭状态。要打开一个突破点，特工可以执行破拆任务行动（此时它不能再被关闭）。
+[HEADING] Closed
+[HEADING] 关闭
+[PARAGRAPH] While a breach point is closed:
+[PARAGRAPH] 当突破点处于关闭状态时：
+[EN] Its breach wall must be within its access point.
+[ZH] 其破拆墙必须位于其访问点内。
+[EN] The access point and breach wall are Heavy and Wall terrain.
+[ZH] 访问点和破拆墙属于重型、墙壁地形。
+[HEADING] Open
+[HEADING] 打开
+[PARAGRAPH] While a breach point is open:
+[PARAGRAPH] 当突破点处于打开状态时：
+[EN] Its breach wall must be removed from the killzone.
+[ZH] 其破拆墙必须移出杀戮区。
+[EN] Its access point is Accessible and Insignificant terrain.
+[ZH] 其访问点属于可穿越、不重要地形。
+[EN] Its access point is also Exposed terrain. This means the walls either side of it must be used for cover and obscuring instead.
+[ZH] 其访问点也是暴露地形。这意味着必须改用其两侧的墙壁来获得掩护和遮挡。
+[HEADING] BREACH 2AP
+[HEADING] 破拆 2AP
+[PARAGRAPH] Open a closed breach point thats access point is within the operative’s control range.
+[PARAGRAPH] 打开一个已关闭的突破点，其访问点位于该特工的控制范围内。
+[PARAGRAPH] An operative that has the word(s) ‘breach marker’, ‘grenadier’ or ‘mine’ on its datacard, or has a weapon with the Piercing 2 or Piercing Crits 2 weapon rule (excluding weapons that have the Blast or Torrent weapon rule) can perform this action for 1 less AP (to a minimum of 1AP)
+[PARAGRAPH] 数据卡上写有“破拆标记”、“掷弹兵”或“地雷”字样的特工，或拥有具有穿刺 2 或关键穿刺 2 武器规则的武器（不包括具有爆炸或洪流武器规则的武器）的特工，可以少花费 1 AP 来执行此行动（最低为 1AP）。
+[PARAGRAPH] Roll one D6 separately for each operative that’s on the other side of the access point and has that access point within its control range: on a 4+, subtract 1 from that operative’s APL stat until the end of its next activation and inflict damage on it equal to the dice result halved (rounding up).
+[PARAGRAPH] 对于每名位于访问点另一侧、且控制范围内有该访问点的特工，分别掷一枚 D6：若掷出 4+，使该特工的行动点数上限减 1，直到其下一次激活结束；并对其造成等同于骰子结果减半（向上取整）的伤害。
+[PARAGRAPH] An operative cannot perform this action while within control range of an enemy operative, or if that breach point is open. It cannot perform this action for less than 2AP during an activation/ counteraction in which it performed the Charge or Shoot action (or vice versa).
+[PARAGRAPH] 特工在敌方特工的控制范围内时，或该突破点处于打开状态时，不能执行此行动。在它执行过冲锋或射击行动的激活／反应期间，它不能以少于 2AP 执行此行动（反之亦然）。
+[HEADING] Teleport Pad
+[HEADING] 传送面板
+[PARAGRAPH] A teleport pad is Exposed, Insignificant and Vantage terrain. Only one operative can be on it at once, and whilst an operative is on it, that operative cannot touch the killzone floor (in other words, an operative can’t be both on the teleport pad and on the killzone floor). Equipment terrain features cannot be set up within 2" of a teleport pad. Whenever an operative’s base is touching a teleport pad, if another operative is on that teleport pad, those operatives are treated as being within each other’s control range.
+[PARAGRAPH] 传送面板是暴露、不重要且为制高点的地形。同一时间只能有一名特工位于其上，并且当一名特工位于其上时，该特工不能接触杀戮区地面（换言之，一名特工不能同时位于传送面板上和杀戮区地面上）。装备地形模型不能设置在距传送面板 2" 范围内。每当一名特工的底座接触传送面板时，如果有另一名特工位于该传送面板上，这些特工被视为处于彼此的控制范围内。
+[PARAGRAPH] From the start of the second turning point, whenever a friendly operative on a teleport pad performs the Charge, Fall Back or Reposition action, you can teleport it. If you do, don’t move it. Instead, remove it from the killzone and set it back up on the other teleport pad. It must still fulfil all other requirements of that action, otherwise it cannot teleport (e.g. if it’s the Charge action, the operative must finish that action within control range of an enemy operative). If another operative is on the other teleport pad when an operative teleports, swap them around (if it’s an enemy operative, its controlling player sets it up). An operative cannot teleport more than once per activation.
+[PARAGRAPH] 从第二转折点开始，每当一名位于传送面板上的己方特工执行冲锋、后撤或转移行动时，你可以将其传送。如果你这样做，不要移动它。改为将其移出杀戮区，并重新设置在另一块传送面板上。它仍必须满足该行动的所有其他要求，否则不能传送（例如，如果这是冲锋行动，该特工必须在敌方特工的控制范围内结束该行动）。当一名特工传送时，如果有另一名特工位于另一块传送面板上，则交换它们的位置（如果它是敌方特工，则由控制它的玩家设置它）。一名特工每次激活不能传送超过一次。
+[EN] Q:
+[ZH] 问：
+[EN] When an operative teleports, is it treated as having moved for the purposes of rules with a distance requirement (e.g. BROOD BROTHER Alpha Predator, PLAGUE MARINE Lumbering Death, VESPID STINGWING Neutron Charge)?
+[ZH] 当一名特工传送时，就具有距离要求的规则而言（例如 BROOD BROTHER 的 Alpha Predator、PLAGUE MARINE 的 Lumbering Death，以及 VESPID STINGWING 的中子冲锋（Neutron Charge）），它是否被视为已经移动？
+[EN] A:
+[ZH] 答：
+[EN] No.
+[ZH] 否。
+[EN] Q:
+[ZH] 问：
+[EN] For the purposes of rules which state an operative “cannot end that move” closer to enemy operatives, dropzones, etc., can I ignore that restriction if the operative teleports?
+[ZH] 对于那些规定特工不得在更靠近敌方特工、降落区等的位置“结束该次移动”的规则，如果该特工传送，我能否忽略该限制？
+[EN] A:
+[ZH] 答：
+[EN] No.
+[ZH] 否。
+[HEADING] Sarcophagus And Debris (Light Terrain)
+[HEADING] 棺椁和废墟（轻型地形）
+[HEADING] Close Quarters
+[HEADING] 近距离战斗
+[PARAGRAPH] Killzone: Gallowdark has the following additional rules.
+[PARAGRAPH] 杀戮区：绞架暗渊具有以下附加规则。
+[HEADING] Condensed Environment
+[HEADING] 狭窄环境
+[PARAGRAPH] Weapons with the Blast, Torrent and/or x" Devastating (i.e. Devastating with a distance requirement) weapon rule also have the Lethal 5+ weapon rule.
+[PARAGRAPH] 具有“爆炸”、“洪流”和/或“x" 毁灭”（即带距离要求的“毁灭”）武器规则的武器，也具有“致命 5+”武器规则。
+[HEADING] Actions
+[HEADING] 行动
+[PARAGRAPH] Operatives can perform the following universal actions.
+[PARAGRAPH] 特工可以执行以下通用行动。
+[HEADING] Guard 1AP
+[HEADING] 戒备 1AP
+[PARAGRAPH] The operative goes on guard until any of the following are true:
+[PARAGRAPH] 该特工进入戒备状态，直到下列任一情况成立为止：
+[EN] It performs any action, moves or is set up.
+[ZH] 它执行任何行动、移动或被设置。
+[EN] An enemy operative ends an action within its control range and you don’t interrupt that activation (see On Guard).
+[ZH] 一名敌方特工在其控制范围内结束一次行动，而你没有打断那次激活（见“戒备状态”）。
+[EN] Its order is changed.
+[ZH] 其命令发生改变。
+[EN] It’s the start of the next turning point.
+[ZH] 这是下一个转折点的开始。
+[PARAGRAPH] This action is treated as a Shoot action. An operative cannot perform this action while it has a Conceal order, or while it’s within control range of an enemy operative.
+[PARAGRAPH] 此行动被视为射击行动。特工在具有隐匿命令时，或位于敌方特工的控制范围内时，不能执行此行动。
+[PARAGRAPH] Guard is a powerful action that allows an operative to attack later, at the opportune moment. It can change the dynamic of the game, so try to avoid enemy operatives on guard, or consider how best to utilise it yourself. Use the token above to indicated any operatives that are on guard.
+[PARAGRAPH] 戒备是一项强大的行动，能让特工在稍后伺机发动攻击。它能改变游戏态势，因此要设法避开处于戒备状态的敌方特工，或者考虑如何最好地亲自利用它。请使用上方的指示物来标明所有处于戒备状态的特工。
+[HEADING] On Guard
+[HEADING] 戒备状态
+[PARAGRAPH] Once during each enemy operative’s activation, after that enemy operative performs an action, you can interrupt that activation and select one friendly operative on guard to perform the Fight or Shoot action for free (including actions that are treated as such, e.g. Hatchway Fight below). If you do, that friendly operative cannot counteract during the turning point.
+[PARAGRAPH] 在每名敌方特工的激活期间限一次，当该敌方特工执行完一次行动后，你可以打断那次激活，并选择一名处于戒备状态的己方特工免费执行近战或射击行动（包括被视为此类行动的行动，例如下方的舱门争斗）。若你这样做，该己方特工在该转折点期间不能反应。
+[PARAGRAPH] Determine the target as normal for these actions. This means you don’t have to target the operative you interrupted.
+[PARAGRAPH] 按这些行动的常规方式确定目标。这意味着你不必以自己打断的那名特工为目标。
+[PARAGRAPH] That friendly operative can even perform the Shoot action while within control range of an enemy operative (this takes precedence over the normal Shoot action conditions). This is known as a point-blank shot and has the following additional rules while your operative is doing it:
+[PARAGRAPH] 该己方特工甚至可以在敌方特工的控制范围内执行射击行动（其规则优先级高于正常的射击行动条件）。这被称为抵近射击，并且当你的特工进行抵近射击时，适用以下附加规则：
+[EN] Target the enemy operative within your operative’s control range (even if it wouldn’t normally be a valid target).
+[ZH] 将位于你的特工的控制范围内的敌方特工作为目标（即使它通常并非有效目标）。
+[EN] Worsen the Hit stat of your operative’s weapons by 1.
+[ZH] 使你的特工武器的命中属性恶化 1。
+[EN] Until the end of the interrupted enemy operative’s activation, your operative cannot retaliate.
+[ZH] 直到被中断的敌方特工的激活结束为止，你的特工不能反击。
+[EN] Q:
+[ZH] 问：
+[EN] How does the Guard action interact with rules where the operative must perform the Shoot action with a specific weapon (e.g. PHOBOS STRIKE TEAM Astartes, KOMMANDO Dakka Dash)?
+[ZH] 当特工必须使用特定武器执行射击行动时，戒备行动与这类规则如何互动（例如 PHOBOS 出击小队的 Astartes、KOMMANDO 的哒咔冲刺）？
+[EN] A:
+[ZH] 答：
+[EN] The operative can perform the Guard action, so long as the relevant weapon is selected if it performs the Shoot action during the interrupt.
+[ZH] 特工可以执行戒备行动，只要它在打断期间执行射击行动时选择了相关武器。
+[EN] Q:
+[ZH] 问：
+[EN] How does the Guard action work when the operative must spend an additional AP to perform two Shoot actions with the same weapon (e.g. WARPCOVEN Astartes)?
+[ZH] 当特工必须额外花费 AP，以用同一把武器执行两次射击行动时，戒备行动如何生效（例如 WARPCOVEN 的 Astartes）？
+[EN] A:
+[ZH] 答：
+[EN] The operative can perform the Guard action for 1AP as normal, but if it performs the Shoot action during the interrupt, you cannot select the relevant weapon unless it had the AP remaining to do so during its activation.
+[ZH] 该特工可以照常花费 1AP 执行戒备行动，但如果它是在打断期间执行射击行动，则除非它在自己的激活期间尚有剩余的 AP 可用于这样做，否则你不能选择相关武器。
+[EN] Q:
+[ZH] 问：
+[EN] If an operative is activated and immediately expended without performing any actions, can an operative on guard interrupt that activation?
+[ZH] 如果一名特工被激活后立即进入待机状态，且没有执行任何行动，处于戒备状态的特工能否打断那次激活？
+[EN] A:
+[ZH] 答：
+[EN] No.
+[ZH] 否。
+[EN] Q:
+[ZH] 问：
+[EN] If an operative on guard interrupts to perform a free action, is it ‘during an activation ’ for the purposes of firefight ploys or other rules?
+[ZH] 如果一名处于戒备状态的特工进行打断，以执行一次无消耗行动，那么就交战计谋或其他规则而言，这是否算作“在激活期间”？
+[EN] A:
+[ZH] 答：
+[EN] Yes. Note that you cannot use rules for that action that specify they must be used ‘during this operative’s activation ’.
+[ZH] 是。请注意，你不能使用那些规定必须在“该特工的激活期间”使用的该行动规则。
+[HEADING] Hatchway Fight 1AP
+[HEADING] 舱门争斗 1AP
+[PARAGRAPH] Fight with the active operative (see fight sequence).
+[PARAGRAPH] 与活跃特工进行近战（见近战序列）。
+[PARAGRAPH] In the Select Enemy Operative step, instead select an enemy operative within 2" of, and on the other side of, an open hatchway’s access point the active operative is touching. For the duration of that action, those operatives are treated as being within each other’s control range.
+[PARAGRAPH] 在选择敌方特工步骤中，改为选择一名敌方特工，该特工位于活跃特工所接触的打开舱门的访问点另一侧，且距离该访问点 2" 内。在该行动持续期间，这些特工被视为处于彼此的控制范围内。
+[PARAGRAPH] This action is treated as a Fight action. An operative cannot perform this action while within control range of an enemy operative, or if its base isn’t touching an open hatchway’s access point.
+[PARAGRAPH] 此行动被视为近战行动。特工在位于敌方特工的控制范围内时，或当其底座未接触打开的舱门的访问点时，不能执行此行动。
+[PARAGRAPH] This action allows an operative to fight across an open hatchway — useful if the enemy is obstructing it and preventing your operatives from moving through.
+[PARAGRAPH] 此行动允许一名特工隔着打开的舱门进行近战——若敌人正在阻挡它并阻止你的特工从中穿过，这会很有用。
+[PARAGRAPH] Operative A’s base is touching an open hatchway’s access point. It can perform the Hatchway Fight action to fight against either operative B or C.
+[PARAGRAPH] 特工 A 的底座接触着打开的舱门的访问点。它可以执行舱门争斗行动，与特工 B 或特工 C 中的任意一名进行近战。
+[HEADING] KILLZONE: BHETA-DECIMA
+[HEADING] 杀戮区：贝赫塔-狄希玛
+[PARAGRAPH] Killzone: Bheta-Decima has 2x short gantries, 4x medium gantries, 2x long gantries and 1x thermometric condenser.
+[PARAGRAPH] 杀戮区：贝赫塔-狄希玛有 2x 短龙门架、4x 中型龙门架、2x 长龙门架和 1x 高温冷凝器。
+[HEADING] Gantry
+[HEADING] 龙门架
+[EN] Gantry floors are Accessible and Vantage terrain.
+[ZH] 龙门架的地板属于可穿越地形和制高点地形。
+[EN] Gantry pillars are Heavy terrain.
+[ZH] 龙门架的支柱是重型地形。
+[EN] Gantry terrain features come in three sizes: long, medium and short. When they are connected (i.e. their gantry floors are touching each other), they are treated as the same terrain.
+[ZH] 龙门架地形模型有三种尺寸：长、中、短。当它们相连时（即其龙门架地板彼此接触），它们被视为同一地形。
+[HEADING] Thermometric Condenser
+[HEADING] 高温冷凝器
+[EN] The roof is Accessible and Vantage terrain.
+[ZH] 顶部属于可穿越地形和制高点地形。
+[EN] The inner-ledge of the roof is Exposed and Insignificant terrain. In other words, ignore the s light difference in height between the outer and inner area of the roof.
+[ZH] 屋顶的内侧边缘是暴露且不重要的地形。换言之，忽略屋顶外侧与内侧区域之间轻微的高度差。
+[EN] The battlements on the roof are Light terrain.
+[ZH] 屋顶上的城垛是轻型地形。
+[EN] All other parts of it are Heavy terrain.
+[ZH] 它的其余所有部分都是重型地形。
+[HEADING] Hazardous Area
+[HEADING] 危险区域
+[PARAGRAPH] Killzone: Bheta-Decima has the following additional rules that use hazardous areas marked on the game board.
+[PARAGRAPH] 杀戮区：贝赫塔-狄希玛具有以下附加规则，这些规则使用游戏版图上标出的危险区域。
+[HEADING] Restricted Movement
+[HEADING] 移动限制
+[PARAGRAPH] No part of an operative’s base can be touching a hazardous area.
+[PARAGRAPH] 特工底座的任何部分都不能接触危险区域。
+[HEADING] Restricted Targeting
+[HEADING] 目标限制
+[PARAGRAPH] When selecting a valid target for an operative on the killzone floor, an intended target on the killzone floor is not a valid target if 4" of hazardous area is between them.
+[PARAGRAPH] 当为位于杀戮区地面上的特工选择有效目标时，如果该特工与预定目标之间有 4" 的危险区域，那么位于杀戮区地面上的预定目标就不是有效目标。
+[PARAGRAPH] When selecting a valid target for an operative on Vantage terrain, an intended target on the killzone floor is not a valid target if the footprint of a gantry is between them. The same is also true in reverse (an operative on the killzone floor to an intended target on Vantage terrain). However, in both cases, ignore the footprint of gantry terrain features the operative or the intended target is on or in.
+[PARAGRAPH] 当为位于制高点地形上的特工选择有效目标时，如果位于杀戮区地面上的预定目标与该特工之间有龙门架的占地范围，则该预定目标不是有效目标。反向情形同样如此（从位于杀戮区地面上的特工到位于制高点地形上的预定目标）。然而，在两种情况下，都要忽略该特工或预定目标所位于其上或位于其内的龙门架地形模型的占地范围。
+[PARAGRAPH] In both cases, use targeting lines to determine if a hazardous area or the footprint of a gantry is between them.
+[PARAGRAPH] 在两种情况下，都要使用瞄准线来判定它们之间是否有危险区域或龙门架的占地范围。
+[PARAGRAPH] Lurking predators stop operatives from venturing too close to the ocean, while strong currents and toxic water prevent them from entering it.
+[PARAGRAPH] 潜伏的掠食者阻止特工冒险过于靠近海洋，而强劲的水流和有毒的水则阻止他们进入海中。
+[PARAGRAPH] Relentless waves, sea mist and industrial smog make it harder for operatives to see targets over the ocean’s surface.
+[PARAGRAPH] 汹涌不息的海浪、海雾和工业烟雾使特工更难看清海面上方的目标。
+[PARAGRAPH] Restricted targeting only matters if one or more of the operatives in question are on the killzone floor; if they are both on Vantage terrain, it has no effect.
+[PARAGRAPH] 只有在所讨论的特工中有一名或多名位于杀戮区地面上时，目标限制才会产生作用；如果他们都位于制高点地形上，则它没有效果。
+[PARAGRAPH] A gantry’s footprint is the gantry itself, plus the area underneath it.
+[PARAGRAPH] 龙门架的占地范围就是龙门架本身，加上其下方的区域。
+[PARAGRAPH] 4" of hazardous area is between operatives A and B, therefore operative B is not a valid target (and neither would operative A be in reverse).
+[PARAGRAPH] 特工 A 和特工 B 之间有 4" 的危险区域，因此特工 B 不是有效目标（反过来，特工 A 也不是）。
+[PARAGRAPH] The footprint of a gantry is between operatives A and B, therefore operative B is not a valid target (and neither would operative A be in reverse). Note that the left gantry is ignored when determining this, as operative A is on it.
+[PARAGRAPH] 特工 A 和特工 B 之间有龙门架的占地范围，因此特工 B 不是有效目标（反过来，特工 A 也不是）。请注意，在判定这一点时，左侧的龙门架会被忽略，因为特工 A 位于其上。
+[HEADING] Equipment
+[HEADING] 装备
+[PARAGRAPH] Equipment can be set up on Vantage terrain and within 2" of Accessible terrain (this takes precedence over the usual restrictions).
+[PARAGRAPH] 装备可以设置在制高点地形上，也可以设置在距可穿越地形 2" 以内（在规则优先级上，这高于通常的限制）。
+[HEADING] Killzone: Armageddon
+[HEADING] 杀戮区：哈米吉多顿
+[PARAGRAPH] Killzone: Armageddon has 2x bunkers, 1x large ruin, 2x small ruins, 3x heavy wrecks, 3x light wrecks and 4x light debris. Note that some mission maps use less than this.
+[PARAGRAPH] 杀戮区：哈米吉多顿有 2x 座碉堡、1x 座大型废墟、2x 座小型废墟、3x 处重型残骸、3x 处轻型残骸和 4x 块轻型残片。请注意，有些任务地图使用的数量少于上述数量。
+[HEADING] Large Ruin
+[HEADING] 大型废墟
+[EN] A The upper level of a large ruin terrain feature is Ceiling and Vantage terrain. For the purposes of intervening and targeting lines, treat this level as the same height as the upper level of a bunker terrain feature.
+[ZH] A 大型废墟地形模型的上层是天花板与制高点地形。就阻碍和瞄准线而言，应将此层视为与碉堡地形模型的上层高度相同。
+[EN] B The door is Accessible and Heavy terrain. For the purposes of control range, ignore the door when determining visibility.
+[ZH] B 这扇门是可穿越的重型地形。就控制范围而言，在确定视野时忽略这扇门。
+[EN] C The open window above the fan is Barred terrain. Barred terrain: Visibility cannot be drawn through this terrain unless the operative or what they’re trying to see is horizontally within 1" of it.
+[ZH] C 风扇上方的敞开的窗户是栅栏地形。栅栏地形：除非特工或他们试图看见的对象与该地形在水平方向上相距 1" 以内，否则视野不能穿过该地形。
+[EN] D The gaps in the fans and sealed windows are Blocking terrain.
+[ZH] D 风扇和密封窗户上的缺口是封闭地形。
+[EN] All other parts of it are Heavy terrain.
+[ZH] 它的其余所有部分都是重型地形。
+[HEADING] Small Ruin
+[HEADING] 小型废墟
+[PARAGRAPH] This is Heavy terrain.
+[PARAGRAPH] 这是重型地形。
+[EN] A The gaps in the sealed windows are Blocking terrain.
+[ZH] A 密封窗户上的缺口是封闭地形。
+[HEADING] Light Debris
+[HEADING] 轻型残片
+[PARAGRAPH] This is Light terrain.
+[PARAGRAPH] 这是轻型地形。
+[EN] A The gaps in the fan and barricades are Blocking terrain.
+[ZH] A 风扇和路障上的缺口是封闭地形。
+[HEADING] Heavy Wreck
+[HEADING] 重型残骸
+[PARAGRAPH] This is Heavy terrain.
+[PARAGRAPH] 这是重型地形。
+[HEADING] Light Wreck
+[HEADING] 轻型残骸
+[PARAGRAPH] This is Light terrain.
+[PARAGRAPH] 这是轻型地形。
+[HEADING] Bunker
+[HEADING] 碉堡
+[EN] A The upper level of a bunker terrain feature is Vantage terrain. For the purposes of intervening and targeting lines, treat this level as the same height as the upper level of the large ruin terrain feature.
+[ZH] A 碉堡地形模型的上层是制高点地形。就阻碍和瞄准线而言，应将此层视为与大型废墟地形模型的上层高度相同。
+[EN] B The open areas of the windows are Blocking terrain. Visibility cannot be determined through this area, but can be to and from it (see Garrisoning a Bunker rule opposite).
+[ZH] B 窗户上的开口区域是封闭地形。不能穿过此区域确定视野，但可以确定到此区域以及从此区域出发的视野（参见对页的驻防碉堡规则）。
+[EN] C The reinforced rampart is Heavy terrain. The lowest part of it (D) is also Insignificant terrain. Whenever an operative’s base is touching the inside of the reinforced rampart, it has the Searchlight rule (below). Note that bases larger than 32mm cannot be placed in this manner, but if such a base can be placed touching both D parts, that operative has the Searchlight rule if no other operatives do from that rampart.
+[ZH] C 加固城墙是重型地形。它的最低部分（D）也是不重要地形。每当特工的底座接触加固城墙的内侧时，该特工便拥有探照灯规则（见下文）。请注意，大于 32mm 的底座不能以这种方式放置，但如果这样的底座能够放置为同时接触两处 D 部分，那么只要没有其他特工从该城墙获得探照灯规则，该特工就拥有探照灯规则。
+[EN] All other parts of it are Heavy terrain.
+[ZH] 它的其余所有部分都是重型地形。
+[EN] During the battle, operatives cannot enter a bunker except as a result of the Garrisoning a Bunker rule. Operatives with a round base larger than 50mm, or an oval base larger than 60x35mm, cannot enter a bunker at all.
+[ZH] 在战斗期间，特工不能进入碉堡，除非是驻防碉堡规则的结果。圆形底座大于 50mm，或椭圆形底座大于 60x35mm 的特工，完全不能进入碉堡。
+[EN] Equipment terrain features cannot be set up before or during the battle within 2" of the bunker entrance (E) or window alcoves (F), and neither can markers that are set up during the Set Up Operatives step (e.g. Minefield markers, Trip Alarm markers, etc.).
+[ZH] 装备地形模型不能在战斗前或战斗期间设置在距碉堡入口（E）或窗户凹室（F）2" 以内，而在部署特工步骤中设置的标识也不能设置在该范围内（例如雷区标识、绊线警报标识等）。
+[HEADING] Searchlight
+[HEADING] 探照灯
+[PARAGRAPH] Whenever an operative has the Searchlight rule, instead of determining visibility to or from that operative, you can do so to or from the searchlight (G). Additionally, it cannot be obscured, and other operatives cannot be obscured for it.
+[PARAGRAPH] 每当一名特工拥有探照灯规则时，你可以改为确定到探照灯（G）或从该探照灯出发的视野，而不是确定到该特工或从该特工出发的视野。此外，探照灯不能被遮挡，其他特工也不能相对它处于被遮挡状态。
+[HEADING] Garrisoning a Bunker
+[HEADING] 驻防碉堡
+[HEADING] Entering and Exiting
+[HEADING] 进入和离开
+[PARAGRAPH] Entering: Whenever a friendly operative ends a Dash, Fall Back or Reposition action either touching the inside of the reinforced rampart, or with the bunker entrance within its control range, it can garrison that bunker. If it does, assign it to a window in that bunker that no other operative is assigned to by removing it from the killzone and setting it back up within that bunker, directly underneath the selected window. If the operative cannot be placed there because it won’t fit, place it to one side instead and treat it as being there (place a marker the same size as the operative’s base for determining distances). An operative cannot garrison a bunker if enemy operatives or four friendly operatives are already garrisoning it.
+[PARAGRAPH] 进入：每当己方特工结束一次冲刺、后撤或转移行动时，如果它接触强化壁垒的内侧，或者碉堡入口位于其控制范围内，它可以驻防该碉堡。如果它这样做，将其分配至该碉堡中一个没有其他特工被分配到的窗户：将其从杀戮区移除，并重新设置在碉堡内该所选窗户的正下方。如果由于空间不足而无法将该特工放置在那里，则将其放到一旁，并视为它在那里（放置一个与特工底座大小相同的标识来确定距离）。如果已有敌方特工或四名己方特工驻防该碉堡，则特工不能驻防该碉堡。
+[PARAGRAPH] Exiting: Whenever a friendly operative garrisoning a bunker would perform an action in which it moves, it can exit the bunker. If an operative exits a bunker, remove it from the killzone and set it back up outside the bunker, either touching the inside of the reinforced rampart or with the bunker entrance within its control range, then continue the action (it’s no longer garrisoning that bunker). If it cannot be set up in either of these ways, the action is cancelled.
+[PARAGRAPH] 离开：每当正在驻防碉堡的己方特工将要执行一项使其移动的行动时，它可以离开该碉堡。如果特工离开碉堡，将其从杀戮区移除，并重新设置在碉堡外，要么接触强化壁垒的内侧，要么使碉堡入口位于其控制范围内，然后继续该行动（它不再驻防碉堡）。如果无法以这两种方式中的任一种设置它，则取消该行动。
+[PARAGRAPH] An operative cannot enter and exit a bunker during the same activation/ counteraction.
+[PARAGRAPH] 特工不能在同一激活／反击期间进入并离开碉堡。
+[HEADING] Operatives Inside
+[HEADING] 内部特工
+[PARAGRAPH] Whenever a friendly operative garrisoning a bunker performs an action in which it moves, it can either exit that bunker (see left) or be assigned to another window within that bunker that no other operatives are assigned to. Other than this, operatives garrisoning a bunker cannot move (or use rules instead of moving, e.g. FLY).
+[PARAGRAPH] 每当驻防碉堡的己方特工执行一项使其移动的行动时，它可以离开该碉堡（见左侧），或者被分配到该碉堡内另一个没有其他特工被分配到的窗户。除此之外，驻防碉堡的特工不能移动（也不能使用代替移动的规则，例如 FLY）。
+[PARAGRAPH] Whenever either player is determining visibility to or from an operative garrisoning a bunker, they can do so to or from the open area of the window the operative is assigned to (note that intervening is still determined with bases as normal). Whenever determining distance to or from an operative garrisoning a bunker, if the alcove of the window it’s assigned to is closer, determine the distance (including control range) to or from that alcove instead. An operative garrisoning a bunker isn’t visible to or within control range of an operative on that bunker’s upper level (or vice versa).
+[PARAGRAPH] 每当任一玩家在确定与某名驻防碉堡的特工之间是否具有视野时，他们可以改为以该特工被分配到的窗户的开口区域为基准来进行判定（请注意，阻碍仍照常以底座来确定）。每当确定与某名驻防碉堡的特工之间的距离时，如果其被分配到的窗户的壁龛更近，则改为以该壁龛为基准确定距离（包括控制范围）。驻防碉堡的特工对于该碉堡上层的特工不可见，也不处于其控制范围内（反之亦然）。
+[PARAGRAPH] Whenever an operative is shooting a friendly operative that’s garrisoning a bunker, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.
+[PARAGRAPH] 每当特工射击一名正在驻防碉堡的己方特工时，如果你可以保留任何掩护豁免，你可以额外保留一个掩护豁免，或者你可以改为将一个掩护豁免作为关键成功保留。这不能与来自制高点地形的改进掩护豁免叠加。
+[PARAGRAPH] Whenever a friendly operative that’s garrisoning a bunker is retaliating, if Heavy terrain is wholly intervening (e.g. it’s retaliating through a window), you resolve the first attack dice (i.e. defender instead of attacker).
+[PARAGRAPH] 每当正在驻防碉堡的己方特工进行反击时，如果重型地形完全构成阻碍（例如它正透过窗户进行反击），则由你结算第一个攻击骰（即由防御方而不是攻击方结算）。
+[HEADING] Action
+[HEADING] 行动
+[PARAGRAPH] Operatives can perform the following universal action.
+[PARAGRAPH] 特工可以执行以下通用行动。
+[HEADING] Bunker Fight 1AP
+[HEADING] 碉堡争斗 1AP
+[PARAGRAPH] Fight with the active operative.
+[PARAGRAPH] 与活跃特工进行近战。
+[PARAGRAPH] In the Select Enemy Operative step, instead select an enemy operative as follows (for the duration of this action, the operatives are treated as being within each other’s control range):
+[PARAGRAPH] 在选择敌方特工步骤中，改为按以下方式选择一名敌方特工（在此行动持续期间，这些特工被视为处于彼此的控制范围内）：
+[EN] If the active operative is not garrisoning a bunker, is on the killzone floor and has the entrance of a bunker within its control range, select an enemy operative garrisoning that bunker.
+[ZH] 如果活跃特工没有驻防碉堡，位于杀戮区地面上，并且有一个碉堡的入口处于其控制范围内，则选择一名驻防该碉堡的敌方特工。
+[EN] If the active operative is garrisoning a bunker, select an enemy operative on the killzone floor that’s within 2" of that bunker’s entrance.
+[ZH] 如果活跃特工正在驻防碉堡，则选择一名位于杀戮区地面上、身处该碉堡入口 2" 以内的敌方特工。
+[PARAGRAPH] This action is treated as a Fight action. An operative cannot perform this action while within control range of an enemy operative. It cannot perform this action unless it’s either garrisoning a bunker, or it’s on the killzone floor and the entrance of a bunker is within its control range.
+[PARAGRAPH] 此行动被视为近战行动。特工不能在其处于敌方特工的控制范围内时执行此行动。除非它正在驻防碉堡，或者它位于杀戮区地面上且有一个碉堡的入口处于其控制范围内，否则它不能执行此行动。
+[HEADING] SETTING UP KILLZONES
+[HEADING] 设置杀戮区
+[PARAGRAPH] Terrain features are critical to a good game of Kill Team, so setting up the killzone correctly is crucial. In mission packs that use specific killzones, mission maps will often show you where to place terrain features. However, for universal mission maps (those that don’t specify the location of terrain features) or mission maps of your own creation, here’s some guidance.
+[PARAGRAPH] 地形模型对于一场精彩的杀戮小队游戏至关重要，因此正确设置杀戮区十分关键。在使用特定杀戮区的任务包中，任务地图通常会告诉你应在何处放置地形模型。然而，对于通用任务地图（即未指定地形模型位置的地图）或你自己创建的任务地图，这里提供一些指南。
+[PARAGRAPH] Try to avoid symmetrical killzones. Asymmetrical set ups are harder to get right, but they provide more variety in gameplay and encourage better generalship. Drop zone selection, tactical variety and player adaptability are three areas of the game that can benefit from asymmetrical set ups. This doesn’t mean asymmetrical set ups are unbalanced — certain fundamentals exist to ensure the killzone is still fair for both players.
+[PARAGRAPH] 尽量避免对称的杀戮区。非对称的布局更难做好，但它们能为玩法提供更多变化，并鼓励更出色的指挥艺术。降落区的选择、战术的多样性和玩家的适应能力，是游戏中可以从非对称布局中受益的三个领域。这并不意味着非对称布局不平衡——某些基本原则的存在确保了杀戮区对双方玩家仍然公平。
+[PARAGRAPH] There must be multiple terrain features at the edge of your drop zone. You should be able to safely conceal your Operatives during set up so they aren’t incapacitated before you’ve activated them; Heavy terrain is best for hiding from operatives on Vantage terrain. If this is unachievable, you can select a Heavy barricade from your equipment.
+[PARAGRAPH] 在你的降落区边缘必须有多个地形模型。你应该能够在设置期间安全地隐蔽你的特工，使其在你激活它们之前不会陷入残废状态；重型地形最适合躲避位于制高点地形上的特工。如果这无法实现，你可以从你的装备中选择一个重型掩体。
+[PARAGRAPH] Limit Vantage terrain within your drop zone. It makes things more exciting if operatives are moving around to gain a better position.
+[PARAGRAPH] 限制你的降落区内的制高点地形。如果特工四处移动以取得更好的位置，这会令事情更加刺激。
+[PARAGRAPH] Concentrate terrain features outside of drop zones. This creates natural fire lanes, encouraging crossfires and tactical movement as operatives manoeuvre for the better position. It also allows operatives to safely move forwards, so long as their flanks are protected.
+[PARAGRAPH] 将地形模型集中在降落区之外。这会形成天然的火力通道，鼓励交叉火力和战术性移动，因为特工要机动到更有利的位置。只要侧翼受到保护，这也能让特工安全地向前移动。
+[PARAGRAPH] The example below is a simple but suitable set up. It has symmetrically inspired elements, whereby each player has a stronghold, a large ruin and a ruined wall within their territory. However, there are differences in size, location and orientation. This ensures the killzone is asymmetrical.
+[PARAGRAPH] 下面的示例是一个简单但合适的布置。它包含受对称性启发的元素：每名玩家都在自己的领地内拥有一座堡垒、一处大型废墟和一段残破的墙。然而，它们在大小、位置和朝向上存在差异。这确保了该杀戮区是不对称的。
+[PARAGRAPH] Each player has two areas with Heavy terrain to safely set up their operatives, and two different Vantage terrain features nearby. There is a healthy spacing between the four dominant buildings, and a varied selection of smaller terrain features between them. This creates an outline of a city block that looks thematic, and creates channels for your operatives to move, shoot and charge through.
+[PARAGRAPH] 每名玩家都有两片带重型地形的区域，可以安全地设置其特工；附近还有两处不同的制高点地形模型。四座主要建筑之间留有充裕的间距，它们之间还分布着多样的小型地形模型。这营造出一个看起来颇具主题感的城市街区轮廓，并为你的特工创造了可穿行的通道，以供移动、射击和冲锋。
+[EN] KILLZONES
+[ZH] 杀戮区
+[EN] Terrain and Movement
+[ZH] 地形与移动
+[EN] Climbing
+[ZH] 攀爬
+[EN] Dropping
+[ZH] 跳落
+[EN] Jumping
+[ZH] 跳跃
+[EN] Terrain Types
+[ZH] 地形类型
+[EN] Heavy
+[ZH] 重型
+[EN] Light
+[ZH] 轻型
+[EN] Blocking
+[ZH] 封闭
+[EN] Vantage
+[ZH] 制高点
+[EN] Accessible
+[ZH] 可穿越
+[EN] Insignificant
+[ZH] 不重要
+[EN] Exposed
+[ZH] 暴露
+[EN] Ceiling
+[ZH] 天花板
+[EN] KILLZONE: VOLKUS
+[ZH] 杀戮区：沃库斯
+[EN] Stronghold
+[ZH] 堡垒
+[EN] Large Ruin
+[ZH] 大型废墟
+[EN] Small Ruin
+[ZH] 小型废墟
+[EN] Heavy Rubble
+[ZH] 重型瓦砾
+[EN] Light Rubble
+[ZH] 轻型瓦砾
+[EN] COMPOUND SIEGE
+[ZH] 复合围城
+[EN] Stockade
+[ZH] 栅墙
+[EN] Bunker
+[ZH] 碉堡
+[EN] Fire Step
+[ZH] 射击踏台
+[EN] Fortified Position
+[ZH] 加固阵地
+[EN] Visibility
+[ZH] 视野
+[EN] Shooting
+[ZH] 射击
+[EN] Fighting
+[ZH] 近战
+[EN] Climbing
+[ZH] 攀爬
+[EN] Opening a Stockade
+[ZH] 破开栅墙
+[EN] OPEN STOCKADE DOOR 1AP
+[ZH] 开启栅墙门 1AP
+[EN] Cityfight
+[ZH] 城市战
+[EN] Condensed Stronghold
+[ZH] 拥挤堡垒
+[EN] Garrisoned Stronghold
+[ZH] 驻防堡垒
+[EN] Action
+[ZH] 行动
+[EN] DOOR FIGHT 1AP
+[ZH] 门间争斗 1AP
+[EN] TYRANID INFESTATION
+[ZH] 泰伦虫灾
+[EN] KILLZONE: GALLOWDARK
+[ZH] 杀戮区：绞架暗渊
+[EN] Gallowdark Wall
+[ZH] 绞架暗渊墙壁
+[EN] Hatchway
+[ZH] 舱门
+[EN] Closed
+[ZH] 关闭
+[EN] Open
+[ZH] 打开
+[EN] Operate Hatch 1AP
+[ZH] 操作舱门 1AP
+[EN] KILLZONE: TOMB WORLD
+[ZH] 杀戮区：墓穴世界
+[EN] Tomb World Wall
+[ZH] 墓穴世界墙壁
+[EN] Hatchway
+[ZH] 舱门
+[EN] Closed
+[ZH] 关闭
+[EN] Open
+[ZH] 打开
+[EN] OPERATE HATCH 1AP
+[ZH] 操作舱门 1AP
+[EN] Breach Point
+[ZH] 突破点
+[EN] Closed
+[ZH] 关闭
+[EN] Open
+[ZH] 打开
+[EN] BREACH 2AP
+[ZH] 破拆 2AP
+[EN] Teleport Pad
+[ZH] 传送面板
+[EN] Sarcophagus And Debris (Light Terrain)
+[ZH] 棺椁和废墟（轻型地形）
+[EN] Close Quarters
+[ZH] 近距离战斗
+[EN] Condensed Environment
+[ZH] 狭窄环境
+[EN] Actions
+[ZH] 行动
+[EN] Guard 1AP
+[ZH] 戒备 1AP
+[EN] On Guard
+[ZH] 戒备状态
+[EN] Hatchway Fight 1AP
+[ZH] 舱门争斗 1AP
+[EN] KILLZONE: BHETA-DECIMA
+[ZH] 杀戮区：贝赫塔-狄希玛
+[EN] Gantry
+[ZH] 龙门架
+[EN] Thermometric Condenser
+[ZH] 高温冷凝器
+[EN] Hazardous Area
+[ZH] 危险区域
+[EN] Restricted Movement
+[ZH] 移动限制
+[EN] Restricted Targeting
+[ZH] 目标限制
+[EN] Equipment
+[ZH] 装备
+[EN] Killzone: Armageddon
+[ZH] 杀戮区：哈米吉多顿
+[EN] Large Ruin
+[ZH] 大型废墟
+[EN] Small Ruin
+[ZH] 小型废墟
+[EN] Light Debris
+[ZH] 轻型残片
+[EN] Heavy Wreck
+[ZH] 重型残骸
+[EN] Light Wreck
+[ZH] 轻型残骸
+[EN] Bunker
+[ZH] 碉堡
+[EN] Searchlight
+[ZH] 探照灯
+[EN] Garrisoning a Bunker
+[ZH] 驻防碉堡
+[EN] Entering and Exiting
+[ZH] 进入和离开
+[EN] Operatives Inside
+[ZH] 内部特工
+[EN] Action
+[ZH] 行动
+[EN] Bunker Fight 1AP
+[ZH] 碉堡争斗 1AP
+[EN] SETTING UP KILLZONES
+[ZH] 设置杀戮区
+[EN] Killzones
+[ZH] 杀戮区

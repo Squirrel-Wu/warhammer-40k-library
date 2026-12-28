@@ -125,5 +125,5 @@
 
 ## 待建册补充项
 
-- 任务页/装备分值、App终审项（计谋CP费用）
+- 任务页/装备分值、App终审项（计谋CP费用已由核心规则默认条款回答＝1CP，2026-12-28）
 - App级交互裁定：Repress挡二×残暴Brutal、Brutish×Shock/致命5+、Gory Tenacity×反击先手时序

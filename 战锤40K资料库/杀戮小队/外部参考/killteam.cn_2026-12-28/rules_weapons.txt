@@ -1,0 +1,316 @@
+来源URL: https://killteam.cn/rules/weapons
+抓取日期: 2026-12-28
+抓取方式: curl 抓 HTML 后解析 Next.js RSC flight 载荷, 按文档顺序抽取 en/zh 双语正文
+
+[HEADING] KILLZONE MAP KEY
+[HEADING] 杀戮区地图图例
+[PARAGRAPH] PLAYER A DROP ZONE AND TERRITORY
+[PARAGRAPH] 玩家 A 的降落区与领地
+[PARAGRAPH] PLAYER A TERRITORY
+[PARAGRAPH] 玩家 A 的领地
+[PARAGRAPH] PLAYER A KILLZONE EDGE
+[PARAGRAPH] 玩家 A 的杀戮区边缘
+[PARAGRAPH] PLAYER В DROP ZONE AND TERRITORY
+[PARAGRAPH] 玩家 В 的降落区与领地
+[PARAGRAPH] PLAYER В TERRITORY
+[PARAGRAPH] 玩家 В 的领地
+[PARAGRAPH] PLAYER В KILLZONE EDGE
+[PARAGRAPH] 玩家 В 的杀戮区边缘
+[PARAGRAPH] OBJECTIVE MARKER
+[PARAGRAPH] 目标标识
+[PARAGRAPH] CENTRELINE
+[PARAGRAPH] 中线
+[PARAGRAPH] CENTRE OF KILLZONE
+[PARAGRAPH] 杀戮区中心
+[PARAGRAPH] NEUTRAL KILLZONE EDGE
+[PARAGRAPH] 中立的杀戮区边缘
+[HEADING] Killzone: Gallowdark Map Key
+[HEADING] 杀戮区：绞架暗渊地图图例
+[PARAGRAPH] LONG WALL
+[PARAGRAPH] 长墙
+[PARAGRAPH] LONG WALL WITH PILLARS
+[PARAGRAPH] 带支柱的长墙
+[PARAGRAPH] LONG WALL WITH HATCHWAY
+[PARAGRAPH] 带舱门的长墙
+[PARAGRAPH] LONG WALL WITH HATCHWAY AND PILLARS
+[PARAGRAPH] 带舱门和支柱的长墙
+[PARAGRAPH] SHORT WALL
+[PARAGRAPH] 短墙
+[PARAGRAPH] SHORT WALL WITH HATCHWAY
+[PARAGRAPH] 带舱门的短墙
+[PARAGRAPH] SHORT WALL WITH HATCHWAY AND PILLARS
+[PARAGRAPH] 带舱门和支柱的短墙
+[PARAGRAPH] WALL END
+[PARAGRAPH] 墙体末端
+[PARAGRAPH] HATCHWAY POSITION ON WALL
+[PARAGRAPH] 舱门在墙上的位置
+[HEADING] Killzone: Tomb World Map Key
+[HEADING] 杀戮区：墓穴世界地图图例
+[PARAGRAPH] LONG WALL WITH BREACH POINT
+[PARAGRAPH] 带突破点的长墙
+[PARAGRAPH] LONG WALL WITH PILLARS/INDICATES NECRON WARRIOR MODELLED SIDE OF WALL
+[PARAGRAPH] 带支柱的长墙/标明墙面哪一侧带有太空死灵战士模型
+[PARAGRAPH] LONG WALL WITH HATCHWAY
+[PARAGRAPH] 带舱门的长墙
+[PARAGRAPH] LONG WALL WITH HATCHWAY AND PILLARS
+[PARAGRAPH] 带舱门和支柱的长墙
+[PARAGRAPH] SHORT WALL
+[PARAGRAPH] 短墙
+[PARAGRAPH] SHORT WALL WITH BREACH POINT
+[PARAGRAPH] 带突破点的短墙
+[PARAGRAPH] SHORT WALL WITH HATCHWAY AND PILLARS
+[PARAGRAPH] 带舱门和支柱的短墙
+[PARAGRAPH] SHORT WALL WITH PILLARS
+[PARAGRAPH] 带支柱的短墙
+[PARAGRAPH] SARCOPHAGUS
+[PARAGRAPH] 棺椁
+[PARAGRAPH] DEBRIS
+[PARAGRAPH] 瓦砾
+[PARAGRAPH] TELEPORT PAD
+[PARAGRAPH] 传送面板
+[PARAGRAPH] WALL END
+[PARAGRAPH] 墙体末端
+[PARAGRAPH] ACCESS POINT POSITION ON WALL
+[PARAGRAPH] 访问点在墙上的位置
+[HEADING] GAME SEQUENCE
+[HEADING] 游戏流程
+[PARAGRAPH] 1. SET UP THE BATTLE
+[PARAGRAPH] 1. 设置战斗
+[EN] Each player selects a kill team for the battle.
+[ZH] 每名玩家为战斗选择一支杀戮小队。
+[EN] Determine a mission pack and mission.
+[ZH] 确定一个任务包和一项任务。
+[EN] Set up terrain features and ensure their types are specified.
+[ZH] 设置地形模型，并确保已指明它们的类型。
+[EN] Roll-off — the winner decides who has initiative. In the Multiplayer Ops mission pack, establish player order for initiative.
+[ZH] 拼骰——胜者决定谁拥有先手权。在多人行动任务包中，确定用于决定先手权的玩家顺序。
+[EN] Set up objective markers. Other than in Killzone: Bheta-Decima, all objective markers must be set up on the killzone floor.
+[ZH] 设置目标标识。除杀戮区：贝赫塔-狄希玛外，所有目标标识都必须设置在杀戮区地面上。
+[EN] Each player selects a different drop zone, starting with the player with initiative.
+[ZH] 由拥有先手权的玩家开始，每名玩家各选择一个不同的降落区。
+[PARAGRAPH] 2. SELECT OPERATIVES
+[PARAGRAPH] 2. 选择特工
+[EN] Each player secretly selects their operatives for the battle, adhering to the selection requirements in their kill team’s rules. They then reveal their selections simultaneously.
+[ZH] 每名玩家秘密挑选自己参加战斗的特工，并遵守其杀戮小队规则中的选择要求。随后，他们同时展示各自的选择。
+[EN] Each player secretly selects up to four equipment options. Each option cannot be selected more than once per player. They then reveal their selections simultaneously.
+[ZH] 每名玩家秘密选择至多四个装备选项。每名玩家不能多次选择同一选项。然后，他们同时展示各自的选择。
+[EN] Each player gains 2CP.
+[ZH] 每名玩家获得 2CP。
+[PARAGRAPH] 3. SET UP OPERATIVES
+[PARAGRAPH] 3. 部署特工
+[EN] Each player alternates setting up an item of equipment that’s set up before the battle (ladders, etc.), starting with the player with initiative. Note it’s item by item, not option by option.
+[ZH] 由拥有先手权的玩家开始，每名玩家轮流设置一件在战斗前设置的装备（爬梯等）。请注意，这是逐件设置，而不是逐选项设置。
+[EN] Each player alternates setting up one third of their kill team (rounding up), starting with the player with initiative. When a player sets up an operative, it must be wholly within their drop zone and must be given a Conceal order.
+[ZH] 由拥有先手权的玩家开始，每名玩家轮流部署其杀戮小队的三分之一（向上取整）。当一名玩家部署一名特工时，该特工必须完全位于其降落区内，并且必须被赋予隐匿命令。
+[PARAGRAPH] 4. PLAY THE BATTLE
+[PARAGRAPH] 4. 进行战斗
+[EN] In the first turning point, the players roll-off and the winner decides who has initiative. If it’s a tie, the player who didn’t have initiative during set up decides (this takes precedence over roll-offs and ties).
+[ZH] 在第一转折点中，玩家们进行拼骰，胜者决定谁拥有先手权。若出现平手，则由在设置期间没有先手权的玩家决定（这一规定的规则优先级高于拼骰与平手）。
+[EN] In the Multiplayer Ops mission pack, establish player order for initiative.
+[ZH] 在多人行动任务包中，确立玩家获得先手权的顺序。
+[PARAGRAPH] 5. END THE BATTLE
+[PARAGRAPH] 5. 结束战斗
+[EN] The battle ends when the mission specifies. If one player has no operatives in the killzone but the battle hasn’t ended, the other player(s) play out each remaining turning point until it does.
+[ZH] 战斗在任务规定时结束。如果一名玩家在杀戮区中没有特工，但战斗尚未结束，其他玩家应依次进行每个剩余的转折点，直到战斗结束。
+[EN] The player with the most VP is the winner. If all the players are tied, it’s a draw. In the Joint Ops mission pack, the mission’s victory condition will specify how to determine the winner.
+[ZH] 拥有最多 VP 的玩家是胜者。如果所有玩家并列，则为平局。在协作行动任务包中，该任务的胜利条件将规定如何判定胜者。
+[HEADING] WEAPON RULES
+[HEADING] 武器规则
+[PARAGRAPH] Weapon rules apply whenever a friendly operative uses a weapon that has them. Common weapon rules can be found below, and you may find rare weapon rules in your kill team’s rules. Weapons gain no benefit from having the same weapon rule more than once, unless the weapon rule has an x, in which case select which x to use. If a friendly operative is using a weapon that has multiple weapon rules that would take effect at the same time, you can choose the order they take effect.
+[PARAGRAPH] 每当一名己方特工使用带有武器规则的武器时，这些武器规则便生效。常见的武器规则见下文，你可能会在你的杀戮小队规则中找到稀有武器规则。一把武器拥有相同的武器规则超过一次不会获得任何好处，除非该武器规则带有一个 x，此时应选择使用哪一个 x。如果一名己方特工正在使用一把具有多项会同时生效的武器规则的武器，你可以选择它们生效的顺序。
+[HEADING] Accurate x
+[HEADING] 精准x
+[PARAGRAPH] You can retain up to x attack dice as normal successes without rolling them. If a weapon has more than one instance of Accurate x, you can treat it as one instance of Accurate 2 instead (this takes precedence over x rules).
+[PARAGRAPH] 你可以保留至多 x 颗攻击骰作为普通成功，而无需掷它们。如果一把武器拥有不止一个精准x，你可以改为将其视为一个精准2（这一规定的规则优先级高于 x 规则）。
+[HEADING] Balanced
+[HEADING] 平衡
+[PARAGRAPH] You can re-roll one of your attack dice.
+[PARAGRAPH] 你可以重掷你的一颗攻击骰。
+[HEADING] Blast x
+[HEADING] 爆炸x
+[PARAGRAPH] The target you select is the primary target. After shooting the primary target, shoot with this weapon against each secondary target in an order of your choice (roll each sequence separately). Secondary targets are other operatives visible to and within x of the primary target, e.g. Blast 2" (they are all valid targets, regardless of a Conceal order). Secondary targets are in cover and obscured if the primary target was.
+[PARAGRAPH] 你选择的目标是主要目标。在射击主要目标之后，按照你选择的顺序，用这把武器向每个次要目标射击（每个序列分别掷骰）。次要目标是指对主要目标可见且位于其 x 范围内的其他特工，例如爆炸 2"（无论它们是否获得隐匿命令，它们都是有效目标）。如果主要目标拥有掩护并被遮挡，次要目标也拥有掩护并被遮挡。
+[HEADING] Brutal
+[HEADING] 残暴
+[PARAGRAPH] Your opponent can only block with critical successes.
+[PARAGRAPH] 你的对手只能使用关键成功来格挡。
+[HEADING] Ceaseless
+[HEADING] 无休
+[PARAGRAPH] You can re-roll any of your attack dice results of one result (e.g. results of 2).
+[PARAGRAPH] 你可以重掷任意颗结果相同的攻击骰（例如结果为 2）。
+[HEADING] Devastating x
+[HEADING] 毁灭x
+[PARAGRAPH] Each retained critical success immediately inflicts x damage on the operative this weapon is being used against, e.g. Devastating 3. If the rule starts with a distance (e.g. 1" Devastating x), inflict x damage on that operative and each other operative visible to and within that distance of it. Note that success isn’t discarded after doing so — it can still be resolved later in the sequence.
+[PARAGRAPH] 每个被保留的关键成功都会立即对正被这把武器攻击的特工造成 x 点伤害，例如毁灭 3。如果该规则以一段距离开头（例如 1" 毁灭x），则对该特工以及每个对它可见且位于该距离内的其他特工造成 x 点伤害。请注意，这样做之后该成功不会被弃置——它仍可在序列的后续流程中结算。
+[HEADING] Heavy
+[HEADING] 重型
+[PARAGRAPH] An operative cannot use this weapon in an activation or counteraction in which it moved, and it cannot move in an activation or counteraction in which it used this weapon. If the rule is Heavy (x only), where x is a move action, only that move is allowed, e.g. Heavy (Dash only). This weapon rule has no effect on preventing the Guard action.
+[PARAGRAPH] 特工不能在它移动过的激活或反应中使用此武器，也不能在它使用过此武器的激活或反应中移动。如果该规则为重型（仅限 x），其中 x 是一种移动行动，那么只允许该移动，例如重型(仅限冲刺)。此武器规则对阻止戒备行动没有任何效果。
+[HEADING] Hot
+[HEADING] 过热
+[PARAGRAPH] After an operative uses this weapon, roll one D6. If the result is less than the weapon’s Hit stat, inflict damage on that operative equal to the result multiplied by two. If it’s used multiple times in one action (e.g. Blast), still only roll one D6.
+[PARAGRAPH] 在一名特工使用此武器后，掷一颗 D6。如果结果小于该武器的命中属性，则对该特工造成等于结果乘以二的伤害。如果它在一个行动中被使用多次（例如爆炸），仍只掷一颗 D6。
+[HEADING] Lethal x+
+[HEADING] 致命x+
+[PARAGRAPH] Your successes equal to or greater than x are critical successes, e.g. Lethal 5+.
+[PARAGRAPH] 你的等于或大于 x 的成功结果为关键成功，例如致命 5+。
+[HEADING] Limited x
+[HEADING] 有限x
+[PARAGRAPH] After an operative uses this weapon a number of times in the battle equal to x, they no longer have it. If it’s used multiple times in one action (e.g. Blast), treat this as one use.
+[PARAGRAPH] 在一名特工于战斗中使用的次数达到 x 次后，该特工便不再拥有此武器。如果它在一个行动中被使用多次（例如爆炸），将其视为一次使用。
+[HEADING] Piercing x
+[HEADING] 穿刺x
+[PARAGRAPH] The defender collects x less defence dice, e.g. Piercing 1. If the rule is Piercing Crits x, this only comes into effect if you retain any critical successes.
+[PARAGRAPH] 防御方收集的防御骰减少 x 颗，例如穿刺 1。如果该规则为关键穿刺x，则只有当你保留任何关键成功时，这一效果才会生效。
+[HEADING] Punishing
+[HEADING] 重击
+[PARAGRAPH] If you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.
+[PARAGRAPH] 如果你保留了任何关键成功，你可以将你的其中一个失败结果保留为普通成功，而不是将其弃置。
+[HEADING] Range x
+[HEADING] 范围x
+[PARAGRAPH] Only operatives within x of the active operative can be valid targets, e.g. Range 9".
+[PARAGRAPH] 只有位于活跃特工 x 范围内的特工才能成为有效目标，例如范围 9"。
+[HEADING] Relentless
+[HEADING] 毫不留情
+[PARAGRAPH] You can re-roll any of your attack dice.
+[PARAGRAPH] 你可以重掷你的任意攻击骰。
+[HEADING] Rending
+[HEADING] 撕裂
+[PARAGRAPH] If you retain any critical successes, you can retain one of your normal successes as a Critical success instead.
+[PARAGRAPH] 如果你保留了任何关键成功，你可以改为将其中一个普通成功作为关键成功保留。
+[HEADING] Saturate
+[HEADING] 集中
+[PARAGRAPH] The defender cannot retain cover saves.
+[PARAGRAPH] 防御方不能保留掩护豁免。
+[HEADING] Seek
+[HEADING] 追踪
+[PARAGRAPH] When selecting a valid target, operatives cannot use terrain for cover. If the rule is Seek Light, operatives cannot use Light terrain for cover. Whilst this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any).
+[PARAGRAPH] 在选择有效目标时，特工不能利用地形获得掩护。如果该规则是追踪轻型，特工不能利用轻型地形获得掩护。虽然这可能使此类特工可以被选为目标（假设它们可见），但这并不会移除它们的掩护豁免（如果有）。
+[HEADING] Severe
+[HEADING] 严重
+[PARAGRAPH] If you don’t retain any critical successes, you can change one of your normal successes to a critical success. The Devastating and Piercing Crits weapon rules still take effect, but Punishing and Rending don’t.
+[PARAGRAPH] 如果你没有保留任何关键成功，你可以将其中一个普通成功改为关键成功。Devastating 和 Piercing Crits 武器规则仍然生效，但重击和撕裂不会生效。
+[HEADING] Shock
+[HEADING] 震荡
+[PARAGRAPH] The first time you strike with a critical success in each sequence, also discard one of your opponent’s unresolved normal successes (or a critical success if there are none).
+[PARAGRAPH] 在每个序列中，你第一次以关键成功出击时，还要丢弃你的对手一个未结算的普通成功（如果没有普通成功，则丢弃一个关键成功）。
+[HEADING] Silent
+[HEADING] 安静
+[PARAGRAPH] An operative can perform the Shoot action with this weapon while it has a Conceal order.
+[PARAGRAPH] 特工在拥有隐匿命令时，可以使用此武器执行射击行动。
+[HEADING] Stun
+[HEADING] 晕眩
+[PARAGRAPH] If you retain any critical successes, subtract 1 from the APL stat of the operative this weapon is being used against until the end of its next activation.
+[PARAGRAPH] 如果你保留了任何关键成功，则从此武器所针对的特工的行动点数上限中减去 1，直到其下次激活结束。
+[HEADING] Torrent x
+[HEADING] 洪流x
+[PARAGRAPH] Select a valid target as normal as the primary target, then select any number of other valid targets within x of the first valid target, but not within control range of friendly operatives, as secondary targets, e.g. Torrent 2". Shoot with this weapon against all of them in an order of your choice (roll each sequence separately).
+[PARAGRAPH] 照常选择一个有效目标作为主要目标，然后选择任意数量的其他有效目标，这些目标位于第一个有效目标的 x 距离以内，但不处于己方特工的控制范围内，作为次要目标，例如洪流 2"。按你选择的顺序，用此武器对所有目标进行射击（每个序列分别掷骰）。
+[HEADING] MARKER/TOKEN GUIDE
+[HEADING] 标识/指示物指南
+[PARAGRAPH] ENGAGE ORDER TOKEN READY/EXPENDED
+[PARAGRAPH] 交战命令指示物 就绪/待机
+[PARAGRAPH] CONCEAL ORDER TOKEN READY/EXPENDED
+[PARAGRAPH] 隐匿命令指示物 就绪/待机
+[PARAGRAPH] INJURED TOKEN
+[PARAGRAPH] 受创指示物
+[PARAGRAPH] GUARD TOKEN
+[PARAGRAPH] 戒备指示物
+[PARAGRAPH] APL +1/-1 TOKEN
+[PARAGRAPH] 行动点数上限 +1/-1 指示物
+[PARAGRAPH] GENERIC TOKENS:
+[PARAGRAPH] 通用指示物：
+[PARAGRAPH] Use these to track rules effects for which you don’t have a specific token.
+[PARAGRAPH] 用这些来追踪你没有特定指示物的规则效果。
+[PARAGRAPH] TAC OPS:
+[PARAGRAPH] 战术行动：
+[PARAGRAPH] These markers are used with the Approved Ops mission pack (available separately).
+[PARAGRAPH] 这些标识与认证行动任务包（可单独获取）配合使用。
+[PARAGRAPH] RECON MARKER
+[PARAGRAPH] 侦察标识
+[PARAGRAPH] SEEK & DESTROY MARKER
+[PARAGRAPH] 搜索与摧毁标识
+[PARAGRAPH] SECURITY MARKER
+[PARAGRAPH] 安全保护标识
+[PARAGRAPH] INFILTRATION MARKER
+[PARAGRAPH] 渗透标识
+[PARAGRAPH] GRENADE TOKENS:
+[PARAGRAPH] 手雷指示物：
+[PARAGRAPH] FRAG
+[PARAGRAPH] 破片
+[PARAGRAPH] KRAK
+[PARAGRAPH] 穿甲
+[PARAGRAPH] STUN
+[PARAGRAPH] 晕眩
+[PARAGRAPH] AMMO PILE MARKER
+[PARAGRAPH] 弹药堆标识
+[PARAGRAPH] COMMS DEVICE MARKER
+[PARAGRAPH] 通讯装置标识
+[PARAGRAPH] MINE MARKER
+[PARAGRAPH] 地雷标识
+[PARAGRAPH] SMOKE GRENADE MARKER
+[PARAGRAPH] 烟雾手雷标识
+[PARAGRAPH] Use this generic side of the marker when you don’t have a specific marker for something.
+[PARAGRAPH] 当你没有针对某事物的特定标识时，使用该标识的此通用面。
+[PARAGRAPH] OBJECTIVE MARKERS
+[PARAGRAPH] 目标标识
+[PARAGRAPH] INITIATIVE TOKEN
+[PARAGRAPH] 先手权指示物
+[EN] KILLZONE MAP KEY
+[ZH] 杀戮区地图图例
+[EN] Killzone: Gallowdark Map Key
+[ZH] 杀戮区：绞架暗渊地图图例
+[EN] Killzone: Tomb World Map Key
+[ZH] 杀戮区：墓穴世界地图图例
+[EN] GAME SEQUENCE
+[ZH] 游戏流程
+[EN] WEAPON RULES
+[ZH] 武器规则
+[EN] Accurate x
+[ZH] 精准x
+[EN] Balanced
+[ZH] 平衡
+[EN] Blast x
+[ZH] 爆炸x
+[EN] Brutal
+[ZH] 残暴
+[EN] Ceaseless
+[ZH] 无休
+[EN] Devastating x
+[ZH] 毁灭x
+[EN] Heavy
+[ZH] 重型
+[EN] Hot
+[ZH] 过热
+[EN] Lethal x+
+[ZH] 致命x+
+[EN] Limited x
+[ZH] 有限x
+[EN] Piercing x
+[ZH] 穿刺x
+[EN] Punishing
+[ZH] 重击
+[EN] Range x
+[ZH] 范围x
+[EN] Relentless
+[ZH] 毫不留情
+[EN] Rending
+[ZH] 撕裂
+[EN] Saturate
+[ZH] 集中
+[EN] Seek
+[ZH] 追踪
+[EN] Severe
+[ZH] 严重
+[EN] Shock
+[ZH] 震荡
+[EN] Silent
+[ZH] 安静
+[EN] Stun
+[ZH] 晕眩
+[EN] Torrent x
+[ZH] 洪流x
+[EN] MARKER/TOKEN GUIDE
+[ZH] 标识/指示物指南
+[EN] Appendix
+[ZH] 附录

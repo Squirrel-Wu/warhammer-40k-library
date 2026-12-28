@@ -1,0 +1,132 @@
+来源URL: https://killteam.cn (站点内嵌术语白名单数据, 取自 /lookup/team/nobz-mob 页面 RSC 载荷)
+抓取日期: 2026-12-28
+抓取方式: curl 抓 HTML 后解析 Next.js RSC flight 载荷中的 glossary whitelist 数组 (128条)
+
+CORE-0003 | Strategy Phase | 战略阶段 | 变体:  | scope=core category=game_structure
+CORE-0004 | Firefight Phase | 交战阶段 | 变体:  | scope=core category=game_structure
+CORE-0018 | Ploy | 计谋 | 变体:  | scope=core category=game_structure
+CORE-0020 | Precedence | 规则优先级 | 变体:  | scope=core category=game_structure
+CORE-0021 | Roll-off | 拼骰 | 变体:  | scope=core category=game_structure
+CORE-0022 | Killzone | 杀戮区 | 变体:  | scope=core category=game_structure
+CORE-0036 | Approved Ops Mission Pack | 认证行动任务包 | 变体:  | scope=core category=game_structure
+CORE-0041 | Classified Format | 分类模式 | 变体:  | scope=core category=game_structure
+CORE-0043 | Game Sequence | 游戏流程 | 变体:  | scope=core category=game_structure
+CORE-0047 | Order | 命令 | 变体:  | scope=core category=order_status
+CORE-0060 | Universal Action | 通用行动 | 变体:  | scope=core category=action
+CORE-0070 | Shoot | 射击 | 变体:  | scope=core category=action
+CORE-0071 | Fight | 近战 | 变体:  | scope=core category=action
+CORE-0073 | Counteract | 反应 | 变体:  | scope=core category=action
+CORE-0104 | Damage | 伤害 | 变体:  | scope=core category=characteristic
+CORE-0109 | Weapon Rules | 武器规则 | 变体:  | scope=core category=characteristic
+CORE-0121 | Bases | 底座 | 变体:  | scope=core category=core_concept
+CORE-0122 | Control Range | 控制范围 | 变体:  | scope=core category=core_concept
+CORE-0123 | Cover | 掩护 | 变体:  | scope=core category=core_concept
+CORE-0124 | Datacard | 数据卡 | 变体:  | scope=core category=core_concept
+CORE-0126 | Distances | 距离 | 变体:  | scope=core category=core_concept
+CORE-0128 | Intervening | 阻碍 | 变体:  | scope=core category=core_concept
+CORE-0129 | Keywords | 关键词 | 变体:  | scope=core category=core_concept
+CORE-0130 | Killzone Floor | 杀戮区地面 | 变体:  | scope=core category=core_concept
+CORE-0131 | Obscured | 遮挡 | 变体:  | scope=core category=core_concept
+CORE-0132 | Operative | 特工 | 变体:  | scope=core category=core_concept
+CORE-0133 | Valid Target | 有效目标 | 变体:  | scope=core category=core_concept
+CORE-0134 | Visible | 可见 | 变体:  | scope=core category=core_concept
+CORE-0146 | Markers | 标识 | 变体:  | scope=core category=token_marker
+CORE-0154 | Accurate x | 精准x | 变体:  | scope=core category=weapon_rule
+CORE-0155 | Balanced | 平衡 | 变体:  | scope=core category=weapon_rule
+CORE-0156 | Blast x | 爆炸x | 变体:  | scope=core category=weapon_rule
+CORE-0157 | Brutal | 残暴 | 变体:  | scope=core category=weapon_rule
+CORE-0158 | Ceaseless | 无休 | 变体:  | scope=core category=weapon_rule
+CORE-0159 | Devastating x | 毁灭x | 变体:  | scope=core category=weapon_rule
+CORE-0161 | Hot | 过热 | 变体:  | scope=core category=weapon_rule
+CORE-0162 | Lethal x+ | 致命x+ | 变体:  | scope=core category=weapon_rule
+CORE-0163 | Limited x | 有限x | 变体:  | scope=core category=weapon_rule
+CORE-0164 | Piercing x | 穿刺x | 变体:  | scope=core category=weapon_rule
+CORE-0165 | Punishing | 重击 | 变体:  | scope=core category=weapon_rule
+CORE-0166 | Range x | 范围x | 变体:  | scope=core category=weapon_rule
+CORE-0167 | Relentless | 毫不留情 | 变体:  | scope=core category=weapon_rule
+CORE-0168 | Rending | 撕裂 | 变体:  | scope=core category=weapon_rule
+CORE-0169 | Saturate | 集中 | 变体:  | scope=core category=weapon_rule
+CORE-0170 | Seek | 追踪 | 变体:  | scope=core category=weapon_rule
+CORE-0171 | Severe | 严重 | 变体:  | scope=core category=weapon_rule
+CORE-0172 | Shock | 震荡 | 变体:  | scope=core category=weapon_rule
+CORE-0173 | Silent | 安静 | 变体:  | scope=core category=weapon_rule
+CORE-0174 | Stun | 晕眩 | 变体: 眩晕 | scope=core category=weapon_rule
+CORE-0175 | Torrent x | 洪流x | 变体:  | scope=core category=weapon_rule
+CORE-0176 | Piercing Crits x | 关键穿刺x | 变体:  | scope=core category=weapon_rule
+CORE-0177 | Seek Light | 追踪轻型 | 变体:  | scope=core category=weapon_rule
+CORE-0178 | Heavy (Dash only) | 重型(仅限冲刺) | 变体:  | scope=core category=weapon_rule
+CORE-0179 | Terrain and Movement | 地形与移动 | 变体:  | scope=core category=terrain
+CORE-0181 | Dropping | 跳落 | 变体:  | scope=core category=terrain
+CORE-0182 | Jumping | 跳跃 | 变体:  | scope=core category=terrain
+CORE-0184 | Light | 轻型 | 变体:  | scope=core category=terrain
+CORE-0185 | Blocking | 封闭 | 变体: 阻挡地形 | scope=core category=terrain
+CORE-0186 | Vantage | 制高点 | 变体:  | scope=core category=terrain
+CORE-0187 | Accessible | 可穿越 | 变体:  | scope=core category=terrain
+CORE-0188 | Insignificant | 不重要 | 变体:  | scope=core category=terrain
+CORE-0189 | Exposed | 暴露 | 变体:  | scope=core category=terrain
+CORE-0190 | Ceiling | 天花板 | 变体:  | scope=core category=terrain
+CORE-0191 | Electrified | 通电 | 变体:  | scope=core category=terrain
+CORE-0192 | Obscuring | 遮挡 | 变体:  | scope=core category=terrain
+CORE-0195 | Stronghold | 堡垒 | 变体:  | scope=core category=terrain
+CORE-0198 | Heavy Rubble | 重型瓦砾 | 变体:  | scope=core category=terrain
+CORE-0199 | Light Rubble | 轻型瓦砾 | 变体:  | scope=core category=terrain
+CORE-0201 | Hazardous Area | 危险区域 | 变体:  | scope=core category=terrain
+CORE-0202 | Cityfight | 城市战 | 变体:  | scope=core category=terrain
+CORE-0203 | Close Quarters | 近距离战斗 | 变体:  | scope=core category=terrain
+CORE-0204 | Killzone: Volkus | 杀戮区：沃库斯 | 变体:  | scope=core category=killzone
+CORE-0205 | Killzone: Gallowdark | 杀戮区：绞架暗渊 | 变体: 绞架暗源 | scope=core category=killzone
+CORE-0206 | Killzone: Bheta-Decima | 杀戮区：贝赫塔-狄希玛 | 变体:  | scope=core category=killzone
+CORE-0207 | Killzone: Tomb World | 杀戮区：墓穴世界 | 变体:  | scope=core category=killzone
+CORE-0209 | Killzone: Armageddon | 杀戮区：哈米吉多顿 | 变体:  | scope=core category=killzone
+CORE-0210 | Killzone: Hivesprawl | 杀戮区：巢城节区 | 变体:  | scope=core category=killzone
+CORE-0211 | Hivesprawl | 巢城节区 | 变体:  | scope=core category=killzone
+CORE-0212 | Manufactorum Ruin | 制造厂废墟 | 变体:  | scope=core category=killzone
+CORE-0213 | Ruin Corner | 废墟转角 | 变体:  | scope=core category=killzone
+CORE-0214 | Capacitor Cluster | 电容堆栈 | 变体:  | scope=core category=killzone
+CORE-0215 | Generator Shrine | 发电神龛 | 变体:  | scope=core category=killzone
+CORE-0216 | Galvanic Pylon | 电流塔 | 变体:  | scope=core category=killzone
+CORE-0217 | Shock Array | 电击阵列 | 变体:  | scope=core category=killzone
+CORE-0218 | Rockcrete Barricade | 混凝土路障 | 变体:  | scope=core category=killzone
+CORE-0277 | Stockade | 栅墙 | 变体:  | scope=core category=terrain_feature
+CORE-0279 | Fire Step | 射击踏台 | 变体:  | scope=core category=terrain_feature
+CORE-0280 | Tyranid Infestation | 泰伦虫灾 | 变体:  | scope=core category=terrain_feature
+CORE-0319 | Terrain Type | 地形类型 | 变体:  | scope=core category=core_concept
+CORE-0322 | Heavy Wreck | 重型残骸 | 变体:  | scope=core category=terrain_feature
+CORE-0323 | Light Wreck | 轻型残骸 | 变体:  | scope=core category=terrain_feature
+CORE-0324 | Light Debris | 轻型残片 | 变体:  | scope=core category=terrain_feature
+CORE-0325 | Searchlight | 探照灯 | 变体:  | scope=core category=terrain_feature
+CORE-0327 | Gantry | 龙门架 | 变体:  | scope=core category=terrain_feature
+CORE-0328 | Thermometric Condenser | 高温冷凝器 | 变体:  | scope=core category=terrain_feature
+CORE-0336 | Breach Point | 突破点 | 变体: 破拆点 | scope=core category=terrain_feature
+CORE-0337 | Condensed Environment | 狭窄环境 | 变体:  | scope=core category=terrain
+CORE-0338 | Condensed Stronghold | 拥挤堡垒 | 变体:  | scope=core category=terrain
+CORE-0339 | Entering and Exiting | 进入和离开 | 变体:  | scope=core category=terrain
+CORE-0340 | Fighting | 近战 | 变体:  | scope=core category=terrain
+CORE-0341 | Fortified Position | 加固阵地 | 变体:  | scope=core category=terrain
+CORE-0342 | Gallowdark Wall | 绞架暗渊墙壁 | 变体:  | scope=core category=terrain_feature
+CORE-0343 | Garrisoned Stronghold | 驻防堡垒 | 变体:  | scope=core category=terrain
+CORE-0344 | Garrisoning a Bunker | 驻防碉堡 | 变体:  | scope=core category=terrain
+CORE-0345 | On Guard | 戒备状态 | 变体:  | scope=core category=terrain
+CORE-0346 | OPEN STOCKADE DOOR 1AP | 开启栅墙门 | 变体:  | scope=core category=action
+CORE-0347 | Opening a Stockade | 破开栅墙 | 变体:  | scope=core category=terrain
+CORE-0348 | Operatives Inside | 内部特工 | 变体:  | scope=core category=terrain
+CORE-0349 | Restricted Movement | 移动限制 | 变体:  | scope=core category=terrain
+CORE-0350 | Restricted Targeting | 目标限制 | 变体:  | scope=core category=terrain
+CORE-0351 | Sarcophagus And Debris (Light Terrain) | 棺椁和废墟（轻型地形） | 变体:  | scope=core category=terrain_feature
+CORE-0352 | Shooting | 射击 | 变体:  | scope=core category=terrain
+CORE-0353 | Teleport Pad | 传送面板 | 变体:  | scope=core category=terrain_feature
+CORE-0354 | Tomb World Wall | 墓穴世界墙壁 | 变体:  | scope=core category=terrain_feature
+CORE-0355 | Visibility | 视野 | 变体: 可见性 | scope=core category=terrain
+CORE-0356 | Initiate Transmission 1AP | 发起传输 | 变体:  | scope=core category=action
+CORE-0357 | Blood Ritual 1AP | 血之仪式 | 变体:  | scope=core category=action
+CORE-0358 | Claim Trophy 1AP | 夺取战利品 | 变体:  | scope=core category=action
+CORE-0359 | Convert Data-Spirit 1AP | 转化机魂 | 变体:  | scope=core category=action
+CORE-0360 | Desecrate 1AP | 亵渎 | 变体:  | scope=core category=action
+CORE-0361 | Direct Signal 1AP | 引导信号 | 变体:  | scope=core category=action
+CORE-0362 | Extract Key 1AP | 提取密钥 | 变体:  | scope=core category=action
+CORE-0363 | Flare 1AP | 发射信号弹 | 变体:  | scope=core category=action
+CORE-0364 | Input Code 1AP | 输入代码 | 变体:  | scope=core category=action
+CORE-0365 | Intercept Enemy Plans 1AP | 拦截敌方计划 | 变体:  | scope=core category=action
+CORE-0366 | Place Device 1AP | 安放装置 | 变体:  | scope=core category=action
+CORE-0367 | Scan Enemies 1AP | 扫描敌人 | 变体:  | scope=core category=action
+CORE-0368 | Sabotage 1AP | 破坏 | 变体:  | scope=core category=action
