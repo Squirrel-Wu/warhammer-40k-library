@@ -1,0 +1,677 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "xv26-stealth-battlesuits",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无多射条款，全队默认单射；内置目标锁定系统只是让隐蔽命令的特工可以反应（反应射击），不属每激活射击次数建模。"
+  },
+  "entries": [
+    {
+      "id": "xv26:kauyon-accurate",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "KAUYON",
+        "name_zh": "考雍",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:344"
+      },
+      "text_en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an enemy operative, its ranged weapons have the Accurate X weapon rule. X is determined by that enemy operative’s location.\nENEMY OPERATIVE LOCATION ACCURATE X\nWithin 3\" of your territory Accurate 1\nWithin your territory Accurate 2\nWithin 3\" of your drop zone Accurate 3",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_within_3_of_own_drop_zone",
+              "prompt": "目标是否位于你的空投区 3 寸内？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 3
+              }
+            ]
+          },
+          "note": "目标在空投区 3 寸内 → 精准 3"
+        },
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "greater_good_active",
+              "prompt": "更大利益是否生效（沙'瓦尔在场且有 2 名以上非无人机友军已失能）？"
+            },
+            {
+              "k": "custom",
+              "name": "target_within_own_territory",
+              "prompt": "目标是否位于你的领土内？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 3
+              }
+            ]
+          },
+          "note": "目标在你的领土内（精准 2）＋更大利益 +1、上限精准 3"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_within_own_territory",
+              "prompt": "目标是否位于你的领土内？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 2
+              }
+            ]
+          },
+          "note": "目标在你的领土内 → 精准 2"
+        },
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "greater_good_active",
+              "prompt": "更大利益是否生效（沙'瓦尔在场且有 2 名以上非无人机友军已失能）？"
+            },
+            {
+              "k": "custom",
+              "name": "target_within_3_of_own_territory",
+              "prompt": "目标是否位于你的领土 3 寸内？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 2
+              }
+            ]
+          },
+          "note": "目标在你的领土 3 寸内（精准 1）＋更大利益 +1"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_within_3_of_own_territory",
+              "prompt": "目标是否位于你的领土 3 寸内？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 1
+              }
+            ]
+          },
+          "note": "目标在你的领土 3 寸内 → 精准 1"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作、目标位置满足任一行时",
+      "ambiguity": true,
+      "notes": "三行位置可重叠（领土内的目标必然也在'领土 3 寸内'；空投区通常在己方领土内），原文未写重叠时取哪行——按'取更高一档'编码（变体按精准 3→2→1 排序，首个条件全真者生效），并存另一读法'表行互斥、按字面只认满足的一行'。变体全不真（目标不满足任一行）时无效果。原文 its ranged weapons 无数据卡限定，通用武器档案（如掷弹兵的破片/穿甲手雷）同样吃考雍精准。更大利益（For the Greater Good，沙'瓦尔能力）：判定精准 X 时 +1、上限精准 3、且须先有至少精准 1（考雍恒满足）——引擎'多条精准封顶精准 2'，不能单独立条，已并入变体 2/4（经 greater_good_active 旗标；未提供该旗标时不计入）。"
+    },
+    {
+      "id": "xv26:markerlight-severe",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Markerlight",
+        "name_zh": "聚光标记灯",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:57"
+      },
+      "text_en": "Markerlight: Whenever an enemy operative is a valid target for this operative, or is visible to this operative and within 2\" of your Ambush marker (see Prepare Ambush strategy ploy), it’s marked. Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s marked, that friendly operative’s ranged weapons have the Severe weapon rule. Note that an operative can be a valid target for this operative even if this operative isn’t the active operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "markerlight_marked",
+          "prompt": "目标是否被聚光标记灯标记（XV26 标记者或 MV75 标记无人机使其成为自己的有效目标，或对其可见且在埋伏标记 2 寸内）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随标记状态生效，原文无期限）"
+      },
+      "timing": "任一 XV26 特工射击被标记目标时",
+      "notes": "持有者两条：XV26 标记者与 MV75 标记无人机（规则文本逐字一致，本条引标记者版；MV75 版仅 this operative 指代不同）。严酷＝无暴成时 1 颗普成升暴。标记条件由 target_token 由用户确认；标记者不必是当前行动特工。"
+    },
+    {
+      "id": "xv26:focused-markerlight-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FOCUSED MARKERLIGHT",
+        "name_zh": "聚焦标记灯",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:19"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Once during this turning point, when a friendly XV26 STEALTH BATTLESUIT operative is shooting that enemy operative, you can use this effect. If you do, improve the Hit stat of ranged weapons on that friendly operative’s datacard by 1 until the end of that action.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "xv26-stealth-battlesuits:designator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个转折点一次"
+      },
+      "timing": "XV26 标记者执行该独特行动选定敌军时",
+      "notes": "前置动作条目（affects: non_damage）：数值效果由 xv26:focused-markerlight 承载，经 setup 关联。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "xv26:focused-markerlight",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FOCUSED MARKERLIGHT",
+        "name_zh": "聚焦标记灯",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:19"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Once during this turning point, when a friendly XV26 STEALTH BATTLESUIT operative is shooting that enemy operative, you can use this effect. If you do, improve the Hit stat of ranged weapons on that friendly operative’s datacard by 1 until the end of that action.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "focused_markerlight",
+          "prompt": "目标是否被聚焦标记灯锁定（本转折点内，XV26 标记者已对其使用）？"
+        }
+      ],
+      "effect": {
+        "hit_improve": 1
+      },
+      "setup": "xv26:focused-markerlight-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每转折点每目标一次（随该效果期生效）"
+      },
+      "timing": "任一 XV26 特工射击被聚焦标记灯锁定的目标时",
+      "notes": "数据卡远程武器命中属性 +1（原文每次射击时可选择启用，按启用处理并注明；触发资格每转折点每目标一次，射哪把哪把受益）。"
+    },
+    {
+      "id": "xv26:electrochaff",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Electrochaff Launcher",
+        "name_zh": "电干扰弹射器",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:89"
+      },
+      "text_en": "Electrochaff Launcher: Once per turning point, when an enemy operative is performing the Shoot action and your opponent selects a valid target (excluding DRONE), you can use this rule, providing this operative isn’t within control range of enemy operatives. If you do, until the end of that action, whenever an enemy operative is shooting a friendly XV26 STEALTH BATTLESUIT operative that’s both visible to and within 3\" of this operative and more than 2\" from that enemy operative:\n• Ignore the Piercing weapon rule.\n• That friendly operative is obscured.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 2
+        },
+        {
+          "k": "custom",
+          "name": "target_visible_within_3_of_lobestar",
+          "prompt": "被射的特工是否对指引者可见且在其 3 寸内？（指引者不能在敌控制范围内）"
+        }
+      ],
+      "effect": {
+        "ignore_pierce": true,
+        "counts_as_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "对方选定为有效目标时启用，效果持续到该行动结束",
+      "notes": "穿刺（含穿暴）无视（引擎键同置穿刺与穿暴为 0，饱和照常）＋该特工视为被遮挡（对方照常结算遮挡：掷攻击骰后弃一颗成功，与 --obscured 取或）。原文'该特工被遮挡'按引擎 counts_as_obscured 编码。被保护的特工不限非无人机（保护句无 excluding DRONE，只有启用句有）。只作用一发：限次规则只作用于一个射击序列。"
+    },
+    {
+      "id": "xv26:prepare-ambush-seek",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PREPARE AMBUSH",
+        "name_zh": "准备埋伏",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:359"
+      },
+      "text_en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an enemy operative that’s within 2\" of that marker, you can use this rule. If you do, that friendly operative’s ranged weapons have the Seek weapon rule until the end of the action. Remove that Ambush marker at the end of that action or in the Ready step of the next turning point (whichever comes first).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "within_ambush_marker",
+          "prompt": "目标是否位于你的埋伏标记 2 寸内（本转折点战略计谋放置过该标记）？"
+        }
+      ],
+      "effect": {
+        "seek": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段放置埋伏标记后，射击标记 2 寸内目标时",
+      "notes": "索敌＝选目标时对方不能借任何地形作掩体（不剥掩体豁免）。标记放置位置：完全位于己方领土内、距敌 2 寸以上；使用该效果的那次行动结束时移除标记（或下一转折点就绪步骤）。与聚光标记灯的'可见且在标记 2 寸内'标记条件联动。"
+    },
+    {
+      "id": "xv26:patient-hunters",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PATIENT HUNTERS",
+        "name_zh": "耐心猎手",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:389"
+      },
+      "text_en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting against or fighting against an expended enemy operative, that friendly operative’s weapons have the Balanced weapon rule and its ranged weapons have the Saturate weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_expended",
+          "prompt": "目标是否已待机（本激活已执行过激活）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced",
+          "saturate"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后射击已待机敌军时",
+      "notes": "战略计谋：默认持续到转折点结束。均衡＝重投一颗攻击骰；饱和＝守方不能保留掩体豁免。近战分支不建模。数据集中文把 Saturate 译作集中，术语硬规范为饱和。"
+    },
+    {
+      "id": "xv26:holowave",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "HOLOWAVE COUNTERMEASURES",
+        "name_zh": "立体影像防御系统",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:376"
+      },
+      "text_en": "Whenever an operative is shooting a friendly XV26 STEALTH BATTLESUIT operative more than 6\" from it, in the Roll Attack Dice step, the attacker must discard one of their unresolved normal successes (or one of their critical successes if there are none). This isn’t cumulative with being obscured.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 6
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "6 寸外被射击的掷攻击骰步骤",
+      "notes": "词表无'攻方弃一颗未结算普成（无普成则弃一颗暴成）'键，只列不算（见报告'引擎词表缺口'；攻击骰减颗属掷后定向弃成功，不同于命中恶化或减攻击骰数）。原文明示不与遮挡叠加：目标被遮挡时不再额外弃。"
+    },
+    {
+      "id": "xv26:bonds-of-unity",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "BONDS OF UNITY",
+        "name_zh": "团结一致",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:400"
+      },
+      "text_en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is activated (excluding DRONE), if it’s visible to and within 6\" of another friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE), you can ignore any changes to that first friendly operative’s APL stat and select one of the following:\n• Ignore any changes to that first friendly operative’s Move stat from being injured until the end of that activation.\n• Ignore any changes to the Hit stat of that first friendly operative’s weapons from being injured until the end of that activation.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "xv26-stealth-battlesuits:shas-vre",
+          "xv26-stealth-battlesuits:designator",
+          "xv26-stealth-battlesuits:infiltrator",
+          "xv26-stealth-battlesuits:liberator",
+          "xv26-stealth-battlesuits:lodestar",
+          "xv26-stealth-battlesuits:neutraliser"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": null,
+          "keywords_none": [
+            "DRONE"
+          ],
+          "v": 6
+        },
+        {
+          "k": "flag",
+          "name": "bonds_ignore_hit_branch",
+          "prompt": "团结一致本激活选的是'无视其武器命中属性因重创的改变'分支吗？"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "不限（每次合资格激活可用，每次 1CP；原文无限次句）"
+      },
+      "timing": "非无人机特工激活时，其 6 寸内有可见的非无人机友军",
+      "notes": "二选一只登记命中分支（ignore_injured 直接免除核心重创命中恶化 1）；移动分支与无视 APL 改动只列不算（移动/APL 层）。未选命中分支或 6 寸内无非无人机可见友军时本条不适用（旗标/友军未提供时程序进待确认，不替用户假设）。"
+    },
+    {
+      "id": "xv26:stealth-fields-distance",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "STEALTH FIELDS",
+        "name_zh": "隐匿力场",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:281"
+      },
+      "text_en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative has a Conceal order, it cannot be visible to enemy operatives more than 3\" from it (this takes precedence over all other rules).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "custom",
+          "name": "attacker_more_than_3_away",
+          "prompt": "对方射手与该特工的距离是否超过 3 寸？"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方尝试寻找/射击目标时",
+      "notes": "可选目标合法性层：隐蔽命令下，3 寸外的敌军'看不见'该特工（优先于一切其他规则，含索敌与制高点）——3 寸外的射击不可选，唯 3 寸内照常。只列不算，供程序正确判定可选性。"
+    },
+    {
+      "id": "xv26:advanced-blacksun",
+      "source": {
+        "type": "equipment",
+        "name_en": "ADVANCED BLACKSUN FILTERS",
+        "name_zh": "先进黑日目镜",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:483"
+      },
+      "text_en": "Whenever a friendly XV26 STEALTH BATTLESUIT operative is shooting an operative that’s obscured, you don’t have to discard one success as a result of that rule. All other effects of obscured apply as normal.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_obscured",
+          "v": true
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "advanced-blacksun-filters",
+        "prompt": "是否选派了〈先进黑日目镜〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被遮挡目标时",
+      "notes": "ignore_obscured 对应'不必因遮挡弃一颗成功'（遮挡对射击序列的全部数值影响即该弃骰）；原文注明遮挡的其他效果照常（如涉及遮挡判定的其他规则），引擎按每序列免弃骰处理。"
+    },
+    {
+      "id": "xv26:grenadier-hit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:78"
+      },
+      "text_en": "Grenadier: This operative can use frag, krak, smoke and stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "xv26-stealth-battlesuits:liberator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "解放者用破片或穿甲手雷射击时",
+      "notes": "命中属性 +1 只限破片（frag）/穿甲（krak）手雷；烟雾/震撼手雷分支无数值。用雷不计入装备限次（不需选派该装备，无需 choice）。"
+    },
+    {
+      "id": "xv26:saviour-protocols",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SAVIOUR PROTOCOLS",
+        "name_zh": "拯救协议",
+        "anchor": "kt_data/official/xv26-stealth-battlesuits.txt:431"
+      },
+      "text_en": "Use this firefight ploy when a friendly XV26 STEALTH BATTLESUIT operative (excluding DRONE) is selected as the valid target of a Shoot action. Select one friendly XV26 STEALTH BATTLESUIT DRONE operative visible to and within 3\" of that first friendly operative to become the valid target instead (even if it wouldn’t normally be valid for this). That friendly DRONE operative is only in cover or obscured if the original target was. This ploy has no effect if the ranged weapon has the Blast or Torrent weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "xv26-stealth-battlesuits:shas-vre",
+          "xv26-stealth-battlesuits:designator",
+          "xv26-stealth-battlesuits:infiltrator",
+          "xv26-stealth-battlesuits:liberator",
+          "xv26-stealth-battlesuits:lodestar",
+          "xv26-stealth-battlesuits:neutraliser"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "非无人机特工被选为射击行动的有效目标时",
+      "notes": "可选目标重定向（合法性层只列不算）：改为该特工 3 寸内对其可见的一台无人机作目标（即使本不合有效目标条件）。新目标的掩体/遮挡状态视同原目标；所用远程武器带爆炸或洪流时本计谋无效。程序不改守方目标，供玩家手动裁定。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "For the Greater Good",
+      "why": "数值已并入 xv26:kauyon-accurate 的变体（精准 +1、上限精准 3，经 greater_good_active 旗标）：引擎'多条精准封顶精准 2'，不能单独立条，见该条 notes"
+    },
+    {
+      "name_en": "XV26 Drone Controller",
+      "why": "战略诡计：无人机无视其规则前两条（行动限制与标识控制）——行动/标识层"
+    },
+    {
+      "name_en": "Multispectrum Sensor Package",
+      "why": "敌方激活前打断，3 寸内友军免费冲刺或改命令（移动层；10 月勘误改为'距本特工 8 寸内的敌军特工被激活时'）"
+    },
+    {
+      "name_en": "SYSTEM JAM",
+      "why": "只减敌军 APL 1（隐蔽命令下用须多花 1AP；APL 增减只列不算）"
+    },
+    {
+      "name_en": "PHOTON GRENADE LAUNCHER",
+      "why": "3+ 掷骰减目标移动 2 寸（移动层，MV15 火炮无人机行动）"
+    },
+    {
+      "name_en": "STEALTH FIELDS — Fall Back 分支",
+      "why": "隐蔽命令下撤退省 1AP（移动层）；3 寸不可见条款已另建合法性条目"
+    },
+    {
+      "name_en": "ENGAGE JET PACK",
+      "why": "一次爬升与一次跳落的垂直距离忽略（移动层）"
+    },
+    {
+      "name_en": "VECTORED RETRO-THRUSTERS",
+      "why": "冲锋后打断免费撤退＋敌军免费重新部署（移动层）；官方问答：戒备贴脸射可先行、'结束移动'类规则仍先结算"
+    },
+    {
+      "name_en": "GHOSTSHROUD",
+      "why": "激活结束时交战改隐蔽（改命令属只列不算；每特工每场一次）"
+    },
+    {
+      "name_en": "HARDWIRED TARGET LOCKS",
+      "why": "隐蔽命令且 3 寸外敌军的特工可以反应，反应前改交战且只能射击（反应射击不属激活内射击次数建模）；反应射不再受 3 寸不可见条款影响属命令判定"
+    },
+    {
+      "name_en": "COUNTER-NETWORK JAMMERS",
+      "why": "战略诡计（装备）：标识控制时争夺敌军 APL 总和视作 -1（标识层）"
+    },
+    {
+      "name_en": "XV26 MULTITRACKERS",
+      "why": "洪流 1\" 升 2\"/3\"（3\" 档限一名次要目标）——洪流只涉次要目标（多目标溅射只列不算），选派走装备四选"
+    },
+    {
+      "name_en": "Homing Beacon",
+      "why": "标识放置与 CP 经济（任务/费用层）"
+    },
+    {
+      "name_en": "Covert Protocols",
+      "why": "隐蔽命令也能反应，但反应中只能拾取/放置/任务行动（反应层）"
+    },
+    {
+      "name_en": "Drone（两台无人机）",
+      "why": "行动限制/标识控制 APL 视作 -1/可视性模型/击杀任务忽略（任务与标识层）"
+    },
+    {
+      "name_en": "Torrent 1\"（双脉冲卡宾枪扫射档数据卡规则）",
+      "why": "洪流只涉次要目标（多目标溅射只列不算），单目标射击序列无效果；已在武器面板"
+    }
+  ]
+}

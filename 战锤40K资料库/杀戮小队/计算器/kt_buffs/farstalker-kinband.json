@@ -1,0 +1,717 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "farstalker-kinband",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无多射条款，全队默认单射。迅拔是反应中的免费射击行动（被打断时额外执行），不属'每激活射击次数'建模（见 not_for_shooting）；齐射是武器规则的多目标条款，各自单独序列。"
+  },
+  "entries": [
+    {
+      "id": "farstalker-kinband:call-the-kill-balanced",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Call The Kill",
+        "name_zh": "号令猎杀",
+        "anchor": "kt_data/official/farstalker-kinband.txt:51"
+      },
+      "text_en": "Call The Kill: STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative to be your mark for the turning point. Whenever a friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against your mark, that friendly operative's weapons have the Balanced weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "call_the_kill_mark",
+          "prompt": "目标是否为本转折点'号令猎杀'选定的猎杀标记？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T2",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "战略阶段启动并选定猎杀标记后，射击该标记时",
+      "notes": "战略诡计：效果持续到转折点结束。均衡＝重投一颗攻击骰。标记被杀可换新目标（同一转折点内可连续换）。官方问答：多目标行动中标记被杀时，在该行动结束、失能特工移除后换新。近战/反击分支不建模。"
+    },
+    {
+      "id": "farstalker-kinband:victory-shriek-balanced",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Victory Shriek",
+        "name_zh": "胜利尖啸",
+        "anchor": "kt_data/official/farstalker-kinband.txt:60"
+      },
+      "text_en": "Victory Shriek: Whenever your mark is incapacitated, you can select one friendly FARSTALKER KINBAND operative within 6\" of this operative. Until the end of the battle, that operative’s weapons have the Balanced weapon rule. Each friendly operative can only be selected for this rule once per battle.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "victory_shriek_selected",
+          "prompt": "该射手是否被'胜利尖啸'选中（杀手头领 6 寸内、猎杀标记被杀时选定，效果到战斗结束）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T4",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每名特工每场限选一次"
+      },
+      "timing": "该特工被胜利尖啸选中后的射击",
+      "notes": "均衡＝重投一颗攻击骰；效果持续整场。前置：杀手头领在场＋其'号令猎杀'的标记被失能＋射手在其 6 寸内（由旗标由用户确认）。"
+    },
+    {
+      "id": "farstalker-kinband:energise-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "ENERGISE",
+        "name_zh": "充能",
+        "anchor": "kt_data/official/farstalker-kinband.txt:13"
+      },
+      "text_en": "Until the end of the turning point or until this operative has shot with its accelerator bow (whichever comes first), all profiles of its accelerator bow have the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "farstalker-kinband:kroot-bow-hunter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "accelerator bow"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "energise_active",
+          "prompt": "弓猎手是否已执行充能（到转折点结束或其用加速弓射击为止）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果至转折点结束或射后终止，以先到者为准）"
+      },
+      "timing": "充能效果期内用加速弓任一箭档射击时",
+      "notes": "致命 5+＝命中骰掷 5+ 即视同普成。全箭档（熔穿/滑翔/伏流）适用（weapon_name_any 按基名加速弓匹配三档）。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "farstalker-kinband:cold-blooded",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Cold-blooded",
+        "name_zh": "冷血无情",
+        "anchor": "kt_data/official/farstalker-kinband.txt:80"
+      },
+      "text_en": "Cold-blooded: Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative’s weapons have the Lethal 5+ weapon rule; if that enemy operative is also injured, this operative’s weapons also have the Rending weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "farstalker-kinband:kroot-cold-blood"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded",
+          "prompt": "目标是否已负伤（损失过至少 1 点耐伤）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_wounded",
+              "prompt": "目标是否已负伤（损失过至少 1 点耐伤）？"
+            },
+            {
+              "k": "custom",
+              "name": "target_injured",
+              "prompt": "目标是否已重创（剩余耐伤低于其总耐伤一半）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "lethal",
+                "x": 5
+              },
+              "rending"
+            ]
+          },
+          "note": "目标已重创：致命 5+ 追加撕裂"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击已负伤目标时",
+      "notes": "词表无'目标已负伤/已重创'谓词，用自定条件表达。负伤（wounded，原文 wounded）＝损失过耐伤；重创（injured）＝剩余耐伤低于一半——变体条件不真时按基础效果（只致命）。近战/反击分支不建模。变体 when 含前提 target_wounded：程序 select_effect 变体短路修复前，若只提供 target_injured 会绕过条目级问询静默注入（injured⇒wounded 语义蕴含、数值不受影响），故把前提补全进变体——待程序修复后可还原为仅 target_injured。"
+    },
+    {
+      "id": "farstalker-kinband:hardy",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Hardy",
+        "name_zh": "强韧",
+        "anchor": "kt_data/official/farstalker-kinband.txt:77"
+      },
+      "text_en": "Hardy: Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "farstalker-kinband:kroot-cold-blood"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时（每颗砍穿骰均可选择）",
+      "notes": "对方的暴击按普伤结算（引擎键逐颗生效；'可以选择'按每颗都用处理）。近战同享，近战分支不验收。"
+    },
+    {
+      "id": "farstalker-kinband:long-sight-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "LONG-SIGHT",
+        "name_zh": "远视",
+        "anchor": "kt_data/official/farstalker-kinband.txt:124"
+      },
+      "text_en": "Until the start of this operative’s next activation:\n• The concealed and stationary profiles of its Kroot hunting rifle have the Lethal 5+ weapon rule.\n• Whenever it’s shooting with its Kroot hunting rifle, enemy operatives cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "farstalker-kinband:kroot-long-sight"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "kroot hunting rifle (concealed)",
+          "kroot hunting rifle (stationary)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "long_sight_active",
+          "prompt": "远视者是否已执行远视（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "远视效果期内用克鲁特猎步枪隐匿或静止档案射击时",
+      "notes": "致命 5+ 只作用于隐匿（concealed）与静止（stationary）档案；机动档不适用（另一条 farstalker-kinband:long-sight-obscured 管免遮挡、全档案）。隐匿档案另有 Concealed Position（战斗中第一次射击行动才能用，数据卡武器规则）。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "farstalker-kinband:long-sight-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "LONG-SIGHT",
+        "name_zh": "远视",
+        "anchor": "kt_data/official/farstalker-kinband.txt:124"
+      },
+      "text_en": "Until the start of this operative’s next activation:\n• The concealed and stationary profiles of its Kroot hunting rifle have the Lethal 5+ weapon rule.\n• Whenever it’s shooting with its Kroot hunting rifle, enemy operatives cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "farstalker-kinband:kroot-long-sight"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "kroot hunting rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "long_sight_active",
+          "prompt": "远视者是否已执行远视（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "远视效果期内用克鲁特猎步枪射击时",
+      "notes": "ignore_obscured 对应 enemy operatives cannot be obscured；三档（隐匿/机动/静止）均适用（weapon_name_any 按基名匹配）。"
+    },
+    {
+      "id": "farstalker-kinband:marked-for-the-hunt-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "MARKED FOR THE HUNT",
+        "name_zh": "狩猎标记",
+        "anchor": "kt_data/official/farstalker-kinband.txt:229"
+      },
+      "text_en": "Remove your Pech’ra marker from the killzone (if any).\nThen place your Pech’ra marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative.Whenever a friendly FARSTALKER KINBAND operative is shooting an enemy operative that has that marker within its control range, that friendly operative’s ranged weapons have the Seek Light weapon rule.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "farstalker-kinband:kroot-tracker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（重放标记即换目标，标记到其下次激活开始或其被移除为止）"
+      },
+      "timing": "追踪者执行该独特行动放置佩奇'拉标记时",
+      "notes": "前置动作条目（affects: non_damage）：数值效果由 farstalker-kinband:marked-for-the-hunt-seeklight 承载，经 setup 关联。执行时不能处于敌方特工控制范围内。原文抽取件中 'operative.Whenever' 两句相连为源文件换行丢失，空白归一后逐字一致。"
+    },
+    {
+      "id": "farstalker-kinband:marked-for-the-hunt-seeklight",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "MARKED FOR THE HUNT",
+        "name_zh": "狩猎标记",
+        "anchor": "kt_data/official/farstalker-kinband.txt:229"
+      },
+      "text_en": "Remove your Pech’ra marker from the killzone (if any).\nThen place your Pech’ra marker visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative.Whenever a friendly FARSTALKER KINBAND operative is shooting an enemy operative that has that marker within its control range, that friendly operative’s ranged weapons have the Seek Light weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "pechra_marker",
+          "prompt": "目标是否带佩奇'拉标记（标记在其控制范围内）？"
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "setup": "farstalker-kinband:marked-for-the-hunt-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随标记存在生效）"
+      },
+      "timing": "射击带佩奇'拉标记的目标时",
+      "notes": "索敌（轻型）＝选目标时对方不能借轻型地形作掩体（重型地形仍可，不剥掩体豁免）。原文前提是该标记位于目标控制范围内（target_token 由用户确认）。"
+    },
+    {
+      "id": "farstalker-kinband:prey",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PREY",
+        "name_zh": "猎物",
+        "anchor": "kt_data/official/farstalker-kinband.txt:348"
+      },
+      "text_en": "Whenever a friendly FARSTALKER KINBAND operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its ranged weapons have the Balanced and Severe weapon rules; if the weapon already has the Balanced weapon rule, it has the Ceaseless and Severe weapon rules instead. Note that operative isn’t restricted from performing those actions after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_charge_fallback_reposition",
+          "prompt": "射手本次激活是否未执行过冲锋、撤退或重新部署行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced",
+          "severe"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后、满足未移动条件射击时",
+      "notes": "本条管'武器本无均衡'的分支：均衡＋严酷。武器本带均衡的分支另立 farstalker-kinband:prey-already-balanced（不懈＋严酷）——两分支经 weapon_rule_any 自动分流；带均衡的武器两条同中时均衡为同名不叠加（无影响），最终＝均衡（自带）＋不懈＋严酷，与原文'改为不懈与严酷'一致。射击后不受未移动限制。"
+    },
+    {
+      "id": "farstalker-kinband:prey-already-balanced",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PREY",
+        "name_zh": "猎物",
+        "anchor": "kt_data/official/farstalker-kinband.txt:348"
+      },
+      "text_en": "Whenever a friendly FARSTALKER KINBAND operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its ranged weapons have the Balanced and Severe weapon rules; if the weapon already has the Balanced weapon rule, it has the Ceaseless and Severe weapon rules instead. Note that operative isn’t restricted from performing those actions after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "balanced"
+        ],
+        "weapon_source": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_charge_fallback_reposition",
+          "prompt": "射手本次激活是否未执行过冲锋、撤退或重新部署行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless",
+          "severe"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后、用自带均衡的武器射击时",
+      "notes": "'武器本带均衡'的分支：不懈＋严酷（代替均衡）。weapon_rule_any=balanced 只匹配自带均衡规则的武器档案（数据集现版射击面板中无自带均衡的远程档案——潜行者之刃为近战，故本分支当前无可匹配对象，保留供面板/勘误更新后自动生效）。与 farstalker-kinband:prey 互为分流。"
+    },
+    {
+      "id": "farstalker-kinband:rogue",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ROGUE",
+        "name_zh": "恶徒",
+        "anchor": "kt_data/official/farstalker-kinband.txt:381"
+      },
+      "text_en": "Whenever an operative is shooting a friendly FARSTALKER KINBAND operative:\n• Ignore the Saturate weapon rule.\n• If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true,
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击结算防御骰时",
+      "notes": "无视饱和（掩体豁免照留）＋掩体豁免改善二选一（多留一个或留成暴成；与制高点的掩体豁免改善不叠加；cover_improve_choice 带内置前提'本来能保留掩体豁免'，与原文 if you can retain any cover saves 一致）。"
+    },
+    {
+      "id": "farstalker-kinband:vengeance-for-the-kinband",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "VENGEANCE FOR THE KINBAND",
+        "name_zh": "为族团复仇",
+        "anchor": "kt_data/official/farstalker-kinband.txt:408"
+      },
+      "text_en": "Use this firefight ploy when a friendly FARSTALKER KINBAND operative is incapacitated by an enemy operative. Until the end of the battle, whenever another friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against that enemy operative, that other friendly operative's weapons have the Relentless weapon rule. You cannot use this ploy again during the battle until that enemy operative is incapacitated.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "vengeance_target",
+          "prompt": "目标是否为触发'为族团复仇'的那名敌军特工（使其队友失能者，效果至其失能或战斗结束）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T3",
+      "duration": "battle",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每场一次（该敌军失能后可对新的加害者再用）"
+      },
+      "timing": "射击触发血仇的那名敌军时",
+      "notes": "不懈＝重投失败面中计数最大那一面的全部骰。效果持续到战斗结束（或该敌军失能）。近战/反击分支不建模。"
+    },
+    {
+      "id": "farstalker-kinband:piercing-shot",
+      "source": {
+        "type": "equipment",
+        "name_en": "PIERCING SHOT",
+        "name_zh": "穿甲弹",
+        "anchor": "kt_data/official/farstalker-kinband.txt:472"
+      },
+      "text_en": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule. If you do, until the end of that action, that weapon has the Piercing 1 weapon rule. You cannot use the Piercing Shot and Toxin Shot rule during the same action.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "kroot rifle",
+          "kroot scattergun",
+          "dual kroot pistols (focused)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "piercing-shot",
+        "prompt": "是否选派了〈穿甲弹〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（备战万一可在战士激活内为其多用一次且不计限次）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "与〈剧毒弹〉同一行动互斥（两装备各建条目，同一行动只应点名其一）。原文限克鲁特步枪/克鲁特霰弹枪/双克鲁特手枪（集中档），猎步枪三档按原文本就吃不到——weapon_name_any 的子串为连续包含匹配，'kroot rifle' 并非 'Kroot hunting rifle …' 的连续子串，不会误匹配，无需排除键。"
+    },
+    {
+      "id": "farstalker-kinband:toxin-shot",
+      "source": {
+        "type": "equipment",
+        "name_en": "TOXIN SHOT",
+        "name_zh": "剧毒弹",
+        "anchor": "kt_data/official/farstalker-kinband.txt:486"
+      },
+      "text_en": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule. If you do, until the end of that action, that weapon has the Lethal 5+ and Stun weapon rules. You cannot use the Piercing Shot and Toxin Shot rule during the same action.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "kroot rifle",
+          "kroot scattergun",
+          "dual kroot pistols (focused)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "toxin-shot",
+        "prompt": "是否选派了〈剧毒弹〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（备战万一可在战士激活内为其多用一次且不计限次）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "与〈穿甲弹〉同一行动互斥。致命 5+ 入 effect；晕眩（Stun）武器规则只涉 APL（APL 增减只列不算）。原文三武器清单不含猎步枪三档——子串为连续包含匹配，'kroot rifle' 并非 'Kroot hunting rifle …' 的连续子串，不会误匹配（边界同穿甲弹条目 notes）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "FARSTALKER（阵营规则）",
+      "why": "战略阶段与反应时改命令（改命令属只列不算）"
+    },
+    {
+      "name_en": "Quick Draw",
+      "why": "被选为射击目标（含爆炸溅射）时打断，免费用双克鲁特手枪（集中档）射击——反应射击不属激活内射击次数建模；条件（就绪、目标合有效）与改交战命令不进数值"
+    },
+    {
+      "name_en": "* Salvo（齐射武器规则）",
+      "why": "至多两个不同目标各打一段序列（多目标只列不算，各自单独结算）；已在武器面板；勘误：目标不得在友军控制范围内"
+    },
+    {
+      "name_en": "*Concealed Position（隐匿阵位）",
+      "why": "整场第一次射击行动才能用隐匿档案（数据卡武器规则，合法层）；已在面板"
+    },
+    {
+      "name_en": "Vicious Duellist / Savage Assault",
+      "why": "近战弃败骰反伤与免费近战行动链（对刀不验收）"
+    },
+    {
+      "name_en": "Beast / Bad-tempered / GATHER",
+      "why": "猎犬行动限制、近战目标强制与免费冲锋移动（近战/移动层）"
+    },
+    {
+      "name_en": "Stalker / STEALTH ATTACK",
+      "why": "隐蔽命令可冲锋与潜袭近战（近战/移动层）"
+    },
+    {
+      "name_en": "FROM THE EYE ABOVE",
+      "why": "只加友军 APL 1（APL 增减只列不算）"
+    },
+    {
+      "name_en": "Ready for Anything",
+      "why": "战士激活内可为其使用生肉/穿甲弹/剧毒弹且不计其每转折点限次（限次放宽/费用层；穿甲弹与剧毒弹条目 cost.limit 已注明）"
+    },
+    {
+      "name_en": "BOUND",
+      "why": "一次爬升的垂直距离前 2 寸忽略（移动层）"
+    },
+    {
+      "name_en": "CUT-THROATS",
+      "why": "只加近战武器攻击属性（上限 5）（对刀不验收）"
+    },
+    {
+      "name_en": "POACH",
+      "why": "免控制标识执行拾取/任务行动（任务行动层）"
+    },
+    {
+      "name_en": "SAVAGE AMBUSH",
+      "why": "近战序列首颗攻击骰改由守方结算（对刀不验收）"
+    },
+    {
+      "name_en": "SLIP AWAY",
+      "why": "激活内撤退省 1AP（移动层）"
+    },
+    {
+      "name_en": "MEAT",
+      "why": "激活时回 D3+1 血（治疗层，猎犬除外）"
+    },
+    {
+      "name_en": "TROPHY",
+      "why": "激活前后把自身 APL 加 1 到激活结束（APL 增减只列不算，每场一次，猎犬除外）"
+    },
+    {
+      "name_en": "Torrent 2\"（德沃吉特剥皮枪数据卡规则）",
+      "why": "洪流只涉次要目标（多目标溅射只列不算），单目标射击序列无效果；已在武器面板"
+    }
+  ]
+}

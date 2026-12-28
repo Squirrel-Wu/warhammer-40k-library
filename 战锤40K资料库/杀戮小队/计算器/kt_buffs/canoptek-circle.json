@@ -1,0 +1,444 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "canoptek-circle",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无多射条款，全队默认单射。几何师'控制冥工'给队友的免费1AP行动可为射击行动，但发生在几何师激活内、目标特工激活之外，不属'每激活射击次数'建模（见 not_for_shooting）。"
+  },
+  "entries": [
+    {
+      "id": "canoptek-circle:matrix-accurate",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Obelisk Node Matrix",
+        "name_zh": "方尖碑节点矩阵",
+        "anchor": "kt_data/official/canoptek-circle.txt:233"
+      },
+      "text_en": "Whenever a friendly CANOPTEK CIRCLE operative is within your OBELISK NODE MATRIX:\n• Weapons on its datacard have the Accurate 1 weapon rule.\n• Add 1 to its APL stat (to a maximum of 3).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "within_obelisk_node_matrix",
+          "prompt": "该特工是否位于你的方尖碑节点矩阵内？（矩阵＝两两相距 6 寸内的节点标记间 20mm 宽连线覆盖的区域；矩阵操纵器可把几何师视为第四节点）"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "位于矩阵内执行射击动作时",
+      "notes": "精准 1＝多保留一颗成功攻击骰（同名不叠加，多条精准取 2 封顶）。只算数据卡上的武器（weapon_source datacard）。APL+1（上限 3）分支只列不算（APL 增减）。设计评述里写'Accurate 2'是旧稿残留，现行勘误正文为 Accurate 1，按正文编码（数据集异常见报告）。"
+    },
+    {
+      "id": "canoptek-circle:transdynamic-amplification",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "TRANSDYNAMIC AMPLIFICATION",
+        "name_zh": "动力转换增幅",
+        "anchor": "kt_data/official/canoptek-circle.txt:353"
+      },
+      "text_en": "Whenever a friendly CANOPTEK CIRCLE operative is shooting, if your OBELISK NODE MATRIX is intervening, or the target is within your OBELISK NODE MATRIX, that friendly operative’s weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "matrix_intervening",
+              "prompt": "你的方尖碑节点矩阵是否介于射手与目标之间（构成阻碍）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "矩阵构成阻碍"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_within_matrix",
+              "prompt": "目标是否位于你的方尖碑节点矩阵内？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "目标在矩阵内"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后射击，两前提任一成立时",
+      "notes": "战略计谋：默认持续到转折点结束（双射两发都算）。两前提为或（互斥变体，都不成立则无效果）。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "canoptek-circle:hypershielding",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "HYPERSHIELDING",
+        "name_zh": "超维护盾",
+        "anchor": "kt_data/official/canoptek-circle.txt:341"
+      },
+      "text_en": "Whenever an operative is shooting a friendly CANOPTEK CIRCLE operative, if your OBELISK NODE MATRIX is intervening, or that friendly operative is within your OBELISK NODE MATRIX, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "matrix_intervening_def",
+              "prompt": "你的方尖碑节点矩阵是否介于对方射手与被射特工之间？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one_result"
+          },
+          "note": "矩阵构成阻碍"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "defender_within_matrix",
+              "prompt": "被射的特工是否位于你的方尖碑节点矩阵内？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one_result"
+          },
+          "note": "被射特工在矩阵内"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰后，两前提任一成立时",
+      "notes": "战略计谋：默认持续到转折点结束。两前提为或（互斥变体）。同一结果的任意颗防御骰都可重投（例如掷出 2 的全部骰）。原文无可见性要求。"
+    },
+    {
+      "id": "canoptek-circle:shield-flare",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SHIELD FLARE",
+        "name_zh": "护盾闪耀",
+        "anchor": "kt_data/official/canoptek-circle.txt:402"
+      },
+      "text_en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly CANOPTEK CIRCLE operative. If your OBELISK NODE MATRIX is intervening, or that friendly operative is within your OBELISK NODE MATRIX, ignore that inflicted damage. Note your opponent determines intervening (i.e. where on their operative’s base to draw the targeting lines from).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "matrix_intervening_flare",
+              "prompt": "你的方尖碑节点矩阵是否介于对方射手与被射特工之间（由对方决定从其特工底座何处画瞄准线）？"
+            }
+          ],
+          "effect": {
+            "dmg_reduce": [
+              {
+                "when": "normal",
+                "min_dmg": 1,
+                "amount": 99,
+                "scope": "first"
+              }
+            ]
+          },
+          "note": "矩阵构成阻碍"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "defender_within_matrix_flare",
+              "prompt": "被射的特工是否位于你的方尖碑节点矩阵内？"
+            }
+          ],
+          "effect": {
+            "dmg_reduce": [
+              {
+                "when": "normal",
+                "min_dmg": 1,
+                "amount": 99,
+                "scope": "first"
+              }
+            ]
+          },
+          "note": "被射特工在矩阵内"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "一颗攻击骰对己方特工造成普伤时",
+      "notes": "单颗普伤骰伤害整颗无视（引擎约定 amount 99＝该骰伤害按 0 结算，scope first＝只作用一颗；对暴伤骰无效）。只作用于一发：限次的交火计谋只作用于一个射击序列。两前提为或（互斥变体）。"
+    },
+    {
+      "id": "canoptek-circle:sacrificial-thrall",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SACRIFICIAL THRALL",
+        "name_zh": "可消耗奴仆",
+        "anchor": "kt_data/official/canoptek-circle.txt:376"
+      },
+      "text_en": "Use this firefight ploy when a friendly CANOPTEK CIRCLE GEOMANCER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly CANOPTEK CIRCLE CANOPTEK operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was.\nThis ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "canoptek-circle:geomancer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "几何师被选为射击行动的有效目标时",
+      "notes": "可选目标重定向（合法性层只列不算）：把目标改为该几何师 3 寸内对其可见的另一名 CANOPTEK 特工（即使那名特工本不合有效目标条件也可）。射击分支：新目标的掩体/遮挡状态视同原目标；所用远程武器带爆炸或洪流时本计谋无效。近战分支不建模。程序不改守方目标，供玩家手动裁定。"
+    },
+    {
+      "id": "canoptek-circle:phase-shifter",
+      "source": {
+        "type": "equipment",
+        "name_en": "PHASE SHIFTER",
+        "name_zh": "移相器",
+        "anchor": "kt_data/official/canoptek-circle.txt:442"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly CANOPTEK CIRCLE GEOMANCER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "canoptek-circle:geomancer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "phase-shifter",
+        "prompt": "是否选派了〈移相器〉（装备给几何师）？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击的掷防御骰步骤开始时",
+      "notes": "附录把 Piercing x 与 Piercing Crits x 定义为同一条'穿刺'规则（穿暴仅保留到暴成才生效），故穿暴的 x 同步恶化；原文注：穿刺 1 因此被无视。引擎键同时恶化穿刺与穿暴，最低 0。"
+    },
+    {
+      "id": "canoptek-circle:weapon-sentinel",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Weapon Sentinel",
+        "name_zh": "武器哨卫",
+        "anchor": "kt_data/official/canoptek-circle.txt:210"
+      },
+      "text_en": "Weapon Sentinel: Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "canoptek-circle:tomb-crawler"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "减益型条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体——可因此被选中（若可见），但掩体豁免（若有）照常保留、不剥。重型地形掩护不受影响。两条墓穴爬行者都适用（同 id 选两条）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "GEOMANTIC DISTURBANCE",
+      "why": "几何师独特行动：对地形上一点 2 寸内各特工掷 2D6 按差值直接造伤（非射击序列）"
+    },
+    {
+      "name_en": "CANOPTEK CONTROL",
+      "why": "给选中队友一次免费 1AP 行动（可为射击行动）——发生在几何师激活内、目标特工激活之外，属激活外射击机会，不属'每激活射击次数'建模；射中移动距离/放置限制与不在敌控制范围内执行的条件不进数值"
+    },
+    {
+      "name_en": "MOLECULAR BREACH",
+      "why": "把队友的下次移动改为传送重置（移动层）"
+    },
+    {
+      "name_en": "Obelisk Node Control",
+      "why": "任务行动改由节点标记判定控制、舱门操作（任务/地形层）"
+    },
+    {
+      "name_en": "OVERCHARGE",
+      "why": "只加友军 APL 1（APL 增减只列不算）"
+    },
+    {
+      "name_en": "CRANIAL OVERLOAD",
+      "why": "只减敌军 APL 1（APL 增减只列不算）"
+    },
+    {
+      "name_en": "Reanimate",
+      "why": "防失能回 1 血＋免费冲刺（非射击序列）；且明文该特工是 Shoot action 的主/次目标时不能使用"
+    },
+    {
+      "name_en": "NANOSCARAB BEAM",
+      "why": "回血最多 3D3（治疗层）"
+    },
+    {
+      "name_en": "Aggressive Defence",
+      "why": "被敌 2 寸内打失能时对那名敌特工造伤（近战结果直接伤害，非射击序列）"
+    },
+    {
+      "name_en": "A Ceaseless Scuttling",
+      "why": "战略诡计：部署一名新巨虫战士（部署层）"
+    },
+    {
+      "name_en": "Steadfast",
+      "why": "判定标识控制时 APL 视作 3（标识层）"
+    },
+    {
+      "name_en": "Expendable Construct",
+      "why": "击杀任务与胜利条件忽略该特工（计分层）"
+    },
+    {
+      "name_en": "MATRIX MANIPULATOR",
+      "why": "条件层：激活/反应内把几何师视为第四节点标记扩展矩阵（矩阵条目的 custom 条件按此判定）；本身不改骰与数值"
+    },
+    {
+      "name_en": "NANOSCARAB CASKETS",
+      "why": "激活时回 D3 血（治疗层）"
+    },
+    {
+      "name_en": "AWAKENED OBELISK NODES",
+      "why": "灵动方尖碑节点计谋 0CP 次数 D3（费用层）"
+    },
+    {
+      "name_en": "CRYPTOGRAVITIC REPULSION",
+      "why": "敌方移动进矩阵距离+1（移动层，每行动一次）"
+    },
+    {
+      "name_en": "SOULDRAIN",
+      "why": "只减敌方近战武器双项伤害（对刀不验收）"
+    },
+    {
+      "name_en": "NODAL RESPONSE",
+      "why": "激活内换用/启用战略计谋（费用层）；官方问答：被对方规则取消时可选另一条或两者都退 CP"
+    },
+    {
+      "name_en": "ANIMATE OBELISK NODES",
+      "why": "移动节点标记代替激活（部署/移动层）"
+    },
+    {
+      "name_en": "*Dimensional Banishment（跨维隔振器武器规则）",
+      "why": "射击后掷 2D6 高于目标剩余耐伤即失能（绕过防失能规则、禁止重生标记）——引擎词表无'射后失能判定'键，只列不算；现行勘误正文加前提'目标尚未失能'（官方原文 UPDATE LOG，数据集未含该前提）"
+    },
+    {
+      "name_en": "Stun / Shock（数据卡武器规则）",
+      "why": "晕眩/震撼武器规则已在武器面板，只涉 APL 与行动终止（APL 增减只列不算）"
+    },
+    {
+      "name_en": "Torrent 1\"（双联高斯收割炮扫射档）",
+      "why": "洪流只涉次要目标（多目标溅射只列不算），单目标射击序列无效果；已在武器面板"
+    }
+  ]
+}

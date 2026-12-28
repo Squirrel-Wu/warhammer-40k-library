@@ -1,0 +1,867 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "hierotek-circle",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "无多射条款，全队默认单射。植入命令给队友的免费1AP行动可为射击行动，但发生在施术特工激活内、目标特工激活之外，不属'每激活射击次数'建模（见 not_for_shooting）；次元伏击的戒备免费射击同理。"
+  },
+  "entries": [
+    {
+      "id": "hierotek-circle:chronometron-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CHRONOMETRON",
+        "name_zh": "精密时计",
+        "anchor": "kt_data/official/hierotek-circle.txt:70"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until this operative is incapacitated or until this action is performed again by a friendly operative (whichever comes first), subtract 1 from the Atk stat of an operative’s weapons whenever it’s shooting that selected operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hierotek-circle:chronomancer",
+          "hierotek-circle:apprentek"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "效果期内每名持有特工至多一枚精密时计效果（行动可由另一特工重做而改挂对象）"
+      },
+      "timing": "时间技师（或仆从技师）执行该支援独特行动选定友军时",
+      "notes": "前置动作条目（affects: non_damage）：数值效果由 hierotek-circle:chronometron-effect 承载，经 setup 关联。仆从技师协助＝仆从技师有与队长冥工技师相同的独特行动（每转折点一项）——仆从技师能用本行动仅当队长选的是时间技师（由选派保证）。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "hierotek-circle:chronometron-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CHRONOMETRON",
+        "name_zh": "精密时计",
+        "anchor": "kt_data/official/hierotek-circle.txt:70"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until this operative is incapacitated or until this action is performed again by a friendly operative (whichever comes first), subtract 1 from the Atk stat of an operative’s weapons whenever it’s shooting that selected operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "chronometron",
+          "prompt": "被射的特工是否带有精密时计效果（效果期内）？"
+        }
+      ],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "setup": "hierotek-circle:chronometron-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随精密时计效果期生效）"
+      },
+      "timing": "敌方射击带精密时计效果的特工时",
+      "notes": "对方武器攻击属性减 1（攻击骰数减 1，最低留 1 颗）。现行卡片正文为 whenever it’s shooting that selected operative——PREVIOUS ERRATAS 曾改为 shooting against, fighting against or retaliating against（现行卡片未含勘误词句，两读对射击结算无差异；官方比对记录见报告）。近战/反击分支不建模。"
+    },
+    {
+      "id": "hierotek-circle:nightmare-shroud",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "NIGHTMARE SHROUD",
+        "name_zh": "梦魇笼罩",
+        "anchor": "kt_data/official/hierotek-circle.txt:80"
+      },
+      "text_en": "Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an enemy operative within 4\" of this operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice and cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules). This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "nightmare_shroud_active",
+          "prompt": "梦魇笼罩是否生效中（灵能术师或仆从技师已执行该行动且效果未到期）？"
+        },
+        {
+          "k": "custom",
+          "name": "attacker_within_4_of_psychomancer",
+          "prompt": "射击的敌方特工是否在梦魇笼罩持有者 4 寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到持有者下次激活开始/其失能/行动被重做，以先到者为准）"
+      },
+      "timing": "敌方特工在持有者 4 寸内射击时",
+      "notes": "deny_attacker_rerolls＝对方该次射击攻击骰不能重投（含指挥重掷？原文 your opponent cannot re-roll their attack dice，引擎清零全部攻骰重投）。'不能把小于 6 的攻击骰留成暴成（如致命/撕裂/严酷所致）'引擎词表无键，只列不算（见报告'引擎词表缺口'）。近战/反击分支不建模。"
+    },
+    {
+      "id": "hierotek-circle:augment-weapon-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUGMENT WEAPON",
+        "name_zh": "强化武器",
+        "anchor": "kt_data/official/hierotek-circle.txt:210"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), select two of the following weapon rules for one weapon from that selected operative’s datacard to have: Lethal 5+, Rending, Saturate, Severe. Note that if you select a staff of light or arcane conduit, you only select the additional weapon rules for either the ranged or melee profile of that weapon. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hierotek-circle:technomancer",
+          "hierotek-circle:apprentek"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "效果期内每名受选特工至多一枚强化武器效果"
+      },
+      "timing": "机械技师（或仆从技师）执行该支援独特行动选定友军时",
+      "notes": "前置动作条目（affects: non_damage）：四条数值条目 hierotek-circle:augment-lethal / augment-rending / augment-saturate / augment-severe 承载，经 setup 关联——原文为四选二，--selected 点名恰好两条（点名多于两条即违背原文）。仆从技师能用本行动仅当队长选的是机械技师。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "hierotek-circle:augment-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUGMENT WEAPON",
+        "name_zh": "强化武器",
+        "anchor": "kt_data/official/hierotek-circle.txt:210"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), select two of the following weapon rules for one weapon from that selected operative’s datacard to have: Lethal 5+, Rending, Saturate, Severe. Note that if you select a staff of light or arcane conduit, you only select the additional weapon rules for either the ranged or melee profile of that weapon. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "augment_weapon",
+          "prompt": "射手是否带有强化武器效果（效果期内）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "setup": "hierotek-circle:augment-weapon-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随强化武器效果期生效）"
+      },
+      "timing": "带强化武器效果的特工用其数据卡远程武器射击时",
+      "notes": "四选二之一：致命 5+。只给该受选特工数据卡上的一把武器（射哪把选哪把即视为该武器获强化）；光之杖/奥术导杖只增强远战或近战其中一档（射击分支按远程档）。"
+    },
+    {
+      "id": "hierotek-circle:augment-rending",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUGMENT WEAPON",
+        "name_zh": "强化武器",
+        "anchor": "kt_data/official/hierotek-circle.txt:210"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), select two of the following weapon rules for one weapon from that selected operative’s datacard to have: Lethal 5+, Rending, Saturate, Severe. Note that if you select a staff of light or arcane conduit, you only select the additional weapon rules for either the ranged or melee profile of that weapon. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "augment_weapon",
+          "prompt": "射手是否带有强化武器效果（效果期内）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "rending"
+        ]
+      },
+      "setup": "hierotek-circle:augment-weapon-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随强化武器效果期生效）"
+      },
+      "timing": "带强化武器效果的特工用其数据卡远程武器射击时",
+      "notes": "四选二之一：撕裂（暴成砍穿时普伤减 1、暴伤加 1）。"
+    },
+    {
+      "id": "hierotek-circle:augment-saturate",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUGMENT WEAPON",
+        "name_zh": "强化武器",
+        "anchor": "kt_data/official/hierotek-circle.txt:210"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), select two of the following weapon rules for one weapon from that selected operative’s datacard to have: Lethal 5+, Rending, Saturate, Severe. Note that if you select a staff of light or arcane conduit, you only select the additional weapon rules for either the ranged or melee profile of that weapon. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "augment_weapon",
+          "prompt": "射手是否带有强化武器效果（效果期内）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "setup": "hierotek-circle:augment-weapon-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随强化武器效果期生效）"
+      },
+      "timing": "带强化武器效果的特工用其数据卡远程武器射击时",
+      "notes": "四选二之一：饱和＝守方不能保留掩体豁免。数据集中文把 Saturate 译作集中，术语硬规范为饱和。"
+    },
+    {
+      "id": "hierotek-circle:augment-severe",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUGMENT WEAPON",
+        "name_zh": "强化武器",
+        "anchor": "kt_data/official/hierotek-circle.txt:210"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), select two of the following weapon rules for one weapon from that selected operative’s datacard to have: Lethal 5+, Rending, Saturate, Severe. Note that if you select a staff of light or arcane conduit, you only select the additional weapon rules for either the ranged or melee profile of that weapon. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "augment_weapon",
+          "prompt": "射手是否带有强化武器效果（效果期内）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "setup": "hierotek-circle:augment-weapon-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随强化武器效果期生效）"
+      },
+      "timing": "带强化武器效果的特工用其数据卡远程武器射击时",
+      "notes": "四选二之一：严酷＝无暴成时 1 颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。"
+    },
+    {
+      "id": "hierotek-circle:reinforce-metal-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "REINFORCE METAL",
+        "name_zh": "加固金属",
+        "anchor": "kt_data/official/hierotek-circle.txt:223"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an attack dice inflicts damage of 3 or more on that operative, subtract 1 from that inflicted damage. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hierotek-circle:technomancer",
+          "hierotek-circle:apprentek"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "效果期内每名受选特工至多一枚加固金属效果"
+      },
+      "timing": "机械技师（或仆从技师）执行该支援独特行动选定友军时",
+      "notes": "前置动作条目（affects: non_damage）：数值效果由 hierotek-circle:reinforce-metal 承载，经 setup 关联。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "hierotek-circle:reinforce-metal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "REINFORCE METAL",
+        "name_zh": "加固金属",
+        "anchor": "kt_data/official/hierotek-circle.txt:223"
+      },
+      "text_en": "SUPPORT. Select one friendly HIEROTEK CIRCLE operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an attack dice inflicts damage of 3 or more on that operative, subtract 1 from that inflicted damage. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "reinforce_metal",
+          "prompt": "被射的特工是否带有加固金属效果（效果期内）？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "setup": "hierotek-circle:reinforce-metal-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随加固金属效果期生效）"
+      },
+      "timing": "敌方攻击骰对带效果特工造成 3 伤以上时",
+      "notes": "每颗造伤 3+ 的攻击骰（普伤或暴伤达 3，按武器面板伤害值判）各减 1，不限次；普伤 2/暴伤 2 的骰不减（原文 damage of 3 or more）。"
+    },
+    {
+      "id": "hierotek-circle:deathmarked-seek",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Deathmarked",
+        "name_zh": "死亡印记",
+        "anchor": "kt_data/official/hierotek-circle.txt:257"
+      },
+      "text_en": "Deathmarked: Whenever this operative ends the Shoot action, the target gains one of your Deathmarked tokens if it wasn’t incapacitated (the primary target, if relevant). Whenever a friendly HIEROTEK CIRCLE DEATHMARK operative is shooting an enemy operative that has one of your Deathmarked tokens, that friendly operative’s ranged weapons have the Seek weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hierotek-circle:deathmark"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "deathmarked",
+          "prompt": "目标是否带有死印指示物（任一死印战士此前射击过且未将其击杀）？"
+        }
+      ],
+      "effect": {
+        "seek": true
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（指示物被使用后不移除，原文无期限）"
+      },
+      "timing": "死印战士射击带死印指示物的目标时",
+      "notes": "索敌＝选目标时对方不能借任何地形作掩体（不剥掩体豁免）。指示物来源：任一死印战士结束射击行动时给未失能的目标（主目标）各一枚；本条按 target_token 由用户确认。"
+    },
+    {
+      "id": "hierotek-circle:multi-dimensional-vision",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "MULTI-DIMENSIONAL VISION",
+        "name_zh": "多次元视觉",
+        "anchor": "kt_data/official/hierotek-circle.txt:264"
+      },
+      "text_en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hierotek-circle:deathmark"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "mdv_active",
+          "prompt": "死印战士是否已执行多次元视觉（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "多次元视觉效果期内执行射击动作时",
+      "notes": "ignore_obscured 对应 enemy operatives cannot be obscured。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "hierotek-circle:relentless-onslaught",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "RELENTLESS ONSLAUGHT",
+        "name_zh": "无情攻势",
+        "anchor": "kt_data/official/hierotek-circle.txt:448"
+      },
+      "text_en": "Whenever a friendly HIEROTEK CIRCLE operative is shooting an operative within 8\" of it, that friendly operative’s ranged weapons have the Balanced weapon rule. Note that when you’re using the Magnify weapon rule, this operative must still be within 8\" of the target to use this rule (not the other friendly operative from which you’re determining a valid target).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_max",
+          "v": 8
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后 8 寸内射击时",
+      "notes": "战略计谋：默认持续到转折点结束。均衡＝重投一颗攻击骰。用磁放大时仍按实际射手与目标距离判定（不按作视点的友军算）。"
+    },
+    {
+      "id": "hierotek-circle:undying-androids",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "UNDYING ANDROIDS",
+        "name_zh": "不死机械",
+        "anchor": "kt_data/official/hierotek-circle.txt:524"
+      },
+      "text_en": "Whenever an operative is shooting a friendly HIEROTEK CIRCLE operative, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_cannot_retain_cover_save"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰前（不能保留任何掩体豁免时）",
+      "notes": "词表无'不掷直接保留一颗防御普成'键，只列不算（语义＝凭空多得一颗只挡普成的防御成功，见报告'引擎词表缺口'）；守方键 cover_save_add 带内置前提'本来能保留掩体豁免'，与本条前提（不能保留任何掩体豁免）相反，不能借用。引擎未算时本条不进数。"
+    },
+    {
+      "id": "hierotek-circle:magnify-ceaseless",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "MAGNIFY (*Magnify weapon rule)",
+        "name_zh": "增幅",
+        "anchor": "kt_data/official/hierotek-circle.txt:466"
+      },
+      "text_en": "*Magnify: Whenever this operative is performing the Shoot action with this weapon, if the target is visible to this operative, and another friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative that has an Engage order and isn’t within control range of enemy operatives is visible to this operative, you can use this rule. If you do, treat that operative as the active operative for the purposes of determining a valid target, cover and obscured. If you do, this weapon has the Ceaseless weapon rule until the end of that action.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "aeonstave",
+          "entropic lance",
+          "staff of light",
+          "abyssal lance",
+          "arcane conduit"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "magnify_conditions_met",
+          "prompt": "是否满足磁放大前提：另一名交战命令、不在敌控制范围内且对该射手可见的己方仆从技师/冥工技师友军，且目标对该射手可见？（含增幅导体放宽后的视点）"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次射击可选择启用（you can use this rule）"
+      },
+      "timing": "带磁放大规则的武器执行射击动作、前提成立时",
+      "notes": "带磁放大武器规则的五把远程档案按武器名精确列出（数据集档案规则串作 'Magnify *'，星号未被引擎基名归一，weapon_rule_any=magnify 匹配不到，故改用武器名；全部磁放大档案即这五把的远程档）。'把该视点特工当作主动特工判定有效目标/掩体/遮挡'＝合法性与位置层，只列不算（目标可从视点位置重新判定，数值不变）。官方比对记录：现行卡片正文无 'that Shoot action’s conditions' 字样，PREVIOUS ERRATAS 含之——按现行卡片正文编码（对数值无差异）。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "hierotek-circle:magnification-conduits",
+      "source": {
+        "type": "equipment",
+        "name_en": "MAGNIFICATION CONDUITS",
+        "name_zh": "增幅导体",
+        "anchor": "kt_data/official/hierotek-circle.txt:562"
+      },
+      "text_en": "Once per turning point, when a friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative is performing the Shoot action, you can use this rule. If you do, select one other friendly HIEROTEK CIRCLE operative (excluding PLASMACYTE) that has an Engage order, isn’t within control range of enemy operatives and is visible to that friendly operative. Until the end of that action, that other friendly operative can be treated as the active operative for the Magnify weapon rule.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "hierotek-circle:chronomancer",
+          "hierotek-circle:psychomancer",
+          "hierotek-circle:technomancer",
+          "hierotek-circle:apprentek"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "仆从技师/冥工技师执行射击动作时启用",
+      "choice": {
+        "group": "equipment",
+        "name": "magnification-conduits",
+        "prompt": "是否选派了〈增幅导体〉？"
+      },
+      "notes": "合法性层只列不算：为磁放大另选视点特工（等离子虫除外，交战命令、不在敌控制范围、对该射手可见），该行动内可将其当作磁放大的主动特工——放宽磁放大原前提（原前提限仆从技师/冥工技师）。与 hierotek-circle:magnify-ceaseless 的 custom 前提联合判定。"
+    },
+    {
+      "id": "hierotek-circle:living-lightning",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "LIVING LIGHTNING",
+        "name_zh": "活闪电",
+        "anchor": "kt_data/official/hierotek-circle.txt:593"
+      },
+      "text_en": "Use this firefight ploy when a friendly HIEROTEK CIRCLE IMMORTAL operative is performing the Shoot action and you select a tesla carbine. Until the end of that action, that weapon doesn’t have the 2\" from its Devastating weapon rule but has the Blast 2\" weapon rule.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hierotek-circle:immortal-despotek",
+          "hierotek-circle:immortal-guardian"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "tesla carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "不朽者用特斯拉卡宾枪执行射击动作时",
+      "notes": "词表无'移除毁灭'键（remove_rules 词表只列 heavy/range），爆炸只涉次要目标——只列不算：该武器失去 2 寸毁灭 1、获得爆炸 2\"。对单目标这是纯减损（本计谋用途在多目标），引擎未算。见报告'引擎词表缺口'。"
+    },
+    {
+      "id": "hierotek-circle:phase-shifter",
+      "source": {
+        "type": "equipment",
+        "name_en": "PHASE SHIFTER",
+        "name_zh": "移相器",
+        "anchor": "kt_data/official/hierotek-circle.txt:617"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly CRYPTEK operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "CRYPTEK"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "phase-shifter",
+        "prompt": "是否选派了〈移相器〉（装备给冥工技师）？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击的掷防御骰步骤开始时",
+      "notes": "附录把 Piercing x 与 Piercing Crits x 定义为同一条'穿刺'规则，故穿暴的 x 同步恶化；原文注：穿刺 1 因此被无视。引擎键同时恶化穿刺与穿暴，最低 0。适用对象为带 CRYPTEK 关键词的队长（仆从技师关键词是 APPRENTEK，不适用）。"
+    },
+    {
+      "id": "hierotek-circle:scuttler-accelerator",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Scuttler (Plasmacyte Accelerator)",
+        "name_zh": "爬行者",
+        "anchor": "kt_data/official/hierotek-circle.txt:173"
+      },
+      "text_en": "Scuttler:\n• Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\n• This operative can perform the Fall Back action for 1 less AP.\n• This operative cannot use any weapons that aren’t on its datacard, or perform unique actions other than Accelerate.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "hierotek-circle:plasmacyte-accelerator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "可选目标合法性：隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯 2 寸内例外（不限地形轻重）。撤退省 1AP 与武器/独特行动限制为行动层，不建模。"
+    },
+    {
+      "id": "hierotek-circle:scuttler-reanimator",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Scuttler (Plasmacyte Reanimator)",
+        "name_zh": "爬行者",
+        "anchor": "kt_data/official/hierotek-circle.txt:237"
+      },
+      "text_en": "Scuttler:\n• Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\n• This operative can perform the Fall Back action for 1 less AP.\n• This operative cannot use any weapons that aren’t on its datacard, or perform unique actions other than Reanimate.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "hierotek-circle:plasmacyte-reanimator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "同 hierotek-circle:scuttler-accelerator（重生等离子虫版）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "INTERSTITIAL COMMAND（四名持有者）",
+      "why": "给选中队友一次免费 1AP 行动（可为射击行动）——发生在施术特工激活内、目标特工激活之外，属激活外射击机会，不属'每激活射击次数'建模；君主版排除加速行动"
+    },
+    {
+      "name_en": "TIMESPLINTER",
+      "why": "传送重置已待机友军（移动层，每转折点一队一次，第一转折点不可用）"
+    },
+    {
+      "name_en": "COUNTERTEMPORAL NANOMINE",
+      "why": "地雷标记只减 4 寸内敌军移动 2 寸（移动层）"
+    },
+    {
+      "name_en": "VISION OF MADNESS",
+      "why": "疯狂指示物剥夺敌方激活（激活层）"
+    },
+    {
+      "name_en": "HARBINGER OF DESPAIR",
+      "why": "绝望标记加任务 AP 费与标识控制 APL 视作（任务/标识层）"
+    },
+    {
+      "name_en": "CANOPTEK REPAIR",
+      "why": "回血至多 D3+3（治疗层；11 月勘误正文；PREVIOUS ERRATAS 旧版作 2D3）"
+    },
+    {
+      "name_en": "REANIMATE",
+      "why": "重生独特行动（部署层）"
+    },
+    {
+      "name_en": "ACCELERATE",
+      "why": "只加死印战士/不朽者 APL 1（APL 增减只列不算）"
+    },
+    {
+      "name_en": "Apprentek Assistance",
+      "why": "解锁仆从技师的技师独特行动（行动层）；对应数值条目的 applies 已按持有者精确 id 列出"
+    },
+    {
+      "name_en": "REANIMATION PROTOCOLS",
+      "why": "重生规程（部署/计分层）"
+    },
+    {
+      "name_en": "LIVING METAL",
+      "why": "每战略阶段回 D3+1 血（治疗层）"
+    },
+    {
+      "name_en": "Steadfast",
+      "why": "标识控制 APL 视作 3（标识层）"
+    },
+    {
+      "name_en": "METHODICAL ELIMINATION",
+      "why": "近战武器精准 1/精准 2（对刀不验收）"
+    },
+    {
+      "name_en": "COMMAND UNDERLINGS",
+      "why": "免费冲刺（移动层）"
+    },
+    {
+      "name_en": "CORTICAL CONTROL",
+      "why": "支援独特行动忽略距离要求（行动层）"
+    },
+    {
+      "name_en": "REANIMATED FUNCTION",
+      "why": "重生标识视作 APL1 友军参与标识控制（标识层）"
+    },
+    {
+      "name_en": "DIMENSIONAL AMBUSH",
+      "why": "死印战士隐蔽命令下可执行戒备行动，打断时免费射击/近战须改交战命令——戒备免费射击不属激活内射击次数建模（参照死亡守望戒备口径）；戒备本身合法性行动层"
+    },
+    {
+      "name_en": "TESSERACT CUBE",
+      "why": "CP 经济（战前选派装备）"
+    },
+    {
+      "name_en": "TESLA WEAVE",
+      "why": "敌方冲锋结束后直接造 D3+1 伤（近战结果直接伤害，非射击序列）"
+    },
+    {
+      "name_en": "Stun / Shock（数据卡武器规则）",
+      "why": "晕眩/震撼武器规则已在武器面板，只涉 APL 与行动终止（APL 增减只列不算）"
+    },
+    {
+      "name_en": "Heavy (Dash only)（突触解体枪数据卡规则）",
+      "why": "重型（限冲刺）限制已在武器面板，由合法性层直接处理（移动过则不能用，冲刺例外）"
+    }
+  ]
+}
