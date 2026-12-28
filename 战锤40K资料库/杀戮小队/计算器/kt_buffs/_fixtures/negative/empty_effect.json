@@ -1,0 +1,20 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "universal",
+  "entries": [
+    {
+      "id": "fx:empty-action",
+      "source": {"type": "universal", "name_en": "FX Empty Action", "name_zh": null,
+                 "anchor": "fixture://handwritten/neg4"},
+      "text_en": "This entry performs a setup action and has no shooting effect at all.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [],
+      "effect": {},
+      "tier": "T2", "cost": {"cp": 0, "ap": 1, "limit": "不限"},
+      "timing": "执行射击动作时",
+      "notes": "夹具用例：affects=shooting 但无数值效果 → 不进数值表，进适用但未算（validate 会按 SCHEMA 判错，属故意负例）。"
+    }
+  ]
+}

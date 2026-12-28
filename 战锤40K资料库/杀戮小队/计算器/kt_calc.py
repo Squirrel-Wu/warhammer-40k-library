@@ -203,14 +203,16 @@ _RES_GEN = re.compile(r"^所需资源是否至少 ([0-9.]+)？$")
 def merge_prompts(prompts):
     """同一资源的多个阈值问句（至少 2？至少 3？）合并成一句；
     条目自己写的 prompt 原样保留。"""
-    authored, gens = [], []
+    authored, gens, out = [], [], []
     for q in prompts or []:
         m = _RES_GEN.match(q or "")
         if m:
             gens.append(float(m.group(1)))
         else:
             authored.append(q)
-    out = list(authored)
+    if authored:
+        # 条目有 prompt 就只用 prompt（不再出现通用措辞）
+        return list(dict.fromkeys(authored))
     if gens:
         gs = sorted(set(gens))
         line = "所需资源是否至少 %g？" % gs[0]
@@ -218,6 +220,9 @@ def merge_prompts(prompts):
             line += "（更高要求：%s）" % "、".join("%g" % g for g in gs[1:])
         out.append(line)
     return out
+
+
+
 
 
 AFFECTS_ZH = {
@@ -507,12 +512,23 @@ class Resolver:
             raise CalcError("武器名为空")
         if ql.isdigit() and 1 <= int(ql) <= len(ws):
             return ws[int(ql) - 1]
-        exact = [w for w in ws if (w["name"]["en"] or "").lower() == ql]
+        # 分隔符归一：空格 / 连字符 / 下划线可混用（hot-shot_lasgun ≡ "hot-shot lasgun"）
+        qn = re.sub(r"[\s_\-]+", "-", ql).strip("-")
+        nfull = [(re.sub(r"[\s_\-]+", "-", (w["name"]["en"] or "").lower()).strip("-"), w)
+                 for w in ws]
+        exact = [w for nf, w in nfull if nf == qn]
         if len(exact) == 1:
             return exact[0]
+        pref = _uniq([w for nf, w in nfull if nf.startswith(qn)])
+        if len(pref) == 1:
+            return pref[0]
+        sub = _uniq([w for nf, w in nfull if qn in nf])
+        if len(sub) == 1:
+            return sub[0]
+        # 逐词前缀/子串（归一后）
         pair = []
-        for w in ws:
-            for t in re.split(r"[\s/()\-]+", (w["name"]["en"] or "").lower()):
+        for nf, w in nfull:
+            for t in nf.split("-"):
                 if t:
                     pair.append((t, w))
         pref = _uniq([w for t, w in pair if t.startswith(ql)])
@@ -523,11 +539,13 @@ class Resolver:
             return sub[0]
         # 回落：通用装备的武器（手雷等），标记 _source=universal
         uws = _uniq([w for w in universal_weapons()
-                     if ql in (w["name"]["en"] or "").lower()])
+                     if qn in re.sub(r"[\s_\-]+", "-", (w["name"]["en"] or "").lower())])
         if len(uws) == 1:
             return uws[0]
         names = ["%d=%s" % (i + 1, w["name"]["en"]) for i, w in enumerate(ws)]
-        raise CalcError("查不到武器「%s」。可选（序号=名称）：%s" % (q, "；".join(names)))
+        raise CalcError("查不到武器「%s」。短名可用空格、连字符或下划线分隔"
+                        "（如 hot-shot_lasgun ≡ \"hot-shot lasgun\"）。"
+                        "可选（序号=名称）：%s" % (q, "；".join(names)))
 
 
 _UNIVERSAL_W_CACHE = []
@@ -587,6 +605,10 @@ class Ctx:
         self.cp = a.cp
         self.double = bool(a.double)
         self.legacy = bool(a.legacy)
+        self.chain = [x.strip() for x in _csv(a.chain)] if a.chain else []
+        self.no_def_t0 = bool(getattr(a, "no_def_t0", False))
+        self.wounds_left = a.wounds_left
+        self.share_limited = bool(getattr(a, "share_limited", False))
         self.all_targets = bool(getattr(a, "all_targets", False))
         self.buffs_extra = list(a.buffs_extra or [])
         self.atk_team = None
@@ -813,32 +835,29 @@ def _eval_one(k, v, p, ctx):
 # ==========================================================================
 
 def _alias_hit(entry_ids, op, team_slug):
+    """applies.operative 匹配＝等值匹配：只认特工 id、site_id、短 id 的完全相等
+    （含 <队>:<短id> / <队代码>:<短id> / <队>:<site_id 尾段> 形式）。
+    不做子串回退——裸队名（如 goremonger）绝不能把限定单特工的条目套到全队。"""
     if not entry_ids:
         return True
-    als = {a.lower() for a in op_aliases(op)}
     disp = op_display(op, team_slug)
-    als.add(disp.lower())
-    pref = [team_slug.lower()]
-    ab = team_abbr(team_slug).lower()
-    if ab != team_slug.lower():
-        pref.append(ab)
-    for p in pref:
-        als.add("%s:%s" % (p, disp.lower()))
-        ordn = op.get("ordinal")
-        if ordn is not None:
-            als.add("%s:%d" % (p, ordn))
+    cand = set()
+    for key in ("id", "site_id"):
+        v = str(op.get(key) or "").strip().lower()
+        if v:
+            cand.add(v)
+    code = team_code(team_slug).lower()
+    for p in {str(team_slug).lower(), code}:
+        if disp:
+            cand.add("%s:%s" % (p, disp.lower()))
         for key in ("id", "site_id"):
-            oid = op.get(key) or ""
+            oid = str(op.get(key) or "")
             if ":" in oid:
-                als.add("%s:%s" % (p, oid.split(":", 1)[1]))
-    for e in entry_ids:
-        el = str(e).lower()
-        if el in als:
-            return True
-        for a in als:
-            if el and (el in a or a in el):
-                return True
-    return False
+                cand.add("%s:%s" % (p, oid.split(":", 1)[1].lower()))
+    if disp:
+        cand.add(disp.lower())
+    want = {str(x).strip().lower() for x in entry_ids if str(x).strip()}
+    return bool(want & cand)
 
 
 def _rule_base(s):
@@ -1310,12 +1329,16 @@ def expand_kwargs(panel_base, scen, ac, dc):
 
 
 def pick_variant(results, direction="defender"):
-    """[(kill, edmg, kwargs, note)] → 择优。
+    """[(kill, edmg, kwargs, note[, raw])] → 择优。
     direction="defender"（默认）：杀率低者，再比期望伤低者；同一结果下攻方取期望伤高者。
     direction="attacker"：杀率高者，再比期望伤高者（duration=action 攻方放置择优）。"""
     if len(results) == 1:
-        k, e, kw, n = results[0]
-        return k, e, kw, n, ""
+        r = results[0]
+        if len(r) == 5:
+            k, e, kw, n, raw = r
+            return k, e, kw, n, raw, ""
+        k, e, kw, n = r
+        return k, e, kw, n, None, ""
     if direction == "attacker":
         best = max(results, key=lambda r: (round(r[0], 12), round(r[1], 12)))
         grp = [r for r in results if abs(r[0] - best[0]) < 1e-12]
@@ -1327,7 +1350,8 @@ def pick_variant(results, direction="defender"):
         winner = min(grp, key=lambda r: r[1])
         tag = "（已按守方择优）"
     notes = sorted({r[3] for r in results if r[3]})
-    return winner[0], winner[1], winner[2], winner[3], \
+    raw = winner[4] if len(winner) == 5 else None
+    return winner[0], winner[1], winner[2], winner[3], raw, \
         ("；".join(notes) + tag) if notes else tag
 
 
@@ -1518,6 +1542,13 @@ def gather(files, ctx):
         bad, _lo = check_effect_keys(e)
         if bad:
             uncomputed.append((e, "（效果键越词表：%s，只列不算）" % "、".join(bad), []))
+            continue
+        if not e.get("effect") and \
+                not any(va.get("effect") for va in (e.get("variants") or [])
+                        if isinstance(va, dict)):
+            # affects=shooting 但 effect 与变体全空：纯前置动作/标记类条目，
+            # 不进数值表（⑦）
+            uncomputed.append((e, "（无数值效果：前置动作/标记类，只列不算）", []))
             continue
         _effx, st, prompts = select_effect(e, ctx)
         if st == "no":
@@ -1755,11 +1786,12 @@ def apply_injured(kw, ctx, ac):
     return kw
 
 
-def entry_duration(e):
+def entry_duration(e, share_limited=False):
     """条目生效时长 → "one"（双射只作用于一发）或 "both"（两发都算）。
     填了 duration：activation/turning_point/battle → both；兼容旧值 action → one。
     没填：由 cost.limit 判断——限次的（每转折点一次、每场一次、每激活一次等）→ one；
-    不限次的 → both。"""
+    不限次的 → both。share_limited=True（--share-limited，旧手册读法）时把"没填且限次"
+    的条目当作两发同享；显式填的 duration 不受影响。"""
     d = e.get("duration")
     if d in ("activation", "turning_point", "battle"):
         return "both"
@@ -1769,11 +1801,17 @@ def entry_duration(e):
         return "both"  # 战略计谋默认持续到转折点结束：双射两发都算
     limit = str((e.get("cost") or {}).get("limit") or "").strip()
     if limit and limit != "不限":
-        return "one"
+        return "both" if share_limited else "one"
     return "both"
 
 
+def _raw_e(dist):
+    """未截断的原始期望伤。"""
+    return sum(x * p for x, p in dist.items())
+
+
 def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=None):
+    share = getattr(ctx, "share_limited", False)
     full = list(entries) + [e for e in (base_entries or []) if e not in entries]
     atk_e = [e for e in full if e.get("side") == "attacker"]
     def_e = [e for e in full if e.get("side") == "defender"]
@@ -1784,17 +1822,18 @@ def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=No
     dropped_all = []
     results = []
     placed = False
-    if max(1, shots) == 2 and any(entry_duration(e) == "one" for e in entries):
+    strict_one = [e for e in entries if entry_duration(e, False) == "one"]
+    if max(1, shots) == 2 and any(entry_duration(e, share) == "one" for e in entries):
         # 单发（限次/单次）条目只作用于其中一发：攻/守各自择优放置。
         # 四种放置组合都算：攻方放第1/2发 × 守方挡第1/2发。
         a_short = compose_attacker([eff_effect(e, ctx) for e in atk_e
-                                    if entry_duration(e) == "one"])
+                                    if entry_duration(e, share) == "one"])
         d_short = compose_defender([eff_effect(e, ctx) for e in def_e
-                                    if entry_duration(e) == "one"])
+                                    if entry_duration(e, share) == "one"])
         ac_long = compose_attacker([eff_effect(e, ctx) for e in atk_e
-                                    if entry_duration(e) == "both"])
+                                    if entry_duration(e, share) == "both"])
         dc_long = compose_defender([eff_effect(e, ctx) for e in def_e
-                                    if entry_duration(e) == "both"])
+                                    if entry_duration(e, share) == "both"])
         variants = expand_kwargs(base, scen, ac_long, dc_long)
         for kw, note in variants:
             kw, dropped = _engine_filter(dict(kw))
@@ -1810,7 +1849,8 @@ def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=No
             dropped_all += dr1 + dr2 + dr3
             for seq in ([d11, d00], [d10, d01], [d01, d10], [d00, d11]):
                 kill, edmg, _h = eng.volley(seq, ctx.hp)
-                results.append((kill, edmg, kw, note))
+                raw = sum(_raw_e(d) for d in seq)
+                results.append((kill, edmg, kw, note, raw))
         placed = True
     else:
         variants = expand_kwargs(base, scen, ac_all, dc_all)
@@ -1819,19 +1859,23 @@ def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=No
             dropped_all += dropped
             dist = eng.shoot_dist(**kw)
             kill, edmg, _hp = eng.volley([dist] * max(1, shots), ctx.hp)
-            results.append((kill, edmg, kw, note))
-    kill, edmg, _kw, _note, why = pick_variant(results, direction)
+            results.append((kill, edmg, kw, note, _raw_e(dist) * max(1, shots)))
+    kill, edmg, _kw, _note, raw, why = pick_variant(results, direction)
     if placed:
         why = (why + "；" if why else "") + "只作用于一发（攻守各自择优放置）"
+    elif share and strict_one and max(1, shots) == 2:
+        why = (why + "；" if why else "") + "双发同享读法：限次条目按两发同享（旧手册读法）"
     if dropped_all:
         why = (why + " " if why else "") + \
             "引擎暂不支持以下增补参数，按无处理：%s" % "、".join(sorted(set(dropped_all)))
-    return kill, edmg, why.strip()
+    return kill, edmg, raw, why.strip()
 
 
 def run_engine_legacy(panel, ctx, entries, shots, direction, old, base_entries=None):
-    """旧引擎对照。旧引擎不支持的参数按无处理并回报；单发（限次）条目在双射时
-    同样只作用于一发并择优放置。"""
+    """旧引擎对照。与默认路径同一套场景合成（哪些条目作用在哪一发），只是最后调用
+    旧引擎：单发（限次）条目在双射时只作用于一发（攻/守各自择优放置），两发条目
+    构成基线。旧引擎不支持的参数按无处理并回报。"""
+    share = getattr(ctx, "share_limited", False)
     full = list(entries) + [e for e in (base_entries or []) if e not in entries]
     atk_e = [e for e in full if e.get("side") == "attacker"]
     def_e = [e for e in full if e.get("side") == "defender"]
@@ -1839,6 +1883,14 @@ def run_engine_legacy(panel, ctx, entries, shots, direction, old, base_entries=N
     dc = compose_defender([eff_effect(e, ctx) for e in def_e])
     base = apply_injured(panel.base_kwargs(), ctx, ac)
     scen = scenario_kwargs(ctx)
+    atk_long = [e for e in atk_e if entry_duration(e, share) == "both"]
+    def_long = [e for e in def_e if entry_duration(e, share) == "both"]
+    atk_one = [e for e in atk_e if entry_duration(e, share) == "one"]
+    def_one = [e for e in def_e if entry_duration(e, share) == "one"]
+    ac_long = compose_attacker([eff_effect(e, ctx) for e in atk_long])
+    dc_long = compose_defender([eff_effect(e, ctx) for e in def_long])
+    ac_one = compose_attacker([eff_effect(e, ctx) for e in atk_one])
+    dc_one = compose_defender([eff_effect(e, ctx) for e in def_one])
     kw = dict(A=base["A"], hit=base["hit"], dmg_n=base["dmg_n"],
               dmg_c=base["dmg_c"], save=base["save"])
     for k in ("lethal", "pierce", "pierce_crits", "saturate", "severe",
@@ -1849,27 +1901,27 @@ def run_engine_legacy(panel, ctx, entries, shots, direction, old, base_entries=N
         kw["dev"] = base["dev"]
     if base.get("accurate"):
         kw["auto_norm"] = base["accurate"]
-    bal = 1 if (base.get("balanced") or ac["balanced"]) else 0
-    if ac["lethal"] is not None:
-        kw["lethal"] = min(kw["lethal"], ac["lethal"]) if kw.get("lethal") else ac["lethal"]
-    if ac["pierce"]:
-        kw["pierce"] = max(kw.get("pierce") or 0, ac["pierce"])
-    if ac["pierce_crits"]:
-        kw["pierce_crits"] = max(kw.get("pierce_crits") or 0, ac["pierce_crits"])
-    if ac["dev"]:
-        kw["dev"] = max(kw.get("dev") or 0, ac["dev"])
-    if ac["accurate"]:
-        kw["auto_norm"] = max(kw.get("auto_norm") or 0, ac["accurate"])
+    bal = 1 if (base.get("balanced") or ac_long["balanced"]) else 0
+    if ac_long["lethal"] is not None:
+        kw["lethal"] = min(kw["lethal"], ac_long["lethal"]) if kw.get("lethal") else ac_long["lethal"]
+    if ac_long["pierce"]:
+        kw["pierce"] = max(kw.get("pierce") or 0, ac_long["pierce"])
+    if ac_long["pierce_crits"]:
+        kw["pierce_crits"] = max(kw.get("pierce_crits") or 0, ac_long["pierce_crits"])
+    if ac_long["dev"]:
+        kw["dev"] = max(kw.get("dev") or 0, ac_long["dev"])
+    if ac_long["accurate"]:
+        kw["auto_norm"] = max(kw.get("auto_norm") or 0, ac_long["accurate"])
     for b in ("saturate", "severe", "rending", "punishing", "relentless", "ceaseless"):
-        if ac[b]:
+        if ac_long[b]:
             kw[b] = True
-    kw["balance"] = bal + ac["reroll_one"]
-    if ac["hit_improve"]:
-        kw["hit"] = max(2, kw["hit"] - ac["hit_improve"])
-    if ac["attack_add"]:
-        kw["A"] += ac["attack_add"]
-    if ac["crit_d3"]:
-        kw["crit_d3"] = sorted(ac["crit_d3"])[0]
+    kw["balance"] = bal + ac_long["reroll_one"]
+    if ac_long["hit_improve"]:
+        kw["hit"] = max(2, kw["hit"] - ac_long["hit_improve"])
+    if ac_long["attack_add"]:
+        kw["A"] += ac_long["attack_add"]
+    if ac_long["crit_d3"]:
+        kw["crit_d3"] = sorted(ac_long["crit_d3"])[0]
     kw["in_cover"] = scen["in_cover"]
     kw["obscured"] = scen["obscured"] and not dc["cannot_be_obscured"]
     missing = []
@@ -1891,6 +1943,9 @@ def run_engine_legacy(panel, ctx, entries, shots, direction, old, base_entries=N
         missing.append("严酷打击")
     if ac["dmg_add_n"] or ac["dmg_add_c"]:
         missing.append("伤害平加")
+    if dc["dmg_cap"] is not None:
+        missing.append("伤害封顶")
+
     def _ldist(extra_ac=None, extra_dc=None):
         kw2 = dict(kw)
         if extra_ac:
@@ -1916,49 +1971,57 @@ def run_engine_legacy(panel, ctx, entries, shots, direction, old, base_entries=N
             kw2["in_cover"] = kw2["in_cover"] or extra_dc["counts_as_in_cover"] is not None
         return old.shoot_dist(**kw2)
 
+    def _raw_e(dist):
+        return sum(x * p for x, p in dist.items())
+
     d00 = _ldist()
-    if max(1, shots) == 2 and any(entry_duration(e) == "one" for e in entries):
-        a_short = compose_attacker([eff_effect(e, ctx) for e in atk_e
-                                    if entry_duration(e) == "one"])
-        d_short = compose_defender([eff_effect(e, ctx) for e in def_e
-                                    if entry_duration(e) == "one"])
-        d11 = _ldist(a_short, d_short)
-        d10 = _ldist(a_short, None)
-        d01 = _ldist(None, d_short)
+    if max(1, shots) == 2 and (atk_one or def_one):
+        # 单发条目只作用于一发：四种放置组合都算（攻方放第1/2发 × 守方挡第1/2发）
+        d11 = _ldist(ac_one, dc_one)
+        d10 = _ldist(ac_one, None)
+        d01 = _ldist(None, dc_one)
         results = []
         for seq in ([d11, d00], [d10, d01], [d01, d10], [d00, d11]):
             kill, edmg, _h = old.volley(seq, ctx.hp)
-            results.append((kill, edmg, kw, ""))
-        kill, edmg, _kw, _n, _why = pick_variant(results, direction)
-        return kill, edmg, missing + ["单发条目只作用于一发（攻守各自择优放置）"]
+            results.append((kill, edmg, kw, "", sum(_raw_e(d) for d in seq)))
+        kill, edmg, _kw, _n, raw, _why = pick_variant(results, direction)
+        return (kill, edmg, raw,
+                missing + ["单发条目只作用于一发（攻守各自择优放置）"])
     kill, edmg, _hp = old.volley([d00] * max(1, shots), ctx.hp)
-    return kill, edmg, missing
+    return kill, edmg, _raw_e(d00) * max(1, shots), missing
 
 
 def row_of(label, entries, panel, ctx, ac, dc, shots, old=None, base_kill=None,
            direction="attacker", base_entries=None):
     leg, why, how = legality_check(panel, ac, ctx, dc)
-    cost = "·".join(x for x in (entry_cost(e) for e in entries)
-                    if x and x != "—") or ""
+    cost_toks = []
+    for x in (entry_cost(e) for e in entries):
+        if x and x != "—":
+            cost_toks.extend(t for t in x.split("·") if t)
+    cost = "·".join(dict.fromkeys(cost_toks)) or ""
+    prereq_all = []
+    for x in (setup_note(e, ctx.by_id) for e in entries):
+        if x:
+            prereq_all.extend(t for t in x.split("；") if t)
     row = {"label": label, "buffs": [entry_label(e) for e in entries],
            "cost": cost,
-           "prereq": "；".join(x for x in (setup_note(e, ctx.by_id) for e in entries) if x),
+           "prereq": "；".join(dict.fromkeys(prereq_all)),
            "legality": leg, "legality_why": why, "legality_how": how,
-           "kill": None, "edmg": None, "delta": None, "note": ""}
+           "kill": None, "edmg": None, "raw_edmg": None, "delta": None, "note": ""}
     if leg == "blocked":
         return row
     if old is not None:
-        kill, edmg, missing = run_engine_legacy(panel, ctx, entries, shots,
-                                                direction, old,
-                                                base_entries=base_entries)
+        kill, edmg, raw, missing = run_engine_legacy(panel, ctx, entries, shots,
+                                                     direction, old,
+                                                     base_entries=base_entries)
         if missing:
             row["note"] = "旧引擎不支持：%s（按无处理）" % "、".join(sorted(set(missing)))
     else:
-        kill, edmg, note = run_engine(panel, ctx, entries, shots, direction,
-                                      base_entries=base_entries)
+        kill, edmg, raw, note = run_engine(panel, ctx, entries, shots, direction,
+                                           base_entries=base_entries)
         if note:
             row["note"] = note
-    row["kill"], row["edmg"] = kill, edmg
+    row["kill"], row["edmg"], row["raw_edmg"] = kill, edmg, raw
     if base_kill is not None and kill is not None:
         row["delta"] = kill - base_kill
     return row
@@ -1972,6 +2035,10 @@ def compute_table(ctx, files, old=None):
     hp = int(ctx.def_op.get("wounds") or 0)
     if hp <= 0:
         raise CalcError("守方特工血量缺失")
+    if ctx.wounds_left is not None:
+        if not (1 <= ctx.wounds_left <= hp):
+            raise CalcError("--wounds-left 应在 1~%d 之间（目标满血 %d）" % (hp, hp))
+        hp = int(ctx.wounds_left)
     ctx.hp = hp
     shots = 2 if ctx.double else 1
     reg_n, reg_note, sc_prompt, sc_pending, sc_reason = shoot_count_for(ctx, files)
@@ -2163,7 +2230,7 @@ def compute_table(ctx, files, old=None):
         kill, edmg, _h = eng.volley([dist] * shots, ctx.hp)
         scen_alt.append({"prompt": prompt, "kill": kill, "edmg": edmg})
 
-    return {"panel": panel, "rows": rows, "def_rows": def_rows, "pending": pend,
+    res = {"panel": panel, "rows": rows, "def_rows": def_rows, "pending": pend,
             "scen_alt": scen_alt,
             "list_only": sorted(set(ac_t0["list_only"])),
             "uncomputed": [{"id": e.get("id"), "name": entry_label(e),
@@ -2178,6 +2245,51 @@ def compute_table(ctx, files, old=None):
             "shots_reason": sc_reason,
             "atk_t0": [entry_label(e) for e in atk_t0],
             "def_t0": [entry_label(e) for e in def_t0]}
+    if ctx.chain:
+        # 条目 id 解析：完整 id / <队>:<名> / <队代码>:<名> / 裸名（歧义报错）
+        id_map, bare_map = {}, {}
+        for rid in ctx.by_id:
+            id_map[rid.lower()] = rid
+            if ":" in rid:
+                tp, np_ = rid.split(":", 1)
+                id_map.setdefault("%s:%s" % (tp.lower(), np_.lower()), rid)
+                id_map.setdefault("%s:%s" % (team_code(tp).lower(), np_.lower()), rid)
+                bare_map.setdefault(np_.lower(), []).append(rid)
+        named, miss = [], []
+        for i_ in ctx.chain:
+            key = i_.strip().lower()
+            rid = id_map.get(key)
+            if rid is None and key in bare_map:
+                if len(bare_map[key]) > 1:
+                    raise CalcError("--chain 条目 %r 在多个登记表里同名：%s"
+                                    % (i_, "、".join(bare_map[key])))
+                rid = bare_map[key][0]
+            if rid is None:
+                miss.append(i_)
+            else:
+                named.append(ctx.by_id[rid])
+        if miss:
+            raise CalcError("--chain 找不到条目 id：%s（用登记表里的完整 id）"
+                            % "、".join(miss))
+        def_base = [] if ctx.no_def_t0 else list(def_t0)
+        chain_entries = named + [e for e in def_base if e not in named]
+        bare_row = row_of("裸面板", [], panel, ctx, ac_bare, dc_bare, shots, old)
+        ac_chain = compose_attacker([eff_effect(e, ctx) for e in named])
+        dc_chain = compose_defender([eff_effect(e, ctx) for e in chain_entries
+                                     if e.get("side") == "defender"])
+        chain_row = row_of("链", named, panel, ctx, ac_chain, dc_chain, shots, old,
+                           base_kill=bare_row["kill"], base_entries=chain_entries)
+        if def_base:
+            chain_row["note"] = (chain_row["note"] + "；" if chain_row["note"] else "") + \
+                "含守方常驻（T0）"
+        res["rows"] = [bare_row, chain_row]
+        res["def_rows"] = []
+
+
+    if ctx.chain:
+        res["rows"] = [bare_row, chain_row]
+        res["def_rows"] = []
+    return res
 
 
 # ==========================================================================
@@ -2288,10 +2400,12 @@ def render_table(ctx, res, files, quote=False):
     out.append("")
 
     # ---- 数值表（短标签；完整信息在「各行说明」） ----
-    COLS2 = (6, 12, 10, 8, 9, 16)
-    out.append("数值表（编号对应下方「各行说明」；不可选的行无数值）：")
+    COLS2 = (6, 12, 10, 8, 9, 10, 16)
+    out.append("数值表（编号对应下方「各行说明」；不可选的行无数值；"
+               "期望伤＝有效伤，截断到目标剩余血量）：")
     out.append("|".join(pad(h, w) for h, w in
-                         zip(("编号", "档", "杀率", "期望伤", "Δ杀率", "备注"), COLS2)))
+                         zip(("编号", "档", "杀率", "期望伤", "原始期望", "Δ杀率", "备注"),
+                             COLS2)))
     out.append("-" * (sum(COLS2) + len(COLS2) - 1))
 
     def short_tag(r):
@@ -2316,12 +2430,13 @@ def render_table(ctx, res, files, quote=False):
         r["no"] = no
         numbered.append((no, r))
         if r["legality"] == "blocked":
-            kc_, ec_ = "不可选", "—"
+            kc_, ec_, rc_ = "不可选", "—", "—"
         else:
             kc_ = pct(r["kill"]) if r["kill"] is not None else "?"
             ec_ = f2(r["edmg"]) if r["edmg"] is not None else "?"
+            rc_ = f2(r["raw_edmg"]) if r.get("raw_edmg") is not None else "?"
         delta_c = pp(r["delta"]) if r.get("delta") is not None else ""
-        cells = ["[%d]" % no, r["label"], kc_, ec_, delta_c,
+        cells = ["[%d]" % no, r["label"], kc_, ec_, rc_, delta_c,
                  short_tag(r)]  # 备注列是短标签集合，长度可控，不截断
         out.append("|".join(pad(c, w) for c, w in zip(cells, COLS2)))
     out.append("")
@@ -2877,6 +2992,13 @@ def build_arg_parser():
     ap.add_argument("--killzone", choices=("armageddon", "volkus"), help="当前杀伤区")
     ap.add_argument("--cp", type=int, help="可用 CP")
     ap.add_argument("--double", action="store_true", help="算双射（同武器两枪 volley）")
+    ap.add_argument("--chain", help="只算一行：裸面板＋点名的这些攻方强化（条目 id，逗号分隔）")
+    ap.add_argument("--no-def-t0", dest="no_def_t0", action="store_true",
+                    help="--chain 时不含守方常驻（T0）")
+    ap.add_argument("--wounds-left", dest="wounds_left", type=float,
+                    help="目标当前剩余耐伤（默认满血）；影响击杀门槛与有效伤")
+    ap.add_argument("--share-limited", dest="share_limited", action="store_true",
+                    help="把限次条目当作双射两发同享（旧手册读法），行内注明；默认严格读法")
     ap.add_argument("--json", dest="json_out", action="store_true", help="输出结构化 JSON")
     ap.add_argument("--quote", action="store_true", help="表后附每条生效强化英文原文")
     ap.add_argument("--validate", action="store_true", help="校验 kt_buffs/*.json 后退出")
@@ -3429,8 +3551,8 @@ def run_selftest():
     c24 = _fixture_ctx(cover="light")
     c24.by_id = fentries
     c24.hp = 14
-    kx, _ex, note = run_engine(parse_panel(c24.weapon, serg), c24, d_entry,
-                               1, "defender")
+    kx, _ex, _raw, note = run_engine(parse_panel(c24.weapon, serg), c24, d_entry,
+                                     1, "defender")
     pb = parse_panel(c24.weapon, serg).base_kwargs()
     ka = eng.volley([eng.shoot_dist(**merge_defender(
         dict(pb, **scenario_kwargs(c24)), dcx, cover_improve=(True, False)))], 14)[0]
@@ -3664,10 +3786,8 @@ def run_selftest():
     pr_g = _prompt_of({"k": "resource", "name": "gore_tank_level", "min": 3})
     ok(pr_g == "所需资源是否至少 3？" and "gore_tank_level" not in pr_g,
        "资源谓词生成问句不暴露内部名（③）")
-    merged = merge_prompts(["该特工的储罐至少是半满吗？（空罐则本条不适用）",
-                            "所需资源是否至少 2？", "所需资源是否至少 3？"])
-    ok(len(merged) == 2 and "所需资源是否至少 2？（更高要求：3）" in merged
-       and any("储罐" in x for x in merged),
+    merged = merge_prompts(["所需资源是否至少 2？", "所需资源是否至少 3？"])
+    ok(merged == ["所需资源是否至少 2？（更高要求：3）"],
        "同一资源多个阈值问句合并成一句（③）")
     ok(all("gore_tank_level" not in x for x in merged), "合并后不出现内部名")
 
@@ -3737,6 +3857,178 @@ def run_selftest():
     ok(n_mg == 2 and reason_mg is None and not pd_mg,
        "weapon_applies 满足（热熔枪）且 when 满足 → 正常 n=2")
     ctx.tp = None
+
+    # ---- 15. 验收返修：①等值匹配 ②legacy dmg_cap ③--chain ④--wounds-left
+    #        ⑤原始期望伤 ⑥--share-limited ⑦输出三处 ----
+    # ① 等值匹配：限定单特工的条目不能命中同队其他特工（回归：Brutish 案例）
+    gm = load_team("goremonger")
+    o5 = [o for o in gm["operatives"] if o.get("site_id") == "goremonger:5"][0]
+    others = [o for o in gm["operatives"] if o.get("site_id") != "goremonger:5"]
+    ent5 = {"side": "defender",
+            "applies": {"operative": ["goremonger:5"], "keywords_any": None,
+                        "weapon_kind": "any", "weapon_name_any": None,
+                        "weapon_rule_any": None}}
+    ok(applies_match(ent5, o5, "goremonger", None),
+       "applies.operative 等值命中 goremonger:5 本尊")
+    ok(all(not applies_match(ent5, o, "goremonger", None) for o in others),
+       "限定单特工的条目不命中同队其他特工（回归 ①）")
+    ok(not applies_match({"side": "defender",
+                          "applies": {"operative": ["legion-of-the-damned"],
+                                       "keywords_any": None, "weapon_kind": "any",
+                                       "weapon_name_any": None,
+                                       "weapon_rule_any": None}},
+                         ctx.atk_op, "legion-of-the-damned", ctx.weapon),
+       "裸队名不再是合法特工引用（回归 ①）")
+
+    # ② legacy 缺 dmg_cap → 行内注明
+    import importlib.util as _ilu
+    spec_old = _ilu.spec_from_file_location("_kt_old_st", OLD_ENGINE_PATH)
+    old_mod = _ilu.module_from_spec(spec_old)
+    spec_old.loader.exec_module(old_mod)
+    c_lg = _fixture_ctx(cover="none")
+    c_lg.by_id = fentries
+    c_lg.hp = 10
+    d_cap_entry = [{"side": "defender", "when": [], "cost": {"limit": "不限"},
+                    "effect": {"dmg_cap": 8}}]
+    _k2, _e2, _r2, miss2 = run_engine_legacy(parse_panel(ctx.weapon, serg), c_lg,
+                                              d_cap_entry, 1, "defender", old_mod)
+    ok(any("伤害封顶" in m for m in miss2),
+       "legacy 丢弃 dmg_cap 时行内注明『旧引擎不支持：伤害封顶』（②）")
+
+    # ③ --chain：只算 裸面板＋点名条目（+守方常驻；--no-def-t0 关掉）
+    c_ch = _fixture_ctx(cover="none", chain="fx:lotd-always,fx:lotd-promote")
+    c_ch.by_id = fentries
+    res_ch = compute_table(c_ch, files)
+    ok(len(res_ch["rows"]) == 2 and res_ch["rows"][0]["label"] == "裸面板"
+       and res_ch["rows"][1]["label"] == "链", "--chain 只出 裸面板＋链 两行（③）")
+    chain_buffs = res_ch["rows"][1]["buffs"]
+    ok("FX 常驻穿暴" in chain_buffs and "FX Promote Crit" in chain_buffs
+       and "FX Accurate Alpha" not in chain_buffs,
+       "链行只含点名条目（其余强化不进）")
+    d_ch = eng.shoot_dist(A=4, hit=3, dmg_n=6, dmg_c=3, save=3, dev=4, pierce=2,
+                          pierce_crits=1, def_reroll="one", promote=True)
+    ok(abs(res_ch["rows"][1]["kill"] - eng.volley([d_ch], 14)[0]) <= TOL,
+       "链行数值 == 裸面板＋点名条目＋守方常驻")
+    c_ch0 = _fixture_ctx(cover="none", chain="fx:lotd-always,fx:lotd-promote",
+                         no_def_t0=True)
+    c_ch0.by_id = fentries
+    res_ch0 = compute_table(c_ch0, files)
+    d_ch0 = eng.shoot_dist(A=4, hit=3, dmg_n=6, dmg_c=3, save=3, dev=4, pierce=2,
+                           pierce_crits=1, promote=True)
+    ok(abs(res_ch0["rows"][1]["kill"] - eng.volley([d_ch0], 14)[0]) <= TOL,
+       "--no-def-t0 关掉守方常驻")
+    try:
+        c_bad = _fixture_ctx(cover="none", chain="fx:lotd-no-such")
+        c_bad.by_id = {}
+        compute_table(c_bad, files)
+        ok(False, "--chain 未知 id 应报错")
+    except CalcError as ex:
+        ok("找不到条目 id" in str(ex), "--chain 未知 id 报错并列出")
+
+    # ④ --wounds-left：击杀门槛与有效伤
+    c_w = _fixture_ctx(cover="none", wounds_left="7")
+    c_w.by_id = fentries
+    res_w = compute_table(c_w, files)
+    d_w = eng.shoot_dist(A=4, hit=3, dmg_n=6, dmg_c=3, save=3, dev=4, pierce=2)
+    ok(abs(res_w["rows"][0]["kill"] - eng.volley([d_w], 7)[0]) <= TOL,
+       "--wounds-left 7 → 击杀门槛 7（④）")
+    ok(res_w["rows"][0]["edmg"] <= 7 + 1e-9, "有效伤截断到剩余血量（④）")
+    try:
+        c_w99 = _fixture_ctx(cover="none", wounds_left="99")
+        c_w99.by_id = fentries
+        compute_table(c_w99, files)
+        ok(False, "--wounds-left 超上限应报错")
+    except CalcError as ex:
+        ok("wounds-left" in str(ex), "--wounds-left 超上限报错")
+
+    # ⑤ 原始期望伤列：未截断值
+    ok(res_w["rows"][0].get("raw_edmg") is not None and
+       res_w["rows"][0]["raw_edmg"] >= res_w["rows"][0]["edmg"] - 1e-9,
+       "原始期望伤 ≥ 有效伤（④⑤）")
+    d_full = eng.shoot_dist(A=4, hit=3, dmg_n=6, dmg_c=3, save=3, dev=4, pierce=2)
+    raw_full = sum(x * p for x, p in d_full.items())
+    ok(abs(res_w["rows"][0]["raw_edmg"] - raw_full) <= TOL,
+       "原始期望伤 == 未截断分布期望（⑤）")
+
+    # ⑥ --share-limited：限次条目双发同享（旧手册读法）
+    c_sh = _fixture_ctx(double=True, cover="none", share_limited=True)
+    c_sh.by_id = fentries
+    res_sh = compute_table(c_sh, files)
+    d_sh = eng.shoot_dist(**dict(BASEK2, promote=True))
+    rows_sh = [r for r in res_sh["rows"] if r["buffs"] == ["FX Promote Crit"]]
+    ok(rows_sh and abs(rows_sh[0]["kill"] - eng.volley([d_sh, d_sh], 14)[0]) <= TOL,
+       "--share-limited：限次条目两发同享（⑥）")
+    ok(rows_sh and "双发同享读法" in (rows_sh[0].get("note") or ""),
+       "行内注明『双发同享读法』（⑥）")
+    rows_prom_strict = [r for r in res_d["rows"] if r["buffs"] == ["FX Promote Crit"]]
+    ok(rows_prom_strict and abs(rows_prom_strict[0]["kill"] - best_p) <= TOL,
+       "默认严格读法：限次条目只作用一发（⑥）")
+
+    # ---- 16. legacy 单发放置对齐 + --wpn 分隔符 ----
+    import importlib.util as ilu2
+    spec2 = ilu2.spec_from_file_location("_old_st2", OLD_ENGINE_PATH)
+    old2 = ilu2.module_from_spec(spec2)
+    spec2.loader.exec_module(old2)
+    ents_lu = [{"id": "kas:light-em-up", "side": "attacker", "when": [],
+                "cost": {"cp": 0, "ap": 0, "limit": "每个转折点一次"},
+                "effect": {"add_rules": ["severe"]}},
+               {"id": "kas:neutralise-target", "side": "attacker", "when": [],
+                "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
+                "effect": {"add_rules": ["relentless"]}}]
+    c_lp = _fixture_ctx(atk="kas:trooper", wpn="hot-shot lasgun",
+                        dfn="aod:intercessor-warrior", cover="none", range="18",
+                        double=True, flags="did_not_move")
+    c_lp.hp = 14
+    panel_lp = parse_panel(c_lp.weapon, c_lp.def_op)
+    _k_ls, _e_ls, _r_ls, _m_ls = run_engine_legacy(panel_lp, c_lp, ents_lu, 2,
+                                                   "attacker", old2)
+    c_lp.share_limited = True
+    _k_sh, _e_sh, _r_sh, _m_sh = run_engine_legacy(panel_lp, c_lp, ents_lu, 2,
+                                                   "attacker", old2)
+    c_lp.share_limited = False
+    ok(_k_ls < _k_sh - 0.05, "legacy 严格明显低于同享（单发放置生效）")
+    # strict == 单发增强 + 裸发的两发 volley
+    d_boost = old2.shoot_dist(A=4, hit=3, dmg_n=3, dmg_c=4, save=3,
+                              severe=True, relentless=True)
+    d_plain = old2.shoot_dist(A=4, hit=3, dmg_n=3, dmg_c=4, save=3)
+    ok(abs(_k_ls - old2.volley([d_boost, d_plain], 14)[0]) <= TOL,
+       "legacy 严格 == 单发增强+裸发（与默认路径同一套场景合成）")
+    ok(abs(_k_sh - old2.volley([d_boost, d_boost], 14)[0]) <= TOL,
+       "legacy 同享 == 两发同享")
+    ok(any("只作用于一发" in m for m in _m_ls), "legacy 严格行注明只作用于一发")
+    # --wpn 分隔符混用
+    r2 = Resolver.build()
+    op_t = _op_of("kasrkin", "trooper")
+    for q_ in ("hot-shot_lasgun", "hot_shot_lasgun", "hot-shot lasgun"):
+        w_ = r2.resolve_weapon(op_t, q_)
+        ok(w_["name"]["en"] == "Hot-shot lasgun", "--wpn 分隔符混用命中（%s）" % q_)
+
+    # ⑦ 输出三处
+    # a) 无数值效果的前置动作条目不进数值表
+    files_ne = _fx_files(extra=[os.path.join(FIX_NEG, "empty_effect.json")])
+    c_ne = _fixture_ctx(cover="none")
+    c_ne.by_id = {}
+    res_ne = compute_table(c_ne, files_ne)
+    ok(any("前置动作" in u["tag"] for u in res_ne["uncomputed"]),
+       "无数值效果条目进适用但未算并注明（⑦）")
+    ok(not any("FX Empty Action" in r["buffs"] for r in res_ne["rows"]),
+       "无数值效果条目不出现在数值表（⑦）")
+    # b) 全部可叠加的代价与前提去重
+    c_dp = _fixture_ctx(cover="none")
+    c_dp.by_id = fentries
+    res_dp = compute_table(c_dp, files)
+    row_all = [r for r in res_dp["rows"] if r["label"] == "全部可叠加"]
+    if row_all and row_all[0]["cost"]:
+        parts = row_all[0]["cost"].split("·")
+        ok(len(parts) == len(set(parts)), "全部可叠加代价去重（⑦）")
+    if row_all and row_all[0]["prereq"]:
+        parts = row_all[0]["prereq"].split("；")
+        ok(len(parts) == len(set(parts)), "全部可叠加前提去重（⑦）")
+    # c) 资源问句：条目有 prompt 就只用 prompt
+    merged2 = merge_prompts(["该特工的储罐至少是半满吗？（空罐则本条不适用）",
+                             "所需资源是否至少 2？"])
+    ok(merged2 == ["该特工的储罐至少是半满吗？（空罐则本条不适用）"],
+       "条目有 prompt 时不再出现通用措辞（⑦）")
 
     print("自检：用例 %d（跳过 %d），通过 %d，失败 %d，耗时 %.1fs"
           % (n_pass + n_fail + n_skip, n_skip, n_pass, n_fail, time.time() - t0))

@@ -13,7 +13,7 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 | 参数 | 说明 |
 |---|---|
 | `--atk 队:特工` | 攻方，如 `kas:gunner`、`lotd:gunner` |
-| `--wpn 短名或序号` | 武器短名（子串、不分大小写）或特工远程武器 1 基序号；不填时仅一把远程武器才自动选 |
+| `--wpn 短名或序号` | 武器短名（子串、不分大小写）或特工远程武器 1 基序号；不填时仅一把远程武器才自动选 。短名里的空格、连字符、下划线可混用（`hot-shot_lasgun` ≡ `"hot-shot lasgun"`） |
 | `--def 队:特工` | 守方 |
 | `--order engage\|conceal` | 目标的命令 |
 | `--cover none\|light\|heavy` | 目标掩体 |
@@ -33,6 +33,10 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 | `--killzone armageddon\|volkus` | 当前杀伤区（读对应 `kt_buffs/killzone_*.json`） |
 | `--cp 可用CP` | 代价超过可用 CP 的条目不进表，单列"CP 不足未算" |
 | `--double` | 算双射（同武器两枪用 volley 卷积） |
+| `--chain 条目id,...` | 只算一行：裸面板＋点名的这些攻方强化（外加守方常驻；`--no-def-t0` 关掉）。用于复现手册里"恰好这几条"的链，条目 id 用登记表完整 id |
+| `--no-def-t0` | 与 `--chain` 配合：链行不含守方常驻 |
+| `--wounds-left N` | 目标当前剩余耐伤（默认满血）；影响击杀门槛与有效伤，须在 1~满血 之间 |
+| `--share-limited` | 把限次条目当作双射两发同享（旧手册读法），行内注明"双发同享读法"；默认严格读法（限次条目只作用一发） |
 | `--json` | 输出结构化 JSON |
 | `--quote` | 表后附每条生效强化的英文原文 |
 | `--validate` | 校验 `kt_buffs/*.json` 与 `_fixtures/*.json`（`_fixtures/negative/` 不在扫描内）；有错误退出非零 |
@@ -159,7 +163,7 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def gm:aspirant \
 射击次数按 1 次：所选武器 Meltagun 不满足 shoot_count 的 weapon_applies，按 1 次（加 --double
     可强制双射）
 
-数值表（编号对应下方「各行说明」；不可选的行无数值）：
+数值表（编号对应下方「各行说明」；不可选的行无数值；期望伤＝有效伤，截断到目标剩余血量）：
 编号  |档          |杀率      |期望伤  |Δ杀率    |备注            
 ------------------------------------------------------------------
 [1]   |裸面板      |79.63%    |9.01    |         |                
@@ -244,6 +248,7 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def gm:aspirant \
 6. **dmg_reduce 的作用层**：整段序列一次（first）或每颗（each）两档，跨多次射击的
    窗口式表述不建模（ENGINE.md 存疑第 2/3 条）。
 7. **`--legacy`** 是口径对照，不是推荐口径：旧引擎不支持伤害平加、烟雾降穿、守方重投、
-   豁免改善、掩体暴成、逐颗减伤、普成失去穿刺、无视穿刺与饱和、严酷打击，按无处理并注明。
+   豁免改善、掩体暴成、逐颗减伤、普成失去穿刺、无视穿刺与饱和、严酷打击、伤害封顶
+   （dmg_cap）等增补参数，按无处理并在行内注明"旧引擎不支持：…"。
 8. **引擎参数就绪度**：增补三/四的引擎参数由另一 agent 同步增补；`kt_calc` 用探测自动
    兼容新旧引擎，自检中未支持的用例标"跳过"并注明，收尾前重跑即转正式对拍。
