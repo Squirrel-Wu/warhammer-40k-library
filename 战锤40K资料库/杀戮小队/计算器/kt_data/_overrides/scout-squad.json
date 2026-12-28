@@ -1,0 +1,12 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "scout-squad",
+  "items": [
+    {
+      "path": "equipment.faction[2].text.en",
+      "official_text": "Friendly SCOUT SQUAD operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version.\nNAME ATK HIT DMG\nCombat blade 3 3+ 4/5",
+      "source": "kt_data/official/scout-squad.txt: RAW 404-416（COMBAT BLADES）",
+      "note": "核对面：equipment.faction[2].name.en=COMBAT BLADE。原两源文本展平武器表混入重复行名（…use the better version. Combat blade NAME ATK HIT DMG Combat blade 3 3+ 4/5）；官方为引导句＋表头 NAME ATK HIT DMG＋一行数据 Combat blade 3 3+ 4/5。逐字修正。PREVIOUS ERRATAS 中含第二段 Combat knife 4 3+ 4/5 版本，现行正文已改为“use the better version”概说（Wahapedia 现行转录同正文），数据集一致。"
+    }
+  ]
+}

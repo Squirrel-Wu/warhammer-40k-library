@@ -55,6 +55,51 @@
    },
    "source": "kt_data/wahapedia/teams/vespid-stingwings.json operatives[5].abilities[0]",
    "note": "两源单边（site 无此条目）：目标特工 name.en=Vespid Swarmguard（operatives[5]）。Wahapedia 源 operatives[5].abilities[0] 条目单条完整（338 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ctionyoucanonlyselectaflamerskytorchfort”：无结果；首段40“performafreerepositionactionwiththisoper”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：无结果；判定用片段为中段“ctionyoucanonlyselectaflamerskytorchfort”（搜索无结果）。条目名 SKYTORCH ASSAULT 在数据集中仅见于合并备注，非规则内容。ap_cost=2 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  },
+  {
+   "path": "operatives[5].abilities",
+   "op": "append",
+   "entry": {
+    "name": {"en": "* Skytorch", "zh": null},
+    "kind": "ability",
+    "ap_cost": null,
+    "text": {
+     "en": "An operative can only use this weapon during the Skytorch Assault action (see other side of card). If it does, don’t select a valid target. Instead, shoot against each operative within its torch zone (excluding operatives wholly underneath Vantage terrain); they aren’t in cover or obscured. Roll each sequence separately in order of furthest operative to closest. The torch zone is the horizontal area between the operative’s current and previous location. A 28mm round Skytorch marker can be temporarily placed underneath this operative before it moves to help determine this. Torrent 0\" means you cannot select secondary targets outside of its torch zone, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/vespid-stingwings.txt: RAW 149-157（SWARMGUARD *Skytorch 武器规则）",
+   "note": "官方有而数据集无：Flamer (skytorch) 的 *Skytorch 武器规则脚注（含 torch zone 定义与 Torrent 0\" 说明）在两转录源与数据集均缺失。目标特工 name.en=Vespid Swarmguard（operatives[5]）。条目名沿用数据集同类武器规则脚注的“* ”前缀口径（如 * Neutron Fragment）。本条正文为官方逐字原文，同时确认旧有 3 条覆盖（Evasive Drone、AERIAL GUIDANCE、SKYTORCH ASSAULT）与官方正文逐字一致。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {"en": "Does the Ocelli firefight ploy affect targeting lines?", "zh": null},
+    "a": {"en": "No.", "zh": null}
+   },
+   "source": "kt_data/official/vespid-stingwings.txt: RAW 453-457（RULES COMMENTARY OCTOBER ’26）",
+   "note": "官方 RULES COMMENTARY（现行节）问答 1/3，数据集 faq 为空。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {"en": "If there are no enemy operatives within 8\" of a friendly VESPID STINGWING operative, do I need to spend a Communion point to target an enemy operative more than 8\" from it?", "zh": null},
+    "a": {"en": "Yes.", "zh": null}
+   },
+   "source": "kt_data/official/vespid-stingwings.txt: RAW 548-553（PREVIOUS RULES COMMENTARIES）",
+   "note": "官方 RULES COMMENTARY 问答 2/3。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {"en": "In killzones that use the close quarters rules, does the VESPID STINGWING SWARMGUARD’s torch zone for the Skytorch weapon rule bend around any Wall terrain that’s intervening?", "zh": null},
+    "a": {"en": "Yes.", "zh": null}
+   },
+   "source": "kt_data/official/vespid-stingwings.txt: RAW 554-558（PREVIOUS RULES COMMENTARIES）",
+   "note": "官方 RULES COMMENTARY 问答 3/3。"
   }
  ]
 }

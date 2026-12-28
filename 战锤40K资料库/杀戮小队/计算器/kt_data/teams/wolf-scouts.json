@@ -17,7 +17,10 @@
    "sha256_html": "8da6eaa8fd8dc8472d1b2da5a054f350406940c115487521f9e545599aea1c04",
    "html_bytes": 196341,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "wolf-scouts.json"
+  ]
  },
  "name": {
   "en": "Wolf Scouts",
@@ -902,7 +905,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).",
+     "en": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s wholly within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).",
      "zh": "每当一名己方狼侦察特工与一名位于你的风暴内的敌方特工进行近战时，该敌方特工的近战武器的攻击属性减 1（最低降至 3）。",
      "en_wahapedia": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s wholly within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3)."
     },
@@ -1145,8 +1148,43 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "How should movement for the FENRISIAN WOLF (60x35mm base) be measured if that operative rotates during a movement?",
+    "zh": null
+   },
+   "a": {
+    "en": "No part of its base can move more than the permitted distance, so if it rotates, include the distance it rotates while measuring. For example, if the operative can move 8\" and the front of its base has done so, but the back of the base has rotated 90° in the process, this will have caused the back of the base to move more than 8\", which is more than the permitted distance.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can my STORM be measured through Wall Terrain in Close Quarters?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If the free Fight action from the Counterattack firefight ploy causes a FELLGOR RAVAGER operative to Frenzy at the end of its activation, are they incapacitated immediately, or at the end of their next activation?",
+    "zh": null
+   },
+   "a": {
+    "en": "At the end of their next activation.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。",
+  "官方覆盖：ploys.strategy[1].text.en 取自 kt_data/official/wolf-scouts.txt: RAW 288-292（STORM’S BITE）；原两源文本为 site＝\"Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).\"／wahapedia＝\"Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s wholly within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).\"；核对面：ploys.strategy[1].name.en=STORM’S BITE。滞后修正：ERRATA AUGUST ’26 全局把“within your STORM”改为“wholly within your STORM”（RAW 433-435），数据集仍为旧版（缺 wholly）；官方现行正文为“that’s wholly within your STORM”。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wolf-scouts.txt: RAW 528-539（PREVIOUS RULES COMMENTARIES 问答 1）；官方 RULES COMMENTARY 问答 1/3（原文 8” 弯引号按归一化记 8\"）。数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wolf-scouts.txt: RAW 540-543（PREVIOUS RULES COMMENTARIES 问答 2）；官方 RULES COMMENTARY 问答 2/3。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wolf-scouts.txt: RAW 544-548（PREVIOUS RULES COMMENTARIES 问答 3）；官方 RULES COMMENTARY 问答 3/3。"
  ]
 }

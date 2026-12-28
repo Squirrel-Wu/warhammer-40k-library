@@ -1,0 +1,32 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "ratlings",
+  "items": [
+    {
+      "path": "operatives[8].abilities[0].text.en",
+      "official_text": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "source": "kt_data/official/ratlings.txt: RAW 214-220（OPTICS）",
+      "note": "核对面：operatives[8] name.en=Ratling Sneak；目标条目 name.en=OPTICS。数据集正文“…has the Lethal 5+ weapon rule This operative cannot…”两句间缺句号（连成一句），按官方逐字修正（官方 RAW 218-219 为两句）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If an operative performs an action in which it moves or is set up outside of the Firefight phase, can a RATLING BATTLEMUTT still interrupt with its Early Warning rule?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/ratlings.txt: RAW 599-605（PREVIOUS RULES COMMENTARIES 问答 1）",
+      "note": "官方 RULES COMMENTARY 问答 1/2，数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Can you clarify what the Team Selection page means when saying ‘Up to three times, instead of selecting one of these operatives, you can select one RATLING ploy to cost you 0CP for the battle’ in reference to BULLGRYN and OGRYN operatives?", "zh": null},
+        "a": {"en": "A RATLING kill team always consists of one RATLING FIXER and ten additional operatives. Up to three of those additional operatives can be BULLGRYN or OGRYN. For each of those three that is not, you select a different RATLING operative and one ploy to cost you 0CP for the battle.", "zh": null}
+      },
+      "source": "kt_data/official/ratlings.txt: RAW 606-615（PREVIOUS RULES COMMENTARIES 问答 2）",
+      "note": "官方 RULES COMMENTARY 问答 2/2。"
+    }
+  ]
+}

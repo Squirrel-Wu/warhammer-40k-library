@@ -1,0 +1,60 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "wolf-scouts",
+  "items": [
+    {
+      "path": "ploys.strategy[1].text.en",
+      "official_text": "Whenever a friendly WOLF SCOUT operative is fighting against an enemy operative that’s wholly within your STORM, subtract 1 from the Atk stat of that enemy operative’s melee weapons (to a minimum of 3).",
+      "source": "kt_data/official/wolf-scouts.txt: RAW 288-292（STORM’S BITE）",
+      "note": "核对面：ploys.strategy[1].name.en=STORM’S BITE。滞后修正：ERRATA AUGUST ’26 全局把“within your STORM”改为“wholly within your STORM”（RAW 433-435），数据集仍为旧版（缺 wholly）；官方现行正文为“that’s wholly within your STORM”。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {
+          "en": "How should movement for the FENRISIAN WOLF (60x35mm base) be measured if that operative rotates during a movement?",
+          "zh": null
+        },
+        "a": {
+          "en": "No part of its base can move more than the permitted distance, so if it rotates, include the distance it rotates while measuring. For example, if the operative can move 8\" and the front of its base has done so, but the back of the base has rotated 90° in the process, this will have caused the back of the base to move more than 8\", which is more than the permitted distance.",
+          "zh": null
+        }
+      },
+      "source": "kt_data/official/wolf-scouts.txt: RAW 528-539（PREVIOUS RULES COMMENTARIES 问答 1）",
+      "note": "官方 RULES COMMENTARY 问答 1/3（原文 8” 弯引号按归一化记 8\"）。数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {
+          "en": "Can my STORM be measured through Wall Terrain in Close Quarters?",
+          "zh": null
+        },
+        "a": {
+          "en": "No.",
+          "zh": null
+        }
+      },
+      "source": "kt_data/official/wolf-scouts.txt: RAW 540-543（PREVIOUS RULES COMMENTARIES 问答 2）",
+      "note": "官方 RULES COMMENTARY 问答 2/3。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {
+          "en": "If the free Fight action from the Counterattack firefight ploy causes a FELLGOR RAVAGER operative to Frenzy at the end of its activation, are they incapacitated immediately, or at the end of their next activation?",
+          "zh": null
+        },
+        "a": {
+          "en": "At the end of their next activation.",
+          "zh": null
+        }
+      },
+      "source": "kt_data/official/wolf-scouts.txt: RAW 544-548（PREVIOUS RULES COMMENTARIES 问答 3）",
+      "note": "官方 RULES COMMENTARY 问答 3/3。"
+    }
+  ]
+}

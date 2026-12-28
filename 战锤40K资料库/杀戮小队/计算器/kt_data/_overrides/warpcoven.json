@@ -13,6 +13,46 @@
    "official_text": "Once per battle, when a friendly WARPCOVEN SORCERER operative is activated or counteracts, you can select a different BOON OF TZEENTCH for it to have until the end of the battle (it loses any it previously had). It cannot be the same BOON OF TZEENTCH any other friendly operative has.",
    "source": "下载PDF_2026-11/wcw2026_kt_update.txt:418-423",
    "note": "SORCEROUS SCROLLS（秘法卷轴）：11月WCW板删除末句“Note that…change the operative's order (and perform a free action) during that counteraction.”。原数据集文本（=站点源）仍含该Note句（且为缺“and perform a free action”的旧变体；Wahapedia源同样保留Note句）。官方删除后该条只剩前两句。"
+  },
+
+  {
+   "path": "faction_rules[1].text.en",
+   "official_text": "These genetically modified superhumans are made for one purpose: war.\nDuring each friendly WARPCOVEN HERETIC ASTARTES operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action. You cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+   "source": "kt_data/official/warpcoven.txt:355-373",
+   "note": "ASTARTES（阵营规则第2条）：官方卡片（11月勘误已并入卡片，同见 ERRATA NOVEMBER ’26 “FACTION RULES, ASTARTES”增句 584-590）逐字替换。数据集 text.en（站点源）第2段缺“WARPCOVEN”限定（写成所有 HERETIC ASTARTES 特工），第3段为转述体（“When a friendly WARPCOVEN SORCERER counteracts, it can perform one extra 1AP action…”）非官方原文；Wahapedia 源（en_wahapedia）为逐字新版。本条以官方卡片逐字为准。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "For the Psychic Cabal firefight ploy, does the SORCERER operative also gain any benefits the other SORCERER operative has from the Boons of Tzeentch faction rule (e.g. Twist of Fate)?",
+     "zh": null
+    },
+    "a": {
+     "en": "No.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/warpcoven.txt:707-711",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效）；数据集 faq 为空（队 tokens 也为空）。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "If a friendly operative selected for the Temporal Flux rule is activated within, or ends its activation within, an area in which it cannot use PSYCHIC additional rules (e.g. NOVITIATE CONDEMNOR Null Rod), can that operative be removed and set back up as a result of the Temporal Flux rule?",
+     "zh": null
+    },
+    "a": {
+     "en": "No to both.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/warpcoven.txt:712-717",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
   }
+
  ]
 }

@@ -1,0 +1,16 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "imperial-navy-breacher",
+  "items": [
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Can I select a friendly operative which cannot be activated due to an opponent’s rule (e.g. HEARTHKYN SALVAGERS KINLYNK System Jam) as the second operative of a Breach and Clear in order to use the Overwhelm Target firefight ploy on the first friendly operative, and then not activate the second operative?", "zh": null},
+        "a": {"en": "Yes. Note that this would still use your Breach and Clear for the turning point with no other effect.", "zh": null}
+      },
+      "source": "kt_data/official/imperial-navy-breacher.txt: RAW 668-678（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
+    }
+  ]
+}

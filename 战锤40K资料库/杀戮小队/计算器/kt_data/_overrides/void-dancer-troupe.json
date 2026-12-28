@@ -1,0 +1,38 @@
+{
+ "schema_version": "kt-override/1",
+ "team": "void-dancer-troupe",
+ "items": [
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "When using The Curtain Falls firefight ploy, if the free Fall Back action is prevented (e.g. MANDRAKES Chain Snares), is the spent CP refunded?",
+     "zh": null
+    },
+    "a": {
+     "en": "No. If Luck of the Laughing God was used, that firefight ploy counts as being used for that rule as well.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/void-dancer-troupe.txt:413-417",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "Does ‘Once per turning point’ in the PLAYER operative’s Luck of the Laughing God rule mean I can only use this rule once during each turning point, no matter how many friendly operatives have that rule?",
+     "zh": null
+    },
+    "a": {
+     "en": "Yes.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/void-dancer-troupe.txt:418-422",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  }
+ ]
+}

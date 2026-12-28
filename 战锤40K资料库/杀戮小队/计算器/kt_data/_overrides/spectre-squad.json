@@ -1,0 +1,28 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "spectre-squad",
+  "items": [
+    {
+      "path": "operatives[4].abilities[1].text.en",
+      "official_text": "Terrain features within your territory or within 3\" of this operative are scouted for friendly SPECTRE SQUAD operatives. Once in each of their activations, friendly SPECTRE SQUAD operatives can do one of the following: Ignore the first vertical distance of 2\" it moves during one climb up if the terrain feature is scouted for friendly SPECTRE SQUAD operatives. Perform the Operate Hatch action for 1 less AP if the access point is scouted for friendly SPECTRE SQUAD operatives.",
+      "source": "kt_data/official/spectre-squad.txt: RAW 83-87（Scout Terrain）",
+      "note": "核对面：operatives[4] name.en=Spectre Guide；目标条目 name.en=Scout Terrain。数据集正文“Terrain feature s within…”词中多空格（features 被拆开），逐字修正。"
+    },
+    {
+      "path": "equipment.faction[0].text.en",
+      "official_text": "Once per turning point, a friendly SPECTRE SQUAD operative can use the following ranged weapon:\nNAME ATK HIT DMG WR\nSniper overwatch 4 3+ 3/3 Devastating 2, Heavy (Dash only), Saturate, Silent",
+      "source": "kt_data/official/spectre-squad.txt: RAW 512-523（SNIPER OVERWATCH）",
+      "note": "核对面：equipment.faction[0].name.en=SNIPER OVERWATCH。原两源文本展平武器表混入重复行名与表头散排（…ranged weapon: Sniper Overwatch NAME ATK HIT DMG Sniper Overwatch 4 3+ 3/3 WR Devastating 2, …）；官方为引导句＋表头 NAME ATK HIT DMG/WR＋一行数据 Sniper overwatch 4 3+ 3/3（WR：Devastating 2, Heavy (Dash only), Saturate, Silent）。逐字修正，表头保留。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "Do terrain features within my territory remain scouted even if my GUIDE operative is incapacitated?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/spectre-squad.txt: RAW 543-548（RULES COMMENTARY AUGUST ’26）",
+      "note": "官方 RULES COMMENTARY（现行节）问答 1/1，数据集 faq 为空。"
+    }
+  ]
+}

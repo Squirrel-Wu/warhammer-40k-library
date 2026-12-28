@@ -19,6 +19,12 @@
    },
    "source": "kt_data/wahapedia/teams/death-korps.json operatives[10].abilities[0]",
    "note": "两源单边（site 无此条目）：目标特工 name.en=Death Korps Vox-Operator（operatives[10]）。Wahapedia 源 operatives[10].abilities[0] 条目为并条产物（614 字符）：把被动 Relay Orders 与旁边的 SIGNAL 1AP 独特动作并成一条（正文中出现大写标题“SIGNAL1AP SUPPORT.”）；SIGNAL 本体已由 site 源独立条目收进数据集（operatives[10].abilities[0]，site 名 SIGNAL），故本条只取属于 Relay Orders 的前段，前段正文逐字取自 Wahapedia 源（仅在并条接缝处去掉一个解析空格，未改其他字符）。拆分边界＝“…until the end of its next activation.”｜“SIGNAL1AP SUPPORT.”。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“orderwheneveranorderisrelayedallfriendly”：无结果；首段40“onceperturningpointwhenthisoperativerece”：无结果；末段40“vesaplstatuntiltheendofitsnextactivation”：无结果；判定用片段为中段“orderwheneveranorderisrelayedallfriendly”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  },
+  {
+   "path": "equipment.faction[2].text.en",
+   "official_text": "Friendly DEATH KORPS operatives have the following melee weapon:\nNAME ATK HIT DMG\nHand axe 3 4+ 3/4",
+   "source": "kt_data/official/death-korps.txt: RAW 504-513（HAND AXES）",
+   "note": "核对面：equipment.faction[2].name.en=HAND AXES。原两源文本展平武器表时混入重复行名（…melee weapon: Hand axe NAME ATK HIT DMG Hand axe 3 4+ 3/4）；官方为引导句＋表头 NAME ATK HIT DMG＋一行数据 Hand axe 3 4+ 3/4（ATK3、HIT4+、DMG3/4）。逐字修正，表头保留。"
   }
  ]
 }

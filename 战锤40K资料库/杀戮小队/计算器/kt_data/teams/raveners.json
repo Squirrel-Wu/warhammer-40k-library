@@ -17,7 +17,10 @@
    "sha256_html": "bf4d4d21f4a36aa57dc2ea6b636beca4ea74e4dd1afbb853ff9612c84dc3bbe9",
    "html_bytes": 176672,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "raveners.json"
+  ]
  },
  "name": {
   "en": "Raveners",
@@ -953,8 +956,64 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Can a TREMORSCYTHE interrupt using its Subterranean Ambush rule if the enemy operative is removed and set up (e.g. VESPID STINGWING FLY, Killzone: Tomb World Teleport)?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When my TREMORSCYTHE operative interrupts my opponent’s activation, if the enemy operative is incapacitated (and therefore its activation cannot be continued), who activates next? Equally, if it isn’t incapacitated and then continues its activation, who activates next?",
+    "zh": null
+   },
+   "a": {
+    "en": "Your opponent in both cases, as the TREMORSCYTHE operative has used your activation.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Are RAVENER operatives underground considered ‘in the killzone’ for the second victory points paragraph of the Implant tac op?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes. Note that other tac ops (e.g. Surveillance) would still require those operatives to be in the killzone.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can an expended friendly TREMORSCYTHE operative counteract to interrupt an enemy operative’s activation with the Subterranean Ambush rule if there are still other ready friendly RAVENER operatives?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If a friendly RAVENER TREMORSCYTHE operative attempts to shoot or fight against the specified enemy operative in its Subterranean Ambush rule, but is prevented from doing so by an opponent’s rule (e.g. SANCTIFIER CONFESSOR Commanding Declamation, NOVITIATE Blinding Aura) is the activation/counteraction still cancelled?",
+    "zh": null
+   },
+   "a": {
+    "en": "No. Continue its activation/counteraction as though the requirements of the Subterranean Ambush rule have been fulfilled.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 7／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 7／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/raveners.txt:420-423；官方 RULES COMMENTARY OCTOBER ’26 问答（现行有效），数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/raveners.txt:490-496；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/raveners.txt:497-501；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/raveners.txt:502-506；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/raveners.txt:507-515；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
  ]
 }

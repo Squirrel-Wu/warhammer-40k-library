@@ -1,0 +1,22 @@
+{
+ "schema_version": "kt-override/1",
+ "team": "goremonger",
+ "items": [
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "When determining whether a friendly operative’s GORE TANK is full for the purposes of the Enhanced Violence strategy ploy, do I check before or after decreasing its Gore Tank for any Sanguavitae (e.g. Rage) for that action?",
+     "zh": null
+    },
+    "a": {
+     "en": "After.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/goremonger.txt:548-552",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  }
+ ]
+}

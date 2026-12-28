@@ -17,7 +17,10 @@
    "sha256_html": "58b73b61d5cb764dfaac966cfe830f698cda9cc00c178881256f8f085d02c297",
    "html_bytes": 163308,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "goremonger.json"
+  ]
  },
  "name": {
   "en": "Goremonger",
@@ -1033,8 +1036,20 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When determining whether a friendly operative’s GORE TANK is full for the purposes of the Enhanced Violence strategy ploy, do I check before or after decreasing its Gore Tank for any Sanguavitae (e.g. Rage) for that action?",
+    "zh": null
+   },
+   "a": {
+    "en": "After.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 6／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 6／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/goremonger.txt:548-552；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
  ]
 }

@@ -37,6 +37,90 @@
    },
    "source": "下载PDF_2026-10/exaction_online_rules_jun26.txt:24-35",
    "note": "目标特工 name.en=Arbites Proctor-exactant（operatives[0]）。官方有、数据集无：Nuncio-aquila（传令鹰徽）规则缺失。站点源无此条；Wahapedia源有但被合并层丢弃（且其文本把 DEPLOY NUNCIO-AQUILA 0AP 动作并入本条——官方为独立条目，数据集已有该独立 unique_action，本条只补规则本体，两条合读与官方一致）。text.en 逐字取自官方整合册正文（保留•列表）。zh 缺译文按 SCHEMA 置 null。"
+  },
+
+  {
+   "path": "operatives[0].abilities",
+   "op": "append",
+   "entry": {
+    "name": {
+     "en": "MEDIKIT",
+     "zh": null
+    },
+    "kind": "unique_action",
+    "ap_cost": 1,
+    "text": {
+     "en": "Select one friendly EXACTION SQUAD operative within this operative’s control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point. This operative cannot perform this action while within control range of an enemy operative.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/exaction-squad.txt:33-39",
+   "note": "目标特工 name.en=Arbites Proctor-exactant（operatives[0]）。官方有、数据集无：队长卡自带 MEDIKIT 1AP 行动（官方正文逐字）；数据集该特工只有 Assault Shield、DEPLOY NUNCIO-AQUILA、Nuncio-aquila 三条。MEDIKIT 文本与 Chirurgant 名下同名行动逐字相同（官方 RAW 33-39 与 33-39 复用同一文本），此处按队长卡逐字录入。zh 缺译文按 SCHEMA 置 null。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "If a friendly operative attempts to shoot or fight against the specified enemy operative in the Execution Order firefight ploy, but is prevented from doing so by an opponent’s rule (e.g. SANCTIFIER Confessor Commanding Declamation, NOVITIATE Blinding Aura), is that friendly operative’s activation still cancelled?",
+     "zh": null
+    },
+    "a": {
+     "en": "No. Continue its activation as though the requirements of the Execution Order firefight ploy have been fulfilled.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/exaction-squad.txt:595-602",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "When using the Guilt Reveals Itself strategy ploy, if my opponent has a rule that says it cannot be selected as a valid target, taking precedence over all other rules except being within 2\" (e.g. HERNKYN YAEGIR In Position), does this increase the 2\" distance exception to 4\"?",
+     "zh": null
+    },
+    "a": {
+     "en": "Yes.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/exaction-squad.txt:603-608",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "My LEASHMASTER and R-VR CYBER-MASTIFF operatives are activating simultaneously as a result of the Handler rule. Can I use the Brutal Backup firefight ploy to select one of those operatives that has already performed a Fight action during that activation to fight again?",
+     "zh": null
+    },
+    "a": {
+     "en": "No.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/exaction-squad.txt:609-614",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  },
+  {
+   "path": "faq",
+   "op": "append",
+   "entry": {
+    "q": {
+     "en": "When using the Marked for Justice STRATEGIC GAMBIT, if my mark is incapacitated while shooting multiple operatives during an action (e.g. as a result of the Blast or Torrent weapon rules), when do I select a new operative to be my mark?",
+     "zh": null
+    },
+    "a": {
+     "en": "At the end of that action, after incapacitated operatives are removed.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/official/exaction-squad.txt:615-620",
+   "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
   }
+
  ]
 }

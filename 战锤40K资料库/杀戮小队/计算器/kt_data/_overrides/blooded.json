@@ -1,0 +1,18 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "blooded",
+  "items": [
+    {
+      "path": "operatives[5].abilities[0].text.en",
+      "official_text": "• Whenever a friendly BLOODED operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).\n• Whenever a friendly BLOODED operative is activated within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured until the end of its activation (including its weapons’ stats).",
+      "source": "kt_data/official/blooded.txt: RAW 99-106、LAYOUT 909-916（GRUELLING DISCIPLINARIAN）",
+      "note": "核对面：operatives[5] name.en=Traitor Enforcer；目标条目 name.en=Gruelling Disciplinarian。数据集缺官方第一个子弹点（“Whenever a friendly BLOODED operative is within 6\" of this operative, you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).”），只转录了第二个子弹点；按官方现行正文补全两个子弹点（保持官方“•”列表形态）。"
+    },
+    {
+      "path": "faction_rules[0].text.en",
+      "official_text": "The Blooded seek to earn the favour of malign warp entities by hurling themselves into combat and slaying the most potent foes. Should they die in the attempt, their souls may serve as acceptable sacrifices.\nYou gain one Blooded token:\n• In the Ready step of each Strategy phase.\n• The first time an enemy operative is incapacitated during each turning point.\n• The first time a friendly operative is incapacitated within 6\" of an enemy operative during each turning point.\nAs a STRATEGIC GAMBIT, you can assign any of your unassigned Blooded tokens to friendly BLOODED operatives. Each operative cannot have more than one of your Blooded tokens. Then, if four or more friendly operatives in the killzone have one of your Blooded tokens, you can select one of them to be under the GAZE OF THE GODS until the end of the turning point.\nWhenever a friendly BLOODED operative has one of your Blooded tokens, its weapons have the Accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE OF THE GODS, you can retain one of your normal successes as a result of the Accurate 1 weapon rule as a critical success instead.",
+      "source": "kt_data/official/blooded.txt: RAW 303-329、LAYOUT 1088-1108（BLOODED FACTION RULE）",
+      "note": "核对面：faction_rules[0].name.en=Blooded。数据集首句误植“he Blooded seek to earn…”（丢首字母 T）；替换为官方逐字全文（含 3 个获得令牌子弹点、STRATEGIC GAMBIT 段、Accurate 1/GAZE OF THE GODS 段；子弹点保持官方“•”形态）。"
+    }
+  ]
+}

@@ -17,7 +17,10 @@
    "sha256_html": "e5566b0dc6d2b146443ee8ee9add39078b6c73a62e68c6cc67f1db8002486e09",
    "html_bytes": 184702,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "scout-squad.json"
+  ]
  },
  "name": {
   "en": "Scout Squad",
@@ -1037,7 +1040,7 @@
      "zh": "格斗刀"
     },
     "text": {
-     "en": "Friendly SCOUT SQUAD operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version. Combat blade NAME ATK HIT DMG Combat blade 3 3+ 4/5",
+     "en": "Friendly SCOUT SQUAD operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version.\nNAME ATK HIT DMG\nCombat blade 3 3+ 4/5",
      "zh": "己方侦察小队特工拥有以下近战武器。请注意，部分特工已经拥有此武器，但属性更佳；在这种情况下，使用更佳的版本。格斗刀 名称 攻击 命中 伤害 格斗刀 3 3+ 4/5"
     },
     "fluff": {
@@ -1121,6 +1124,7 @@
  ],
  "faq": [],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 1／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 1／条目 0 处分歧。",
+  "官方覆盖：equipment.faction[2].text.en 取自 kt_data/official/scout-squad.txt: RAW 404-416（COMBAT BLADES）；原两源文本为 site＝\"Friendly SCOUT SQUAD operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version. Combat blade NAME ATK HIT DMG Combat blade 3 3+ 4/5\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：equipment.faction[2].name.en=COMBAT BLADE。原两源文本展平武器表混入重复行名（…use the better version. Combat blade NAME ATK HIT DMG Combat blade 3 3+ 4/5）；官方为引导句＋表头 NAME ATK HIT DMG＋一行数据 Combat blade 3 3+ 4/5。逐字修正。PREVIOUS ERRATAS 中含第二段 Combat knife 4 3+ 4/5 版本，现行正文已改为“use the better version”概说（Wahapedia 现行转录同正文），数据集一致。"
  ]
 }

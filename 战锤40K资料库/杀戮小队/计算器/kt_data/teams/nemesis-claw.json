@@ -222,6 +222,18 @@
       "en": "PSYCHIC. Spend 1 of your Prescience points to gain 1CP. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
       "zh": null
      }
+    },
+    {
+     "name": {
+      "en": "Prescience",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "PSYCHIC. In the Ready step of each Strategy phase, you gain D3 Prescience points. At the end of each turning point, discard your Prescience points. You can spend your Prescience points in the Firefight phase as follows (you cannot use each of the following rules more than once per turning point):\n• Foreboding: PSYCHIC. Whenever it’s your turn to activate a friendly operative, you can spend 1 of your Prescience points to skip that activation.\n• Portent: PSYCHIC. Whenever an attack dice inflicts Normal Dmg on this operative, you can spend 1 of your Prescience points to ignore that inflicted damage.\nYou cannot gain or spend your Prescience points if this operative is incapacitated.",
+      "zh": null
+     }
     }
    ],
    "notes": [
@@ -359,6 +371,18 @@
      "notes": [
       "英文两源不一致：text.en 取 site 版，wahapedia 版另存 en_wahapedia（措辞差异，不影响数值）。"
      ]
+    },
+    {
+     "name": {
+      "en": "Terrorchem Poison",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever an operative that has one of your Terrorchem tokens is activated, inflict D3 damage on it.",
+      "zh": null
+     }
     }
    ]
   },
@@ -1121,7 +1145,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the IMPERIUM ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+     "en": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
      "zh": "在你为一名复仇之爪己方特工掷攻击骰后，若其正对一名拥有帝国关键词的敌方特工进行射击、近战或反击，可使用此交战计谋。该己方特工的武器具有无休武器规则，直到该序列结束；若该敌方特工还拥有帝国阿斯塔特关键词，则该己方特工的武器改为具有毫不留情武器规则，直到该序列结束。"
     },
     "fluff": {
@@ -1288,9 +1312,24 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "When a VENTRILOKAR operative’s Disconcerting Mimicry causes an enemy operative to perform a Dash action, can I apply any of my opponent’s rules to that action (e.g. VESPID STINGWING FLY)?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 6／条目 1 处分歧。",
-  "官方覆盖：operatives[0].abilities 追加条目 PREMONITION，取自 kt_data/wahapedia/teams/nemesis-claw.json operatives[0].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Night Lord Visionary（operatives[0]）。Wahapedia 源 operatives[0].abilities[0] 条目单条完整（184 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“vecannotperformthisactionwhilewithincont”：命中（共有套语，不作判定）；首段40“psychicspend1ofyourpresciencepointstogai”：无结果；末段40“myoperativeormorethanonceperturningpoint”：无结果；判定用片段为首段“psychicspend1ofyourpresciencepointstogai”（搜索无结果）。条目名 PREMONITION 在数据集中仅见于合并备注“wahapedia 在此特工卡多出条目（未并入）”，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  "官方覆盖：operatives[0].abilities 追加条目 PREMONITION，取自 kt_data/wahapedia/teams/nemesis-claw.json operatives[0].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Night Lord Visionary（operatives[0]）。Wahapedia 源 operatives[0].abilities[0] 条目单条完整（184 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“vecannotperformthisactionwhilewithincont”：命中（共有套语，不作判定）；首段40“psychicspend1ofyourpresciencepointstogai”：无结果；末段40“myoperativeormorethanonceperturningpoint”：无结果；判定用片段为首段“psychicspend1ofyourpresciencepointstogai”（搜索无结果）。条目名 PREMONITION 在数据集中仅见于合并备注“wahapedia 在此特工卡多出条目（未并入）”，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
+  "官方覆盖：operatives[0].abilities 追加条目 Prescience，取自 kt_data/official/nemesis-claw.txt:7-14；目标特工 name.en=Night Lord Visionary（operatives[0]）。官方有、数据集无：Prescience 规则整条缺失（站点与Wahapedia两源同缺；站点仅残留 PREMONITION 及野生的“Prescience points”指示物条目）。text.en 为官方卡片正文逐字（含 11 月勘误已并入卡片的“At the end of each turning point, discard your Prescience points.”句，与 PREMONITION 共享该资源池）。保留•列表；条目名 Prescience 取自卡片规则名前缀。zh 缺译文按 SCHEMA 置 null。",
+  "官方覆盖：operatives[1].abilities 追加条目 Terrorchem Poison，取自 kt_data/official/nemesis-claw.txt:69-70；目标特工 name.en=Night Lord Fearmonger（operatives[1]）。官方有、数据集无：Terrorchem Poison 规则整条缺失（站点/Wahapedia 均把它并进 POISON OBJECTIVE 文本头部，Wahapedia 版另有 en_wahapedia 残迹；官方卡片为独立条目）。text.en 与官方 10 月勘误改定文逐字一致（PREVIOUS ERRATAS TERRORCHEM POISON “Changed to read”，卡片已应用）。zh 缺译文按 SCHEMA 置 null。",
+  "官方覆盖：ploys.firefight[1].text.en 取自 kt_data/official/nemesis-claw.txt:297-309；原两源文本为 site＝\"Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the IMPERIUM ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；DEATH TO THE FALSE EMPEROR：官方卡片为“…if that enemy operative also has the ADEPTUS ASTARTES keyword…”（RAW 302-303）；数据集两源（站点与Wahapedia一致）均作“the IMPERIUM ADEPTUS ASTARTES keyword”，并非独立关键字，属两源同错。以官方卡片逐字替换。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/nemesis-claw.txt:437-441；官方 RULES COMMENTARY OCTOBER ’26 问答（现行有效），数据集 faq 为空。"
  ]
 }

@@ -17,7 +17,10 @@
    "sha256_html": "4d2194526037ae4243542c1dc6f02660df398c857cad5774f2353c62bad786a9",
    "html_bytes": 219921,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "wyrmblade.json"
+  ]
  },
  "name": {
   "en": "Wyrmblade",
@@ -1413,8 +1416,20 @@
   ]
  },
  "tokens": [],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If an operative performs an action in which it moves or is set up outside of the Firefight phase, can a WYRMBLADE LOCUS still interrupt with its Quicksilver Strike rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wyrmblade.txt:534-537；官方 RULES COMMENTARY NOVEMBER ’25 问答（现行有效），数据集 faq 为空。"
  ]
 }

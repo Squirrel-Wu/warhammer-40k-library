@@ -17,7 +17,10 @@
    "sha256_html": "6a3d660ab932a31a118a1f113d4b68a0b4b2d20263ec65d8d9a230d4ed83f6da",
    "html_bytes": 230115,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "ratlings.json"
+  ]
  },
  "name": {
   "en": "Ratlings",
@@ -972,7 +975,7 @@
      "kind": "unique_action",
      "ap_cost": 1,
      "text": {
-      "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule This operative cannot perform this action while within control range of an enemy operative.",
+      "en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
       "zh": "直到本特工的下一次激活开始前，每当它射击时，敌方特工不能被遮挡，且本特工这名狙击手的消声狙击步枪的静止档案具有致命 5+ 武器规则。本特工不能在敌方特工的控制范围内执行此行动。"
      },
      "notes": [
@@ -1654,8 +1657,32 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If an operative performs an action in which it moves or is set up outside of the Firefight phase, can a RATLING BATTLEMUTT still interrupt with its Early Warning rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can you clarify what the Team Selection page means when saying ‘Up to three times, instead of selecting one of these operatives, you can select one RATLING ploy to cost you 0CP for the battle’ in reference to BULLGRYN and OGRYN operatives?",
+    "zh": null
+   },
+   "a": {
+    "en": "A RATLING kill team always consists of one RATLING FIXER and ten additional operatives. Up to three of those additional operatives can be BULLGRYN or OGRYN. For each of those three that is not, you select a different RATLING operative and one ploy to cost you 0CP for the battle.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 4／条目 0 处分歧。",
+  "官方覆盖：operatives[8].abilities[0].text.en 取自 kt_data/official/ratlings.txt: RAW 214-220（OPTICS）；原两源文本为 site＝\"Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule This operative cannot perform this action while within control range of an enemy operative.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives[8] name.en=Ratling Sneak；目标条目 name.en=OPTICS。数据集正文“…has the Lethal 5+ weapon rule This operative cannot…”两句间缺句号（连成一句），按官方逐字修正（官方 RAW 218-219 为两句）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/ratlings.txt: RAW 599-605（PREVIOUS RULES COMMENTARIES 问答 1）；官方 RULES COMMENTARY 问答 1/2，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/ratlings.txt: RAW 606-615（PREVIOUS RULES COMMENTARIES 问答 2）；官方 RULES COMMENTARY 问答 2/2。"
  ]
 }

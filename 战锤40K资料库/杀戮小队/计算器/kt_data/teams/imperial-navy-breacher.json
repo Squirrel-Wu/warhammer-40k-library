@@ -17,7 +17,10 @@
    "sha256_html": "7ba9ab4a062561e0c219935fc34fbbfaba25a6517b21ec3d2ed40b615be6de0e",
    "html_bytes": 232355,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "imperial-navy-breacher.json"
+  ]
  },
  "name": {
   "en": "Imperial Navy Breacher",
@@ -1514,9 +1517,21 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Can I select a friendly operative which cannot be activated due to an opponent’s rule (e.g. HEARTHKYN SALVAGERS KINLYNK System Jam) as the second operative of a Breach and Clear in order to use the Overwhelm Target firefight ploy on the first friendly operative, and then not activate the second operative?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes. Note that this would still use your Breach and Clear for the turning point with no other effect.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 4 处分歧。",
-  "两源结构差异：特工 ordinal 两源错位（7 对按英文名重配）"
+  "两源结构差异：特工 ordinal 两源错位（7 对按英文名重配）",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/imperial-navy-breacher.txt: RAW 668-678（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
  ]
 }

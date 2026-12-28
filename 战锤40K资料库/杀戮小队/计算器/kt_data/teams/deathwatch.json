@@ -1454,9 +1454,21 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Would an operative that gains a Terrorchem token from contesting an objective as a result of the NEMESIS CLAW FEARMONGER’s Poison Objective action be able to remove that token with the Sanctus-V Bioscryer Cuffs equipment before taking damage when the action ends?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 7／条目 0 处分歧。",
-  "官方覆盖：ploys.firefight[0].text.en 取自 下载PDF_2026-11/wcw2026_kt_update.txt:214-224；原两源文本为 site＝\"Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. Until the end of that sequence, that friendly operative’s weapons have the Ceaseless weapon rule, or Relentless instead if the enemy operative also doesn’t have the CHAOS keyword.\"／wahapedia＝\"Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.\"；SUFFER NOT THE ALIEN（勿容异形）：11月WCW板重写。触发条件由“无IMPERIUM关键字”收紧为“无CHAOS或IMPERIUM关键字”（对混沌目标不再可开），效果句改写为不懈/无情表述。原数据集文本（=站点源）触发缺“CHAOS or”；Wahapedia源效果句已是新文本但触发条件同样缺“CHAOS or”——两源同时滞后。"
+  "官方覆盖：ploys.firefight[0].text.en 取自 下载PDF_2026-11/wcw2026_kt_update.txt:214-224；原两源文本为 site＝\"Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. Until the end of that sequence, that friendly operative’s weapons have the Ceaseless weapon rule, or Relentless instead if the enemy operative also doesn’t have the CHAOS keyword.\"／wahapedia＝\"Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.\"；SUFFER NOT THE ALIEN（勿容异形）：11月WCW板重写。触发条件由“无IMPERIUM关键字”收紧为“无CHAOS或IMPERIUM关键字”（对混沌目标不再可开），效果句改写为不懈/无情表述。原数据集文本（=站点源）触发缺“CHAOS or”；Wahapedia源效果句已是新文本但触发条件同样缺“CHAOS or”——两源同时滞后。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/deathwatch.txt:536-541；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效）；数据集 faq 为空（原有覆盖条目不动）。"
  ]
 }

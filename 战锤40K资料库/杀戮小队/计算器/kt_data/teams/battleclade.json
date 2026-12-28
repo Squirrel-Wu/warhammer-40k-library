@@ -17,7 +17,10 @@
    "sha256_html": "4fc9e4ba5fee8afb14ba3bdcaa17b4b4f123ab7f237acb8efaea49c6298978ee",
    "html_bytes": 200729,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "battleclade.json"
+  ]
  },
  "name": {
   "en": "Battleclade",
@@ -946,8 +949,75 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If a friendly operative has counteracted as a result of the Noospheric Network faction rule, can it go on guard later in the turning point during its activation?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Does the Remote Access firefight ploy allow the friendly TECH-PRIEST operative to place a marker within 4\", rather than within its control range?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When using the System Exorcism firefight ploy to remove a rules effect where multiple identical tokens can be given to an operative (e.g. HEARTHKYN SALVAGER Grudge), do I remove all of those tokens or one?",
+    "zh": null
+   },
+   "a": {
+    "en": "All of those tokens.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "How does the System Exorcism firefight ploy interact with rules that apply an effect to operatives only while they are within a specific area (e.g. DEATH KORPS Gas Bombardment)?",
+    "zh": null
+   },
+   "a": {
+    "en": "System Exorcism has no effect in these scenarios.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "Can you NETWORK COUNTERACT if your opponent doesn’t have any ready operatives remaining to activate?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If my opponent uses a rule that would cancel or interrupt when I would activate an operative (e.g. NEMESIS CLAW Vox Scream, MANDRAKE DIRGEMAW Haunting Focus), can I use the System Exorcism firefight ploy to stop my opponent’s rule from taking effect?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes. System Exorcism can be used anywhere within the ‘would activate’ rule resolution order, including before interrupt effects or after firefight ploys, taking precedence over such rules and the player with the initiative deciding.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 2／条目 0 处分歧。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/battleclade.txt: RAW 538-541（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/6，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/battleclade.txt: RAW 542-545（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/6（原文 4” 弯引号按归一化记 4\"）。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/battleclade.txt: RAW 546-550（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/6。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/battleclade.txt: RAW 551-555（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 4/6。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/battleclade.txt: RAW 556-558（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 5/6。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/battleclade.txt: RAW 559-567（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 6/6。"
  ]
 }

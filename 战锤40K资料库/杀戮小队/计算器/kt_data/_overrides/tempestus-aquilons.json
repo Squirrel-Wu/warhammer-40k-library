@@ -1,0 +1,40 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "tempestus-aquilons",
+  "items": [
+    {
+      "path": "ploys.firefight[0].text.en",
+      "official_text": "Use this firefight ploy after rolling your attack dice for a friendly TEMPESTUS AQUILON operative that’s wholly within your opponent’s territory, or either landed or dropped from Vantage terrain at least 2\" higher than the killzone floor during this activation. If the target is within 6\" of it, you can re-roll any of your attack dice.",
+      "source": "kt_data/official/tempestus-aquilons.txt: RAW 294-300（HOT DROP）",
+      "note": "核对面：ploys.firefight[0].name.en=HOT DROP。数据集正文“landed or drop ped”被转录源插入词中空格（dropped 被拆开），逐字修正为官方原文。"
+    },
+    {
+      "path": "operatives[2].abilities[1].text.en",
+      "official_text": "Whenever an enemy operative within 8\" of this operative shoots this operative, keep track of each attack dice that’s discarded as a fail. After the action, before incapacitated operatives are removed (including this one, if relevant), this operative can perform a free Shoot action (you can change its order to Engage to do so), but it can only target that enemy operative with its hot-shot laspistols (focused), and you only roll a number of attack dice equal to the opponent’s discarded attack dice plus one (to a maximum of four).",
+      "source": "kt_data/official/tempestus-aquilons.txt: RAW 35-41（Gunfight）",
+      "note": "核对面：operatives[2] name.en=Aquilon Gunfighter；目标条目 name.en=Gunfight。数据集正文“hot -shot laspistols (focused)”有词中空格，逐字修正为官方原文（官方连字符为 U+2011，按连字符归一记作“-”）。"
+    },
+    {
+      "path": "equipment.faction[0].text.en",
+      "official_text": "Friendly TEMPESTUS AQUILON operatives (excluding SERVO-SENTRY) have the following melee weapon:\nNAME ATK HIT DMG\nTempestus dagger 3 4+ 3/4",
+      "source": "kt_data/official/tempestus-aquilons.txt: RAW 348-358（TEMPESTUS DAGGERS）",
+      "note": "核对面：equipment.faction[0].name.en=TEMPESTUS DAGGERS。原两源文本展平武器表混入重复行名（…melee weapon: Tempestus dagger NAME ATK HIT DMG Tempestus dagger 3 4+ 3/4）；官方为引导句＋表头 NAME ATK HIT DMG＋一行数据 Tempestus dagger 3 4+ 3/4（ATK3、HIT4+、DMG3/4）。与 death-korps HAND AXES 同类修正。"
+    },
+    {
+      "path": "faction_rules[0].text.en",
+      "official_text": "When setting up a TEMPESTUS AQUILON kill team before the battle, the first third of your kill team must be set up as normal. Each third thereafter can be set up above: place them to one side instead of in the killzone. For each third that’s set up above, you must set up the whole third in this way (not some of them), then place one of your Drop markers wholly within your drop zone.\nAs a STRATEGIC GAMBIT in the first and second turning point, you can move your Drop markers up to 4\" horizontally. In a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this can be measured and moved through Wall terrain.\nIn the Firefight phase, friendly TEMPESTUS AQUILON operatives set up above are activated as normal. When you do, you can either expend or land that operative. If it lands, set it up in the killzone in a location it can be placed as follows (it’s no longer set up above):\n- Within 3\" horizontally of one of your Drop markers, or wholly within your drop zone.\n- Not within control range of enemy operatives (unless you’re setting up a PRECURSOR operative, which can be set up within control range of an enemy operative).\n- With no part of its base underneath Vantage terrain.\n- With an order of your choice.\nThe operative is treated as performing the Reposition action (spend the AP accordingly), then continue its activation as normal. It’s obscured until the end of the next activation or the end of the turning point (whichever comes first).\nLess than half of your operatives can be set up above by the end of the first turning point. In other words, by the end of the first turning point, more than half of your operatives must have been set up in the killzone during the battle.\nWhen readying your operatives during the second and third turning points, remove one of your Drop markers. This means operatives still set up above are incapacitated at the end of the second turning point.",
+      "source": "kt_data/official/tempestus-aquilons.txt: RAW 177-226（DROP INSERTION 全文）",
+      "note": "核对面：faction_rules[0].name.en=Drop Insertion。数据集 text.en 首段“Whether descending on thrumming grav-chutes …”来自 Wahapedia 页面导语，官方 PDF 的 DROP INSERTION 卡无此段（官方卡片直接以“When setting up…”开头）；替换为官方逐字全文（其余段落与官方一致，仅删去非官方导语）。zh 不动（zh 中仍保留该导语，双语暂不对齐，已在覆盖应用时由 notes 记录）。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If an enemy operative shoots a friendly GUNFIGHTER operative and doesn’t discard any failures, can I still shoot back with the Gunfight rule using one attack dice?", "zh": null},
+        "a": {"en": "Yes.", "zh": null}
+      },
+      "source": "kt_data/official/tempestus-aquilons.txt: RAW 464-470（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
+    }
+  ]
+}

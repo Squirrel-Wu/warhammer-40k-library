@@ -17,7 +17,10 @@
    "sha256_html": "94c9533ed232a1536464d6925c9fdd6580f06b3814592d76e08879c3ea39e01f",
    "html_bytes": 191789,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "wrecka-krew.json"
+  ]
  },
  "name": {
   "en": "Wrecka Krew",
@@ -852,7 +855,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this fire fight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.",
+     "en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.",
      "zh": "当一枚攻击骰对一名友方破坏专队特工（不含炸弹跳跳）造成普通伤害时，使用此交战计谋。忽略该次造成的伤害。",
      "en_wahapedia": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage."
     },
@@ -871,7 +874,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this firefight ploy during a friendly BREAKA BOY or BOSS NOB operative’s activation. During that activation, that operative can perform two FIGHT actions.",
+     "en": "Use this firefight ploy during a friendly WRECKA KREW BREAKA BOY or WRECKA KREW BOSS NOB operative’s activation. During that activation, that operative can perform two Fight actions.",
      "zh": "在友方毁灭小子或头目强蛮人特工的激活期间，使用此交战计谋。在该次激活期间，该特工可以执行两次近战行动。"
     },
     "fluff": {
@@ -962,7 +965,7 @@
      "zh": "符号"
     },
     "text": {
-     "en": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka point s.",
+     "en": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka points.",
      "zh": "当选择这件装备时，还要选择 WAAAGH! 或毁灭战略计谋。在战斗中首次使用该计谋时，它花费你 0CP；此后每当你使用它时，若你拥有任意 Wrecka 点数，则它花费你 0CP。",
      "en_wahapedia": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka points."
     },
@@ -1055,8 +1058,45 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "If a WRECKA KREW BOMB SQUIG is incapacitated during a Door Fight or Hatchway Fight action, or through a door which is ignored when determining visibility for control range, is the other operative in that action a secondary target for a Shoot action caused by the Boom! rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "No, except if the other operative is within 2\" and visible during a Hatchway Fight and you use the Kaboom! firefight ploy.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If a WRECKA KREW KRUSHA operative using its Smash weapon rule moves an enemy operative, and during that move a marker that would ‘end its action’ is within that enemy operative’s control range (e.g. HERNKYN YAEGIR IRONBRAEK Hy-Pex Mines) but not the KRUSHA operative’s control range, does the Fight action end?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "When do I add to the APL stat of my operative for performing the Charge action as a result of the Tanked Up rule?",
+    "zh": null
+   },
+   "a": {
+    "en": "At the start of that action, before moving.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 5／条目 0 处分歧。",
+  "官方覆盖：ploys.firefight[0].text.en 取自 kt_data/official/wrecka-krew.txt: RAW 306-314（JUST A SCRATCH）；原两源文本为 site＝\"Use this fire fight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.\"／wahapedia＝\"Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.\"；核对面：ploys.firefight[0].name.en=JUST A SCRATCH。数据集正文“Use this fire fight ploy”词中多空格（firefight 被拆开），逐字修正。",
+  "官方覆盖：ploys.firefight[1].text.en 取自 kt_data/official/wrecka-krew.txt: RAW 282-290（PROPPA SCRAP）；原两源文本为 site＝\"Use this firefight ploy during a friendly BREAKA BOY or BOSS NOB operative’s activation. During that activation, that operative can perform two FIGHT actions.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：ploys.firefight[1].name.en=PROPPA SCRAP。数据集正文缺两处“WRECKA KREW”限定词且把“two Fight actions”误作大写“two FIGHT actions”，逐字修正。",
+  "官方覆盖：equipment.faction[3].text.en 取自 kt_data/official/wrecka-krew.txt: RAW 346-357（GLYPHS）；原两源文本为 site＝\"When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka point s.\"／wahapedia＝\"When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka points.\"；核对面：equipment.faction[3].name.en=GLYPHS。数据集正文“any Wrecka point s.”词中多空格，逐字修正。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wrecka-krew.txt: RAW 385-395（RULES COMMENTARY JUNE ’26）；官方 RULES COMMENTARY（现行节）问答 1/1，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wrecka-krew.txt: RAW 433-440（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/3。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/wrecka-krew.txt: RAW 441-443（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/3。"
  ]
 }

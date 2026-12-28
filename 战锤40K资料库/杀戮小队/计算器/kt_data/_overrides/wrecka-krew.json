@@ -1,0 +1,54 @@
+{
+  "schema_version": "kt-override/1",
+  "team": "wrecka-krew",
+  "items": [
+    {
+      "path": "ploys.firefight[0].text.en",
+      "official_text": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG). Ignore that inflicted damage.",
+      "source": "kt_data/official/wrecka-krew.txt: RAW 306-314（JUST A SCRATCH）",
+      "note": "核对面：ploys.firefight[0].name.en=JUST A SCRATCH。数据集正文“Use this fire fight ploy”词中多空格（firefight 被拆开），逐字修正。"
+    },
+    {
+      "path": "ploys.firefight[1].text.en",
+      "official_text": "Use this firefight ploy during a friendly WRECKA KREW BREAKA BOY or WRECKA KREW BOSS NOB operative’s activation. During that activation, that operative can perform two Fight actions.",
+      "source": "kt_data/official/wrecka-krew.txt: RAW 282-290（PROPPA SCRAP）",
+      "note": "核对面：ploys.firefight[1].name.en=PROPPA SCRAP。数据集正文缺两处“WRECKA KREW”限定词且把“two Fight actions”误作大写“two FIGHT actions”，逐字修正。"
+    },
+    {
+      "path": "equipment.faction[3].text.en",
+      "official_text": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy. The first time you would use that ploy during the battle, it costs you 0CP; whenever you would use it thereafter, it costs you 0CP if you have any Wrecka points.",
+      "source": "kt_data/official/wrecka-krew.txt: RAW 346-357（GLYPHS）",
+      "note": "核对面：equipment.faction[3].name.en=GLYPHS。数据集正文“any Wrecka point s.”词中多空格，逐字修正。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a WRECKA KREW BOMB SQUIG is incapacitated during a Door Fight or Hatchway Fight action, or through a door which is ignored when determining visibility for control range, is the other operative in that action a secondary target for a Shoot action caused by the Boom! rule?", "zh": null},
+        "a": {"en": "No, except if the other operative is within 2\" and visible during a Hatchway Fight and you use the Kaboom! firefight ploy.", "zh": null}
+      },
+      "source": "kt_data/official/wrecka-krew.txt: RAW 385-395（RULES COMMENTARY JUNE ’26）",
+      "note": "官方 RULES COMMENTARY（现行节）问答 1/1，数据集 faq 为空。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "If a WRECKA KREW KRUSHA operative using its Smash weapon rule moves an enemy operative, and during that move a marker that would ‘end its action’ is within that enemy operative’s control range (e.g. HERNKYN YAEGIR IRONBRAEK Hy-Pex Mines) but not the KRUSHA operative’s control range, does the Fight action end?", "zh": null},
+        "a": {"en": "No.", "zh": null}
+      },
+      "source": "kt_data/official/wrecka-krew.txt: RAW 433-440（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 2/3。"
+    },
+    {
+      "path": "faq",
+      "op": "append",
+      "entry": {
+        "q": {"en": "When do I add to the APL stat of my operative for performing the Charge action as a result of the Tanked Up rule?", "zh": null},
+        "a": {"en": "At the start of that action, before moving.", "zh": null}
+      },
+      "source": "kt_data/official/wrecka-krew.txt: RAW 441-443（PREVIOUS RULES COMMENTARIES）",
+      "note": "官方 RULES COMMENTARY 问答 3/3。"
+    }
+  ]
+}

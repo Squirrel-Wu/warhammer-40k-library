@@ -587,6 +587,18 @@
       "en": "Perform a free Reposition action with this operative. During that action, it must FLY and can move an additional 2\". Then perform a free Shoot action. You can only select a flamer (skytorch) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
       "zh": null
      }
+    },
+    {
+     "name": {
+      "en": "* Skytorch",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "An operative can only use this weapon during the Skytorch Assault action (see other side of card). If it does, don’t select a valid target. Instead, shoot against each operative within its torch zone (excluding operatives wholly underneath Vantage terrain); they aren’t in cover or obscured. Roll each sequence separately in order of furthest operative to closest. The torch zone is the horizontal area between the operative’s current and previous location. A 28mm round Skytorch marker can be temporarily placed underneath this operative before it moves to help determine this. Torrent 0\" means you cannot select secondary targets outside of its torch zone, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+      "zh": null
+     }
     }
    ],
    "notes": [
@@ -935,11 +947,46 @@
    "text": null
   }
  ],
- "faq": [],
+ "faq": [
+  {
+   "q": {
+    "en": "Does the Ocelli firefight ploy affect targeting lines?",
+    "zh": null
+   },
+   "a": {
+    "en": "No.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "If there are no enemy operatives within 8\" of a friendly VESPID STINGWING operative, do I need to spend a Communion point to target an enemy operative more than 8\" from it?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  },
+  {
+   "q": {
+    "en": "In killzones that use the close quarters rules, does the VESPID STINGWING SWARMGUARD’s torch zone for the Skytorch weapon rule bend around any Wall terrain that’s intervening?",
+    "zh": null
+   },
+   "a": {
+    "en": "Yes.",
+    "zh": null
+   }
+  }
+ ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 3／条目 2 处分歧。",
   "官方覆盖：operatives[1].abilities 追加条目 Evasive Drone，取自 kt_data/wahapedia/teams/vespid-stingwings.json operatives[1].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Oversight Drone（operatives[1]）。Wahapedia 源 operatives[1].abilities[0] 条目为并条产物（1171 字符）：把被动 Evasive Drone 与旁边的 AERIAL GUIDANCE 1AP 独特动作并成一条（正文中出现大写标题“AERIAL GUIDANCE1AP SUPPORT.”），Wahapedia 条目名取被动名。site 源 operatives[1] 无任何能力，两段均未进数据集，故拆为两条补入；本条为前段（被动 Evasive Drone），正文逐字取自 Wahapedia 源（仅在并条接缝处去尾随空格）。拆分边界＝“…ignore the Piercing weapon rule.”｜“AERIAL GUIDANCE1AP SUPPORT.”。注意：末段 40 字符命中同队 Shadestrain 的 Camouflaged（其文本含同句“ignore the Piercing weapon rule”），属邻近条目相似句，非本条内容收录，判定改用中段 40 字符。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ingwhatsvisibletothisoperativetherounddi”：无结果；首段40“thisoperativecannotperformanyactionsothe”：无结果；末段40“thisoperativeignorethepiercingweaponrule”：命中（共有套语，不作判定）；判定用片段为中段“ingwhatsvisibletothisoperativetherounddi”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
   "官方覆盖：operatives[1].abilities 追加条目 AERIAL GUIDANCE，取自 kt_data/wahapedia/teams/vespid-stingwings.json operatives[1].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Oversight Drone（operatives[1]）。同上并条条目的后半段（独特动作 AERIAL GUIDANCE）。段首大写标题“AERIAL GUIDANCE 1AP”计入本条 name 与 ap_cost（=1；与数据集既有动作条目口径一致，如 death-korps MEDIKIT），正文为标题之后的“SUPPORT. …”逐字原文。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“iendlyoperativesrangedweaponshavetheleth”：无结果；首段40“supportuntilthestartofthisoperativesnext”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：无结果；判定用片段为中段“iendlyoperativesrangedweaponshavetheleth”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
-  "官方覆盖：operatives[5].abilities 追加条目 SKYTORCH ASSAULT，取自 kt_data/wahapedia/teams/vespid-stingwings.json operatives[5].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Vespid Swarmguard（operatives[5]）。Wahapedia 源 operatives[5].abilities[0] 条目单条完整（338 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ctionyoucanonlyselectaflamerskytorchfort”：无结果；首段40“performafreerepositionactionwiththisoper”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：无结果；判定用片段为中段“ctionyoucanonlyselectaflamerskytorchfort”（搜索无结果）。条目名 SKYTORCH ASSAULT 在数据集中仅见于合并备注，非规则内容。ap_cost=2 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  "官方覆盖：operatives[5].abilities 追加条目 SKYTORCH ASSAULT，取自 kt_data/wahapedia/teams/vespid-stingwings.json operatives[5].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Vespid Swarmguard（operatives[5]）。Wahapedia 源 operatives[5].abilities[0] 条目单条完整（338 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ctionyoucanonlyselectaflamerskytorchfort”：无结果；首段40“performafreerepositionactionwiththisoper”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：无结果；判定用片段为中段“ctionyoucanonlyselectaflamerskytorchfort”（搜索无结果）。条目名 SKYTORCH ASSAULT 在数据集中仅见于合并备注，非规则内容。ap_cost=2 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
+  "官方覆盖：operatives[5].abilities 追加条目 * Skytorch，取自 kt_data/official/vespid-stingwings.txt: RAW 149-157（SWARMGUARD *Skytorch 武器规则）；官方有而数据集无：Flamer (skytorch) 的 *Skytorch 武器规则脚注（含 torch zone 定义与 Torrent 0\" 说明）在两转录源与数据集均缺失。目标特工 name.en=Vespid Swarmguard（operatives[5]）。条目名沿用数据集同类武器规则脚注的“* ”前缀口径（如 * Neutron Fragment）。本条正文为官方逐字原文，同时确认旧有 3 条覆盖（Evasive Drone、AERIAL GUIDANCE、SKYTORCH ASSAULT）与官方正文逐字一致。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/vespid-stingwings.txt: RAW 453-457（RULES COMMENTARY OCTOBER ’26）；官方 RULES COMMENTARY（现行节）问答 1/3，数据集 faq 为空。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/vespid-stingwings.txt: RAW 548-553（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/3。",
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/vespid-stingwings.txt: RAW 554-558（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/3。"
  ]
 }
