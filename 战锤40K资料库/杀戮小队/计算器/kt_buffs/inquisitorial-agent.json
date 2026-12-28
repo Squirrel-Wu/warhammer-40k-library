@@ -49,7 +49,7 @@
         "limit": "不限（战略诡计选派后常驻）"
       },
       "timing": "执行射击动作时",
-      "notes": "审判之书宣言时点（官方比对记录）：勘误史（PREVIOUS ERRATAS，官方 RAW 850-857）曾把触发改为 'STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated'；现行正文（RAW 52-53）与数据集均无 'and/or when this operative is activated'（仅限位于杀戮区时）——按红线以现行正文为准，本条按战略诡计在战略阶段选派登记。审讯者与典籍之颅各持一条所选典则、不能相同，未选的那条对各自无效；持典者由问句按局况判定（典籍之颅即使审讯者离场也保留典则，见 Consecrated Tome）。近战／反击分支不建模。 attack_add 即加武器攻击属性（攻击骰数）。"
+      "notes": "审判之书宣言时点（官方比对记录）：勘误史（PREVIOUS ERRATAS，官方 RAW 850-857）曾把触发改为 'STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated'；现行正文（RAW 52-53）与数据集均无 'and/or when this operative is activated'（仅限位于杀戮区时）——按红线以现行正文为准，本条按战略诡计在战略阶段选派登记。审讯者与典籍之颅各持一条所选典则、不能相同，未选的那条对各自无效；持典者由问句按局况判定（典籍之颅即使审讯者离场也保留典则，见 Consecrated Tome）。近战／反击分支不建模。 attack_add 即加武器攻击属性（攻击骰数）。同源拆条，另见：inquisitorial-agent:tomes-sanctification。"
     },
     {
       "id": "inquisitorial-agent:tomes-sanctification",
@@ -91,7 +91,7 @@
         "limit": "不限（战略诡计选派后常驻）"
       },
       "timing": "被射击时（削对方攻击骰数）",
-      "notes": "审判之书宣言时点（官方比对记录）：勘误史（PREVIOUS ERRATAS，官方 RAW 850-857）曾把触发改为 'STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated'；现行正文（RAW 52-53）与数据集均无 'and/or when this operative is activated'（仅限位于杀戮区时）——按红线以现行正文为准，本条按战略诡计在战略阶段选派登记。审讯者与典籍之颅各持一条所选典则、不能相同，未选的那条对各自无效；持典者由问句按局况判定（典籍之颅即使审讯者离场也保留典则，见 Consecrated Tome）。近战／反击分支不建模。 原文攻击属性减 1 且'至多降到 2'；引擎键 attacker_attack_worsen 下限为 1 颗——对攻击属性 2 的武器引擎会多减 1 颗（近似，场景层应按原文下限 2 修正），攻击属性 3 及以上无差异。攻击骰可能被降到 2 以下（攻击属性 2 的武器被引擎减到 1 颗），属低估，待引擎 attacker_attack_worsen 下限修复。"
+      "notes": "审判之书宣言时点（官方比对记录）：勘误史（PREVIOUS ERRATAS，官方 RAW 850-857）曾把触发改为 'STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated'；现行正文（RAW 52-53）与数据集均无 'and/or when this operative is activated'（仅限位于杀戮区时）——按红线以现行正文为准，本条按战略诡计在战略阶段选派登记。审讯者与典籍之颅各持一条所选典则、不能相同，未选的那条对各自无效；持典者由问句按局况判定（典籍之颅即使审讯者离场也保留典则，见 Consecrated Tome）。近战／反击分支不建模。 原文攻击属性减 1 且'至多降到 2'；引擎键 attacker_attack_worsen 下限为 1 颗——对攻击属性 2 的武器引擎会多减 1 颗（近似，场景层应按原文下限 2 修正），攻击属性 3 及以上无差异。攻击骰可能被降到 2 以下（攻击属性 2 的武器被引擎减到 1 颗），属低估，待引擎 attacker_attack_worsen 下限修复。同源拆条，另见：inquisitorial-agent:tomes-denunciation。"
     },
     {
       "id": "inquisitorial-agent:hexorcise-defence",
@@ -167,7 +167,7 @@
         "limit": "不限"
       },
       "timing": "我方射击 6 寸内可见敌军时（禁其重投防御骰）",
-      "notes": "target_near_attacker_team 含可见性判定，与原文 'visible to and within 6\"' 一致。"
+      "notes": "target_near_attacker_team 含可见性判定，与原文 'visible to and within 6\"' 一致。同源拆条，另见：inquisitorial-agent:hexorcise-defence。"
     },
     {
       "id": "inquisitorial-agent:chasten",
@@ -289,7 +289,7 @@
         "limit": "不限（重施即替换生效项）"
       },
       "timing": "掷攻击骰步骤中（二选一）",
-      "notes": "两选项为'或'，每次射击二选一（程序取第一个作答为真的变体）。失败骰留普成与惩戒第二句同文但无'保留到暴成'前提，引擎惩戒键带前提、不采（只列不算）。近战／反击分支不建模。"
+      "notes": "两选项为'或'，每次射击二选一（程序取第一个作答为真的变体）。失败骰留普成与惩戒第二句同文但无'保留到暴成'前提，引擎惩戒键带前提、不采（只列不算）。近战／反击分支不建模。同源拆条，另见：inquisitorial-agent:scry、inquisitorial-agent:scry-protection。"
     },
     {
       "id": "inquisitorial-agent:scry-protection",
@@ -351,7 +351,7 @@
         "limit": "不限（重施即替换生效项）"
       },
       "timing": "掷防御骰步骤中（二选一）",
-      "notes": "守方'失败留普成'与守方救回类（def_salvage_fail_on_two_fails）不同：无需两颗失败、作用于任意一颗失败防御骰——引擎无键，只列不算。"
+      "notes": "守方'失败留普成'与守方救回类（def_salvage_fail_on_two_fails）不同：无需两颗失败、作用于任意一颗失败防御骰——引擎无键，只列不算。同源拆条，另见：inquisitorial-agent:scry、inquisitorial-agent:scry-guidance。"
     },
     {
       "id": "inquisitorial-agent:chem-mask",
@@ -415,7 +415,7 @@
         {
           "k": "custom",
           "name": "target_wounded",
-          "prompt": "目标是否已受伤（重创）？"
+          "prompt": "目标是否已负伤（wounded：耐伤低于起始值即成立，含重创；满血则否）？"
         }
       ],
       "effect": {
@@ -578,7 +578,7 @@
         "limit": "不限"
       },
       "timing": "被灵能远程武器射击结算伤害时",
-      "notes": "dmg_cap 0＝本次射击总伤上限 0（按引擎参数设计应把毁灭与致命一击骑乘一并截断），即'不能造成伤害'。但程序当前以 falsy 判断读取 dmg_cap，0 被丢弃不执行：实测 `python3 -I kt_calc.py --atk es:lectro-maester --wpn 'voltaic pistol' --def ia:sister-of-silence-prosecutor --flags attacker_weapon_psychic_ranged` 守方＋T1 行（生效强化：灵能无效化）期望伤 4.72 照常输出（应为 0）——程序修复（改 `is not None`）前本条数字不可采信，修复后自动生效。三名寂静修女（判官／警戒者／猎巫者）数据卡同文，applies 按关键词 ANATHEMA PSYKANA 覆盖。近战等非射击序列不建模。"
+      "notes": "dmg_cap 0＝本次射击总伤上限 0（按引擎参数设计应把毁灭与致命一击骑乘一并截断），即'不能造成伤害'。但程序当前以 falsy 判断读取 dmg_cap，0 被丢弃不执行：实测 `python3 -I kt_calc.py --atk es:lectro-maester --wpn 'voltaic pistol' --def ia:sister-of-silence-prosecutor --flags attacker_weapon_psychic_ranged` 守方＋T1 行（生效强化：灵能无效化）期望伤 4.72 照常输出（应为 0）——程序修复（改 `is not None`）前本条数字不可采信，修复后自动生效。三名寂静修女（判官／警戒者／猎巫者）数据卡同文，applies 按关键词 ANATHEMA PSYKANA 覆盖。近战等非射击序列不建模。同源拆条，另见：inquisitorial-agent:psychic-null-aura。"
     },
     {
       "id": "inquisitorial-agent:psychic-null-aura",

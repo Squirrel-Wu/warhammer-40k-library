@@ -69,7 +69,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "notes": "ignore_pierce＝无视对方的穿刺与穿暴（饱和照常）。任务口径确认：幽影实体的守方两段分建两条（本条与 mandrakes:umbral-entities-shadow-save）。"
+      "notes": "ignore_pierce＝无视对方的穿刺与穿暴（饱和照常）。任务口径确认：幽影实体的守方两段分建两条（本条与 mandrakes:umbral-entities-shadow-save）。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     },
     {
       "id": "mandrakes:umbral-entities-shadow-save",
@@ -106,7 +106,7 @@
         "limit": "不限"
       },
       "timing": "结算防御骰时",
-      "notes": "豁免属性提升 1（引擎 max(2, save−1)），与掩体豁免改善不同层；与其他豁免改善程序取优。阴影定义见阵营规则（not_for_shooting）。"
+      "notes": "豁免属性提升 1（引擎 max(2, save−1)），与掩体豁免改善不同层；与其他豁免改善程序取优。阴影定义见阵营规则（not_for_shooting）。同源拆条，另见：mandrakes:umbral-entities-ignore-pierce。"
     },
     {
       "id": "mandrakes:shadow-passage-no-shoot",
@@ -336,7 +336,7 @@
         "limit": "指示物存在期间"
       },
       "timing": "执行射击动作时",
-      "notes": "任意己方曼德拉特工射击带荒火指示物的目标：普伤与暴伤各+1，且远程武器获饱和。指示物须先由潜渊者执行荒火萦绕行动。"
+      "notes": "任意己方曼德拉特工射击带荒火指示物的目标：普伤与暴伤各+1，且远程武器获饱和。指示物须先由潜渊者执行荒火萦绕行动。同源拆条，另见：mandrakes:balefire-defender。"
     },
     {
       "id": "mandrakes:balefire-defender",
@@ -381,7 +381,7 @@
         "limit": "指示物存在期间"
       },
       "timing": "结算伤害时",
-      "notes": "带荒火指示物的己方曼德拉被射时，攻方远程武器普伤与暴伤各−1（每颗）。原文写明面板最低为 1；引擎逐颗下限为 0——普伤 1 的武器引擎会减到 0，词表无'面板下限'键，按引擎口径登记（对守方偏乐观）。"
+      "notes": "带荒火指示物的己方曼德拉被射时，攻方远程武器普伤与暴伤各−1（每颗）。原文写明面板最低为 1；引擎逐颗下限为 0——普伤 1 的武器引擎会减到 0，词表无'面板下限'键，按引擎口径登记（对守方偏乐观）。同源拆条，另见：mandrakes:balefire-attack。"
     },
     {
       "id": "mandrakes:haunting-focus",
@@ -496,7 +496,7 @@
         "limit": "效果期内"
       },
       "timing": "该敌方特工射击我方时",
-      "notes": "更具体的变体在前：目标已重创时核心重创已恶化命中 1，原文'不与受创叠加'，故无额外恶化；未重创时才减攻方命中。"
+      "notes": "更具体的变体在前：目标已重创时核心重创已恶化命中 1，原文'不与受创叠加'，故无额外恶化；未重创时才减攻方命中。同源拆条，另见：mandrakes:pareidolic-projection-action。"
     },
     {
       "id": "mandrakes:weave-darkness-place",
@@ -524,7 +524,7 @@
         "limit": "不限（同标识同刻一枚）"
       },
       "timing": "执行编织暗影独特行动时（1AP）",
-      "notes": "前置动作条目：在可见处（或可见地形模型的制高点地形上）放编织暗影标识，创造与烟雾手雷同大小同效果的烟雾区域，只是不在下一转折点移除；织影者残废时移除；不能在敌方控制范围内执行。三个烟雾效果条目（target-obscured / shooter-obscured / pierce-downgrade）经 setup 关联，口径与 universal.json 烟雾条目一致。"
+      "notes": "前置动作条目：在可见处（或可见地形模型的制高点地形上）放编织暗影标识，创造与烟雾手雷同大小同效果的烟雾区域，只是不在下一转折点移除；织影者残废时移除；不能在敌方控制范围内执行。三个烟雾效果条目（target-obscured / shooter-obscured / pierce-downgrade）经 setup 关联，口径与 universal.json 烟雾条目一致。同源拆条，另见：mandrakes:weave-darkness-target-obscured、mandrakes:weave-darkness-shooter-obscured、mandrakes:weave-darkness-pierce-downgrade。"
     },
     {
       "id": "mandrakes:weave-darkness-target-obscured",
@@ -566,7 +566,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "notes": "被射击特工完全在烟雾区域内、射手距其超过 2 寸时，其被遮挡——攻方须弃一颗自选成功、暴成全部按普成保留。用 SCHEMA counts_as_obscured 键表达（同 universal:smoke-target-obscured）。"
+      "notes": "被射击特工完全在烟雾区域内、射手距其超过 2 寸时，其被遮挡——攻方须弃一颗自选成功、暴成全部按普成保留。用 SCHEMA counts_as_obscured 键表达（同 universal:smoke-target-obscured）。同源拆条，另见：mandrakes:weave-darkness-place、mandrakes:weave-darkness-shooter-obscured、mandrakes:weave-darkness-pierce-downgrade。"
     },
     {
       "id": "mandrakes:weave-darkness-shooter-obscured",
@@ -605,7 +605,7 @@
         "limit": "不限"
       },
       "timing": "执行射击动作掷攻击骰时",
-      "notes": "射手完全在烟雾区域内、目标距其超过 2 寸时，目标对射手被遮挡（原文 vice versa 一向），攻方按遮挡弃一颗自选成功、暴成全部按普成保留。对己方的减益：由场景按 obscured=True 传参，故 affects non_damage、只列不算（同 universal:smoke-shooter-obscured）。"
+      "notes": "射手完全在烟雾区域内、目标距其超过 2 寸时，目标对射手被遮挡（原文 vice versa 一向），攻方按遮挡弃一颗自选成功、暴成全部按普成保留。对己方的减益：由场景按 obscured=True 传参，故 affects non_damage、只列不算（同 universal:smoke-shooter-obscured）。同源拆条，另见：mandrakes:weave-darkness-place、mandrakes:weave-darkness-target-obscured、mandrakes:weave-darkness-pierce-downgrade。"
     },
     {
       "id": "mandrakes:weave-darkness-pierce-downgrade",
@@ -646,7 +646,7 @@
         "limit": "不限"
       },
       "timing": "执行射击动作选定武器时",
-      "notes": "射击完全处于烟雾区域内的目标时穿刺 2/穿暴 2 降为 1（仅恰为 2 时降；穿 3+ 遇烟雾无原文不改值）。词表无降级键：引擎经烟雾参数实现（同 universal:smoke-pierce-downgrade），本条只列不算。"
+      "notes": "射击完全处于烟雾区域内的目标时穿刺 2/穿暴 2 降为 1（仅恰为 2 时降；穿 3+ 遇烟雾无原文不改值）。词表无降级键：引擎经烟雾参数实现（同 universal:smoke-pierce-downgrade），本条只列不算。同源拆条，另见：mandrakes:weave-darkness-place、mandrakes:weave-darkness-target-obscured、mandrakes:weave-darkness-shooter-obscured。"
     },
     {
       "id": "mandrakes:shadow-glyph",

@@ -229,7 +229,7 @@
         "limit": "每次射击可选择启用（随侦测效果期生效）"
       },
       "timing": "锁定士 3 寸内的己方炉心打捞者射击被侦测目标时",
-      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；目标不能被遮挡（ignore_obscured 对应 that enemy operative cannot be obscured）。原文为可选择启用（you can use this effect）。friendly_within 按引擎口径含可见性，原文仅写 3 寸内距离。数据集文本无项目符号，内容与官方一致。"
+      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；目标不能被遮挡（ignore_obscured 对应 that enemy operative cannot be obscured）。原文为可选择启用（you can use this effect）。friendly_within 按引擎口径含可见性，原文仅写 3 寸内距离。数据集文本无项目符号，内容与官方一致。同源拆条，另见：hearthkyn-salvager:spot-setup。"
     },
     {
       "id": "hearthkyn-salvager:pan-spectral-scan-setup",
@@ -303,7 +303,7 @@
         "limit": "不限（随标记在场）"
       },
       "timing": "射击多光谱扫描标记 3 寸内的目标时",
-      "notes": "精准 1＋饱和（饱和＝守方不能保留掩体豁免）；标记在锁定士下次激活、失能或再执行本行动时移除（以先到者为准），效果随标记在场持续、不限次（双射两发都算）。"
+      "notes": "精准 1＋饱和（饱和＝守方不能保留掩体豁免）；标记在锁定士下次激活、失能或再执行本行动时移除（以先到者为准），效果随标记在场持续、不限次（双射两发都算）。同源拆条，另见：hearthkyn-salvager:pan-spectral-scan-setup。"
     },
     {
       "id": "hearthkyn-salvager:tactician-setup",
@@ -379,7 +379,7 @@
         "limit": "不限（随标识在场）"
       },
       "timing": "射击攻击标识 3 寸内的目标时",
-      "notes": "均衡＝可重投一颗攻击骰；近战与反击分支不建模。"
+      "notes": "均衡＝可重投一颗攻击骰；近战与反击分支不建模。同源拆条，另见：hearthkyn-salvager:tactician-setup、hearthkyn-salvager:tactician-defence-marker。"
     },
     {
       "id": "hearthkyn-salvager:tactician-defence-marker",
@@ -423,7 +423,7 @@
         "limit": "不限（随标识在场）"
       },
       "timing": "被射击掷防御骰后（被射者在防御标识 3 寸内）",
-      "notes": "可重投一颗防御骰；近战与反击分支不建模。"
+      "notes": "可重投一颗防御骰；近战与反击分支不建模。同源拆条，另见：hearthkyn-salvager:tactician-setup、hearthkyn-salvager:tactician-attack-marker。"
     },
     {
       "id": "hearthkyn-salvager:secure-salvage",

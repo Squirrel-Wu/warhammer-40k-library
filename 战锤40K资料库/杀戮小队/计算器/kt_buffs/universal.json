@@ -38,7 +38,7 @@
       "tier": "T3",
       "cost": {"cp": 1, "ap": 0, "limit": "不限"},
       "timing": "掷防御骰后",
-      "notes": "守方版：我方特工被射击、掷完防御骰后重投一颗。引擎口径：只重投失败的防御骰；掩体豁免是直留骰，不可重投（核心 547、554-555 行）；重投成功骰只会更差，理性守方不做，引擎按必用满失败骰重投容量处理（ENGINE 存疑 5）。限次同攻方版：不受每转折点一次的计谋限制。"
+      "notes": "守方版：我方特工被射击、掷完防御骰后重投一颗。引擎口径：只重投失败的防御骰；掩体豁免是直留骰，不可重投（核心 547、554-555 行）；重投成功骰只会更差，理性守方不做，引擎按必用满失败骰重投容量处理（ENGINE 存疑 5）。限次同攻方版：不受每转折点一次的计谋限制。同源拆条，另见：universal:command-reroll-attack。"
     },
     {
       "id": "universal:ammo-resupply-action",
@@ -85,7 +85,7 @@
       "cost": {"cp": 0, "ap": 0, "limit": "效果期内每次射击可重投一颗（持续到下一转折点开始）"},
       "duration": "turning_point",
       "timing": "执行射击动作掷攻击骰时",
-      "notes": "仅限从其数据卡上的武器（from its datacard）：以 applies.weapon_source = datacard 表达，通用装备的爆破手雷等装备武器不适用。控制标识只是执行前置动作的条件，效果一经获得持续到下一转折点开始，原文不要求持续控制标识。重掷互斥由程序合并：每颗骰最多重投一次，与均衡、指挥重掷同颗互斥。官方 02-12 版此段 re‑roll 用不换行连字形（U+2011），本表按 Wahapedia 转录取 ASCII 连字符，语义无差。"
+      "notes": "仅限从其数据卡上的武器（from its datacard）：以 applies.weapon_source = datacard 表达，通用装备的爆破手雷等装备武器不适用。控制标识只是执行前置动作的条件，效果一经获得持续到下一转折点开始，原文不要求持续控制标识。重掷互斥由程序合并：每颗骰最多重投一次，与均衡、指挥重掷同颗互斥。官方 02-12 版此段 re‑roll 用不换行连字形（U+2011），本表按 Wahapedia 转录取 ASCII 连字符，语义无差。同源拆条，另见：universal:ammo-resupply-action。"
     },
     {
       "id": "universal:smoke-grenade-place",
@@ -151,7 +151,7 @@
       "tier": "T1",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "执行射击动作掷攻击骰时",
-      "notes": "攻方条目：射手完全在烟雾区域内、目标距其超过 2 寸时，目标对射手被遮挡（原文 vice versa 一向），攻方须按遮挡弃一颗自选成功、暴成全部按普成保留。这是对己方的减益而非强化，登记供程序正确计入遮挡；引擎由场景按 obscured=True 传参，故 affects: non_damage、只列不算。"
+      "notes": "攻方条目：射手完全在烟雾区域内、目标距其超过 2 寸时，目标对射手被遮挡（原文 vice versa 一向），攻方须按遮挡弃一颗自选成功、暴成全部按普成保留。这是对己方的减益而非强化，登记供程序正确计入遮挡；引擎由场景按 obscured=True 传参，故 affects: non_damage、只列不算。同源拆条，另见：universal:smoke-target-obscured。"
     },
     {
       "id": "universal:smoke-pierce-downgrade",

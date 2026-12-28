@@ -125,8 +125,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "ambiguity": true,
-      "notes": "仅啼灵持有。两读：读法a（本登记）——附录把 Piercing Crits 定义为穿刺节内的变体、同一“穿刺”规则，穿暴同步无视（引擎键同时归零两者；饱和照常、掩体豁免照留）；读法b——武器词条上 “Piercing Crits x” 是独立命名的规则串，“the Piercing weapon rule”按同名读则只影响 Piercing x、不影响 Piercing Crits x。对“穿刺+穿暴”并存的武器两读等价，仅对“只有穿暴”的武器（如热射齐射枪）有差；全库口径待统一（deathwatch:storm-shield 同采读法a，fellgor:chaos-sigil 同）。"
+      "notes": "仅啼灵持有。两读：读法a（本登记）——附录把 Piercing Crits 定义为穿刺节内的变体、同一“穿刺”规则，穿暴同步无视（引擎键同时归零两者；饱和照常、掩体豁免照留）；读法b——武器词条上 “Piercing Crits x” 是独立命名的规则串，“the Piercing weapon rule”按同名读则只影响 Piercing x、不影响 Piercing Crits x。对“穿刺+穿暴”并存的武器两读等价，仅对“只有穿暴”的武器（如热射齐射枪）有差；全库口径已统一为读法a（家族读法；deathwatch:storm-shield、fellgor:chaos-sigil 同），第二读仅存档、不标歧义。"
     },
     {
       "id": "gellerpox-infected:gellercaust-masks",
@@ -208,7 +207,7 @@
         "name_zh": "小型",
         "anchor": "kt_data/official/gellerpox-infected.txt:96"
       },
-      "text_en": "Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2”.",
+      "text_en": "Small: This operative cannot use any weapons that aren’t on its datacard, or perform unique actions. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2”.",
       "side": "defender",
       "affects": "legality",
       "applies": {
@@ -237,7 +236,7 @@
         "limit": "不限"
       },
       "timing": "对方选择有效目标时",
-      "notes": "可选目标合法性：啼灵隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其2寸内例外。合法性层只列不算。Small 第一句（只能用数据卡武器/不能执行独特行动）为选型行动层。"
+      "notes": "可选目标合法性：啼灵隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其2寸内例外。合法性层只列不算。Small 第一句（只能用数据卡武器/不能执行独特行动）为选型行动层。text_en 已按官方原文补全为完整规则段（满足逐字连续段契约）；补入各句（数据卡外武器禁用、独特行动禁用、撤退省 1AP）不影响所建模的可选性条款。"
     },
     {
       "id": "gellerpox-infected:plagueridden-determination",

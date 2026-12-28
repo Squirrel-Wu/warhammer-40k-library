@@ -25,7 +25,8 @@
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
-        "weapon_rule_any": null
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
       },
       "when": [
         {
@@ -91,7 +92,7 @@
         "limit": "不限"
       },
       "timing": "用带诛灵规则的武器射灵能关键词目标时",
-      "notes": "脚注武器规则 *Anti-PSYKER（数据卡武器规则数组作 'Anti-PSYKER *'，applies 按 weapon_rule_any 基名匹配）。远程武器带此规则：遗物猎殺投掷矢（隐伏长执）、猎殺投掷矢（司圣者、战士）；虚无权杖／告诫之杖（近战）同样带——近战分支不建模（对刀不验收）。"
+      "notes": "脚注武器规则 *Anti-PSYKER（数据卡武器规则数组作 'Anti-PSYKER *'，applies 按 weapon_rule_any 基名匹配）。远程武器带此规则：遗物猎殺投掷矢（隐伏长执）、猎殺投掷矢（司圣者、战士）；虚无权杖／告诫之杖（近战）同样带——近战分支不建模（对刀不验收）。同源拆条，另见：celestian-insidiants:witch-hunters-no-damage、celestian-insidiants:witch-hunters-aura。"
     },
     {
       "id": "celestian-insidiants:witch-hunters-no-damage",
@@ -128,7 +129,7 @@
         "limit": "不限"
       },
       "timing": "被灵能远程武器射击结算伤害时",
-      "notes": "dmg_cap 0＝本次射击总伤上限 0（按引擎参数设计应把毁灭与致命一击骑乘一并截断），即'不能造成伤害'。但程序当前以 falsy 判断读取 dmg_cap，0 被丢弃不执行：实测 `python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def ci:insidiant-superior --flags attacker_weapon_psychic_ranged` 常驻行（生效强化：猎巫者的武备）期望伤 8.53 照常输出（应为 0）——程序修复（改 `is not None`）前本条数字不可采信，修复后自动生效。阵营规则常驻。"
+      "notes": "dmg_cap 0＝本次射击总伤上限 0（按引擎参数设计应把毁灭与致命一击骑乘一并截断），即'不能造成伤害'。但程序当前以 falsy 判断读取 dmg_cap，0 被丢弃不执行：实测 `python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def ci:insidiant-superior --flags attacker_weapon_psychic_ranged` 常驻行（生效强化：猎巫者的武备）期望伤 8.53 照常输出（应为 0）——程序修复（改 `is not None`）前本条数字不可采信，修复后自动生效。阵营规则常驻。同源拆条，另见：celestian-insidiants:anti-psyker-lethal、celestian-insidiants:witch-hunters-aura。"
     },
     {
       "id": "celestian-insidiants:witch-hunters-aura",
@@ -162,7 +163,7 @@
         "limit": "不限"
       },
       "timing": "敌方特工选择武器与动作时",
-      "notes": "光环（对任何特工生效）：3 寸内不能执行灵能动作、不能用灵能附加规则、不能用灵能远程武器（灵能近战武器无武器规则且伤上限 3/4）；洁天使也不能被灵能动作选为目标、不视为在其所需距离内。官方问答（faq）：3 寸内的特工不能被该距离之外的特工选为灵能规则或动作的目标，灵能规则对其完全无效。敌方灵能射击的合法性限制，只列不算；若对手坚持用灵能远程武器射击，伤害部分见 witch-hunters-no-damage。"
+      "notes": "光环（对任何特工生效）：3 寸内不能执行灵能动作、不能用灵能附加规则、不能用灵能远程武器（灵能近战武器无武器规则且伤上限 3/4）；洁天使也不能被灵能动作选为目标、不视为在其所需距离内。官方问答（faq）：3 寸内的特工不能被该距离之外的特工选为灵能规则或动作的目标，灵能规则对其完全无效。敌方灵能射击的合法性限制，只列不算；若对手坚持用灵能远程武器射击，伤害部分见 witch-hunters-no-damage。同源拆条，另见：celestian-insidiants:anti-psyker-lethal。"
     },
     {
       "id": "celestian-insidiants:martyrdom",
@@ -208,7 +209,8 @@
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
-        "weapon_rule_any": null
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
       },
       "when": [
         {
@@ -473,7 +475,8 @@
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
-        "weapon_rule_any": null
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
       },
       "when": [
         {

@@ -48,7 +48,7 @@
         "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
       },
       "timing": "执行射击动作的选择武器步骤",
-      "notes": "六选项之一，本条登记'毁灭 1'；规则给该特工的远程武器（本动作内只用一把，选哪把哪把受益）。不能与通用爆破手雷或热熔炸弹同用，weapon_name_none 排除（'辅助榴弹发射器'不含'frag grenade'子串，不受排除影响）。爆炸 1\" 选项不入本表（见 not_for_shooting）。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "notes": "六选项之一，本条登记'毁灭 1'；规则给该特工的远程武器（本动作内只用一把，选哪把哪把受益）。不能与通用爆破手雷或热熔炸弹同用，weapon_name_none 排除（'辅助榴弹发射器'不含'frag grenade'子串，不受排除影响）。爆炸 1\" 选项不入本表（见 not_for_shooting）。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。同源拆条，另见：deathwatch:sia-lethal-5-plus、deathwatch:sia-piercing-crits-1、deathwatch:sia-saturate、deathwatch:sia-severe。",
       "choice": {
         "group": "special_issue_ammo",
         "name": "sia-devastating",
@@ -94,7 +94,7 @@
         "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
       },
       "timing": "执行射击动作的选择武器步骤",
-      "notes": "六选项之一，本条登记'致命 5+'。致命＝大于等于该值的成功按暴成保留。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "notes": "六选项之一，本条登记'致命 5+'。致命＝大于等于该值的成功按暴成保留。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。同源拆条，另见：deathwatch:sia-devastating、deathwatch:sia-piercing-crits-1、deathwatch:sia-saturate、deathwatch:sia-severe。",
       "choice": {
         "group": "special_issue_ammo",
         "name": "sia-lethal-5-plus",
@@ -140,7 +140,7 @@
         "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
       },
       "timing": "执行射击动作的选择武器步骤",
-      "notes": "六选项之一，本条登记'穿暴 1'（Piercing Crits 1）。官方比对待定记录：PREVIOUS ERRATAS 曾把第4/5选项写为'Piercing Crits 1/Rending'，现行卡片与数据集第4/5选项为'Piercing Crits 1/Saturate'——按现行卡片正文为准，撕裂不在六选项内。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "notes": "六选项之一，本条登记'穿暴 1'（Piercing Crits 1）。官方比对待定记录：PREVIOUS ERRATAS 曾把第4/5选项写为'Piercing Crits 1/Rending'，现行卡片与数据集第4/5选项为'Piercing Crits 1/Saturate'——按现行卡片正文为准，撕裂不在六选项内。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。同源拆条，另见：deathwatch:sia-devastating、deathwatch:sia-lethal-5-plus、deathwatch:sia-saturate、deathwatch:sia-severe。",
       "choice": {
         "group": "special_issue_ammo",
         "name": "sia-piercing-crits-1",
@@ -183,7 +183,7 @@
         "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
       },
       "timing": "执行射击动作的选择武器步骤",
-      "notes": "六选项之一，本条登记'饱和'（Saturate）＝守方不能保留掩体豁免。数据集中文把Saturate译作集中，术语硬规范为饱和。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "notes": "六选项之一，本条登记'饱和'（Saturate）＝守方不能保留掩体豁免。数据集中文把Saturate译作集中，术语硬规范为饱和。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。同源拆条，另见：deathwatch:sia-devastating、deathwatch:sia-lethal-5-plus、deathwatch:sia-piercing-crits-1、deathwatch:sia-severe。",
       "choice": {
         "group": "special_issue_ammo",
         "name": "sia-saturate",
@@ -226,7 +226,7 @@
         "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
       },
       "timing": "执行射击动作的选择武器步骤",
-      "notes": "六选项之一，本条登记'严酷'（Severe）＝无暴成时1颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。数据集中文译名与术语硬规范不符，本表按硬规范作严酷。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "notes": "六选项之一，本条登记'严酷'（Severe）＝无暴成时1颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。数据集中文译名与术语硬规范不符，本表按硬规范作严酷。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。同源拆条，另见：deathwatch:sia-devastating、deathwatch:sia-lethal-5-plus、deathwatch:sia-piercing-crits-1、deathwatch:sia-saturate。",
       "choice": {
         "group": "special_issue_ammo",
         "name": "sia-severe",
@@ -270,7 +270,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "战略阶段启动后射击目标为交战命令时",
-      "notes": "择一选派（隐匿/交战）拆两条登记，本条为选交战；近战与反击分支不建模。均衡＝重投一颗攻击骰。",
+      "notes": "择一选派（隐匿/交战）拆两条登记，本条为选交战；近战与反击分支不建模。均衡＝重投一颗攻击骰。同源拆条，另见：deathwatch:mission-tactics-conceal。",
       "choice": {
         "group": "strategy_ploy",
         "name": "mission-tactics-engage",
@@ -314,7 +314,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "战略阶段启动后射击目标为隐匿命令时",
-      "notes": "择一选派（隐匿/交战）拆两条登记，本条为选隐匿（射击隐匿目标通常意味着它能被选为合法目标，如未处于掩体）；近战与反击分支不建模。",
+      "notes": "择一选派（隐匿/交战）拆两条登记，本条为选隐匿（射击隐匿目标通常意味着它能被选为合法目标，如未处于掩体）；近战与反击分支不建模。同源拆条，另见：deathwatch:mission-tactics-engage。",
       "choice": {
         "group": "strategy_ploy",
         "name": "mission-tactics-conceal",
@@ -593,7 +593,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "notes": "附录把 Piercing x 与 Piercing Crits x 定义为同一条'穿刺'规则（穿暴仅保留到暴成才生效），故穿暴的 x 同步恶化；原文注：穿刺1因此被无视。引擎键同时恶化穿刺与穿暴，最低0。"
+      "notes": "附录把 Piercing x 与 Piercing Crits x 定义为同一条'穿刺'规则（穿暴仅保留到暴成才生效），故穿暴的 x 同步恶化；原文注：穿刺1因此被无视。引擎键同时恶化穿刺与穿暴，最低0。；第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     }
   ],
   "not_for_shooting": [

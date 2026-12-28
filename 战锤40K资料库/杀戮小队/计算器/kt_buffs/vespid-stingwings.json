@@ -209,7 +209,7 @@
         "limit": "不限（随空中制导效果期生效）"
       },
       "timing": "友军特工在无人机 6 寸内执行射击动作时",
-      "notes": "致命 5+ 与饱和两条并存。历史勘误旧文含 ‘visible to and within 6\"’，现行正文（与数据集）无该短语——按现行正文登记，6 寸只约束射手，不约束目标的可见性方向。"
+      "notes": "致命 5+ 与饱和两条并存。历史勘误旧文含 ‘visible to and within 6\"’，现行正文（与数据集）无该短语——按现行正文登记，6 寸只约束射手，不约束目标的可见性方向。同源拆条，另见：vespid-stingwings:aerial-guidance-setup。"
     },
     {
       "id": "vespid-stingwings:evasive-drone-pierce",
@@ -242,7 +242,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "notes": "原文 ignore the Piercing weapon rule；词表键同时无视对方的穿刺与穿暴（穿暴与穿刺同属 Piercing 系规则，附录同节定义）。本条只登记被射击部分。数据集正文取自 Wahapedia 转录（官方覆盖追加），_audit 核对确认与官方现行正文逐字一致。"
+      "notes": "原文 ignore the Piercing weapon rule；词表键同时无视对方的穿刺与穿暴（穿暴与穿刺同属 Piercing 系规则，附录同节定义）。本条只登记被射击部分。数据集正文取自 Wahapedia 转录（官方覆盖追加），_audit 核对确认与官方现行正文逐字一致。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。同源拆条，另见：vespid-stingwings:evasive-drone-conceal-target。"
     },
     {
       "id": "vespid-stingwings:evasive-drone-conceal-target",
@@ -281,7 +281,7 @@
         "limit": "不限"
       },
       "timing": "对方选择有效目标时",
-      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌、制高点等一切规则，唯与射手 2 寸内例外（2 寸内可正常选中）。掩体豁免照常保留（未被选中不是被射击）。"
+      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌、制高点等一切规则，唯与射手 2 寸内例外（2 寸内可正常选中）。掩体豁免照常保留（未被选中不是被射击）。同源拆条，另见：vespid-stingwings:evasive-drone-pierce。"
     },
     {
       "id": "vespid-stingwings:ghost-rig",
@@ -355,7 +355,7 @@
         "limit": "不限"
       },
       "timing": "被射击保留掩体豁免时",
-      "notes": "原文 all cover saves are retained as critical successes（全部掩体豁免留成暴击成功）；核心规则下通常至多保留一个掩体豁免，引擎按一个建模。ignore_pierce 口径同 vespid-stingwings:evasive-drone-pierce。非有效目标（如爆炸次要目标）时无效果。"
+      "notes": "原文 all cover saves are retained as critical successes（全部掩体豁免留成暴击成功）；核心规则下通常至多保留一个掩体豁免，引擎按一个建模。ignore_pierce 口径同 vespid-stingwings:evasive-drone-pierce。非有效目标（如爆炸次要目标）时无效果。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     },
     {
       "id": "vespid-stingwings:warrior-instincts",

@@ -82,7 +82,7 @@
         "limit": "每个转折点一次（原文未写费用，按默认1CP）"
       },
       "timing": "已受伤的特工被射击、掷防御骰后",
-      "notes": "第二段：'that's wounded'按核心规则口径——耐伤低于起始值即 wounded，injured（重创，耐伤低于一半）是其子集（core_rules 行 433），即掉过血的目标都可重投；重投一颗防御骰。"
+      "notes": "第二段：'that's wounded'按核心规则口径——耐伤低于起始值即 wounded，injured（重创，耐伤低于一半）是其子集（core_rules 行 433），即掉过血的目标都可重投；重投一颗防御骰。同源拆条，另见：chaos-cult:exaltation-ignore-injured。"
     },
     {
       "id": "chaos-cult:sickening-aura",
@@ -347,7 +347,7 @@
         "name_zh": "污秽祝福",
         "anchor": "kt_data/official/chaos-cult.txt:466"
       },
-      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly CHAOS CULT operative (excluding DEVOTEE), you can ignore that inflicted damage.",
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly CHAOS CULT operative (excluding DEVOTEE), you can ignore that inflicted damage. If that friendly operative is a MUTANT or TORMENT operative, you cannot roll for the Unnatural Regeneration rule for that attack dice then decide to use this rule on the same dice – you must use one or the other.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
@@ -384,7 +384,7 @@
         "limit": "每场一次"
       },
       "timing": "被射击结算伤害时",
-      "notes": "整颗忽略一颗普伤骰（引擎约定 amount 99＝该骰伤害按 0 计；scope first＝每场一次，实际择时由玩家把握，引擎按第一颗符合条件的骰建模）。只免普伤，暴伤不减。适用对象用关键词表达排除虔信者（其余特工均带 DARK COMMUNE/MUTANT/TORMENT 之一）。原文互斥条款：对变异者/受难者的同一骰，'超自然再生'与本规则二选一，不可先掷再生再看结果改用本规则——互斥未建模，调用方裁定。"
+      "notes": "整颗忽略一颗普伤骰（引擎约定 amount 99＝该骰伤害按 0 计；scope first＝每场一次，实际择时由玩家把握，引擎按第一颗符合条件的骰建模）。只免普伤，暴伤不减。适用对象用关键词表达排除虔信者（其余特工均带 DARK COMMUNE/MUTANT/TORMENT 之一）。原文互斥条款：对变异者/受难者的同一骰，'超自然再生'与本规则二选一，不可先掷再生再看结果改用本规则——互斥未建模，调用方裁定。text_en 已按官方原文补全为完整规则段；末句互斥条款（与超自然再生二选一）仍未建模、由调用方裁定（原 notes 已载）。"
     },
     {
       "id": "chaos-cult:brute-torment",

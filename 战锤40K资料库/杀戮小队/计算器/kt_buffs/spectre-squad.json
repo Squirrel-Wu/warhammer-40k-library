@@ -394,7 +394,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "激活开始满足伏击条件时",
-      "notes": "原文毁灭 x 加 1 按武器分档拆三条（引擎同名取大）：本条为无毁灭的武器得毁灭 1（激光卡宾枪/带瞄准镜的激光卡宾枪、激光步枪、激光手枪、等离子枪两档、导弹发射器两档、自动机枪集中/扫射档、激光长枪移动档、通用装备的破片/穿甲手雷——its ranged weapons 含通用装备武器，掷弹兵可不占限次使用；自动机枪压制档按条件排除）；热熔枪与激光长枪隐匿/静止档另立两条。覆盖缺口：装备武器〈守望狙击〉（毁灭 2 应 +1＝毁灭 3）不在引擎武器表，无法计算，待其录入时同步。"
+      "notes": "原文毁灭 x 加 1 按武器分档拆三条（引擎同名取大）：本条为无毁灭的武器得毁灭 1（激光卡宾枪/带瞄准镜的激光卡宾枪、激光步枪、激光手枪、等离子枪两档、导弹发射器两档、自动机枪集中/扫射档、激光长枪移动档、通用装备的破片/穿甲手雷——its ranged weapons 含通用装备武器，掷弹兵可不占限次使用；自动机枪压制档按条件排除）；热熔枪与激光长枪隐匿/静止档另立两条。覆盖缺口：装备武器〈守望狙击〉（毁灭 2 应 +1＝毁灭 3）不在引擎武器表，无法计算，待其录入时同步。同源拆条，另见：spectre-squad:ambushing-volley-melta、spectre-squad:ambushing-volley-longlas。"
     },
     {
       "id": "spectre-squad:ambushing-volley-melta",
@@ -444,7 +444,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "激活开始满足伏击条件时",
-      "notes": "热熔枪原面板毁灭 4，加 1＝毁灭 5（引擎同名规则取对攻方更有利数值，5>4 生效）。"
+      "notes": "热熔枪原面板毁灭 4，加 1＝毁灭 5（引擎同名规则取对攻方更有利数值，5>4 生效）。同源拆条，另见：spectre-squad:ambushing-volley-base、spectre-squad:ambushing-volley-longlas。"
     },
     {
       "id": "spectre-squad:ambushing-volley-longlas",
@@ -497,7 +497,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "激活开始满足伏击条件时",
-      "notes": "激光长枪隐匿/静止档原面板毁灭 3，加 1＝毁灭 4。隐匿档的隐匿位置限定（本场首次射击才能用）不建模（见 not_for_shooting）。"
+      "notes": "激光长枪隐匿/静止档原面板毁灭 3，加 1＝毁灭 4。隐匿档的隐匿位置限定（本场首次射击才能用）不建模（见 not_for_shooting）。同源拆条，另见：spectre-squad:ambushing-volley-base、spectre-squad:ambushing-volley-melta。"
     },
     {
       "id": "spectre-squad:patience-relentless",
@@ -683,6 +683,11 @@
           "prompt": "该特工是否已执行先进伪装（效果持续到其下次激活开始）？"
         }
       ],
+      "choice": {
+        "group": "equipment",
+        "name": "ADVANCED CAMOUFLAGE",
+        "prompt": "是否选派了〈先进伪装〉？"
+      },
       "tier": "T2",
       "cost": {
         "cp": 0,

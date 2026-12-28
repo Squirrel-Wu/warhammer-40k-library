@@ -6,32 +6,9 @@
     "applies": null,
     "text_en": null,
     "anchor": null,
-    "note": "本队阵营规则无射击次数条款，默认每激活一次射击行动；渗入者（Inciter）经 DASH AND SPRAY 可射击两次，见 shoot_count_overrides。"
+    "note": "本队阵营规则无射击次数条款，默认每激活一次射击行动。渗入者（Inciter）的 DASH AND SPRAY（1AP 独特行动）附带一次免费射击（必须选 dual autopistols (focused)）：核心规则免费行动条款——激活内执行的免费行动计入行动次数、同一行动每激活至多一次——故该免费射击即本激活的唯一一次射击行动，不把射击次数加到两次（全库口径，同 kommandos:dakka-dash）；原文另含免费冲刺与执行限制（隐蔽命令/敌控制范围内不可执行）。"
   },
-  "shoot_count_overrides": [
-    {
-      "n": 2,
-      "applies": {
-        "operative": [
-          "goremonger:inciter"
-        ],
-        "keywords_any": null,
-        "weapon_kind": "any",
-        "weapon_name_any": null,
-        "weapon_rule_any": null
-      },
-      "when": [
-        {
-          "k": "flag",
-          "name": "dash_and_spray_performed",
-          "prompt": "渗入者（Inciter）本激活是否已执行 DASH AND SPRAY？"
-        }
-      ],
-      "text_en": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select dual autopistols (focused) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
-      "anchor": "kt_data/teams/goremonger.json#/operatives/4/abilities/0",
-      "note": "第二次射击为该独特动作附带的免费射击，必须选 dual autopistols (focused)；动作还附带一次免费冲刺；不能有隐蔽命令或在敌方控制范围内执行，需 1AP。"
-    }
-  ],
+  "shoot_count_overrides": null,
   "entries": [
     {
       "id": "goremonger:gore-fuel",
@@ -295,8 +272,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "被射击掷防御骰步骤开始时",
-      "ambiguity": true,
-      "notes": "两读：(a) 词表键按穿刺与穿暴各减 1（采用，主会话增补键时明示）；(b) 严格按原文只写『Piercing weapon rule』，则穿暴（Piercing Crits）不减。差异仅在对方武器带穿暴时。穿刺 1 因减 1 而失效（原文载明）。"
+      "notes": "两读：(a) 词表键按穿刺与穿暴各减 1（采用，主会话增补键时明示）；(b) 严格按原文只写『Piercing weapon rule』，则穿暴（Piercing Crits）不减。差异仅在对方武器带穿暴时。穿刺 1 因减 1 而失效（原文载明）。全库口径已定为读法a（家族读法），第二读仅存档、不标歧义。"
     },
     {
       "id": "goremonger:wrist-chains",
@@ -468,6 +444,10 @@
     {
       "name_en": "ENHANCED VIOLENCE",
       "why": "只给近战武器均衡或无情；经腕缚链条（Wrist Chains）转远程时随行，联动登记在 goremonger:wrist-chains 的 notes。"
+    },
+    {
+      "name_en": "DASH AND SPRAY",
+      "why": "渗入者 1AP 独特行动：免费冲刺＋一次免费射击（必须选 dual autopistols (focused)）。该免费射击计入本激活唯一一次射击行动、不增加射击次数（核心规则免费行动条款；全库口径同 kommandos:dakka-dash），次数口径见 shoot_count.note。"
     },
     {
       "name_en": "UNBRIDLED AGGRESSION",

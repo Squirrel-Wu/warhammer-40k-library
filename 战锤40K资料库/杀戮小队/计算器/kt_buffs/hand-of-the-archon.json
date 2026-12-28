@@ -91,7 +91,7 @@
         "limit": "每次激活或反制一次（耗 1 痛楚标记）；同一次激活或反制还可另用一项其他激励"
       },
       "timing": "掷完攻击骰后",
-      "notes": "效果句与不懈武器规则定义逐字一致（重掷任意数量同一结果的骰）。标记来源：痛苦之力（行动后造伤/残废）、苦痛视界（见 not_for_shooting，选目标时即可获得，同序列即可支付）等，点数由用户 --res 提供。近战反击分支同文本，不建模。"
+      "notes": "效果句与不懈武器规则定义逐字一致（重掷任意数量同一结果的骰）。标记来源：痛苦之力（行动后造伤/残废）、苦痛视界（见 not_for_shooting，选目标时即可获得，同序列即可支付）等，点数由用户 --res 提供。近战反击分支同文本，不建模。同源拆条，另见：hand-of-the-archon:stimulated-senses-defence。"
     },
     {
       "id": "hand-of-the-archon:stimulated-senses-defence",
@@ -129,7 +129,7 @@
         "limit": "每次激活或反制一次（耗 1 痛楚标记）；同一次激活或反制还可另用一项其他激励"
       },
       "timing": "掷完防御骰后",
-      "notes": "防御骰版：重掷任意数量同一结果的防御骰。被射击分支；守方 entry 不能按攻方资源过滤外的键限制。掩体豁免为直留骰、无点数不可重投（核心规则）。"
+      "notes": "防御骰版：重掷任意数量同一结果的防御骰。被射击分支；守方 entry 不能按攻方资源过滤外的键限制。掩体豁免为直留骰、无点数不可重投（核心规则）。同源拆条，另见：hand-of-the-archon:stimulated-senses-attack。"
     },
     {
       "id": "hand-of-the-archon:mark-setup",
@@ -198,7 +198,7 @@
         "limit": "标记后本转折点内该特工对其射击时"
       },
       "timing": "执行对被标记目标的射击动作时",
-      "notes": "索敌（轻型）只放开可选目标合法性，不剥掩体豁免；忽略遮挡（攻方不吃遮挡弃成功/暴成降级）。标记须先由天裂刺客执行标记独特行动。"
+      "notes": "索敌（轻型）只放开可选目标合法性，不剥掩体豁免；忽略遮挡（攻方不吃遮挡弃成功/暴成降级）。标记须先由天裂刺客执行标记独特行动。同源拆条，另见：hand-of-the-archon:mark-setup。"
     },
     {
       "id": "hand-of-the-archon:omen-enemy",
@@ -240,7 +240,7 @@
         "limit": "不限（战前指定一名特工）"
       },
       "timing": "该敌方特工射击我方、掷出 6 时",
-      "notes": "对方必须重掷该特工的骰中掷出 6 的骰；本条只登记其攻击骰分支（它射击我方时）。我方射它时其防御骰 6 须重掷的分支，词表无攻方侧键，未建模。官方问答：不能借此类规则使对手重投一颗已重投过的骰（core_rules 551-553 行）。战前在选择特工步骤指定，公开装备时公开。与 omen-friendly 互斥：同一次战前预示只能指定一名特工、非敌即友（--selected 点名时二选一）。"
+      "notes": "对方必须重掷该特工的骰中掷出 6 的骰；本条只登记其攻击骰分支（它射击我方时）。我方射它时其防御骰 6 须重掷的分支，词表无攻方侧键，未建模。官方问答：不能借此类规则使对手重投一颗已重投过的骰（core_rules 551-553 行）。战前在选择特工步骤指定，公开装备时公开。与 omen-friendly 互斥：同一次战前预示只能指定一名特工、非敌即友（--selected 点名时二选一）。同源拆条，另见：hand-of-the-archon:omen-friendly-attack、hand-of-the-archon:omen-friendly-defence。"
     },
     {
       "id": "hand-of-the-archon:omen-friendly-attack",
@@ -284,7 +284,7 @@
         "limit": "不限（战前指定一名特工）"
       },
       "timing": "掷攻击骰后",
-      "notes": "原文限重掷结果为 1 的骰；引擎按不懈口径（任选一面重投失败面），无 1 可投时会投其他失败面，属上限偏估。该能力同时覆盖防御骰（见 hand-of-the-archon:omen-friendly-defence）。"
+      "notes": "原文限重掷结果为 1 的骰；引擎按不懈口径（任选一面重投失败面），无 1 可投时会投其他失败面，属上限偏估。该能力同时覆盖防御骰（见 hand-of-the-archon:omen-friendly-defence）。同源拆条，另见：hand-of-the-archon:omen-enemy。"
     },
     {
       "id": "hand-of-the-archon:omen-friendly-defence",
@@ -326,7 +326,7 @@
         "limit": "不限（战前指定一名特工）"
       },
       "timing": "掷防御骰后",
-      "notes": "原文限重掷结果为 1 的防御骰；def_reroll one_result 允许任选同一结果的面，属上限偏估。"
+      "notes": "原文限重掷结果为 1 的防御骰；def_reroll one_result 允许任选同一结果的面，属上限偏估。同源拆条，另见：hand-of-the-archon:omen-enemy、hand-of-the-archon:omen-friendly-attack。"
     },
     {
       "id": "hand-of-the-archon:from-darkness-death",
@@ -388,7 +388,7 @@
         {
           "k": "custom",
           "name": "target_wounded_at_action_start",
-          "prompt": "目标在行动开始时是否已受伤（重创）？"
+          "prompt": "目标在行动开始时是否已负伤（wounded：耐伤低于起始值即成立，含重创；满血则否）？"
         }
       ],
       "effect": {
@@ -471,7 +471,7 @@
         {
           "k": "custom",
           "name": "target_wounded_at_action_start",
-          "prompt": "目标在行动开始时是否已受伤（重创）？"
+          "prompt": "目标在行动开始时是否已负伤（wounded：耐伤低于起始值即成立，含重创；满血则否）？"
         }
       ],
       "effect": {

@@ -83,7 +83,7 @@
         "limit": "每序列至多一项信仰行为（信仰点费用以 resource 门槛表达）"
       },
       "timing": "己方特工被射击、掷防御骰后",
-      "notes": "指引的守方分支：重投一颗防御骰。"
+      "notes": "指引的守方分支：重投一颗防御骰。同源拆条，另见：novitiates:acts-of-faith-guidance-atk。"
     },
     {
       "id": "novitiates:acts-of-faith-blessing-atk",
@@ -159,7 +159,7 @@
         "limit": "每序列至多一项信仰行为（信仰点费用以 resource 门槛表达）"
       },
       "timing": "己方特工被射击、掷防御骰后",
-      "notes": "祝福的守方分支：一颗防御普成保留为暴成（暴成格挡可挡普伤）。"
+      "notes": "祝福的守方分支：一颗防御普成保留为暴成（暴成格挡可挡普伤）。同源拆条，另见：novitiates:acts-of-faith-blessing-atk。"
     },
     {
       "id": "novitiates:ardent-vengeance",
@@ -339,7 +339,7 @@
         "name_zh": "虚无权杖",
         "anchor": "kt_data/official/novitiates.txt:11"
       },
-      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative.",
+      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
@@ -375,7 +375,7 @@
         "limit": "不限"
       },
       "timing": "被灵能远程武器射击时（每颗伤害骰均无效）",
-      "notes": "过渡写法：等待程序层新键（如 zero_damage_from:{psychic_ranged:true}，把面板伤与毁灭直伤一并归零）。守方条目的 weapon_* 过滤被引擎忽略（kt_calc.py:887–888），适用范围只能靠本旗标＋本说明：引擎 dmg_reduce 只作用于砍穿的攻击骰面板伤（触发看面板原始伤害），不含毁灭直伤——故旗标把适用范围限定到'伤害全部来自砍穿面板伤'的灵能远程，本条在这些武器上数值准确；带毁灭直伤或 0/0 面板的灵能远程（实例：混沌教徒 Mindwitch 地狱凝视 Infernal gaze 0/0＋毁灭 2，旗标开/关期望伤同为 5.94，RAW 应全免）不在本条适用范围，见 novitiates:null-rod-unmodelled（只列不算）。误开旗标会把非灵能武器的砍穿伤错误清零（实例：熔枪 6.52→2.47 残余毁灭），由问句把关。"
+      "notes": "过渡写法：等待程序层新键（如 zero_damage_from:{psychic_ranged:true}，把面板伤与毁灭直伤一并归零）。守方条目的 weapon_* 过滤被引擎忽略（kt_calc.py:887–888），适用范围只能靠本旗标＋本说明：引擎 dmg_reduce 只作用于砍穿的攻击骰面板伤（触发看面板原始伤害），不含毁灭直伤——故旗标把适用范围限定到'伤害全部来自砍穿面板伤'的灵能远程，本条在这些武器上数值准确；带毁灭直伤或 0/0 面板的灵能远程（实例：混沌教徒 Mindwitch 地狱凝视 Infernal gaze 0/0＋毁灭 2，旗标开/关期望伤同为 5.94，RAW 应全免）不在本条适用范围，见 novitiates:null-rod-unmodelled（只列不算）。误开旗标会把非灵能武器的砍穿伤错误清零（实例：熔枪 6.52→2.47 残余毁灭），由问句把关。text_en 已按官方原文补全为完整规则段（满足逐字连续段契约）；补入各句（PSYCHIC 行动距离、6 寸内灵能禁用）不影响所建模的射击减伤。"
     },
     {
       "id": "novitiates:null-rod-unmodelled",
@@ -385,7 +385,7 @@
         "name_zh": "虚无权杖",
         "anchor": "kt_data/official/novitiates.txt:11"
       },
-      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative.",
+      "text_en": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions’ required distances. Whenever an operative is within 6\" of this operative:\n• That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n• That operative cannot use PSYCHIC ranged weapons.\n• PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.",
       "side": "defender",
       "affects": "non_damage",
       "applies": {
@@ -405,7 +405,7 @@
         "limit": "不限"
       },
       "timing": "被灵能远程武器射击时",
-      "notes": "只列不算：词表无'使攻方某类武器完全不能造伤'的键，且引擎 dmg_reduce 只作用于砍穿面板伤、不含毁灭直伤（kt_engine 口径），无法数值化。承载面＝带毁灭直伤或 0/0 面板的灵能远程（实例：混沌教徒 Mindwitch 地狱凝视 0/0＋毁灭 2——RAW 应全免，引擎按无此条计算会偏高）以及一切'灵能远程完全不能造伤'的语义。伤害全部来自砍穿面板伤的灵能远程已由 novitiates:null-rod-damage-block（旗标限定）数值化。程序层新键（如 zero_damage_from psychic_ranged）就绪后两并入一。"
+      "notes": "只列不算：词表无'使攻方某类武器完全不能造伤'的键，且引擎 dmg_reduce 只作用于砍穿面板伤、不含毁灭直伤（kt_engine 口径），无法数值化。承载面＝带毁灭直伤或 0/0 面板的灵能远程（实例：混沌教徒 Mindwitch 地狱凝视 0/0＋毁灭 2——RAW 应全免，引擎按无此条计算会偏高）以及一切'灵能远程完全不能造伤'的语义。伤害全部来自砍穿面板伤的灵能远程已由 novitiates:null-rod-damage-block（旗标限定）数值化。程序层新键（如 zero_damage_from psychic_ranged）就绪后两并入一。text_en 已按官方原文补全为完整规则段（满足逐字连续段契约）；补入各句（PSYCHIC 行动距离、6 寸内灵能禁用）不影响所建模的射击减伤。"
     },
     {
       "id": "novitiates:auto-broadcaster",

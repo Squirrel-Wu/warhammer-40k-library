@@ -325,7 +325,7 @@
         "limit": "不限（效果持续到下次激活开始）"
       },
       "timing": "远视效果期内用克鲁特猎步枪射击时",
-      "notes": "ignore_obscured 对应 enemy operatives cannot be obscured；三档（隐匿/机动/静止）均适用（weapon_name_any 按基名匹配）。"
+      "notes": "ignore_obscured 对应 enemy operatives cannot be obscured；三档（隐匿/机动/静止）均适用（weapon_name_any 按基名匹配）。同源拆条，另见：farstalker-kinband:long-sight-lethal。"
     },
     {
       "id": "farstalker-kinband:marked-for-the-hunt-setup",
@@ -393,7 +393,7 @@
         "limit": "不限（随标记存在生效）"
       },
       "timing": "射击带佩奇'拉标记的目标时",
-      "notes": "索敌（轻型）＝选目标时对方不能借轻型地形作掩体（重型地形仍可，不剥掩体豁免）。原文前提是该标记位于目标控制范围内（target_token 由用户确认）。"
+      "notes": "索敌（轻型）＝选目标时对方不能借轻型地形作掩体（重型地形仍可，不剥掩体豁免）。原文前提是该标记位于目标控制范围内（target_token 由用户确认）。同源拆条，另见：farstalker-kinband:marked-for-the-hunt-setup。"
     },
     {
       "id": "farstalker-kinband:prey",

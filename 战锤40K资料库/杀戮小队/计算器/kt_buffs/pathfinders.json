@@ -396,8 +396,7 @@
         "limit": "不限"
       },
       "timing": "被射击结算时",
-      "ambiguity": true,
-      "notes": "两读：①原文『This operative ignores the Piercing weapon rule』为通用措辞——全库惯例按附录口径把 Piercing Crits 视为 Piercing 词条下的变体，剥 Piercing 即连穿暴一起剥（本登记采此读，effect 用 ignore_pierce）；②按规则名逐字读则只剥穿刺 x、保留穿暴（词表无精确键，attacker_pierce_worsen 同样双压）。待 FAQ/词表增补精确键。同能力另两句拆出：每转折点一次忽略一颗普伤见 pathfinders:shield-generator-dmg；拯救协议 0CP 见 pathfinders:saviour-protocols 备注。"
+      "notes": "两读存档：①家族读法（全库统一口径，本登记采此读）——附录把 Piercing Crits 定义为 Piercing 词条内的变体，『ignores the Piercing weapon rule』＝穿刺与穿暴一并无视（effect 用 ignore_pierce，饱和照常）；②按规则名逐字读则只剥穿刺 x、保留穿暴（词表无精确键，attacker_pierce_worsen 同样双压），只在此存档、不标歧义。待 FAQ/词表增补精确键。同能力另两句拆出：每转折点一次忽略一颗普伤见 pathfinders:shield-generator-dmg；拯救协议 0CP 见 pathfinders:saviour-protocols 备注。"
     },
     {
       "id": "pathfinders:shield-generator-dmg",
@@ -437,7 +436,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "被一颗攻击骰打中结算普伤时",
-      "notes": "amount 99＝整颗普伤忽略（引擎每颗伤害下限 0 的约定）；scope first＝每条射击序列至多一次。"
+      "notes": "amount 99＝整颗普伤忽略（引擎每颗伤害下限 0 的约定）；scope first＝每条射击序列至多一次。同源拆条，另见：pathfinders:shield-generator-pierce。"
     },
     {
       "id": "pathfinders:suppressing-fire",
@@ -692,7 +691,7 @@
         "limit": "不限"
       },
       "timing": "脉冲武器执行射击动作时",
-      "notes": "脉冲武器按官方定义逐字列出（official/pathfinders.txt RAW 912-914：Some PATHFINDER rules refer to a ‘pulse weapon’. The following weapons are pulse weapons: burst cannon, pulse carbine, suppressed pulse carbine, twin pulse carbine.）——含 MB3 侦察无人机的爆矢炮（focused/sweeping 两档）。原文仅要求射手在无人机 3 寸内（无可见要求），friendly_within 谓词含可见性、略严于原文。原文『另一名友方探路者』排除 MV31 自身——MV31 无脉冲武器，applies 不过滤亦无误套。"
+      "notes": "脉冲武器按官方定义逐字列出（official/pathfinders.txt RAW 912-914：Some PATHFINDER rules refer to a ‘pulse weapon’. The following weapons are pulse weapons: burst cannon, pulse carbine, suppressed pulse carbine, twin pulse carbine.）——含 MB3 侦察无人机的爆矢炮（focused/sweeping 两档）。原文仅要求射手在无人机 3 寸内（无可见要求），friendly_within 谓词含可见性、略严于原文。原文『另一名友方探路者』排除 MV31 自身——MV31 无脉冲武器，applies 不过滤亦无误套。同源拆条，另见：pathfinders:pulse-accelerator-setup。"
     },
     {
       "id": "pathfinders:target-analysis-optic",
@@ -711,7 +710,8 @@
         "weapon_kind": "ranged",
         "weapon_name_any": null,
         "weapon_name_none": ["fusion grenade"],
-        "weapon_rule_any": null
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
       },
       "when": [
         {
@@ -800,7 +800,7 @@
         "name": "TARGET ANALYSIS OPTIC",
         "prompt": "是否选派了〈目标分析镜〉？"
       },
-      "notes": "装备条目（阵营装备四选之一）：目标原有 n 枚标记光（n≥1）则按 n+1 枚（上限 5）结算各级效果；n+1 及以下的低级效果由 markerlight-1 至 markerlight-4 按原有阈值先行覆盖，本条只补最高新达的那级（变体取第一个成立者）。边界：已满 5 枚或 4 枚但目标在 8 寸外时变体落到次级变体，重复命中的只是布尔效果（索敌轻型/不能被遮挡，引擎按置真合并、幂等无害）；命中改善（数值累加键）只在最低变体触发且此时基础条目未到 2 级阈值，不会双计。0 枚时本条无效果（原文要求至少一枚）。爆炸/洪流武器只影响主目标（次目标溅射不建模）；融合手雷不适用（applies 已按 markerlight 各级同款排除）。效果词表无『资源 +1』键，以四级变体近似实现。"
+      "notes": "装备条目（阵营装备四选之一）：目标原有 n 枚标记光（n≥1）则按 n+1 枚（上限 5）结算各级效果；n+1 及以下的低级效果由 markerlight-1 至 markerlight-4 按原有阈值先行覆盖，本条只补最高新达的那级（变体取第一个成立者）。边界：已满 5 枚或 4 枚但目标在 8 寸外时变体落到次级变体，重复命中的只是布尔效果（索敌轻型/不能被遮挡，引擎按置真合并、幂等无害）；命中改善（数值累加键）只在最低变体触发且此时基础条目未到 2 级阈值，不会双计。0 枚时本条无效果（原文要求至少一枚）。爆炸/洪流武器只影响主目标（次目标溅射不建模）；融合手雷不适用（applies 已按 markerlight 各级同款排除）。applies 带 weapon_source: datacard——标记光各级只对数据卡武器生效（阵营规则原文限定 'shooting with a weapon from its datacard'），通用装备破片/穿甲手雷射击时不放大。效果词表无『资源 +1』键，以四级变体近似实现。"
     },
     {
       "id": "pathfinders:art-of-war-kauyon",

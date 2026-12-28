@@ -181,7 +181,7 @@
         "limit": "不限"
       },
       "timing": "扫描效果生效期间，己方侦察小队特工射击追踪者 8 寸内的目标时",
-      "notes": "原文 8 寸是每次射击时相对追踪者的活条件（whenever … shooting an enemy operative within 8\" of this operative），非一次性令牌：改用位置谓词 target_near_attacker_team（keywords_any TRACKER）表达'目标在某友军 8 寸内'，开关口径由用户保证只算追踪者；目标被扫后走出 8 寸即不再免疫遮挡。扫描效果窗口（至其下次激活开始或失能）用自定开关 auspex_scan_active 表达。全队受益（原文 whenever a friendly SCOUT SQUAD operative is shooting）。射手自己的瞄准效果是另一来源（scout-squad:optics），两条并存时程序择优合并。"
+      "notes": "原文 8 寸是每次射击时相对追踪者的活条件（whenever … shooting an enemy operative within 8\" of this operative），非一次性令牌：改用位置谓词 target_near_attacker_team（keywords_any TRACKER）表达'目标在某友军 8 寸内'，开关口径由用户保证只算追踪者；目标被扫后走出 8 寸即不再免疫遮挡。扫描效果窗口（至其下次激活开始或失能）用自定开关 auspex_scan_active 表达。全队受益（原文 whenever a friendly SCOUT SQUAD operative is shooting）。射手自己的瞄准效果是另一来源（scout-squad:optics），两条并存时程序择优合并。同源拆条，另见：scout-squad:auspex-scan-setup、scout-squad:auspex-scan-sniper-seek。"
     },
     {
       "id": "scout-squad:auspex-scan-sniper-seek",
@@ -234,7 +234,7 @@
         "limit": "不限"
       },
       "timing": "扫描效果生效期间，受益于瞄准效果的狙击手射击追踪者 8 寸内的目标时",
-      "notes": "原文 8 寸是每次射击时相对追踪者的活条件，改用位置谓词 target_near_attacker_team（keywords_any TRACKER）表达，目标走出 8 寸即不适用。叠加于遮挡免疫之上（原文 also）：索敌（轻型）只影响可选目标合法性，不剥掩体豁免。"
+      "notes": "原文 8 寸是每次射击时相对追踪者的活条件，改用位置谓词 target_near_attacker_team（keywords_any TRACKER）表达，目标走出 8 寸即不适用。叠加于遮挡免疫之上（原文 also）：索敌（轻型）只影响可选目标合法性，不剥掩体豁免。同源拆条，另见：scout-squad:auspex-scan-setup、scout-squad:auspex-scan-obscured。"
     },
     {
       "id": "scout-squad:optics",
@@ -342,7 +342,7 @@
         "limit": "不限"
       },
       "timing": "己方侦察小队特工射击带追踪指示物的目标时",
-      "notes": "索敌（轻型）＝目标不能借轻型地形作掩体（可选目标合法性；不剥掩体豁免）。"
+      "notes": "索敌（轻型）＝目标不能借轻型地形作掩体（可选目标合法性；不剥掩体豁免）。同源拆条，另见：scout-squad:track-enemy-setup。"
     },
     {
       "id": "scout-squad:trip-alarm",

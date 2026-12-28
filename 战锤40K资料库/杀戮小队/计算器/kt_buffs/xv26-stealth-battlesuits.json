@@ -10,7 +10,7 @@
   },
   "entries": [
     {
-      "id": "xv26:kauyon-accurate",
+      "id": "xv26-stealth-battlesuits:kauyon-accurate",
       "source": {
         "type": "faction_rule",
         "name_en": "KAUYON",
@@ -142,7 +142,7 @@
       "notes": "三行位置可重叠（领土内的目标必然也在'领土 3 寸内'；空投区通常在己方领土内），原文未写重叠时取哪行——按'取更高一档'编码（变体按精准 3→2→1 排序，首个条件全真者生效），并存另一读法'表行互斥、按字面只认满足的一行'。变体全不真（目标不满足任一行）时无效果。原文 its ranged weapons 无数据卡限定，通用武器档案（如掷弹兵的破片/穿甲手雷）同样吃考雍精准。更大利益（For the Greater Good，沙'瓦尔能力）：判定精准 X 时 +1、上限精准 3、且须先有至少精准 1（考雍恒满足）——引擎'多条精准封顶精准 2'，不能单独立条，已并入变体 2/4（经 greater_good_active 旗标；未提供该旗标时不计入）。"
     },
     {
-      "id": "xv26:markerlight-severe",
+      "id": "xv26-stealth-battlesuits:markerlight-severe",
       "source": {
         "type": "operative_ability",
         "name_en": "Markerlight",
@@ -181,7 +181,7 @@
       "notes": "持有者两条：XV26 标记者与 MV75 标记无人机（规则文本逐字一致，本条引标记者版；MV75 版仅 this operative 指代不同）。严酷＝无暴成时 1 颗普成升暴。标记条件由 target_token 由用户确认；标记者不必是当前行动特工。"
     },
     {
-      "id": "xv26:focused-markerlight-setup",
+      "id": "xv26-stealth-battlesuits:focused-markerlight-setup",
       "source": {
         "type": "operative_ability",
         "name_en": "FOCUSED MARKERLIGHT",
@@ -208,10 +208,10 @@
         "limit": "每个转折点一次"
       },
       "timing": "XV26 标记者执行该独特行动选定敌军时",
-      "notes": "前置动作条目（affects: non_damage）：数值效果由 xv26:focused-markerlight 承载，经 setup 关联。执行时不能处于敌方特工控制范围内。"
+      "notes": "前置动作条目（affects: non_damage）：数值效果由 xv26-stealth-battlesuits:focused-markerlight 承载，经 setup 关联。执行时不能处于敌方特工控制范围内。"
     },
     {
-      "id": "xv26:focused-markerlight",
+      "id": "xv26-stealth-battlesuits:focused-markerlight",
       "source": {
         "type": "operative_ability",
         "name_en": "FOCUSED MARKERLIGHT",
@@ -239,7 +239,7 @@
       "effect": {
         "hit_improve": 1
       },
-      "setup": "xv26:focused-markerlight-setup",
+      "setup": "xv26-stealth-battlesuits:focused-markerlight-setup",
       "tier": "T4",
       "cost": {
         "cp": 0,
@@ -247,10 +247,10 @@
         "limit": "每转折点每目标一次（随该效果期生效）"
       },
       "timing": "任一 XV26 特工射击被聚焦标记灯锁定的目标时",
-      "notes": "数据卡远程武器命中属性 +1（原文每次射击时可选择启用，按启用处理并注明；触发资格每转折点每目标一次，射哪把哪把受益）。"
+      "notes": "数据卡远程武器命中属性 +1（原文每次射击时可选择启用，按启用处理并注明；触发资格每转折点每目标一次，射哪把哪把受益）。同源拆条，另见：xv26-stealth-battlesuits:focused-markerlight-setup。"
     },
     {
-      "id": "xv26:electrochaff",
+      "id": "xv26-stealth-battlesuits:electrochaff",
       "source": {
         "type": "operative_ability",
         "name_en": "Electrochaff Launcher",
@@ -289,10 +289,10 @@
         "limit": "每个转折点一次"
       },
       "timing": "对方选定为有效目标时启用，效果持续到该行动结束",
-      "notes": "穿刺（含穿暴）无视（引擎键同置穿刺与穿暴为 0，饱和照常）＋该特工视为被遮挡（对方照常结算遮挡：掷攻击骰后弃一颗成功，与 --obscured 取或）。原文'该特工被遮挡'按引擎 counts_as_obscured 编码。被保护的特工不限非无人机（保护句无 excluding DRONE，只有启用句有）。只作用一发：限次规则只作用于一个射击序列。"
+      "notes": "穿刺（含穿暴）无视（引擎键同置穿刺与穿暴为 0，饱和照常）＋该特工视为被遮挡（对方照常结算遮挡：掷攻击骰后弃一颗成功，与 --obscured 取或）。原文'该特工被遮挡'按引擎 counts_as_obscured 编码。被保护的特工不限非无人机（保护句无 excluding DRONE，只有启用句有）。只作用一发：限次规则只作用于一个射击序列。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     },
     {
-      "id": "xv26:prepare-ambush-seek",
+      "id": "xv26-stealth-battlesuits:prepare-ambush-seek",
       "source": {
         "type": "strategy_ploy",
         "name_en": "PREPARE AMBUSH",
@@ -330,7 +330,7 @@
       "notes": "索敌＝选目标时对方不能借任何地形作掩体（不剥掩体豁免）。标记放置位置：完全位于己方领土内、距敌 2 寸以上；使用该效果的那次行动结束时移除标记（或下一转折点就绪步骤）。与聚光标记灯的'可见且在标记 2 寸内'标记条件联动。"
     },
     {
-      "id": "xv26:patient-hunters",
+      "id": "xv26-stealth-battlesuits:patient-hunters",
       "source": {
         "type": "strategy_ploy",
         "name_en": "PATIENT HUNTERS",
@@ -371,7 +371,7 @@
       "notes": "战略计谋：默认持续到转折点结束。均衡＝重投一颗攻击骰；饱和＝守方不能保留掩体豁免。近战分支不建模。数据集中文把 Saturate 译作集中，术语硬规范为饱和。"
     },
     {
-      "id": "xv26:holowave",
+      "id": "xv26-stealth-battlesuits:holowave",
       "source": {
         "type": "strategy_ploy",
         "name_en": "HOLOWAVE COUNTERMEASURES",
@@ -405,7 +405,7 @@
       "notes": "词表无'攻方弃一颗未结算普成（无普成则弃一颗暴成）'键，只列不算（见报告'引擎词表缺口'；攻击骰减颗属掷后定向弃成功，不同于命中恶化或减攻击骰数）。原文明示不与遮挡叠加：目标被遮挡时不再额外弃。"
     },
     {
-      "id": "xv26:bonds-of-unity",
+      "id": "xv26-stealth-battlesuits:bonds-of-unity",
       "source": {
         "type": "strategy_ploy",
         "name_en": "BONDS OF UNITY",
@@ -432,7 +432,7 @@
       "when": [
         {
           "k": "friendly_within",
-          "keywords_any": null,
+          "keywords_any": ["XV26 STEALTH BATTLESUIT"],
           "keywords_none": [
             "DRONE"
           ],
@@ -455,10 +455,10 @@
         "limit": "不限（每次合资格激活可用，每次 1CP；原文无限次句）"
       },
       "timing": "非无人机特工激活时，其 6 寸内有可见的非无人机友军",
-      "notes": "二选一只登记命中分支（ignore_injured 直接免除核心重创命中恶化 1）；移动分支与无视 APL 改动只列不算（移动/APL 层）。未选命中分支或 6 寸内无非无人机可见友军时本条不适用（旗标/友军未提供时程序进待确认，不替用户假设）。"
+      "notes": "二选一只登记命中分支（ignore_injured 直接免除核心重创命中恶化 1）；移动分支与无视 APL 改动只列不算（移动/APL 层）。未选命中分支或 6 寸内无非无人机 XV26 友军（原文限定 XV26 STEALTH BATTLESUIT，friendly_within keywords_any 已锁定）时本条不适用（旗标/友军未提供时程序进待确认，不替用户假设）。"
     },
     {
-      "id": "xv26:stealth-fields-distance",
+      "id": "xv26-stealth-battlesuits:stealth-fields-distance",
       "source": {
         "type": "faction_rule",
         "name_en": "STEALTH FIELDS",
@@ -496,7 +496,7 @@
       "notes": "可选目标合法性层：隐蔽命令下，3 寸外的敌军'看不见'该特工（优先于一切其他规则，含索敌与制高点）——3 寸外的射击不可选，唯 3 寸内照常。只列不算，供程序正确判定可选性。"
     },
     {
-      "id": "xv26:advanced-blacksun",
+      "id": "xv26-stealth-battlesuits:advanced-blacksun",
       "source": {
         "type": "equipment",
         "name_en": "ADVANCED BLACKSUN FILTERS",
@@ -537,7 +537,7 @@
       "notes": "ignore_obscured 对应'不必因遮挡弃一颗成功'（遮挡对射击序列的全部数值影响即该弃骰）；原文注明遮挡的其他效果照常（如涉及遮挡判定的其他规则），引擎按每序列免弃骰处理。"
     },
     {
-      "id": "xv26:grenadier-hit",
+      "id": "xv26-stealth-battlesuits:grenadier-hit",
       "source": {
         "type": "operative_ability",
         "name_en": "Grenadier",
@@ -573,7 +573,7 @@
       "notes": "命中属性 +1 只限破片（frag）/穿甲（krak）手雷；烟雾/震撼手雷分支无数值。用雷不计入装备限次（不需选派该装备，无需 choice）。"
     },
     {
-      "id": "xv26:saviour-protocols",
+      "id": "xv26-stealth-battlesuits:saviour-protocols",
       "source": {
         "type": "firefight_ploy",
         "name_en": "SAVIOUR PROTOCOLS",
@@ -611,7 +611,7 @@
   "not_for_shooting": [
     {
       "name_en": "For the Greater Good",
-      "why": "数值已并入 xv26:kauyon-accurate 的变体（精准 +1、上限精准 3，经 greater_good_active 旗标）：引擎'多条精准封顶精准 2'，不能单独立条，见该条 notes"
+      "why": "数值已并入 xv26-stealth-battlesuits:kauyon-accurate 的变体（精准 +1、上限精准 3，经 greater_good_active 旗标）：引擎'多条精准封顶精准 2'，不能单独立条，见该条 notes"
     },
     {
       "name_en": "XV26 Drone Controller",

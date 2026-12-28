@@ -438,7 +438,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "notes": "原文只写 ignore the Piercing weapon rule；按本库登记惯例（见 deathwatch:storm-shield），穿刺（Piercing x）与穿暴（Piercing Crits x）视为同一'穿刺'规则族，引擎键同时无视穿刺与穿暴，饱和照常。同条目的双激活与移动/AP上限不建模。"
+      "notes": "原文只写 ignore the Piercing weapon rule；按本库登记惯例（见 deathwatch:storm-shield），穿刺（Piercing x）与穿暴（Piercing Crits x）视为同一'穿刺'规则族，引擎键同时无视穿刺与穿暴，饱和照常。同条目的双激活与移动/AP上限不建模。；第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     },
     {
       "id": "brood-brother:monster-brute",
@@ -487,7 +487,7 @@
         "name_zh": "小型",
         "anchor": "kt_data/official/brood-brother.txt:392"
       },
-      "text_en": "Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "text_en": "Small: This operative cannot use any weapons that aren’t on its datacard, or perform unique actions. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative can perform the Fall Back action for 1 less AP.",
       "side": "defender",
       "affects": "legality",
       "applies": {
@@ -516,7 +516,7 @@
         "limit": "不限"
       },
       "timing": "对方选择有效目标时",
-      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其 2 寸内例外（合法性层只列不算）。其余条款（不能用数据卡外武器、限独特行动、撤退省1AP）不建模。"
+      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其 2 寸内例外（合法性层只列不算）。其余条款（不能用数据卡外武器、限独特行动、撤退省1AP）不建模。text_en 已按官方原文补全为完整规则段（满足逐字连续段契约）；补入各句（数据卡外武器禁用、独特行动禁用、撤退省 1AP）不影响所建模的可选性条款。"
     },
     {
       "id": "brood-brother:resilient",

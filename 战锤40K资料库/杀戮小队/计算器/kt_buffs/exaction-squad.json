@@ -477,7 +477,7 @@
         "limit": "不限"
       },
       "timing": "獒犬执行扣押独特行动时",
-      "notes": "扣押使目标敌方特工的武器命中变差1（与重创不累计），且其不能执行撤退行动，直到目标离开其控制范围或獒犬再次执行。"
+      "notes": "扣押使目标敌方特工的武器命中变差1（与重创不累计），且其不能执行撤退行动，直到目标离开其控制范围或獒犬再次执行。同源拆条，另见：exaction-squad:apprehend-hit-worsen。"
     },
     {
       "id": "exaction-squad:apprehend-hit-worsen",
@@ -515,7 +515,7 @@
         "limit": "不限"
       },
       "timing": "该被扣押的敌方特工射击时",
-      "notes": "需獒犬先对射手执行扣押（本转折点内生效，持续到目标离开控制范围）。原文命中变差1与重创不累计，引擎按独立修正叠加，若射手同时被重创需人工核对。不能撤退一句不建模。"
+      "notes": "需獒犬先对射手执行扣押（本转折点内生效，持续到目标离开控制范围）。原文命中变差1与重创不累计，引擎按独立修正叠加，若射手同时被重创需人工核对。不能撤退一句不建模。同源拆条，另见：exaction-squad:apprehend-setup。"
     },
     {
       "id": "exaction-squad:attack-pattern-defensive",
@@ -585,7 +585,7 @@
         "limit": "不限"
       },
       "timing": "定迹者执行核实扫描独特行动时",
-      "notes": "对可见的一名敌方特工标记，持续到定迹者下次激活开始/其失能/再次执行；执行时不能在敌方特工控制范围内。独特行动默认1AP。"
+      "notes": "对可见的一名敌方特工标记，持续到定迹者下次激活开始/其失能/再次执行；执行时不能在敌方特工控制范围内。独特行动默认1AP。同源拆条，另见：exaction-squad:veriscant。"
     },
     {
       "id": "exaction-squad:veriscant",
@@ -629,7 +629,7 @@
         "limit": "不限"
       },
       "timing": "射击被核实扫描的目标时",
-      "notes": "致命5+＝≥5的成功按暴成保留。近战与反击分支不建模。卡片正文与勘误引文两读（官方行176-182 vs 564-568）：勘误版句尾增 '; if the weapon already has that weapon rule, it also has the Lethal 5+ weapon rule.'——按现行卡片正文为准，本条不采。",
+      "notes": "致命5+＝≥5的成功按暴成保留。近战与反击分支不建模。卡片正文与勘误引文两读（官方行176-182 vs 564-568）：勘误版句尾增 '; if the weapon already has that weapon rule, it also has the Lethal 5+ weapon rule.'——按现行卡片正文为准，本条不采。同源拆条，另见：exaction-squad:veriscant-setup。",
       "ambiguity": true
     },
     {
@@ -660,7 +660,7 @@
         "limit": "不限"
       },
       "timing": "启示者执行侦测独特行动时",
-      "notes": "目标须对启示者可见且在其8寸内，持续到本转折点结束；执行时不能在敌方特工控制范围内。独特行动默认1AP。卡片正文与勘误引文两读（官方行202-208 vs 569-575）：勘误版另限触发者在宣判官3寸内，按现行卡片正文为准不采，详见 kasrkin 对应主条目口径。"
+      "notes": "目标须对启示者可见且在其8寸内，持续到本转折点结束；执行时不能在敌方特工控制范围内。独特行动默认1AP。卡片正文与勘误引文两读（官方行202-208 vs 569-575）：勘误版另限触发者在宣判官3寸内，按现行卡片正文为准不采，详见 kasrkin 对应主条目口径。同源拆条，另见：exaction-squad:spot。"
     },
     {
       "id": "exaction-squad:spot",
@@ -699,7 +699,7 @@
         "limit": "不限"
       },
       "timing": "射击被侦测的目标时",
-      "notes": "索敌（轻型）＝选目标时对方不能用轻型地形作掩体（不剥掩体豁免）。卡片正文与勘误引文两读（官方行202-208 vs 569-575）：勘误版把触发者限定为'within 3\" of this operative'（宣判官3寸内）的友方并加 SUPPORT 关键词——按现行卡片正文为准，本条不采。",
+      "notes": "索敌（轻型）＝选目标时对方不能用轻型地形作掩体（不剥掩体豁免）。卡片正文与勘误引文两读（官方行202-208 vs 569-575）：勘误版把触发者限定为'within 3\" of this operative'（宣判官3寸内）的友方并加 SUPPORT 关键词——按现行卡片正文为准，本条不采。同源拆条，另见：exaction-squad:spot-setup。",
       "duration": "turning_point",
       "ambiguity": true
     },
@@ -731,7 +731,7 @@
         "limit": "不限"
       },
       "timing": "神枪手执行瞄准独特行动时",
-      "notes": "效果持续到该特工下次激活开始；执行时不能在敌方特工控制范围内。独特行动默认1AP。"
+      "notes": "效果持续到该特工下次激活开始；执行时不能在敌方特工控制范围内。独特行动默认1AP。同源拆条，另见：exaction-squad:optics-lethal、exaction-squad:optics-obscured。"
     },
     {
       "id": "exaction-squad:optics-lethal",
@@ -779,7 +779,7 @@
         "limit": "不限"
       },
       "timing": "该特工自己执行瞄准行动后的射击时",
-      "notes": "致命5+只加给行刑者霰弹枪的隐匿与固定两配置，用武器名子串（含左括号）精确匹配。"
+      "notes": "致命5+只加给行刑者霰弹枪的隐匿与固定两配置，用武器名子串（含左括号）精确匹配。同源拆条，另见：exaction-squad:optics-setup、exaction-squad:optics-obscured。"
     },
     {
       "id": "exaction-squad:optics-obscured",
@@ -821,7 +821,7 @@
         "limit": "不限"
       },
       "timing": "该特工自己执行瞄准行动后的射击时",
-      "notes": "该特工用行刑者霰弹枪射击时敌人不能被遮挡。"
+      "notes": "该特工用行刑者霰弹枪射击时敌人不能被遮挡。同源拆条，另见：exaction-squad:optics-setup、exaction-squad:optics-lethal。"
     },
     {
       "id": "exaction-squad:strobing-phosphor-lumen",

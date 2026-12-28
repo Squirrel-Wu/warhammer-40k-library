@@ -55,7 +55,7 @@
       "duration": "battle",
       "cost": {"cp": 0, "ap": 0, "limit": "每场一次（组军时选定）"},
       "timing": "该巫师用烈焰风暴（firestorm）射击时",
-      "notes": "组军时为该巫师选定恩惠并选定烈焰风暴；原文：每次射击可在 Seek Light 与 Devastating 1 间二选一（不能兼得），烈焰风暴原生已具 Seek Light，故本条毁灭 1 可放弃。裁决闪电、奔腾涌流等其他灵能远程武器的恩惠选择不在本表登记。"
+      "notes": "组军时为该巫师选定恩惠并选定烈焰风暴；原文：每次射击可在 Seek Light 与 Devastating 1 间二选一（不能兼得），烈焰风暴原生已具 Seek Light，故本条毁灭 1 可放弃。裁决闪电、奔腾涌流等其他灵能远程武器的恩惠选择不在本表登记。同源拆条，另见：warpcoven:astral-bombardment-mindburn。"
     },
     {
       "id": "warpcoven:astral-bombardment-mindburn",
@@ -71,7 +71,7 @@
       "duration": "battle",
       "cost": {"cp": 0, "ap": 0, "limit": "每场一次（组军时选定）"},
       "timing": "该巫师用焚却理智（mindburn）射击时",
-      "notes": "组军时为该巫师选定恩惠并选定焚却理智；原文：每次射击可在 Seek Light 与 Devastating 1 间二选一（不能兼得），焚却理智原生已具 Seek Light，故本条毁灭 1 可放弃。"
+      "notes": "组军时为该巫师选定恩惠并选定焚却理智；原文：每次射击可在 Seek Light 与 Devastating 1 间二选一（不能兼得），焚却理智原生已具 Seek Light，故本条毁灭 1 可放弃。同源拆条，另见：warpcoven:astral-bombardment-firestorm。"
     },
     {
       "id": "warpcoven:slow-and-purposeful",
@@ -113,7 +113,7 @@
       "tier": "T4",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "射击带点明标记的目标时",
-      "notes": "标记持续到放置者下次激活开始、目标失能或一名己方特工再次执行该行动。"
+      "notes": "标记持续到放置者下次激活开始、目标失能或一名己方特工再次执行该行动。同源拆条，另见：warpcoven:alight-setup。"
     },
     {
       "id": "warpcoven:protected-by-fate-setup",
@@ -141,7 +141,7 @@
       "tier": "T4",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "被射击、结算防御骰时",
-      "notes": "\"可重掷任意防御骰\"按\"可重投全部失败骰\"建模（词表最接近项）；保护持续到保护者下次激活开始、其失能或再次执行。"
+      "notes": "\"可重掷任意防御骰\"按\"可重投全部失败骰\"建模（词表最接近项）；保护持续到保护者下次激活开始、其失能或再次执行。同源拆条，另见：warpcoven:protected-by-fate-setup。"
     },
     {
       "id": "warpcoven:ravage-destiny-setup",
@@ -168,7 +168,7 @@
       "tier": "T4",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "被带蹂躏命运标记的敌方特工射击时",
-      "notes": "效果：该敌方特工射击时其攻击骰结果为 6 的必须重掷（attacker_sixes_forced_reroll，强制重投，通常对其不利）；标识控制部分不登记。"
+      "notes": "效果：该敌方特工射击时其攻击骰结果为 6 的必须重掷（attacker_sixes_forced_reroll，强制重投，通常对其不利）；标识控制部分不登记。同源拆条，另见：warpcoven:ravage-destiny-setup。"
     },
     {
       "id": "warpcoven:mindburn-debuff",
@@ -229,7 +229,7 @@
       "duration": "turning_point",
       "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
       "timing": "己方射击掷完攻击骰后、重掷前",
-      "notes": "预留骰可替换该序列中一颗 D6（己方或对方的）；词表无\"骰子替换\"效果键，只列不算。限制：替代骰不可重掷、非成功不得留成成功；两骰之和小于 9 时弃另一枚；每序列限用一枚。"
+      "notes": "预留骰可替换该序列中一颗 D6（己方或对方的）；词表无\"骰子替换\"效果键，只列不算。限制：替代骰不可重掷、非成功不得留成成功；两骰之和小于 9 时弃另一枚；每序列限用一枚。同源拆条，另见：warpcoven:fate-itself-defender。"
     },
     {
       "id": "warpcoven:fate-itself-defender",

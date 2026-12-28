@@ -61,7 +61,7 @@
         "limit": "不限"
       },
       "timing": "侦察兵执行占卜仪扫描独特行动时",
-      "notes": "独特行动默认1AP；扫描使8寸内敌人处于被扫描，直到侦察兵下次激活开始或其失能为止。"
+      "notes": "独特行动默认1AP；扫描使8寸内敌人处于被扫描，直到侦察兵下次激活开始或其失能为止。同源拆条，另见：kasrkin:auspex-scan-obscured。"
     },
     {
       "id": "kasrkin:auspex-scan-obscured",
@@ -86,6 +86,12 @@
           "k": "target_token",
           "name": "scanned",
           "prompt": "目标是否正被扫描？"
+        },
+        {
+          "k": "target_near_attacker_team",
+          "v": 8,
+          "keywords_any": ["RECON-TROOPER"],
+          "prompt": "目标当前是否处于执行扫描的侦察兵（RECON-TROOPER）8 寸内（每次射击时量距）？"
         }
       ],
       "effect": {
@@ -99,7 +105,7 @@
         "limit": "不限"
       },
       "timing": "己方特工射击被扫描的目标时",
-      "notes": "扫描须目标在侦察兵8寸内。原文在obscured与This operative之间无句号，照数据集逐字保留。"
+      "notes": "原文 8 寸是扫描时的条件、扫描状态是活条件（whenever … shooting an enemy operative that's being scanned）：when 加 target_near_attacker_team（keywords_any RECON-TROOPER，全队仅侦察兵带此关键词）承载'被扫目标仍在扫描者 8 寸内'的量距口径，与 scout-squad:auspex-scan-obscured 同款写法；扫描效果窗口（至其下次激活开始或失能）由扫描指示物问句承载。原文在obscured与This operative之间无句号，照数据集逐字保留。同源拆条，另见：kasrkin:auspex-scan-setup。"
     },
     {
       "id": "kasrkin:light-em-up",
@@ -350,7 +356,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "执行射击动作时",
-      "notes": "齐射枪分支原文为Piercing 1 instead；两条件为或，都不成立则无效果。官方卡片无 either、勘误引文与数据集有 either（官方行343-344 vs 536-538），语义等价（同一 or 读法），不覆盖。"
+      "notes": "齐射枪分支原文为Piercing 1 instead；两条件为或，都不成立则无效果。官方卡片无 either、勘误引文与数据集有 either（官方行343-344 vs 536-538），语义等价（同一 or 读法），不覆盖。同源拆条，另见：kasrkin:elimination-pattern。"
     },
     {
       "id": "kasrkin:engage-from-cover",

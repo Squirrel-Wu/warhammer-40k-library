@@ -73,7 +73,7 @@
             {
               "k": "custom",
               "name": "target_wounded_at_activation_start",
-              "prompt": "目标在本次激活／反制开始时是否已受伤（重创）？"
+              "prompt": "目标在本次激活／反制开始时是否已负伤（wounded：耐伤低于起始值即成立，含重创；满血则否）？"
             }
           ],
           "effect": {

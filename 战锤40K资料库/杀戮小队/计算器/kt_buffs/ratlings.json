@@ -83,7 +83,7 @@
         "limit": "不限（随指定目标效果期生效）"
       },
       "timing": "己方莱特林用步枪射击被指定目标时",
-      "notes": "步枪＝名称含 rifle 的武器（战斗步枪、狙击步枪、反坦克步枪、消声狙击步枪各档）。掷出等于或高于 5 的成功即暴成。"
+      "notes": "步枪＝名称含 rifle 的武器（战斗步枪、狙击步枪、反坦克步枪、消声狙击步枪各档）。掷出等于或高于 5 的成功即暴成。同源拆条，另见：ratlings:target-designation-setup。"
     },
     {
       "id": "ratlings:bullgryn-slabshield",
@@ -160,7 +160,7 @@
         "limit": "不限"
       },
       "timing": "对方选择有效目标时",
-      "notes": "减益型条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体——可因此被选中（若可见），但掩体豁免（若有）照常保留、不剥。重型地形掩护不受影响。"
+      "notes": "减益型条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体——可因此被选中（若可见），但掩体豁免（若有）照常保留、不剥。重型地形掩护不受影响。同源拆条，另见：ratlings:brute-ogryn。"
     },
     {
       "id": "ratlings:brute-ogryn",
@@ -284,7 +284,7 @@
         "limit": "不限（效果持续到下次激活开始）"
       },
       "timing": "瞄准效果期内用消声狙击步枪（静止）射击时",
-      "notes": "只作用于静止档案（原文 the stationary profile）；机动档不适用。"
+      "notes": "只作用于静止档案（原文 the stationary profile）；机动档不适用。同源拆条，另见：ratlings:optics-obscured。"
     },
     {
       "id": "ratlings:spot-setup",
@@ -361,7 +361,7 @@
         "limit": "每次射击可选择启用（随侦测效果期生效）"
       },
       "timing": "观察手 3 寸内的己方莱特林射击被侦测目标时",
-      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；ignore_obscured 对应 that enemy operative cannot be obscured。原文为可选择启用（you can use this effect）。friendly_within 锁定 SPOTTER 关键词（只算观察手）；词表谓词自带可见性要求，原文只要求距离——可见性从窄一档属词表限制。"
+      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；ignore_obscured 对应 that enemy operative cannot be obscured。原文为可选择启用（you can use this effect）。friendly_within 锁定 SPOTTER 关键词（只算观察手）；词表谓词自带可见性要求，原文只要求距离——可见性从窄一档属词表限制。同源拆条，另见：ratlings:spot-setup。"
     },
     {
       "id": "ratlings:sniper-positions",

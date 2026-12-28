@@ -138,7 +138,7 @@
         "limit": "不限"
       },
       "timing": "被射击结算有效穿刺前",
-      "notes": "与 deathwatch:storm-shield 同口径：附录 Piercing 词条（151–152 行）在同一条内定义 Piercing x 与 Piercing Crits x（'If the rule is Piercing Crits x…'），'the Piercing weapon rule' 按家族读法＝穿刺与穿暴一并减 1（attacker_pierce_worsen 引擎行为一致，全库 19 处同句条目同口径）；饱和不受影响（原文只涉 Piercing）。触发条件（攻方未保留任何暴成）取决于序列中的保留结果，交由问句判定。"
+      "notes": "与 deathwatch:storm-shield 同口径：附录 Piercing 词条（151–152 行）在同一条内定义 Piercing x 与 Piercing Crits x（'If the rule is Piercing Crits x…'），'the Piercing weapon rule' 按家族读法＝穿刺与穿暴一并减 1（attacker_pierce_worsen 引擎行为一致，全库 19 处同句条目同口径）；饱和不受影响（原文只涉 Piercing）。触发条件（攻方未保留任何暴成）取决于序列中的保留结果，交由问句判定。；第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     },
     {
       "id": "exodite-dragon-masters:aimed-restriction",
@@ -316,7 +316,7 @@
     {
       "id": "exodite-dragon-masters:fated-shot-obscured",
       "source": {
-        "type": "strategy_ploy",
+        "type": "operative_ability",
         "name_en": "FATED SHOT",
         "name_zh": "命定一击",
         "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/7"
@@ -357,12 +357,12 @@
         "limit": "每个转折点一次"
       },
       "timing": "执行射击动作时（选长狙档后二选一）",
-      "notes": "升级择二闸门见 choice；每次使用再二选一：本条承载'Enemy operatives cannot be obscured'（该序列内目标不会被遮挡），另一选项见 fated-shot-legality（合法性层）。"
+      "notes": "升级择二闸门见 choice；每次使用再二选一：本条承载'Enemy operatives cannot be obscured'（该序列内目标不会被遮挡），另一选项见 fated-shot-legality（合法性层）。官方归类为升级规则（Exodite Dragon Master … UPGRADE，编成时选派入数据卡），非战略计谋：source.type 已按官方改为 operative_ability、保留 choice 闸门；cp=0 正确（升级能力不花 CP）。效果窗口：命定一击两选项均'until the end of that sequence'，随 cost.limit（每转折点一次）只作用一发。"
     },
     {
       "id": "exodite-dragon-masters:fated-shot-legality",
       "source": {
-        "type": "strategy_ploy",
+        "type": "operative_ability",
         "name_en": "FATED SHOT",
         "name_zh": "命定一击",
         "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/7"
@@ -400,12 +400,12 @@
         "limit": "每个转折点一次"
       },
       "timing": "选可选目标时",
-      "notes": "另一选项：敌方特工控制范围内有其他友军 EXODITE DRAGON MASTER 不再阻止该敌军被选为合法目标（可选目标合法性，只列不算）。"
+      "notes": "另一选项：敌方特工控制范围内有其他友军 EXODITE DRAGON MASTER 不再阻止该敌军被选为合法目标（可选目标合法性，只列不算）。官方归类为升级规则（Exodite Dragon Master … UPGRADE，编成时选派入数据卡），非战略计谋：source.type 已按官方改为 operative_ability、保留 choice 闸门；cp=0 正确（升级能力不花 CP）。效果窗口：命定一击两选项均'until the end of that sequence'，随 cost.limit（每转折点一次）只作用一发。同源拆条，另见：exodite-dragon-masters:fated-shot-obscured。"
     },
     {
       "id": "exodite-dragon-masters:nomad-executioner",
       "source": {
-        "type": "strategy_ploy",
+        "type": "operative_ability",
         "name_en": "NOMAD EXECUTIONER",
         "name_zh": "游猎处决者",
         "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/5"
@@ -435,12 +435,12 @@
         "limit": "不限（射击动作照常耗 AP）"
       },
       "timing": "执行疾驰动作期间",
-      "notes": "允许在疾驰动作中执行射击动作（须在可放置位置，剩余移动距离可在其后继续用）——词表无额外射击时点／次数键，射击次数不建模（每个疾驰可追加一次射击，由调用方按两次独立射击序列计算）。原文注明：该射击动作发生时 SPEED 仍取疾驰前的档，影响精准疾袭（均衡）与幻流行影的判定。"
+      "notes": "允许在疾驰动作中执行射击动作（须在可放置位置，剩余移动距离可在其后继续用）——词表无额外射击时点／次数键，射击次数不建模（每个疾驰可追加一次射击，由调用方按两次独立射击序列计算）。原文注明：该射击动作发生时 SPEED 仍取疾驰前的档，影响精准疾袭（均衡）与幻流行影的判定。官方归类为升级规则（Exodite Dragon Master … UPGRADE，编成时选派入数据卡），非战略计谋：source.type 已按官方改为 operative_ability、保留 choice 闸门；cp=0 正确（升级能力不花 CP）。效果窗口：命定一击两选项均'until the end of that sequence'，随 cost.limit（每转折点一次）只作用一发。"
     },
     {
       "id": "exodite-dragon-masters:gloaming-mantle",
       "source": {
-        "type": "strategy_ploy",
+        "type": "operative_ability",
         "name_en": "GLOAMING MANTLE",
         "name_zh": "暮影斗篷",
         "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/9"
@@ -495,12 +495,12 @@
         "limit": "不限"
       },
       "timing": "被 8 寸外射击时",
-      "notes": "两分支互斥穷尽：变体一（不能保留掩体豁免）的免掷直留防御骰无效果键（建议 def_retain_unrolled），变体二走 cover_save_crit（引擎只在目标本来就能保留至少一颗掩体豁免时生效，与原文 'if you can retain any cover saves' 一致）。"
+      "notes": "两分支互斥穷尽：变体一（不能保留掩体豁免）的免掷直留防御骰无效果键（建议 def_retain_unrolled），变体二走 cover_save_crit（引擎只在目标本来就能保留至少一颗掩体豁免时生效，与原文 'if you can retain any cover saves' 一致）。官方归类为升级规则（Exodite Dragon Master … UPGRADE，编成时选派入数据卡），非战略计谋：source.type 已按官方改为 operative_ability、保留 choice 闸门；cp=0 正确（升级能力不花 CP）。效果窗口：命定一击两选项均'until the end of that sequence'，随 cost.limit（每转折点一次）只作用一发。"
     },
     {
       "id": "exodite-dragon-masters:earthen-wrath",
       "source": {
-        "type": "strategy_ploy",
+        "type": "operative_ability",
         "name_en": "EARTHEN WRATH",
         "name_zh": "大地之怒",
         "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/14"
@@ -552,12 +552,12 @@
         "limit": "不限"
       },
       "timing": "用大地之怒武器执行射击动作时",
-      "notes": "升级给石歌者加一件远程武器（A4 3+ 4/3，毁灭 2、饱和）：程序武器表只读特工数据卡与通用装备，该面板不在其中，实际射击须由调用方按面板手动建场景。毁灭 2 为无距离前缀的常规毁灭（每颗保留暴成白给 2 伤）。"
+      "notes": "升级给石歌者加一件远程武器（A4 3+ 4/3，毁灭 2、饱和）：程序武器表只读特工数据卡与通用装备，该面板不在其中，实际射击须由调用方按面板手动建场景。毁灭 2 为无距离前缀的常规毁灭（每颗保留暴成白给 2 伤）。官方归类为升级规则（Exodite Dragon Master … UPGRADE，编成时选派入数据卡），非战略计谋：source.type 已按官方改为 operative_ability、保留 choice 闸门；cp=0 正确（升级能力不花 CP）。效果窗口：命定一击两选项均'until the end of that sequence'，随 cost.limit（每转折点一次）只作用一发。"
     },
     {
       "id": "exodite-dragon-masters:winds-grace",
       "source": {
-        "type": "strategy_ploy",
+        "type": "operative_ability",
         "name_en": "WIND’S GRACE",
         "name_zh": "风恩庇佑",
         "anchor": "kt_data/teams/exodite-dragon-masters.json#/ploys/strategic_asset/13"
@@ -585,7 +585,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "执行该灵能独特动作时",
-      "notes": "选一名可见友军驭龙师：其 SPEED 提升一档（3-→4+、4+→7+），持续到其在下一转折点的首次激活开始、失能或再次施放（先到者）。这是 speed_level 资源的来源之一，与幻变疾势守方格挡、精准疾袭、幻流行影联动；速度档数值由用户以 --res speed_level 提供。移动／增益层条目，只列不算。"
+      "notes": "选一名可见友军驭龙师：其 SPEED 提升一档（3-→4+、4+→7+），持续到其在下一转折点的首次激活开始、失能或再次施放（先到者）。这是 speed_level 资源的来源之一，与幻变疾势守方格挡、精准疾袭、幻流行影联动；速度档数值由用户以 --res speed_level 提供。移动／增益层条目，只列不算。官方归类为升级规则（Exodite Dragon Master … UPGRADE，编成时选派入数据卡），非战略计谋：source.type 已按官方改为 operative_ability、保留 choice 闸门；cp=0 正确（升级能力不花 CP）。效果窗口：命定一击两选项均'until the end of that sequence'，随 cost.limit（每转折点一次）只作用一发。"
     },
     {
       "id": "exodite-dragon-masters:dragonscale-mesh",

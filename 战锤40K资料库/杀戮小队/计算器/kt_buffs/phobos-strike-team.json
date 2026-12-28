@@ -308,7 +308,7 @@
       "source": {
         "type": "operative_ability",
         "name_en": "AUSPEX SCAN",
-        "name_zh": "星标扫描",
+        "name_zh": "扫描",
         "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/5/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
@@ -331,14 +331,14 @@
         "limit": "不限"
       },
       "timing": "破讯兵执行扫描独特行动时",
-      "notes": "扫描使8寸内敌人处于被扫描，直到破讯兵下次激活开始或其失能为止。独特行动默认1AP。"
+      "notes": "扫描使8寸内敌人处于被扫描，直到破讯兵下次激活开始或其失能为止。独特行动默认1AP。同源拆条，另见：phobos-strike-team:auspex-scan-obscured。"
     },
     {
       "id": "phobos-strike-team:auspex-scan-obscured",
       "source": {
         "type": "operative_ability",
         "name_en": "AUSPEX SCAN",
-        "name_zh": "星标扫描",
+        "name_zh": "扫描",
         "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/5/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
@@ -356,6 +356,12 @@
           "k": "target_token",
           "name": "scanned",
           "prompt": "目标是否正被扫描？"
+        },
+        {
+          "k": "target_near_attacker_team",
+          "v": 8,
+          "keywords_any": ["VOXBREAKER"],
+          "prompt": "目标当前是否处于执行扫描的破讯兵（VOXBREAKER）8 寸内（每次射击时量距）？"
         }
       ],
       "effect": {
@@ -368,6 +374,12 @@
               "k": "target_token",
               "name": "scanned",
               "prompt": "目标是否正被扫描？"
+            },
+            {
+              "k": "target_near_attacker_team",
+              "v": 8,
+              "keywords_any": ["VOXBREAKER"],
+              "prompt": "目标当前是否处于执行扫描的破讯兵（VOXBREAKER）8 寸内（每次射击时量距）？"
             },
             {
               "k": "custom",
@@ -390,7 +402,7 @@
         "limit": "不限"
       },
       "timing": "射击被扫描的目标时",
-      "notes": "扫描须目标在破讯兵8寸内；索敌（轻型）＝选目标时对方不能用轻型地形作掩体。"
+      "notes": "原文 8 寸是每次射击时相对破讯兵的活条件（whenever … shooting an enemy operative within 8\" of this operative）：when 加 target_near_attacker_team（keywords_any VOXBREAKER，全队仅执行扫描的破讯兵带此关键词）表达'目标处于破讯兵 8 寸内'，与 scout-squad:auspex-scan-obscured 同款写法；目标被扫后走出 8 寸即不再免疫遮挡。扫描效果窗口（至其下次激活开始或失能）由扫描指示物问句承载。索敌（轻型）＝选目标时对方不能用轻型地形作掩体。同源拆条，另见：phobos-strike-team:auspex-scan-setup。"
     },
     {
       "id": "phobos-strike-team:custom-balanced",
@@ -427,7 +439,7 @@
         "limit": "每场一次（部署时选择，至多两条）"
       },
       "timing": "整场（部署选择后）",
-      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。同源拆条，另见：phobos-strike-team:custom-lethal-5、phobos-strike-team:custom-piercing-crits、phobos-strike-team:custom-rending、phobos-strike-team:custom-saturate。",
       "duration": "battle",
       "choice": {
         "group": "operative_option",
@@ -473,7 +485,7 @@
         "limit": "每场一次（部署时选择，至多两条）"
       },
       "timing": "整场（部署选择后）",
-      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。同源拆条，另见：phobos-strike-team:custom-balanced、phobos-strike-team:custom-piercing-crits、phobos-strike-team:custom-rending、phobos-strike-team:custom-saturate。",
       "duration": "battle",
       "choice": {
         "group": "operative_option",
@@ -519,7 +531,7 @@
         "limit": "每场一次（部署时选择，至多两条）"
       },
       "timing": "整场（部署选择后）",
-      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。同源拆条，另见：phobos-strike-team:custom-balanced、phobos-strike-team:custom-lethal-5、phobos-strike-team:custom-rending、phobos-strike-team:custom-saturate。",
       "duration": "battle",
       "choice": {
         "group": "operative_option",
@@ -562,7 +574,7 @@
         "limit": "每场一次（部署时选择，至多两条）"
       },
       "timing": "整场（部署选择后）",
-      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。同源拆条，另见：phobos-strike-team:custom-balanced、phobos-strike-team:custom-lethal-5、phobos-strike-team:custom-piercing-crits、phobos-strike-team:custom-saturate。",
       "duration": "battle",
       "choice": {
         "group": "operative_option",
@@ -605,7 +617,7 @@
         "limit": "每场一次（部署时选择，至多两条）"
       },
       "timing": "整场（部署选择后）",
-      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。同源拆条，另见：phobos-strike-team:custom-balanced、phobos-strike-team:custom-lethal-5、phobos-strike-team:custom-piercing-crits、phobos-strike-team:custom-rending。",
       "duration": "battle",
       "choice": {
         "group": "operative_option",

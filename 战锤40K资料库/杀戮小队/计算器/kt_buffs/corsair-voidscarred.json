@@ -472,7 +472,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "掷防御骰步骤开始时",
-      "notes": "原文'worsen the x of the Piercing weapon rule by 1'：穿刺 1 即被无视（attacker_pierce_worsen 最低 0 与官方注一致）；词表键同时减穿刺与穿暴，原文只提穿刺规则（穿暴分支一并减，对守方偏乐观，请知悉）。原文 more than 3\" 用 range_gt 严格大于表达。"
+      "notes": "原文'worsen the x of the Piercing weapon rule by 1'：穿刺 1 即被无视（attacker_pierce_worsen 最低 0 与官方注一致）；词表键同时减穿刺与穿暴，原文只提穿刺规则（穿暴分支一并减，对守方偏乐观，请知悉）。原文 more than 3\" 用 range_gt 严格大于表达。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。"
     },
     {
       "id": "corsair-voidscarred:warding-shield-action",
@@ -547,7 +547,7 @@
         "limit": "效果期内首次普伤"
       },
       "timing": "被一颗攻击骰首次打出普伤时",
-      "notes": "首次普伤骰整颗忽略（amount 99 约定，与 nemesis-claw:portent 同口径）；scope first＝每条射击序列至多一次；'首次'跨多次射击的层由调用方处理（ENGINE 存疑 2）。须寻路者先执行守护之盾行动。"
+      "notes": "首次普伤骰整颗忽略（amount 99 约定，与 nemesis-claw:portent 同口径）；scope first＝每条射击序列至多一次；'首次'跨多次射击的层由调用方处理（ENGINE 存疑 2）。须寻路者先执行守护之盾行动。同源拆条，另见：corsair-voidscarred:warding-shield-action。"
     }
   ],
   "not_for_shooting": [

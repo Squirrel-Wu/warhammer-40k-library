@@ -49,7 +49,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "3 寸内射击海军霰弹枪／海军重型霰弹枪时",
-      "notes": "本条只登记霰弹枪伤害+1 分支（近/暴伤各+1）；海军重型霰弹枪名称不含'navis shotgun'子串，故 weapon_name_any 两项并列。近战分支不建模（对刀不验收）。"
+      "notes": "本条只登记霰弹枪伤害+1 分支（近/暴伤各+1）；海军重型霰弹枪名称不含'navis shotgun'子串，故 weapon_name_any 两项并列。近战分支不建模（对刀不验收）。同源拆条，另见：imperial-navy-breacher:close-assault-salvage。"
     },
     {
       "id": "imperial-navy-breacher:close-assault-salvage",
@@ -85,7 +85,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "3 寸内射击掷完攻击骰后",
-      "notes": "弃1个失败、另1个失败按普通成功保留；引擎武器级参数 close_assault 即同构规则（近距离突击第二段），本表计谋级效果用词表键 salvage_fail_on_two_fails 登记，全武器适用。近战分支不建模（对刀不验收）。"
+      "notes": "弃1个失败、另1个失败按普通成功保留；引擎武器级参数 close_assault 即同构规则（近距离突击第二段），本表计谋级效果用词表键 salvage_fail_on_two_fails 登记，全武器适用。近战分支不建模（对刀不验收）。同源拆条，另见：imperial-navy-breacher:close-assault-dmg。"
     },
     {
       "id": "imperial-navy-breacher:attack-order",
@@ -561,7 +561,7 @@
         "limit": "不限"
       },
       "timing": "己方跳帮队特工射击被侦测的目标时",
-      "notes": "索敌（轻型）＝目标不能借轻型地形作掩体（可选目标合法性；不剥掩体豁免）；ignore_obscured＝该敌军不能被遮挡。"
+      "notes": "索敌（轻型）＝目标不能借轻型地形作掩体（可选目标合法性；不剥掩体豁免）；ignore_obscured＝该敌军不能被遮挡。同源拆条，另见：imperial-navy-breacher:spot-setup。"
     },
     {
       "id": "imperial-navy-breacher:detonate",

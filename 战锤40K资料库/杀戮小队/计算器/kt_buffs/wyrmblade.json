@@ -68,7 +68,7 @@
       "text_en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Cult Ambush faction rule), it has the Relentless weapon rule. Note this operative isn’t restricted from moving after shooting.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": ["wyrmblade:4"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {"operative": ["wyrmblade:4"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null, "weapon_source": "datacard"},
       "when": [{"k": "custom", "name": "not_moved_or_counteract", "prompt": "该特工本次激活是否未移动，或本次射击是否为反制行动？（任一即可）"}],
       "variants": [
         {"when": [{"k": "custom", "name": "weapon_already_ceaseless", "prompt": "所用武器是否已具 Ceaseless 规则（例如来自教派伏击阵营规则）？"}],
@@ -79,7 +79,7 @@
       "tier": "T1",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "执行射击动作时",
-      "notes": "条件任一：本次激活未移动，或本次射击为反制行动。变体仅在武器已具 Ceaseless 时取代基础效果。"
+      "notes": "条件任一：本次激活未移动，或本次射击为反制行动。原文限定数据卡武器（applies 带 weapon_source: datacard，通用装备手雷不吃）。变体仅在武器已具 Ceaseless 时取代基础效果；CLI 旗标无法答'否'（程序层已知限制），无天生不懈的武器会停在待确认，与远行者隐秘交战同款口径。"
     },
     {
       "id": "wyrmblade:target-vulnerability",
@@ -239,7 +239,7 @@
       "tier": "T0",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "教派特使被射击时",
-      "notes": "射向教派特使（杀戮兵器、基卫、狙击圣裁者、利爪圣裁者）的武器忽略穿刺与饱和。"
+      "notes": "射向教派特使（杀戮兵器、基卫、狙击圣裁者、利爪圣裁者）的武器忽略穿刺与饱和。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则只剥穿刺 x、不影响 Piercing Crits x（本表按全库家族读法一并忽略）。"
     },
     {
       "id": "wyrmblade:cult-agent-cover",

@@ -108,7 +108,7 @@
         {
           "k": "custom",
           "name": "target_wounded_at_action_start",
-          "prompt": "目标在行动开始时是否已受伤（重创）？"
+          "prompt": "目标在行动开始时是否已负伤（wounded：耐伤低于起始值即成立，含重创；满血则否）？"
         }
       ],
       "effect": {},
@@ -178,7 +178,7 @@
         "limit": "不限"
       },
       "timing": "被射击时",
-      "notes": "ignore_pierce＝无视对方的穿刺与穿暴（饱和照常）；穿暴与穿刺同属 Piercing 系规则（口径同 vespid-stingwings:evasive-drone-pierce）。"
+      "notes": "ignore_pierce＝无视对方的穿刺与穿暴（饱和照常）；穿暴与穿刺同属 Piercing 系规则（口径同 vespid-stingwings:evasive-drone-pierce）。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则穿暴（Piercing Crits x）不受影响（本表按全库家族读法——附录 Piercing 词条内定义穿暴变体——一并处理；饱和不受影响）。同源拆条，另见：elucidian-starstrider:rapid-reflexes。"
     },
     {
       "id": "elucidian-starstrider:rapid-reflexes",
@@ -355,7 +355,7 @@
         "limit": "不限（重设即替换生效项）"
       },
       "timing": "用伏打手枪执行射击动作时",
-      "notes": "原文持续到下次激活开始／失能／再次校准（先到者）——可跨转折点，duration 不填；生效窗口由问句判定。同名武器规则不叠加：伏打手枪自带 1\" 毁灭 1（带距离毁灭，溅射只列不算）。"
+      "notes": "原文持续到下次激活开始／失能／再次校准（先到者）——可跨转折点，duration 不填；生效窗口由问句判定。同名武器规则不叠加：伏打手枪自带 1\" 毁灭 1（带距离毁灭，溅射只列不算）。同源拆条，另见：elucidian-starstrider:calibrate-voltagheist。"
     },
     {
       "id": "elucidian-starstrider:normaliser-helm",
