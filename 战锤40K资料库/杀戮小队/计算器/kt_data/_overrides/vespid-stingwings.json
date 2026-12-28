@@ -1,0 +1,60 @@
+{
+ "schema_version": "kt-override/1",
+ "team": "vespid-stingwings",
+ "items": [
+  {
+   "path": "operatives[1].abilities",
+   "op": "append",
+   "entry": {
+    "name": {
+     "en": "Evasive Drone",
+     "zh": null
+    },
+    "kind": "ability",
+    "ap_cost": null,
+    "text": {
+     "en": "This operative cannot perform any actions other than Aerial Guidance, Charge, Dash, Fall Back, Fight and Reposition. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/wahapedia/teams/vespid-stingwings.json operatives[1].abilities[0]",
+   "note": "两源单边（site 无此条目）：目标特工 name.en=Oversight Drone（operatives[1]）。Wahapedia 源 operatives[1].abilities[0] 条目为并条产物（1171 字符）：把被动 Evasive Drone 与旁边的 AERIAL GUIDANCE 1AP 独特动作并成一条（正文中出现大写标题“AERIAL GUIDANCE1AP SUPPORT.”），Wahapedia 条目名取被动名。site 源 operatives[1] 无任何能力，两段均未进数据集，故拆为两条补入；本条为前段（被动 Evasive Drone），正文逐字取自 Wahapedia 源（仅在并条接缝处去尾随空格）。拆分边界＝“…ignore the Piercing weapon rule.”｜“AERIAL GUIDANCE1AP SUPPORT.”。注意：末段 40 字符命中同队 Shadestrain 的 Camouflaged（其文本含同句“ignore the Piercing weapon rule”），属邻近条目相似句，非本条内容收录，判定改用中段 40 字符。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ingwhatsvisibletothisoperativetherounddi”：无结果；首段40“thisoperativecannotperformanyactionsothe”：无结果；末段40“thisoperativeignorethepiercingweaponrule”：命中（共有套语，不作判定）；判定用片段为中段“ingwhatsvisibletothisoperativetherounddi”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  },
+  {
+   "path": "operatives[1].abilities",
+   "op": "append",
+   "entry": {
+    "name": {
+     "en": "AERIAL GUIDANCE",
+     "zh": null
+    },
+    "kind": "unique_action",
+    "ap_cost": 1,
+    "text": {
+     "en": "SUPPORT. Until the start of this operative’s next activation, whenever another friendly VESPID STINGWING operative within 6\" of this operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules. This has no effect while this operative is within control range of an enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/wahapedia/teams/vespid-stingwings.json operatives[1].abilities[0]",
+   "note": "两源单边（site 无此条目）：目标特工 name.en=Oversight Drone（operatives[1]）。同上并条条目的后半段（独特动作 AERIAL GUIDANCE）。段首大写标题“AERIAL GUIDANCE 1AP”计入本条 name 与 ap_cost（=1；与数据集既有动作条目口径一致，如 death-korps MEDIKIT），正文为标题之后的“SUPPORT. …”逐字原文。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“iendlyoperativesrangedweaponshavetheleth”：无结果；首段40“supportuntilthestartofthisoperativesnext”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：无结果；判定用片段为中段“iendlyoperativesrangedweaponshavetheleth”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  },
+  {
+   "path": "operatives[5].abilities",
+   "op": "append",
+   "entry": {
+    "name": {
+     "en": "SKYTORCH ASSAULT",
+     "zh": null
+    },
+    "kind": "unique_action",
+    "ap_cost": 2,
+    "text": {
+     "en": "Perform a free Reposition action with this operative. During that action, it must FLY and can move an additional 2\". Then perform a free Shoot action. You can only select a flamer (skytorch) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/wahapedia/teams/vespid-stingwings.json operatives[5].abilities[0]",
+   "note": "两源单边（site 无此条目）：目标特工 name.en=Vespid Swarmguard（operatives[5]）。Wahapedia 源 operatives[5].abilities[0] 条目单条完整（338 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ctionyoucanonlyselectaflamerskytorchfort”：无结果；首段40“performafreerepositionactionwiththisoper”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：无结果；判定用片段为中段“ctionyoucanonlyselectaflamerskytorchfort”（搜索无结果）。条目名 SKYTORCH ASSAULT 在数据集中仅见于合并备注，非规则内容。ap_cost=2 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "schema_version": "kt-override/1",
+ "team": "nemesis-claw",
+ "items": [
+  {
+   "path": "operatives[0].abilities",
+   "op": "append",
+   "entry": {
+    "name": {
+     "en": "PREMONITION",
+     "zh": null
+    },
+    "kind": "unique_action",
+    "ap_cost": 1,
+    "text": {
+     "en": "PSYCHIC. Spend 1 of your Prescience points to gain 1CP. This operative cannot perform this action while within control range of an enemy operative, or more than once per turning point.",
+     "zh": null
+    }
+   },
+   "source": "kt_data/wahapedia/teams/nemesis-claw.json operatives[0].abilities[0]",
+   "note": "两源单边（site 无此条目）：目标特工 name.en=Night Lord Visionary（operatives[0]）。Wahapedia 源 operatives[0].abilities[0] 条目单条完整（184 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“vecannotperformthisactionwhilewithincont”：命中（共有套语，不作判定）；首段40“psychicspend1ofyourpresciencepointstogai”：无结果；末段40“myoperativeormorethanonceperturningpoint”：无结果；判定用片段为首段“psychicspend1ofyourpresciencepointstogai”（搜索无结果）。条目名 PREMONITION 在数据集中仅见于合并备注“wahapedia 在此特工卡多出条目（未并入）”，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
+  }
+ ]
+}

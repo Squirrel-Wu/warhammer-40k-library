@@ -17,7 +17,10 @@
    "sha256_html": "115866f6bfe8acc6f99a663d3ad9e20225d00bc05d6cbcba7519861f8aa3e1dd",
    "html_bytes": 245170,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "sanctifiers.json"
+  ]
  },
  "name": {
   "en": "Sanctifiers",
@@ -182,6 +185,18 @@
      "notes": [
       "仅 site 有此条目（wahapedia 缺），未跨源比对。"
      ]
+    },
+    {
+     "name": {
+      "en": "Cherub",
+      "zh": null
+     },
+     "kind": "ability",
+     "ap_cost": null,
+     "text": {
+      "en": "Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot use any weapons that aren’t on its datacard, or perform unique actions other than Incentivise.",
+      "zh": null
+     }
     }
    ],
    "notes": [
@@ -363,7 +378,20 @@
      }
     }
    ],
-   "abilities": [],
+   "abilities": [
+    {
+     "name": {
+      "en": "TRAINED ASSASSIN",
+      "zh": null
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Change this operative’s order. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": null
+     }
+    }
+   ],
    "notes": [
     "wahapedia 在此特工卡多出条目（未并入）：能力 TRAINED ASSASSIN。"
    ]
@@ -1083,7 +1111,20 @@
      }
     }
    ],
-   "abilities": [],
+   "abilities": [
+    {
+     "name": {
+      "en": "MEDIKIT",
+      "zh": null
+     },
+     "kind": "unique_action",
+     "ap_cost": 1,
+     "text": {
+      "en": "Select one friendly SANCTIFIER operative within this operative’s control range to regain up to 2D3 lost wounds. This operative cannot perform this action while within control range of an enemy operative.",
+      "zh": null
+     }
+    }
+   ],
    "notes": [
     "wahapedia 在此特工卡多出条目（未并入）：能力 MEDIKIT。"
    ]
@@ -1398,6 +1439,9 @@
  ],
  "faq": [],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 2／文本 3／条目 4 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 2／文本 3／条目 4 处分歧。",
+  "官方覆盖：operatives[1].abilities 追加条目 Cherub，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[1].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Cherub（operatives[1]）。Wahapedia 源 operatives[1].abilities[0] 条目为并条产物（837 字符）：把被动 Cherub 与旁边的 INCENTIVISE 1AP 独特动作并成一条（正文中出现大写标题“INCENTIVISE1AP SUPPORT.”）；INCENTIVISE 本体已由 site 源独立条目收进数据集（operatives[1].abilities[1]），故本条只取属于 Cherub 的前段，前段正文逐字取自 Wahapedia 源（仅在并条接缝处去尾随空格）。拆分边界＝“…or perform unique actions other than Incentivise.”｜“INCENTIVISE1AP SUPPORT.”。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“orderandisincoveritcannotbeselectedasava”：无结果；首段40“wheneverdeterminingcontrolofanobjectivem”：无结果；末段40“performuniqueactionsotherthanincentivise”：无结果；判定用片段为中段“orderandisincoveritcannotbeselectedasava”（搜索无结果）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
+  "官方覆盖：operatives[3].abilities 追加条目 TRAINED ASSASSIN，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[3].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Death Cult Assassin（operatives[3]）。Wahapedia 源 operatives[3].abilities[0] 条目单条完整（122 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“erativecannotperformthisactionwhilewithi”：命中（共有套语，不作判定）；首段40“changethisoperativesorderthisoperativeca”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：命中（共有套语，不作判定）；判定用片段为首段“changethisoperativesorderthisoperativeca”（搜索无结果）。条目名 TRAINED ASSASSIN 在数据集中仅见于合并备注，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据（正文无 AP 字样）。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。",
+  "官方覆盖：operatives[10].abilities 追加条目 MEDIKIT，取自 kt_data/wahapedia/teams/sanctifiers.json operatives[10].abilities[0]；两源单边（site 无此条目）：目标特工 name.en=Sanctifier Salvationist（operatives[10]）。Wahapedia 源 operatives[10].abilities[0] 条目单条完整（203 字符，非并条）。真缺依据：取正文归一化片段在该队规范数据集全文（剔除合并备注）搜索——中段40“ngetoregainupto2d3lostwoundsthisoperativ”：无结果；首段40“selectonefriendlysanctifieroperativewith”：无结果；末段40“hilewithincontrolrangeofanenemyoperative”：命中（共有套语，不作判定）；判定用片段为中段“ngetoregainupto2d3lostwoundsthisoperativ”（搜索无结果）。death-korps 队另有同名 MEDIKIT 条目，属另一队数据，不构成本队收录。条目名 MEDIKIT 在本队数据集中仅见于合并备注，非规则内容。ap_cost=1 取自 Wahapedia 条目元数据。来源为 Wahapedia 转录（非官方原文），可靠性低于官方覆盖。"
  ]
 }
