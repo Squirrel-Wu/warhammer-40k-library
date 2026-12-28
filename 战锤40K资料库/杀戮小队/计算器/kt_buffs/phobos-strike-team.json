@@ -360,13 +360,16 @@
         {
           "k": "target_near_attacker_team",
           "v": 8,
-          "keywords_any": ["VOXBREAKER"],
+          "keywords_any": [
+            "VOXBREAKER"
+          ],
           "prompt": "目标当前是否处于执行扫描的破讯兵（VOXBREAKER）8 寸内（每次射击时量距）？"
         }
       ],
       "effect": {
         "ignore_obscured": true
       },
+      "base_fallback": true,
       "variants": [
         {
           "when": [
@@ -378,7 +381,9 @@
             {
               "k": "target_near_attacker_team",
               "v": 8,
-              "keywords_any": ["VOXBREAKER"],
+              "keywords_any": [
+                "VOXBREAKER"
+              ],
               "prompt": "目标当前是否处于执行扫描的破讯兵（VOXBREAKER）8 寸内（每次射击时量距）？"
             },
             {

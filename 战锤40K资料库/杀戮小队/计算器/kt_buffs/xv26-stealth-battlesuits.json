@@ -432,10 +432,13 @@
       "when": [
         {
           "k": "friendly_within",
-          "keywords_any": ["XV26 STEALTH BATTLESUIT"],
+          "keywords_any": [
+            "XV26 STEALTH BATTLESUIT"
+          ],
           "keywords_none": [
             "DRONE"
           ],
+          "visible": true,
           "v": 6
         },
         {

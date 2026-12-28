@@ -130,6 +130,7 @@ EFFECT_KEYS_DEF = {
     "attacker_attack_worsen", "dmg_cap", "def_crit_threshold",
     "def_salvage_fail_on_two_fails",
     "counts_as_in_cover", "one_crit_as_normal",
+    "ignore_injured",  # 守方条目：其命中恶化与重创不叠加（16，总恶化恒 1）
 }
 SOURCE_TYPES = {"operative_ability", "faction_rule", "strategy_ploy",
                 "firefight_ploy", "equipment", "universal", "core", "killzone"}
@@ -603,7 +604,7 @@ class Ctx:
         self.vantage = a.vantage
         self.lower_by = a.lower_by
         self.tokens = _csv(a.tokens)
-        self.flags = set(_csv(a.flags))
+        self.flags, self.flags_false = _parse_flags(a.flags)
         self.res = parse_res(a.res)
         self.selected = {x.strip().lower() for x in _csv(a.selected)}
         self.tp = a.tp
@@ -613,7 +614,9 @@ class Ctx:
         self.cp = a.cp
         self.double = bool(a.double)
         self.legacy = bool(a.legacy)
-        self.chain = [x.strip() for x in _csv(a.chain)] if a.chain else []
+        # --chain 保持命令行顺序（不进 _csv 的 set，避免条目顺序随哈希种子漂移）
+        self.chain = [x.strip() for x in a.chain.split(",") if x.strip()] \
+            if a.chain else []
         self.no_def_t0 = bool(getattr(a, "no_def_t0", False))
         self.wounds_left = a.wounds_left
         self.share_limited = bool(getattr(a, "share_limited", False))
@@ -630,6 +633,8 @@ class Ctx:
     def flag(self, name):
         if name in self.flags:
             return True  # 显式 --flags 优先（派生开关也允许用 --flags 给出）
+        if name in self.flags_false:
+            return False  # --flags !name：显式为否（64）
         if name == "engage_order":
             return None if self.order is None else self.order == "engage"
         if name == "conceal_order":
@@ -652,6 +657,20 @@ def _csv(s):
     return {x.strip() for x in s.split(",") if x.strip()}
 
 
+def _parse_flags(s):
+    """--flags 名,名 → (真名集合, 显式为否名集合)。前缀 ! 表示显式为否（64）：
+    自定旗标/custom 谓词可被答成"否"，"条件为否时另有读法"的条目不再停在待确认。"""
+    flags, false = set(), set()
+    for x in _csv(s):
+        if x.startswith("!"):
+            nm = x[1:].strip()
+            if nm:
+                false.add(nm)
+        else:
+            flags.add(x)
+    return flags, false
+
+
 def parse_res(s):
     """--res "名=值,..." → {名: 值}"""
     out = {}
@@ -672,6 +691,9 @@ def parse_res(s):
 
 
 def parse_friendlies(s):
+    """--friendlies "关键词:寸,..." → [(标签列表, 寸)]。一段可带多个关键词表示
+    同一名友军（"ALPHA+VANGUARD:3"，41）；标签也可以是特工 id（如
+    "hunter-clade:alpha:3"，配 friendly_within.operative）。"""
     out = []
     if not s:
         return out
@@ -680,12 +702,17 @@ def parse_friendlies(s):
         if not part:
             continue
         if ":" not in part:
-            raise CalcError("--friendlies 段缺冒号：%r（应为 关键词:寸）" % part)
+            raise CalcError("--friendlies 段缺冒号：%r（应为 关键词:寸 或 "
+                            "关键词A+关键词B:寸）" % part)
         kw, v = part.rsplit(":", 1)
         try:
-            out.append((kw.strip(), float(v)))
+            inch = float(v)
         except ValueError:
             raise CalcError("--friendlies 段无法解析：%r（应为 关键词:寸）" % part)
+        labels = [x.strip() for x in kw.split("+") if x.strip()]
+        if not labels:
+            raise CalcError("--friendlies 段关键词为空：%r" % part)
+        out.append((labels, inch))
     return out
 
 
@@ -746,10 +773,11 @@ def _prompt_of(p):
     if k == "target_in_attacker_territory":
         return "目标是否在攻方领土内？"
     if k == "friendly_within":
-        kws = "、".join(p.get("keywords_any") or []) or "任意"
+        kws = "、".join(p.get("operative") or (p.get("keywords_any") or [])) or "任意"
         none_kws = "、".join(p.get("keywords_none") or [])
         tail = "；不含 %s" % none_kws if none_kws else ""
-        return "射手 %s 寸内是否有可见友军（关键词：%s%s）？" % (v, kws, tail)
+        vis = "可见友军" if p.get("visible") else "友军（按原文不要求可见）"
+        return "射手 %s 寸内是否有%s（%s%s）？" % (v, vis, kws, tail)
     if k in ("tp_min", "tp_max"):
         return "当前是第几个转折点？"
     return "条件 %s 是否成立？" % k
@@ -813,11 +841,24 @@ def _eval_one(k, v, p, ctx):
             return "unknown"
         kws = {str(x).upper() for x in (p.get("keywords_any") or [])}
         none_kws = {str(x).upper() for x in (p.get("keywords_none") or [])}
-        for kw_, inch in ctx.friendlies:
-            if none_kws and kw_.upper() in none_kws:
+        op_ids = {str(x).strip().lower() for x in (p.get("operative") or [])
+                  if str(x).strip()}
+        # 可见性按条目原文（23）：默认不要求可见，仅当条目写 "visible": true 时
+        # 才是"可见友军"条款（问句随之；可见性本身由用户按 --friendlies 供的友军保证）
+        for labels, inch in ctx.friendlies:
+            labs = {str(x).strip().upper() for x in labels}
+            lab_ids = {str(x).strip().lower() for x in labels if ":" in str(x)}
+            if none_kws and (labs & none_kws):
                 continue  # keywords_none：排除带这些关键词的友军
-            if inch <= float(v) and (not kws or kw_.upper() in kws
-                                     or kw_ in ("*", "any", "-")):
+            if inch > float(v):
+                continue
+            matched = True
+            if op_ids:
+                matched = bool(lab_ids & op_ids)  # operative：特工 id 等值命中
+            if matched and kws:
+                matched = ("*" in labs or "ANY" in labs or "-" in labs
+                           or bool(labs & kws))
+            if matched:
                 return "yes"
         return "no"
     if k == "resource":
@@ -834,7 +875,12 @@ def _eval_one(k, v, p, ctx):
     if k == "tp_max":
         return "unknown" if ctx.tp is None else ("yes" if ctx.tp <= int(v) else "no")
     if k == "custom":
-        return "yes" if (p.get("name") or "") in ctx.flags else "unknown"
+        nm = p.get("name") or ""
+        if nm in ctx.flags:
+            return "yes"
+        if nm in ctx.flags_false:  # --flags !name：显式为否（64）
+            return "no"
+        return "unknown"
     return "unknown"
 
 
@@ -869,8 +915,10 @@ def _alias_hit(entry_ids, op, team_slug):
 
 
 def _rule_base(s):
-    """规则基名："Heavy (Reposition only)"→heavy、"Lethal 5+"→lethal、'Torrent 2"'→torrent。"""
-    s = str(s).strip().lower().replace('"', "")
+    """规则基名："Heavy (Reposition only)"→heavy、"Lethal 5+"→lethal、
+    'Torrent 2"'→torrent、'Soulstrike *'/'Magnify *'/'Blaze*'→soulstrike/magnify/blaze
+    （带星号的规则串归一，缺口册 49）。"""
+    s = str(s).strip().lower().replace('"', "").replace("*", " ")
     s = re.sub(r"\([^)]*\)", "", s)
     return re.sub(r"[\d\+]+$", "", s).strip()
 
@@ -926,6 +974,46 @@ def _rule_match(entry_rule, wr_set):
     return False
 
 
+def applies_mismatch_reasons(entry, op, slug, weapon=None):
+    """--chain 严格校验用（67）：返回条目 applies 不命中的原因列表（空＝适用）。
+    与 applies_match 同一套判定，只是逐项给出中文原因。"""
+    ap = entry.get("applies") or {}
+    out = []
+    if not _alias_hit(ap.get("operative"), op, slug):
+        out.append("特工不在条目 applies.operative（%s）内"
+                   % (ap.get("operative") or "全队"))
+    kws_any = ap.get("keywords_any")
+    if kws_any:
+        kws = {str(x).upper() for x in op.get("keywords", []) or []}
+        if not any(str(x).upper() in kws for x in kws_any):
+            out.append("特工关键词不含 %s" % "、".join(str(x) for x in kws_any))
+    if entry.get("side") == "defender":
+        return out  # 守方条目 weapon_* 无意义
+    wk = ap.get("weapon_kind") or "any"
+    if weapon is not None and wk not in ("any", None) and wk != weapon.get("kind"):
+        out.append("武器类型 %s ≠ applies.weapon_kind %s" % (weapon.get("kind"), wk))
+    wsrc = ap.get("weapon_source")
+    if weapon is not None and wsrc in ("datacard", "universal") and \
+            (weapon.get("_source") or "datacard") != wsrc:
+        out.append("武器来源 ≠ applies.weapon_source %s" % wsrc)
+    names = ap.get("weapon_name_any")
+    if names and weapon is not None:
+        wn = (weapon.get("name") or {}).get("en") or ""
+        if not any(str(x).lower() in wn.lower() for x in names):
+            out.append("武器名 %s 不含 %s" % (wn, "、".join(str(x) for x in names)))
+    names_none = ap.get("weapon_name_none")
+    if names_none and weapon is not None:
+        wn = (weapon.get("name") or {}).get("en") or ""
+        if any(str(x).lower() in wn.lower() for x in names_none):
+            out.append("武器名 %s 含排除名 %s" % (wn, "、".join(str(x) for x in names_none)))
+    rules = ap.get("weapon_rule_any")
+    if rules and weapon is not None:
+        wr = {_rule_base(r) for r in (weapon.get("rules") or [])}
+        if not any(_rule_match(x, wr) for x in rules):
+            out.append("武器规则不含 %s" % "、".join(str(x) for x in rules))
+    return out
+
+
 def check_effect_keys(entry):
     """效果键越词表检查 → (未知键, 只列不算键)。"""
     eff = entry.get("effect") or {}
@@ -941,6 +1029,9 @@ def check_effect_keys(entry):
 
 def select_effect(entry, ctx):
     """第一个全真变体取代 effect；都不真用 effect；有未知＝待确认。
+    条目级 when 是所有变体的共同前提（SCHEMA）：前提未知时即使某变体全真也不得
+    短路生效（缺口册 43/T 节；修法＝P9b 复核附记最小修复版，只在变体早退处加
+    `and not any_unknown` 守卫，条目级未知不提前返回）。
     返回 (effect|None, status, 待确认提示)。"""
     when, prompts = eval_when(entry.get("when") or [], ctx)
     if when == "no":
@@ -949,7 +1040,7 @@ def select_effect(entry, ctx):
     any_unknown = when == "unknown"
     for va in entry.get("variants") or []:
         vw, vp = eval_when(va.get("when") or [], ctx)
-        if vw == "yes":
+        if vw == "yes" and not any_unknown:
             return va.get("effect") or {}, "yes", []
         if vw == "unknown":
             any_unknown = True
@@ -969,6 +1060,9 @@ class Panel:
         rules = [r for r in (weapon.get("rules") or [])
                  if _rule_base(r) not in removed_set]
         self.heavy = any(_rule_base(r) == "heavy" for r in rules)
+        # Heavy (Dash only)（68）：重型仅"冲刺以外的移动"后不可用——只冲刺过仍可射
+        self.heavy_dash_only = any(
+            re.search(r"heavy\s*\(\s*dash\s+only\s*\)", str(r), re.I) for r in rules)
         self.seek = any(_rule_base(r) == "seek" for r in rules)
         self.seek_light = any(_rule_base(r) in ("seek light", "seek light") for r in rules)
         self.unsupported = []
@@ -1046,7 +1140,7 @@ def compose_attacker(effects):
          "seek_light": False, "can_shoot_concealed": False, "removed": set(),
          "promote": False, "salvage": False, "deny_def_rerolls": False,
          "ignore_injured": False,
-         "accurate_sum": 0,
+         "accurate_sum": 0, "accurate_n": 0,
          "lethal": None, "pierce": 0, "pierce_crits": 0, "dev": 0, "accurate": 0,
          "saturate": False, "severe": False, "rending": False, "punishing": False,
          "brutal": False, "relentless": False, "ceaseless": False, "balanced": False,
@@ -1068,7 +1162,8 @@ def compose_attacker(effects):
                 if key == "lethal":
                     c["lethal"] = min(c["lethal"], xv) if c["lethal"] is not None else xv
                 elif key == "accurate":
-                    c["accurate_sum"] += xv  # 多条精准叠加（封顶 2）
+                    c["accurate_sum"] += xv  # 多条精准叠加（附录：多条可按一条精准 2）
+                    c["accurate_n"] += 1
                 else:
                     c[key] = max(c[key], xv)
             elif name in RULE_LIST_ONLY:
@@ -1099,7 +1194,10 @@ def compose_attacker(effects):
             c["deny_def_rerolls"] = True
         if eff.get("ignore_injured"):
             c["ignore_injured"] = True
-    c["accurate"] = min(c["accurate_sum"], 2)  # 多条精准按精准 2 封顶
+    # 精准（65）：附录 121-122 "If a weapon has more than one instance of Accurate x,
+    # you can treat it as one instance of Accurate 2 instead"——封顶只作用于多条实例；
+    # 单一实例按原值（单一精准 3 不得钳成 2）。回归：单条 3→3、1+1→2、2+3→2。
+    c["accurate"] = 2 if c["accurate_n"] > 1 else c["accurate_sum"]
     return c
 
 
@@ -1114,6 +1212,7 @@ def compose_defender(effects):
          "reroll_no_faces": set(), "sixes_forced_reroll": False,
          "attacker_attack_worsen": 0, "dmg_cap": None, "def_crit_threshold": None,
          "def_salvage": False, "counts_as_in_cover": None, "one_crit_as_normal": False,
+         "ignore_injured": False,
          "dmg_reduce": [], "bad_keys": []}
     for eff in effects:
         for k in eff:
@@ -1157,7 +1256,7 @@ def compose_defender(effects):
             d["sixes_forced_reroll"] = True
         if eff.get("attacker_attack_worsen"):
             d["attacker_attack_worsen"] += int(eff["attacker_attack_worsen"])
-        if eff.get("dmg_cap"):
+        if eff.get("dmg_cap") is not None:  # 0 是合法上限（"不能造伤"），不得按假值丢弃（62）
             d["dmg_cap"] = int(eff["dmg_cap"]) if d["dmg_cap"] is None \
                 else min(d["dmg_cap"], int(eff["dmg_cap"]))
         if eff.get("def_crit_threshold"):
@@ -1172,6 +1271,8 @@ def compose_defender(effects):
                 d["counts_as_in_cover"] = eff["counts_as_in_cover"]
         if eff.get("one_crit_as_normal"):
             d["one_crit_as_normal"] = True
+        if eff.get("ignore_injured"):
+            d["ignore_injured"] = True  # 本条恶化与重创不叠加（16）
         for r in eff.get("dmg_reduce") or []:
             item = {"when": r.get("when") or "any",
                     "min_dmg": int(r.get("min_dmg") or 0),
@@ -1190,7 +1291,11 @@ def merge_attacker(kw, ac):
         kw["lethal"] = min(kw["lethal"], ac["lethal"]) if kw.get("lethal") else ac["lethal"]
     for k in ("pierce", "pierce_crits", "dev"):
         kw[k] = max(kw.get(k) or 0, ac[k])
-    kw["accurate"] = max(kw.get("accurate") or 0, ac["accurate"])
+    if kw.get("accurate") and ac["accurate"]:
+        # 面板与条目各带精准＝多条实例：按附录可收成一条精准 2（取优不降单一高值）
+        kw["accurate"] = max(kw.get("accurate") or 0, ac["accurate"], 2)
+    else:
+        kw["accurate"] = max(kw.get("accurate") or 0, ac["accurate"])
     for b in ("saturate", "severe", "rending", "punishing", "brutal",
               "relentless", "ceaseless", "balanced"):
         if ac[b]:
@@ -1214,10 +1319,24 @@ def merge_attacker(kw, ac):
     return kw
 
 
-def merge_defender(kw, dc, cover_improve=None):
+def _crit_as_normal_guard(kw, active):
+    """crit_damage_as_normal 的守方取优守卫（59）：原文是"每颗暴伤骰可选改按普伤"，
+    守方不会选更差的读法——有效暴伤 = min(暴伤, 普伤)，暴伤不高于普伤时等同没开。
+    暴伤>普伤时才换（dmg_c=dmg_n、dmg_add_c=dmg_add_n）；攻方 dmg_add 二次并入后
+    由 run_engine 复核。"""
+    if active and (kw.get("dmg_c", 0) + kw.get("dmg_add_c", 0)) > \
+            (kw.get("dmg_n", 0) + kw.get("dmg_add_n", 0)):
+        kw["dmg_c"] = kw["dmg_n"]
+        kw["dmg_add_c"] = kw.get("dmg_add_n", 0)
+    return kw
+
+
+def merge_defender(kw, dc, cover_improve=None, injured_hit=False):
     """守方合成并入引擎参数。cover_improve=(多留一颗, 留成暴成) 二选一。
     counts_as_obscured 与用户 --obscured 取或；deny_attacker_rerolls 清零攻方全部重投；
-    attacker_hit_worsen 命中值加 n；crit_damage_as_normal 暴伤取普伤。"""
+    attacker_hit_worsen 命中值加 n；crit_damage_as_normal 暴伤取普伤（守方取优）。
+    injured_hit＝核心规则的"已重创命中 +1"已计入 kw（16）：守方条目带 ignore_injured
+    （"与重创不叠加"）时只补差额，总恶化恒 max(恶化, 1)。"""
     if dc["counts_as_obscured"]:
         kw["obscured"] = True
     if dc["deny_attacker_rerolls"]:
@@ -1226,10 +1345,13 @@ def merge_defender(kw, dc, cover_improve=None):
         kw["ceaseless"] = False
         kw["reroll_one"] = 0
     if dc["attacker_hit_worsen"]:
-        kw["hit"] = kw.get("hit", 3) + dc["attacker_hit_worsen"]
+        w = int(dc["attacker_hit_worsen"])
+        if dc.get("ignore_injured") and injured_hit and w > 0:
+            w -= 1  # 与重创不叠加：重创的 +1 已计入，只补差额（总恶化恒 1）
+        if w:
+            kw["hit"] = kw.get("hit", 3) + w
     if dc["crit_damage_as_normal"]:
-        kw["dmg_c"] = kw["dmg_n"]
-        kw["dmg_add_c"] = kw.get("dmg_add_n", 0)
+        _crit_as_normal_guard(kw, True)
     if dc["attacker_pierce_worsen"]:
         kw["pierce"] = max(0, (kw.get("pierce") or 0) - dc["attacker_pierce_worsen"])
         kw["pierce_crits"] = max(0, (kw.get("pierce_crits") or 0)
@@ -1295,7 +1417,7 @@ def merge_defender(kw, dc, cover_improve=None):
     return kw
 
 
-def expand_kwargs(panel_base, scen, ac, dc):
+def expand_kwargs(panel_base, scen, ac, dc, injured_hit=False):
     """合成候选引擎参数列表 [(kwargs, 说明)]。
     攻方致命一击读法冲突、守方重投冲突、掩体豁免二选一 → 多候选，由调用方择优。"""
     kw = dict(panel_base)
@@ -1314,9 +1436,10 @@ def expand_kwargs(panel_base, scen, ac, dc):
             for extra, ccrit in improves:
                 k3 = dict(k2)
                 if dc["cover_improve"]:
-                    k3 = merge_defender(k3, dc, cover_improve=(extra, ccrit))
+                    k3 = merge_defender(k3, dc, cover_improve=(extra, ccrit),
+                                        injured_hit=injured_hit)
                 else:
-                    k3 = merge_defender(k3, dc)
+                    k3 = merge_defender(k3, dc, injured_hit=injured_hit)
                 if dr:
                     k3["def_reroll"] = dr
                 if ac.get("deny_def_rerolls"):
@@ -1371,22 +1494,58 @@ def row_heavy(panel, ac):
     return panel.heavy and "heavy" not in ac["removed"]
 
 
-def legality_check(panel, ac, ctx, dc=None):
+def legality_check(panel, ac, ctx, dc=None, leg=None):
     """→ (可选性 'ok'|'blocked'|'unknown', 原因, 怎样才能打到)。
     remove_rules 含 range 时忽略武器射程；含 heavy 时忽略重型限制。
-    counts_as_in_cover：目标视为借该类地形处于掩体中（被索敌（轻型）/索敌/制高点反制）。"""
+    counts_as_in_cover：目标视为借该类地形处于掩体中（被索敌（轻型）/索敌/制高点反制）。
+    leg＝登记的守方 affects=legality 条款（39，程序按 when 形状归类消费）：
+      "deny"＝不可被选为目标类（when 含 target_in_cover/target_order=conceal）——
+        优先于索敌/制高点等一切豁免，唯 2 寸内例外；
+      "light_cover"＝不能借轻型地形作掩体类（when 含 target_cover_terrain=light）——
+        轻型掩体不算掩体（可选性层），掩体豁免照留；
+      "deny_unknown"/"light_cover_unknown"＝条件未知 [(名, 问句)]，把 ok 降为待确认。
+    无结构化条款的重定向/灵能光环类条目仍只列不算。"""
     if (ctx.range is not None and panel.range_in is not None
             and ctx.range > panel.range_in and "range" not in ac["removed"]):
         return ("blocked", "超出武器射程（射程 %s 寸，给了 %g 寸）" % (panel.range_in, ctx.range),
                 "贴近到射程内")
     if row_heavy(panel, ac) and ctx.flag("moved") is True:
-        return ("blocked", "本次激活移动过，不能用这把武器（重型）",
-                "本激活不移动再射击，或用去掉重型的强化")
+        if not panel.heavy_dash_only:
+            return ("blocked", "本次激活移动过，不能用这把武器（重型）",
+                    "本激活不移动再射击，或用去掉重型的强化")
+        if ctx.flag("dashed") is True:
+            pass  # Heavy (Dash only)：只冲刺过的移动仍可射（68）
+        elif ctx.flag("dashed") is None:
+            return ("unknown",
+                    "武器为重型（仅冲刺）：本激活移动过；若该移动只是冲刺则仍可用",
+                    "确认本次激活是否只冲刺过（--flags dashed；冲锋/重新部署/撤退"
+                    "等冲刺以外的移动则不可用）")
+        else:
+            return ("blocked",
+                    "本次激活执行过冲刺以外的移动，不能用这把武器（重型仅冲刺）",
+                    "本激活只冲刺（或不移动）再射击，或用去掉重型的强化")
     conceal = ctx.flag("conceal_order")
     ic = ctx.in_cover()
     caic = (dc or {}).get("counts_as_in_cover") if dc else None
     eff_cover = bool(ic) or caic is not None
     eff_terrain = ctx.cover if ic else caic
+    lc = leg or {}
+    leg_note = ""
+    # （一）"不能借轻型地形作掩体"类（39，如 粗野/武器哨卫/噩梦巨物）：
+    # 轻型掩体不再算掩体（可选性层）→ 可选；引擎层掩体豁免照留（不剥）
+    if conceal is True and eff_cover and lc.get("light_cover") \
+            and eff_terrain == "light":
+        eff_cover = False
+        eff_terrain = None
+        leg_note = "因〈%s〉可选：其原文为不能借轻型地形作掩体（掩体豁免照留）" \
+            % "、".join(lc["light_cover"])
+    # （二）"不可被选为目标"类（39，如 SHIFTY/隐蔽协议/暗影铭文）：条款 when 已含
+    # 隐蔽/掩体前提（进入本桶即成立），优先于索敌/制高点等一切豁免，唯 2 寸内例外
+    if lc.get("deny") and not (ctx.within is not None and ctx.within <= 2):
+        return ("blocked",
+                "因〈%s〉不可选：隐蔽命令且在掩体中＝不可选（优先于索敌/制高点等，"
+                "唯 2 寸内例外）" % "、".join(lc["deny"]),
+                "贴近至其 2 寸内；或让其转交战命令/离开掩体")
     seek_any = bool(ac["seek"]) or panel.seek
     seek_light_any = bool(ac["seek_light"]) or panel.seek_light
     if conceal is True and eff_cover:
@@ -1399,13 +1558,27 @@ def legality_check(panel, ac, ctx, dc=None):
                    "索敌（轻型）（仅轻型地形）；或攻方在制高点且目标低 2 寸以上"
                    "（仅轻型地形）；或贴近至 2 寸内")
             return "blocked", "目标是隐蔽命令且视为在掩体中＝不可选", how
-        return "ok", "", ""
+        return _leg_unknown_downgrade(lc, "ok", leg_note)
     if conceal is None or eff_cover is None:
         return ("unknown",
                 "目标命令或掩体情况未知；若目标为隐蔽命令且在掩体中则不可选",
                 "确认 --order 与 --cover；例外：索敌／索敌（轻型）（仅轻型）、"
                 "制高点低 2 寸以上（仅轻型）、2 寸内、去隐蔽类强化")
-    return "ok", "", ""
+    return _leg_unknown_downgrade(lc, "ok", leg_note)
+
+
+def _leg_unknown_downgrade(lc, status, why):
+    """登记合法性条款条件未知时把"可选"降为待确认（39：未知→待确认）；
+    已不可选的结果不受影响（未知条款不会比已判不可选更严）。"""
+    unk = list(lc.get("deny_unknown") or []) + list(lc.get("light_cover_unknown") or [])
+    if not unk or status != "ok":
+        return status, why, ""
+    names = "、".join(nm for nm, _q in unk)
+    qs = "；".join(q for _nm, q in unk if q)
+    return ("unknown",
+            "合法性条款〈%s〉条件未知：若成立则改变可选性（deny 类→不可选，"
+            "不借轻型掩体类→可选）%s" % (names, ("；问：" + qs) if qs else ""),
+            qs)
 
 
 # ==========================================================================
@@ -1511,8 +1684,14 @@ def eff_effect(e, ctx):
 
 
 def gather(files, ctx):
-    """applies 过滤 → when 求值 → 分桶。"""
+    """applies 过滤 → when 求值 → 分桶。
+    守方 affects=legality 条目按 when 形状归类（39）：when 含
+    target_cover_terrain=light → "不能借轻型地形作掩体"（可选类）；
+    含 target_in_cover/target_order=conceal → "不可被选为目标"类；
+    其余（重定向/灵能光环等）仍只列不算。when 求值：全真→消费，
+    有未知→进 unknown 桶（可选性降为待确认），全假→丢弃。"""
     atk, dfn, atk_pend, def_pend, uncomputed = [], [], [], [], []
+    leg = {"deny": [], "light_cover": [], "deny_unknown": [], "light_cover_unknown": []}
     by_id = {}
     for _f, e in iter_entries(files):
         if e.get("id"):
@@ -1543,6 +1722,23 @@ def gather(files, ctx):
         if isinstance(ch, dict) and ch.get("name") and \
                 ch["name"].strip().lower() not in ctx.selected:
             continue  # 由 choice_pending 阶段统一处理
+        if e.get("affects") == "legality" and side == "defender" and e.get("when"):
+            preds = e.get("when") or []
+            is_light_cover = any(pp.get("k") == "target_cover_terrain"
+                                 and pp.get("v") == "light" for pp in preds)
+            is_deny = any(pp.get("k") == "target_in_cover"
+                          or (pp.get("k") == "target_order" and pp.get("v") == "conceal")
+                          for pp in preds)
+            if is_light_cover or is_deny:
+                st_l, prompts_l = eval_when(preds, ctx)
+                if st_l == "no":
+                    continue
+                fam = "light_cover" if is_light_cover else "deny"
+                if st_l == "yes":
+                    leg[fam].append(e)  # 已被合法性层消费，不再进"适用但未算"
+                else:
+                    leg[fam + "_unknown"].append((e, prompts_l))
+                continue
         if e.get("affects") != "shooting":
             st, prompts = eval_when(e.get("when") or [], ctx)
             if st == "no":
@@ -1617,6 +1813,9 @@ def gather(files, ctx):
     def_pend.sort(key=key)
     return {"atk": atk, "def": dfn, "atk_pend": atk_pend, "def_pend": def_pend,
             "choice_pend": choice_pend,
+            "leg_deny": leg["deny"], "leg_light_cover": leg["light_cover"],
+            "leg_deny_unknown": leg["deny_unknown"],
+            "leg_light_cover_unknown": leg["light_cover_unknown"],
             "uncomputed": uncomputed, "by_id": by_id}
 
 
@@ -1829,6 +2028,8 @@ def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=No
     ac_all = compose_attacker([eff_effect(e, ctx) for e in atk_e])
     dc_all = compose_defender([eff_effect(e, ctx) for e in def_e])
     base = apply_injured(panel.base_kwargs(), ctx, ac_all)
+    injured_hit = bool(ctx is not None and ctx.flag("injured") is True
+                       and not ac_all.get("ignore_injured"))
     scen = scenario_kwargs(ctx)
     dropped_all = []
     results = []
@@ -1845,17 +2046,22 @@ def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=No
                                     if entry_duration(e, share) == "both"])
         dc_long = compose_defender([eff_effect(e, ctx) for e in def_e
                                     if entry_duration(e, share) == "both"])
-        variants = expand_kwargs(base, scen, ac_long, dc_long)
+        variants = expand_kwargs(base, scen, ac_long, dc_long,
+                                 injured_hit=injured_hit)
+        crit_norm_active = bool(dc_long["crit_damage_as_normal"])
         for kw, note in variants:
             kw, dropped = _engine_filter(dict(kw))
             dropped_all += dropped
             d00 = eng.shoot_dist(**kw)
-            kw_a, dr1 = _engine_filter(merge_attacker(dict(kw), a_short))
+            kw_a, dr1 = _engine_filter(_crit_as_normal_guard(
+                merge_attacker(dict(kw), a_short), crit_norm_active))
             d10 = eng.shoot_dist(**kw_a)
-            kw_d, dr2 = _engine_filter(merge_defender(dict(kw), d_short))
+            kw_d, dr2 = _engine_filter(merge_defender(dict(kw), d_short,
+                                                      injured_hit=injured_hit))
             d01 = eng.shoot_dist(**kw_d)
-            kw_ad, dr3 = _engine_filter(merge_defender(merge_attacker(dict(kw), a_short),
-                                                       d_short))
+            kw_ad, dr3 = _engine_filter(_crit_as_normal_guard(
+                merge_defender(merge_attacker(dict(kw), a_short), d_short,
+                               injured_hit=injured_hit), crit_norm_active))
             d11 = eng.shoot_dist(**kw_ad)
             dropped_all += dr1 + dr2 + dr3
             for seq in ([d11, d00], [d10, d01], [d01, d10], [d00, d11]):
@@ -1864,7 +2070,8 @@ def run_engine(panel, ctx, entries, shots, direction="attacker", base_entries=No
                 results.append((kill, edmg, kw, note, raw))
         placed = True
     else:
-        variants = expand_kwargs(base, scen, ac_all, dc_all)
+        variants = expand_kwargs(base, scen, ac_all, dc_all,
+                                 injured_hit=injured_hit)
         for kw, note in variants:
             kw, dropped = _engine_filter(dict(kw))
             dropped_all += dropped
@@ -2003,8 +2210,8 @@ def run_engine_legacy(panel, ctx, entries, shots, direction, old, base_entries=N
 
 
 def row_of(label, entries, panel, ctx, ac, dc, shots, old=None, base_kill=None,
-           direction="attacker", base_entries=None):
-    leg, why, how = legality_check(panel, ac, ctx, dc)
+           direction="attacker", base_entries=None, leg=None):
+    leg_st, why, how = legality_check(panel, ac, ctx, dc, leg=leg)
     cost_toks = []
     for x in (entry_cost(e) for e in entries):
         if x and x != "—":
@@ -2017,9 +2224,9 @@ def row_of(label, entries, panel, ctx, ac, dc, shots, old=None, base_kill=None,
     row = {"label": label, "buffs": [entry_label(e) for e in entries],
            "cost": cost,
            "prereq": "；".join(dict.fromkeys(prereq_all)),
-           "legality": leg, "legality_why": why, "legality_how": how,
+           "legality": leg_st, "legality_why": why, "legality_how": how,
            "kill": None, "edmg": None, "raw_edmg": None, "delta": None, "note": ""}
-    if leg == "blocked":
+    if leg_st == "blocked":
         return row
     if old is not None:
         kill, edmg, raw, missing = run_engine_legacy(panel, ctx, entries, shots,
@@ -2032,10 +2239,51 @@ def row_of(label, entries, panel, ctx, ac, dc, shots, old=None, base_kill=None,
                                            base_entries=base_entries)
         if note:
             row["note"] = note
+    if leg_st == "ok" and why:
+        row["note"] = (row["note"] + "；" if row["note"] else "") + why
+    elif leg_st == "unknown" and ("合法性条款" in why):
+        row["note"] = (row["note"] + "；" if row["note"] else "") + \
+            "合法性待确认：%s" % why
     row["kill"], row["edmg"], row["raw_edmg"] = kill, edmg, raw
     if base_kill is not None and kill is not None:
         row["delta"] = kill - base_kill
     return row
+
+
+def _leg_ctx_of(buckets):
+    """gather 的合法性桶 → legality_check 的 leg 参数（39）。"""
+    return {
+        "deny": [entry_label(e) for e in buckets.get("leg_deny") or []],
+        "light_cover": [entry_label(e) for e in buckets.get("leg_light_cover") or []],
+        "deny_unknown": [(entry_label(e), "；".join(merge_prompts(sorted(set(p or [])))))
+                         for e, p in buckets.get("leg_deny_unknown") or []],
+        "light_cover_unknown": [(entry_label(e), "；".join(merge_prompts(sorted(set(p or [])))))
+                                for e, p in buckets.get("leg_light_cover_unknown") or []],
+    }
+
+
+def _leg_hdr_text(leg_ctx):
+    """表头一句话：本次可选性受哪些登记合法性条款影响（39）。"""
+    parts = []
+    if leg_ctx.get("deny"):
+        parts.append("因〈%s〉不可选（隐蔽+掩体，优先于索敌/制高点，唯 2 寸内例外）"
+                     % "、".join(leg_ctx["deny"]))
+    if leg_ctx.get("light_cover"):
+        parts.append("因〈%s〉可选（不借轻型地形作掩体，掩体豁免照留）"
+                     % "、".join(leg_ctx["light_cover"]))
+    for nm, _q in leg_ctx.get("deny_unknown") or []:
+        parts.append("〈%s〉条件未知（若成立则不可选）" % nm)
+    for nm, _q in leg_ctx.get("light_cover_unknown") or []:
+        parts.append("〈%s〉条件未知（若成立则可选）" % nm)
+    return "；".join(parts)
+
+
+def _chain_effect(e, ctx):
+    """--chain 的效果选择（67）：条目级 when 视为"用户点名即成立"，不再拦注入；
+    变体选择仍按战况求值（第一个全真变体，未知回退基效果）。"""
+    e2 = dict(e)
+    e2["when"] = []
+    return eff_effect(e2, ctx)
 
 
 def compute_table(ctx, files, old=None):
@@ -2043,6 +2291,7 @@ def compute_table(ctx, files, old=None):
     panel = parse_panel(ctx.weapon, ctx.def_op)
     buckets = gather(files, ctx)
     ctx.by_id = buckets["by_id"]
+    leg_ctx = _leg_ctx_of(buckets)
     hp = int(ctx.def_op.get("wounds") or 0)
     if hp <= 0:
         raise CalcError("守方特工血量缺失")
@@ -2067,16 +2316,16 @@ def compute_table(ctx, files, old=None):
     ac_bare = compose_attacker([])
     dc_bare = compose_defender([])
 
-    rows = [row_of("裸面板", [], panel, ctx, ac_bare, dc_bare, shots, old)]
+    rows = [row_of("裸面板", [], panel, ctx, ac_bare, dc_bare, shots, old, leg=leg_ctx)]
     res_row = row_of("常驻", atk_t0 + def_t0, panel, ctx, ac_t0, dc_t0, shots, old,
-                     base_entries=atk_t0 + def_t0)
+                     base_entries=atk_t0 + def_t0, leg=leg_ctx)
     rows.append(res_row)
     base_kill = res_row["kill"]
     for e in atk_opt:
         ac = compose_attacker([eff_effect(x, ctx) for x in atk_t0] + [eff_effect(e, ctx)])
         rows.append(row_of(e.get("tier") or "?", [e], panel, ctx, ac, dc_t0, shots,
                            old, base_kill=base_kill,
-                           base_entries=atk_t0 + def_t0))
+                           base_entries=atk_t0 + def_t0, leg=leg_ctx))
     chain = list(atk_opt)
     for e in atk_opt:
         s = e.get("setup")
@@ -2090,26 +2339,26 @@ def compute_table(ctx, files, old=None):
         ac_all = compose_attacker([eff_effect(x, ctx) for x in atk_t0 + chain])
         rows.append(row_of("全部可叠加", chain, panel, ctx, ac_all, dc_t0, shots,
                            old, base_kill=base_kill,
-                           base_entries=atk_t0 + def_t0))
+                           base_entries=atk_t0 + def_t0, leg=leg_ctx))
     def_rows = []
     for e in def_opt:
         dc2 = compose_defender([eff_effect(x, ctx) for x in def_t0] + [eff_effect(e, ctx)])
         def_rows.append(row_of("守方＋" + (e.get("tier") or "?"), [e], panel, ctx,
                                ac_t0, dc2, shots, old, base_kill=base_kill,
                                direction="defender",
-                               base_entries=atk_t0 + def_t0))
+                               base_entries=atk_t0 + def_t0, leg=leg_ctx))
     pend = []
     for e, prompts in buckets["atk_pend"]:
         ac = compose_attacker([eff_effect(x, ctx) for x in atk_t0] + [eff_effect(e, ctx)])
         r = row_of(e.get("tier") or "?", [e], panel, ctx, ac, dc_t0, shots, old,
-                   base_kill=base_kill)
+                   base_kill=base_kill, leg=leg_ctx)
         r["prompts"] = prompts
         pend.append(r)
     for e, prompts in buckets["def_pend"]:
         dc2 = compose_defender([eff_effect(x, ctx) for x in def_t0] + [eff_effect(e, ctx)])
         r = row_of("守方＋" + (e.get("tier") or "?"), [e], panel, ctx, ac_t0, dc2,
                    shots, old, base_kill=base_kill, direction="defender",
-                   base_entries=atk_t0 + def_t0)
+                   base_entries=atk_t0 + def_t0, leg=leg_ctx)
         r["prompts"] = prompts
         r["assume"] = True
         pend.append(r)
@@ -2120,13 +2369,13 @@ def compute_table(ctx, files, old=None):
                                    [eff_effect(e, ctx)])
             r = row_of(e.get("tier") or "?", [e], panel, ctx, ac2, dc_t0, shots,
                        old, base_kill=base_kill,
-                       base_entries=atk_t0 + def_t0)
+                       base_entries=atk_t0 + def_t0, leg=leg_ctx)
         else:
             dc2 = compose_defender([eff_effect(x, ctx) for x in def_t0] +
                                    [eff_effect(e, ctx)])
             r = row_of("守方＋" + (e.get("tier") or "?"), [e], panel, ctx, ac_t0,
                        dc2, shots, old, base_kill=base_kill, direction="defender",
-                       base_entries=atk_t0 + def_t0)
+                       base_entries=atk_t0 + def_t0, leg=leg_ctx)
         r["prompts"] = [cp_["prompt"]]
         r["assume"] = True
         pend.append(r)
@@ -2186,12 +2435,13 @@ def compute_table(ctx, files, old=None):
                 dc3 = compose_defender([eff_effect(x, ctx) for x in def_t0] +
                                        [eff_effect(e2, ctx)])
                 r2 = row_of("待确认", [e2], panel, ctx, ac_t0, dc3, shots, old,
-                            direction="defender", base_entries=atk_t0 + def_t0)
+                            direction="defender", base_entries=atk_t0 + def_t0,
+                            leg=leg_ctx)
             else:
                 ac3 = compose_attacker([eff_effect(x, ctx) for x in atk_t0] +
                                        [eff_effect(e2, ctx)])
                 r2 = row_of(e_.get("tier") or "?", [e2], panel, ctx, ac3, dc_t0,
-                            shots, old, base_entries=atk_t0 + def_t0)
+                            shots, old, base_entries=atk_t0 + def_t0, leg=leg_ctx)
             tiers.append({"label": label, "kill": r2["kill"], "edmg": r2["edmg"]})
         return tiers
 
@@ -2236,17 +2486,23 @@ def compute_table(ctx, files, old=None):
         kw = apply_injured(dict(panel.base_kwargs()), ctx, ac_t0)
         kw.update(alt)
         merge_attacker(kw, ac_t0)
-        kw = merge_defender(kw, dc_t0)
+        kw = merge_defender(kw, dc_t0,
+                            injured_hit=bool(ctx.flag("injured") is True
+                                             and not ac_t0.get("ignore_injured")))
         dist = eng.shoot_dist(**kw)
         kill, edmg, _h = eng.volley([dist] * shots, ctx.hp)
         scen_alt.append({"prompt": prompt, "kill": kill, "edmg": edmg})
 
+    # "只列不算"汇总（66）：聚合所有已生效档位（不只 T0 常驻）
+    ac_eff = compose_attacker([eff_effect(e, ctx) for e in buckets["atk"]])
     res = {"panel": panel, "rows": rows, "def_rows": def_rows, "pending": pend,
             "scen_alt": scen_alt,
-            "list_only": sorted(set(ac_t0["list_only"])),
+            "list_only": sorted(set(ac_t0["list_only"] + ac_eff["list_only"])),
+            "legality_hdr": _leg_hdr_text(leg_ctx),
             "uncomputed": [{"id": e.get("id"), "name": entry_label(e),
                             "side": e.get("side"), "tier": e.get("tier"),
                             "affects": e.get("affects"),
+                            "cost": entry_cost(e),
                             "tag": tag, "prompt": (prompts or [""])[0]}
                            for e, tag, prompts in buckets["uncomputed"]],
             "cp_short": [entry_label(e) for e in cp_short],
@@ -2282,20 +2538,43 @@ def compute_table(ctx, files, old=None):
         if miss:
             raise CalcError("--chain 找不到条目 id：%s（用登记表里的完整 id）"
                             % "、".join(miss))
+        # applies 严格校验（67）：特工/武器不匹配报错并列原因；when 不拦（点名即成立）
+        mismatch = []
+        for e_ in named:
+            side_ = e_.get("side")
+            op_, slug_ = (ctx.atk_op, ctx.atk_team[0]) if side_ == "attacker" \
+                else (ctx.def_op, ctx.def_team[0])
+            rs = applies_mismatch_reasons(e_, op_, slug_,
+                                          ctx.weapon if side_ == "attacker" else None)
+            if rs:
+                mismatch.append("%s：%s" % (e_.get("id") or "?", "；".join(rs)))
+        if mismatch:
+            raise CalcError("--chain 条目不适用于当前特工/武器：%s" % "；".join(mismatch))
+        unverified = []
+        for e_ in named:
+            st_w, prompts_w = eval_when(e_.get("when") or [], ctx)
+            if st_w != "yes":
+                unverified.extend(prompts_w or
+                                  [_prompt_of(p) for p in (e_.get("when") or [])])
         def_base = [] if ctx.no_def_t0 else list(def_t0)
         chain_entries = named + [e for e in def_base if e not in named]
-        bare_row = row_of("裸面板", [], panel, ctx, ac_bare, dc_bare, shots, old)
-        ac_chain = compose_attacker([eff_effect(e, ctx) for e in named])
-        dc_chain = compose_defender([eff_effect(e, ctx) for e in chain_entries
+        bare_row = row_of("裸面板", [], panel, ctx, ac_bare, dc_bare, shots, old,
+                          leg=leg_ctx)
+        ac_chain = compose_attacker([_chain_effect(e, ctx) for e in named])
+        dc_chain = compose_defender([_chain_effect(e, ctx) for e in chain_entries
                                      if e.get("side") == "defender"])
         chain_row = row_of("链", named, panel, ctx, ac_chain, dc_chain, shots, old,
-                           base_kill=bare_row["kill"], base_entries=chain_entries)
+                           base_kill=bare_row["kill"], base_entries=chain_entries,
+                           leg=leg_ctx)
         if def_base:
             chain_row["note"] = (chain_row["note"] + "；" if chain_row["note"] else "") + \
                 "含守方常驻（T0）"
+        if unverified:
+            chain_row["note"] = (chain_row["note"] + "；" if chain_row["note"] else "") + \
+                "链行未校验的条件（按已成立算）：%s" % "；".join(dict.fromkeys(unverified))
         res["rows"] = [bare_row, chain_row]
         res["def_rows"] = []
-
+        res["list_only"] = sorted(set(res["list_only"] + ac_chain["list_only"]))
 
     if ctx.chain:
         res["rows"] = [bare_row, chain_row]
@@ -2334,7 +2613,8 @@ def context_desc(ctx):
     if ctx.territory is not None:
         bits.append("攻方领土=%s" % ("是" if ctx.territory else "否"))
     if ctx.friendlies:
-        bits.append("友军=%s" % "、".join("%s:%g寸" % (k, v) for k, v in ctx.friendlies))
+        bits.append("友军=%s" % "、".join("%s:%g寸" % ("+".join(k), v)
+                                          for k, v in ctx.friendlies))
     if ctx.cp is not None:
         bits.append("CP=%d" % ctx.cp)
     if not bits:
@@ -2394,6 +2674,8 @@ def render_table(ctx, res, files, quote=False):
         eng_txt, data_date(ctx, files),
         "双射" if res["shots"] == 2 else "单射", res["hp"])
     out += wrap_cn(hdr1) + wrap_cn(hdr2) + wrap_cn(hdr3)
+    if res.get("legality_hdr"):
+        out += wrap_cn("可选性条款：%s" % res["legality_hdr"])
     reg = res.get("reg_shots") or 1
     if res.get("shots_pending"):
         out += wrap_cn("射击次数条件待确认：%s（按单射计算；加 --double 可强制双射）"
@@ -2515,6 +2797,8 @@ def render_table(ctx, res, files, quote=False):
             reason = AFFECTS_ZH.get(u.get("affects"))
             if reason:
                 bits.append(reason)
+            if u.get("cost") and u["cost"] != "—":  # 42：非数值条目也显示 CP/AP 代价
+                bits.append("代价：%s" % u["cost"])
             if u["tag"]:
                 bits.append(u["tag"])
             if u["prompt"]:
@@ -2811,6 +3095,9 @@ def validate_buff_file(path):
         if e.get("affects") == "shooting" and not eff and \
                 not any(isinstance(va, dict) and va.get("effect") for va in variants):
             errs.append("%s：affects=shooting 但 effect 与变体 effect 全空" % eid)
+        if variants and eff and not e.get("base_fallback"):
+            errs.append("%s：variants 与非空基 effect 并存，需显式 \"base_fallback\": true "
+                        "确认\"变体皆不真→回退基效果\"语义（56）" % eid)
         side = e.get("side")
         for src_eff in ([eff] if eff else []) + \
                 [va.get("effect") or {} for va in variants if isinstance(va, dict)]:
@@ -2907,6 +3194,19 @@ def validate_all(extra=()):
 # 主流程
 # ==========================================================================
 
+def check_withdrawn(op, role):
+    """已撤卡特工（57）：数据集 operative 级 "withdrawn": true → 拒绝计算并提示。
+    可带 "withdrawn_note" 说明原因。兼容 kt-override/1 覆盖层的字符串值：
+    布尔 True 与字符串 "true"/"1" 算已撤卡；"false"/""/None 不算。"""
+    w = op.get("withdrawn")
+    hit = w is True or (isinstance(w, str) and
+                        w.strip().lower() in ("true", "1", "yes", "是"))
+    if hit:
+        note = op.get("withdrawn_note") or "官方本版无该特工数据卡（已撤卡）"
+        raise CalcError("%s 特工 %s 已撤卡，拒绝计算：%s"
+                        % (role, op.get("id") or "?", note))
+
+
 def resolve_context(ctx, resolv):
     if not ctx.atk_q:
         raise CalcError("缺 --atk（攻方 队:特工，如 kas:gunner）")
@@ -2927,6 +3227,9 @@ def resolve_context(ctx, resolv):
     dop = resolv.resolve_op(dteam, o) if o else dteam["operatives"][0]
     ctx.atk_team, ctx.def_team = (aslug, ateam), (dslug, dteam)
     ctx.atk_op, ctx.def_op = aop, dop
+    check_withdrawn(aop, "--atk")
+    if o and not ctx.all_targets:
+        check_withdrawn(dop, "--def")  # --all-targets 逐行算，撤卡行由行级跳过提示
     if ctx.wpn_q:
         ctx.weapon = resolv.resolve_weapon(aop, ctx.wpn_q)
     else:
@@ -2995,11 +3298,15 @@ def build_arg_parser():
     ap.add_argument("--tokens", help="目标指示物，逗号分隔，如 scanned")
     ap.add_argument("--res", help='资源值 "名=值,..."，如 "command_points=2,hate=0"')
     ap.add_argument("--selected", help="已战前选派的条目 choice.name，逗号分隔")
-    ap.add_argument("--flags", help="标准战况开关名，逗号分隔（charged,moved,…）")
+    ap.add_argument("--flags", help="标准战况开关名，逗号分隔（charged,moved,…）；"
+                                    "前缀 ! 表示显式为否（--flags !xxx）")
     ap.add_argument("--tp", type=int, help="当前转折点编号")
     ap.add_argument("--territory", nargs="?", const="true", default=None,
                     help="目标在攻方领土内（可跟 true/false）")
-    ap.add_argument("--friendlies", help='可见友军 "关键词:寸,..."，如 "LEADER:3,any:2"')
+    ap.add_argument("--friendlies",
+                    help='友军 "关键词:寸,..."，如 "LEADER:3,any:2"；一段可带多个'
+                         '关键词表同一名友军（"ALPHA+VANGUARD:3"），或特工 id；'
+                         '是否要求可见按条目原文（多数不要求）')
     ap.add_argument("--killzone", choices=("armageddon", "volkus"), help="当前杀伤区")
     ap.add_argument("--cp", type=int, help="可用 CP")
     ap.add_argument("--double", action="store_true", help="算双射（同武器两枪 volley）")
@@ -3178,16 +3485,16 @@ def run_selftest():
     _eff, st, pr_fn = select_effect(e_fn, ctx)
     ok(st == "unknown" and "不含 GROT" in (pr_fn or [""])[0],
        "friendly_within 未提供 → 待确认，问句带排除说明")
-    ctx.friendlies = [("NOBZ MOB", 3)]
+    ctx.friendlies = [(["NOBZ MOB"], 3)]
     _eff, st, _p = select_effect(e_fn, ctx)
     ok(st == "yes", "friendly_within 命中（6 寸内 NOBZ MOB）")
-    ctx.friendlies = [("GROT", 3)]
+    ctx.friendlies = [(["GROT"], 3)]
     _eff, st, _p = select_effect(e_fn, ctx)
     ok(st == "no", "keywords_none 排除 GROT → 不适用")
-    ctx.friendlies = [("GROT", 3), ("NOBZ MOB", 8)]
+    ctx.friendlies = [(["GROT"], 3), (["NOBZ MOB"], 8)]
     _eff, st, _p = select_effect(e_fn, ctx)
     ok(st == "no", "范围内只剩被排除的友军 → 不适用")
-    ctx.friendlies = [("GROT", 3), ("NOBZ MOB", 5)]
+    ctx.friendlies = [(["GROT"], 3), (["NOBZ MOB"], 5)]
     _eff, st, _p = select_effect(e_fn, ctx)
     ok(st == "yes", "被排除友军在场但另一友军命中 → 适用")
     ctx.friendlies = []
@@ -3274,10 +3581,15 @@ def run_selftest():
     kwh = merge_defender(dict(panel.base_kwargs()),
                          compose_defender([{"attacker_hit_worsen": 1}]))
     ok(kwh.get("hit") == 4, "attacker_hit_worsen:1 → 命中值 3+ 变 4+")
-    # 增补② crit_damage_as_normal 暴伤取普伤
+    # 增补② crit_damage_as_normal（59）：守方取优＝有效暴伤 min(暴伤, 普伤)
     kwc = merge_defender(dict(panel.base_kwargs()),
                          compose_defender([{"crit_damage_as_normal": True}]))
-    ok(kwc.get("dmg_c") == kwc.get("dmg_n") == 6, "crit_damage_as_normal → 暴伤取普伤")
+    ok(kwc.get("dmg_c") == 3 and kwc.get("dmg_n") == 6,
+       "crit_damage_as_normal 守方取优：熔枪 6/3 暴伤<普伤 → 等同没开（不反向抬高）")
+    kw6 = merge_defender(dict(panel.base_kwargs(), dmg_n=3, dmg_c=4),
+                         compose_defender([{"crit_damage_as_normal": True}]))
+    ok(kw6.get("dmg_c") == 3 and kw6.get("dmg_n") == 3,
+       "crit_damage_as_normal：暴伤>普伤（3/4）→ 暴伤取普伤")
     # 增补② ignore_pierce / attacker_pierce_worsen（新）
     kwi = merge_defender(dict(panel.base_kwargs()),
                          compose_defender([{"ignore_pierce": True}]))
@@ -3849,8 +4161,13 @@ def run_selftest():
     c_v2 = _fixture_ctx(flags="on_vantage")
     c_v2.by_id = fentries
     eff_v2, st, _p = select_effect(e_vo, c_v2)
-    ok(st == "yes" and eff_v2.get("add_rules") == ["relentless"],
-       "第一个变体条件不满足时取第二个")
+    ok(st == "unknown",
+       "第一变体未知 → 整条待确认（不静默取其后的变体；select_effect 修复后语义）")
+    c_v3 = _fixture_ctx(flags="on_vantage", lower_by="0")
+    c_v3.by_id = fentries
+    eff_v3, st, _p = select_effect(e_vo, c_v3)
+    ok(st == "yes" and eff_v3.get("add_rules") == ["relentless"],
+       "第一变体条件为假时取第二个（修复后仍成立）")
 
     # validate：变体重叠提醒 + duration/choice/weapon_applies 词表检查
     warns_att = validate_buff_file(FIX_ATK)[1]
@@ -4082,6 +4399,301 @@ def run_selftest():
                              "所需资源是否至少 2？"])
     ok(merged2 == ["该特工的储罐至少是半满吗？（空罐则本条不适用）"],
        "条目有 prompt 时不再出现通用措辞（⑦）")
+
+    # ---- 18. 程序修复批次（2026-12-28，缺口册 1/2/3/4/5/6/7/8/9/10/11/12/13/14/15） ----
+    # （1）select_effect 变体短路守卫（P9b 最小修复版）
+    e_sg = fentries["fx:lotd-shortcut-guard"]
+    c_sg = _fixture_ctx(flags="moved")
+    c_sg.by_id = fentries
+    _e, st_sg, pr_sg = select_effect(e_sg, c_sg)
+    ok(st_sg == "unknown" and pr_sg,
+       "修1：条目级 when 未知时变体全真也不得短路（进待确认，前提问句保留）")
+    c_sg.res = {"fx_res": 1}
+    _e, st_sg2, _pr = select_effect(e_sg, c_sg)
+    ok(st_sg2 == "yes", "修1：前提已知＋变体全真 → 正常生效")
+    # 真实条目回归：core:vantage-accurate 无 --vantage 时不得静默注入（P9 〇节复现）
+    files_real = load_buffs(atk_slug="kasrkin", def_slug="goremonger")
+    for _f, e_va in iter_entries(files_real):
+        if e_va.get("id") == "core:vantage-accurate":
+            c_va = _fixture_ctx(atk="kas:gunner", wpn="meltagun",
+                                dfn="gm:aspirant", lower_by="4")
+            c_va.by_id = {e["id"]: e for _f2, e in iter_entries(files_real)}
+            _e, st_va, pr_va = select_effect(e_va, c_va)
+            ok(st_va == "unknown" and any("制高点" in q for q in pr_va),
+               "修1：core:vantage-accurate 低4寸≠在制高点（不再静默注入精准 2）")
+            break
+
+    # （2）crit_damage_as_normal 守方取优（端到端：熔枪 6/3 行 == 未换伤）
+    rows_cn = [r for r in res21["def_rows"] if r["buffs"] == ["FX Crit As Normal"]]
+    d_cn = eng.shoot_dist(**BASEK)
+    ok(rows_cn and abs(rows_cn[0]["kill"] - eng.volley([d_cn], 14)[0]) <= TOL,
+       "修2：crit_damage_as_normal 行（熔枪 6/3）== 未换伤（守方取优等同没开）")
+
+    # （3）dmg_cap 0（端到端：杀率与期望伤为 0）
+    c_cap0 = _fixture_ctx(cover="none")
+    c_cap0.by_id = fentries
+    res_cap0 = compute_table(c_cap0, files)
+    rows_cap0 = [r for r in res_cap0["def_rows"] if r["buffs"] == ["FX 不能造伤"]]
+    ok(rows_cap0 and rows_cap0[0]["kill"] == 0.0 and
+       abs(rows_cap0[0]["edmg"] if rows_cap0[0]["edmg"] is not None
+           else 1.0) <= 1e-12,
+       "修3：dmg_cap 0 → 杀率/期望伤为 0（不被 falsy 丢弃）")
+
+    # （4）合法性层消费登记 legality 条目
+    leg_d = {"deny": ["FX 隐蔽不可选"]}
+    leg_l = {"light_cover": ["FX 不借轻型掩体"]}
+    leg_u = {"deny_unknown": [("FX Deny Target", "条款是否生效？")]}
+    c_lg = _fixture_ctx(order="conceal", cover="light")
+    c_lg.by_id = fentries
+    st_d, why_d, _h = legality_check(panel, compose_attacker([{"seek_light": True}]),
+                                     c_lg, None, leg=leg_d)
+    ok(st_d == "blocked" and "FX 隐蔽不可选" in why_d,
+       "修4：deny 条款压过索敌（轻型）等豁免（唯 2 寸内例外）")
+    st_l, why_l, _h2 = legality_check(panel, compose_attacker([]), c_lg, None,
+                                      leg=leg_l)
+    ok(st_l == "ok" and "FX 不借轻型掩体" in why_l,
+       "修4：不借轻型掩体条款 → 可选并点名条目")
+    st_u, why_u, _h3 = legality_check(panel, compose_attacker([]),
+                                      _fixture_ctx(order="conceal", cover="none"),
+                                      None, leg=leg_u)
+    ok(st_u == "unknown" and "FX Deny Target" in why_u,
+       "修4：deny 条款未知 → 可选性降为待确认")
+    st_2in, _w, _h4 = legality_check(panel, compose_attacker([]),
+                                     _fixture_ctx(order="conceal", cover="light",
+                                                  within="2"), None, leg=leg_d)
+    ok(st_2in == "ok", "修4：deny 条款的 2 寸内例外仍成立")
+    # 端到端：deny 夹具（旗标门）+ 不可选理由点名条目；表头说明
+    c_lgd = _fixture_ctx(order="conceal", cover="light", flags="fx_deny_active")
+    c_lgd.by_id = fentries
+    res_lgd = compute_table(c_lgd, files)
+    ok(res_lgd["rows"][0]["legality"] == "blocked" and
+       "FX 隐蔽不可选" in res_lgd["rows"][0]["legality_why"] and
+       any("可选性条款" in ln for ln in render_table(c_lgd, res_lgd, files).split("\n")),
+       "修4：端到端 deny 条款使目标不可选，表头与不可选理由点名条目")
+    # 端到端：不借轻型掩体 → 可选，且掩体豁免照留（数值 == 交战+轻掩体）
+    c_lg3 = _fixture_ctx(order="conceal", cover="light")
+    c_lg3.by_id = {}
+    res_lg3 = compute_table(c_lg3, files)
+    c_lg4 = _fixture_ctx(order="engage", cover="light")
+    c_lg4.by_id = {}
+    res_lg4 = compute_table(c_lg4, files)
+    ok(res_lg3["rows"][1]["legality"] != "blocked" and
+       abs(res_lg3["rows"][1]["kill"] - res_lg4["rows"][1]["kill"]) <= TOL and
+       abs(res_lg3["rows"][1]["edmg"] - res_lg4["rows"][1]["edmg"]) <= TOL and
+       "因〈FX 不借轻型掩体〉可选" in (res_lg3.get("legality_hdr") or ""),
+       "修4：端到端不借轻型掩体 → 可选且掩体豁免照留（== 交战+轻掩体）")
+    # 消费后不再进"适用但未算"
+    ok(not any(u["id"] in ("fx:kas-legality-deny", "fx:kas-legality-light")
+               for u in res_lgd["uncomputed"]),
+       "修4：已消费的 legality 条目不再列入适用但未算")
+
+    # （5）精准实例计数（附录 121-122）
+    ac = compose_attacker([{"add_rules": [{"rule": "accurate", "x": 3}]}])
+    ok(ac["accurate"] == 3, "修5：单条精准 3 → 3")
+    ac = compose_attacker([{"add_rules": [{"rule": "accurate", "x": 1}]},
+                           {"add_rules": [{"rule": "accurate", "x": 1}]}])
+    ok(ac["accurate"] == 2, "修5：两条精准 1+1 → 2")
+    ac = compose_attacker([{"add_rules": [{"rule": "accurate", "x": 2}]},
+                           {"add_rules": [{"rule": "accurate", "x": 3}]}])
+    ok(ac["accurate"] == 2, "修5：两条精准 2+3 → 2")
+    kw_m = merge_attacker({"accurate": 1},
+                          compose_attacker([{"add_rules": [{"rule": "accurate", "x": 1}]}]))
+    ok(kw_m["accurate"] == 2, "修5：面板+条目两条实例 → 可按精准 2")
+    kw_m2 = merge_attacker({"accurate": 1},
+                           compose_attacker([{"add_rules": [{"rule": "accurate", "x": 3}]}]))
+    ok(kw_m2["accurate"] == 3, "修5：面板1+条目3 → 保留单条高值（择优）")
+    rows_a3 = [r for r in res21["rows"] if r["buffs"] == ["FX 精准3"]]
+    d_a3 = eng.shoot_dist(**dict(BASEK, accurate=3))
+    d_a2 = eng.shoot_dist(**dict(BASEK, accurate=2))
+    ok(rows_a3 and abs(rows_a3[0]["kill"] - eng.volley([d_a3], 14)[0]) <= TOL
+       and rows_a3[0]["kill"] > eng.volley([d_a2], 14)[0],
+       "修5：单条精准 3 行值 == 精准 3（高于精准 2，不再被钳）")
+
+    # （6）friendly_within：默认不要求可见 / operative / --friendlies 多关键词
+    ok(parse_friendlies("ALPHA+VANGUARD:3") == [(["ALPHA", "VANGUARD"], 3.0)],
+       "修6：--friendlies 一段多关键词（同一名友军）")
+    ok(parse_friendlies("hunter-clade:alpha:3,LEADER:2") ==
+       [([ "hunter-clade:alpha"], 3.0), (["LEADER"], 2.0)],
+       "修6：--friendlies 支持特工 id 标签")
+    e_on = fentries["fx:lotd-op-nearby"]
+    c_on = _fixture_ctx()
+    c_on.by_id = fentries
+    c_on.friendlies = [(["nobz-mob:boss-nob"], 5)]
+    _e, st_on, _pr = select_effect(e_on, c_on)
+    ok(st_on == "yes", "修6：friendly_within.operative 按特工 id 命中")
+    c_on.friendlies = [(["GROT"], 5)]
+    _e, st_on2, _pr = select_effect(e_on, c_on)
+    ok(st_on2 == "no", "修6：operative 不匹配关键词友军 → 不适用")
+    pq = _prompt_of({"k": "friendly_within", "keywords_any": ["LEADER"], "v": 3})
+    ok("可见友军" not in pq, "修6：默认不要求可见（生成问句不再写可见友军）")
+    pq2 = _prompt_of({"k": "friendly_within", "keywords_any": ["LEADER"], "v": 3,
+                      "visible": True})
+    ok("可见友军" in pq2, "修6：visible:true → 问句要求可见友军")
+
+    # （7）守方 ignore_injured（与重创不叠加，总恶化恒 1）
+    ok("ignore_injured" in EFFECT_KEYS_DEF, "修7：守方词表放行 ignore_injured")
+    dc_ns = compose_defender([{"attacker_hit_worsen": 1, "ignore_injured": True}])
+    kw_inj0 = apply_injured(dict(panel.base_kwargs()), _fixture_ctx(flags="injured"),
+                            compose_attacker([]))
+    kwn = merge_defender(kw_inj0, dc_ns, injured_hit=True)
+    ok(kwn["hit"] == 4, "修7：守方恶化1+已重创 → 总恶化恒 1（不再双计）")
+    kwn0 = merge_defender(dict(panel.base_kwargs()), dc_ns, injured_hit=False)
+    ok(kwn0["hit"] == 4, "修7：未重创 → 恶化 1")
+    dc_ns2 = compose_defender([{"attacker_hit_worsen": 2, "ignore_injured": True}])
+    kwn3 = merge_defender(kw_inj0, dc_ns2, injured_hit=True)
+    ok(kwn3["hit"] == 5, "修7：恶化2 与重创不叠加 → 总恶化 2")
+    c_ii2 = _fixture_ctx(cover="none", flags="injured")
+    c_ii2.by_id = fentries
+    res_ii2 = compute_table(c_ii2, files)
+    rows_ns = [r for r in res_ii2["def_rows"] if r["buffs"] == ["FX 不与重创叠加"]]
+    d_ns = eng.shoot_dist(**dict(BASEK, hit=4))
+    ok(rows_ns and abs(rows_ns[0]["kill"] - eng.volley([d_ns], 14)[0]) <= TOL,
+       "修7：--flags injured 下守方不叠加条目行 == 总恶化 1")
+    # 攻方条目型（conqueror-deprecation 型：hit_improve -1 + ignore_injured）
+    c_inj2 = _fixture_ctx(flags="injured")
+    kw_cd = apply_injured(dict(panel.base_kwargs()), c_inj2,
+                          compose_attacker([{"hit_improve": -1, "ignore_injured": True}]))
+    kw_cd = merge_attacker(kw_cd,
+                           compose_attacker([{"hit_improve": -1, "ignore_injured": True}]))
+    ok(kw_cd.get("hit") == 4, "修7：攻方条目 ignore_injured+恶化1 → 已重创时总恶化 1")
+
+    # （8）--flags !name 显式为否
+    pf = _parse_flags("a,!b,c")
+    ok(pf == ({"a", "c"}, {"b"}), "修8：--flags !name 解析为显式否集")
+    c_fl = _fixture_ctx(flags="!some_cond")
+    ok(c_fl.flag("some_cond") is False, "修8：!name → flag() 返回 False")
+    st_c = _eval_one("custom", None, {"k": "custom", "name": "some_cond"}, c_fl)
+    st_c2 = _eval_one("custom", None, {"k": "custom", "name": "other_cond"}, c_fl)
+    ok(st_c == "no" and st_c2 == "unknown", "修8：custom 谓词可答否/未答仍未知")
+
+    # （9）--chain applies 严格 + when 点名即成立 + 未校验条件行
+    rs_mis = applies_mismatch_reasons(fentries["fx:lotd-heavy-strip"],
+                                      ctx.atk_op, "legion-of-the-damned", ctx.weapon)
+    ok(bool(rs_mis) and any("武器规则" in x for x in rs_mis),
+       "修9：applies 不匹配逐项给出原因")
+    try:
+        c_bad_ch = _fixture_ctx(cover="none", chain="fx:lotd-heavy-strip")
+        c_bad_ch.by_id = fentries
+        compute_table(c_bad_ch, files)
+        ok(False, "修9：--chain 武器不匹配应报错")
+    except CalcError as ex:
+        ok("不适用于当前特工/武器" in str(ex), "修9：--chain applies 不匹配报错并列原因")
+    c_ch2 = _fixture_ctx(cover="none", range="5", chain="fx:lotd-far-shot")
+    c_ch2.by_id = fentries
+    res_ch2 = compute_table(c_ch2, files)
+    chain_row2 = res_ch2["rows"][1]
+    d_far = eng.shoot_dist(A=4, hit=3, dmg_n=6, dmg_c=3, save=3, dev=4,
+                           pierce=2, severe=True, def_reroll="one")
+    ok("FX Far Shot" in chain_row2["buffs"] and
+       abs(chain_row2["kill"] - eng.volley([d_far], 14)[0]) <= TOL and
+       "链行未校验的条件" in (chain_row2.get("note") or ""),
+       "修9：when 点名即成立（射程 5 也注入严酷）并输出未校验条件行")
+
+    # （10）Heavy (Dash only) 冲刺例外
+    w_dash = {"name": {"en": "Test dash heavy"}, "kind": "ranged",
+              "rules": ["Heavy (Dash only)"], "attacks": 2, "hit": "4+",
+              "dmg_normal": 1, "dmg_crit": 2, "range_in": 12}
+    p_dash = parse_panel(w_dash, serg)
+    ok(p_dash.heavy and p_dash.heavy_dash_only, "修10：Heavy (Dash only) 面板识别")
+    st_h, _w, _h = legality_check(p_dash, compose_attacker([]),
+                                  _fixture_ctx(flags="moved,dashed", order="engage",
+                                               cover="none"))
+    ok(st_h == "ok", "修10：只冲刺过的移动 → 重型（仅冲刺）仍可用")
+    st_h2, why_h2, _h = legality_check(p_dash, compose_attacker([]),
+                                       _fixture_ctx(flags="moved", order="engage",
+                                                    cover="none"))
+    ok(st_h2 == "unknown" and "冲刺" in why_h2, "修10：移动过但冲刺未知 → 待确认")
+    st_h3, _w, _h = legality_check(p_dash, compose_attacker([]),
+                                   _fixture_ctx(flags="moved,!dashed", order="engage",
+                                                cover="none"))
+    ok(st_h3 == "blocked", "修10：冲刺以外的移动 → 不可用")
+    panel_h3 = parse_panel(_wpn_of("legion-of-the-damned", "incinerator", 1), serg)
+    st_h4, _w, _h = legality_check(panel_h3, compose_attacker([]),
+                                   _fixture_ctx(flags="moved"))
+    ok(panel_h3.heavy and not panel_h3.heavy_dash_only and st_h4 == "blocked",
+       "修10：普通重型无冲刺例外（回归）")
+
+    # （11）"只列不算"聚合所有已生效档位
+    ok(any("洪流" in x for x in res21["list_only"]),
+       "修11：T2 条目的 torrent 列键进只列不算汇总（不只聚 T0）")
+
+    # （12）带星号规则串归一
+    ok(_rule_base("Soulstrike *") == "soulstrike" and
+       _rule_base("Magnify *") == "magnify" and _rule_base("Blaze*") == "blaze",
+       "修12：带星号规则串归一为基名")
+    ok(_rule_match("soulstrike", {_rule_base(r) for r in ["Soulstrike *"]}),
+       "修12：weapon_rule_any 匹配带星号武器规则")
+
+    # （13）适用但未算显示 CP/AP 代价
+    out_uc = render_table(c_cap0, res_cap0, files)
+    ok(any(ln.strip().startswith("FX Bayonet Training") and "代价：CP1" in ln
+           for ln in out_uc.split("\n")),
+       "修13：适用但未算条目打印 CP/AP 代价")
+
+    # （14）withdrawn 已撤卡特工拒算（临时夹具）
+    import tempfile
+    import shutil as _shutil
+    global MERGED_TEAMS_DIR
+    tmp_root = os.path.join(HERE, "_scratch")
+    tmpdir = tempfile.mkdtemp(prefix="selftest_wd_",
+                              dir=tmp_root if os.path.isdir(tmp_root) else None)
+    try:
+        wteam = {"schema_version": "kt-datacard/1",
+                 "name": {"en": "Withdrawn Test Team", "zh": "撤卡测试队"},
+                 "provenance": {"fetched": "2026-12-28"},
+                 "operatives": [
+                     {"ordinal": 0, "id": "wdtest:gone", "site_id": "wdtest:0",
+                      "name": {"en": "Gone Operative"}, "keywords": [],
+                      "wounds": 8, "save": "4+", "withdrawn": "true",
+                      "withdrawn_note": "官方本版无卡（夹具）",
+                      "weapons": [{"kind": "ranged", "name": {"en": "Test rifle"},
+                                   "attacks": 2, "hit": "4+", "dmg_normal": 1,
+                                   "dmg_crit": 2, "range_in": 12}]},
+                     {"ordinal": 1, "id": "wdtest:stay", "site_id": "wdtest:1",
+                      "name": {"en": "Stay Operative"}, "keywords": [],
+                      "wounds": 8, "save": "4+", "withdrawn": "false",
+                      "weapons": [{"kind": "ranged", "name": {"en": "Test rifle"},
+                                   "attacks": 2, "hit": "4+", "dmg_normal": 1,
+                                   "dmg_crit": 2, "range_in": 12}]}]}
+        with open(os.path.join(tmpdir, "wdtest.json"), "w", encoding="utf-8") as wf:
+            json.dump(wteam, wf, ensure_ascii=False)
+        _old_mt = MERGED_TEAMS_DIR
+        MERGED_TEAMS_DIR = tmpdir
+        try:
+            try:
+                _fixture_ctx(atk="wdtest:1", wpn="test", dfn="kas:sergeant",
+                             cover="none")
+                ok(False, "修14：withdrawn 攻方应拒算")
+            except CalcError as ex:
+                ok("撤卡" in str(ex) and "官方本版无卡" in str(ex),
+                   "修14：withdrawn 攻方拒算并提示")
+            try:
+                _fixture_ctx(atk="kas:gunner", wpn="meltagun", dfn="wdtest:1",
+                             cover="none")
+                ok(False, "修14：withdrawn 守方应拒算")
+            except CalcError as ex:
+                ok("撤卡" in str(ex), "修14：withdrawn 守方拒算并提示")
+            ctx_wd = _fixture_ctx(atk="wdtest:2", wpn="test", dfn="kas:sergeant",
+                                  cover="none")
+            ok(ctx_wd.atk_op.get("id") == "wdtest:stay", "修14：未撤卡队友照常计算")
+        finally:
+            MERGED_TEAMS_DIR = _old_mt
+    finally:
+        _shutil.rmtree(tmpdir, ignore_errors=True)
+    # 真实样本（数据侧已落盘）：hand-of-the-archon 大副 withdrawn="true"（字符串）
+    try:
+        _fixture_ctx(atk="hota:0", wpn="1", dfn="gm:aspirant", cover="none")
+        ok(False, "修14：真实样本 Archsybarite（字符串 \"true\"）应拒算")
+    except CalcError as ex:
+        ok("撤卡" in str(ex) and "待定" in str(ex),
+           "修14：真实样本 withdrawn 字符串值 \"true\" 拒算并带 withdrawn_note")
+
+    # （15）validate：variants＋非空基 effect 需 base_fallback
+    e_bf_path = os.path.join(FIX_NEG, "bad_base_fallback.json")
+    bf_errs = validate_buff_file(e_bf_path)[0]
+    ok(any("base_fallback" in m for m in bf_errs),
+       "修15：variants＋非空基 effect 缺 base_fallback → validate 报错")
+    ok(not validate_all([])[0], "修15：全库登记表（含 17 条 base_fallback）validate 0 错误")
 
     print("自检：用例 %d（跳过 %d），通过 %d，失败 %d，耗时 %.1fs"
           % (n_pass + n_fail + n_skip, n_skip, n_pass, n_fail, time.time() - t0))

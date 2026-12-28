@@ -8,7 +8,9 @@
     "anchor": "kt_data/teams/angel-of-death.json#/faction_rules/1",
     "weapon_applies": {
       "weapon_kind": "ranged",
-      "weapon_name_any": ["bolt"],
+      "weapon_name_any": [
+        "bolt"
+      ],
       "weapon_name_none": null,
       "weapon_rule_any": null
     },
@@ -399,6 +401,7 @@
       "effect": {
         "ignore_saturate": true
       },
+      "base_fallback": true,
       "variants": [
         {
           "when": [

@@ -324,7 +324,8 @@
         }
       ],
       "effect": {
-        "attacker_hit_worsen": 1
+        "attacker_hit_worsen": 1,
+        "ignore_injured": true
       },
       "tier": "T1",
       "cost": {
@@ -333,7 +334,7 @@
         "limit": "不限"
       },
       "timing": "虚无范围内敌军射击掷攻击骰时",
-      "notes": "原文'命中恶化 1（不与重创叠加）'：引擎把重创恶化（核心规则）与 attacker_hit_worsen 独立相加，属已知程序层缺口。操作口径：本条适用时不传 --flags injured 即等价总恶化 1；同传 --flags attacker_in_null_range,injured 会双计为总恶化 2。实测对照：`--atk kas:gunner --wpn meltagun --def ci:insidiant-censor --flags attacker_in_null_range` 守方＋T1 期望伤 6.51（总恶化 1，正确；裸面板 7.83），加 `--flags injured` 后 5.00（总恶化 2，原文应为 1）。待守方 ignore_injured 词表修复后按 [attacker_hit_worsen 1, ignore_injured] 改登（legionary:quicksilver-speed-slaanesh 同修）。Move 减 2\" 属移动层只列。虚无范围经 nullifying-ritual 提升（本队前置条目）。"
+      "notes": "原文'命中恶化 1（不与重创叠加）'。程序层已落实：effect 为 [attacker_hit_worsen 1, ignore_injured true]（守方词表已放行该键），--flags attacker_in_null_range 与 injured 同传时总恶化恒 1（不再双计为 2；旧实测 5.00 的双计口径已作废，现应回到 6.51 一档）。Move 减 2\" 属移动层只列。虚无范围经 nullifying-ritual 提升（本队前置条目）。"
     },
     {
       "id": "celestian-insidiants:nullifying-ritual",
@@ -646,6 +647,7 @@
           "ceaseless"
         ]
       },
+      "base_fallback": true,
       "variants": [
         {
           "when": [

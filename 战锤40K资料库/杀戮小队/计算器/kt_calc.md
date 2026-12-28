@@ -26,14 +26,14 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 | `--tokens 名,名` | 目标身上的指示物（如 `scanned`） |
 | `--res "名=值,..."` | 资源值（`resource` 谓词用），如 `"command_points=2"`；未提供则该谓词进待确认 |
 | `--selected 名,名` | 已战前选派的条目 `choice.name`；不点名时 choice 条目不进常驻/全部可叠加，逐条进"需要你确认的前提"问 prompt 并给"若已选派"数值 |
-| `--flags 名,名` | 标准战况开关名（SCHEMA 词表：`charged` `moved` `did_not_move` `dashed` `repositioned` `engage_order` `conceal_order` `on_vantage` `injured` `materialised` `target_on_vantage` `target_in_smoke` `attacker_in_smoke`）；自定名对应登记表里带 prompt 的 flag/custom/resource |
+| `--flags 名,名` | 标准战况开关名（SCHEMA 词表：`charged` `moved` `did_not_move` `dashed` `repositioned` `engage_order` `conceal_order` `on_vantage` `injured` `materialised` `target_on_vantage` `target_in_smoke` `attacker_in_smoke`）；自定名对应登记表里带 prompt 的 flag/custom/resource；前缀 `!` 表示**显式为否**（`--flags !xxx`＝该自定旗标答"否"，供"条件为否时另有读法"的条目出数） |
 | `--tp 编号` | 当前转折点编号 |
 | `--territory [true/false]` | 目标在攻方领土内 |
-| `--friendlies "关键词:寸,..."` | 射手附近可见友军，如 `"LEADER:3,any:2"`（`any`/`*`＝不限关键词） |
+| `--friendlies "标签:寸,..."` | 射手附近友军，如 `"LEADER:3,any:2"`（`any`/`*`＝不限关键词）。一段可用 `+` 带多个关键词表示**同一名**友军（`"ALPHA+VANGUARD:3"`），标签也可以是特工 id（`"hunter-clade:alpha:3"`，配 `friendly_within.operative`）。是否要求可见**按条目原文**（谓词默认不要求可见，原文写 visible 的条目才要求） |
 | `--killzone armageddon\|volkus` | 当前杀伤区（读对应 `kt_buffs/killzone_*.json`） |
 | `--cp 可用CP` | 代价超过可用 CP 的条目不进表，单列"CP 不足未算" |
 | `--double` | 算双射（同武器两枪用 volley 卷积） |
-| `--chain 条目id,...` | 只算一行：裸面板＋点名的这些攻方强化（外加守方常驻；`--no-def-t0` 关掉）。用于复现手册里"恰好这几条"的链，条目 id 用登记表完整 id |
+| `--chain 条目id,...` | 只算一行：裸面板＋点名的这些攻方强化（外加守方常驻；`--no-def-t0` 关掉）。用于复现手册里"恰好这几条"的链，条目 id 用登记表完整 id（保持命令行顺序）。**applies 严格校验**：点名条目的特工/武器不匹配时报错并列原因；when 不拦（视为用户点名即成立，照样注入），但行说明输出一行"链行未校验的条件：…" |
 | `--no-def-t0` | 与 `--chain` 配合：链行不含守方常驻 |
 | `--wounds-left N` | 目标当前剩余耐伤（默认满血）；影响击杀门槛与有效伤，须在 1~满血 之间 |
 | `--share-limited` | 把限次条目当作双射两发同享（旧手册读法），行内注明"双发同享读法"；默认严格读法（限次条目只作用一发） |
@@ -49,7 +49,8 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 
 ## 二、输出
 
-表头：攻方、武器、守方、战况（仅列出已提供的开关）、引擎版本、数据日期、射次、目标血量。
+表头：攻方、武器、守方、战况（仅列出已提供的开关）、引擎版本、数据日期、射次、目标血量；
+可选性受登记合法性条款影响时，加一行"可选性条款：因〈条目〉而可选/不可选…"。
 主表列：档｜生效强化｜代价｜杀率｜期望伤｜较上一行杀率增量｜前提。
 
 行的顺序：
@@ -59,8 +60,8 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 4. **全部可叠加**——所有适用且可叠加的可选攻方条目（含 setup 链上前置）一起上；
 5. **守方＋X**——守方的可选条目另起一组，叠加在常驻之上；
 6. **需要你确认的前提**——条件未知的条目按"假设成立"给出数值；战况未知项按未生效计算并给"若成立"对照；射击次数条款未知按单射并标明；
-7. **适用但未算**——`affects` 非 `shooting` 的适用条目、效果键越词表的条目；
-8. **只列不算**——洪流、爆炸、震撼、晕眩、限定、过热等引擎不支持的效果与武器规则；
+7. **适用但未算**——`affects` 非 `shooting` 的适用条目（显示 CP/AP 代价）、效果键越词表的条目；
+8. **只列不算**——洪流、爆炸、震撼、晕眩、限定、过热等引擎不支持的效果与武器规则（聚合**所有已生效档位**，不只 T0 常驻）；
 9. **CP 不足未算**。
 
 ## 三、合法性与射击次数
@@ -68,8 +69,21 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 - 目标隐蔽命令且在掩体中＝默认不可选；有索敌（任意地形）、索敌（轻型）（仅轻型地形）、
   攻方制高点且目标低 2 寸以上（仅轻型地形）、距离 2 寸内、或去隐蔽类强化时可选。
   不可选时不给数，输出原因和"怎样才能打到"。
+- **守方登记的 `affects: legality` 条款由合法性层消费**（按 when 形状归类，39）：
+  - when 含 `target_cover_terrain: light` 的（粗野/武器哨卫/噩梦巨物类）＝"隐蔽命令下
+    不能借轻型地形作掩体"——轻型掩体不算掩体（**因〈条目〉而可选**，表头与行说明
+    点名），掩体豁免照留（引擎层不剥）；
+  - when 含 `target_in_cover` 或 `target_order: conceal` 的（SHIFTY/隐蔽协议/暗影铭文
+    等）＝"隐蔽命令且在掩体中不可被选为目标"——**优先于索敌/制高点等一切豁免，
+    唯 2 寸内例外**（因〈条目〉而不可选）；
+  - 条件未知（自定旗标/custom 未答）时把"可选"降为待确认，并在行说明给出问句；
+  - 其余形状（重定向替身类、灵能光环类、attacker 侧行动限制类）仍只列不算——
+    程序不擅自推断其语义，等词表扩展后再消费。
 - 武器带重型且 `--flags moved` 时：该行标"本次激活移动过，不能用这把武器"；
-  有去掉重型的条目的行照常算。`remove_rules` 含 `range` 时忽略射程。
+  有去掉重型的条目的行照常算。**重型（仅冲刺）例外**（68）：武器规则为
+  `Heavy (Dash only)` 时，本次激活只冲刺过（`--flags dashed`）仍可射；冲刺与否未知
+  时可选性记待确认；执行过冲锋/重新部署/撤退等冲刺以外的移动才判不可选。
+  `remove_rules` 含 `range` 时忽略射程。
 - 射击次数：默认单射；`--double` 双射。该特工在登记表 `shoot_count` /
   `shoot_count_overrides`（含各自 `when`）登记的次数用于提示：登记可双射而未给
   `--double` 时提示；条件未知按单射并标明。
@@ -77,20 +91,27 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 ## 四、合成规则（程序执行叠加）
 
 - 同名武器规则不叠加，带数值取对攻方更有利的（穿刺/穿暴/毁灭取大、致命取小）；
-- 多条精准按精准 2 封顶；多条单骰重投累加；无情与不懈并存时引擎按无情优先；
+- 多条精准（实例数 >1，含面板与条目合计）按附录可收为一条精准 2；**单一实例按原值**
+  （单条精准 3 不得钳成精准 2，65）；多条单骰重投累加；无情与不懈并存时引擎按无情优先；
 - `cover_improve_choice` 两种都算，取对守方更好的（杀率低者，再比期望伤）；
 - 守方重投冲突、攻方致命一击读法冲突：都算再择优，行说明注明；
 - `smoke`、`pierce_only_on_crit`、`ignore_pierce_saturate`、`dmg_reduce` 直接映射引擎；
 - 守方 `counts_as_obscured` 与 `--obscured` 取或；`deny_attacker_rerolls` 清零攻方全部重投；
   `deny_defence_rerolls` 清空守方重投；`attacker_hit_worsen` 命中值加 n；
-  `crit_damage_as_normal` 暴伤取普伤；`ignore_pierce` 穿刺穿暴归零（饱和照常）；
+  `crit_damage_as_normal` 暴伤取普伤（**守方取优**，59：原文是每颗暴伤骰可选改普伤，
+  守方不会选更差读法——有效暴伤 = min(暴伤, 普伤)，暴伤不高于普伤的武器等同没开，
+  熔枪 6/3 开与不开逐位相同）；`ignore_pierce` 穿刺穿暴归零（饱和照常）；
   `attacker_pierce_worsen` 各减 n（最低 0）；`ignore_saturate` 攻方饱和失效；
   `attacker_attack_worsen` 攻骰减 n（最低 1 颗）；`salvage_fail_on_two_fails` → 引擎
   `close_assault`；`promote_crit` → 引擎 `promote`；`def_promote_crit` / `dmg_cap` /
   `def_crit_threshold` / `def_salvage` / `no_reroll_faces` / `force_reroll_crits` /
   `def_reroll:"one_result"` / `dmg_reduce[].chance` 映射引擎同名参数；
 - 已重创（`--flags injured`）射手命中值恶化 1 是程序层的核心规则；攻方条目
-  `ignore_injured` 可免除；
+  `ignore_injured` 可免除；**守方条目也可带 `ignore_injured`**（16，词表已放行）：
+  语义是"本条的命中恶化与重创不叠加"——重创的 +1 已计入时本条只补差额，
+  总恶化恒 max(本条恶化, 1)（quicksilver-speed/null-field/rad-saturation 类）；
+  攻方条目型（conqueror-deprecation 的 `hit_improve: -1 + ignore_injured`）同理总恶化恒 1；
+- `dmg_cap` 为 0 是合法上限（"不能造伤"），杀率与期望伤为 0，不得按假值丢弃（62）；
 - **单发条目（duration）**：填了 `duration`（`activation`/`turning_point`/`battle`）
   双射两发都算；兼容旧值 `action` 只作用一发；没填时按 `cost.limit` 判断——限次的
   （每转折点一次、每场一次、每激活一次等）只作用一发，不限次的两发都算；
@@ -113,7 +134,9 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
   问句用 prompt 或生成"「名」是否至少 min？"；
 - `shoot_count`/`shoot_count_overrides` 每项可带 `weapon_applies`（武器相关键）：
   所选武器不满足 → 按 1 次并在表头注明原因；
-- 变体取第一个条件全真的（更具体的排前面）；`--validate` 会对条目级 when 与变体
+- 变体取第一个条件全真的（更具体的排前面）；**条目级 when 是所有变体的共同前提**
+  （SCHEMA）：前提未知时即使某变体全真也不得短路生效，整条进待确认（43/T 节，
+  P9b 最小修复版：只在变体早退处加守卫）；`--validate` 会对条目级 when 与变体
   when 共用开关名的情况给提醒；
 - 引擎暂不支持的增补参数：自动剥除并在行说明注明"引擎暂不支持…按无处理"，
   自检里对应用例标跳过（引擎就绪后重跑即转为对拍）。
@@ -130,6 +153,13 @@ python3 -I kt_calc.py --atk kas:gunner --wpn meltagun --def lotd:sergeant \
 - 登记表候选＝攻方队 ∪ 守方队 ∪ universal ∪ core ∪ 当前杀伤区；缺文件不报错；
   `kt_buffs/_fixtures/` 不参与正式计算（`--buffs-extra` 可显式加进来测试）。
 - 词表以外的效果键：不崩，条目进"适用但未算"，`--validate` 报错误。
+- **variants＋非空基 effect 并存**须显式 `"base_fallback": true`（56）：否则
+  `--validate` 报错——"变体皆不真→回退基效果"是显式设计（全库 17 条并存条目已判读
+  回退正确并加注）。
+- **已撤卡特工**（57）：数据集 operative 级字段 `"withdrawn": true`（兼容
+  kt-override/1 覆盖层的字符串值 "true"/"1"；"false" 不算）＋可选 `"withdrawn_note"`。
+  `--atk`/`--def` 命中即拒绝计算并提示（退出码 2），`--all-targets` 对撤卡成员逐行
+  跳过注明。
 
 ## 六、自检
 
@@ -140,7 +170,14 @@ python3 -I kt_calc.py --selftest
 夹具驱动（`kt_buffs/_fixtures/`）：谓词求值（真/假/未知）、applies 过滤（含
 `weapon_source`）、叠加规则、变体与待确认分流、合法性判断、短 ID 容错、
 `shoot_count`/`shoot_count_overrides` 的 `when` 与待确认、效果键越词表不崩、
-端到端 CLI、`--validate`、双射、守方择优；并复现已知数：咒缚炮手热熔枪
+端到端 CLI、`--validate`、双射、守方择优；另含程序修复批次专测（2026-12-28，
+自检第 18 节）：变体短路守卫（含 core:vantage-accurate 真实条目）、
+crit_damage_as_normal 守方取优、dmg_cap 0、守方登记合法性条款消费（deny/
+不借轻型掩体/未知降级/2 寸内例外）、精准实例计数、friendly_within 默认不要求
+可见＋operative＋--friendlies 多关键词、守方 ignore_injured 不叠加、`--flags !name`、
+`--chain` applies 严格与 when 点名即成立、Heavy (Dash only) 冲刺例外、只列不算
+全档位聚合、带星号规则串归一、适用但未算代价显示、withdrawn 拒算（临时夹具＋
+真实样本 hand-of-the-archon）、base_fallback 校验；并复现已知数：咒缚炮手热熔枪
 （4 攻 3+、6/3、毁灭 4、穿刺 2）单射对 14 血 3+ 无掩体目标，"裸面板"行与直接调用
 `kt_engine.shoot_dist` 一致到 1e-12；"常驻"行（夹具攻 T0 穿暴 1 ＋ 守 T0 重投一颗）
 与手工传参引擎调用一致到 1e-12。

@@ -12,7 +12,15 @@
     {
       "n": 2,
       "applies": {
-        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
+        "operative": [
+          "nobz-mob:killa-boss",
+          "nobz-mob:boss-nob",
+          "nobz-mob:dakka-boss",
+          "nobz-mob:hacka-boss",
+          "nobz-mob:klaw-boss",
+          "nobz-mob:klobber-boss",
+          "nobz-mob:skorcha-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -23,14 +31,18 @@
       "when": [
         {
           "k": "friendly_within",
-          "keywords_any": ["GROT"],
+          "keywords_any": [
+            "GROT"
+          ],
           "v": 3,
           "prompt": "射手 3 寸内是否有可见的地精？"
         }
       ],
       "weapon_applies": {
         "weapon_kind": "ranged",
-        "weapon_name_any": ["shoota"],
+        "weapon_name_any": [
+          "shoota"
+        ],
         "weapon_name_none": null,
         "weapon_rule_any": null,
         "weapon_source": null
@@ -52,7 +64,9 @@
       "affects": "legality",
       "applies": {
         "operative": null,
-        "keywords_any": ["GROT"],
+        "keywords_any": [
+          "GROT"
+        ],
         "weapon_kind": "any",
         "weapon_name_any": null,
         "weapon_rule_any": null
@@ -132,7 +146,9 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:killa-boss"],
+        "operative": [
+          "nobz-mob:killa-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -160,10 +176,14 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:killa-boss"],
+        "operative": [
+          "nobz-mob:killa-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "ranged",
-        "weapon_name_any": ["shoota"],
+        "weapon_name_any": [
+          "shoota"
+        ],
         "weapon_rule_any": null
       },
       "when": [],
@@ -188,7 +208,9 @@
       "side": "defender",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:hacka-boss"],
+        "operative": [
+          "nobz-mob:hacka-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -225,7 +247,9 @@
       },
       "when": [],
       "effect": {
-        "add_rules": ["punishing"]
+        "add_rules": [
+          "punishing"
+        ]
       },
       "duration": "turning_point",
       "tier": "T3",
@@ -249,7 +273,15 @@
       "side": "defender",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
+        "operative": [
+          "nobz-mob:killa-boss",
+          "nobz-mob:boss-nob",
+          "nobz-mob:dakka-boss",
+          "nobz-mob:hacka-boss",
+          "nobz-mob:klaw-boss",
+          "nobz-mob:klobber-boss",
+          "nobz-mob:skorcha-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -279,7 +311,9 @@
       "affects": "non_damage",
       "applies": {
         "operative": null,
-        "keywords_any": ["GROT"],
+        "keywords_any": [
+          "GROT"
+        ],
         "weapon_kind": "any",
         "weapon_name_any": null,
         "weapon_rule_any": null
@@ -306,7 +340,15 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
+        "operative": [
+          "nobz-mob:killa-boss",
+          "nobz-mob:boss-nob",
+          "nobz-mob:dakka-boss",
+          "nobz-mob:hacka-boss",
+          "nobz-mob:klaw-boss",
+          "nobz-mob:klobber-boss",
+          "nobz-mob:skorcha-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -343,7 +385,11 @@
         "operative": null,
         "keywords_any": null,
         "weapon_kind": "ranged",
-        "weapon_name_any": ["kustom shoota", "slugga", "kombi-rokkit (shoota)"],
+        "weapon_name_any": [
+          "kustom shoota",
+          "slugga",
+          "kombi-rokkit (shoota)"
+        ],
         "weapon_rule_any": null
       },
       "when": [],
@@ -379,7 +425,15 @@
       "side": "defender",
       "affects": "shooting",
       "applies": {
-        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
+        "operative": [
+          "nobz-mob:killa-boss",
+          "nobz-mob:boss-nob",
+          "nobz-mob:dakka-boss",
+          "nobz-mob:hacka-boss",
+          "nobz-mob:klaw-boss",
+          "nobz-mob:klobber-boss",
+          "nobz-mob:skorcha-boss"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -416,10 +470,15 @@
       "side": "attacker",
       "affects": "legality",
       "applies": {
-        "operative": ["nobz-mob:bomb-grot"],
+        "operative": [
+          "nobz-mob:bomb-grot"
+        ],
         "keywords_any": null,
         "weapon_kind": "ranged",
-        "weapon_name_any": ["frag grenade", "krak grenade"],
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
         "weapon_rule_any": null
       },
       "when": [],
@@ -444,7 +503,9 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:gun-grot"],
+        "operative": [
+          "nobz-mob:gun-grot"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -453,8 +514,13 @@
       "when": [
         {
           "k": "friendly_within",
-          "keywords_any": ["NOBZ MOB"],
-          "keywords_none": ["GROT"],
+          "keywords_any": [
+            "NOBZ MOB"
+          ],
+          "keywords_none": [
+            "GROT"
+          ],
+          "visible": true,
           "v": 6,
           "prompt": "射手 6 寸内是否有可见的非地精友军？"
         }
@@ -480,7 +546,9 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:gun-grot"],
+        "operative": [
+          "nobz-mob:gun-grot"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,

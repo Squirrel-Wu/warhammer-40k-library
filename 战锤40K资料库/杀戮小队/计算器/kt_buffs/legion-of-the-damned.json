@@ -30,7 +30,10 @@
       ],
       "weapon_applies": {
         "weapon_kind": "ranged",
-        "weapon_name_any": ["bolt pistol", "boltgun"],
+        "weapon_name_any": [
+          "bolt pistol",
+          "boltgun"
+        ],
         "weapon_name_none": null,
         "weapon_rule_any": null,
         "weapon_source": null
@@ -91,7 +94,9 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["legion-of-the-damned:legionnaire-sergeant"],
+        "operative": [
+          "legion-of-the-damned:legionnaire-sergeant"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -120,7 +125,9 @@
       "side": "defender",
       "affects": "shooting",
       "applies": {
-        "operative": ["legion-of-the-damned:legionnaire-sergeant"],
+        "operative": [
+          "legion-of-the-damned:legionnaire-sergeant"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -158,7 +165,9 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["legion-of-the-damned:legionnaire-ancient"],
+        "operative": [
+          "legion-of-the-damned:legionnaire-ancient"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -187,7 +196,9 @@
       "side": "attacker",
       "affects": "shooting",
       "applies": {
-        "operative": ["legion-of-the-damned:legionnaire-incinerator"],
+        "operative": [
+          "legion-of-the-damned:legionnaire-incinerator"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -201,7 +212,9 @@
         }
       ],
       "effect": {
-        "remove_rules": ["heavy"]
+        "remove_rules": [
+          "heavy"
+        ]
       },
       "duration": "activation",
       "tier": "T0",
@@ -225,7 +238,9 @@
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["legion-of-the-damned:spectral-legionnaire"],
+        "operative": [
+          "legion-of-the-damned:spectral-legionnaire"
+        ],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -262,7 +277,10 @@
         "operative": null,
         "keywords_any": null,
         "weapon_kind": "ranged",
-        "weapon_name_any": ["bolt pistol", "boltgun"],
+        "weapon_name_any": [
+          "bolt pistol",
+          "boltgun"
+        ],
         "weapon_rule_any": null
       },
       "when": [
@@ -364,14 +382,19 @@
             }
           ],
           "effect": {
-            "add_rules": ["relentless"]
+            "add_rules": [
+              "relentless"
+            ]
           },
           "note": "本次激活该特工也显形"
         }
       ],
       "effect": {
-        "add_rules": ["ceaseless"]
+        "add_rules": [
+          "ceaseless"
+        ]
       },
+      "base_fallback": true,
       "tier": "T3",
       "cost": {
         "cp": 1,
@@ -396,12 +419,21 @@
         "operative": null,
         "keywords_any": null,
         "weapon_kind": "ranged",
-        "weapon_name_any": ["boltgun", "bolt pistol"],
+        "weapon_name_any": [
+          "boltgun",
+          "bolt pistol"
+        ],
         "weapon_rule_any": null
       },
       "when": [],
       "effect": {
-        "add_rules": ["saturate", { "rule": "devastating", "x": 1 }]
+        "add_rules": [
+          "saturate",
+          {
+            "rule": "devastating",
+            "x": 1
+          }
+        ]
       },
       "choice": {
         "group": "equipment",

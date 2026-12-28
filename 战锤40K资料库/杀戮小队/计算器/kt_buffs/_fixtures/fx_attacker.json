@@ -454,6 +454,7 @@
           "ceaseless"
         ]
       },
+      "base_fallback": true,
       "tier": "T2",
       "cost": {
         "cp": 1,
@@ -1117,6 +1118,7 @@
           "ceaseless"
         ]
       },
+      "base_fallback": true,
       "tier": "T1",
       "cost": {
         "cp": 0,
@@ -1206,6 +1208,124 @@
         "fx:lotd-scan-action",
         "fx:lotd-reroll1"
       ]
+    },
+    {
+      "id": "fx:lotd-shortcut-guard",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Shortcut Guard",
+        "name_zh": "FX 短路守卫",
+        "anchor": "fixture://handwritten/fx:lotd-shortcut-guard"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "fx_res",
+          "min": 1
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 0
+        }
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修1）：条目级 when 用资源谓词（未知），变体用 flag moved——变体全真也不得绕过条目级未知前提"
+    },
+    {
+      "id": "fx:lotd-accurate-3",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Accurate 3",
+        "name_zh": "FX 精准3",
+        "anchor": "fixture://handwritten/fx:lotd-accurate-3"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 3
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修5）：单一精准 3 不得被钳成精准 2"
+    },
+    {
+      "id": "fx:lotd-op-nearby",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Operative Nearby",
+        "name_zh": "FX 指名友军",
+        "anchor": "fixture://handwritten/fx:lotd-op-nearby"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": null,
+          "operative": [
+            "nobz-mob:boss-nob"
+          ],
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修6）：friendly_within.operative 按特工 id 匹配友军"
     }
   ],
   "not_for_shooting": [

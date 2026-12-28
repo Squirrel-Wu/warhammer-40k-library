@@ -283,7 +283,8 @@
         }
       ],
       "effect": {
-        "attacker_hit_worsen": 1
+        "attacker_hit_worsen": 1,
+        "ignore_injured": true
       },
       "duration": "turning_point",
       "tier": "T3",
@@ -293,7 +294,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "被射击、确定命中阈值时",
-      "notes": "只登记射击分支（第一段近战分支不建模）。原文写明不与受创叠加：射手已重创时命中恶化按 1 计（重创的 1 与本条的 1 同值、取一不取二）。两者数值恰同为 1，实际口径等价：本条适用时不要同时计入重创恶化——操作上即省略 injured 开关（程序层落实『守方条目可合并重创恶化』前，两者同传会得 2，实测见登记报告；已提请程序层，与回核 R2-2 建议一致）。登记层面为何不能自动合并（2026-12-28 实测）：ignore_injured 是攻方键，写入守方条目会被 --validate 判越词表且消费端 compose_attacker 只读攻方条目；而本队文件的攻方条目在敌方射击场景按『队伍文件 side 与本队相反的条目不进候选』永不加载——故该合并只能由程序层完成。range_gt 6 严格大于，与 more than 6\" 对应。印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。勘误待定（比对记录 R2-1）：PREVIOUS ERRATAS 给近战段加了 'or retaliating'，现行正文与数据集均无——按现行正文，且近战分支本就不建模。",
+      "notes": "只登记射击分支（第一段近战分支不建模）。原文写明不与受创叠加：射手已重创时命中恶化按 1 计（重创的 1 与本条的 1 同值、取一不取二）。程序层已落实：effect 带 attacker_hit_worsen 1 ＋ ignore_injured true（守方词表已放行该键），重创与本条同传时总恶化恒 1，不必再省略 injured 开关。range_gt 6 严格大于，与 more than 6\" 对应。印记关键词不在数据集特工关键词内，印记归属用 when 问句逐特工裁决＋choice 闸门选派。勘误待定（比对记录 R2-1）：PREVIOUS ERRATAS 给近战段加了 'or retaliating'，现行正文与数据集均无——按现行正文，且近战分支本就不建模。",
       "choice": {
         "group": "mark_of_chaos",
         "name": "SLAANESH",

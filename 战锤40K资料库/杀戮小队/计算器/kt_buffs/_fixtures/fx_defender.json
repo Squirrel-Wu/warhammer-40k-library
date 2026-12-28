@@ -732,12 +732,12 @@
       "effect": {},
       "tier": "T0",
       "cost": {
-        "cp": 0,
+        "cp": 1,
         "ap": 0,
-        "limit": "不限"
+        "limit": "每场一次"
       },
       "timing": "近战时",
-      "notes": "夹具用例：affects 非 shooting → 适用但未算。"
+      "notes": "夹具：近战条目（测适用但未算带 CP 代价显示）"
     },
     {
       "id": "fx:kas-counts-cover",
@@ -800,6 +800,150 @@
       },
       "timing": "结算伤害时",
       "notes": "夹具用例：one_crit_as_normal → 引擎 crit_as_normal_once=True（不支持时自动剥除并标注）。"
+    },
+    {
+      "id": "fx:kas-dmg-cap-0",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Dmg Cap Zero",
+        "name_zh": "FX 不能造伤",
+        "anchor": "fixture://handwritten/fx:kas-dmg-cap-0"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_cap": 0
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修3）：dmg_cap 0 是合法上限（不能造伤），期望伤必须为 0"
+    },
+    {
+      "id": "fx:kas-ignore-injured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX No Stack Injured",
+        "name_zh": "FX 不与重创叠加",
+        "anchor": "fixture://handwritten/fx:kas-ignore-injured"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_hit_worsen": 1,
+        "ignore_injured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修7）：守方条目 ignore_injured——与重创不叠加，总恶化恒 1"
+    },
+    {
+      "id": "fx:kas-legality-deny",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX Deny Target",
+        "name_zh": "FX 隐蔽不可选",
+        "anchor": "fixture://handwritten/fx:kas-legality-deny"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "fx_deny_active",
+          "prompt": "FX 隐蔽不可选条款是否生效（夹具开关）？"
+        },
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "effect": {},
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修4）：不可被选为目标类合法性条款——优先于索敌/制高点，唯 2 寸内例外"
+    },
+    {
+      "id": "fx:kas-legality-light",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FX No Light Cover",
+        "name_zh": "FX 不借轻型掩体",
+        "anchor": "fixture://handwritten/fx:kas-legality-light"
+      },
+      "text_en": "Fixture entry for program regression tests (handwritten).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "effect": {},
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "夹具",
+      "notes": "夹具（修4）：不能借轻型地形作掩体类——可选（掩体豁免照留）"
     }
   ],
   "not_for_shooting": [

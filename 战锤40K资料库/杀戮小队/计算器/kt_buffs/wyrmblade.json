@@ -11,7 +11,15 @@
   "shoot_count_overrides": [
     {
       "n": 2,
-      "applies": {"operative": ["wyrmblade:1"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": [
+          "wyrmblade:1"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "text_en": "This operative can perform two Shoot actions during its activation.",
       "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/1",
       "note": "杀戮兵器（Kelermorph）每激活可执行两次射击行动。"
@@ -20,287 +28,790 @@
   "entries": [
     {
       "id": "wyrmblade:shadow-vector",
-      "source": {"type": "operative_ability", "name_en": "Shadow Vector", "name_zh": "暗影载体", "anchor": "kt_data/teams/wyrmblade.json#/operatives/0/abilities/0"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shadow Vector",
+        "name_zh": "暗影载体",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/0/abilities/0"
+      },
       "text_en": "Once per turning point, you can use the Slink Into Darkness or Coiled Serpent firefight ploy for 0CP if the specified friendly WYRMBLADE operative is a NEOPHYTE visible to this operative.",
       "side": "attacker",
       "affects": "non_damage",
-      "applies": {"operative": ["wyrmblade:0"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "custom", "name": "specified_neophyte_visible", "prompt": "被指定的己方虫刃特工是否为对此特工（新信徒队长）可见的新信徒？"}],
+      "applies": {
+        "operative": [
+          "wyrmblade:0"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "specified_neophyte_visible",
+          "prompt": "被指定的己方虫刃特工是否为对此特工（新信徒队长）可见的新信徒？"
+        }
+      ],
       "tier": "T2",
-      "cost": {"cp": 0, "ap": 0, "limit": "每个转折点一次"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
       "timing": "使用遁入黑暗或盘蛇交火计谋时",
       "notes": "使遁入黑暗、盘蛇两个交火计谋 0CP；只影响 CP 消耗，不改射击数值，只列不算。"
     },
     {
       "id": "wyrmblade:hypersense",
-      "source": {"type": "operative_ability", "name_en": "* Hypersense", "name_zh": "*超感官能力", "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/0"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Hypersense",
+        "name_zh": "*超感官能力",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/0"
+      },
       "text_en": "Whenever this operative is shooting with this weapon profile, enemy operatives cannot be obscured.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": ["wyrmblade:1"], "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": ["liberator autostubs (hypersense)"], "weapon_rule_any": null},
+      "applies": {
+        "operative": [
+          "wyrmblade:1"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "liberator autostubs (hypersense)"
+        ],
+        "weapon_rule_any": null
+      },
       "when": [],
-      "effect": {"ignore_obscured": true},
+      "effect": {
+        "ignore_obscured": true
+      },
       "tier": "T0",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "执行射击动作时",
       "notes": "仅限解放者自动手枪（超感官能力）配置；目标不被遮挡时攻方不因遮挡弃成功、暴成不降为普成。"
     },
     {
       "id": "wyrmblade:heroic-inspiration",
-      "source": {"type": "operative_ability", "name_en": "Heroic Inspiration", "name_zh": "英勇激励", "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/2"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Heroic Inspiration",
+        "name_zh": "英勇激励",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/2"
+      },
       "text_en": "Whenever a friendly WYRMBLADE NEOPHYTE operative visible to and within 3\" of this operative is shooting, fighting or retaliating, if this operative has incapacitated an enemy operative during this turning point, that friendly operative’s weapons have the Severe weapon rule.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": ["NEOPHYTE"], "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "NEOPHYTE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "when": [
-        {"k": "friendly_within", "keywords_any": ["KELERMORPH"], "v": 3},
-        {"k": "custom", "name": "kelermorph_incapacitated_this_tp", "prompt": "杀戮兵器本转折点是否已失能一名敌方特工？"}
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "KELERMORPH"
+          ],
+          "v": 3,
+          "visible": true
+        },
+        {
+          "k": "custom",
+          "name": "kelermorph_incapacitated_this_tp",
+          "prompt": "杀戮兵器本转折点是否已失能一名敌方特工？"
+        }
       ],
-      "effect": {"add_rules": ["severe"]},
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
       "tier": "T4",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "己方新信徒特工射击时",
       "notes": "严酷（Severe）：无暴成时可将一颗普成改为暴成。依赖杀戮兵器在 3 寸内可见，且其本转折点已失能过敌方特工；近战部分同享，不在本表计算。"
     },
     {
       "id": "wyrmblade:heavy-weapon-bipod",
-      "source": {"type": "operative_ability", "name_en": "Heavy Weapon Bipod", "name_zh": "重武器脚架", "anchor": "kt_data/teams/wyrmblade.json#/operatives/4/abilities/0"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Heavy Weapon Bipod",
+        "name_zh": "重武器脚架",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/4/abilities/0"
+      },
       "text_en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Cult Ambush faction rule), it has the Relentless weapon rule. Note this operative isn’t restricted from moving after shooting.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": ["wyrmblade:4"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null, "weapon_source": "datacard"},
-      "when": [{"k": "custom", "name": "not_moved_or_counteract", "prompt": "该特工本次激活是否未移动，或本次射击是否为反制行动？（任一即可）"}],
-      "variants": [
-        {"when": [{"k": "custom", "name": "weapon_already_ceaseless", "prompt": "所用武器是否已具 Ceaseless 规则（例如来自教派伏击阵营规则）？"}],
-         "effect": {"add_rules": ["relentless"]},
-         "note": "武器已具 Ceaseless 时改为 Relentless"}
+      "applies": {
+        "operative": [
+          "wyrmblade:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "not_moved_or_counteract",
+          "prompt": "该特工本次激活是否未移动，或本次射击是否为反制行动？（任一即可）"
+        }
       ],
-      "effect": {"add_rules": ["ceaseless"]},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "weapon_already_ceaseless",
+              "prompt": "所用武器是否已具 Ceaseless 规则（例如来自教派伏击阵营规则）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "武器已具 Ceaseless 时改为 Relentless"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "base_fallback": true,
       "tier": "T1",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "执行射击动作时",
       "notes": "条件任一：本次激活未移动，或本次射击为反制行动。原文限定数据卡武器（applies 带 weapon_source: datacard，通用装备手雷不吃）。变体仅在武器已具 Ceaseless 时取代基础效果；CLI 旗标无法答'否'（程序层已知限制），无天生不懈的武器会停在待确认，与远行者隐秘交战同款口径。"
     },
     {
       "id": "wyrmblade:target-vulnerability",
-      "source": {"type": "operative_ability", "name_en": "TARGET VULNERABILITY", "name_zh": "目标弱点", "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/0"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "TARGET VULNERABILITY",
+        "name_zh": "目标弱点",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/0"
+      },
       "text_en": "Until the end of this operative's activation, the stationary profile of its Sanctus sniper rifle has the Lethal 5+ weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": ["wyrmblade:6"], "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": ["sanctus sniper rifle (stationary)"], "weapon_rule_any": null},
-      "when": [{"k": "custom", "name": "target_vulnerability_used", "prompt": "本激活内是否已执行目标弱点独特行动？"}],
-      "effect": {"add_rules": [{"rule": "lethal", "x": 5}]},
+      "applies": {
+        "operative": [
+          "wyrmblade:6"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "sanctus sniper rifle (stationary)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_vulnerability_used",
+          "prompt": "本激活内是否已执行目标弱点独特行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
       "tier": "T2",
       "duration": "activation",
-      "cost": {"cp": 0, "ap": 1, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
       "timing": "本激活内执行目标弱点独特行动后射击时",
       "notes": "致命 5+：命中值及以上的成功视为暴成；只影响静止配置。"
     },
     {
       "id": "wyrmblade:soulsight-setup",
-      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/1"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FAMILIAR’S SOULSIGHT",
+        "name_zh": "侍仆魂视",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/1"
+      },
       "text_en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is shooting an enemy operative that has one of your Soulsight tokens, all profiles of this operative's Sanctus sniper rifle have the Saturate weapon rule and that enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "non_damage",
-      "applies": {"operative": ["wyrmblade:6"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": [
+          "wyrmblade:6"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "when": [],
       "tier": "T2",
       "duration": "battle",
-      "cost": {"cp": 0, "ap": 1, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
       "timing": "执行侍仆魂视独特行动时",
       "notes": "前置动作：给一名可见敌方特工放置魂视标记，供 wyrmblade:soulsight-shooting 使用；标记为玩家所有，利爪版亦可放置（见 wyrmblade:soulsight-setup-talon）；本身不改数值。不能在敌方特工控制范围内执行。"
     },
     {
       "id": "wyrmblade:soulsight-shooting",
-      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/1"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FAMILIAR’S SOULSIGHT",
+        "name_zh": "侍仆魂视",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/1"
+      },
       "text_en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is shooting an enemy operative that has one of your Soulsight tokens, all profiles of this operative's Sanctus sniper rifle have the Saturate weapon rule and that enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": ["wyrmblade:6"], "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": ["sanctus sniper rifle"], "weapon_rule_any": null},
-      "when": [{"k": "target_token", "name": "soulsight"}],
+      "applies": {
+        "operative": [
+          "wyrmblade:6"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "sanctus sniper rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "soulsight"
+        }
+      ],
       "setup": "wyrmblade:soulsight-setup",
-      "effect": {"add_rules": ["saturate"], "ignore_obscured": true},
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ],
+        "ignore_obscured": true
+      },
       "tier": "T2",
       "duration": "battle",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "射击带魂视标记的目标时",
       "notes": "标记持续到战斗结束或一名己方特工再次执行该行动；魂视标记为玩家所有，任一圣裁者（狙击版或利爪版）放置均生效，setup 指向狙击版动作，利爪版前置见 wyrmblade:soulsight-setup-talon；饱和剥掩体豁免，忽略遮挡免弃成功。"
     },
     {
       "id": "wyrmblade:soulsight-setup-talon",
-      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/teams/wyrmblade.json#/operatives/7/abilities/1"},
+      "source": {
+        "type": "operative_ability",
+        "name_en": "FAMILIAR’S SOULSIGHT",
+        "name_zh": "侍仆魂视",
+        "anchor": "kt_data/teams/wyrmblade.json#/operatives/7/abilities/1"
+      },
       "text_en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is fighting or retaliating against an enemy operative that has one of your Soulsight tokens, its Sanctus bio-dagger has the Brutal and Balanced weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "non_damage",
-      "applies": {"operative": ["wyrmblade:7"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": [
+          "wyrmblade:7"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "when": [],
       "tier": "T2",
       "duration": "battle",
-      "cost": {"cp": 0, "ap": 1, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
       "timing": "利爪圣裁者执行侍仆魂视独特行动时",
       "notes": "利爪版前置动作：放置的魂视标记为玩家所有，同样供 wyrmblade:soulsight-shooting 使用；其近战增益（Brutal/Balanced）只影响近战，不在本表登记效果。"
     },
     {
       "id": "wyrmblade:cult-ambush",
-      "source": {"type": "faction_rule", "name_en": "Cult Ambush", "name_zh": "教派伏击", "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/2"},
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Cult Ambush",
+        "name_zh": "教派伏击",
+        "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/2"
+      },
       "text_en": "Whenever a friendly WYRMBLADE operative is shooting or fighting during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn’t visible to enemy operatives at the start of that activation, that friendly operative’s weapons have the Ceaseless weapon rule.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "custom", "name": "ambush_start_state", "prompt": "该特工本次激活开始时命令是否从隐匿改为交战，或开始时对敌方特工不可见？（任一即可）"}],
-      "effect": {"add_rules": ["ceaseless"]},
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "ambush_start_state",
+          "prompt": "该特工本次激活开始时命令是否从隐匿改为交战，或开始时对敌方特工不可见？（任一即可）"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
       "tier": "T1",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "激活期间执行射击动作时",
       "notes": "条件在激活开始时判定；近战同享 Ceaseless，不在本表计算。与重武器脚架联动：已有 Ceaseless 时脚架将其升为 Relentless。"
     },
     {
       "id": "wyrmblade:the-day-is-at-hand",
-      "source": {"type": "strategy_ploy", "name_en": "THE DAY IS AT HAND", "name_zh": "黎明在望", "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/0"},
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "THE DAY IS AT HAND",
+        "name_zh": "黎明在望",
+        "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/0"
+      },
       "text_en": "Whenever a friendly WYRMBLADE operative is activated, if its order is changed from Conceal to Engage, until the end of that activation: Its ranged weapons have the Rending weapon rule. Add 1 to the Atk stat of its melee weapons (to a maximum of 5).",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "custom", "name": "conceal_changed_to_engage", "prompt": "该特工本次激活开始时命令是否从隐匿改为交战？"}],
-      "effect": {"add_rules": ["rending"]},
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "conceal_changed_to_engage",
+          "prompt": "该特工本次激活开始时命令是否从隐匿改为交战？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "rending"
+        ]
+      },
       "tier": "T3",
       "duration": "activation",
-      "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
       "timing": "特工被激活且命令从隐匿改为交战时",
       "notes": "撕裂（Rending）：保留暴成时可将一颗普成留成暴成。近战武器攻+1（至多 5）属近战，不建模。"
     },
     {
       "id": "wyrmblade:crossfire",
-      "source": {"type": "strategy_ploy", "name_en": "CROSSFIRE", "name_zh": "交叉火力", "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/1"},
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CROSSFIRE",
+        "name_zh": "交叉火力",
+        "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/1"
+      },
       "text_en": "Whenever a friendly WYRMBLADE operative is shooting an operative that another friendly WYRMBLADE operative has already shot during this turning point, that first friendly operative’s ranged weapons have the Accurate 1 weapon rule.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "custom", "name": "target_already_shot_by_other", "prompt": "目标在本转折点是否已被另一名己方虫刃特工射击过？"}],
-      "effect": {"add_rules": [{"rule": "accurate", "x": 1}]},
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_already_shot_by_other",
+          "prompt": "目标在本转折点是否已被另一名己方虫刃特工射击过？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
       "tier": "T4",
-      "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
       "timing": "执行射击动作时",
       "notes": "精准 1：可直留一颗攻击骰为普成；需队友本转折点先射击过同一目标。"
     },
     {
       "id": "wyrmblade:coiled-serpent",
-      "source": {"type": "firefight_ploy", "name_en": "COILED SERPENT", "name_zh": "盘蛇", "anchor": "kt_data/teams/wyrmblade.json#/ploys/firefight/1"},
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COILED SERPENT",
+        "name_zh": "盘蛇",
+        "anchor": "kt_data/teams/wyrmblade.json#/ploys/firefight/1"
+      },
       "text_en": "Use this firefight ploy when a friendly WYRMBLADE operative is shooting or fighting, after rolling your attack dice. If that friendly operative’s order was changed from Conceal to Engage at the start of that activation and this is the first time it’s performed either the Shoot or Fight action during that activation, you can retain one of your normal successes as a critical success instead. Note this ploy cannot come into effect more than once per activation (you cannot use it during both the Shoot and Fight action in the same activation).",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "custom", "name": "coiled_condition", "prompt": "该特工本次激活开始时命令是否从隐匿改为交战，且这是其本次激活第一次执行射击或近战行动？"}],
-      "effect": {"promote_crit": true},
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "coiled_condition",
+          "prompt": "该特工本次激活开始时命令是否从隐匿改为交战，且这是其本次激活第一次执行射击或近战行动？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
       "tier": "T3",
-      "cost": {"cp": 1, "ap": 0, "limit": "每次激活一次"},
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每次激活一次"
+      },
       "timing": "射击掷完攻击骰后",
       "notes": "效果：一颗普成保留为暴成（promote_crit）；近战同效，本表只用于射击。"
     },
     {
       "id": "wyrmblade:blasting-charges",
-      "source": {"type": "equipment", "name_en": "BLASTING CHARGES", "name_zh": "爆破炸药", "anchor": "kt_data/teams/wyrmblade.json#/equipment/faction/0"},
+      "source": {
+        "type": "equipment",
+        "name_en": "BLASTING CHARGES",
+        "name_zh": "爆破炸药",
+        "anchor": "kt_data/teams/wyrmblade.json#/equipment/faction/0"
+      },
       "text_en": "Once per turning point, a friendly WYRMBLADE NEOPHYTE operative can use the following ranged weapon: Blasting charge NAME ATK HIT DMG Blasting charge 4 4+ 3/5 WR Range 4\", Blast 1\", Saturate",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": ["NEOPHYTE"], "weapon_kind": "ranged", "weapon_name_any": ["blasting charge"], "weapon_rule_any": null},
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "NEOPHYTE"
+        ],
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "blasting charge"
+        ],
+        "weapon_rule_any": null
+      },
       "when": [],
-      "effect": {"add_rules": ["saturate"]},
-      "choice": {"group": "equipment", "name": "BLASTING CHARGES", "prompt": "本场景是否已选派装备爆破炸药（BLASTING CHARGES）？"},
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "BLASTING CHARGES",
+        "prompt": "本场景是否已选派装备爆破炸药（BLASTING CHARGES）？"
+      },
       "tier": "T2",
-      "cost": {"cp": 0, "ap": 0, "limit": "每个转折点一次"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
       "timing": "新信徒使用爆破装药执行射击动作时",
       "notes": "该装备授予远程武器爆破装药（攻 4、命中 4+、伤 3/5、射程 4\"、爆炸 1\"、饱和）；爆炸的次要目标不建模，本条只登记其饱和。武器本体不在特工数据卡中，引擎需另行支持。"
     },
     {
       "id": "wyrmblade:spotlights",
-      "source": {"type": "equipment", "name_en": "SPOTLIGHTS", "name_zh": "探照灯", "anchor": "kt_data/teams/wyrmblade.json#/equipment/faction/3"},
+      "source": {
+        "type": "equipment",
+        "name_en": "SPOTLIGHTS",
+        "name_zh": "探照灯",
+        "anchor": "kt_data/teams/wyrmblade.json#/equipment/faction/3"
+      },
       "text_en": "Whenever a friendly WYRMBLADE operative is shooting, the target cannot be obscured if it’s visible to and within 6\" of a friendly WYRMBLADE NEOPHYTE operative that isn’t within control range of enemy operatives.",
       "side": "attacker",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "target_near_attacker_team", "v": 6, "keywords_any": ["WYRMBLADE", "NEOPHYTE"], "prompt": "目标是否对某名不处于敌方特工控制范围内的新信徒可见且在其 6 寸内？"}],
-      "effect": {"ignore_obscured": true},
-      "choice": {"group": "equipment", "name": "SPOTLIGHTS", "prompt": "本场景是否已选派装备探照灯（SPOTLIGHTS）？"},
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_near_attacker_team",
+          "v": 6,
+          "keywords_any": [
+            "WYRMBLADE",
+            "NEOPHYTE"
+          ],
+          "prompt": "目标是否对某名不处于敌方特工控制范围内的新信徒可见且在其 6 寸内？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "SPOTLIGHTS",
+        "prompt": "本场景是否已选派装备探照灯（SPOTLIGHTS）？"
+      },
       "tier": "T1",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "执行射击动作时",
       "notes": "光环型装备：任一符合条件的新信徒即可照明；原文要求该新信徒不处于敌方特工控制范围内，此子条件已并入提示问句。"
     },
     {
       "id": "wyrmblade:cult-agent-ignore-pierce-saturate",
-      "source": {"type": "faction_rule", "name_en": "Cult Agent", "name_zh": "教派特使", "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/1"},
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Cult Agent",
+        "name_zh": "教派特使",
+        "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/1"
+      },
       "text_en": "Ignore the Piercing and Saturate weapon rules.",
       "side": "defender",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": ["CULT AGENT"], "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "CULT AGENT"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "when": [],
-      "effect": {"ignore_pierce_saturate": true},
+      "effect": {
+        "ignore_pierce_saturate": true
+      },
       "tier": "T0",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "教派特使被射击时",
       "notes": "射向教派特使（杀戮兵器、基卫、狙击圣裁者、利爪圣裁者）的武器忽略穿刺与饱和。第二读存档：若按'仅同名 Piercing 规则'逐字读法，则只剥穿刺 x、不影响 Piercing Crits x（本表按全库家族读法一并忽略）。"
     },
     {
       "id": "wyrmblade:cult-agent-cover",
-      "source": {"type": "faction_rule", "name_en": "Cult Agent", "name_zh": "教派特使", "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/1"},
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Cult Agent",
+        "name_zh": "教派特使",
+        "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/1"
+      },
       "text_en": "If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
       "side": "defender",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": ["CULT AGENT"], "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
-      "when": [{"k": "target_in_cover", "v": true}],
-      "effect": {"cover_improve_choice": "crit_or_extra"},
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "CULT AGENT"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "effect": {
+        "cover_improve_choice": "crit_or_extra"
+      },
       "tier": "T1",
-      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
       "timing": "被射击、结算防御骰时",
       "notes": "\"能保留掩体豁免\"按在掩体中近似判定（与蛇虫的变色孢子迷彩同款）；与制高点的掩体豁免改善不叠加。"
     },
     {
       "id": "wyrmblade:one-with-the-shadows",
-      "source": {"type": "strategy_ploy", "name_en": "ONE WITH THE SHADOWS", "name_zh": "伏于暗影", "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/2"},
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ONE WITH THE SHADOWS",
+        "name_zh": "伏于暗影",
+        "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/2"
+      },
       "text_en": "Whenever an operative is shooting a friendly WYRMBLADE operative that has a Conceal order, if Light terrain is intervening, that friendly operative is obscured (unless the intervening Light terrain is within 1\" of either operative).",
       "side": "defender",
       "affects": "shooting",
-      "applies": {"operative": null, "keywords_any": ["WYRMBLADE"], "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "WYRMBLADE"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "when": [
-        {"k": "target_order", "v": "conceal"},
-        {"k": "custom", "name": "light_terrain_intervening", "prompt": "阻碍射击线的地形是否为轻型地形，且不在任一特工 1\" 内？"}
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "custom",
+          "name": "light_terrain_intervening",
+          "prompt": "阻碍射击线的地形是否为轻型地形，且不在任一特工 1\" 内？"
+        }
       ],
-      "effect": {"counts_as_obscured": true},
+      "effect": {
+        "counts_as_obscured": true
+      },
       "tier": "T3",
-      "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
       "timing": "被射击、判定遮挡时",
       "notes": "效果：己方隐匿特工视为被遮挡，攻方吃遮挡不利（弃一颗成功、暴成视为普成）。"
     },
     {
       "id": "wyrmblade:unquestioning-loyalty",
-      "source": {"type": "firefight_ploy", "name_en": "UNQUESTIONING LOYALTY", "name_zh": "忠心耿耿", "anchor": "kt_data/teams/wyrmblade.json#/ploys/firefight/2"},
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "UNQUESTIONING LOYALTY",
+        "name_zh": "忠心耿耿",
+        "anchor": "kt_data/teams/wyrmblade.json#/ploys/firefight/2"
+      },
       "text_en": "Use this firefight ploy when a friendly WYRMBLADE CULT AGENT or WYRMBLADE LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly WYRMBLADE NEOPHYTE operative (excluding LEADER) visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
       "side": "defender",
       "affects": "legality",
-      "applies": {"operative": null, "keywords_any": ["CULT AGENT", "LEADER"], "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "CULT AGENT",
+          "LEADER"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
       "when": [],
       "tier": "T3",
-      "cost": {"cp": 1, "ap": 0, "limit": "每个转折点一次"},
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
       "timing": "教派特使或队长被选为射击行动有效目标时",
       "notes": "替身：改为一名对原目标可见且在其 3\" 内的己方新信徒（不含队长）承受射击；替身的掩护/遮挡状态复制原目标；攻方远程武器具爆炸或洪流时无效。目标替换不改数值，只列不算。"
     }
   ],
   "not_for_shooting": [
-    {"name_en": "Familiar Territory", "why": "隐藏部署与现身规则，只影响部署、命令与移动"},
-    {"name_en": "Expert Swordsman", "why": "只影响近战行动次数与免费冲锋"},
-    {"name_en": "Bladed Stance", "why": "只影响近战结算顺序"},
-    {"name_en": "Quicksilver Strike", "why": "只影响免费冲锋与移动"},
-    {"name_en": "Icon Bearer", "why": "只影响标识控制权判定（APL 视作）"},
-    {"name_en": "Overthrow the Oppressors", "why": "失能特工移除前的一次免费射击行动，发生在移除流程内，不属常规激活的射击序列"},
-    {"name_en": "Creeping Shadow", "why": "只影响隐匿命令下冲锋与免费冲刺/撤退"},
-    {"name_en": "FAMILIAR’S SOULSIGHT (Sanctus Talon)", "why": "利爪版魂视只影响近战（Brutal/Balanced）"},
-    {"name_en": "ASSASSINATE", "why": "只影响免费冲锋与近战"},
-    {"name_en": "Group Activation", "why": "只影响激活顺序"},
-    {"name_en": "DIVERT AND DISAPPEAR", "why": "免费冲刺/冲锋/撤退行动，只影响移动与命令"},
-    {"name_en": "SLINK INTO DARKNESS", "why": "只把命令从交战改为隐匿，不改射击序列数值"},
-    {"name_en": "A PLAN GENERATIONS IN THE MAKING", "why": "免费任务行动"},
-    {"name_en": "CULT KNIVES", "why": "只新增近战武器"},
-    {"name_en": "EXPLOSIVE TRAPS", "why": "地雷布置与触发，不属射击动作序列"}
+    {
+      "name_en": "Familiar Territory",
+      "why": "隐藏部署与现身规则，只影响部署、命令与移动"
+    },
+    {
+      "name_en": "Expert Swordsman",
+      "why": "只影响近战行动次数与免费冲锋"
+    },
+    {
+      "name_en": "Bladed Stance",
+      "why": "只影响近战结算顺序"
+    },
+    {
+      "name_en": "Quicksilver Strike",
+      "why": "只影响免费冲锋与移动"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "只影响标识控制权判定（APL 视作）"
+    },
+    {
+      "name_en": "Overthrow the Oppressors",
+      "why": "失能特工移除前的一次免费射击行动，发生在移除流程内，不属常规激活的射击序列"
+    },
+    {
+      "name_en": "Creeping Shadow",
+      "why": "只影响隐匿命令下冲锋与免费冲刺/撤退"
+    },
+    {
+      "name_en": "FAMILIAR’S SOULSIGHT (Sanctus Talon)",
+      "why": "利爪版魂视只影响近战（Brutal/Balanced）"
+    },
+    {
+      "name_en": "ASSASSINATE",
+      "why": "只影响免费冲锋与近战"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "只影响激活顺序"
+    },
+    {
+      "name_en": "DIVERT AND DISAPPEAR",
+      "why": "免费冲刺/冲锋/撤退行动，只影响移动与命令"
+    },
+    {
+      "name_en": "SLINK INTO DARKNESS",
+      "why": "只把命令从交战改为隐匿，不改射击序列数值"
+    },
+    {
+      "name_en": "A PLAN GENERATIONS IN THE MAKING",
+      "why": "免费任务行动"
+    },
+    {
+      "name_en": "CULT KNIVES",
+      "why": "只新增近战武器"
+    },
+    {
+      "name_en": "EXPLOSIVE TRAPS",
+      "why": "地雷布置与触发，不属射击动作序列"
+    }
   ]
 }

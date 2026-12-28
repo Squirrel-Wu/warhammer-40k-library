@@ -1,0 +1,25 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "core",
+  "entries": [
+    {
+      "id": "neg:base-fallback-missing",
+      "source": {"type": "core", "name_en": "NEG Base Fallback Missing", "name_zh": null,
+                 "anchor": "fixture://handwritten/neg-base-fallback"},
+      "text_en": "Negative fixture: variants coexist with a non-empty base effect without explicit base_fallback, which must be a validate error.",
+      "side": "attacker", "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged",
+                  "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [],
+      "effect": {"add_rules": ["ceaseless"]},
+      "variants": [
+        {"when": [{"k": "flag", "name": "materialised"}],
+         "effect": {"add_rules": ["relentless"]}, "note": "升级型变体"}
+      ],
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "夹具（negative）",
+      "notes": "夹具（修15）：variants＋非空基 effect 并存而缺 base_fallback，validate 必须报错。"
+    }
+  ]
+}

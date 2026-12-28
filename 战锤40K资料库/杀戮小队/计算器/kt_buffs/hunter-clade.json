@@ -68,7 +68,8 @@
       },
       "when": [],
       "effect": {
-        "hit_improve": -1
+        "hit_improve": -1,
+        "ignore_injured": true
       },
       "tier": "T2",
       "cost": {
@@ -83,7 +84,7 @@
         "name": "conqueror",
         "prompt": "本转折点的教义条令选的是〈征服者〉吗（贬抑：远程武器命中恶化 1；若它是主模式且选择忽略贬抑则本条不适用）？"
       },
-      "notes": "对己方的减益：远程武器命中恶化 1，登记为 hit_improve 负值（引擎命中值下限 2+）。原文明示不与重创叠加（射手已重创时恶化合计仍为 1）。操作口径：本条适用时不传 --flags injured 即等价不叠加（重创恶化已由核心规则计入）；两旗标同传时引擎会双计（攻方负 hit_improve 无 not_cumulative_with_injured 标志，已知程序层缺口）。其优化只给近战武器不懈（近战不建模）。"
+      "notes": "对己方的减益：远程武器命中恶化 1，登记为 hit_improve 负值（引擎命中值下限 2+）。原文明示不与重创叠加（射手已重创时恶化合计仍为 1）。程序层已落实：effect 带 hit_improve -1 ＋ ignore_injured true（攻方键），已重创时不计重创恶化、只按本条恶化 1，总恶化恒 1。其优化只给近战武器不懈（近战不建模）。"
     },
     {
       "id": "hunter-clade:bulwark-optimisation",
@@ -251,7 +252,9 @@
       "affects": "shooting",
       "applies": {
         "operative": null,
-        "keywords_any": ["VANGUARD"],
+        "keywords_any": [
+          "VANGUARD"
+        ],
         "weapon_kind": "any",
         "weapon_name_any": null,
         "weapon_rule_any": null
@@ -334,7 +337,9 @@
       "affects": "shooting",
       "applies": {
         "operative": null,
-        "keywords_any": ["RANGER"],
+        "keywords_any": [
+          "RANGER"
+        ],
         "weapon_kind": "ranged",
         "weapon_name_any": null,
         "weapon_rule_any": null
@@ -342,8 +347,12 @@
       "when": [
         {
           "k": "friendly_within",
-          "keywords_any": ["ALPHA"],
-          "keywords_none": ["VANGUARD"],
+          "keywords_any": [
+            "ALPHA"
+          ],
+          "keywords_none": [
+            "VANGUARD"
+          ],
           "v": 3
         }
       ],
@@ -461,7 +470,8 @@
         }
       ],
       "effect": {
-        "attacker_hit_worsen": 1
+        "attacker_hit_worsen": 1,
+        "ignore_injured": true
       },
       "tier": "T1",
       "cost": {
@@ -470,7 +480,7 @@
         "limit": "不限"
       },
       "timing": "敌方射击时",
-      "notes": "对被该敌军射击的任何己方特工生效（原文无可见要求）。原文明示不与重创叠加（射手已重创时恶化合计仍为 1）。操作口径：本条适用时不传 --flags injured 即等价不叠加（重创恶化已由核心规则计入）；两旗标同传时引擎会双计（守方条目带不了 ignore_injured，已知程序层缺口）。近战同享，近战分支不建模。"
+      "notes": "对被该敌军射击的任何己方特工生效（原文无可见要求）。原文明示不与重创叠加（射手已重创时恶化合计仍为 1）。程序层已落实：effect 带 attacker_hit_worsen 1 ＋ ignore_injured true，--flags injured 同传时总恶化恒 1，不必再省略 injured 开关。近战同享，近战分支不建模。"
     },
     {
       "id": "hunter-clade:canticle-glow",
@@ -597,7 +607,9 @@
       "affects": "legality",
       "applies": {
         "operative": null,
-        "keywords_any": ["INFILTRATOR"],
+        "keywords_any": [
+          "INFILTRATOR"
+        ],
         "weapon_kind": "any",
         "weapon_name_any": null,
         "weapon_rule_any": null
@@ -744,7 +756,9 @@
         },
         {
           "k": "friendly_within",
-          "keywords_any": ["SURVEYOR"],
+          "keywords_any": [
+            "SURVEYOR"
+          ],
           "v": 3
         }
       ],

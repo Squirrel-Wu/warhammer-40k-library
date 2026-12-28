@@ -68,7 +68,8 @@
 | `applies` | 是 | 适用对象过滤，见下 |
 | `when` | 是 | 条件谓词列表，**全部为真**才适用；无条件就写 `[]` |
 | `effect` | 是（`affects: shooting` 时） | 结构化效果，见下 |
-| `variants` | 否 | 互斥变体：`[{"when": [...], "effect": {...}, "note": "..."}]`。第一个条件全真的变体取代 `effect`；都不真则用 `effect` |
+| `variants` | 否 | 互斥变体：`[{"when": [...], "effect": {...}, "note": "..."}]`。第一个条件全真的变体取代 `effect`；都不真则用 `effect`。**与非空基 `effect` 并存时必须显式 `"base_fallback": true`**（56，确认"变体皆不真→回退基效果"是有意设计，否则 `--validate` 报错） |
+| `base_fallback` | 否 | `true`＝确认"variants 与非空基 effect 并存、变体皆不真时回退基效果"是有意设计（"默认＋升级 instead/also"型条目用） |
 | `setup` | 否 | 前置动作的条目 id（可以是一个字符串，也可以是 id 列表——标记有多个来源时）。条件依赖某种标记，而标记要靠队友或本特工先做一个动作时填 |
 | `choice` | 否 | **依赖战前选派时必填**：`{"group": "…", "name": "…", "prompt": "…"}`。`group` 标明是哪一类选择（`equipment` 装备四选、`chapter_tactic` 战团战术择二、`combat_doctrine` 条令择一、`operative_option` 特工配装等），`name` 是这一项的短名。程序不会把带 `choice` 的条目自动套进"常驻"或"全部可叠加"，必须由用户用 `--selected` 点名；没点名时在"需要你确认的前提"里逐条问，并给出"若已选派"的数值 |
 | `tier` | 是 | `T0`~`T4`，见下 |
@@ -117,7 +118,7 @@
 | `target_cannot_retain_cover_save` | 无 | 目标因任何原因不能保留掩体豁免 |
 | `target_near_attacker_team` | `v`：英寸，可选 `keywords_any` | 目标在攻方队伍任一特工的多少寸内（且对该特工可见）；`keywords_any` 限定只算带这些关键词的友军 |
 | `target_in_attacker_territory` | 无 | 目标在攻方的领土内 |
-| `friendly_within` | `keywords_any`，`v`：英寸，可选 `keywords_none` | 射手多少寸内有可见友军，关键词任一命中（不含射手自己）；`keywords_none` 用来排除带某些关键词的友军（如排除地精） |
+| `friendly_within` | `keywords_any`，`v`：英寸，可选 `keywords_none`、`operative`、`visible` | 射手多少寸内有友军，关键词任一命中（不含射手自己）；`keywords_none` 用来排除带某些关键词的友军（如排除地精）；`operative` 按特工 id 精确点名友军（如 `["hunter-clade:alpha"]`，40）；**可见性按原文**（23）：默认不要求可见，仅当原文写明可见时加 `"visible": true`。命令行对应 `--friendlies "关键词:寸,..."`——一段可用 `+` 带多个关键词表示同一名友军（`"ALPHA+VANGUARD:3"`），或直接给特工 id（`"hunter-clade:alpha:3"`） |
 | `resource` | `name`，`min`，可带 `prompt` | 某种可累计的资源至少有多少（如恨意点数、死焰等级、储罐档位）；用户用 `--res 名=值` 提供；没提供时进待确认，问"是否至少 min" |
 | `tp_min` / `tp_max` | `v` | 转折点编号的范围 |
 | `custom` | `name`，`prompt` | 以上都表达不了的条件，必须带中文问句 |
@@ -175,6 +176,7 @@
 | `def_salvage_fail_on_two_fails` | `true` | 掷出两颗以上失败的防御骰时，弃一颗、另一颗保留为普成 |
 | `counts_as_in_cover` | `"light"` 或 `"heavy"` | 该特工视为借这一类地形处于掩体中（得到一个掩体豁免）；本来就在掩体中则无变化；会被索敌（轻型）或制高点反制 |
 | `one_crit_as_normal` | `true` | 每段序列第一颗砍穿的暴击改按普伤结算（守方的限次规则） |
+| `ignore_injured` | `true` | **守方条目**：本条的命中恶化（`attacker_hit_worsen`）与射手重创**不叠加**（16）——重创的 +1 已计入时本条只补差额，总恶化恒 max(本条恶化, 1)。原文写 "this isn't cumulative with being injured" 类条款用这个键，不要再用 notes 写"适用时不传 injured" |
 
 "整颗忽略某次伤害"用 `dmg_reduce` 的 `amount: 99` 约定表达（引擎每颗伤害下限为 0，等价于整颗不算）。
 
@@ -187,6 +189,10 @@
 **只列不算的效果**（写进 `notes`，不进 `effect`）：洪流、爆炸及其次要目标；溅射型的带距离毁灭；晕眩、震撼；限定次数；APL 增减；改变命令或位置；把某颗骰的伤害设为固定值；替换序列中的一颗骰。
 
 带距离前缀的毁灭（如 `1" Devastating 1`）：对主目标照常记 `devastating`，溅射写进 `notes`。
+
+**已撤卡特工（程序侧契约，57）**：数据集 operative 级字段 `"withdrawn": true`（kt-override/1
+覆盖层允许写字符串 `"true"`；程序按真值兼容布尔与字符串）＋可选 `"withdrawn_note"`。
+`kt_calc --atk/--def` 命中即拒绝计算并提示 note；登记表不需为此建条目。
 
 ## tier（投入档）
 
