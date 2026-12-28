@@ -21,7 +21,7 @@
         "type": "faction_rule",
         "name_en": "Ruthless Efficiency",
         "name_zh": "无情效率",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/faction_rules/0"
+        "anchor": "kt_data/teams/exaction-squad.json#/faction_rules/0"
       },
       "text_en": "A target, whether marked to be apprehended or eliminated, stands little chance of escaping the attention of an Adeptus Arbites Exaction Squad.\nWhenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you’re selecting a valid target, you can use this rule. If you do, having other friendly EXACTION SQUAD operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
       "side": "attacker",
@@ -50,7 +50,7 @@
         "type": "faction_rule",
         "name_en": "Marked for Justice",
         "name_zh": "标记审判",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/faction_rules/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/faction_rules/1"
       },
       "text_en": "Exaction Squads prioritise their targets, focusing their ire on those marked for immediate punishment before moving on to the next transgressor.\nSTRATEGIC GAMBIT. Select one enemy operative to be your mark for the turning point. Whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against your mark, that friendly operative’s weapons have the Punishing weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
       "side": "attacker",
@@ -81,7 +81,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "执行射击动作时",
-      "notes": "标注STRATEGIC GAMBIT的战略诡计，不花CP。标记失能后可选新标记。近战与反击分支不建模。惩戒＝保留到暴成时1颗失败改按普通成功保留。",
+      "notes": "标注STRATEGIC GAMBIT的战略诡计，不花CP，选定为转折点标记（官方问答，官方行615-620：多目标射击中标记被打倒时，新标记在该行动结束、失能特工移除后另选——A: At the end of that action, after incapacitated operatives are removed）。近战与反击分支不建模。惩戒＝保留到暴成时1颗失败改按普通成功保留。",
       "duration": "turning_point"
     },
     {
@@ -90,7 +90,7 @@
         "type": "strategy_ploy",
         "name_en": "GUILT REVEALS ITSELF",
         "name_zh": "罪恶自我揭示",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/0"
+        "anchor": "kt_data/teams/exaction-squad.json#/ploys/strategy/0"
       },
       "text_en": "Whenever you’re selecting a valid target for a friendly EXACTION SQUAD operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly EXACTION SQUAD operative is within 2\" as normal.",
       "side": "attacker",
@@ -118,7 +118,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "选择有效目标时",
-      "notes": "不能借掩体作目标的半径由2寸扩到4寸，但如常不剥掩体豁免（除非射手在2寸内，那时目标本就不能在掩体）——语义等同有限距离的索敌。"
+      "notes": "不能借掩体作目标的半径由2寸扩到4寸，但如常不剥掩体豁免（除非射手在2寸内，那时目标本就不能在掩体）——语义等同有限距离的索敌。官方问答（PREVIOUS RULES COMMENTARIES，官方行599-604）：对手有'不可被选为有效目标（仅 2\" 例外）'规则（如 HERNKYN YAEGIR In Position）时，问 2\" 例外是否放大到 4\"——A: Yes。原文：'does this increase the 2\" distance exception to 4\"? / Yes.'"
     },
     {
       "id": "exaction-squad:inviolate-jurisdiction",
@@ -126,7 +126,7 @@
         "type": "strategy_ploy",
         "name_en": "INVIOLATE JURISDICTION",
         "name_zh": "不可侵犯管辖",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/ploys/strategy/1"
       },
       "text_en": "Whenever an operative is shooting a friendly EXACTION SQUAD operative that’s within 2\" of an objective marker or an enemy operative, you can re-roll one of your defence dice.",
       "side": "defender",
@@ -163,7 +163,7 @@
         "type": "strategy_ploy",
         "name_en": "TERMINAL DECREE",
         "name_zh": "终极判决",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/3"
+        "anchor": "kt_data/teams/exaction-squad.json#/ploys/strategy/3"
       },
       "text_en": "Whenever a friendly EXACTION SQUAD operative is shooting an enemy operative within 6\" of it, or whenever a friendly EXACTION SQUAD GUNNER operative is shooting, that friendly operative’s ranged weapons have the Balanced weapon rule.",
       "side": "attacker",
@@ -223,7 +223,7 @@
         "type": "firefight_ploy",
         "name_en": "LONG ARM OF THE EMPEROR'S LAW",
         "name_zh": "帝王律法之长臂",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/0"
+        "anchor": "kt_data/teams/exaction-squad.json#/ploys/firefight/0"
       },
       "text_en": "Use this firefight ploy when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a weapon with the Range x weapon rule (excluding frag or krak grenade). Until the end of that action, add 3\" to x.",
       "side": "attacker",
@@ -251,7 +251,7 @@
         "type": "firefight_ploy",
         "name_en": "EXACT PUNISHMENT",
         "name_zh": "精准惩戒",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/ploys/firefight/1"
       },
       "text_en": "Use this firefight ploy after an enemy operative shoots against or fights against a friendly EXACTION SQUAD operative within 6\" of it, and that friendly operative isn’t incapacitated as a result. That friendly operative can immediately perform either a free Shoot or a free Fight action, but you cannot select any other enemy operative as a valid target or to fight against during that action (note that secondary targets from the Blast weapon rule can still be targeted).",
       "side": "attacker",
@@ -279,7 +279,7 @@
         "type": "firefight_ploy",
         "name_en": "EXECUTION ORDER",
         "name_zh": "执行令",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/3"
+        "anchor": "kt_data/teams/exaction-squad.json#/ploys/firefight/3"
       },
       "text_en": "Use this firefight ploy when an enemy operative performs a mission action (excluding Breach and Operate Hatch). Alternatively, use it at the end of the Firefight phase and select one enemy operative that controls an objective marker. In either case, the next time your opponent would activate that enemy operative, you can interrupt that activation and activate a ready friendly EXACTION SQUAD operative. If you do, during that activation, that friendly operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, that friendly operative’s activation is cancelled). After completing that friendly operative’s activation, continue that enemy operative’s activation (if possible). You cannot use this ploy again until that enemy operative is activated or incapacitated.",
       "side": "attacker",
@@ -299,7 +299,7 @@
         "limit": "每个转折点一次；该敌方特工被激活或失能前不能再用"
       },
       "timing": "打断敌方激活时",
-      "notes": "打断激活并强制该特工先对指定敌方特工射击/近战——目标合法性约束与激活顺序，均不建模数值。"
+      "notes": "打断激活并强制该特工先对指定敌方特工射击/近战——目标合法性约束与激活顺序，均不建模数值。官方问答（官方行592-598）：被指定目标被对方规则阻止射击/近战时，激活是否取消——A: No. Continue its activation as though the requirements of the Execution Order firefight ploy have been fulfilled."
     },
     {
       "id": "exaction-squad:special-issue-shells",
@@ -307,7 +307,7 @@
         "type": "equipment",
         "name_en": "SPECIAL ISSUE SHELLS",
         "name_zh": "特制弹药",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/equipment/faction/3"
+        "anchor": "kt_data/teams/exaction-squad.json#/equipment/faction/3"
       },
       "text_en": "Up to twice per turning point, when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a combat shotgun, executioner shotgun, scoped shotpistol or shotpistol, you can use this rule. If you do, select one of the following weapon rules for that weapon to have until the end of that action: Saturate. Piercing 1, but only if the target has a Save stat of 3+ or better. Torrent 1\", but you cannot select more than one secondary target.",
       "side": "attacker",
@@ -381,7 +381,7 @@
         "type": "operative_ability",
         "name_en": "Engendered Focus",
         "name_zh": "强化专注",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/1/abilities/0"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/1/abilities/0"
       },
       "text_en": "You can ignore any changes to this operative’s stats (including its weapons’ stats, but excluding its Save stat).",
       "side": "attacker",
@@ -414,7 +414,7 @@
         "type": "operative_ability",
         "name_en": "Zealous Dedication",
         "name_zh": "狂热奉献",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/1/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/1/abilities/1"
       },
       "text_en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
       "side": "defender",
@@ -455,7 +455,7 @@
         "type": "operative_ability",
         "name_en": "APPREHEND",
         "name_zh": "逮捕",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/5/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/5/abilities/1"
       },
       "text_en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
       "side": "defender",
@@ -485,7 +485,7 @@
         "type": "operative_ability",
         "name_en": "APPREHEND",
         "name_zh": "逮捕",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/5/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/5/abilities/1"
       },
       "text_en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
       "side": "defender",
@@ -523,7 +523,7 @@
         "type": "operative_ability",
         "name_en": "Attack Pattern",
         "name_zh": "攻击形态",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/4/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/4/abilities/1"
       },
       "text_en": "STRATEGIC GAMBIT in the first turning point. Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle: Aggressive: Its melee weapons have the Relentless weapon rule. Swift: Add 2\" to its Move stat. Defensive: Improve its Save stat by 1.",
       "side": "defender",
@@ -563,7 +563,7 @@
         "type": "operative_ability",
         "name_en": "VERISCANT",
         "name_zh": "核实扫描",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/6/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/6/abilities/1"
       },
       "text_en": "Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Lethal 5+ and Severe weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -593,7 +593,7 @@
         "type": "operative_ability",
         "name_en": "VERISCANT",
         "name_zh": "核实扫描",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/6/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/6/abilities/1"
       },
       "text_en": "Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Lethal 5+ and Severe weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -629,7 +629,8 @@
         "limit": "不限"
       },
       "timing": "射击被核实扫描的目标时",
-      "notes": "致命5+＝命中值及以上的成功按暴成保留。近战与反击分支不建模。"
+      "notes": "致命5+＝≥5的成功按暴成保留。近战与反击分支不建模。卡片正文与勘误引文两读（官方行176-182 vs 564-568）：勘误版句尾增 '; if the weapon already has that weapon rule, it also has the Lethal 5+ weapon rule.'——按现行卡片正文为准，本条不采。",
+      "ambiguity": true
     },
     {
       "id": "exaction-squad:spot-setup",
@@ -637,7 +638,7 @@
         "type": "operative_ability",
         "name_en": "SPOT",
         "name_zh": "侦测",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/8/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/8/abilities/1"
       },
       "text_en": "Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -659,7 +660,7 @@
         "limit": "不限"
       },
       "timing": "启示者执行侦测独特行动时",
-      "notes": "目标须对启示者可见且在其8寸内，持续到本转折点结束；执行时不能在敌方特工控制范围内。独特行动默认1AP。"
+      "notes": "目标须对启示者可见且在其8寸内，持续到本转折点结束；执行时不能在敌方特工控制范围内。独特行动默认1AP。卡片正文与勘误引文两读（官方行202-208 vs 569-575）：勘误版另限触发者在宣判官3寸内，按现行卡片正文为准不采，详见 kasrkin 对应主条目口径。"
     },
     {
       "id": "exaction-squad:spot",
@@ -667,7 +668,7 @@
         "type": "operative_ability",
         "name_en": "SPOT",
         "name_zh": "侦测",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/8/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/8/abilities/1"
       },
       "text_en": "Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -698,8 +699,9 @@
         "limit": "不限"
       },
       "timing": "射击被侦测的目标时",
-      "notes": "索敌（轻型）＝选目标时对方不能用轻型地形作掩体（不剥掩体豁免）。",
-      "duration": "turning_point"
+      "notes": "索敌（轻型）＝选目标时对方不能用轻型地形作掩体（不剥掩体豁免）。卡片正文与勘误引文两读（官方行202-208 vs 569-575）：勘误版把触发者限定为'within 3\" of this operative'（宣判官3寸内）的友方并加 SUPPORT 关键词——按现行卡片正文为准，本条不采。",
+      "duration": "turning_point",
+      "ambiguity": true
     },
     {
       "id": "exaction-squad:optics-setup",
@@ -707,7 +709,7 @@
         "type": "operative_ability",
         "name_en": "OPTICS",
         "name_zh": "瞄准",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/7/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/7/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -737,7 +739,7 @@
         "type": "operative_ability",
         "name_en": "OPTICS",
         "name_zh": "瞄准",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/7/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/7/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -785,7 +787,7 @@
         "type": "operative_ability",
         "name_en": "OPTICS",
         "name_zh": "瞄准",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/7/abilities/1"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/7/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -827,7 +829,7 @@
         "type": "equipment",
         "name_en": "STROBING PHOSPHOR-LUMEN",
         "name_zh": "频闪磷光灯",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/equipment/faction/2"
+        "anchor": "kt_data/teams/exaction-squad.json#/equipment/faction/2"
       },
       "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly EXACTION SQUAD operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
       "side": "defender",
@@ -871,7 +873,7 @@
         "type": "operative_ability",
         "name_en": "Close Quarters Vigilance",
         "name_zh": "近距离警戒",
-        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/10/abilities/0"
+        "anchor": "kt_data/teams/exaction-squad.json#/operatives/10/abilities/0"
       },
       "text_en": "This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn’t performed the Charge action during the activation, or if it’s a counteraction. Note this operative isn’t restricted from performing the Charge action after performing the Shoot action.",
       "side": "attacker",
@@ -928,6 +930,10 @@
     {
       "name_en": "MEDIKIT",
       "why": "只回血"
+    },
+    {
+      "name_en": "MEDIKIT (Proctor-exactant)",
+      "why": "只回血（2D3），不影响造伤——官方有而两源曾缺，覆盖层已补（官方行33-39）"
     },
     {
       "name_en": "Handler",

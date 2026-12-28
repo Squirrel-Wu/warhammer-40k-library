@@ -34,7 +34,7 @@
       "tier": "T1",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "执行射击动作时",
-      "notes": "两个高度档互斥取一：目标低 4 寸以上取精准 2，低 2 寸以上不足 4 寸取精准 1，低不足 2 寸则无精准（变体都不命中即无效果）。精准直留骰不掷、不可重投（引擎口径）；精准直留骰与遮挡弃成功的交互见 ENGINE 存疑 1。沃尔库斯据点与围城据点的射击台也是制高点地形，本条照用（见 killzone_volkus.json 的 rules_notes）。"
+      "notes": "两个高度档互斥取一：目标低 4 寸以上取精准 2，低 2 寸以上不足 4 寸取精准 1，低不足 2 寸则无精准（变体都不命中即无效果）。精准直留骰不掷、不可重投且无点数结果（官方问答确认，core_rules_update_log_20261202.txt；引擎口径一致）；一颗骰只能被保留一次，明写改变保留结果的规则（如严酷）才可在保留后再改；精准直留骰与遮挡弃成功的交互见 ENGINE 存疑 1。沃尔库斯据点与围城据点的射击台也是制高点地形，本条照用（见 killzone_volkus.json 的 rules_notes）。"
     },
     {
       "id": "core:vantage-conceal-legality",
@@ -95,7 +95,12 @@
     "目标在掩体中时守方可不掷而直留一颗普成作掩体豁免（core_rules 347 行）——基础序列，引擎实现，非强化。",
     "制高点遮挡豁免：判定遮挡时忽略与射手或目标所在制高点地形模型相连（同一地形模型的任一部分）的重型地形（killzones 178、197-198 行）——几何判定，场景层处理。",
     "从下方射击制高点上的目标时，高于瞄准线且在目标控制范围内的壁垒视为 intervening，据此判掩体（killzones 180 行）——几何判定，场景层处理。",
-    "制高点地形同时也是轻型地形，制高点上的特工常可借其获得掩体豁免或避免成为有效目标（killzones 172、182 行）。"
+    "制高点地形同时也是轻型地形，制高点上的特工常可借其获得掩体豁免或避免成为有效目标（killzones 172、182 行）。",
+    "攻击骰的成功同时结算：守方的减伤/免伤类规则可自选其中一颗正在结算的成功来减或免（core_rules_update_log_20261202.txt PREVIOUS RULES COMMENTARIES）。",
+    "同颗攻击骰造成的追加伤可被守方减/免伤规则作用；毁灭 X 的伤害不算追加伤、不可被减/免（core_rules_update_log_20261202.txt RULES COMMENTARY）——引擎 dmg_reduce 不作用于毁灭的口径与官方一致。",
+    "不掷而直留为成功的骰（掩体豁免、精准）不可重投、也没有点数结果；一颗骰只能被保留一次，明写改变保留结果的规则（如严酷）才可在保留后再改（core_rules_update_log_20261202.txt RULES COMMENTARY）。",
+    "不能借规则使对手重投一颗已重投过的骰（core_rules_update_log_20261202.txt RULES COMMENTARY）——引擎按每颗骰最多重投一次合并建模。",
+    "阻挡地形只在瞄准线于触及特工底座之前穿过它时才算 intervening（core_rules_update_log_20261202.txt RULES COMMENTARY November '26）——几何判定，场景层处理。"
   ],
   "not_for_shooting": [
     {"name_en": "Vantage — moving across obstructions", "why": "被敌方特工或其他地形挡住时可在制高点地形上绕行而不落下（killzones 186 行），只影响移动"}

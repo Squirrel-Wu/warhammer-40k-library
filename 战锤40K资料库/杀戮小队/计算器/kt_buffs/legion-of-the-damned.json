@@ -19,7 +19,7 @@
         "weapon_rule_any": null
       },
       "text_en": "During this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol or boltgun must be selected for at least one of them.",
-      "anchor": "kt_data/site/teams/legion-of-the-damned.json#/faction_rules/1",
+      "anchor": "kt_data/teams/legion-of-the-damned.json#/faction_rules/1",
       "when": [
         {
           "k": "resource",
@@ -45,7 +45,7 @@
         "type": "faction_rule",
         "name_en": "Pyromortis",
         "name_zh": "焚身业火",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/faction_rules/1"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/faction_rules/1"
       },
       "text_en": "Add 1 to both Dmg stats of this operative’s weapons.",
       "side": "attacker",
@@ -85,13 +85,13 @@
         "type": "operative_ability",
         "name_en": "Grasp of Reality",
         "name_zh": "紧抓现域",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/0/abilities/0"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/operatives/0/abilities/0"
       },
       "text_en": "Increase this operative’s PYROMORTIS level by 1. Whenever this operative counteracts, you can change its order first.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["legion-of-the-damned:0"],
+        "operative": ["legion-of-the-damned:legionnaire-sergeant"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -114,13 +114,13 @@
         "type": "operative_ability",
         "name_en": "Iron Halo",
         "name_zh": "钢铁光环",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/0/abilities/1"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/operatives/0/abilities/1"
       },
       "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
-        "operative": ["legion-of-the-damned:0"],
+        "operative": ["legion-of-the-damned:legionnaire-sergeant"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -152,13 +152,13 @@
         "type": "operative_ability",
         "name_en": "Vexilla Mortis",
         "name_zh": "殁亡旌旗",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/2/abilities/0"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/operatives/2/abilities/0"
       },
       "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative visible to and within 6\" of this operative either is activated or materialises, you can use this rule. If you do, until the end of the turning point, increase that friendly operative’s PYROMORTIS level by 1.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["legion-of-the-damned:2"],
+        "operative": ["legion-of-the-damned:legionnaire-ancient"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -181,13 +181,13 @@
         "type": "operative_ability",
         "name_en": "Burning Vanguard",
         "name_zh": "炽火先锋",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/3/abilities/0"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/operatives/3/abilities/0"
       },
       "text_en": "When this operative materialises, ignore the Heavy weapon rule of weapons on its datacard until the end of that activation.",
       "side": "attacker",
       "affects": "shooting",
       "applies": {
-        "operative": ["legion-of-the-damned:3"],
+        "operative": ["legion-of-the-damned:legionnaire-incinerator"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -218,13 +218,13 @@
         "type": "operative_ability",
         "name_en": "Flaming Vengeance",
         "name_zh": "复仇烈焰",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/4/abilities/0"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/operatives/4/abilities/0"
       },
       "text_en": "When this operative materialises, you can do one of the following: This operative is treated as performing the Dash action instead of the Reposition action, taking precedence over the normal Arrive in Time of Need rules. Increase this operative’s PYROMORTIS level by 1 until the end of that activation.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["legion-of-the-damned:4"],
+        "operative": ["legion-of-the-damned:spectral-legionnaire"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -252,7 +252,7 @@
         "type": "strategy_ploy",
         "name_en": "DAMNATION BOLTS",
         "name_zh": "咒缚爆矢",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/ploys/strategy/0"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/ploys/strategy/0"
       },
       "text_en": "Whenever a friendly LEGION OF THE DAMNED operative is shooting with a bolt pistol or boltgun, if its PYROMORTIS level is equal to or higher than the target’s APL stat, that friendly operative’s weapons have the Lethal 5+ weapon rule.",
       "side": "attacker",
@@ -295,7 +295,7 @@
         "type": "strategy_ploy",
         "name_en": "BURNING MALICE",
         "name_zh": "炽热恨意",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/ploys/strategy/1"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/ploys/strategy/1"
       },
       "text_en": "You gain a number of Malice points equal to the turning point number (to a maximum of 4). Whenever a friendly LEGION OF THE DAMNED operative is shooting against or fighting against an enemy operative, after you roll your attack dice, but before re-rolls, if the number of your successes is less than that friendly operative’s PYROMORTIS level, you can spend one of your Malice points to re-roll one of your attack dice. At the end of the turning point, discard your Malice points.",
       "side": "attacker",
@@ -337,7 +337,7 @@
         "type": "firefight_ploy",
         "name_en": "THE EMPEROR’S WRATH",
         "name_zh": "帝皇之怒",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/ploys/firefight/3"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/ploys/firefight/3"
       },
       "text_en": "Use this firefight ploy after rolling your attack dice for a friendly LEGION OF THE DAMNED operative, if it’s shooting against, fighting against or retaliating against an enemy operative that’s within your territory. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if it’s an activation during which that friendly operative also materialised, its weapons have the Relentless weapon rule until the end of that sequence instead.",
       "side": "attacker",
@@ -386,7 +386,7 @@
         "type": "equipment",
         "name_en": "GHEIST SHELLS",
         "name_zh": "幽魂子弹",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/equipment/faction/0"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/equipment/faction/0"
       },
       "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of the action, that weapon has the Saturate and 1\" Devastating 1 weapon rules.",
       "side": "attacker",
@@ -422,7 +422,7 @@
         "type": "equipment",
         "name_en": "SEALS OF EXECRATION",
         "name_zh": "憎恶封印",
-        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/equipment/faction/3"
+        "anchor": "kt_data/teams/legion-of-the-damned.json#/equipment/faction/3"
       },
       "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
       "side": "attacker",

@@ -61,7 +61,7 @@
       "tier": "T2",
       "cost": {"cp": 0, "ap": 0, "limit": "每枚标识每个转折点一次"},
       "timing": "执行任务行动（补充弹药）时",
-      "notes": "前置动作条目（affects: non_damage）：弹药库标识须战前完全设在己方领地内（原文 53 行）；执行时特工不能处于敌方特工控制范围内、标识须属于你。重掷效果由 universal:ammo-resupply-reroll 承载，经 setup 关联。"
+      "notes": "前置动作条目（affects: non_damage）：弹药库标识须战前完全设在己方领地内（官方 02-12 版 12-13 行）；执行时特工不能处于敌方特工控制范围内、标识须属于你。重掷效果由 universal:ammo-resupply-reroll 承载，经 setup 关联。"
     },
     {
       "id": "universal:ammo-resupply-reroll",
@@ -85,7 +85,7 @@
       "cost": {"cp": 0, "ap": 0, "limit": "效果期内每次射击可重投一颗（持续到下一转折点开始）"},
       "duration": "turning_point",
       "timing": "执行射击动作掷攻击骰时",
-      "notes": "仅限从其数据卡上的武器（from its datacard）：以 applies.weapon_source = datacard 表达，通用装备的爆破手雷等装备武器不适用。控制标识只是执行前置动作的条件，效果一经获得持续到下一转折点开始，原文不要求持续控制标识。重掷互斥由程序合并：每颗骰最多重投一次，与均衡、指挥重掷同颗互斥。"
+      "notes": "仅限从其数据卡上的武器（from its datacard）：以 applies.weapon_source = datacard 表达，通用装备的爆破手雷等装备武器不适用。控制标识只是执行前置动作的条件，效果一经获得持续到下一转折点开始，原文不要求持续控制标识。重掷互斥由程序合并：每颗骰最多重投一次，与均衡、指挥重掷同颗互斥。官方 02-12 版此段 re‑roll 用不换行连字形（U+2011），本表按 Wahapedia 转录取 ASCII 连字符，语义无差。"
     },
     {
       "id": "universal:smoke-grenade-place",
@@ -104,7 +104,7 @@
       "tier": "T2",
       "cost": {"cp": 0, "ap": 1, "limit": "整场等于该行动的选型次数（选 2 烟雾＝2 次，选 1 烟雾＝1 次）"},
       "timing": "执行独特行动时",
-      "notes": "放置动作条目：标识须放在特工 6 寸内且对其可见（或在其可见地形模型的制高点地形上）；特工不能处于敌方特工控制范围内时执行。标识持续：下一战略阶段就绪步骤掷 D3，完成等量激活后或转折点结束时（先到者）移除。烟雾对射击序列的三项效果见 universal:smoke-target-obscured、universal:smoke-shooter-obscured、universal:smoke-pierce-downgrade（经 setup 关联）。"
+      "notes": "放置动作条目：标识须放在特工 6 寸内且对其可见（或在其可见地形模型的制高点地形上）；特工不能处于敌方特工控制范围内时执行。标识持续：下一战略阶段就绪步骤掷 D3，完成等量激活后或转折点结束时（先到者）移除。官方 02-12 版（universal_equipment_20261202.txt 173-178 行）持续句作 'equal to the result'（即该 D3 的结果）、穿刺句末有句号（163-172 行）；本条按 Wahapedia 转录（'equal to that D3'、句末无句号），语义一致，逐字官方句见 universal:smoke-pierce-downgrade。烟雾对射击序列的三项效果见 universal:smoke-target-obscured、universal:smoke-shooter-obscured、universal:smoke-pierce-downgrade（经 setup 关联）。"
     },
     {
       "id": "universal:smoke-target-obscured",
@@ -112,7 +112,7 @@
         "type": "universal",
         "name_en": "SMOKE GRENADE",
         "name_zh": "烟雾手雷",
-        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:124"
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_20261202.txt:163"
       },
       "text_en": "While an operative is wholly within an area of smoke, it’s obscured to operatives more than 2\" from it, and vice versa.",
       "side": "defender",
@@ -136,7 +136,7 @@
         "type": "universal",
         "name_en": "SMOKE GRENADE",
         "name_zh": "烟雾手雷",
-        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:124"
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_20261202.txt:163"
       },
       "text_en": "While an operative is wholly within an area of smoke, it’s obscured to operatives more than 2\" from it, and vice versa.",
       "side": "attacker",
@@ -159,9 +159,9 @@
         "type": "universal",
         "name_en": "SMOKE GRENADE",
         "name_zh": "烟雾手雷",
-        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:124"
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_20261202.txt:165"
       },
-      "text_en": "In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2\" of each other",
+      "text_en": "In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2\" of each other.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": ["Piercing"]},
@@ -174,7 +174,7 @@
       "tier": "T1",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "执行射击动作选定武器时",
-      "notes": "穿刺 2 / 穿暴 2 在射击完全处于烟雾区域内的目标时降为 1；仅恰为 2 时降，穿刺 1 不适用，穿 3+ 遇烟雾无原文、引擎不改值（ENGINE 不支持清单）。降级不是加成，effect 词表无对应键：引擎以 smoke=True 参数实现（ENGINE 接口表），故 affects: non_damage、由场景传参。"
+      "notes": "穿刺 2 / 穿暴 2 在射击完全处于烟雾区域内的目标时降为 1；仅恰为 2 时降，穿刺 1 不适用，穿 3+ 遇烟雾无原文、引擎不改值（ENGINE 不支持清单）。官方 PREVIOUS RULES COMMENTARIES（universal_equipment_20261202.txt 265-272 行）：烟雾降为穿刺 1 后，可再叠加另一条使穿刺变差的规则以完全无视穿刺（A: Yes）——降级与其他减穿效果可叠加。降级不是加成，effect 词表无对应键：引擎以 smoke=True 参数实现（ENGINE 接口表），故 affects: non_damage、由场景传参。"
     },
     {
       "id": "universal:portable-barricade-protective",
@@ -182,7 +182,7 @@
         "type": "universal",
         "name_en": "PORTABLE BARRICADE — Protective",
         "name_zh": "可移动掩体（保护）",
-        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:106"
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_20261202.txt:117"
       },
       "text_en": "Protective: While an operative is in cover from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).",
       "side": "defender",
@@ -197,7 +197,7 @@
       "tier": "T1",
       "cost": {"cp": 0, "ap": 0, "limit": "不限"},
       "timing": "结算防御骰时",
-      "notes": "引擎口径 max(2, save − save_add) 即最高 2+，与原文一致。Portable 句（仅特工与盾相连且盾构成阻碍时才提供掩护，忽略脚部）属场景几何，不建模；脚部不重要且暴露。"
+      "notes": "引擎口径 max(2, save − save_add) 即最高 2+，与原文一致。Portable 句（仅特工与盾相连且盾构成阻碍时才提供掩护，忽略脚部）属场景几何，不建模；脚部不重要且暴露。官方 RULES COMMENTARY（November '26，universal_equipment_20261202.txt 210-213 行）：特工必须在便携路障内侧才算与其相连并获得掩护（A: Yes）。"
     }
   ],
   "weapons": [

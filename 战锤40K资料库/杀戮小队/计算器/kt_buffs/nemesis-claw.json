@@ -5,7 +5,7 @@
     "n": 2,
     "applies": null,
     "text_en": "During each friendly NEMESIS CLAW operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or scoped bolt pistol must be selected for at least one of them.",
-    "anchor": "kt_data/site/teams/nemesis-claw.json#/faction_rules/0",
+    "anchor": "kt_data/teams/nemesis-claw.json#/faction_rules/0",
     "note": "至少一次射击必须选爆矢手枪、爆矢枪或带瞄准镜的爆矢手枪；反应条款不在此字段（见 not_for_shooting）。"
   },
   "entries": [
@@ -15,14 +15,14 @@
         "type": "operative_ability",
         "name_en": "Cruel Tormenter",
         "name_zh": "残暴折磨者",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/operatives/7/abilities/0"
+        "anchor": "kt_data/teams/nemesis-claw.json#/operatives/7/abilities/0"
       },
       "text_en": "Whenever this operative is shooting against, fighting against or retaliating against an injured enemy operative, or an enemy operative that has a Wounds stat of 7 or less, this operative’s weapons have the Lethal 5+ weapon rule.",
       "side": "attacker",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "nemesis-claw:7"
+          "nemesis-claw:night-lord-warrior"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -59,7 +59,7 @@
         "type": "strategy_ploy",
         "name_en": "THE BLACK HUNT",
         "name_zh": "黑暗狩猎",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/ploys/strategy/1"
+        "anchor": "kt_data/teams/nemesis-claw.json#/ploys/strategy/1"
       },
       "text_en": "Whenever a friendly NEMESIS CLAW operative is shooting against, fighting against or retaliating against an enemy operative that was wounded at the start of the action, you can re-roll one of your attack dice.",
       "side": "attacker",
@@ -89,7 +89,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "掷攻击骰后",
-      "notes": "战略计谋：战略阶段启动，效果持续本转折点；近战／反击部分不建模。"
+      "notes": "战略计谋：战略阶段启动，效果持续本转折点；近战／反击部分不建模。卡片（官方行 251-259）作『who was wounded』，现行勘误（行 429-433）改『that was wounded at the start of the action』，数据集＝勘误文；每次射击行动各自判定行动开始时的状态，两措辞实务同读，条件不变。"
     },
     {
       "id": "nemesis-claw:preysight",
@@ -97,7 +97,7 @@
         "type": "strategy_ploy",
         "name_en": "PREYSIGHT",
         "name_zh": "猎杀视觉",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/ploys/strategy/2"
+        "anchor": "kt_data/teams/nemesis-claw.json#/ploys/strategy/2"
       },
       "text_en": "Whenever a friendly NEMESIS CLAW operative performs the Shoot action, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Range 6” and Seek Light weapon rules.",
       "side": "attacker",
@@ -133,9 +133,9 @@
         "type": "firefight_ploy",
         "name_en": "DEATH TO THE FALSE EMPEROR",
         "name_zh": "诛杀伪帝",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/ploys/firefight/1"
+        "anchor": "kt_data/teams/nemesis-claw.json#/ploys/firefight/1"
       },
-      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the IMPERIUM ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
       "side": "attacker",
       "affects": "shooting",
       "applies": {
@@ -183,7 +183,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "掷攻击骰后，效果至该序列结束",
-      "notes": "变体条件与条目 when 同时成立（帝国＋阿斯塔特帝国）才取无情；近战／反击部分不建模。"
+      "notes": "官方行 297-309（尾句行 302-303）：旧数据集两源同误作『IMPERIUM ADEPTUS ASTARTES』，官方为『ADEPTUS ASTARTES』；本条关键词条件本就按 IMPERIUM＋ADEPTUS ASTARTES 登记，随文本更正无需改 when/variants。近战／反击部分不建模。"
     },
     {
       "id": "nemesis-claw:in-midnight-clad",
@@ -191,7 +191,7 @@
         "type": "faction_rule",
         "name_en": "In Midnight Clad",
         "name_zh": "身披午夜",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/faction_rules/1"
+        "anchor": "kt_data/teams/nemesis-claw.json#/faction_rules/1"
       },
       "text_en": "Night Lords are one with the darkness, employing it as an ally and a weapon.\nWhenever an enemy operative is shooting a friendly NEMESIS CLAW operative, that friendly operative is obscured if both of the following are true:\n- It’s more than 8\" from enemy operatives it’s visible to.\n- It’s within 1\" of Heavy terrain that’s not lower than it, or any part of its base is underneath Vantage terrain.",
       "side": "defender",
@@ -237,7 +237,7 @@
         "type": "operative_ability",
         "name_en": "Screecher",
         "name_zh": "啸叫者",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/operatives/4/abilities/0"
+        "anchor": "kt_data/teams/nemesis-claw.json#/operatives/4/abilities/0"
       },
       "text_en": "Whenever an enemy operative within 3\" of this operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
       "side": "defender",
@@ -253,7 +253,7 @@
         {
           "k": "custom",
           "name": "attacker_near_screecher",
-          "prompt": "射击的敌方特工是否在啸叫者（Screecher，特工 nemesis-claw:4）3 寸内？"
+          "prompt": "射击的敌方特工是否在啸叫者（Screecher，特工 nemesis-claw:night-lord-screecher）3 寸内？"
         }
       ],
       "effect": {
@@ -274,7 +274,7 @@
         "type": "equipment",
         "name_en": "FLAYED SKIN",
         "name_zh": "剥制皮肤",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/equipment/faction/0"
+        "anchor": "kt_data/teams/nemesis-claw.json#/equipment/faction/0"
       },
       "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly NEMESIS CLAW operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
       "side": "defender",
@@ -312,12 +312,59 @@
       "notes": "原文只禁重掷结果为 1 的攻击骰，词表 deny_attacker_reroll_results 可精确表达。"
     },
     {
+      "id": "nemesis-claw:portent",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Prescience",
+        "name_zh": null,
+        "anchor": "kt_data/teams/nemesis-claw.json#/operatives/0/abilities/1"
+      },
+      "text_en": "PSYCHIC. In the Ready step of each Strategy phase, you gain D3 Prescience points. At the end of each turning point, discard your Prescience points. You can spend your Prescience points in the Firefight phase as follows (you cannot use each of the following rules more than once per turning point):\n• Foreboding: PSYCHIC. Whenever it’s your turn to activate a friendly operative, you can spend 1 of your Prescience points to skip that activation.\n• Portent: PSYCHIC. Whenever an attack dice inflicts Normal Dmg on this operative, you can spend 1 of your Prescience points to ignore that inflicted damage.\nYou cannot gain or spend your Prescience points if this operative is incapacitated.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "nemesis-claw:night-lord-visionary"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "prescience_points",
+          "min": 1,
+          "prompt": "是否还有预知点数（Prescience points）可消耗？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（耗 1 点预知点数）"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "只建模 Portent 子项（官方行 12-13）：耗 1 点预知点数忽略一颗普伤骰。amount 99＝整颗普伤忽略（与 iron-halo／impending-apotheosis 同约定）；scope first＝每条射击序列至多一次，每转折点一次的簿记由调用方处理。Foreboding（耗点跳过己方激活）不建模，见 not_for_shooting；特工失能时不能获得或消耗预知点数。"
+    },
+    {
       "id": "nemesis-claw:grisly-trophy",
       "source": {
         "type": "equipment",
         "name_en": "GRISLY TROPHY",
         "name_zh": "惊悚战利品",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/equipment/faction/2"
+        "anchor": "kt_data/teams/nemesis-claw.json#/equipment/faction/2"
       },
       "text_en": "Once per battle, when a friendly NEMESIS CLAW operative incapacitates an enemy operative within 2\" of it, you can use this rule. If you do, that friendly operative gains one of your Grisly Trophy tokens (if it doesn’t al ready have one). Whenever a friendly NEMESIS CLAW operative that has one of your Grisly Trophy tokens is visible to and within 2\" of an enemy operative, subtract 1 from the Atk stat of that enemy operative’s weapons.",
       "side": "defender",
@@ -364,14 +411,14 @@
         "type": "operative_ability",
         "name_en": "DISCONCERTING MIMICRY",
         "name_zh": "不安模仿",
-        "anchor": "kt_data/site/teams/nemesis-claw.json#/operatives/6/abilities/1"
+        "anchor": "kt_data/teams/nemesis-claw.json#/operatives/6/abilities/1"
       },
       "text_en": "PSYCHIC. Select one enemy operative within 6\" of this operative, then select one of the following for that enemy operative (you can only select each option once per battle): Until the end of its next activation, subtract 1 from its APL stat. Change its order. Perform a free Dash action with it (specify the location for your opponent to move it to). This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "legality",
       "applies": {
         "operative": [
-          "nemesis-claw:6"
+          "nemesis-claw:night-lord-ventrilokar"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -386,7 +433,7 @@
         "limit": "每个选项每场一次"
       },
       "timing": "执行该独特动作时",
-      "notes": "『改变其命令』选项可让隐蔽目标变为合法可选（射击合法性前置）；APL−1 与免费冲刺选项不建模。灵能（PSYKER）独特动作，不能在敌方控制范围内执行。"
+      "notes": "『改变其命令』选项可让隐蔽目标变为合法可选（射击合法性前置）；APL−1 与免费冲刺选项不建模。灵能（PSYKER）独特动作，不能在敌方控制范围内执行。官方问答（行 437-441）：强制冲刺不能套用对手的规则——不涉射击序列。"
     }
   ],
   "not_for_shooting": [
@@ -445,6 +492,18 @@
     {
       "name_en": "COMMS JAMMERS",
       "why": "禁止敌方 APL 增加，不属射击序列。"
+    },
+    {
+      "name_en": "Prescience (Foreboding)",
+      "why": "耗 1 点预知点数跳过己方特工一次激活，不属射击序列；预知点数每转折点备步骤得 D3、转折点结束清空（官方行 7-14）。"
+    },
+    {
+      "name_en": "PREMONITION",
+      "why": "耗 1 点预知点数换 1CP（费用经济），不属射击序列（官方行 16）。"
+    },
+    {
+      "name_en": "Terrorchem Poison",
+      "why": "持有恐惧试剂指示物的特工被激活时受 D3 伤，不属射击序列（官方行 69-70）。"
     }
   ]
 }

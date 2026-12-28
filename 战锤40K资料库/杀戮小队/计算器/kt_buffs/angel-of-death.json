@@ -5,7 +5,7 @@
     "n": 2,
     "applies": null,
     "text_en": "During each friendly ANGEL OF DEATH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt weapon must be selected for at least one of them, and if it’s a bolt sniper rifle or heavy bolter, 1 additional AP must be spent for the second action if both actions are using that weapon.",
-    "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/1",
+    "anchor": "kt_data/teams/angel-of-death.json#/faction_rules/1",
     "note": "至少一次必须选爆矢武器；两次都用爆矢狙击步枪或重型爆矢枪时，第二次行动额外花 1AP；反应条款不在此字段（见 not_for_shooting）。"
   },
   "entries": [
@@ -15,7 +15,7 @@
         "type": "faction_rule",
         "name_en": "Chapter Tactics: SHARPSHOOTER",
         "name_zh": "战团战术：神射手",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/faction_rules/0"
       },
       "text_en": "7. SHARPSHOOTER Whenever this operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its bolt weapons have the Accurate 1 and Severe weapon rules",
       "side": "attacker",
@@ -66,7 +66,7 @@
         "type": "faction_rule",
         "name_en": "Chapter Tactics: SIEGE SPECIALIST",
         "name_zh": "战团战术：攻城专家",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/faction_rules/0"
       },
       "text_en": "8. SIEGE SPECIALIST This operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is fighting or retaliating, enemy operatives cannot assist.",
       "side": "attacker",
@@ -105,7 +105,7 @@
         "type": "strategy_ploy",
         "name_en": "COMBAT DOCTRINE",
         "name_zh": "战斗条令",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/strategy/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/ploys/strategy/0"
       },
       "text_en": "Select one COMBAT DOCTRINE from those presented below. Whenever a friendly ANGEL OF DEATH operative is x, its weapons have the Balanced weapon rule. X is the COMBAT DOCTRINE you selected. Devastator Doctrine: Shooting an operative more than 6\" from it. Tactical Doctrine: Shooting an operative within 6\" of it. Assault Doctrine: Fighting or retaliating.",
       "side": "attacker",
@@ -180,7 +180,7 @@
         "type": "equipment",
         "name_en": "AUSPEX",
         "name_zh": "占卜仪",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/equipment/faction/3"
+        "anchor": "kt_data/teams/angel-of-death.json#/equipment/faction/3"
       },
       "text_en": "Once per turning point, when a friendly ANGEL OF DEATH operative performs the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of the activation / counteraction, enemy operatives within 8\" of that friendly operative cannot be obscured.",
       "side": "attacker",
@@ -222,14 +222,14 @@
         "type": "operative_ability",
         "name_en": "Grenadier",
         "name_zh": "掷弹兵",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/3/abilities/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/operatives/3/abilities/0"
       },
       "text_en": "This operative can use frag and krak grenade s (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
       "side": "attacker",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "angel-of-death:3"
+          "angel-of-death:assault-intercessor-grenadier"
         ],
         "keywords_any": null,
         "weapon_kind": "ranged",
@@ -258,14 +258,14 @@
         "type": "operative_ability",
         "name_en": "OPTICS",
         "name_zh": "瞄准",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/8/abilities/1"
+        "anchor": "kt_data/teams/angel-of-death.json#/operatives/8/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "angel-of-death:8"
+          "angel-of-death:eliminator-sniper"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -297,7 +297,7 @@
         "type": "equipment",
         "name_en": "PURITY SEALS",
         "name_zh": "纯洁印章",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/equipment/faction/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/equipment/faction/0"
       },
       "text_en": "Once per turning point, when a friendly ANGEL OF DEATH operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
       "side": "attacker",
@@ -333,7 +333,7 @@
         "type": "faction_rule",
         "name_en": "Chapter Tactics: STEALTHY",
         "name_zh": "战团战术：隐秘",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/faction_rules/0"
       },
       "text_en": "4. STEALTHY Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
       "side": "defender",
@@ -375,14 +375,14 @@
         "type": "operative_ability",
         "name_en": "Camo Cloak",
         "name_zh": "迷彩斗篷",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/8/abilities/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/operatives/8/abilities/0"
       },
       "text_en": "Whenever an operative is shooting this operative, ignore the Saturate weapon rule. This operative has the Stealthy CHAPTER TACTIC. If you selected that CHAPTER TACTIC, you can do both of its options (i.e. retain two cover saves – one normal and one critical success).",
       "side": "defender",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "angel-of-death:8"
+          "angel-of-death:eliminator-sniper"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -442,14 +442,14 @@
         "type": "operative_ability",
         "name_en": "Iron Halo",
         "name_zh": "钢铁光环",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/0/abilities/1"
+        "anchor": "kt_data/teams/angel-of-death.json#/operatives/0/abilities/1"
       },
       "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "angel-of-death:0"
+          "angel-of-death:space-marine-captain"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -482,7 +482,7 @@
         "type": "firefight_ploy",
         "name_en": "TRANSHUMAN PHYSIOLOGY",
         "name_zh": "超人体格",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/firefight/1"
+        "anchor": "kt_data/teams/angel-of-death.json#/ploys/firefight/1"
       },
       "text_en": "Use this firefight ploy when an operative is shooting a friendly ANGEL OF DEATH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
       "side": "defender",
@@ -513,7 +513,7 @@
         "type": "faction_rule",
         "name_en": "Chapter Tactics: HARDY",
         "name_zh": "战团战术：坚韧",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+        "anchor": "kt_data/teams/angel-of-death.json#/faction_rules/0"
       },
       "text_en": "6. HARDY Whenever an operative is shooting this operative, defence dice results of 5+ are critical successes.",
       "side": "defender",
@@ -550,7 +550,7 @@
         "type": "strategy_ploy",
         "name_en": "INDOMITUS",
         "name_zh": "不屈不挠",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/strategy/3"
+        "anchor": "kt_data/teams/angel-of-death.json#/ploys/strategy/3"
       },
       "text_en": "Whenever an operative is shooting a friendly ANGEL OF DEATH operative, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
       "side": "defender",
@@ -582,7 +582,7 @@
         "type": "strategy_ploy",
         "name_en": "AND THEY SHALL KNOW NO FEAR",
         "name_zh": "他们无所畏惧",
-        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/strategy/1"
+        "anchor": "kt_data/teams/angel-of-death.json#/ploys/strategy/1"
       },
       "text_en": "You can ignore any changes to the stats of friendly ANGEL OF DEATH operatives from being injured (including their weapons’ stats).",
       "side": "attacker",
@@ -641,7 +641,7 @@
     },
     {
       "name_en": "Doctrine Warfare",
-      "why": "特定战斗条令 0CP，费用经济。"
+      "why": "特定战斗条令 0CP，费用经济。卡片（官方行 63-70）作 Whenever you would use…，勘误（行 519-535）作 When you would use…，语义相同，不涉射击。"
     },
     {
       "name_en": "Chapter Veteran",

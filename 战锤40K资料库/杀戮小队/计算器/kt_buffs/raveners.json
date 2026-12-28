@@ -11,7 +11,7 @@
   "entries": [
     {
       "id": "raveners:distend-dorsal-sac",
-      "source": {"type": "operative_ability", "name_en": "DISTEND DORSAL SAC", "name_zh": "膨胀背部囊体", "anchor": "kt_data/site/teams/raveners.json#/operatives/3/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "DISTEND DORSAL SAC", "name_zh": "膨胀背部囊体", "anchor": "kt_data/teams/raveners.json#/operatives/3/abilities/1"},
       "text_en": "Until this operative has shot with its venom bolt, until it performs this action again or until it performs the Burrow action (whichever comes first), all profiles of its venom bolt have the Lethal 5+ weapon rule, have 1 added to their Atk stat and the Range 8\" weapon rule removed.",
       "side": "attacker",
       "affects": "shooting",
@@ -25,7 +25,7 @@
     },
     {
       "id": "raveners:instinctive-behaviour",
-      "source": {"type": "operative_ability", "name_en": "Instinctive Behaviour", "name_zh": "本能行动", "anchor": "kt_data/site/teams/raveners.json#/operatives/4/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Instinctive Behaviour", "name_zh": "本能行动", "anchor": "kt_data/teams/raveners.json#/operatives/4/abilities/0"},
       "text_en": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, or an enemy operative that performed the Fall Back action during this turning point, this operative’s weapons have the Lethal 5+ weapon rule.",
       "side": "attacker",
       "affects": "shooting",
@@ -39,7 +39,7 @@
     },
     {
       "id": "raveners:neuropredatory-crest",
-      "source": {"type": "operative_ability", "name_en": "Neuropredatory Crest", "name_zh": "掠食神经头冠", "anchor": "kt_data/site/teams/raveners.json#/operatives/0/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Neuropredatory Crest", "name_zh": "掠食神经头冠", "anchor": "kt_data/teams/raveners.json#/operatives/0/abilities/0"},
       "text_en": "Whenever an enemy operative is within 3\" of this operative: Your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Your opponent cannot re-roll their attack or defence dice for that operative.",
       "side": "defender",
       "affects": "shooting",
@@ -53,7 +53,7 @@
     },
     {
       "id": "raveners:neuropredatory-crest-defence",
-      "source": {"type": "operative_ability", "name_en": "Neuropredatory Crest", "name_zh": "掠食神经头冠", "anchor": "kt_data/site/teams/raveners.json#/operatives/0/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Neuropredatory Crest", "name_zh": "掠食神经头冠", "anchor": "kt_data/teams/raveners.json#/operatives/0/abilities/0"},
       "text_en": "Whenever an enemy operative is within 3\" of this operative: Your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions. Your opponent cannot re-roll their attack or defence dice for that operative.",
       "side": "attacker",
       "affects": "shooting",
@@ -67,7 +67,7 @@
     },
     {
       "id": "raveners:reinforced-carapace",
-      "source": {"type": "operative_ability", "name_en": "Reinforced Carapace", "name_zh": "加固甲壳", "anchor": "kt_data/site/teams/raveners.json#/operatives/5/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Reinforced Carapace", "name_zh": "加固甲壳", "anchor": "kt_data/teams/raveners.json#/operatives/5/abilities/0"},
       "text_en": "Normal and Critical Dmg of 4 or more inflicts 1 less damage on this operative.",
       "side": "defender",
       "affects": "shooting",
@@ -81,7 +81,7 @@
     },
     {
       "id": "raveners:whipcord-emergence-burrow",
-      "source": {"type": "strategy_ploy", "name_en": "WHIPCORD EMERGENCE", "name_zh": "极速现身", "anchor": "kt_data/site/teams/raveners.json#/ploys/strategy/1"},
+      "source": {"type": "strategy_ploy", "name_en": "WHIPCORD EMERGENCE", "name_zh": "极速现身", "anchor": "kt_data/teams/raveners.json#/ploys/strategy/1"},
       "text_en": "Whenever an operative is shooting a friendly RAVENER operative: If that friendly operative has performed the Burrow action during that turning point, you can re-roll one of your defence dice. If that friendly operative is on your TUNNEL, you can re-roll any of your defence dice results of one result..",
       "side": "defender",
       "affects": "shooting",
@@ -95,7 +95,7 @@
     },
     {
       "id": "raveners:whipcord-emergence-tunnel",
-      "source": {"type": "strategy_ploy", "name_en": "WHIPCORD EMERGENCE", "name_zh": "极速现身", "anchor": "kt_data/site/teams/raveners.json#/ploys/strategy/1"},
+      "source": {"type": "strategy_ploy", "name_en": "WHIPCORD EMERGENCE", "name_zh": "极速现身", "anchor": "kt_data/teams/raveners.json#/ploys/strategy/1"},
       "text_en": "Whenever an operative is shooting a friendly RAVENER operative: If that friendly operative has performed the Burrow action during that turning point, you can re-roll one of your defence dice. If that friendly operative is on your TUNNEL, you can re-roll any of your defence dice results of one result..",
       "side": "defender",
       "affects": "shooting",
@@ -109,7 +109,7 @@
     },
     {
       "id": "raveners:tunnel-lurkers",
-      "source": {"type": "strategy_ploy", "name_en": "TUNNEL LURKERS", "name_zh": "隧道潜伏", "anchor": "kt_data/site/teams/raveners.json#/ploys/strategy/3"},
+      "source": {"type": "strategy_ploy", "name_en": "TUNNEL LURKERS", "name_zh": "隧道潜伏", "anchor": "kt_data/teams/raveners.json#/ploys/strategy/3"},
       "text_en": "Whenever a friendly RAVENER operative is on your TUNNEL it’s in cover, unless it’s within 2\" of the active operative. Treat this as cover provided by Light terrain (therefore it’s affected by rules that prevent this, e.g. Seek Light and Vantage terrain).",
       "side": "defender",
       "affects": "shooting",
@@ -123,7 +123,7 @@
     },
     {
       "id": "raveners:chromatospore-camouflage",
-      "source": {"type": "equipment", "name_en": "CHROMATOSPORE CAMOUFLAGE", "name_zh": "变色孢子迷彩", "anchor": "kt_data/site/teams/raveners.json#/equipment/faction/0"},
+      "source": {"type": "equipment", "name_en": "CHROMATOSPORE CAMOUFLAGE", "name_zh": "变色孢子迷彩", "anchor": "kt_data/teams/raveners.json#/equipment/faction/0"},
       "text_en": "Whenever an operative is shooting a friendly RAVENER operative, if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
       "side": "defender",
       "affects": "shooting",

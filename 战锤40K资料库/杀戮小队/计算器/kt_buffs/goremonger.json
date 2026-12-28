@@ -13,7 +13,7 @@
       "n": 2,
       "applies": {
         "operative": [
-          "goremonger:4"
+          "goremonger:inciter"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -28,7 +28,7 @@
         }
       ],
       "text_en": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select dual autopistols (focused) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
-      "anchor": "kt_data/site/teams/goremonger.json#/operatives/4/abilities/0",
+      "anchor": "kt_data/teams/goremonger.json#/operatives/4/abilities/0",
       "note": "第二次射击为该独特动作附带的免费射击，必须选 dual autopistols (focused)；动作还附带一次免费冲刺；不能有隐蔽命令或在敌方控制范围内执行，需 1AP。"
     }
   ],
@@ -39,14 +39,14 @@
         "type": "operative_ability",
         "name_en": "GORE-FUEL",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/operatives/3/abilities/1"
+        "anchor": "kt_data/teams/goremonger.json#/operatives/3/abilities/1"
       },
       "text_en": "Decrease this operative’s GORE TANK. Until this operative uses any profile of its fleshskewer, all profiles of it have the Severe weapon rule. This operative cannot perform this action while within control range of an enemy operative, or if its GORE TANK is empty.",
       "side": "attacker",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "goremonger:3"
+          "goremonger:impaler"
         ],
         "keywords_any": null,
         "weapon_kind": "ranged",
@@ -82,7 +82,7 @@
         "type": "strategy_ploy",
         "name_en": "AUGMENTED ENDURANCE",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/ploys/strategy/1"
+        "anchor": "kt_data/teams/goremonger.json#/ploys/strategy/1"
       },
       "text_en": "Whenever an operative is shooting a friendly GOREMONGER operative, if that friendly operative’s GORE TANK is: Half, you can re-roll one of your defence dice. Full, you can re-roll any of your defence dice.",
       "side": "defender",
@@ -147,14 +147,14 @@
         "type": "operative_ability",
         "name_en": "Impending Apotheosis",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/operatives/0/abilities/1"
+        "anchor": "kt_data/teams/goremonger.json#/operatives/0/abilities/1"
       },
       "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "goremonger:0"
+          "goremonger:blood-herald"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -187,14 +187,14 @@
         "type": "operative_ability",
         "name_en": "Brutish",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/operatives/5/abilities/0"
+        "anchor": "kt_data/teams/goremonger.json#/operatives/5/abilities/0"
       },
       "text_en": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
         "operative": [
-          "goremonger:5"
+          "goremonger:skullclaimer"
         ],
         "keywords_any": null,
         "weapon_kind": "any",
@@ -220,7 +220,7 @@
         "type": "equipment",
         "name_en": "GORY TOTEM",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/equipment/faction/0"
+        "anchor": "kt_data/teams/goremonger.json#/equipment/faction/0"
       },
       "text_en": "Before the battle, you can set up one of your Gory Totem markers wholly within your territory and more than 2\" from other markers (excluding your Bloody Cadaver marker). Whenever an enemy operative within 3\" of your Gory Totem marker is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
       "side": "defender",
@@ -267,7 +267,7 @@
         "type": "equipment",
         "name_en": "CHAOS SIGIL",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/equipment/faction/2"
+        "anchor": "kt_data/teams/goremonger.json#/equipment/faction/2"
       },
       "text_en": "Once per turning point, when an operative is shooting a friendly GOREMONGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
       "side": "defender",
@@ -304,7 +304,7 @@
         "type": "equipment",
         "name_en": "WRIST CHAINS",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/equipment/faction/3"
+        "anchor": "kt_data/teams/goremonger.json#/equipment/faction/3"
       },
       "text_en": "Once per turning point, when a friendly GOREMONGER operative performs the Shoot action and you’re selecting a ranged weapon, you can use this rule. If you do, until the end of that action, the following melee weapons are treated as ranged weapons with the Range 2\" weapon rule: chainblade, chainglaive, great chainaxe (ignore its Brutal weapon rule), pickrippers. If that melee weapon has the Balanced or Relentless weapon rules as a result of the Enhanced Violence strategy ploy, it has those weapon rules while it is a ranged weapon.",
       "side": "attacker",
@@ -334,7 +334,7 @@
         "limit": "每个转折点一次"
       },
       "timing": "执行射击动作选武器时",
-      "notes": "链锯刃、链锯长刀、链锯巨斧（忽略其残暴）、撕裂镐视作射程 2\" 的远程武器；数据集中这四件近战武器面板齐全，按 2 寸射程作远程射击数值上可算。维持只列不算，理由是本条属武器选择的合法性闸门：序列数值按所选武器面板计算，不需要效果键。若因强化残暴（ENHANCED VIOLENCE）带均衡或无情则随行（联动见 not_for_shooting）。"
+      "notes": "链锯刃、链锯长刀、链锯巨斧（忽略其残暴）、撕裂镐视作射程 2\" 的远程武器；数据集中这四件近战武器面板齐全，按 2 寸射程作远程射击数值上可算。维持只列不算，理由是本条属武器选择的合法性闸门：序列数值按所选武器面板计算，不需要效果键。若因强化残暴（ENHANCED VIOLENCE）带均衡或无情则随行（联动见 not_for_shooting）。官方问答（行 548-552）：强化残暴判定储罐等级，在为该行动扣减猩红活剂之后结算。"
     },
     {
       "id": "goremonger:hunt-for-blood",
@@ -342,7 +342,7 @@
         "type": "strategy_ploy",
         "name_en": "HUNT FOR BLOOD",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/ploys/strategy/3"
+        "anchor": "kt_data/teams/goremonger.json#/ploys/strategy/3"
       },
       "text_en": "Select one friendly GOREMONGER operative. If it has a Conceal order, change it to Engage. Then it can immediately perform a free Charge action, but cannot move more than 3\" during that action.",
       "side": "attacker",
@@ -370,7 +370,7 @@
         "type": "faction_rule",
         "name_en": "Runes of Khorne",
         "name_zh": null,
-        "anchor": "kt_data/site/teams/goremonger.json#/faction_rules/0"
+        "anchor": "kt_data/teams/goremonger.json#/faction_rules/0"
       },
       "text_en": "Khornate runes carved into the flesh of Goremongers give them an infernal resistance to ranged attacks.\nEach friendly GOREMONGER operative cannot lose more than 8 wounds per Shoot action.",
       "side": "defender",

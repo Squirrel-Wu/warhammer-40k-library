@@ -4,14 +4,14 @@
   "shoot_count": {
     "n": 2,
     "applies": {"operative": null, "keywords_any": ["HERETIC ASTARTES"], "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
-    "text_en": "During each friendly HERETIC ASTARTES operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action. You cannot select the same PSYCHIC ranged weapon more than once per activation.",
-    "anchor": "kt_data/site/teams/warpcoven.json#/faction_rules/1",
+    "text_en": "During each friendly WARPCOVEN HERETIC ASTARTES operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action. You cannot select the same PSYCHIC ranged weapon more than once per activation.",
+    "anchor": "kt_data/teams/warpcoven.json#/faction_rules/1",
     "note": "仅限具 HERETIC ASTARTES 关键词的特工（巫师与红字战士，奸角兽不含）；两射须同为射击行动；灵魂收割者炮或亚空间火焰喷射器两次都选时第二射加 1AP；同一灵能远程武器每次激活限选一次。"
   },
   "entries": [
     {
       "id": "warpcoven:incorporeal-sight",
-      "source": {"type": "faction_rule", "name_en": "Incorporeal Sight (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/site/teams/warpcoven.json#/faction_rules/0"},
+      "source": {"type": "faction_rule", "name_en": "Incorporeal Sight (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/teams/warpcoven.json#/faction_rules/0"},
       "text_en": "This operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is shooting, enemy operatives cannot be obscured.",
       "side": "attacker",
       "affects": "shooting",
@@ -27,7 +27,7 @@
     },
     {
       "id": "warpcoven:twist-of-fate",
-      "source": {"type": "faction_rule", "name_en": "Twist of Fate (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/site/teams/warpcoven.json#/faction_rules/0"},
+      "source": {"type": "faction_rule", "name_en": "Twist of Fate (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/teams/warpcoven.json#/faction_rules/0"},
       "text_en": "This operative’s PSYCHIC ranged weapons have the Piercing Crits 1 weapon rule.",
       "side": "attacker",
       "affects": "shooting",
@@ -43,7 +43,7 @@
     },
     {
       "id": "warpcoven:astral-bombardment-firestorm",
-      "source": {"type": "faction_rule", "name_en": "Astral Bombardment (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/site/teams/warpcoven.json#/faction_rules/0"},
+      "source": {"type": "faction_rule", "name_en": "Astral Bombardment (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/teams/warpcoven.json#/faction_rules/0"},
       "text_en": "Select one of this operative’s PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2. If you select firestorm or mindburn (SORCERER WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both).",
       "side": "attacker",
       "affects": "shooting",
@@ -59,7 +59,7 @@
     },
     {
       "id": "warpcoven:astral-bombardment-mindburn",
-      "source": {"type": "faction_rule", "name_en": "Astral Bombardment (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/site/teams/warpcoven.json#/faction_rules/0"},
+      "source": {"type": "faction_rule", "name_en": "Astral Bombardment (Boons of Tzeentch)", "name_zh": null, "anchor": "kt_data/teams/warpcoven.json#/faction_rules/0"},
       "text_en": "Select one of this operative’s PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2. If you select firestorm or mindburn (SORCERER WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both).",
       "side": "attacker",
       "affects": "shooting",
@@ -75,7 +75,7 @@
     },
     {
       "id": "warpcoven:slow-and-purposeful",
-      "source": {"type": "operative_ability", "name_en": "Slow and Purposeful", "name_zh": "缓慢而坚定", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/5/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "Slow and Purposeful", "name_zh": "缓慢而坚定", "anchor": "kt_data/teams/warpcoven.json#/operatives/5/abilities/1"},
       "text_en": "Whenever this operative is shooting, if it hasn’t performed the Charge or Reposition action during the activation, or if it’s a counteraction, its ranged weapons have the Ceaseless weapon rule. Note this operative isn’t restricted from performing these actions after shooting.",
       "side": "attacker",
       "affects": "shooting",
@@ -89,7 +89,7 @@
     },
     {
       "id": "warpcoven:alight-setup",
-      "source": {"type": "operative_ability", "name_en": "ALIGHT", "name_zh": "点明", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/2/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "ALIGHT", "name_zh": "点明", "anchor": "kt_data/teams/warpcoven.json#/operatives/2/abilities/1"},
       "text_en": "PSYCHIC. Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Alight tokens (if it doesn’t already have one). Whenever a friendly WARPCOVEN operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Alight tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "non_damage",
@@ -102,7 +102,7 @@
     },
     {
       "id": "warpcoven:alight-shooting",
-      "source": {"type": "operative_ability", "name_en": "ALIGHT", "name_zh": "点明", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/2/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "ALIGHT", "name_zh": "点明", "anchor": "kt_data/teams/warpcoven.json#/operatives/2/abilities/1"},
       "text_en": "PSYCHIC. Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Alight tokens (if it doesn’t already have one). Whenever a friendly WARPCOVEN operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Alight tokens, that friendly operative’s weapons have the Ceaseless weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "shooting",
@@ -117,7 +117,7 @@
     },
     {
       "id": "warpcoven:protected-by-fate-setup",
-      "source": {"type": "operative_ability", "name_en": "PROTECTED BY FATE", "name_zh": "天命庇护", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/0/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "PROTECTED BY FATE", "name_zh": "天命庇护", "anchor": "kt_data/teams/warpcoven.json#/operatives/0/abilities/0"},
       "text_en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an operative is shooting that selected operative, you can re-roll any of your defence dice. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "defender",
       "affects": "non_damage",
@@ -130,7 +130,7 @@
     },
     {
       "id": "warpcoven:protected-by-fate",
-      "source": {"type": "operative_ability", "name_en": "PROTECTED BY FATE", "name_zh": "天命庇护", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/0/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "PROTECTED BY FATE", "name_zh": "天命庇护", "anchor": "kt_data/teams/warpcoven.json#/operatives/0/abilities/0"},
       "text_en": "PSYCHIC. Select one friendly WARPCOVEN operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever an operative is shooting that selected operative, you can re-roll any of your defence dice. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "defender",
       "affects": "shooting",
@@ -145,7 +145,7 @@
     },
     {
       "id": "warpcoven:ravage-destiny-setup",
-      "source": {"type": "operative_ability", "name_en": "RAVAGE DESTINY", "name_zh": "蹂躏命运", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/0/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "RAVAGE DESTINY", "name_zh": "蹂躏命运", "anchor": "kt_data/teams/warpcoven.json#/operatives/0/abilities/1"},
       "text_en": "PSYCHIC. Select one enemy operative visible to and within 9\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever that enemy operative is shooting, fighting or retaliating, your opponent must re-roll their attack dice results of 6, and whenever determining control of a marker, treat that enemy operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "defender",
       "affects": "non_damage",
@@ -158,7 +158,7 @@
     },
     {
       "id": "warpcoven:ravage-destiny",
-      "source": {"type": "operative_ability", "name_en": "RAVAGE DESTINY", "name_zh": "蹂躏命运", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/0/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "RAVAGE DESTINY", "name_zh": "蹂躏命运", "anchor": "kt_data/teams/warpcoven.json#/operatives/0/abilities/1"},
       "text_en": "PSYCHIC. Select one enemy operative visible to and within 9\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until this action is performed again by a friendly operative (whichever comes first), whenever that enemy operative is shooting, fighting or retaliating, your opponent must re-roll their attack dice results of 6, and whenever determining control of a marker, treat that enemy operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "defender",
       "affects": "shooting",
@@ -172,7 +172,7 @@
     },
     {
       "id": "warpcoven:mindburn-debuff",
-      "source": {"type": "operative_ability", "name_en": "* Mindburn", "name_zh": "*焚却理智", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/2/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "* Mindburn", "name_zh": "*焚却理智", "anchor": "kt_data/teams/warpcoven.json#/operatives/2/abilities/0"},
       "text_en": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Mindburn tokens (if it doesn’t already have one) until the end of its next activation, until it’s incapacitated or until a friendly operative uses this weapon again (whichever comes first). Whenever an operative has one of your Mindburn tokens, worsen the Hit stat of its weapons by 1 (this isn’t cumulative with being injured).",
       "side": "defender",
       "affects": "shooting",
@@ -186,7 +186,7 @@
     },
     {
       "id": "warpcoven:brotherhood-of-sorcerers",
-      "source": {"type": "strategy_ploy", "name_en": "BROTHERHOOD OF SORCERERS", "name_zh": "巫师兄弟会", "anchor": "kt_data/site/teams/warpcoven.json#/ploys/strategy/2"},
+      "source": {"type": "strategy_ploy", "name_en": "BROTHERHOOD OF SORCERERS", "name_zh": "巫师兄弟会", "anchor": "kt_data/teams/warpcoven.json#/ploys/strategy/2"},
       "text_en": "Friendly WARPCOVEN SORCERER operatives’ PSYCHIC weapons have the Balanced weapon rule, or Ceaseless instead if another friendly WARPCOVEN SORCERER operative is within 9\" of that operative.",
       "side": "attacker",
       "affects": "shooting",
@@ -205,7 +205,7 @@
     },
     {
       "id": "warpcoven:aetherial-warding",
-      "source": {"type": "strategy_ploy", "name_en": "AETHERIAL WARDING", "name_zh": "以太守护", "anchor": "kt_data/site/teams/warpcoven.json#/ploys/strategy/0"},
+      "source": {"type": "strategy_ploy", "name_en": "AETHERIAL WARDING", "name_zh": "以太守护", "anchor": "kt_data/teams/warpcoven.json#/ploys/strategy/0"},
       "text_en": "Whenever an operative is shooting a friendly WARPCOVEN operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.",
       "side": "defender",
       "affects": "shooting",
@@ -219,7 +219,7 @@
     },
     {
       "id": "warpcoven:fate-itself-attacker",
-      "source": {"type": "strategy_ploy", "name_en": "FATE ITSELF IS MY WEAPON", "name_zh": "彼之命运，我之凶器", "anchor": "kt_data/site/teams/warpcoven.json#/ploys/strategy/1"},
+      "source": {"type": "strategy_ploy", "name_en": "FATE ITSELF IS MY WEAPON", "name_zh": "彼之命运，我之凶器", "anchor": "kt_data/teams/warpcoven.json#/ploys/strategy/1"},
       "text_en": "Roll two D6 and reserve them (put them to one side). In the Firefight phase of this turning point, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls, you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's); that replacement dice cannot be re-rolled or retained as a success or critical success if it’s not, and is discarded at the end of that sequence. Then, if the combined result of both reserved dice was less than 9, discard the other dice. You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point.",
       "side": "attacker",
       "affects": "non_damage",
@@ -233,7 +233,7 @@
     },
     {
       "id": "warpcoven:fate-itself-defender",
-      "source": {"type": "strategy_ploy", "name_en": "FATE ITSELF IS MY WEAPON", "name_zh": "彼之命运，我之凶器", "anchor": "kt_data/site/teams/warpcoven.json#/ploys/strategy/1"},
+      "source": {"type": "strategy_ploy", "name_en": "FATE ITSELF IS MY WEAPON", "name_zh": "彼之命运，我之凶器", "anchor": "kt_data/teams/warpcoven.json#/ploys/strategy/1"},
       "text_en": "Roll two D6 and reserve them (put them to one side). In the Firefight phase of this turning point, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls, you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's); that replacement dice cannot be re-rolled or retained as a success or critical success if it’s not, and is discarded at the end of that sequence. Then, if the combined result of both reserved dice was less than 9, discard the other dice. You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point.",
       "side": "defender",
       "affects": "non_damage",
@@ -247,7 +247,7 @@
     },
     {
       "id": "warpcoven:all-is-dust",
-      "source": {"type": "firefight_ploy", "name_en": "ALL IS DUST", "name_zh": "皆为尘土", "anchor": "kt_data/site/teams/warpcoven.json#/ploys/firefight/0"},
+      "source": {"type": "firefight_ploy", "name_en": "ALL IS DUST", "name_zh": "皆为尘土", "anchor": "kt_data/teams/warpcoven.json#/ploys/firefight/0"},
       "text_en": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly WARPCOVEN RUBRIC MARINE operative. That attack dice inflicts 1 damage instead.",
       "side": "defender",
       "affects": "non_damage",
@@ -260,7 +260,7 @@
     },
     {
       "id": "warpcoven:herd-banner",
-      "source": {"type": "operative_ability", "name_en": "Herd Banner", "name_zh": "兽群旗帜", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/8/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Herd Banner", "name_zh": "兽群旗帜", "anchor": "kt_data/teams/warpcoven.json#/operatives/8/abilities/0"},
       "text_en": "Whenever an attack dice inflicts Normal Dmg of 3 or more on a friendly WARPCOVEN TZAANGOR operative that’s visible to and within 3\" of this operative, subtract 1 from that inflicted damage.",
       "side": "defender",
       "affects": "shooting",
@@ -274,7 +274,7 @@
     },
     {
       "id": "warpcoven:shield-save",
-      "source": {"type": "operative_ability", "name_en": "* Shield", "name_zh": "*护盾", "anchor": "kt_data/site/teams/warpcoven.json#/operatives/9/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "* Shield", "name_zh": "*护盾", "anchor": "kt_data/teams/warpcoven.json#/operatives/9/abilities/1"},
       "text_en": "This operative has a 4+ Save stat, and whenever it’s fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
       "side": "defender",
       "affects": "shooting",
@@ -289,7 +289,7 @@
     },
     {
       "id": "warpcoven:arcane-robes",
-      "source": {"type": "equipment", "name_en": "ARCANE ROBES", "name_zh": "奥术长袍", "anchor": "kt_data/site/teams/warpcoven.json#/equipment/faction/2"},
+      "source": {"type": "equipment", "name_en": "ARCANE ROBES", "name_zh": "奥术长袍", "anchor": "kt_data/teams/warpcoven.json#/equipment/faction/2"},
       "text_en": "Once per turning point, whenever an attack dice would inflict Critical Dmg on a friendly WARPCOVEN SORCERER operative, you can use this rule. If you do, that attack dice inflicts Normal Dmg instead.",
       "side": "defender",
       "affects": "shooting",
@@ -304,7 +304,7 @@
     },
     {
       "id": "warpcoven:ensorcelled-rounds",
-      "source": {"type": "equipment", "name_en": "ENSORCELLED ROUNDS", "name_zh": "附魔弹药", "anchor": "kt_data/site/teams/warpcoven.json#/equipment/faction/0"},
+      "source": {"type": "equipment", "name_en": "ENSORCELLED ROUNDS", "name_zh": "附魔弹药", "anchor": "kt_data/teams/warpcoven.json#/equipment/faction/0"},
       "text_en": "Friendly WARPCOVEN operatives’ inferno boltguns, inferno bolt pistols and autopistols have the Devastating 1 weapon rule.",
       "side": "attacker",
       "affects": "shooting",
@@ -335,7 +335,7 @@
     {"name_en": "Relic Hunters", "why": "只影响任务行动 AP"},
     {"name_en": "SAVAGE HERD", "why": "只给近战武器精准 1 与严酷"},
     {"name_en": "CAPRICIOUS PLAN", "why": "免费冲刺或更改命令，只影响移动与命令"},
-    {"name_en": "PSYCHIC CABAL", "why": "共享灵能独特行动/远程武器的可用性，不改射击序列数值"},
+    {"name_en": "PSYCHIC CABAL", "why": "共享灵能独特行动/远程武器的可用性，不改射击序列数值；官方问答确认不连带取得对方巫师的恩惠收益（A: No）"},
     {"name_en": "MUTANT HERD", "why": "只影响激活编排"},
     {"name_en": "DAEMONMAW WEAPONS", "why": "只加近战武器攻击属性与反击精准"},
     {"name_en": "SORCEROUS SCROLLS", "why": "改选恩惠的时机规则，数值随所选恩惠条目生效"}

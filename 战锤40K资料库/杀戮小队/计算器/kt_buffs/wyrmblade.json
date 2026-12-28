@@ -13,14 +13,14 @@
       "n": 2,
       "applies": {"operative": ["wyrmblade:1"], "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
       "text_en": "This operative can perform two Shoot actions during its activation.",
-      "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/1/abilities/1",
+      "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/1",
       "note": "杀戮兵器（Kelermorph）每激活可执行两次射击行动。"
     }
   ],
   "entries": [
     {
       "id": "wyrmblade:shadow-vector",
-      "source": {"type": "operative_ability", "name_en": "Shadow Vector", "name_zh": "暗影载体", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/0/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Shadow Vector", "name_zh": "暗影载体", "anchor": "kt_data/teams/wyrmblade.json#/operatives/0/abilities/0"},
       "text_en": "Once per turning point, you can use the Slink Into Darkness or Coiled Serpent firefight ploy for 0CP if the specified friendly WYRMBLADE operative is a NEOPHYTE visible to this operative.",
       "side": "attacker",
       "affects": "non_damage",
@@ -33,7 +33,7 @@
     },
     {
       "id": "wyrmblade:hypersense",
-      "source": {"type": "operative_ability", "name_en": "* Hypersense", "name_zh": "*超感官能力", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/1/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "* Hypersense", "name_zh": "*超感官能力", "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/0"},
       "text_en": "Whenever this operative is shooting with this weapon profile, enemy operatives cannot be obscured.",
       "side": "attacker",
       "affects": "shooting",
@@ -47,7 +47,7 @@
     },
     {
       "id": "wyrmblade:heroic-inspiration",
-      "source": {"type": "operative_ability", "name_en": "Heroic Inspiration", "name_zh": "英勇激励", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/1/abilities/2"},
+      "source": {"type": "operative_ability", "name_en": "Heroic Inspiration", "name_zh": "英勇激励", "anchor": "kt_data/teams/wyrmblade.json#/operatives/1/abilities/2"},
       "text_en": "Whenever a friendly WYRMBLADE NEOPHYTE operative visible to and within 3\" of this operative is shooting, fighting or retaliating, if this operative has incapacitated an enemy operative during this turning point, that friendly operative’s weapons have the Severe weapon rule.",
       "side": "attacker",
       "affects": "shooting",
@@ -64,7 +64,7 @@
     },
     {
       "id": "wyrmblade:heavy-weapon-bipod",
-      "source": {"type": "operative_ability", "name_en": "Heavy Weapon Bipod", "name_zh": "重武器脚架", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/4/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "Heavy Weapon Bipod", "name_zh": "重武器脚架", "anchor": "kt_data/teams/wyrmblade.json#/operatives/4/abilities/0"},
       "text_en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Cult Ambush faction rule), it has the Relentless weapon rule. Note this operative isn’t restricted from moving after shooting.",
       "side": "attacker",
       "affects": "shooting",
@@ -83,7 +83,7 @@
     },
     {
       "id": "wyrmblade:target-vulnerability",
-      "source": {"type": "operative_ability", "name_en": "TARGET VULNERABILITY", "name_zh": "目标弱点", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/6/abilities/0"},
+      "source": {"type": "operative_ability", "name_en": "TARGET VULNERABILITY", "name_zh": "目标弱点", "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/0"},
       "text_en": "Until the end of this operative's activation, the stationary profile of its Sanctus sniper rifle has the Lethal 5+ weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "shooting",
@@ -98,7 +98,7 @@
     },
     {
       "id": "wyrmblade:soulsight-setup",
-      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/6/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/1"},
       "text_en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is shooting an enemy operative that has one of your Soulsight tokens, all profiles of this operative's Sanctus sniper rifle have the Saturate weapon rule and that enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "non_damage",
@@ -112,7 +112,7 @@
     },
     {
       "id": "wyrmblade:soulsight-shooting",
-      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/6/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/teams/wyrmblade.json#/operatives/6/abilities/1"},
       "text_en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is shooting an enemy operative that has one of your Soulsight tokens, all profiles of this operative's Sanctus sniper rifle have the Saturate weapon rule and that enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "shooting",
@@ -128,7 +128,7 @@
     },
     {
       "id": "wyrmblade:soulsight-setup-talon",
-      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/site/teams/wyrmblade.json#/operatives/7/abilities/1"},
+      "source": {"type": "operative_ability", "name_en": "FAMILIAR’S SOULSIGHT", "name_zh": "侍仆魂视", "anchor": "kt_data/teams/wyrmblade.json#/operatives/7/abilities/1"},
       "text_en": "Select one enemy operative visible to this operative. Until the end of the battle, or until this action is performed again by a friendly operative (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is fighting or retaliating against an enemy operative that has one of your Soulsight tokens, its Sanctus bio-dagger has the Brutal and Balanced weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
       "affects": "non_damage",
@@ -142,7 +142,7 @@
     },
     {
       "id": "wyrmblade:cult-ambush",
-      "source": {"type": "faction_rule", "name_en": "Cult Ambush", "name_zh": "教派伏击", "anchor": "kt_data/site/teams/wyrmblade.json#/faction_rules/2"},
+      "source": {"type": "faction_rule", "name_en": "Cult Ambush", "name_zh": "教派伏击", "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/2"},
       "text_en": "Whenever a friendly WYRMBLADE operative is shooting or fighting during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn’t visible to enemy operatives at the start of that activation, that friendly operative’s weapons have the Ceaseless weapon rule.",
       "side": "attacker",
       "affects": "shooting",
@@ -156,7 +156,7 @@
     },
     {
       "id": "wyrmblade:the-day-is-at-hand",
-      "source": {"type": "strategy_ploy", "name_en": "THE DAY IS AT HAND", "name_zh": "黎明在望", "anchor": "kt_data/site/teams/wyrmblade.json#/ploys/strategy/0"},
+      "source": {"type": "strategy_ploy", "name_en": "THE DAY IS AT HAND", "name_zh": "黎明在望", "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/0"},
       "text_en": "Whenever a friendly WYRMBLADE operative is activated, if its order is changed from Conceal to Engage, until the end of that activation: Its ranged weapons have the Rending weapon rule. Add 1 to the Atk stat of its melee weapons (to a maximum of 5).",
       "side": "attacker",
       "affects": "shooting",
@@ -171,7 +171,7 @@
     },
     {
       "id": "wyrmblade:crossfire",
-      "source": {"type": "strategy_ploy", "name_en": "CROSSFIRE", "name_zh": "交叉火力", "anchor": "kt_data/site/teams/wyrmblade.json#/ploys/strategy/1"},
+      "source": {"type": "strategy_ploy", "name_en": "CROSSFIRE", "name_zh": "交叉火力", "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/1"},
       "text_en": "Whenever a friendly WYRMBLADE operative is shooting an operative that another friendly WYRMBLADE operative has already shot during this turning point, that first friendly operative’s ranged weapons have the Accurate 1 weapon rule.",
       "side": "attacker",
       "affects": "shooting",
@@ -185,7 +185,7 @@
     },
     {
       "id": "wyrmblade:coiled-serpent",
-      "source": {"type": "firefight_ploy", "name_en": "COILED SERPENT", "name_zh": "盘蛇", "anchor": "kt_data/site/teams/wyrmblade.json#/ploys/firefight/1"},
+      "source": {"type": "firefight_ploy", "name_en": "COILED SERPENT", "name_zh": "盘蛇", "anchor": "kt_data/teams/wyrmblade.json#/ploys/firefight/1"},
       "text_en": "Use this firefight ploy when a friendly WYRMBLADE operative is shooting or fighting, after rolling your attack dice. If that friendly operative’s order was changed from Conceal to Engage at the start of that activation and this is the first time it’s performed either the Shoot or Fight action during that activation, you can retain one of your normal successes as a critical success instead. Note this ploy cannot come into effect more than once per activation (you cannot use it during both the Shoot and Fight action in the same activation).",
       "side": "attacker",
       "affects": "shooting",
@@ -199,7 +199,7 @@
     },
     {
       "id": "wyrmblade:blasting-charges",
-      "source": {"type": "equipment", "name_en": "BLASTING CHARGES", "name_zh": "爆破炸药", "anchor": "kt_data/site/teams/wyrmblade.json#/equipment/faction/0"},
+      "source": {"type": "equipment", "name_en": "BLASTING CHARGES", "name_zh": "爆破炸药", "anchor": "kt_data/teams/wyrmblade.json#/equipment/faction/0"},
       "text_en": "Once per turning point, a friendly WYRMBLADE NEOPHYTE operative can use the following ranged weapon: Blasting charge NAME ATK HIT DMG Blasting charge 4 4+ 3/5 WR Range 4\", Blast 1\", Saturate",
       "side": "attacker",
       "affects": "shooting",
@@ -214,7 +214,7 @@
     },
     {
       "id": "wyrmblade:spotlights",
-      "source": {"type": "equipment", "name_en": "SPOTLIGHTS", "name_zh": "探照灯", "anchor": "kt_data/site/teams/wyrmblade.json#/equipment/faction/3"},
+      "source": {"type": "equipment", "name_en": "SPOTLIGHTS", "name_zh": "探照灯", "anchor": "kt_data/teams/wyrmblade.json#/equipment/faction/3"},
       "text_en": "Whenever a friendly WYRMBLADE operative is shooting, the target cannot be obscured if it’s visible to and within 6\" of a friendly WYRMBLADE NEOPHYTE operative that isn’t within control range of enemy operatives.",
       "side": "attacker",
       "affects": "shooting",
@@ -229,7 +229,7 @@
     },
     {
       "id": "wyrmblade:cult-agent-ignore-pierce-saturate",
-      "source": {"type": "faction_rule", "name_en": "Cult Agent", "name_zh": "教派特使", "anchor": "kt_data/site/teams/wyrmblade.json#/faction_rules/1"},
+      "source": {"type": "faction_rule", "name_en": "Cult Agent", "name_zh": "教派特使", "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/1"},
       "text_en": "Ignore the Piercing and Saturate weapon rules.",
       "side": "defender",
       "affects": "shooting",
@@ -243,7 +243,7 @@
     },
     {
       "id": "wyrmblade:cult-agent-cover",
-      "source": {"type": "faction_rule", "name_en": "Cult Agent", "name_zh": "教派特使", "anchor": "kt_data/site/teams/wyrmblade.json#/faction_rules/1"},
+      "source": {"type": "faction_rule", "name_en": "Cult Agent", "name_zh": "教派特使", "anchor": "kt_data/teams/wyrmblade.json#/faction_rules/1"},
       "text_en": "If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
       "side": "defender",
       "affects": "shooting",
@@ -257,7 +257,7 @@
     },
     {
       "id": "wyrmblade:one-with-the-shadows",
-      "source": {"type": "strategy_ploy", "name_en": "ONE WITH THE SHADOWS", "name_zh": "伏于暗影", "anchor": "kt_data/site/teams/wyrmblade.json#/ploys/strategy/2"},
+      "source": {"type": "strategy_ploy", "name_en": "ONE WITH THE SHADOWS", "name_zh": "伏于暗影", "anchor": "kt_data/teams/wyrmblade.json#/ploys/strategy/2"},
       "text_en": "Whenever an operative is shooting a friendly WYRMBLADE operative that has a Conceal order, if Light terrain is intervening, that friendly operative is obscured (unless the intervening Light terrain is within 1\" of either operative).",
       "side": "defender",
       "affects": "shooting",
@@ -274,7 +274,7 @@
     },
     {
       "id": "wyrmblade:unquestioning-loyalty",
-      "source": {"type": "firefight_ploy", "name_en": "UNQUESTIONING LOYALTY", "name_zh": "忠心耿耿", "anchor": "kt_data/site/teams/wyrmblade.json#/ploys/firefight/2"},
+      "source": {"type": "firefight_ploy", "name_en": "UNQUESTIONING LOYALTY", "name_zh": "忠心耿耿", "anchor": "kt_data/teams/wyrmblade.json#/ploys/firefight/2"},
       "text_en": "Use this firefight ploy when a friendly WYRMBLADE CULT AGENT or WYRMBLADE LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly WYRMBLADE NEOPHYTE operative (excluding LEADER) visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
       "side": "defender",
       "affects": "legality",

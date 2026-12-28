@@ -11,7 +11,7 @@
       "weapon_rule_any": null
     },
     "text_en": "During each friendly PHOBOS STRIKE TEAM operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt weapon must be selected for at least one of them. A bolt weapon is any ranged weapon that includes ‘bolt’ in its name, e.g. marksman bolt carbine, special issue bolt pistol, etc.",
-    "anchor": "kt_data/site/teams/phobos-strike-team.json#/faction_rules/2",
+    "anchor": "kt_data/teams/phobos-strike-team.json#/faction_rules/2",
     "note": "双射与两次近战互斥；双射时至少一发必须选爆矢武器（名称含bolt的远程武器）。",
     "weapon_applies": {
       "weapon_kind": "ranged",
@@ -30,7 +30,7 @@
         "type": "faction_rule",
         "name_en": "Multi-Spectrum Array",
         "name_zh": "多光谱阵列",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/faction_rules/3"
+        "anchor": "kt_data/teams/phobos-strike-team.json#/faction_rules/3"
       },
       "text_en": "Feeding into the auto-senses of the bearer’s armour, the multi-spectrum array’s powerful augurs help to reveal hidden foes.\nWhenever a friendly INCURSOR operative is shooting, enemy operatives cannot be obscured.",
       "side": "attacker",
@@ -62,8 +62,8 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "AND THEY SHALL KNOW NO FEAR",
-        "name_zh": "他们无所畏惧",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/strategy/1"
+        "name_zh": "无所畏惧",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/ploys/strategy/1"
       },
       "text_en": "You can ignore any changes to the stats of friendly PHOBOS STRIKE TEAM operatives from being injured (including their weapons’ stats).",
       "side": "attacker",
@@ -93,8 +93,8 @@
       "source": {
         "type": "strategy_ploy",
         "name_en": "DEADLY SHOTS",
-        "name_zh": "致命射手",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/strategy/2"
+        "name_zh": "致命射击",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/ploys/strategy/2"
       },
       "text_en": "Whenever a friendly PHOBOS STRIKE TEAM operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, or against an operative that isn’t in cover and is more than 6\" from it, that friendly operative’s ranged weapons have the Balanced weapon rule. Note that for the first requirement, that operative isn’t restricted from performing those actions after shooting.",
       "side": "attacker",
@@ -158,7 +158,7 @@
         "type": "firefight_ploy",
         "name_en": "CRITICAL SHOT",
         "name_zh": "射击要害",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/firefight/1"
+        "anchor": "kt_data/teams/phobos-strike-team.json#/ploys/firefight/1"
       },
       "text_en": "Use this firefight ploy when you resolve a critical success for a friendly PHOBOS STRIKE TEAM operative that’s shooting with a bolt weapon. Inflict D3 additional damage.",
       "side": "attacker",
@@ -191,8 +191,8 @@
       "source": {
         "type": "firefight_ploy",
         "name_en": "TRANSHUMAN PHYSIOLOGY",
-        "name_zh": "超人体格",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/firefight/2"
+        "name_zh": "超人体质",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/ploys/firefight/2"
       },
       "text_en": "Use this firefight ploy when an operative is shooting a friendly PHOBOS STRIKE TEAM operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
       "side": "defender",
@@ -222,8 +222,8 @@
       "source": {
         "type": "equipment",
         "name_en": "PURITY SEALS",
-        "name_zh": "纯洁印章",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/equipment/faction/0"
+        "name_zh": "纯印记",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/equipment/faction/0"
       },
       "text_en": "Once per turning point, when a friendly PHOBOS STRIKE TEAM operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
       "side": "attacker",
@@ -259,7 +259,7 @@
         "type": "equipment",
         "name_en": "SPECIAL ISSUE AMMUNITION",
         "name_zh": "特种弹药",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/equipment/faction/3"
+        "anchor": "kt_data/teams/phobos-strike-team.json#/equipment/faction/3"
       },
       "text_en": "Once per turning point, when a friendly PHOBOS STRIKE TEAM operative is performing the Shoot action and you select a bolt carbine, marksman bolt carbine or occulus bolt carbine, you can use this rule. If you do, until the end of the turning point, that weapon has the Piercing 1 weapon rule.",
       "side": "attacker",
@@ -308,8 +308,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "AUSPEX SCAN",
-        "name_zh": "扫描",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/1"
+        "name_zh": "星标扫描",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/5/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -338,8 +338,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "AUSPEX SCAN",
-        "name_zh": "扫描",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/1"
+        "name_zh": "星标扫描",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/5/abilities/1"
       },
       "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
       "side": "attacker",
@@ -397,8 +397,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "* Custom",
-        "name_zh": "* 特制",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+        "name_zh": "* 定制",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/4/abilities/0"
       },
       "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
       "side": "attacker",
@@ -440,8 +440,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "* Custom",
-        "name_zh": "* 特制",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+        "name_zh": "* 定制",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/4/abilities/0"
       },
       "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
       "side": "attacker",
@@ -486,8 +486,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "* Custom",
-        "name_zh": "* 特制",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+        "name_zh": "* 定制",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/4/abilities/0"
       },
       "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
       "side": "attacker",
@@ -532,8 +532,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "* Custom",
-        "name_zh": "* 特制",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+        "name_zh": "* 定制",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/4/abilities/0"
       },
       "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
       "side": "attacker",
@@ -575,8 +575,8 @@
       "source": {
         "type": "operative_ability",
         "name_en": "* Custom",
-        "name_zh": "* 特制",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+        "name_zh": "* 定制",
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/4/abilities/0"
       },
       "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
       "side": "attacker",
@@ -619,7 +619,7 @@
         "type": "operative_ability",
         "name_en": "Voxbreak",
         "name_zh": "破讯",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/0"
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/5/abilities/0"
       },
       "text_en": "Whenever an enemy operative is within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
       "side": "defender",
@@ -656,7 +656,7 @@
         "type": "operative_ability",
         "name_en": "Voxbreak",
         "name_zh": "破讯",
-        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/0"
+        "anchor": "kt_data/teams/phobos-strike-team.json#/operatives/5/abilities/0"
       },
       "text_en": "Whenever an enemy operative is within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
       "side": "attacker",

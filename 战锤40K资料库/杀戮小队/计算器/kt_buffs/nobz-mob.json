@@ -12,14 +12,14 @@
     {
       "n": 2,
       "applies": {
-        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
         "weapon_rule_any": null
       },
       "text_en": "Whenever a friendly NOBZ MOB operative (excluding GROT) is visible to and within 3\" of a friendly NOBZ MOB GROT operative, that first friendly operative can perform two Shoot actions during each of its activations, but a shoota weapon must be selected for at least one of them.",
-      "anchor": "kt_data/site/teams/nobz-mob.json#/faction_rules/1",
+      "anchor": "kt_data/teams/nobz-mob.json#/faction_rules/1",
       "when": [
         {
           "k": "friendly_within",
@@ -45,7 +45,7 @@
         "type": "faction_rule",
         "name_en": "Ammo Runt",
         "name_zh": "弹药矮精",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/faction_rules/1"
+        "anchor": "kt_data/teams/nobz-mob.json#/faction_rules/1"
       },
       "text_en": "Whenever a friendly NOBZ MOB GROT operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
       "side": "defender",
@@ -88,7 +88,7 @@
         "type": "faction_rule",
         "name_en": "Might Makes Right",
         "name_zh": "力量即正义",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/faction_rules/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/faction_rules/0"
       },
       "text_en": "Whenever damage is inflicted on a friendly NOBZ MOB operative that has an Engage order (excluding from the Devastating weapon rule and Critical Dmg from an attack dice), you can remove its Riled token to ignore D6 of that damage.",
       "side": "defender",
@@ -126,13 +126,13 @@
         "type": "operative_ability",
         "name_en": "Stop Mukkin’ About!",
         "name_zh": "别磨磨蹭蹭！",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/0/abilities/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/operatives/0/abilities/0"
       },
       "text_en": "SUPPORT. STRATEGIC GAMBIT if this operative is in the killzone. Select one friendly NOBZ MOB operative (excluding GROT) visible to and within 6\" of this operative to gain one of your Riled tokens (if it doesn’t already have one).",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:0"],
+        "operative": ["nobz-mob:killa-boss"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -154,13 +154,13 @@
         "type": "operative_ability",
         "name_en": "Green Menace",
         "name_zh": "绿色威胁",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/0/abilities/1"
+        "anchor": "kt_data/teams/nobz-mob.json#/operatives/0/abilities/1"
       },
       "text_en": "When this operative is shooting with a shoota weapon, after rolling your attack dice but before re-rolls, for each success you retain from your first roll, you can collect and roll one additional attack dice; your attack dice cannot be re-rolled or retained as a success if they aren’t during that sequence (e.g. as a result of the Punishing weapon rule).",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:0"],
+        "operative": ["nobz-mob:killa-boss"],
         "keywords_any": null,
         "weapon_kind": "ranged",
         "weapon_name_any": ["shoota"],
@@ -182,13 +182,13 @@
         "type": "operative_ability",
         "name_en": "Armoured Up",
         "name_zh": "身披重甲",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/3/abilities/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/operatives/3/abilities/0"
       },
       "text_en": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
       "side": "defender",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:3"],
+        "operative": ["nobz-mob:hacka-boss"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -211,7 +211,7 @@
         "type": "strategy_ploy",
         "name_en": "DAKKA! DAKKA! DAKKA!",
         "name_zh": "突！突！突！",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/ploys/strategy/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/ploys/strategy/0"
       },
       "text_en": "Friendly NOBZ MOB operatives’ ranged weapons have the Punishing weapon rule.",
       "side": "attacker",
@@ -243,13 +243,13 @@
         "type": "strategy_ploy",
         "name_en": "ORKS IS NEVER BEATEN",
         "name_zh": "绿皮永不言败",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/ploys/strategy/3"
+        "anchor": "kt_data/teams/nobz-mob.json#/ploys/strategy/3"
       },
       "text_en": "Whenever an operative is shooting a friendly NOBZ MOB operative (excluding GROT): For each attack dice that’s retained without rolling it during that sequence, you can retain one of your defence dice without rolling as the same kind of success (i.e. normal or critical). Include retained cover saves in this count, and you cannot retain more dice than you collected. For each attack dice that’s re-rolled during that sequence, you can re-roll one of your defence dice. For each failed attack dice that’s retained as a success during that sequence (e.g. as a result of the Punishing weapon rule), you can retain one of your fails as the same kind of success (i.e. normal or critical).",
       "side": "defender",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -272,7 +272,7 @@
         "type": "firefight_ploy",
         "name_en": "LUCKY GROT",
         "name_zh": "好运地精",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/ploys/firefight/1"
+        "anchor": "kt_data/teams/nobz-mob.json#/ploys/firefight/1"
       },
       "text_en": "Use this firefight ploy after rolling your attack or defence dice for a friendly NOBZ MOB GROT operative, before you re-roll any of them. You can change one of those dice to match the result of another in that sequence (including your opponent’s), then you must discard all of your fails (they cannot be re-rolled or retained as a success if they aren’t, e.g. as a result of the Punishing weapon rule).",
       "side": "attacker",
@@ -300,13 +300,13 @@
         "type": "equipment",
         "name_en": "BOSSPOLES",
         "name_zh": "头目旗杆",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/equipment/faction/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/equipment/faction/0"
       },
       "text_en": "You can ignore any changes to the APL stat of friendly NOBZ MOB operatives and the Hit stat of their weapons cannot be worse than 5+. This excludes GROT operatives.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -334,7 +334,7 @@
         "type": "equipment",
         "name_en": "MEK SPESHUL",
         "name_zh": "技师特制枪",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/equipment/faction/2"
+        "anchor": "kt_data/teams/nobz-mob.json#/equipment/faction/2"
       },
       "text_en": "Once per turning point, when a friendly NOBZ MOB operative performs the Shoot action and you select a shoota weapon (excluding kustom big shoota) or slugga, you can use this rule. If you do: Until the end of that action, add 1 to both Dmg stats of that weapon. For each attack dice you discard as a fail, inflict 1 damage on that operative at the end of that action. You cannot use this rule when repeating a shooting sequence using the GUN GROT operative’s Let Me Try Dat One! rule.",
       "side": "attacker",
@@ -373,13 +373,13 @@
         "type": "equipment",
         "name_en": "’EAVY ARMOUR",
         "name_zh": "重型护甲",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/equipment/faction/3"
+        "anchor": "kt_data/teams/nobz-mob.json#/equipment/faction/3"
       },
       "text_en": "Subtract 1\" from the Move stat of friendly NOBZ MOB operatives and improve their Save stat by 1. This excludes GROT operatives.",
       "side": "defender",
       "affects": "shooting",
       "applies": {
-        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "operative": ["nobz-mob:killa-boss", "nobz-mob:boss-nob", "nobz-mob:dakka-boss", "nobz-mob:hacka-boss", "nobz-mob:klaw-boss", "nobz-mob:klobber-boss", "nobz-mob:skorcha-boss"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -410,13 +410,13 @@
         "type": "operative_ability",
         "name_en": "Explody Sticks",
         "name_zh": "爆炸棒",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/7/abilities/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/operatives/7/abilities/0"
       },
       "text_en": "This operative can use frag and krak grenades (see universal equipment, and note that the Hit stat isn’t improved by this rule, unlike the Grenadier and similar rules on other operatives). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). If this operative performs the Shoot action and its bag of bombs ranged weapon is selected, it loses this rule for the rest of the battle.",
       "side": "attacker",
       "affects": "legality",
       "applies": {
-        "operative": ["nobz-mob:7"],
+        "operative": ["nobz-mob:bomb-grot"],
         "keywords_any": null,
         "weapon_kind": "ranged",
         "weapon_name_any": ["frag grenade", "krak grenade"],
@@ -438,13 +438,13 @@
         "type": "operative_ability",
         "name_en": "Oi! Dat’s Mine!",
         "name_zh": "喂！那是我的！",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/9/abilities/0"
+        "anchor": "kt_data/teams/nobz-mob.json#/operatives/9/abilities/0"
       },
       "text_en": "Whenever this operative performs a Shoot action while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), if you select a weapon from this operative’s datacard to use, inflict 2D3 damage on this operative at the end of that action.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:9"],
+        "operative": ["nobz-mob:gun-grot"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
@@ -474,13 +474,13 @@
         "type": "operative_ability",
         "name_en": "Let Me Try Dat One!",
         "name_zh": "我来试试那个！",
-        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/9/abilities/1"
+        "anchor": "kt_data/teams/nobz-mob.json#/operatives/9/abilities/1"
       },
       "text_en": "Once per turning point, after a friendly NOBZ MOB operative (excluding GROT) visible to and within 3\" of this operative performs the Shoot action, but inflicts no damage on enemy operatives during that action, you can use this rule. If you do, repeat that shooting sequence with a kombi-rokkit (shoota) from the NOBZ MOB BOSS NOB operative’s datacard (still apply any relevant rules, e.g. if the operative that’s shooting is injured). Note that repeating the sequence is not an additional Shoot action.",
       "side": "attacker",
       "affects": "non_damage",
       "applies": {
-        "operative": ["nobz-mob:9"],
+        "operative": ["nobz-mob:gun-grot"],
         "keywords_any": null,
         "weapon_kind": "any",
         "weapon_name_any": null,
