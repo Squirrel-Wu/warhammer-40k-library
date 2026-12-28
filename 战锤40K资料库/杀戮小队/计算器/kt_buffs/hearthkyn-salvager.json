@@ -1,0 +1,789 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "hearthkyn-salvager",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则无多射条款，全队默认单射；先祖在上（交火计谋）的免费射击行动按核心规则计入本激活唯一一次射击行动，不增加射击次数。"
+  },
+  "entries": [
+    {
+      "id": "hearthkyn-salvager:grudge",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Grudge",
+        "name_zh": "仇恨",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/faction_rules/0"
+      },
+      "text_en": "Whenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative, for each of your Grudge tokens that enemy operative has, you can retain one of your normal successes as a critical success instead (including any normal successes already retained as a result of the Accurate weapon rule). Note that Grudge tokens aren’t removed when you do this.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "grudge_tokens",
+          "min": 1,
+          "prompt": "目标身上有几枚怨恨指示物？（是否至少 1 枚——先祖之眼、敌方击倒友军、苦尽甘来等来源合计）"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（指示物不消耗）"
+      },
+      "timing": "己方炉心打捞者射击持有怨恨指示物的目标时",
+      "notes": "每枚怨恨指示物可把一颗普成改留成暴成（含精准规则已保留的普成），指示物不消耗。引擎 promote_crit 为布尔，只建模第一枚的升暴；第二枚起每枚再多升一颗为词表缺口（已上报）。指示物来源：敌方特工失能友方特工时各获一枚（阵营规则第一段）、先祖之眼战略诡计选 1~2 名、苦尽甘来使选中标识 3 寸内敌人视作多一枚（经 grudge_tokens 资源值一并计入）。指示物亦可由敌方击倒友军被动获得、无需己方先行动，故按阵营规则归 T0 而非 T4。"
+    },
+    {
+      "id": "hearthkyn-salvager:eye-of-the-ancestors",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Eye of the Ancestors",
+        "name_zh": "先祖之眼",
+        "anchor": "kt_data/official/hearthkyn-salvager.txt:7"
+      },
+      "text_en": "Eye of the Ancestors: STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative, or up to two enemy operatives if three or more friendly HEARTHKYN SALVAGER operatives are incapacitated. Each of those enemy operatives gains one of your Grudge tokens.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:theyn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "战略阶段使用先祖之眼战略诡计选定目标时",
+      "notes": "前置动作条目（不进数值）：为选中的 1 名敌人（3 名及以上友方炉心打捞者失能时可选 2 名）各放 1 枚怨恨指示物，供 hearthkyn-salvager:grudge 按目标指示物数生效。使用前提：本特工在杀戮区内。数据集文本 'killzone..' 多一个句点，本条按官方原文登记（数据集异常已上报）。"
+    },
+    {
+      "id": "hearthkyn-salvager:weavefield-crest",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Weavefield Crest",
+        "name_zh": "织盾符冠",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:theyn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "每场一次：对一颗造成普伤的攻击骰整颗忽略（amount 99 约定），限次口径只作用于一发；暴伤不减。织盾符冠为领主数据卡常驻规则，无需选派。"
+    },
+    {
+      "id": "hearthkyn-salvager:grenadier-hit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/official/hearthkyn-salvager.txt:92"
+      },
+      "text_en": "Grenadier: This operative can use frag, krak, smoke and stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:grenadier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷弹兵用破片手雷或穿甲手雷射击时",
+      "notes": "掷弹兵无需选派爆破手雷装备即可使用（不占装备名额、不计入限次）；命中改善 1 无上限（破片/穿甲手雷命中 4+→3+）。烟雾手雷与晕眩手雷不改善命中。数据集文本缺 '(see universal equipment)'，本条按官方原文登记（数据集异常已上报）。"
+    },
+    {
+      "id": "hearthkyn-salvager:spot-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/8/abilities/0"
+      },
+      "text_en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HEARTHKYN SALVAGER operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:lok-tr"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每转折点至多标记一名敌军（效果持续到转折点结束）"
+      },
+      "timing": "锁定士执行侦测支援行动选定目标时",
+      "notes": "前置动作条目：数值效果由 hearthkyn-salvager:spot-effect 承载（经 setup 关联）；执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "hearthkyn-salvager:spot-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/8/abilities/0"
+      },
+      "text_en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HEARTHKYN SALVAGER operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "spotted",
+          "prompt": "目标是否被锁定士侦测（SPOT）选中（本转折点内）？"
+        },
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "LOKÂTR"
+          ],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "hearthkyn-salvager:spot-setup",
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次射击可选择启用（随侦测效果期生效）"
+      },
+      "timing": "锁定士 3 寸内的己方炉心打捞者射击被侦测目标时",
+      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；目标不能被遮挡（ignore_obscured 对应 that enemy operative cannot be obscured）。原文为可选择启用（you can use this effect）。friendly_within 按引擎口径含可见性，原文仅写 3 寸内距离。数据集文本无项目符号，内容与官方一致。"
+    },
+    {
+      "id": "hearthkyn-salvager:pan-spectral-scan-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PAN SPECTRAL SCAN",
+        "name_zh": "多光谱扫描",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Place your Pan Spectral Scan marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative that’s within 3\" of that marker, that friendly operative’s ranged weapons have the Accurate 1 and Saturate weapon rules. When this operative is next activated, is incapacitated or performs this action again (whichever comes first), remove that marker. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:lok-tr"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "场上至多一个标记（下次激活/失能/再执行时移除）"
+      },
+      "timing": "锁定士放置多光谱扫描标记时",
+      "notes": "前置动作条目：数值效果由 hearthkyn-salvager:pan-spectral-scan-effect 承载（经 setup 关联）；执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "hearthkyn-salvager:pan-spectral-scan-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PAN SPECTRAL SCAN",
+        "name_zh": "多光谱扫描",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Place your Pan Spectral Scan marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative that’s within 3\" of that marker, that friendly operative’s ranged weapons have the Accurate 1 and Saturate weapon rules. When this operative is next activated, is incapacitated or performs this action again (whichever comes first), remove that marker. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_3_of_pan_spectral_scan",
+          "prompt": "目标是否在多光谱扫描标记 3 寸内（标记在场且未被移除）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          },
+          "saturate"
+        ]
+      },
+      "setup": "hearthkyn-salvager:pan-spectral-scan-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随标记在场）"
+      },
+      "timing": "射击多光谱扫描标记 3 寸内的目标时",
+      "notes": "精准 1＋饱和（饱和＝守方不能保留掩体豁免）；标记在锁定士下次激活、失能或再执行本行动时移除（以先到者为准），效果随标记在场持续、不限次（双射两发都算）。"
+    },
+    {
+      "id": "hearthkyn-salvager:tactician-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Tactician",
+        "name_zh": "战术家",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/7/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Place either your Attack or Defence marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative that’s within 3\" of your Attack marker, that friendly operative’s weapons have the Balanced weapon rule. Whenever an enemy operative is shooting a friendly HEARTHKYN SALVAGER operative that’s within 3\" of your Defence marker, you can re-roll one of your defence dice. In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:kognit-ar"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "战略阶段使用战术家战略诡计放置攻击或防御标识时",
+      "notes": "前置动作条目：攻击标识与防御标识二选一放置（choice 组 tactician_marker），数值效果分别由 hearthkyn-salvager:tactician-attack-marker 与 hearthkyn-salvager:tactician-defence-marker 承载。标识在下一战略阶段就绪步骤移除（效果期＝本转折点）；加速分析（1AP）可移除并重放标识。使用前提：本特工在杀戮区内。"
+    },
+    {
+      "id": "hearthkyn-salvager:tactician-attack-marker",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Tactician",
+        "name_zh": "战术家",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/7/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Place either your Attack or Defence marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative that’s within 3\" of your Attack marker, that friendly operative’s weapons have the Balanced weapon rule. Whenever an enemy operative is shooting a friendly HEARTHKYN SALVAGER operative that’s within 3\" of your Defence marker, you can re-roll one of your defence dice. In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_3_of_attack_marker",
+          "prompt": "目标是否在攻击标识 3 寸内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "setup": "hearthkyn-salvager:tactician-setup",
+      "choice": {
+        "group": "tactician_marker",
+        "name": "attack",
+        "prompt": "本转折点战术家放置的是攻击标识吗？"
+      },
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随标识在场）"
+      },
+      "timing": "射击攻击标识 3 寸内的目标时",
+      "notes": "均衡＝可重投一颗攻击骰；近战与反击分支不建模。"
+    },
+    {
+      "id": "hearthkyn-salvager:tactician-defence-marker",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Tactician",
+        "name_zh": "战术家",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/7/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT if this operative is in the killzone. Place either your Attack or Defence marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative that’s within 3\" of your Attack marker, that friendly operative’s weapons have the Balanced weapon rule. Whenever an enemy operative is shooting a friendly HEARTHKYN SALVAGER operative that’s within 3\" of your Defence marker, you can re-roll one of your defence dice. In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_3_of_defence_marker",
+          "prompt": "被射击的炉心打捞者是否在防御标识 3 寸内？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "setup": "hearthkyn-salvager:tactician-setup",
+      "choice": {
+        "group": "tactician_marker",
+        "name": "defence",
+        "prompt": "本转折点战术家放置的是防御标识吗？"
+      },
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随标识在场）"
+      },
+      "timing": "被射击掷防御骰后（被射者在防御标识 3 寸内）",
+      "notes": "可重投一颗防御骰；近战与反击分支不建模。"
+    },
+    {
+      "id": "hearthkyn-salvager:secure-salvage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Secure Salvage",
+        "name_zh": "保护打捞物",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/operatives/10/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against this operative, if this operative contests an objective marker or one of your mission markers, in the Resolve Attack Dice step, you can subtract 1 from the damage inflicted on it from one success.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_contests_objective_or_mission_marker",
+          "prompt": "被射击的战士是否占据任一目标标识或你的任务标识？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 1,
+            "amount": 1,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算攻击骰（伤害阶段）时",
+      "notes": "每段序列从一颗成功骰所造的伤害中减 1（普暴均可，scope first）；近战与反击分支不建模。"
+    },
+    {
+      "id": "hearthkyn-salvager:wrought-defence",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "WROUGHT DEFENCE",
+        "name_zh": "锻造防御",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly HEARTHKYN SALVAGER operative, if you rolled one or less successes (including any re-rolls), you can retain one of your fails as a normal success instead of discarding it.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "收集防御骰时",
+      "notes": "词表无对应键，只列不算：己方掷出的成功数≤1（含重掷后）时，可把一颗失败防御骰保留为普成（新增一个成功，非重投、非改面）。引擎词表缺口已上报。"
+    },
+    {
+      "id": "hearthkyn-salvager:proximate-firepower",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PROXIMATE FIREPOWER",
+        "name_zh": "近距离火力",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative within 6\" of it, improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+). This can allow you to apply or remove the Hit stat change during an action (this takes precedence over the core rules).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:field-medic",
+          "hearthkyn-salvager:d-zr",
+          "hearthkyn-salvager:grenadier",
+          "hearthkyn-salvager:gunner",
+          "hearthkyn-salvager:jump-pack-warrior",
+          "hearthkyn-salvager:kinlynk",
+          "hearthkyn-salvager:kognit-ar",
+          "hearthkyn-salvager:lok-tr",
+          "hearthkyn-salvager:lugger",
+          "hearthkyn-salvager:warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "C8 HX charge",
+          "grenade"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "6 寸内射击时",
+      "notes": "命中改善 1，至多改善到 3+：命中已 3+ 的武器不受益。本条覆盖领主以外的特工，按武器名排除掷弹兵的 C8HX 炸药（3+）与通用破片/穿甲手雷——通用破片/穿甲手雷经掷弹兵能力已到 3+，本表暂不计近距离火力对它们的 +1（引擎暂无命中上限键，过渡口径）；非掷弹兵使用手雷时本可享受的 +1（4+→3+）也因此漏算，待程序层支持上限后收回。可在行动中应用/移除命中改变（先于核心规则）。与领主拆成两条登记，是因基岩型爆矢手枪/爆矢左轮/离子手枪仅领主版本为 3+（战地医疗兵的同名爆矢左轮为 4+），weapon_name_none 无法按特工区分（见 hearthkyn-salvager:proximate-firepower-theyn）。"
+    },
+    {
+      "id": "hearthkyn-salvager:proximate-firepower-theyn",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PROXIMATE FIREPOWER",
+        "name_zh": "近距离火力",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative within 6\" of it, improve the Hit stat of that friendly operative’s ranged weapons by 1 (to a maximum of 3+). This can allow you to apply or remove the Hit stat change during an action (this takes precedence over the core rules).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hearthkyn-salvager:theyn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "bolt pistol",
+          "bolt revolver",
+          "ion pistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "6 寸内射击时",
+      "notes": "同 hearthkyn-salvager:proximate-firepower（领主版）：排除领主 3+ 的基岩型爆矢手枪、爆矢左轮、离子手枪，4+ 的基岩型爆矢枪、艾塔-卡恩等离子手枪、离子爆裂枪可受益。领主没有掷弹兵能力，其手雷（经装备选派，破片/穿甲手雷 4+）不存在越过 3+ 上限的冲突，照常 +1（4+→3+），不作排除；过渡口径（引擎暂无命中上限键）只作用于掷弹兵版 hearthkyn-salvager:proximate-firepower（该条排除了通用手雷）。"
+    },
+    {
+      "id": "hearthkyn-salvager:sturdy",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "STURDY",
+        "name_zh": "坚韧",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly HEARTHKYN SALVAGER operative, when you collect your defence dice. Change the attacker’s retained critical successes to normal successes (any weapon rules they’ve already resolved aren’t affected, e.g. Piercing Crits).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "收集防御骰时",
+      "notes": "攻方已保留的暴成全部改按普成结算。已结算的武器规则不受影响（原文举穿暴为例）；引擎实现为暴伤取普伤（骰子类型保留），暴触发的毁灭等增伤不会被取消——保守口径（原文更强），上报口径差异。"
+    },
+    {
+      "id": "hearthkyn-salvager:engage-to-acquire",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "ENGAGE TO ACQUIRE",
+        "name_zh": "为利益而战",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly HEARTHKYN SALVAGER operative, if it’s shooting against or fighting against an enemy operative that controls an objective marker or one of your mission markers. You can re-roll any of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_controls_objective_or_mission_marker",
+          "prompt": "目标是否占据任一目标标识或你的任务标识？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "可重投任意颗攻击骰→映射为重投全部失败骰（无情；引擎口径重投容量视为用满；重投成功骰搏暴的差异不建模）。近战分支不建模。"
+    },
+    {
+      "id": "hearthkyn-salvager:ancestors-are-watching",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "THE ANCESTORS ARE WATCHING",
+        "name_zh": "先祖在上",
+        "anchor": "kt_data/teams/hearthkyn-salvager.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy during a friendly HEARTHKYN SALVAGER operative’s activation. Until the end of that activation, that operative can perform either a free Shoot or a free Fight action and you can ignore any changes to that operative’s weapon stats from being injured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "该特工激活中启动，效果至本激活结束",
+      "notes": "无视重创对该特工武器属性（含命中）的一切改变（引擎键 ignore_injured，与核心'已重创命中恶化 1'不叠加）。免费射击/近战行动：按核心规则计入本激活唯一一次射击行动，不增加射击次数（核心规则正文免费行动条款），本质是省 1AP 的行动机会，不入 shoot_count。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Medic!",
+      "why": "免死救回（1 血）＋免费冲刺＋双方 APL−1（救援层）；射击行动时本特工若是主/次目标则不能用本规则"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "队友回 2D3 伤（救援层）"
+    },
+    {
+      "name_en": "Brawler",
+      "why": "近战条款（敌人不能协助/失能时可反打/普伤 4+ 减 1——该减伤仅在近战或反击时生效，对刀不验收）"
+    },
+    {
+      "name_en": "KNUX SMASH",
+      "why": "移动敌人并造 D3+1 伤、掷出 3 时 APL−1（非射击序列）；随后免费冲锋限 3 寸"
+    },
+    {
+      "name_en": "VÂYR-3 UTILITY GRENADE",
+      "why": "功能型手雷标记：3 寸内特工执行拾取标识与任务行动须多花 1AP（任务行动层）"
+    },
+    {
+      "name_en": "Jump Pack",
+      "why": "移动时可 FLY（移动层）"
+    },
+    {
+      "name_en": "* Force Impact",
+      "why": "近战武器规则：冲锋后残暴（近战）"
+    },
+    {
+      "name_en": "* Beam",
+      "why": "光束：每颗保留暴成对光束线上其他特工各造 D3 伤（多目标溅射），目标本身不受影响，单目标射击序列无效果"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加友军 APL 1（APL 增减只列不算）"
+    },
+    {
+      "name_en": "SYSTEM JAM",
+      "why": "干扰敌方激活顺序（激活层）"
+    },
+    {
+      "name_en": "ACCELERATED APPRAISAL",
+      "why": "移除/重放攻击或防御标识（标识层；数值效果由战术家条目承载）"
+    },
+    {
+      "name_en": "Well Supplied",
+      "why": "只加一项装备名额与首个战略阶段 +1CP（组建/费用层）"
+    },
+    {
+      "name_en": "I’ve Got It",
+      "why": "任务行动省 1AP（任务行动层）"
+    },
+    {
+      "name_en": "NEED KEEPS",
+      "why": "标识控制判定视作 APL+1（控制层）与近战武器攻数+1/均衡（近战），不涉射击序列"
+    },
+    {
+      "name_en": "TOIL EARNS",
+      "why": "只把选中标识 3 寸内敌人视作多一枚怨恨指示物——经 grudge_tokens 资源值并入仇恨条目判定，不单建条目"
+    },
+    {
+      "name_en": "WORTH IT",
+      "why": "失能移除前免费任务行动（任务行动层）"
+    },
+    {
+      "name_en": "EXCAVATION TOOLS",
+      "why": "拾取标识行动省 1AP 且只需争夺即可执行（任务行动层）"
+    },
+    {
+      "name_en": "PLASMA KNIVES",
+      "why": "只给近战武器（等离子匕首，致命 5+）；战地医疗兵自带更好版本"
+    },
+    {
+      "name_en": "CLIMBING RIGS",
+      "why": "攀爬垂直距离视作 2 寸/下落忽略垂直距离（移动层）"
+    },
+    {
+      "name_en": "WRIT OF CLAIM",
+      "why": "每场一次：友方争夺≥2目标标识时，掷先攻骰（战略阶段倡议步 roll-off）后可重掷自己的骰——先攻骰层，不涉射击序列"
+    }
+  ]
+}

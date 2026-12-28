@@ -1,0 +1,633 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "hernkyn-yaegir",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "阵营规则无多射条款，全队默认单射；撞锤交涉（战略诡计）的免费射击行动发生在战略阶段、不占本激活的射击行动，不计入 shoot_count（见条目 notes）。"
+  },
+  "entries": [
+    {
+      "id": "hernkyn-yaegir:bipod",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Bipod",
+        "name_zh": "*脚架",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Whenever this operative is shooting with this weapon, if it hasn’t moved during the activation, or if it’s a counteraction, this weapon has the Ceaseless weapon rule. Note this operative isn’t restricted from moving after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hernkyn-yaegir:yaegir-gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "APM launcher"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "did_not_move",
+              "prompt": "该特工本次激活是否没有移动过？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "本次激活未移动"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "is_counteraction",
+              "prompt": "这次射击是否为反应（反制）射击？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "反应射击（不受未移动限制）"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "用 APM 发射器执行射击动作时",
+      "notes": "两条件为或（互斥变体，都不成立则无效果）。持有者：猎手炮手的三个 APM 发射器档案（穿甲/破障/高爆）。不懈＝重投失败面中计数最大那一面的全部骰。射击后不受移动限制。"
+    },
+    {
+      "id": "hernkyn-yaegir:pan-spectral-visor",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Pan Spectral Visor",
+        "name_zh": "多光谱目镜",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/operatives/6/abilities/0"
+      },
+      "text_en": "Whenever this operative is shooting an operative within 6\" of it: This operative’s weapons have the Seek Light weapon rule. That operative cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hernkyn-yaegir:yaegir-tracker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "追踪士射击 6 寸内目标时",
+      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；目标不能被遮挡（ignore_obscured）。数据集文本无项目符号，内容与官方一致。"
+    },
+    {
+      "id": "hernkyn-yaegir:tracker-punishing",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Tracker",
+        "name_zh": "追踪者",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/operatives/6/abilities/1"
+      },
+      "text_en": "Whenever this operative is shooting against or fighting against an expended operative within 6\" of it, this operative’s weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hernkyn-yaegir:yaegir-tracker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        },
+        {
+          "k": "custom",
+          "name": "target_is_expended",
+          "prompt": "目标是否已耗尽（expended，本转折点已激活过）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "追踪士射击 6 寸内已耗尽目标时",
+      "notes": "惩戒＝保留到暴成时，可把一颗失败骰改留为普成（附录 Punishing 定义）。近战分支不建模。"
+    },
+    {
+      "id": "hernkyn-yaegir:weavewerke-cloak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Weavewërke Cloak",
+        "name_zh": "织锦披风",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hernkyn-yaegir:yaegir-riflekyn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true,
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算防御骰时",
+      "notes": "ignore_saturate＝无视对方饱和（掩体豁免照留，原文 Ignore the Saturate weapon rule）；掩体豁免二选一（多留一颗或留成暴成，引擎两种都算取对守方更有利的）。与制高点的掩体豁免改善不叠加。数据集文本无项目符号，内容与官方一致。"
+    },
+    {
+      "id": "hernkyn-yaegir:hidden-engagement",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "HIDDEN ENGAGEMENT",
+        "name_zh": "隐秘交战",
+        "anchor": "kt_data/official/hernkyn-yaegir.txt:276"
+      },
+      "text_en": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "wroughtlock"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_in_cover_from_target",
+          "prompt": "射手是否处于掩体中（从目标的视角判定，目标视野线起点由对方选择）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "射手处于掩体（目标视角）时射击",
+      "notes": "本条按 2026 年 11 月勘误版官方原文登记；数据集 SP0 为旧版措辞（'If one of its weapons already has Ceaseless, it has both Ceaseless and Balanced.'，内容一致），数据集异常已上报。本条覆盖所选武器不带天生不懈的情形（勘误第二句'武器已带该规则'按所选武器判定）；撞锤左轮另立条目（hernkyn-yaegir:hidden-engagement-native-ceaseless）——拆条是因 CLI 旗标只能答真/未知，变体条件无法答否，改用 weapon_name_none/any 表达。若'已带'也算同序列内被其他强化授予的不懈（如脚架＋本计谋同开），RAW 未定义；本表按武器数据卡天生规则口径建模。掩体判定由对方决定其特工底盘的瞄准线起点。"
+    },
+    {
+      "id": "hernkyn-yaegir:hidden-engagement-native-ceaseless",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "HIDDEN ENGAGEMENT",
+        "name_zh": "隐秘交战",
+        "anchor": "kt_data/official/hernkyn-yaegir.txt:276"
+      },
+      "text_en": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "wroughtlock"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_in_cover_from_target",
+          "prompt": "射手是否处于掩体中（从目标的视角判定，目标视野线起点由对方选择）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless",
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "用撞锤左轮、射手处于掩体（目标视角）时射击",
+      "notes": "隐秘交战的'武器已带不懈'分支：撞锤左轮（Wroughtlock revolvers，数据卡 Range 9\", Ceaseless, Lethal 5+）为全队唯一自带不懈的远程武器（2026-11 勘误只改本计谋第二句、未改武器规则），故另获均衡。与 hernkyn-yaegir:hidden-engagement 为同一计谋的武器名拆条（该计谋每转折点限一次，两分支互斥按所选武器取一）；若'已带'也算同序列内被其他强化授予的不懈（如脚架＋本计谋同开），RAW 未定义，按数据卡天生规则口径建模。掩体判定由对方决定其特工底盘的瞄准线起点。"
+    },
+    {
+      "id": "hernkyn-yaegir:in-position",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "IN POSITION",
+        "name_zh": "各就各位",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly HERNKYN YAEGIR operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "可选目标合法性（只列不算）：隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯射手在其 2 寸内例外。"
+    },
+    {
+      "id": "hernkyn-yaegir:sturdy",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "STURDY",
+        "name_zh": "坚韧",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly HERNKYN YAEGIR operative, when you collect your defence dice. Change the attacker’s retained critical successes to normal successes (any weapon rules they’ve already resolved aren’t affected, e.g. Piercing Crits).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "收集防御骰时",
+      "notes": "攻方已保留的暴成全部改按普成结算。已结算的武器规则不受影响（原文举穿暴为例）；引擎实现为暴伤取普伤（骰子类型保留），暴触发的毁灭等增伤不会被取消——保守口径（原文更强），上报口径差异。与炉心打捞者的同名计谋相同。"
+    },
+    {
+      "id": "hernkyn-yaegir:tough-survivalists",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "TOUGH SURVIVALISTS",
+        "name_zh": "坚毅求生家",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/ploys/strategy/2"
+      },
+      "text_en": "The first time an attack dice inflicts damage on each friendly HERNKYN YAEGIR operative during the turning point in the Resolve Attack Dice step, you can halve that inflicted damage (rounding up, to a minimum of 2).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算攻击骰（伤害阶段）时",
+      "notes": "词表无对应键，只列不算：每名友方特工本转折点首次被攻击骰造伤时，可将该颗伤害减半（向上取整，最少 2）——减半无法用 dmg_reduce（减固定值）表达，词表缺口已上报。原文 you can（可选启用，按损益择优）。"
+    },
+    {
+      "id": "hernkyn-yaegir:no-kin-left-behind-marker",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "NO KIN LEFT BEHIND",
+        "name_zh": "绝不抛弃",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly HERNKYN YAEGIR operative is incapacitated. Before that operative is removed from the killzone, remove your Fallen Kin marker from the killzone (if any), then place it within that operative’s control range. That operative is then removed from the killzone as normal. Whenever a friendly HERNKYN YAEGIR operative within 3\" of your Fallen Kin marker is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "友方特工失能时使用该交火计谋放置阵亡亲族标记",
+      "notes": "前置条目：友方特工失能时，移除原标记（若有）并重放到其控制范围内；数值效果由 hernkyn-yaegir:no-kin-left-behind-effect 承载（经 setup 关联）。标记持续在场。"
+    },
+    {
+      "id": "hernkyn-yaegir:no-kin-left-behind-effect",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "NO KIN LEFT BEHIND",
+        "name_zh": "绝不抛弃",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly HERNKYN YAEGIR operative is incapacitated. Before that operative is removed from the killzone, remove your Fallen Kin marker from the killzone (if any), then place it within that operative’s control range. That operative is then removed from the killzone as normal. Whenever a friendly HERNKYN YAEGIR operative within 3\" of your Fallen Kin marker is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "shooter_within_3_of_fallen_kin_marker",
+          "prompt": "射手是否在阵亡亲族标记 3 寸内（标记在场）？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "setup": "hernkyn-yaegir:no-kin-left-behind-marker",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每转折点一次（计谋费用）；标记效果随标记在场不限次"
+      },
+      "timing": "掷攻击骰时（射手在阵亡亲族标记 3 寸内）",
+      "notes": "两分支二选一（每次掷攻击骰时按骰况择优）：本条建模'把一颗普成改留成暴成'分支（promote_crit）；'把一颗失败骰改留成普成'分支词表无对应键（攻方无 salvage 类键，近距突击键条件不同），缺口已上报——保守只算升暴分支。标记效果不限次（双射两发都算）；近战与反击分支不建模。"
+    },
+    {
+      "id": "hernkyn-yaegir:stabilised-bolt-shells",
+      "source": {
+        "type": "equipment",
+        "name_en": "STABILISED BOLT SHELLS",
+        "name_zh": "精准爆矢弹药",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/equipment/faction/1"
+      },
+      "text_en": "Up to twice per turning point, whenever a friendly HERNKYN YAEGIR operative is performing the Shoot action and you select a bolt shotgun (long range), you can use this rule. If you do, until the end of that action, improve the Hit stat of that weapon by 1 and add 1 to both of its Dmg stats, and that weapon has the Accurate 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "bolt shotgun (long range)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1,
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        },
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "stabilised-bolt-shells",
+        "prompt": "是否选派了〈精准爆矢弹药〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点至多两次"
+      },
+      "timing": "用短栓枪（长程档案）执行射击动作时",
+      "notes": "命中改善 1（5+→4+）＋普暴伤各 +1（2/3→3/4）＋精准 1。每个转折点至多两次，每次限一个射击序列（限次口径只作用一发）。持长程档案的特工：猎手头领与猎手战士。"
+    },
+    {
+      "id": "hernkyn-yaegir:kv-ceramide-undersuit",
+      "source": {
+        "type": "equipment",
+        "name_en": "KV-CERAMIDE UNDERSUIT",
+        "name_zh": "KV-陶钢防护服",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/equipment/faction/3"
+      },
+      "text_en": "Whenever an operative is shooting a friendly HERNKYN YAEGIR operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule, you can re-roll one of your defence dice. In addition, friendly HERNKYN YAEGIR operatives aren’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_blast_or_torrent",
+          "prompt": "对方该序列所用的远程武器是否带爆炸或洪流武器规则？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "kv-ceramide-undersuit",
+        "prompt": "是否选派了〈KV-陶钢防护服〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被爆炸/洪流武器射击掷防御骰后",
+      "notes": "可重投一颗防御骰（原文明示 re-roll one）。第二款（非目标时不受带距离前缀毁灭的溅射影响）属多目标溅射层，只列不算；本序列中被射者即目标，该款无效果。"
+    },
+    {
+      "id": "hernkyn-yaegir:wroughtlock-negotiation",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Wroughtlock Negotiation",
+        "name_zh": "撞锤交涉",
+        "anchor": "kt_data/teams/hernkyn-yaegir.json#/operatives/2/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT. This operative can immediately perform a free Shoot action (you can change its order to Engage to do so).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hernkyn-yaegir:yaegir-bombast"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "战略阶段使用撞锤交涉战略诡计时",
+      "notes": "额外射击机会：使用后立即执行一次免费射击行动（可先改为交战命令以符合隐蔽/可见性要求）——该射击发生在战略阶段、不在本激活内，本激活仍可正常执行一次射击行动，故 shoot_count 保持单射；引擎按单序列计算，无法把该跨阶段额外序列并入激活内双射（保守口径，上报）。羁绊稳固计谋限制：该特工若本转折点用过本战略诡计，不能被其选派。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Resourceful",
+      "why": "机敏点数的获得与花费只改 APL/回血（每名特工每次激活限花 1 点；转折点结束弃掉），不进射击序列"
+    },
+    {
+      "name_en": "Dauntless Explorers",
+      "why": "第一转折点战略诡计：空投区内特工免费重新部署（移动层）"
+    },
+    {
+      "name_en": "Veteran Adventurer",
+      "why": "每战略阶段（首个之后）+1 机敏点（资源经济层）"
+    },
+    {
+      "name_en": "Outright Conviction",
+      "why": "每场一次免死（1 血）并弃置未结算攻击骰——词表无'中止序列'键；弃骰条款主要作用于近战（对刀不验收），对射击只影响终局失能判定"
+    },
+    {
+      "name_en": "Stalker",
+      "why": "隐蔽命令下可冲锋（移动/近战层）"
+    },
+    {
+      "name_en": "Irrepressible Hardiness",
+      "why": "近战行动中失能时用未结算成功反打一刀（近战）"
+    },
+    {
+      "name_en": "Brazen Killer",
+      "why": "撞锤双枪击倒敌人后掷骰减旁敌 APL（非射击序列伤害；APL 增减只列不算）"
+    },
+    {
+      "name_en": "Minefield",
+      "why": "地雷区标记布置/复位（部署层）"
+    },
+    {
+      "name_en": "HY-Pex Mines",
+      "why": "地雷触发造 3 伤+豁免检定额外伤并终止其行动（非射击序列直接伤害；APL/行动终止只列不算）"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "武器档案可用性限制（本战首次执行射击行动才能用隐藏档案），不改骰与数值，逐场武器使用记录不建模"
+    },
+    {
+      "name_en": "Intrepid",
+      "why": "花费机敏点时效果升级（APL 持续到下次激活开始/回血至多 4），资源经济层"
+    },
+    {
+      "name_en": "MASTERFUL BLADEWORK",
+      "why": "近战条款：近战武器攻数+1（至多 4）与均衡（已带均衡则改不懈）——仅近战或隐蔽命令下反击（对刀不验收）"
+    },
+    {
+      "name_en": "BONDS THAT BIND",
+      "why": "激活链（耗尽后接续激活友军，激活层）；限撞锤交涉已用则不能选爆枪士"
+    },
+    {
+      "name_en": "STALWART DEFENCE",
+      "why": "反应射击机会（敌冲锋结束后选中特工免费射击）：反应射击不属激活内射击次数建模；其合法性条款（可射冲锋者、限单目标、禁破片/穿甲手雷与爆炸或带距毁灭武器）为该反应的选装限制；不与警戒行动同激活使用"
+    },
+    {
+      "name_en": "FIRESTORM BOLT SHELLS",
+      "why": "只给短栓枪（短程档案）加爆炸 1\" 武器规则——爆炸只影响次要目标（多目标溅射只列不算），单目标射击序列无数值变化；选派走装备四选"
+    },
+    {
+      "name_en": "PLASMA KNIVES",
+      "why": "只给近战武器（等离子匕首 3 攻 4+）；已持有更好版本的特工（头领 3+）该武器本战获得均衡（近战）；选派走装备四选"
+    }
+  ]
+}
