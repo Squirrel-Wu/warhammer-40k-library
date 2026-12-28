@@ -1,0 +1,891 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "scout-squad",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "全队默认单射；军士的双射来自其阿斯塔特能力，全队的阿斯塔特训练计谋双射（爆矢类／重武器类两分支）见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": [
+          "scout-squad:sergeant"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "During this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, an Astartes shotgun, bolt pistol or boltgun must be selected for at least one of them. This operative can counteract regardless of its order.",
+      "anchor": "kt_data/teams/scout-squad.json#/operatives/0/abilities/1",
+      "note": "军士双射：至少一发须选阿斯塔特霰弹枪、爆矢手枪或爆矢枪（军士的远程武器本就只有这三把）；反应条款不在此字段（见 not_for_shooting）。",
+      "weapon_applies": {
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "astartes shotgun",
+          "bolt pistol",
+          "boltgun"
+        ],
+        "weapon_name_none": null,
+        "weapon_rule_any": null,
+        "weapon_source": null
+      }
+    },
+    {
+      "n": 2,
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "astartes shotgun",
+          "bolt pistol",
+          "boltgun"
+        ],
+        "weapon_rule_any": null
+      },
+      "text_en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the end of that activation, that operative can do one of the following: Perform two Fight actions. Perform two Shoot actions if an Astartes shotgun, bolt pistol or boltgun is selected for at least one of them. Perform two Shoot actions with a heavy bolter, missile launcher or sniper rifle, but 1 additional AP must be spent for the second action.",
+      "anchor": "kt_data/teams/scout-squad.json#/ploys/firefight/0",
+      "note": "阿斯塔特训练双射·爆矢分支（交火计谋 CP1，每个转折点一次，效果至本激活结束；三选一取'两次射击'且武器属爆矢类）：至少一发选阿斯塔特霰弹枪、爆矢手枪或爆矢枪——同武器双射口径下＝所选武器属这三把之一。武器名单放 applies（override 顺序取第一条 applies 命中项，weapon_applies 不满足会直接按 1 次且不续查下一条，故不能用 weapon_applies 分支），weapon_applies 同名单留作双保险。'三选一'与另一分支互斥由旗标口径与武器名单划分保证。",
+      "when": [
+        {
+          "k": "flag",
+          "name": "astartes_training_double_shoot_bolt",
+          "prompt": "该特工本激活是否已启动阿斯塔特训练交火计谋（CP1）并取双射分支，且所选武器属爆矢类（阿斯塔特霰弹枪、爆矢手枪或爆矢枪）？"
+        }
+      ],
+      "weapon_applies": {
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "astartes shotgun",
+          "bolt pistol",
+          "boltgun"
+        ],
+        "weapon_name_none": null,
+        "weapon_rule_any": null,
+        "weapon_source": null
+      }
+    },
+    {
+      "n": 2,
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "heavy bolter",
+          "missile launcher",
+          "sniper rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "text_en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the end of that activation, that operative can do one of the following: Perform two Fight actions. Perform two Shoot actions if an Astartes shotgun, bolt pistol or boltgun is selected for at least one of them. Perform two Shoot actions with a heavy bolter, missile launcher or sniper rifle, but 1 additional AP must be spent for the second action.",
+      "anchor": "kt_data/teams/scout-squad.json#/ploys/firefight/0",
+      "note": "阿斯塔特训练双射·重武器分支（交火计谋 CP1，每个转折点一次，效果至本激活结束；三选一取'两次射击'且武器属重武器类）：重型爆矢枪、导弹发射器或狙击步枪双射，第二发须多花1AP——AP 附加费不建模（费用层）。武器名单放 applies（理由见上一条 note），weapon_applies 同名单留作双保险。与爆矢分支互斥由武器名单划分保证。",
+      "when": [
+        {
+          "k": "flag",
+          "name": "astartes_training_double_shoot_heavy",
+          "prompt": "该特工本激活是否已启动阿斯塔特训练交火计谋（CP1）并取双射分支，且所选武器属重型爆矢枪、导弹发射器或狙击步枪？"
+        }
+      ],
+      "weapon_applies": {
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "heavy bolter",
+          "missile launcher",
+          "sniper rifle"
+        ],
+        "weapon_name_none": null,
+        "weapon_rule_any": null,
+        "weapon_source": null
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "scout-squad:auspex-scan-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "占卜仪扫描",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly SCOUT SQUAD operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is a SNIPER that’s currently benefitting from the effects of its Optics action, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "scout-squad:tracker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "追踪者执行占卜仪扫描独特行动时",
+      "notes": "前置动作条目：扫描效果自执行时起持续到追踪者下次激活开始或其失能（先到者）；执行时不能处于敌方控制范围内。效果窗口内的每次射击，目标处于追踪者 8 寸内才吃遮挡免疫（活条件，由 scout-squad:auspex-scan-obscured 的位置谓词承载），狙击手加成由 scout-squad:auspex-scan-sniper-seek 承载，经 setup 关联。"
+    },
+    {
+      "id": "scout-squad:auspex-scan-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "占卜仪扫描",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly SCOUT SQUAD operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is a SNIPER that’s currently benefitting from the effects of its Optics action, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "auspex_scan_active",
+          "prompt": "追踪者的占卜仪扫描效果是否仍在生效（自扫描时起，到追踪者下次激活开始或其失能为止）？"
+        },
+        {
+          "k": "target_near_attacker_team",
+          "v": 8,
+          "keywords_any": [
+            "TRACKER"
+          ],
+          "prompt": "目标当前是否处于追踪者 8 寸内（每次射击时相对追踪者量距）？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "setup": "scout-squad:auspex-scan-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "扫描效果生效期间，己方侦察小队特工射击追踪者 8 寸内的目标时",
+      "notes": "原文 8 寸是每次射击时相对追踪者的活条件（whenever … shooting an enemy operative within 8\" of this operative），非一次性令牌：改用位置谓词 target_near_attacker_team（keywords_any TRACKER）表达'目标在某友军 8 寸内'，开关口径由用户保证只算追踪者；目标被扫后走出 8 寸即不再免疫遮挡。扫描效果窗口（至其下次激活开始或失能）用自定开关 auspex_scan_active 表达。全队受益（原文 whenever a friendly SCOUT SQUAD operative is shooting）。射手自己的瞄准效果是另一来源（scout-squad:optics），两条并存时程序择优合并。"
+    },
+    {
+      "id": "scout-squad:auspex-scan-sniper-seek",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "占卜仪扫描",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly SCOUT SQUAD operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is a SNIPER that’s currently benefitting from the effects of its Optics action, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "scout-squad:sniper"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "auspex_scan_active",
+          "prompt": "追踪者的占卜仪扫描效果是否仍在生效（自扫描时起，到追踪者下次激活开始或其失能为止）？"
+        },
+        {
+          "k": "target_near_attacker_team",
+          "v": 8,
+          "keywords_any": [
+            "TRACKER"
+          ],
+          "prompt": "目标当前是否处于追踪者 8 寸内（每次射击时相对追踪者量距）？"
+        },
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "该狙击手当前是否正受益于其 OPTICS 瞄准行动的效果（持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "setup": "scout-squad:auspex-scan-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "扫描效果生效期间，受益于瞄准效果的狙击手射击追踪者 8 寸内的目标时",
+      "notes": "原文 8 寸是每次射击时相对追踪者的活条件，改用位置谓词 target_near_attacker_team（keywords_any TRACKER）表达，目标走出 8 寸即不适用。叠加于遮挡免疫之上（原文 also）：索敌（轻型）只影响可选目标合法性，不剥掩体豁免。"
+    },
+    {
+      "id": "scout-squad:optics",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "scout-squad:sniper"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "狙击手是否已执行 OPTICS 瞄准行动（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "执行该独特行动后至本特工下次激活开始",
+      "notes": "不能在敌方控制范围内执行；效果期间该特工的所有射击都不吃遮挡。"
+    },
+    {
+      "id": "scout-squad:track-enemy-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "TRACK ENEMY",
+        "name_zh": "追踪敌人",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/4/abilities/0"
+      },
+      "text_en": "Select one enemy operative within 8\" of this operative. Until the end of the turning point, whenever a friendly SCOUT SQUAD operative is shooting that enemy operative, that friendly operative’s ranged weapons have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "scout-squad:tracker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "追踪者执行追踪敌人独特行动时",
+      "notes": "前置动作条目：选一名 8 寸内敌军放置追踪敌人指示物，效果持续到转折点结束；执行时不能处于敌方控制范围内。PREVIOUS ERRATAS 曾把目标限定为已待机（expended）敌军，现行正文与数据集均无此限定。效果由 scout-squad:track-enemy-seek 承载，经 setup 关联。"
+    },
+    {
+      "id": "scout-squad:track-enemy-seek",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "TRACK ENEMY",
+        "name_zh": "追踪敌人",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/4/abilities/0"
+      },
+      "text_en": "Select one enemy operative within 8\" of this operative. Until the end of the turning point, whenever a friendly SCOUT SQUAD operative is shooting that enemy operative, that friendly operative’s ranged weapons have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "track_enemy",
+          "prompt": "目标身上是否有追踪敌人指示物？"
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "setup": "scout-squad:track-enemy-setup",
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "己方侦察小队特工射击带追踪指示物的目标时",
+      "notes": "索敌（轻型）＝目标不能借轻型地形作掩体（可选目标合法性；不剥掩体豁免）。"
+    },
+    {
+      "id": "scout-squad:trip-alarm",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Forward Scouting — Trip Alarm (2)",
+        "name_zh": "侦查前锋：绊索警报（2）",
+        "anchor": "kt_data/teams/scout-squad.json#/faction_rules/3"
+      },
+      "text_en": "Place one of your Trip Alarm markers more than 6\" from your opponent’s drop zone. During the first and second turning point, whenever a friendly SCOUT SQUAD operative is shooting an enemy operative that’s within 2\" of that marker, that friendly operative’s ranged weapons have the Seek weapon rule. In the Ready step of the third Strategy phase, remove that marker.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "tp_max",
+          "v": 2
+        },
+        {
+          "k": "custom",
+          "name": "target_within_2_of_trip_alarm",
+          "prompt": "目标是否在绊索警报标识 2 寸内？（标识须已放置，且放置时距对手降落区超过 6 寸）"
+        }
+      ],
+      "effect": {
+        "seek": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场至多两次（侦查前锋六选，战前部署步骤结束时选派）"
+      },
+      "timing": "第一、二转折点射击位于标识 2 寸内的目标时",
+      "notes": "索敌（全量）＝目标不能借任何地形作掩体（可选目标合法性；不剥掩体豁免）。标识在第三战略阶段就绪步骤移除，效果只按转折点编号限定。括注（2）＝本场至多选派并结算两次（可放两个标识，各自独立量距；程序按 --selected 点名一次套用一条，两个标识的战况区分由 custom 闸门应答承担）。",
+      "choice": {
+        "group": "forward_scouting",
+        "name": "trip-alarm",
+        "prompt": "侦查前锋战前选派了'绊索警报'吗（部署步骤结束时选派并结算，每场至多两次）？"
+      }
+    },
+    {
+      "id": "scout-squad:designate-target",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Forward Scouting — Designate Target (1)",
+        "name_zh": "侦查前锋：指定目标（1）",
+        "anchor": "kt_data/teams/scout-squad.json#/faction_rules/8"
+      },
+      "text_en": "Select one enemy operative to gain one of your Target tokens. Whenever a friendly SCOUT SQUAD operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Target tokens, you can re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "designate_target",
+          "prompt": "目标身上是否有你的一枚指定目标指示物？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（侦查前锋六选，战前部署步骤结束时选派）"
+      },
+      "timing": "射击带指定目标指示物的敌人掷攻击骰后",
+      "notes": "战前免费给一名敌军放置指示物（限次资源层）。近战与反击分支不建模。",
+      "choice": {
+        "group": "forward_scouting",
+        "name": "designate-target",
+        "prompt": "侦查前锋战前选派了'指定目标'吗（部署步骤结束时选派并结算，每场一次）？"
+      }
+    },
+    {
+      "id": "scout-squad:heavy-weapon-bipod",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Heavy Weapon Bipod",
+        "name_zh": "重武器脚架",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever this operative is shooting with a weapon from its datacard, if it hasn’t moved during the activation, or if it’s a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already has that weapon rule (i.e. from the Ambush strategy ploy), it has the Relentless weapon rule instead. Note that this operative isn’t restricted from moving after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "scout-squad:heavy-gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "not_moved_or_counteraction",
+          "prompt": "重炮手本次激活是否未移动过，或本次射击是反应行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "ambush_ploy_active",
+              "prompt": "本转折点伏击（AMBUSH）战略计谋是否已启动（武器因此已具有不懈）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "武器已因伏击计谋具有不懈：改为无情"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "仅限数据卡上的武器（weapon_source: datacard）。'未移动或反应行动'用自定开关（did_not_move 不含反应分支）。射击后移动不受限制（移动层，不建模）。"
+    },
+    {
+      "id": "scout-squad:guerrilla-engagement",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "GUERRILLA ENGAGEMENT",
+        "name_zh": "游击交战",
+        "anchor": "kt_data/teams/scout-squad.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever an enemy operative is shooting a friendly SCOUT SQUAD operative, if that friendly operative is in cover and more than 6\" from enemy operatives it’s visible to, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "over_6_from_visible_enemies",
+          "prompt": "被射击的特工是否距对其可见的每一名敌军都超过 6 寸？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "词表无'距可见敌军均超过6寸'谓词，用自定条件表达（量距含射手在内、只算对其可见者）。"
+    },
+    {
+      "id": "scout-squad:ambush",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AMBUSH",
+        "name_zh": "伏击",
+        "anchor": "kt_data/teams/scout-squad.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly SCOUT SQUAD operative is shooting or fighting during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn’t visible to enemy operatives at the start of that activation: That friendly operative’s weapons have the Balanced weapon rule. If the target is expended, that friendly operative’s weapons have the Ceaseless weapon rule instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "conceal_to_engage_or_unseen_at_start",
+          "prompt": "该特工本次激活开始时是否从隐匿改为交战命令，或当时对敌方特工不可见？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_expended",
+              "prompt": "目标是否已待机（expended，本转折点已完成激活）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "ceaseless"
+            ]
+          },
+          "note": "目标已待机：平衡改为不懈"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "激活期间执行射击行动时",
+      "notes": "现行卡片正文第二条子弹为 weapons（PREVIOUS ERRATAS 引文作 ranged weapons，官方比对判定勘误版废止，数据集同正文）。近战分支不建模；待机分支影响重投性质，用互斥变体表达。"
+    },
+    {
+      "id": "scout-squad:emboldened-aspirant",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "EMBOLDENED ASPIRANT",
+        "name_zh": "勇猛新进者",
+        "anchor": "kt_data/teams/scout-squad.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly SCOUT SQUAD operative performs the Shoot or Fight action, after any re-rolls. If it’s the first friendly operative to perform either of those actions during this turning point, or if the enemy operative in that action (primary target, if relevant) has a higher Wounds stat than that friendly SCOUT SQUAD operative, you can retain one of your normal successes as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "first_action_or_higher_w_target",
+          "prompt": "该特工是否为本转折点第一名执行射击或近战行动的己方特工，或目标耐伤是否高于该特工？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰（含重掷）后",
+      "notes": "普转暴（promote_crit）＝一颗普成保留为暴成；PREVIOUS ERRATAS 引文含'at the end of the Roll Attack Dice step'，现行正文只作 after any re-rolls（官方比对判定勘误版废止）。近战分支不建模。"
+    },
+    {
+      "id": "scout-squad:raw-physiology",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "RAW PHYSIOLOGY",
+        "name_zh": "狂野生理",
+        "anchor": "kt_data/teams/scout-squad.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation, before or after it performs an action. Until the start of its next activation, add 1\" to its Move stat and you can ignore any changes to that operative’s stats from being injured (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "激活期间启动（行动前或后），效果至其下次激活开始",
+      "notes": "移动+1\"（移动层）不建模；重创属性免疫由 ignore_injured 处理（含武器属性）。"
+    },
+    {
+      "id": "scout-squad:covert-position",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COVERT POSITION",
+        "name_zh": "隐蔽位置",
+        "anchor": "kt_data/teams/scout-squad.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy during a friendly SCOUT SQUAD operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被敌方选择可选目标时",
+      "notes": "使隐蔽+掩体中的该特工不可被选为有效目标，优先于索敌与制高点地形，但敌人在其 2 寸内除外——可选目标合法性层，词表无对应键，只列不算（affects: legality）。效果持续到其下次激活开始（词表无对应时长键，由场景按状态判定）。"
+    },
+    {
+      "id": "scout-squad:camo-cloak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Camo Cloak",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/teams/scout-squad.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "scout-squad:sniper"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true,
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "狙击手自带（常驻能力，与阵营装备迷彩斗篷同名异文）：ignore_saturate 对应首句；与制高点的掩体豁免改善不叠加。"
+    },
+    {
+      "id": "scout-squad:camo-cloak-equipment",
+      "source": {
+        "type": "equipment",
+        "name_en": "CAMO CLOAK",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/teams/scout-squad.json#/equipment/faction/0"
+      },
+      "text_en": "Whenever an operative is shooting a friendly SCOUT SQUAD operative (excluding SNIPER), if you can retain any cover saves, you can retain one additional cover save. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "scout-squad:sergeant",
+          "scout-squad:heavy-gunner",
+          "scout-squad:hunter",
+          "scout-squad:tracker",
+          "scout-squad:warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "cover_save_add": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "阵营装备版：排除狙击手（SNIPER）——狙击手另有自带同名声望能力（scout-squad:camo-cloak，含忽视饱和与留暴选项），两版不叠加同名效果由程序择优；用特工 id 列表表达排除。与制高点的掩体豁免改善不叠加。",
+      "choice": {
+        "group": "equipment",
+        "name": "camo-cloak",
+        "prompt": "是否选派了〈迷彩斗篷〉？"
+      }
+    },
+    {
+      "id": "scout-squad:targeting-oculars",
+      "source": {
+        "type": "equipment",
+        "name_en": "TARGETING OCULARS",
+        "name_zh": "瞄准目镜",
+        "anchor": "kt_data/teams/scout-squad.json#/equipment/faction/1"
+      },
+      "text_en": "Up to twice per turning point, when a friendly SCOUT SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          },
+          "saturate"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点至多两次"
+      },
+      "timing": "执行射击动作选择有效目标时",
+      "notes": "规则给该特工的远程武器（本动作内只用一把，选哪把哪把受益）。数据集中文把Saturate译作集中，术语硬规范为饱和。",
+      "choice": {
+        "group": "equipment",
+        "name": "targeting-oculars",
+        "prompt": "是否选派了〈瞄准目镜〉？"
+      }
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Forward Scouting (main rule)",
+      "why": "战前选派框架本身（部署步骤结束时选并结算至多六项、双方交替结算）；射击相关选项（绊索警报、指定目标）已另立条目"
+    },
+    {
+      "name_en": "Redeploy (1)",
+      "why": "只改三分之一特工的部署（部署层）"
+    },
+    {
+      "name_en": "Reposition (2)",
+      "why": "降落区内免费重新部署行动（移动层）"
+    },
+    {
+      "name_en": "Booby Trap (1)",
+      "why": "标识首次进入敌控制范围时2D3直接伤害并结束其行动，非射击序列"
+    },
+    {
+      "name_en": "Tactical Manoeuvre (1)",
+      "why": "战略诡计：友军APL+1（APL增减只列不算）"
+    },
+    {
+      "name_en": "Diversion (1)",
+      "why": "战略诡计：敌APL−1（APL增减只列不算）"
+    },
+    {
+      "name_en": "Devise Plan (1)",
+      "why": "只+1CP（费用经济）"
+    },
+    {
+      "name_en": "Spy (1)",
+      "why": "仅限Approved Ops：对手公开战术行动（任务信息层）"
+    },
+    {
+      "name_en": "Astartes — counteract clause",
+      "why": "军士无论命令皆可反应（反应条款不属射击序列；双射条款已入 shoot_count_overrides）"
+    },
+    {
+      "name_en": "Guidance and Experience",
+      "why": "另一名侦察小队特工APL+1直到其下次激活结束（APL增减只列不算）"
+    },
+    {
+      "name_en": "Grapnel Launcher",
+      "why": "向上攀爬垂直距离视为2寸（移动层）"
+    },
+    {
+      "name_en": "Grapnel Assault",
+      "why": "冲锋中攀爬/跳下/跳跃/底座入制高点下方时近战武器致命3+（近战，对刀不验收）"
+    },
+    {
+      "name_en": "Adaptive Equipment",
+      "why": "战士可执行烟雾/震荡手雷行动（每转折点各一次、不计行动上限），走通用装备层（kt_buffs/universal.json）"
+    },
+    {
+      "name_en": "COMBAT BLADE",
+      "why": "只加一把近战武器（格斗刀 3 3+ 4/5，已有更佳版本者用更佳版）"
+    },
+    {
+      "name_en": "ADAPTABLE TRAINING",
+      "why": "战略诡计：改变至多D3名距敌超过4寸的己方特工的命令——改变命令属只列不算，不进射击序列数值"
+    },
+    {
+      "name_en": "STEALTH RELOCATION",
+      "why": "战略诡计：至多D3名隐匿命令且距敌超过4寸的己方特工立即免费冲刺（移动层；第一转折点不能用）。数据集中文名含禁用词，专名保留英文"
+    },
+    {
+      "name_en": "ASTARTES TRAINING — Fight branch and ploy cost",
+      "why": "三选一中的'两次近战'分支不建模（近战）；计谋本体 CP1、每个转折点一次与三选一簿记不另立条目——两次射击两分支已入 shoot_count_overrides（旗标口径），战术通讯链路可使其0CP（费用修正见本表 TACTICAL VOX-LINK 行）"
+    },
+    {
+      "name_en": "TACTICAL VOX-LINK",
+      "why": "只把阿斯塔特训练或勇猛新进者降为0CP（费用修正；前提：军士在杀戮区内）"
+    }
+  ]
+}

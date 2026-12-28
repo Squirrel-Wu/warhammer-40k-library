@@ -1,0 +1,794 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "imperial-navy-breacher",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "全队默认单射，阵营规则无双射条款。"
+  },
+  "entries": [
+    {
+      "id": "imperial-navy-breacher:close-assault-dmg",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CLOSE ASSAULT",
+        "name_zh": "近战突袭",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly IMPERIAL NAVY BREACHER operative is fighting or shooting an operative within 3\" of it: Add 1 to both Dmg stats of all profiles of its Navis shotguns or Navis heavy shotguns (if any). If you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "navis shotgun",
+          "navis heavy shotgun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        }
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "3 寸内射击海军霰弹枪／海军重型霰弹枪时",
+      "notes": "本条只登记霰弹枪伤害+1 分支（近/暴伤各+1）；海军重型霰弹枪名称不含'navis shotgun'子串，故 weapon_name_any 两项并列。近战分支不建模（对刀不验收）。"
+    },
+    {
+      "id": "imperial-navy-breacher:close-assault-salvage",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CLOSE ASSAULT",
+        "name_zh": "近战突袭",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly IMPERIAL NAVY BREACHER operative is fighting or shooting an operative within 3\" of it: Add 1 to both Dmg stats of all profiles of its Navis shotguns or Navis heavy shotguns (if any). If you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "3 寸内射击掷完攻击骰后",
+      "notes": "弃1个失败、另1个失败按普通成功保留；引擎武器级参数 close_assault 即同构规则（近距离突击第二段），本表计谋级效果用词表键 salvage_fail_on_two_fails 登记，全武器适用。近战分支不建模（对刀不验收）。"
+    },
+    {
+      "id": "imperial-navy-breacher:attack-order",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ATTACK ORDER",
+        "name_zh": "进攻命令",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/strategy/0"
+      },
+      "text_en": "Place your Attack Order marker in the killzone. Whenever a friendly IMPERIAL NAVY BREACHER operative within 3\" of that marker is shooting, fighting or retaliating, its weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker. You cannot use this ploy and the Defence Order strategy ploy during the same Strategy phase",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "within_3_of_attack_order_marker",
+          "prompt": "射手是否位于进攻命令标记 3 寸内？（标记于战略阶段放置，持续到下个战略阶段就绪步骤移除）"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T3",
+      "duration": "battle",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "标记 3 寸内射击时",
+      "notes": "标记持续到下个战略阶段就绪步骤移除（跨转折点）：词表无该双界时长键，duration 取词表中最忠实的 battle（不因本转折点结束而失效；原未填时战略计谋默认转折点结束，双射口径数值相同，填 battle 是为忠实记录跨转折点窗口）；标记已移除的战况由 custom 闸门应答排除。标记非每发限次，双射两发都吃不懈。与防御命令不能在同一战略阶段使用（攻防择一，同组 order_ploy，见 choice）。近战与反击分支不建模。军士的指挥突破可使本计谋 0CP（费用修正见 not_for_shooting）。数据集末句无句号，照录。",
+      "choice": {
+        "group": "order_ploy",
+        "name": "attack-order",
+        "prompt": "本战略阶段启动的是进攻命令（ATTACK ORDER）吗？"
+      }
+    },
+    {
+      "id": "imperial-navy-breacher:defence-order",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DEFENCE ORDER",
+        "name_zh": "防御命令",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/strategy/1"
+      },
+      "text_en": "Place your Defence Order marker in the killzone. Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative that’s within 3\" of that marker, you can re-roll any of your defence dice results of one result (e.g. results of 2). In the Ready step of the next Strategy phase, remove that marker. You cannot use this ploy and the Attack Order strategy ploy during the same Strategy phase.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "within_3_of_defence_order_marker",
+          "prompt": "被射击的特工是否位于防御命令标记 3 寸内？（标记于战略阶段放置，持续到下个战略阶段就绪步骤移除）"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T3",
+      "duration": "battle",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "重投同一点数的全部失败防御骰（引擎口径：取失败骰最多的那一面，并列取最低面；掩体豁免为直留骰不可重投）。标记持续到下个战略阶段就绪步骤移除（跨转折点）：词表无该双界时长键，duration 取词表中最忠实的 battle（不因本转折点结束而失效）；实际窗口由 custom 闸门应答排除。标记非每发限次，双射两发都吃重投。与进攻命令择一（同一战略阶段不能用两个，同组 order_ploy，见 choice）。",
+      "choice": {
+        "group": "order_ploy",
+        "name": "defence-order",
+        "prompt": "本战略阶段启动的是防御命令（DEFENCE ORDER）吗？"
+      }
+    },
+    {
+      "id": "imperial-navy-breacher:brace-for-counterattack",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "BRACE FOR COUNTERATTACK",
+        "name_zh": "抵挡反击",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever an operative is shooting against, fighting against or retaliating against a friendly IMPERIAL NAVY BREACHER operative that’s within your territory or that hasn’t performed the Charge, Fall Back or Reposition action during this turning point, Normal and Critical Dmg of 3 or more inflicts 1 less damage on that friendly operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "in_territory_or_no_charge_fall_back_reposition",
+          "prompt": "被射击的特工是否位于你的领地内，或本转折点未执行过冲锋、后撤或重新部署行动？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "普伤与暴伤3+各减1；原文无'首次'限定，按每颗符合的砍穿骰各减（scope each）；触发资格按武器面板原始伤害值（不含加成）。两条件为或，用自定开关表达。近战与反击分支不建模。"
+    },
+    {
+      "id": "imperial-navy-breacher:blitz-accurate",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "BLITZ",
+        "name_zh": "闪击",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when a friendly IMPERIAL NAVY BREACHER operative performs the Shoot or Fight action, and you select an enemy operative within 6\" of it as a valid target or to fight against. If it’s the first friendly operative to perform either of those actions during this turning point, its weapons have the Accurate 1 weapon rule for that action. If it’s the first friendly operative to be activated during this turning point, its weapons also have the Severe weapon rule for that action.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        },
+        {
+          "k": "custom",
+          "name": "first_shoot_or_fight_this_tp",
+          "prompt": "该特工是否为本转折点首名执行射击或近战行动的己方特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击行动且选择 6 寸内敌人为有效目标时",
+      "notes": "交火计谋 CP1；原文两个 If 从句各自独立判断，本条承载第一句：目标 6 寸内（target_within 6，含等号）且该特工为本转折点首名执行射击/近战行动的己方特工 → 精准 1。严酷另立独立条目（imperial-navy-breacher:blitz-severe），两条件同时成立时两行叠加。'for that action'＝只作用该行动一次（限次计谋，双射只算一发）。近战分支不建模。"
+    },
+    {
+      "id": "imperial-navy-breacher:blitz-severe",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "BLITZ",
+        "name_zh": "闪击",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when a friendly IMPERIAL NAVY BREACHER operative performs the Shoot or Fight action, and you select an enemy operative within 6\" of it as a valid target or to fight against. If it’s the first friendly operative to perform either of those actions during this turning point, its weapons have the Accurate 1 weapon rule for that action. If it’s the first friendly operative to be activated during this turning point, its weapons also have the Severe weapon rule for that action.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 6
+        },
+        {
+          "k": "custom",
+          "name": "first_activated_this_tp",
+          "prompt": "该特工是否为本转折点首名被激活的己方特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击行动且选择 6 寸内敌人为有效目标时",
+      "notes": "交火计谋 CP1；原文第二个 If 从句独立成条：目标 6 寸内（target_within 6，含等号）且该特工为本转折点首名被激活的己方特工 → 严酷。'also'＝在精准 1 之上另加，不构成对精准条件的依赖——首名激活但非首名执行射击/近战行动（如友军先反应射击过）时仅本条生效；两条件同时成立时与 blitz-accurate 叠加。'for that action'＝只作用该行动一次（限次计谋，双射只算一发）。近战分支不建模。"
+    },
+    {
+      "id": "imperial-navy-breacher:void-armour",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Void Armour",
+        "name_zh": "虚空护甲",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/faction_rules/0"
+      },
+      "text_en": "The armour worn by Imperial Navy Armsmen is void-sealed, meaning that they can fight in environments devoid of gravity or atmosphere. Such armour also serves to protect them from explosive blasts and flaming torrents.\nWhenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.\nFriendly IMPERIAL NAVY BREACHER operatives aren’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_blast_torrent",
+          "prompt": "攻方武器是否具有爆炸或洪流武器规则（横扫配置除外）？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_is_grenadier",
+              "prompt": "被射击的特工是否为掷弹兵（GRENADIER）？"
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "掷弹兵可重掷至多两颗防御骰——词表无'至多两颗'档，引擎仍按重投一颗失败骰处理（低估守方），见回报"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被爆炸或洪流武器射击掷防御骰后",
+      "notes": "守方条目不能按攻方武器过滤（词表限制），用 custom 谓词表达。末段：不受带距离前缀的毁灭X影响（除非自己是该序列的主目标）属溅射型毁灭，只列不算。"
+    },
+    {
+      "id": "imperial-navy-breacher:emboldened",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Emboldened",
+        "name_zh": "勇猛",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on this operative during a turning point in which it performed the Charge action, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "imperial-navy-breacher:navis-axejack"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "charged_this_turning_point",
+          "prompt": "本转折点内该特工是否执行过冲锋行动？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "本转折点冲锋过的巨斧手被攻击骰打中结算伤害时",
+      "notes": "每颗普/暴伤3+的砍穿骰各掷一颗D6，5+才减1（引擎 chance 减伤精确分布）；触发资格按武器面板原始伤害值。原文条件为'本转折点内冲锋过'（可跨激活），不用标准开关 charged（其口径为本次激活）。"
+    },
+    {
+      "id": "imperial-navy-breacher:slugs",
+      "source": {
+        "type": "equipment",
+        "name_en": "SLUGS",
+        "name_zh": "独头弹",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/equipment/faction/1"
+      },
+      "text_en": "Up to three times per turning point, whenever a friendly IMPERIAL NAVY BREACHER operative is performing the Shoot action and you select a Navis shotgun (long range), you can use this rule. If you do, until the end of that action, improve the Hit stat of that weapon by 1 and add 1 to both of its Dmg stats, and that weapon has the Accurate 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "navis shotgun (long range)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1,
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        },
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点至多三次"
+      },
+      "timing": "选择海军霰弹枪（远距离）档案执行射击动作时",
+      "notes": "命中5+变4+（远距离档面板命中 5+，improve by 1 即 5+→4+）、普/暴伤1/2变2/3（下限0不涉及）、精准1＝最多1颗攻骰不掷直留普成。",
+      "choice": {
+        "group": "equipment",
+        "name": "slugs",
+        "prompt": "是否选派了〈独头弹〉？"
+      }
+    },
+    {
+      "id": "imperial-navy-breacher:grenadier-grenades",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/6/abilities/0"
+      },
+      "text_en": "This operative can use frag, krak and stun grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "imperial-navy-breacher:navis-grenadier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷弹兵使用破片/穿甲手雷射击时",
+      "notes": "手雷命中4+变3+；可用手雷不计通用装备的手雷限次（选型层）；晕眩手雷不走伤害序列（晕眩不建模，见 ENGINE 不支持清单）。数据集正文缺官方跨引用括注 (see universal equipment)（官方比对：措辞差异，无含义差别）。"
+    },
+    {
+      "id": "imperial-navy-breacher:spot-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/3/abilities/2"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the end of the turning point, until that enemy operative is no longer visible to this operative or until this operative performs this action again (whichever comes first), whenever a friendly IMPERIAL NAVY BREACHER operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "imperial-navy-breacher:navis-c-a-t-unit"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "C.A.T. 单位执行侦测独特行动时",
+      "notes": "前置动作条目：选一名可见敌军放置侦测效果，持续到转折点结束、目标不再对 C.A.T. 可见或再次执行（先到者）；执行时不能处于敌方控制范围内。官方卡 SPOT 为 1AP（数据集 ap_cost 为空，按官方原文 RAW 82）。效果由 imperial-navy-breacher:spot-effect 承载，经 setup 关联。"
+    },
+    {
+      "id": "imperial-navy-breacher:spot-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/3/abilities/2"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the end of the turning point, until that enemy operative is no longer visible to this operative or until this operative performs this action again (whichever comes first), whenever a friendly IMPERIAL NAVY BREACHER operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "spot",
+          "prompt": "目标是否处于 C.A.T. 单位的侦测效果下？"
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "imperial-navy-breacher:spot-setup",
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "己方跳帮队特工射击被侦测的目标时",
+      "notes": "索敌（轻型）＝目标不能借轻型地形作掩体（可选目标合法性；不剥掩体豁免）；ignore_obscured＝该敌军不能被遮挡。"
+    },
+    {
+      "id": "imperial-navy-breacher:detonate",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Detonate",
+        "name_zh": "* 引爆",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/10/abilities/0"
+      },
+      "text_en": "Don’t select a valid target. Instead, a friendly IMPERIAL NAVY BREACHER GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn’t in the killzone, you cannot select this weapon.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "imperial-navy-breacher:navis-void-jammer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "gheistskull detonator"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "武器限量1（Limited 1）"
+      },
+      "timing": "选择幽魂颅骨引爆器时",
+      "notes": "不选有效目标：友方幽魂颅骨恒为主要目标，且不能有掩体或被遮挡（对颅骨的射击序列不吃掩体与遮挡，场景按 in_cover=False、obscured=False 传参）；颅骨不在杀戮区内则不能选此武器。目标合法性层，词表无对应键，只列不算（affects: legality）。"
+    },
+    {
+      "id": "imperial-navy-breacher:machine-gheistskull",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Machine (Gheistskull)",
+        "name_zh": "机械（幽魂颅骨）",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/5/abilities/0"
+      },
+      "text_en": "This operative cannot perform any actions other than Boost, Charge, Dash, Fall Back and Reposition. It cannot retaliate or assist in a fight. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "imperial-navy-breacher:navis-gheistskull"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被敌方选择可选目标时",
+      "notes": "隐匿+掩体中的幽魂颅骨不可被选为有效目标（优先于索敌与制高点，2寸内除外）——可选目标合法性层，词表无对应键，只列不算（affects: legality）。Machine 其余条款（行动白名单、标识控制APL视为-1等）见 not_for_shooting。"
+    },
+    {
+      "id": "imperial-navy-breacher:machine-c-a-t",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Machine (C.A.T. Unit)",
+        "name_zh": "机械（C.A.T.单位）",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/3/abilities/0"
+      },
+      "text_en": "This operative cannot be activated or perform actions if it’s within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER SURVEYOR operative has been incapacitated. The turning point can end even if this operative is still ready. This operative cannot perform any actions other than Charge, Dash, Fall Back, Reposition and Spot. It cannot retaliate, assist in a fight, climb or jump. Whenever determining control of a marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever determining what’s visible to this operative, draw the line from any part of the miniature.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "imperial-navy-breacher:navis-c-a-t-unit"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被敌方选择可选目标时",
+      "notes": "隐匿+掩体中的 C.A.T. 单位不可被选为有效目标（优先于索敌与制高点，2寸内除外）——可选目标合法性层，词表无对应键，只列不算（affects: legality）。Machine 其余条款见 not_for_shooting。"
+    },
+    {
+      "id": "imperial-navy-breacher:breachwall",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Breachwall",
+        "name_zh": "破袭盾墙",
+        "anchor": "kt_data/teams/imperial-navy-breacher.json#/operatives/4/abilities/0"
+      },
+      "text_en": "Whenever your opponent is selecting a valid target, they cannot select another friendly IMPERIAL NAVY BREACHER operative whose base is touching this operative’s if this operative has an Engage order and is intervening. This rule has no effect if more than one other friendly operative’s base is touching this operative’s.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "endurant_engage_intervening",
+          "prompt": "盾手（Endurant）是否处于交战命令且处于阻碍状态？"
+        },
+        {
+          "k": "custom",
+          "name": "target_base_touching_endurant",
+          "prompt": "被射击的特工底座是否与盾手底座接触？"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被敌方选择可选目标时",
+      "notes": "盾手交战+阻碍时，底座与其接触的另一名己方跳帮队特工不可被选为有效目标；多于一名其他友军底座接触盾手时此规则无效——可选目标合法性层，词表无对应键，只列不算（affects: legality）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Breach and Clear",
+      "why": "激活链（每转折点一次：选3寸内可见的另一名就绪特工，第一名待机后可在对手前激活它）；官方问答（现行有效）：因对手规则不能激活的特工也可选为第二人（只为对第一人用压垮目标），但该转折点的突破扫荡仍算已用；成队激活（Group Activation）在使用本规则时被忽略"
+    },
+    {
+      "name_en": "Group Activation",
+      "why": "船兵待机后强制链激活另一名船兵（激活层，使用突破扫荡时忽略）"
+    },
+    {
+      "name_en": "Command Breach",
+      "why": "进攻/防御命令0CP＋每激活一次重放标记或把所选计谋换成另一个（费用与选择层）"
+    },
+    {
+      "name_en": "Expendable (C.A.T. Unit & Gheistskull)",
+      "why": "对手击杀/消灭任务与逃脱/存活类计分忽略该特工（任务计分层）"
+    },
+    {
+      "name_en": "Machine — action restrictions (C.A.T. Unit & Gheistskull)",
+      "why": "激活/行动白名单、不能反击或协助近战、标识控制APL视为-1、C.A.T.可见性从模型任意部位画线——只登记 Machine 中隐匿+掩体不可被选为目标一句（见 legality 条目）"
+    },
+    {
+      "name_en": "BOOST",
+      "why": "下次冲锋移动距离+4\"（移动层；每场一次、第一转折点不能用）"
+    },
+    {
+      "name_en": "* Shield",
+      "why": "近战格挡规则（每个格挡挡两个未结算成功，对刀不验收）"
+    },
+    {
+      "name_en": "Disengage",
+      "why": "后撤行动省1AP（移动层）"
+    },
+    {
+      "name_en": "WELD SHUT",
+      "why": "舱门焊死加价（任务/地形层；注意焊死的访问点使资深船员计谋不可用，除非破舱手激活）"
+    },
+    {
+      "name_en": "BREACH POINT",
+      "why": "破拆标记使1寸内特工把厚度不超过1寸的地形视为可穿越地形（移动/地形层）"
+    },
+    {
+      "name_en": "WAYFIND",
+      "why": "友军APL+1直到其下次激活结束（APL增减只列不算）"
+    },
+    {
+      "name_en": "REMOTE CONTROL",
+      "why": "C.A.T. 单位立即免费执行一次行动（限3寸移动）（行动层）"
+    },
+    {
+      "name_en": "INTERFERENCE PULSE",
+      "why": "敌APL−1直到其下次激活结束（APL增减只列不算）"
+    },
+    {
+      "name_en": "REBREATHERS",
+      "why": "忽略己方APL改动＋不受敌方震荡武器规则（震荡在射击序列中无效果，ENGINE 已核；APL属只列不算）"
+    },
+    {
+      "name_en": "COMBAT STIMMS",
+      "why": "忽略重创带来的移动属性变化（移动层）"
+    },
+    {
+      "name_en": "SYSTEM OVERRIDE DEVICE",
+      "why": "每转折点一次破拆或操作舱门省1AP（任务层；11月现行勘误文）"
+    },
+    {
+      "name_en": "OVERWHELM TARGET",
+      "why": "突破扫荡期间激活的特工APL+1直到激活结束（APL只列不算）"
+    },
+    {
+      "name_en": "LOCK IT DOWN",
+      "why": "目标标识控制判定APL视为+1（标识控制层；持续到战斗结束或再次使用）"
+    },
+    {
+      "name_en": "DECK HAND",
+      "why": "穿越一个可穿越地形不额外计1寸＋免费操作舱门（可在冲锋/后撤中）（移动层）"
+    }
+  ]
+}

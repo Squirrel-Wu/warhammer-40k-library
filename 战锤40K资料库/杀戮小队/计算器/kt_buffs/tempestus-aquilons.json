@@ -1,0 +1,430 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "tempestus-aquilons",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "全队默认单射；伺服哨戒炮的双射来自其炮台能力，见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": [
+          "tempestus-aquilons:aquilon-servo-sentry"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "This operative can perform two Shoot actions during its activation.",
+      "anchor": "kt_data/teams/tempestus-aquilons.json#/operatives/6/abilities/1",
+      "note": "伺服哨戒炮（Turret 炮台能力）：激活期间可执行两次射击行动，不限武器。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "tempestus-aquilons:sudden-offensive",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SUDDEN OFFENSIVE",
+        "name_zh": "突袭攻势",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/ploys/strategy/0"
+      },
+      "text_en": "Count the number of friendly TEMPESTUS AQUILON operatives that aren’t incapacitated, then halve the result (rounding up) to give you x. Until the end of their activation, friendly TEMPESTUS AQUILON operatives’ weapons have the Balanced weapon rule if they are the first friendly operatives activated this turning point equal to x. For example, if you have five operatives, the first three friendly operatives activated will benefit.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "among_first_x_activated",
+          "prompt": "该特工是否为本转折点前 x 名被激活的己方特工？（x＝未失能的己方风暴飞鹰特工数向上取整的一半，例：5名→前3名受益）"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后，本转折点前 x 名被激活特工的激活期间",
+      "notes": "均衡＝重投一颗攻击骰。x 的名额簿记由调用方处理（按激活顺序计数）。"
+    },
+    {
+      "id": "tempestus-aquilons:maintain-momentum",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "MAINTAIN MOMENTUM",
+        "name_zh": "保持势头",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly TEMPESTUS AQUILON operative is shooting against or fighting against a ready enemy operative, that friendly operative’s weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_ready",
+          "prompt": "目标是否就绪（ready，本转折点尚未激活/待机）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "射击就绪目标时",
+      "notes": "严酷＝无暴成时1颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。数据集中文译名与术语硬规范不符，本表按硬规范作严酷。近战分支不建模。勘误改文已并入正文（官方比对）。"
+    },
+    {
+      "id": "tempestus-aquilons:eye-above",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "EYE ABOVE",
+        "name_zh": "空中侦查",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/ploys/strategy/2"
+      },
+      "text_en": "Select one enemy operative. That operative and each other enemy operative within 3\" of it gains one of your Detected tokens until the end of the turning point. Whenever an enemy operative that has one of your Detected tokens: Is shooting a friendly TEMPESTUS AQUILON operative, you can re-roll one of your defence dice. Is fighting or retaliating against a friendly TEMPESTUS AQUILON operative, one of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_has_detected_token",
+          "prompt": "射击的敌方特工是否带有你的侦测（Detected）指示物？（空中侦查计谋已启动并给目标群放置了指示物）"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "带侦测指示物的敌人射击己方风暴飞鹰特工掷防御骰后",
+      "notes": "指示物给一名敌军及其3寸内每名其他敌军，持续到转折点结束。近战格挡分支（一个格挡挡两个未结算成功）不建模（对刀不验收）。"
+    },
+    {
+      "id": "tempestus-aquilons:hot-drop",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "HOT DROP",
+        "name_zh": "空降区激战",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly TEMPESTUS AQUILON operative that’s wholly within your opponent’s territory, or either landed or dropped from Vantage terrain at least 2\" higher than the killzone floor during this activation. If the target is within 6\" of it, you can re-roll any of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "in_enemy_territory_or_landed_dropped_from_vantage",
+          "prompt": "射手是否完全位于对手领地内，或本次激活着陆／从高于杀戮区地面至少2寸的制高点地形空降？"
+        },
+        {
+          "k": "target_within",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "重掷任意攻击骰＝无情（与 kasrkin:neutralise-target 同映射）。官方覆盖修正过转录空格损伤（drop ped→dropped）。"
+    },
+    {
+      "id": "tempestus-aquilons:grenadier-grenades",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/operatives/1/abilities/0"
+      },
+      "text_en": "This operative can use frag, krak, smoke and stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "tempestus-aquilons:aquilon-grenadier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷弹兵使用破片/穿甲手雷射击时",
+      "notes": "手雷命中4+变3+；可用手雷（含烟雾、晕眩）不计通用装备限次（选型层）；烟雾手雷效果见通用层（kt_buffs/universal.json），晕眩不建模（ENGINE 不支持清单）。"
+    },
+    {
+      "id": "tempestus-aquilons:snipers-vantage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Sniper’s Vantage",
+        "name_zh": "狙击手的优势",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/operatives/4/abilities/0"
+      },
+      "text_en": "Whenever this operative is on Vantage terrain and is shooting an operative that has an Engage order and is at least 2\" lower than it, all profiles of its hot-shot long-las have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "tempestus-aquilons:aquilon-marksman"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "hot‑shot long‑las"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "on_vantage"
+        },
+        {
+          "k": "target_order",
+          "v": "engage"
+        },
+        {
+          "k": "target_lower_by_min",
+          "v": 2
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "神枪手在制高点上射击至少低2寸的交战命令目标时",
+      "notes": "严酷＝无暴成时1颗普成升暴。weapon_name_any 照数据集武器名的原字符（Hot‑shot long‑las 用不换行连字符 U+2011），ASCII 连字符不命中。覆盖三档：隐匿／移动／静止。"
+    },
+    {
+      "id": "tempestus-aquilons:gunfight",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Gunfight",
+        "name_zh": "火拼",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/operatives/2/abilities/1"
+      },
+      "text_en": "Whenever an enemy operative within 8\" of this operative shoots this operative, keep track of each attack dice that’s discarded as a fail. After the action, before incapacitated operatives are removed (including this one, if relevant), this operative can perform a free Shoot action (you can change its order to Engage to do so), but it can only target that enemy operative with its hot-shot laspistols (focused), and you only roll a number of attack dice equal to the opponent’s discarded attack dice plus one (to a maximum of four).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "tempestus-aquilons:aquilon-gunfighter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "shot_by_enemy_within_8",
+          "prompt": "枪斗士是否刚被 8 寸内的敌军射击过（对手的射击行动已结束）？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次被射后至多一次）"
+      },
+      "timing": "对手射击行动结束后、失能特工移除前",
+      "notes": "免费射击行动：只能以集中档双持高能激光手枪打该敌军，攻击骰数＝对手弃为失败的攻击骰数+1（至多4）——词表无额外射击次数键与改攻击骰数公式键，射击次数与骰数不建模。官方问答（现行有效）：对手未弃任何失败骰时仍可用1骰还击（A: Yes）。可为此把命令改为交战（改变命令属只列不算）。"
+    },
+    {
+      "id": "tempestus-aquilons:landed-obscured",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Drop Insertion — landing",
+        "name_zh": "伞兵入侵——着陆",
+        "anchor": "kt_data/teams/tempestus-aquilons.json#/faction_rules/0"
+      },
+      "text_en": "The operative is treated as performing the Reposition action (spend the AP accordingly), then continue its activation as normal. It’s obscured until the end of the next activation or the end of the turning point (whichever comes first).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "materialised",
+          "prompt": "该特工是否处于着陆后的遮挡窗口内（自其着陆时起，至其下次激活结束或本转折点结束，先到者）？"
+        }
+      ],
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "tier": "T1",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击处于着陆遮挡窗口内的特工时",
+      "notes": "着陆视为执行重新部署行动（花AP）；遮挡窗口＝自着陆时起，至其下次激活结束或本转折点结束（先到者）——窗口以本转折点结束为硬上限，故 duration 填 turning_point 覆盖整个持续窗口（含着陆后存活到后续激活期间被射的战况）；'下次激活结束'这一更早的界由窗口问句应答判定（用户按战况回答）。counts_as_obscured＝被射击时视为被遮挡，对方须按遮挡弃一颗自选成功、暴成全部按普成保留。先行者可在敌控制范围内着陆（部署层）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Drop Insertion (main rule)",
+      "why": "战前分三批设置上方＋空降标识放置、第一二转折点战略诡计水平移动标识至多4寸（近距离杀戮区可穿墙量测）、第一转折点结束前上方特工须少于半数、第二三转折点就绪时移除标识（上方特工第二转折点结束失能）；着陆遮挡效果已由条目承载"
+    },
+    {
+      "name_en": "Grav-Chute",
+      "why": "跳落时忽略垂直距离（移动层）"
+    },
+    {
+      "name_en": "ADJUST COORDINATES",
+      "why": "着陆部署放宽至空降标识水平5寸＋该转折点不能冲刺/射击/近战（部署与行动限制层）"
+    },
+    {
+      "name_en": "DROP AND SECURE",
+      "why": "标识控制时争夺特工APL总和视为+1（标识控制层；官方比对待定R1：现行正文 next Strategy phase 与勘误 next turning point，时点等价）＋3寸内近战武器攻击+1最大4（近战，对刀不验收）"
+    },
+    {
+      "name_en": "TEMPESTUS EXEMPLARS",
+      "why": "拾取标识/放置标识/任务行动省1AP（限APL≤2、不含伺服哨戒炮）（任务层）"
+    },
+    {
+      "name_en": "PROGENA",
+      "why": "回至多2D3血＋激活期间忽略APL改动（不进射击序列数值）"
+    },
+    {
+      "name_en": "Tempestus Veteran",
+      "why": "每场一次0CP交火计谋（指定特工）或0CP指挥重掷（费用修正）"
+    },
+    {
+      "name_en": "COMMAND",
+      "why": "友军APL+1直到其下次激活结束（APL增减只列不算）"
+    },
+    {
+      "name_en": "* Salvo",
+      "why": "武器自带规则：一次射击行动对至多两个有效目标各射一段（分段序列、分别掷骰）——多目标分段由场景层处理（同洪流/爆炸口径）"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "限定次数（本场第一次射击动作才能用隐匿档长枪），引擎不建模使用次数"
+    },
+    {
+      "name_en": "Vicious Knife Fighter",
+      "why": "近战第一骰结算后再结算一骰（对刀不验收）"
+    },
+    {
+      "name_en": "Dynamic",
+      "why": "射击/近战后免费冲刺（移动层；8月勘误已删除'只能用冲锋剩余距离'限制）"
+    },
+    {
+      "name_en": "Rapid Insertion",
+      "why": "第一转折点战略诡计：降落区内伞兵免费重新部署（须结束在降落区3寸内）（移动层）"
+    },
+    {
+      "name_en": "Swift Landing",
+      "why": "着陆部署放宽至空降标识水平4寸（部署层）"
+    },
+    {
+      "name_en": "Machine (Servo-Sentry)",
+      "why": "行动白名单（冲刺/后撤/重新部署/射击）、不能反击或协助近战、不能用非数据卡武器（近战不参与）"
+    },
+    {
+      "name_en": "TEMPESTUS DAGGERS",
+      "why": "只加一把近战武器（风暴军匕首 3 4+ 3/4；先行者自带版本 4 3+ 3/4 更佳）"
+    },
+    {
+      "name_en": "COMBAT STIMMS",
+      "why": "忽略重创带来的移动属性变化（移动层）"
+    },
+    {
+      "name_en": "DROP AUGURY",
+      "why": "每场一次在上方特工被激活时再移动一枚空降标识（不能更靠近对手降落区）（部署层）"
+    },
+    {
+      "name_en": "REMOTE OVERSEER",
+      "why": "先手权拼骰后每场一次重掷（先手层）"
+    }
+  ]
+}

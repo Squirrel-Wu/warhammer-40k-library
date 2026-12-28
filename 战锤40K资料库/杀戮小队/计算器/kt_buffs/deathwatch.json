@@ -1,0 +1,677 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "deathwatch",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly DEATHWATCH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions and an auxiliary grenade launcher, frag cannon, heavy plasma incinerator, infernus heavy bolter, plasma pistol or stalker bolt rifle is selected for both, or if a melta bomb is selected for either, 1 additional AP must be spent for the second action.",
+    "anchor": "kt_data/teams/deathwatch.json#/faction_rules/0",
+    "note": "双射不限武器（任何远程武器都可两射）；两次射击都用辅助榴弹发射器/破片炮/重型等离子焚化枪/地狱火重型爆矢枪/等离子手枪/追猎者爆矢步枪之一，或任一发用热熔炸弹时，第二次行动须多花1AP——AP成本不在本字段建模（词表无费用键）。反应条款不在此字段（见 not_for_shooting）。"
+  },
+  "entries": [
+    {
+      "id": "deathwatch:sia-devastating",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Special Issue Ammunition — Devastating 1",
+        "name_zh": "特制弹药：毁灭 1",
+        "anchor": "kt_data/teams/deathwatch.json#/faction_rules/1"
+      },
+      "text_en": "The Deathwatch utilise a range of specialised ammunition in many of their weapons. Each type is designed to eliminate specific xenos foes.\nOnce per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "frag grenade",
+          "krak grenade",
+          "melta bomb"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "六选项之一，本条登记'毁灭 1'；规则给该特工的远程武器（本动作内只用一把，选哪把哪把受益）。不能与通用爆破手雷或热熔炸弹同用，weapon_name_none 排除（'辅助榴弹发射器'不含'frag grenade'子串，不受排除影响）。爆炸 1\" 选项不入本表（见 not_for_shooting）。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "choice": {
+        "group": "special_issue_ammo",
+        "name": "sia-devastating",
+        "prompt": "本转折点特制弹药（六选一）选的是'毁灭 1'档吗？（若选派弹药储备，同一转折点至多两次、两次须不同档）"
+      }
+    },
+    {
+      "id": "deathwatch:sia-lethal-5-plus",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Special Issue Ammunition — Lethal 5+",
+        "name_zh": "特制弹药：致命 5+",
+        "anchor": "kt_data/teams/deathwatch.json#/faction_rules/1"
+      },
+      "text_en": "The Deathwatch utilise a range of specialised ammunition in many of their weapons. Each type is designed to eliminate specific xenos foes.\nOnce per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "frag grenade",
+          "krak grenade",
+          "melta bomb"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "六选项之一，本条登记'致命 5+'。致命＝大于等于该值的成功按暴成保留。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "choice": {
+        "group": "special_issue_ammo",
+        "name": "sia-lethal-5-plus",
+        "prompt": "本转折点特制弹药（六选一）选的是'致命 5+'档吗？（若选派弹药储备，同一转折点至多两次、两次须不同档）"
+      }
+    },
+    {
+      "id": "deathwatch:sia-piercing-crits-1",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Special Issue Ammunition — Piercing Crits 1",
+        "name_zh": "特制弹药：穿暴 1",
+        "anchor": "kt_data/teams/deathwatch.json#/faction_rules/1"
+      },
+      "text_en": "The Deathwatch utilise a range of specialised ammunition in many of their weapons. Each type is designed to eliminate specific xenos foes.\nOnce per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "frag grenade",
+          "krak grenade",
+          "melta bomb"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing_crits",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "六选项之一，本条登记'穿暴 1'（Piercing Crits 1）。官方比对待定记录：PREVIOUS ERRATAS 曾把第4/5选项写为'Piercing Crits 1/Rending'，现行卡片与数据集第4/5选项为'Piercing Crits 1/Saturate'——按现行卡片正文为准，撕裂不在六选项内。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "choice": {
+        "group": "special_issue_ammo",
+        "name": "sia-piercing-crits-1",
+        "prompt": "本转折点特制弹药（六选一）选的是'穿暴 1'档吗？（若选派弹药储备，同一转折点至多两次、两次须不同档）"
+      }
+    },
+    {
+      "id": "deathwatch:sia-saturate",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Special Issue Ammunition — Saturate",
+        "name_zh": "特制弹药：饱和",
+        "anchor": "kt_data/teams/deathwatch.json#/faction_rules/1"
+      },
+      "text_en": "The Deathwatch utilise a range of specialised ammunition in many of their weapons. Each type is designed to eliminate specific xenos foes.\nOnce per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "frag grenade",
+          "krak grenade",
+          "melta bomb"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "六选项之一，本条登记'饱和'（Saturate）＝守方不能保留掩体豁免。数据集中文把Saturate译作集中，术语硬规范为饱和。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "choice": {
+        "group": "special_issue_ammo",
+        "name": "sia-saturate",
+        "prompt": "本转折点特制弹药（六选一）选的是'饱和'档吗？（若选派弹药储备，同一转折点至多两次、两次须不同档）"
+      }
+    },
+    {
+      "id": "deathwatch:sia-severe",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Special Issue Ammunition — Severe",
+        "name_zh": "特制弹药：严酷",
+        "anchor": "kt_data/teams/deathwatch.json#/faction_rules/1"
+      },
+      "text_en": "The Deathwatch utilise a range of specialised ammunition in many of their weapons. Each type is designed to eliminate specific xenos foes.\nOnce per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative’s ranged weapons to have until the end of the action. This rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_name_none": [
+          "frag grenade",
+          "krak grenade",
+          "melta bomb"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（弹药储备装备每场一次可放宽为一转折点至多两次，两次须选不同规则）"
+      },
+      "timing": "执行射击动作的选择武器步骤",
+      "notes": "六选项之一，本条登记'严酷'（Severe）＝无暴成时1颗普成升暴（触发毁灭/穿暴；惩戒与撕裂不触发）。数据集中文译名与术语硬规范不符，本表按硬规范作严酷。择一经 choice 组 special_issue_ammo 表达：未点名不套用，点名哪档只套哪档；弹药储备的限次放宽（每场一次：一转折点至多两次、两次须选不同规则）由点名两档表达，但'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验。",
+      "choice": {
+        "group": "special_issue_ammo",
+        "name": "sia-severe",
+        "prompt": "本转折点特制弹药（六选一）选的是'严酷'档吗？（若选派弹药储备，同一转折点至多两次、两次须不同档）"
+      }
+    },
+    {
+      "id": "deathwatch:mission-tactics-engage",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "MISSION TACTICS — Engage",
+        "name_zh": "任务战术：交战",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/strategy/0"
+      },
+      "text_en": "Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative’s weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "engage"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后射击目标为交战命令时",
+      "notes": "择一选派（隐匿/交战）拆两条登记，本条为选交战；近战与反击分支不建模。均衡＝重投一颗攻击骰。",
+      "choice": {
+        "group": "strategy_ploy",
+        "name": "mission-tactics-engage",
+        "prompt": "本转折点战略计谋'任务战术'选的是交战（Engage）吗？"
+      }
+    },
+    {
+      "id": "deathwatch:mission-tactics-conceal",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "MISSION TACTICS — Conceal",
+        "name_zh": "任务战术：隐匿",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/strategy/0"
+      },
+      "text_en": "Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative’s weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动后射击目标为隐匿命令时",
+      "notes": "择一选派（隐匿/交战）拆两条登记，本条为选隐匿（射击隐匿目标通常意味着它能被选为合法目标，如未处于掩体）；近战与反击分支不建模。",
+      "choice": {
+        "group": "strategy_ploy",
+        "name": "mission-tactics-conceal",
+        "prompt": "本转折点战略计谋'任务战术'选的是隐匿（Conceal）吗？"
+      }
+    },
+    {
+      "id": "deathwatch:shield-that-slays",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "THE SHIELD THAT SLAYS",
+        "name_zh": "戮敌坚盾",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly DEATHWATCH operative is wholly within your opponent’s territory, Normal Dmg of 4 or more inflicts 1 less damage on it.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_attacker_territory"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 4,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "现行卡片正文只写'普伤4+'——PREVIOUS ERRATAS 引文作'Normal and Critical Dmg of 4 or more'（官方比对记录：PDF 内部差异，待定），按现行卡片正文为准，暴伤不减。原文无'首次'限定，按每颗符合的砍穿骰各减（scope each）。'完全位于对手领地内'由 target_in_attacker_territory 表达（完全在内与否由场景判定）。触发资格按武器面板原始伤害值（不含加成）。粉碎者老兵的勇猛好斗注明与本计谋不叠加（其近战分支不建模）。"
+    },
+    {
+      "id": "deathwatch:the-long-vigil",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "THE LONG VIGIL",
+        "name_zh": "漫长警戒",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly DEATHWATCH operative that’s wholly within your territory, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wholly_in_own_territory",
+          "prompt": "被射击的死亡守望特工是否完全位于你的领地内？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "词表无'目标在守方自己领地内'谓词，用自定条件表达。"
+    },
+    {
+      "id": "deathwatch:know-no-fear",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AND THEY SHALL KNOW NO FEAR",
+        "name_zh": "他们无所畏惧",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/strategy/3"
+      },
+      "text_en": "You can ignore any changes to the stats of friendly DEATHWATCH operatives from being injured (including their weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动，持续整转折点",
+      "notes": "重创期间射击按未受伤属性计算（含武器命中值）；引擎键 ignore_injured 直接处理，与'已重创的特工命中值恶化1'核心条款不叠加。"
+    },
+    {
+      "id": "deathwatch:suffer-not-the-alien",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SUFFER NOT THE ALIEN",
+        "name_zh": "异形，绝不宽恕",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it’s shooting against, fighting against, or retaliating against an operative that doesn’t have the CHAOS or IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn’t have the CHAOS keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_lacks_chaos_and_imperium",
+          "prompt": "目标是否既无混沌（CHAOS）也无帝国（IMPERIUM）关键词？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_lacks_chaos",
+              "prompt": "目标是否无混沌（CHAOS）关键词？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "目标也无混沌关键词：不懈改为无情"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后，效果至该序列结束",
+      "notes": "11月现行勘误文本（官方覆盖层；现行卡片正文滞后未重印）。两读：(a) 标准读法（本登记）——'doesn’t have the CHAOS or IMPERIUM keyword'＝两者皆无才可开，此时'也无CHAOS'恒真、实际恒为无情；(b) 宽松读法——至少缺其一，对混沌目标仍可开（仅不懈），官方覆盖层注'对混沌目标不再可开'支持读法(a)。旧文触发仅'无IMPERIUM'。近战与反击分支不建模。",
+      "ambiguity": true
+    },
+    {
+      "id": "deathwatch:advanced-auspex-scan",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "ADVANCED AUSPEX SCAN",
+        "name_zh": "先进鸟卜扫描",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when a friendly DEATHWATCH operative performs the Shoot action. Until the end of the activation / counteraction, its ranged weapons have the Saturate weapon rule and enemy operatives cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ],
+        "ignore_obscured": true
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时启动，至该激活／反应结束",
+      "notes": "'enemy operatives cannot be obscured'按该特工本次激活／反应内的射击理解，引擎按每条序列传参 ignore_obscured。扰乱者老兵的鸟卜仪三角定位可使本计谋 0CP（费用修正见 not_for_shooting）。数据集中文把Saturate译作集中，术语硬规范为饱和。"
+    },
+    {
+      "id": "deathwatch:transhuman-physiology",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "TRANSHUMAN PHYSIOLOGY",
+        "name_zh": "超人体格",
+        "anchor": "kt_data/teams/deathwatch.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly DEATHWATCH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰步骤",
+      "notes": "守方普转暴：掷防御骰后把一颗防御普成保留为暴成（def_promote_crit）。限次交火计谋只作用一个射击序列（双射时只挡其中一发，由守方择优放置）。"
+    },
+    {
+      "id": "deathwatch:storm-shield",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Storm Shield",
+        "name_zh": "风暴盾",
+        "anchor": "kt_data/teams/deathwatch.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Whenever an operative is shooting this operative, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "deathwatch:aegis-veteran"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "附录把 Piercing x 与 Piercing Crits x 定义为同一条'穿刺'规则（穿暴仅保留到暴成才生效），故穿暴的 x 同步恶化；原文注：穿刺1因此被无视。引擎键同时恶化穿刺与穿暴，最低0。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Veteran Astartes — counteract",
+      "why": "只含反应条款（无论命令皆可反应、反应中免费额外1AP行动、两行动须不同、同反应不能又近战又射击）；反应射击不属本表口径，双射条款已入 shoot_count"
+    },
+    {
+      "name_en": "Adaptable Armoury",
+      "why": "只多选一个装备选项（选择层），不改骰与数值"
+    },
+    {
+      "name_en": "Strategic Command",
+      "why": "每场各一次把一项战略/交战计谋降为0CP（费用修正）"
+    },
+    {
+      "name_en": "Adaptive Swordsmanship",
+      "why": "异形相位剑命中属性免疫与提前结算成功只涉近战（对刀不验收）"
+    },
+    {
+      "name_en": "* Phase Sweep",
+      "why": "近战免费近战行动链（对刀不验收）"
+    },
+    {
+      "name_en": "* Shield",
+      "why": "近战格挡规则（每个格挡挡两个未结算成功，对刀不验收）"
+    },
+    {
+      "name_en": "Brutal Assault",
+      "why": "近战残暴与冲锋后近战武器无休（近战重投，对刀不验收）"
+    },
+    {
+      "name_en": "Aggressive Force",
+      "why": "只在近战/反击时普暴伤3+减1（对刀不验收）；注明与戮敌坚盾战略计谋不叠加"
+    },
+    {
+      "name_en": "Advanced Omni-Scrambler",
+      "why": "战略诡计：阻止一名敌人本转折点激活或行动，不进射击序列"
+    },
+    {
+      "name_en": "Auspex Triangulation",
+      "why": "只把先进鸟卜扫描降为0CP（费用修正；前提：本特工不在敌控制范围内且该射击行动目标对其可见，同激活/反应内后续射击行动也须满足否则对后续无效）"
+    },
+    {
+      "name_en": "AUSPICATOR TRACKING",
+      "why": "只在反应执行任何行动前改命令（改变命令属只列不算；影响可选目标合法性但不属射击序列数值）"
+    },
+    {
+      "name_en": "Grav-chute and Grapnel Launcher",
+      "why": "攀爬垂直距离视为2寸、跳落忽略垂直距离（移动层）"
+    },
+    {
+      "name_en": "Clandestine Headtaker",
+      "why": "隐匿命令下可冲锋＋近战提前出击（近战）"
+    },
+    {
+      "name_en": "Vigilant Marksman",
+      "why": "启用戒备行动并在戒备免费射击后追加免费戒备；戒备射击不属激活内射击次数建模，且随后该转折点不能反应"
+    },
+    {
+      "name_en": "DIGITAL WEAPONS",
+      "why": "近战行动掷攻击骰步骤开始时直接造成1伤（近战）"
+    },
+    {
+      "name_en": "SANCTUS-V BIOSCRYER CUFFS",
+      "why": "回血／清APL改动／移除指示物（中子碎片、毒素、恐惧化学剂），不进射击序列；官方问答（现行有效）：恐惧试剂指示物不能在受伤结算前用它移除（A: No）"
+    },
+    {
+      "name_en": "SCRUTAVORE SERVO-THRALL",
+      "why": "任务行动减1AP与豁免敌控制范围限制（任务层）"
+    },
+    {
+      "name_en": "AMMUNITION RESERVE",
+      "why": "只放宽特制弹药限次（每场一次：一转折点内至多两次射击行动可用、两次须选不同规则）；放宽经 sia 条目的 special_issue_ammo choice 组表达（--selected 点名两档＝两次使用），本身不改骰与数值；'两次须属不同射击行动、不得叠加于同一发'与储备每场一次的簿记程序不校验，由用户保证"
+    },
+    {
+      "name_en": "Special Issue Ammunition — Blast 1\" option",
+      "why": "爆炸只影响次要目标（多目标溅射只列不算），单目标射击序列无效果；且正使用的武器档案带洪流武器规则时不能选该选项"
+    }
+  ]
+}
