@@ -1,0 +1,807 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "spectre-squad",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "凡人队默认单射；阵营规则无多射条款。野战精锐打断与装填武器的免费射击属激活外额外射击，词表无键，不建模（见各条目）。"
+  },
+  "entries": [
+    {
+      "id": "spectre-squad:elite-fieldcraft-interrupt",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Elite Fieldcraft",
+        "name_zh": "野战精锐",
+        "anchor": "kt_data/teams/spectre-squad.json#/faction_rules/0"
+      },
+      "text_en": "After an enemy operative that has an Engage order performs an action during its activation, you can spend 1 of your Fieldcraft points to interrupt that activation. If you do, a ready friendly SPECTRE SQUAD operative that isn’t within control range of any other enemy operatives can perform a free Shoot (excluding Guard), Dash or Reposition action.\nYou cannot interrupt each enemy operative’s activation more than once per activation (including Guard), and each friendly operative cannot perform more than one free action per turning point as a result of this rule.\nIf it’s the Shoot action, you can change that friendly operative’s order to perform this action. You cannot select any other enemy operative as a valid target during that action. Being within that enemy operative’s control range (but no others) doesn’t prevent that friendly operative from performing that action, in which case follow the rules for a point-blank shot from the Guard action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "fieldcraft_points",
+          "min": 1,
+          "prompt": "是否还有野战点数可花费（每战略阶段就绪步骤得 1 点，通讯手在场且不在敌控制范围内则 2 点，转折点结束清空）？"
+        },
+        {
+          "k": "custom",
+          "name": "enemy_engage_performed_action",
+          "prompt": "具有交战命令的敌方特工是否刚在其激活中执行了一个行动？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每名敌方特工每次激活限打断一次；每名己方特工每转折点限一次免费行动（耗 1 点野战点数）"
+      },
+      "timing": "敌方激活中执行动作后打断时",
+      "notes": "免费射击（不含戒备）分支：可为此改变该特工的命令；该行动中不能选其他敌方特工作目标；身处该敌方特工（且仅该特工）控制范围内也可执行，按戒备行动的抵近射击规则结算。词表无额外射击次数键，射击次数不建模；冲刺/重新部署分支不建模。点数获取：每战略阶段就绪步骤 1 点（通讯手在杀戮区且不在敌控制范围内则 2 点），转折点结束清空。特工须处于就绪状态且不在其他敌方特工控制范围内；待机特工可经下达任务（ISSUE MISSION）解除待机限制、头脑冷静（Cool-Headed）可 0 点打断、敏锐反应（SHARP REACTIONS）可无视敌方命令打断——均见 not_for_shooting。"
+    },
+    {
+      "id": "spectre-squad:camo-cloaks",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Camo Cloaks",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/teams/spectre-squad.json#/faction_rules/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly SPECTRE SQUAD operative (excluding VOX-RELAY BEACON), if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "spectre-squad:veteran-sergeant",
+          "spectre-squad:field-medicae",
+          "spectre-squad:grenadier",
+          "spectre-squad:guide",
+          "spectre-squad:gunner",
+          "spectre-squad:heavy-gunner",
+          "spectre-squad:loader",
+          "spectre-squad:sharpshooter",
+          "spectre-squad:stub-gunner",
+          "spectre-squad:trooper",
+          "spectre-squad:vox-operator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "二选一：多留一个掩体豁免或留成暴击成功（程序取对守方更优者）；只在本来能保留至少一个掩体豁免时生效（被饱和剥光或不在掩体中则无效）。与制高点的掩体豁免改善不叠加。通讯中继信标不适用。"
+    },
+    {
+      "id": "spectre-squad:beacon-control-range",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Expendable",
+        "name_zh": "消耗品",
+        "anchor": "kt_data/teams/spectre-squad.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Your opponent can ignore this operative’s control range at any time. Whenever a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can ignore this operative’s control range. Note that control range wouldn’t be mutual when ignored.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_in_beacon_control_range",
+          "prompt": "目标是否位于己方通讯中继信标的控制范围内（否则本条与射击无关）？"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击行动选择有效目标时",
+      "notes": "合法性层：友方特工射击选目标时可以忽略信标的控制范围——处于信标控制范围内的敌人不因此免于被选（控制范围被忽略时不是相互的）。不剥掩体豁免、不改遮挡。"
+    },
+    {
+      "id": "spectre-squad:weapons-team",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Weapons Team",
+        "name_zh": "武器小组",
+        "anchor": "kt_data/teams/spectre-squad.json#/operatives/6/abilities/0"
+      },
+      "text_en": "Whenever this operative is activated, if a friendly LOADER operative is within its control range, all profiles of its missile launcher have the Heavy (Dash only) weapon rule instead of the Heavy weapon rule until the end of that activation.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "spectre-squad:heavy-gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "missile launcher"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "LOADER"
+          ],
+          "v": 1
+        }
+      ],
+      "effect": {
+        "remove_rules": [
+          "heavy"
+        ]
+      },
+      "tier": "T1",
+      "duration": "activation",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重炮手被激活且装填手在其控制范围内时",
+      "notes": "原文为重型改为重型(仅限冲刺)；引擎词表不能表达『仅冲刺后可用』的窄化放宽，登记为去除重型（remove_rules heavy）。近似口径：射手未移动或只冲刺过时与原文一致；执行过重新部署、撤退或冲锋后本条按可用计而原文不可用（高估），见回报。装填手须在重炮手控制范围内（28mm 底座控制范围＝1 寸）。"
+    },
+    {
+      "id": "spectre-squad:weapon-assist",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Weapon Assist",
+        "name_zh": "武器助手",
+        "anchor": "kt_data/teams/spectre-squad.json#/operatives/7/abilities/0"
+      },
+      "text_en": "Whenever another friendly SPECTRE SQUAD operative within control range of this operative is shooting, you can re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "LOADER"
+          ],
+          "v": 1
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "装填手控制范围内的队友射击掷攻击骰后",
+      "notes": "装填手须在射手的 1 寸内（friendly_within 不含射手自己，故装填手自己射击不触发）。引擎口径：只重投失败的攻击骰，每颗骰整段序列最多重投一次。近战无此增益（原文只写 shooting）。"
+    },
+    {
+      "id": "spectre-squad:load-weapon",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "LOAD WEAPON",
+        "name_zh": "装填武器",
+        "anchor": "kt_data/teams/spectre-squad.json#/operatives/7/abilities/1"
+      },
+      "text_en": "Select one friendly SPECTRE SQUAD operative within this operative’s control range and not within 3\" of enemy operatives. That friendly operative can immediately perform a free Shoot action (excluding Guard), and you can change its order to do so. This operative cannot perform this action while within control range of an enemy operative, while counteracting, or during an activation in which it performed the Charge, Dash or Shoot action (or vice versa).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "spectre-squad:loader"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "装填手执行装填武器独特行动时",
+      "notes": "免费射击行动（不含戒备）：目标队友须在装填手控制范围内且不在任何敌方特工 3 寸内，可为此改其命令。词表无额外射击次数键，射击次数不建模。装填手执行本行动的激活内不能冲锋/冲刺/射击（反之亦然），不能在敌控制范围内或反应时执行。"
+    },
+    {
+      "id": "spectre-squad:suppressive-fire",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Suppressive Fire",
+        "name_zh": "压制火力",
+        "anchor": "kt_data/teams/spectre-squad.json#/operatives/9/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is visible to and within 3\" of this operative, if this operative has an Engage order and isn’t within control range of any other enemy operatives, subtract 1 from the Atk stat of that enemy operative’s weapons (to a minimum of 1). This rule has no effect if this operative performed the Charge action during this turning point.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_stub_gunner",
+          "prompt": "射击的敌方特工是否对机枪手可见且位于其 3 寸内？"
+        },
+        {
+          "k": "custom",
+          "name": "stub_gunner_engage_order",
+          "prompt": "机枪手当前是否处于交战命令？"
+        },
+        {
+          "k": "custom",
+          "name": "stub_gunner_no_other_enemy_control_range",
+          "prompt": "机枪手是否不处于任何其他敌方特工的控制范围内？"
+        },
+        {
+          "k": "custom",
+          "name": "stub_gunner_no_charge_this_tp",
+          "prompt": "机枪手本转折点是否未执行过冲锋行动？"
+        }
+      ],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被 3 寸内可见的敌方特工射击时",
+      "notes": "该敌方特工的武器攻击属性减 1（最低留 1 颗，引擎同口径）；原文同样作用于其近战武器，近战分支不验收。"
+    },
+    {
+      "id": "spectre-squad:hidden-engagement",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "HIDDEN ENGAGEMENT",
+        "name_zh": "隐秘交战",
+        "anchor": "kt_data/teams/spectre-squad.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly SPECTRE SQUAD operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Balanced weapon rule. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "in_cover_from_target_perspective",
+          "prompt": "射手从目标的角度看是否处于掩体中（瞄准线由对手从其底座哪一点引出决定）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "从目标角度处于掩体时射击",
+      "notes": "均衡＝可重投一颗攻击骰。瞄准线引出点由对手决定（原文自注）。"
+    },
+    {
+      "id": "spectre-squad:ambushing-volley-base",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AMBUSHING VOLLEY",
+        "name_zh": "齐射伏击",
+        "anchor": "kt_data/teams/spectre-squad.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly SPECTRE SQUAD operative is activated, if it’s more than 3\" from enemy operatives and isn’t a valid target for enemy operatives before determining its order, its ranged weapons (excluding the suppressive profile of an autostubber) have the Devastating 1 weapon rule until the end of that activation. If that weapon already had the Devastating x weapon rule, add 1 to the x of its Devastating x weapon rule instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "lascarbine",
+          "lasrifle",
+          "laspistol",
+          "plasma gun",
+          "missile launcher",
+          "autostubber",
+          "long-las (mobile)",
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "over_3_from_all_enemies",
+          "prompt": "该特工与所有敌方特工的距离是否都超过 3 寸？"
+        },
+        {
+          "k": "custom",
+          "name": "not_valid_target_before_order",
+          "prompt": "在确定其命令之前，该特工是否不是敌方特工的有效目标？"
+        },
+        {
+          "k": "custom",
+          "name": "not_suppressive_profile_autostubber",
+          "prompt": "所选武器是否不是自动机枪（压制）配置？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "激活开始满足伏击条件时",
+      "notes": "原文毁灭 x 加 1 按武器分档拆三条（引擎同名取大）：本条为无毁灭的武器得毁灭 1（激光卡宾枪/带瞄准镜的激光卡宾枪、激光步枪、激光手枪、等离子枪两档、导弹发射器两档、自动机枪集中/扫射档、激光长枪移动档、通用装备的破片/穿甲手雷——its ranged weapons 含通用装备武器，掷弹兵可不占限次使用；自动机枪压制档按条件排除）；热熔枪与激光长枪隐匿/静止档另立两条。覆盖缺口：装备武器〈守望狙击〉（毁灭 2 应 +1＝毁灭 3）不在引擎武器表，无法计算，待其录入时同步。"
+    },
+    {
+      "id": "spectre-squad:ambushing-volley-melta",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AMBUSHING VOLLEY",
+        "name_zh": "齐射伏击",
+        "anchor": "kt_data/teams/spectre-squad.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly SPECTRE SQUAD operative is activated, if it’s more than 3\" from enemy operatives and isn’t a valid target for enemy operatives before determining its order, its ranged weapons (excluding the suppressive profile of an autostubber) have the Devastating 1 weapon rule until the end of that activation. If that weapon already had the Devastating x weapon rule, add 1 to the x of its Devastating x weapon rule instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "meltagun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "over_3_from_all_enemies",
+          "prompt": "该特工与所有敌方特工的距离是否都超过 3 寸？"
+        },
+        {
+          "k": "custom",
+          "name": "not_valid_target_before_order",
+          "prompt": "在确定其命令之前，该特工是否不是敌方特工的有效目标？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "激活开始满足伏击条件时",
+      "notes": "热熔枪原面板毁灭 4，加 1＝毁灭 5（引擎同名规则取对攻方更有利数值，5>4 生效）。"
+    },
+    {
+      "id": "spectre-squad:ambushing-volley-longlas",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AMBUSHING VOLLEY",
+        "name_zh": "齐射伏击",
+        "anchor": "kt_data/teams/spectre-squad.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly SPECTRE SQUAD operative is activated, if it’s more than 3\" from enemy operatives and isn’t a valid target for enemy operatives before determining its order, its ranged weapons (excluding the suppressive profile of an autostubber) have the Devastating 1 weapon rule until the end of that activation. If that weapon already had the Devastating x weapon rule, add 1 to the x of its Devastating x weapon rule instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "spectre-squad:sharpshooter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "long-las (concealed)",
+          "long-las (stationary)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "over_3_from_all_enemies",
+          "prompt": "该特工与所有敌方特工的距离是否都超过 3 寸？"
+        },
+        {
+          "k": "custom",
+          "name": "not_valid_target_before_order",
+          "prompt": "在确定其命令之前，该特工是否不是敌方特工的有效目标？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 4
+          }
+        ]
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "激活开始满足伏击条件时",
+      "notes": "激光长枪隐匿/静止档原面板毁灭 3，加 1＝毁灭 4。隐匿档的隐匿位置限定（本场首次射击才能用）不建模（见 not_for_shooting）。"
+    },
+    {
+      "id": "spectre-squad:patience-relentless",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PATIENCE",
+        "name_zh": "耐心",
+        "anchor": "kt_data/teams/spectre-squad.json#/ploys/strategy/3"
+      },
+      "text_en": "In the Firefight phase of this turning point, you can do one of the following: Once, when it’s your turn to activate a friendly operative, you can skip that activation. You cannot do this until after your opponent’s first activation. When a friendly SPECTRE SQUAD operative performs the Shoot or Fight action during its activation, if it’s the last friendly operative to be activated during this turning point, its weapons have the Relentless weapon rule for that action.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "last_friendly_activated",
+          "prompt": "该特工是否是本转折点最后一个被激活的己方特工？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "choice": {
+        "group": "patience_option",
+        "name": "relentless-last-activation",
+        "prompt": "本转折点『耐心』选的是『最后激活者无情』分支吗（而非跳过激活分支）？"
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点每项一次"
+      },
+      "timing": "最后一个己方特工的射击行动时",
+      "notes": "无情＝可重掷任意攻击骰。只登记射击分支（近战不验收）；跳过激活分支不建模。限次只作用于一个射击行动。"
+    },
+    {
+      "id": "spectre-squad:sniper-overwatch",
+      "source": {
+        "type": "equipment",
+        "name_en": "SNIPER OVERWATCH",
+        "name_zh": "守望狙击",
+        "anchor": "kt_data/teams/spectre-squad.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, a friendly SPECTRE SQUAD operative can use the following ranged weapon:\nNAME ATK HIT DMG WR\nSniper overwatch 4 3+ 3/3 Devastating 2, Heavy (Dash only), Saturate, Silent",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "sniper-overwatch",
+        "prompt": "是否选派了〈守望狙击〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作选用该武器时",
+      "notes": "附加武器（数据集正文为官方逐字修正版，引导句＋表头＋数据行）。面板：守望狙击——攻击 4、命中 3+、伤 3/3，毁灭 2、重型(仅限冲刺)、饱和、安静。引擎武器表无此武器，无法计算，只列不算。"
+    },
+    {
+      "id": "spectre-squad:tvid-feed-triangulation",
+      "source": {
+        "type": "equipment",
+        "name_en": "TVID-FEED TRIANGULATION",
+        "name_zh": "视讯反馈型定位仪",
+        "anchor": "kt_data/teams/spectre-squad.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly SPECTRE SQUAD operative is performing the Shoot action and you’re selecting a valid target, you can use this rule. If you do, that target cannot be obscured if either of the following are true: It’s also a valid target for another friendly SPECTRE SQUAD operative. It’s within 6\" of a friendly VOX-RELAY BEACON operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_valid_for_another_spectre",
+              "prompt": "目标是否同时也是另一名己方魅影小队特工的有效目标？"
+            }
+          ],
+          "effect": {
+            "ignore_obscured": true
+          },
+          "note": "目标也是另一名己方魅影特工的有效目标"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_within_6_of_beacon",
+              "prompt": "目标是否位于一名己方通讯中继信标的 6 寸内？"
+            }
+          ],
+          "effect": {
+            "ignore_obscured": true
+          },
+          "note": "目标位于己方通讯中继信标 6 寸内"
+        }
+      ],
+      "choice": {
+        "group": "equipment",
+        "name": "tvid-feed-triangulation",
+        "prompt": "是否选派了〈视讯反馈型定位仪〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作选择有效目标时",
+      "notes": "两前提为或（目标对另一名魅影特工也是有效目标，或在信标 6 寸内），用互斥变体表达，都不成立则无效果；ignore_obscured 对应 cannot be obscured。"
+    },
+    {
+      "id": "spectre-squad:advanced-camouflage",
+      "source": {
+        "type": "equipment",
+        "name_en": "ADVANCED CAMOUFLAGE",
+        "name_zh": "先进伪装",
+        "anchor": "kt_data/teams/spectre-squad.json#/equipment/faction/3"
+      },
+      "text_en": "Friendly SPECTRE SQUAD operatives (excluding VOX-RELAY BEACON) can perform the following unique action: ADVANCED CAMOUFLAGE 1AP Until the start of this operative’s next activation, while it has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". This operative cannot perform this action while visible to and within 3\" of an enemy operative.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "spectre-squad:veteran-sergeant",
+          "spectre-squad:field-medicae",
+          "spectre-squad:grenadier",
+          "spectre-squad:guide",
+          "spectre-squad:gunner",
+          "spectre-squad:heavy-gunner",
+          "spectre-squad:loader",
+          "spectre-squad:sharpshooter",
+          "spectre-squad:stub-gunner",
+          "spectre-squad:trooper",
+          "spectre-squad:vox-operator"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "flag",
+          "name": "advanced_camouflage_active",
+          "prompt": "该特工是否已执行先进伪装（效果持续到其下次激活开始）？"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "对方选择有效目标时（先进伪装效果期内）",
+      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯 2 寸内例外。执行该独特行动须对敌不可见且 3 寸外。通讯中继信标不适用。"
+    },
+    {
+      "id": "spectre-squad:grenadier-grenades-hit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/teams/spectre-squad.json#/operatives/3/abilities/0"
+      },
+      "text_en": "This operative can use frag, krak, and smoke grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "spectre-squad:grenadier"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "frag grenade",
+          "krak grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷弹兵用破片或穿甲手雷射击时",
+      "notes": "手雷武器来自通用装备（weapon_source＝universal，与 kt_buffs/universal.json 的破片/穿甲手雷面板联动）。烟雾手雷不涉命中。手雷使用不计入有限次数（簿记不建模）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "ISSUE MISSION",
+      "why": "0AP 独特行动：允许待机特工本转折点以野战精锐打断（选择层前置，本身不改射击数值；代价为该特工本转折点不能反应、也不能再执行重新部署行动）"
+    },
+    {
+      "name_en": "Cool-Headed",
+      "why": "每转折点一次以 0 点野战点数打断（费用层）；且在你已打断过的激活中不能用预设防务——近战关联"
+    },
+    {
+      "name_en": "SHARP REACTIONS",
+      "why": "让野战精锐打断无视敌方命令（合法性前置，本身不改射击数值）"
+    },
+    {
+      "name_en": "Pre-Deploy",
+      "why": "部署层（信标可部署在领地内降落区外）"
+    },
+    {
+      "name_en": "Expendable（其余条款）",
+      "why": "信标只能传讯、不能反应/近战、不争夺、不计对手击杀、可被穿过、对手可随时忽略其控制范围——射击选目标分支已另建条目"
+    },
+    {
+      "name_en": "SIGNAL（信标与通讯手两处）",
+      "why": "只加队友 APL"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "免死保 1 血＋免费冲刺＋APL−1（该行动为射击且医师会成为主/次要目标时不可用——医师位置层，不改射击骰）"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "只回血（2D3）"
+    },
+    {
+      "name_en": "Grenadier（手雷使用权限部分）",
+      "why": "破片/穿甲/烟雾手雷使用权限与不占限次（簿记）；破片/穿甲命中+1 已另建条目（走 kt_buffs/universal.json 的手雷武器）"
+    },
+    {
+      "name_en": "Melta Mine / Proximity Mine",
+      "why": "热熔地雷触发 2D6+3 伤并终止行动，非射击序列"
+    },
+    {
+      "name_en": "Prepared Killzone",
+      "why": "只加一项装备选型名额（限弹药储备或装备地形，组建层）"
+    },
+    {
+      "name_en": "Scout Terrain",
+      "why": "攀爬省 2 寸垂直距离与操作舱门省 1AP（移动层）；官方问答：引导手阵亡后已侦察地形仍有效"
+    },
+    {
+      "name_en": "DISAPPEAR",
+      "why": "免费重新部署（移动层）"
+    },
+    {
+      "name_en": "DODGE",
+      "why": "撤退行动省 1AP（移动层）"
+    },
+    {
+      "name_en": "SILENT KILLERS",
+      "why": "隐匿冲锋＋首次打击加 3 伤（近战，对刀不验收）"
+    },
+    {
+      "name_en": "PREPARED DEFENCE",
+      "why": "只在反击时提前结算格挡/一格挡挡两个成功（对刀不验收）"
+    },
+    {
+      "name_en": "STARSHELL FLARE",
+      "why": "免费震荡手雷行动（晕眩＝APL−1，引擎不建模，见 ENGINE 不支持清单）；使敌方 APL 改变的激活后本场不能再用于该装备（簿记）"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "限定次数（本场第一次射击动作才能用激光长枪隐匿档），引擎不建模使用次数"
+    }
+  ]
+}

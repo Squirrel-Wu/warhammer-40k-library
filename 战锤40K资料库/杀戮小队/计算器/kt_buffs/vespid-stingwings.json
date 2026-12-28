@@ -1,0 +1,765 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "vespid-stingwings",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "凡人队默认单射；阵营规则无多射条款。"
+  },
+  "entries": [
+    {
+      "id": "vespid-stingwings:communion-shoot-restrict",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Communion",
+        "name_zh": "交融",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/faction_rules/0"
+      },
+      "text_en": "- Whenever a friendly VESPID STINGWING operative is performing the Shoot action, it can only target the closest enemy operative within 8\" of it (excluding enemy operatives within control range of other friendly VESPID STINGWING operatives) unless you spend 1 of your Communion points. For weapons with the Blast and Torrent weapon rules, only the first target must be selected in this way.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（可花 1 点交融点数解除本次限制）"
+      },
+      "timing": "执行射击行动选择目标时",
+      "notes": "限制型条款：默认只能以 8 寸内最近的敌方特工作目标（不含位于其他友方胡蜂尖翼控制范围内者），花 1 点交融点数解除；爆炸与洪流武器只有首个目标须如此选择。官方问答：8 寸内没有敌人时，打 8 寸外的目标仍须花 1 点交融点数。照管无人机不受交融规则影响。冲锋分支与任务行动分支不建模。"
+    },
+    {
+      "id": "vespid-stingwings:communion-attack-reroll",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Communion",
+        "name_zh": "交融",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/faction_rules/0"
+      },
+      "text_en": "- Whenever a friendly VESPID STINGWING operative is shooting, you can spend 1 (and only 1) of your Communion points to re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "communion_points",
+          "min": 1,
+          "prompt": "是否还有交融点数可花费？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次射击限一次（耗 1 点交融点数）"
+      },
+      "timing": "掷攻击骰后",
+      "notes": "每次射击只能花 1 点（且只能 1 点）；照管无人机不受交融规则影响。点数在每战略阶段就绪步骤得 D3（杀戮区内有照管无人机则再加 1），转折点结束不清空（现行正文已删旧勘误的清空从句）。若该序列花了交融点数，胡蜂战士的精准 1（战斗天性）不生效，见 vespid-stingwings:warrior-instincts。"
+    },
+    {
+      "id": "vespid-stingwings:neutron-charge",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Neutron Charge",
+        "name_zh": "中子充能",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/faction_rules/1"
+      },
+      "text_en": "Neutron weapons are any weapons that have the word ‘neutron’ in their name, e.g. neutron blaster, neutron grenade launcher, etc. Whenever a friendly VESPID STINGWING operative moves or uses FLY, its neutron weapons have the Piercing 1 weapon rule until the end of the turning point.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "neutron"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "moved",
+          "prompt": "该特工本次激活是否移动过或使用过飞行？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次移动或飞行触发，持续到转折点结束）"
+      },
+      "timing": "该特工移动或使用飞行后的射击时",
+      "notes": "中子武器＝名称含 neutron 的武器（中子爆裂枪、中子轨道步枪、中子刺袭枪、中子手雷、中子手雷发射器）。移动（含冲锋、冲刺、重新部署、撤退等）或飞行即触发，效果持续到转折点结束，同一转折点内后续射击（本队无多射）都生效。"
+    },
+    {
+      "id": "vespid-stingwings:aerial-guidance-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AERIAL GUIDANCE",
+        "name_zh": null,
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/1/abilities/1"
+      },
+      "text_en": "SUPPORT. Until the start of this operative’s next activation, whenever another friendly VESPID STINGWING operative within 6\" of this operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules. This has no effect while this operative is within control range of an enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:oversight-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到无人机下次激活开始）"
+      },
+      "timing": "照管无人机执行空中制导独特行动时",
+      "notes": "支援独特行动，不能在敌方特工控制范围内执行；效果一经执行持续到其下次激活开始。数值效果由 vespid-stingwings:aerial-guidance-aura 承载，经 setup 关联。数据集正文取自官方覆盖层（两转录源单边缺失），_audit 核对确认与官方现行正文逐字一致。"
+    },
+    {
+      "id": "vespid-stingwings:aerial-guidance-aura",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AERIAL GUIDANCE",
+        "name_zh": null,
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/1/abilities/1"
+      },
+      "text_en": "SUPPORT. Until the start of this operative’s next activation, whenever another friendly VESPID STINGWING operative within 6\" of this operative is shooting an enemy operative visible to this operative, that friendly operative’s ranged weapons have the Lethal 5+ and Saturate weapon rules. This has no effect while this operative is within control range of an enemy operative. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "aerial_guidance_active",
+          "prompt": "照管无人机是否已执行空中制导（效果持续到其下次激活开始）？"
+        },
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "OVERSIGHT"
+          ],
+          "v": 6
+        },
+        {
+          "k": "custom",
+          "name": "target_visible_to_drone",
+          "prompt": "目标是否对无人机（照管无人机）可见？"
+        },
+        {
+          "k": "custom",
+          "name": "drone_not_in_control_range",
+          "prompt": "无人机当前是否不在任何敌方特工的控制范围内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          },
+          "saturate"
+        ]
+      },
+      "setup": "vespid-stingwings:aerial-guidance-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随空中制导效果期生效）"
+      },
+      "timing": "友军特工在无人机 6 寸内执行射击动作时",
+      "notes": "致命 5+ 与饱和两条并存。历史勘误旧文含 ‘visible to and within 6\"’，现行正文（与数据集）无该短语——按现行正文登记，6 寸只约束射手，不约束目标的可见性方向。"
+    },
+    {
+      "id": "vespid-stingwings:evasive-drone-pierce",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Evasive Drone",
+        "name_zh": null,
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/1/abilities/0"
+      },
+      "text_en": "This operative cannot perform any actions other than Aerial Guidance, Charge, Dash, Fall Back, Fight and Reposition. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:oversight-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "原文 ignore the Piercing weapon rule；词表键同时无视对方的穿刺与穿暴（穿暴与穿刺同属 Piercing 系规则，附录同节定义）。本条只登记被射击部分。数据集正文取自 Wahapedia 转录（官方覆盖追加），_audit 核对确认与官方现行正文逐字一致。"
+    },
+    {
+      "id": "vespid-stingwings:evasive-drone-conceal-target",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Evasive Drone",
+        "name_zh": null,
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/1/abilities/0"
+      },
+      "text_en": "This operative cannot perform any actions other than Aerial Guidance, Charge, Dash, Fall Back, Fight and Reposition. Whenever determining control of an objective marker, treat this operative’s APL stat as 1 lower. Note this isn’t a change to its APL stat, so any changes are cumulative with this. Whenever determining what’s visible to this operative, the round disc at the top of the miniature is its head. Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\". Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:oversight-drone"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌、制高点等一切规则，唯与射手 2 寸内例外（2 寸内可正常选中）。掩体豁免照常保留（未被选中不是被射击）。"
+    },
+    {
+      "id": "vespid-stingwings:ghost-rig",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Ghost Rig",
+        "name_zh": "幽灵装置",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/3/abilities/0"
+      },
+      "text_en": "While this operative has a Conceal order, your opponent cannot select it as a valid target unless it’s within 6\" of the operative trying to target it. Note that this rule has no effect if this operative isn’t selected as the valid target, e.g. if it’s a secondary target from the Blast weapon rule.",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:shadestrain"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "custom",
+          "name": "attacker_outside_6",
+          "prompt": "试图将其选为目标的敌方特工是否与之相距超过 6 寸？（超过则不能选）"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "隐蔽命令下 6 寸外不能被选为目标；6 寸内可以。次要目标从句只说明本规则不作用于爆炸溅射等其他选目标场合，不另建条目。"
+    },
+    {
+      "id": "vespid-stingwings:camouflaged",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Camouflaged",
+        "name_zh": "科技迷彩",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule and all cover saves are retained as critical successes. This rule has no effect if this operative isn’t selected as the valid target, e.g. if it’s a secondary target from the Blast weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:shadestrain"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true,
+        "cover_save_crit": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击保留掩体豁免时",
+      "notes": "原文 all cover saves are retained as critical successes（全部掩体豁免留成暴击成功）；核心规则下通常至多保留一个掩体豁免，引擎按一个建模。ignore_pierce 口径同 vespid-stingwings:evasive-drone-pierce。非有效目标（如爆炸次要目标）时无效果。"
+    },
+    {
+      "id": "vespid-stingwings:warrior-instincts",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Warrior Instincts",
+        "name_zh": "战斗天性",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/6/abilities/0"
+      },
+      "text_en": "Whenever this operative is shooting, if you don’t spend Communion points during that sequence, its neutron blaster has the Accurate 1 weapon rule until the end of that sequence.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "neutron blaster"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_communion_spent",
+          "prompt": "该射击序列期间你是否未花费任何交融点数？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "精准 1＝最多 1 颗攻击骰不掷直留普成。与交融点数花费互斥：同一序列只要花了交融点数即失去精准 1——既包括交融重掷（vespid-stingwings:communion-attack-reroll），也包括为解除 8 寸选目标限制花费的 1 点（vespid-stingwings:communion-shoot-restrict），两条不可同时计入同一序列。"
+    },
+    {
+      "id": "vespid-stingwings:aerial-agility",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AERIAL AGILITY",
+        "name_zh": "灵敏飞行",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly VESPID STINGWING operative while counteracting or interrupting, or during an activation in which that shooting operative moved or was set up, roll one D6 whenever an attack dice would inflict Normal Dmg: on a 5+, ignore that inflicted damage. You cannot ignore more than one attack dice per Shoot action sequence this way.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "attacker_counteracting_or_interrupting",
+              "prompt": "射击方是否正在反应或打断？"
+            }
+          ],
+          "effect": {
+            "dmg_reduce": [
+              {
+                "when": "normal",
+                "min_dmg": 1,
+                "amount": 99,
+                "scope": "first",
+                "chance": "5+"
+              }
+            ]
+          },
+          "note": "射击方正在反应或打断"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "attacker_moved_or_set_up",
+              "prompt": "射击方本次激活是否移动过或被布置入场？"
+            }
+          ],
+          "effect": {
+            "dmg_reduce": [
+              {
+                "when": "normal",
+                "min_dmg": 1,
+                "amount": 99,
+                "scope": "first",
+                "chance": "5+"
+              }
+            ]
+          },
+          "note": "射击方本次激活移动过或被布置入场"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击结算普伤时",
+      "notes": "两触发条件为或，用互斥变体表达，都不成立则无效果。整骰忽略（amount 99＝该颗普伤不算）。引擎口径 scope first＋chance 5+ 每序列只掷一颗（1/3）；原文为每颗普伤骰各掷、命中即止且每序列至多忽略一颗（多颗普伤骰时约为 1−(2/3)^n），引擎取保守近似，两读见回报。照管无人机同样受保护（计谋原文不排除）。",
+      "ambiguity": true
+    },
+    {
+      "id": "vespid-stingwings:airborne-predators",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AIRBORNE PREDATORS",
+        "name_zh": "空中掠食者",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly VESPID STINGWING operative moves or uses FLY during its activation, its weapons have the Balanced weapon rule until the end of that activation.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "moved",
+          "prompt": "该特工本次激活是否移动过或使用过飞行？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "activation",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "移动或飞行后的射击行动时",
+      "notes": "效果持续到该次激活结束。均衡＝可重投一颗攻击骰。"
+    },
+    {
+      "id": "vespid-stingwings:ocelli",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "OCELLI",
+        "name_zh": "复眼",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when a friendly VESPID STINGWING operative performs the Shoot action during an activation in which it’s used FLY. Until the end of that action, it gains all benefits from the first and second main features of Vantage terrain. When determining the height difference between operatives for Vantage terrain rules, treat that friendly operative as being 3\" higher than it currently is (but not when determining the distance for Communion).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "used_fly_this_activation",
+          "prompt": "该特工本次激活是否使用过飞行（本射击行动处于该激活内）？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_order",
+              "v": "engage"
+            },
+            {
+              "k": "custom",
+              "name": "eff_lower_4",
+              "prompt": "目标是否比该特工低至少 4 寸（含视作高 3 寸的加成）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 2
+              }
+            ]
+          },
+          "note": "第一主特征：交战命令目标有效低差≥4寸＝精准2"
+        },
+        {
+          "when": [
+            {
+              "k": "target_order",
+              "v": "engage"
+            },
+            {
+              "k": "custom",
+              "name": "eff_lower_2",
+              "prompt": "目标是否比该特工低至少 2 寸（含视作高 3 寸的加成）？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "accurate",
+                "x": 1
+              }
+            ]
+          },
+          "note": "第一主特征：交战命令目标有效低差≥2寸＝精准1"
+        },
+        {
+          "when": [
+            {
+              "k": "target_order",
+              "v": "conceal"
+            },
+            {
+              "k": "custom",
+              "name": "eff_lower_2_light_cover",
+              "prompt": "目标是否借轻型地形作掩体且比该特工低至少 2 寸（含视作高 3 寸的加成）？"
+            }
+          ],
+          "effect": {
+            "seek_light": true
+          },
+          "note": "第二主特征：隐蔽命令＋有效低差≥2寸＝不能借轻型地形作掩体（不剥掩体豁免）"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "已使用飞行的激活内执行射击动作时",
+      "notes": "把自身视为高 3 寸参与制高点规则的高度差判定（距离判定不视高）。第一主特征＝对交战命令目标有效低差≥2/≥4寸给精准1/精准2；第二主特征＝隐蔽命令且有效低差≥2寸的目标不能借轻型地形作掩体（＝索敌轻型，不剥掩体豁免），同时该目标保留掩体豁免时可留成暴成或多留一个（守方侧效果，词表单条目单 side 无法承载，只列不算）。三个变体互斥择一（交战＋低差≥4 优先取精准2），都不成立则无效果。官方问答：复眼不影响瞄准线。效果持续到该行动结束。"
+    },
+    {
+      "id": "vespid-stingwings:neutron-overload",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "NEUTRON OVERLOAD",
+        "name_zh": "中子过载",
+        "anchor": "kt_data/teams/vespid-stingwings.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when you resolve a critical success for a friendly VESPID STINGWING operative that’s shooting with a neutron weapon during an activation in which it’s moved or used FLY. If the target is within 4\" of it, inflict D3 additional damage.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "neutron"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "moved",
+          "prompt": "该特工本次激活是否移动过或使用过飞行？"
+        },
+        {
+          "k": "target_within",
+          "v": 4
+        }
+      ],
+      "effect": {
+        "crit_d3": "strike"
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算暴成时",
+      "notes": "目标 4 寸内时暴击砍穿附加 D3 伤（crit_d3 strike＝按暴击砍穿骑乘）。限次只作用于一个射击序列，双射另一发不共享（本队无多射）。引擎对每颗暴击砍穿各 +D3 期望，原文每次使用只附加一次 D3；多暴成砍穿序列按高估读（词表 crit_d3 无限颗参数）。"
+    },
+    {
+      "id": "vespid-stingwings:skytorch",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Skytorch",
+        "name_zh": null,
+        "anchor": "kt_data/teams/vespid-stingwings.json#/operatives/5/abilities/1"
+      },
+      "text_en": "An operative can only use this weapon during the Skytorch Assault action (see other side of card). If it does, don’t select a valid target. Instead, shoot against each operative within its torch zone (excluding operatives wholly underneath Vantage terrain); they aren’t in cover or obscured. Roll each sequence separately in order of furthest operative to closest. The torch zone is the horizontal area between the operative’s current and previous location. A 28mm round Skytorch marker can be temporarily placed underneath this operative before it moves to help determine this. Torrent 0\" means you cannot select secondary targets outside of its torch zone, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "vespid-stingwings:swarmguard"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "flamer (skytorch)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 2,
+        "limit": "限天炬突击行动（2AP 独特行动）"
+      },
+      "timing": "天炬突击行动的射击时",
+      "notes": "无目标多靶射击：不选有效目标，对炬区（本次移动前后位置之间的水平区域）内每名特工逐一射击（由远到近、各序列独立结算），他们不处于掩体且不被遮挡（完全在制高点地形下方者除外）；洪流 0\"＝不能选炬区外次目标。多目标与无目标射击引擎不建模，只列不算。武器面板：喷焰器（天炬）攻击 4、命中 2+、伤 3/3、饱和、洪流 0\"。官方问答：近距离杀戮区中炬区绕 intervening 墙体弯折。正文取自官方逐字（RAW 149-157，官方覆盖追加）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Communion Helm",
+      "why": "头领花费交融点数让 3 寸内队友免费执行 1AP 任务行动（任务行动层）"
+    },
+    {
+      "name_en": "Commune",
+      "why": "选择层：选定一项战略计谋，头领在杀戮区内且不在敌控制范围内时该计谋 0CP（费用修正）"
+    },
+    {
+      "name_en": "Communion（冲锋与任务行动条款）",
+      "why": "冲锋须落在最近敌人控制范围内、拾取标识与任务行动须花点数——不涉射击序列"
+    },
+    {
+      "name_en": "Fly",
+      "why": "移动层：移除后按移动属性重置（冲刺为 3 寸）；冲锋不加分；非冲锋不能落在敌控制范围内。注意移动会触发中子充能的穿刺 1"
+    },
+    {
+      "name_en": "HARDENED EXOSKELETON",
+      "why": "只在近战/反击时普伤 4+ 减 1"
+    },
+    {
+      "name_en": "STING",
+      "why": "只加利爪（近战）命中、致命 5+ 与震荡"
+    },
+    {
+      "name_en": "VICIOUS VENOM",
+      "why": "只在近战暴击出击时附加 D3 伤"
+    },
+    {
+      "name_en": "DARTING FLIGHT",
+      "why": "重新部署额外 D3 寸（移动）；本转折点余下时间禁射属合法性层，引擎不建模禁射"
+    },
+    {
+      "name_en": "SKYTORCH ASSAULT",
+      "why": "2AP 独特行动：免费重新部署（飞行＋2 寸）＋一次只能选天炬喷焰的免费射击；射击次数与移动不建模（多目标部分见 vespid-stingwings:skytorch 条目，只列不算）"
+    },
+    {
+      "name_en": "* Neutron Fragment",
+      "why": "中子碎片指示物的 D3 伤害在目标被激活时结算，不在射击序列内"
+    },
+    {
+      "name_en": "* Neutron Bombardment",
+      "why": "只在主目标控制范围内放置中子辐射标识"
+    },
+    {
+      "name_en": "Neutron Fallout",
+      "why": "敌方激活时进入标识 2 寸内受 D3 伤，非射击序列"
+    },
+    {
+      "name_en": "NEUROSTIMULANT",
+      "why": "交融点数获取修正（掷两个 D3 选其一）"
+    },
+    {
+      "name_en": "CONVERGENCE STIMULANT",
+      "why": "免交融点数执行拾取标识或任务行动（任务行动层）"
+    },
+    {
+      "name_en": "ACCELERANT STIMULANT",
+      "why": "冲锋/冲刺额外 1 寸（移动层）；移动会间接触发中子充能的穿刺 1"
+    },
+    {
+      "name_en": "AGGRESSION STIMULANT",
+      "why": "只在近战时给不懈"
+    },
+    {
+      "name_en": "Evasive Drone（其余条款）",
+      "why": "行动限制、标识控制按 APL−1 计、可见性按头部圆盘判定——射击部分（无视穿刺）与隐蔽难选已另建条目"
+    }
+  ]
+}

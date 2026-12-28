@@ -1,0 +1,875 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "ratlings",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "凡人队默认单射；阵营规则无多射条款。"
+  },
+  "entries": [
+    {
+      "id": "ratlings:target-designation-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Target Designation",
+        "name_zh": "指定目标",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/0/abilities/1"
+      },
+      "text_en": "STRATEGIC GAMBIT. Select one enemy operative. Until the end of the turning point, whenever a friendly RATLING operative is shooting that enemy operative with a rifle, that weapon has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "ratlings:ratling-fixer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "安排人在战略阶段启动该战略诡计选定目标时",
+      "notes": "数值效果由 ratlings:target-designation-lethal 承载，经 setup 关联。官方比对'待定'：勘误版第二句为 Select one enemy operative visible to this operative.（Wahapedia 现行转录取此版），数据集按现行卡片正文（无可见性前提）登记，选目标不要求对安排人可见。"
+    },
+    {
+      "id": "ratlings:target-designation-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Target Designation",
+        "name_zh": "指定目标",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/0/abilities/1"
+      },
+      "text_en": "STRATEGIC GAMBIT. Select one enemy operative. Until the end of the turning point, whenever a friendly RATLING operative is shooting that enemy operative with a rifle, that weapon has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "target_designation",
+          "prompt": "目标是否被『指定目标』战略诡计选中（本转折点内）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "setup": "ratlings:target-designation-setup",
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随指定目标效果期生效）"
+      },
+      "timing": "己方莱特林用步枪射击被指定目标时",
+      "notes": "步枪＝名称含 rifle 的武器（战斗步枪、狙击步枪、反坦克步枪、消声狙击步枪各档）。掷出等于或高于 5 的成功即暴成。"
+    },
+    {
+      "id": "ratlings:bullgryn-slabshield",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shield",
+        "name_zh": "护盾",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/2/abilities/0"
+      },
+      "text_en": "If this operative has a slabshield, it has a 3+ Save stat; if it has a brute shield, whenever it’s fighting or retaliating, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "ratlings:bullgryn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "save_add": 1
+      },
+      "choice": {
+        "group": "operative_option",
+        "name": "slabshield",
+        "prompt": "牛格林是否配装厚重盾牌（Slabshield，豁免 4+→3+）？"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算豁免时",
+      "notes": "数据卡豁免 4+，厚重盾牌档为 3+（save_add 1）。简易护盾（Brute shield）的近战双格挡不建模（对刀不验收）。"
+    },
+    {
+      "id": "ratlings:brute-bullgryn",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Brute",
+        "name_zh": "粗野",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/2/abilities/1"
+      },
+      "text_en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "ratlings:bullgryn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "减益型条款（登记供程序正确判定可选性）：隐蔽命令下不能借轻型地形作掩体——可因此被选中（若可见），但掩体豁免（若有）照常保留、不剥。重型地形掩护不受影响。"
+    },
+    {
+      "id": "ratlings:brute-ogryn",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Brute",
+        "name_zh": "粗野",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it’s visible), it doesn’t remove its cover save (if any).",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "ratlings:ogryn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_cover_terrain",
+          "v": "light"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "同 ratlings:brute-bullgryn（欧格林版）：隐蔽命令下不能借轻型地形作掩体，可因此被选中，掩体豁免照常保留。"
+    },
+    {
+      "id": "ratlings:optics-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/8/abilities/0"
+      },
+      "text_en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "ratlings:ratling-sneak"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "潜行客是否已执行瞄准（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "瞄准效果期内执行射击动作时",
+      "notes": "ignore_obscured 对应 enemy operatives cannot be obscured。致命 5+ 只作用于静止档案，另立一条（ratlings:optics-lethal）。数据集正文按官方逐字修正过标点（两句分写）。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "ratlings:optics-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/8/abilities/0"
+      },
+      "text_en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured and the stationary profile of this operative’s suppressed sniper rifle has the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "ratlings:ratling-sneak"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "suppressed sniper rifle (stationary)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "潜行客是否已执行瞄准（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "瞄准效果期内用消声狙击步枪（静止）射击时",
+      "notes": "只作用于静止档案（原文 the stationary profile）；机动档不适用。"
+    },
+    {
+      "id": "ratlings:spot-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/10/abilities/0"
+      },
+      "text_en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "ratlings:ratling-spotter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到转折点结束）"
+      },
+      "timing": "观察手执行侦测独特行动选定目标时",
+      "notes": "支援独特行动：选定一名对其可见的敌方特工，效果持续到转折点结束。数值效果由 ratlings:spot-effect 承载，经 setup 关联。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "ratlings:spot-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/teams/ratlings.json#/operatives/10/abilities/0"
+      },
+      "text_en": "SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "spotted",
+          "prompt": "目标是否被侦测（SPOT）选中（本转折点内）？"
+        },
+        {
+          "k": "friendly_within",
+          "keywords_any": [
+            "SPOTTER"
+          ],
+          "v": 3
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "ratlings:spot-setup",
+      "tier": "T4",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次射击可选择启用（随侦测效果期生效）"
+      },
+      "timing": "观察手 3 寸内的己方莱特林射击被侦测目标时",
+      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；ignore_obscured 对应 that enemy operative cannot be obscured。原文为可选择启用（you can use this effect）。friendly_within 锁定 SPOTTER 关键词（只算观察手）；词表谓词自带可见性要求，原文只要求距离——可见性从窄一档属词表限制。"
+    },
+    {
+      "id": "ratlings:sniper-positions",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SNIPER POSITIONS",
+        "name_zh": "狙击阵位",
+        "anchor": "kt_data/teams/ratlings.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly RATLING operative is more than 6\" from enemy operatives and within 1\" of Heavy terrain, the stationary profile of its rifle (if any) has the Silent weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "sniper rifle (stationary)",
+          "tankstopper rifle (stationary)",
+          "suppressed sniper rifle (stationary)"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "over_6_from_all_enemies",
+          "prompt": "射手与所有敌方特工的距离是否都超过 6 寸？"
+        },
+        {
+          "k": "custom",
+          "name": "within_1_of_heavy_terrain",
+          "prompt": "射手是否位于重型地形 1 寸内？"
+        }
+      ],
+      "effect": {
+        "can_shoot_concealed": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "满足阵位条件时用该武器射击",
+      "notes": "安静＝隐蔽命令下也能用该武器执行射击行动（can_shoot_concealed）。静止档案（若有）：战斗步枪无静止/机动分档，不适用，故按静止档案名精确列出。可因组建换算（大只名额换 0CP，见官方问答第 2 条）整场 0CP。"
+    },
+    {
+      "id": "ratlings:shifty",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "SHIFTY",
+        "name_zh": "闪转腾挪",
+        "anchor": "kt_data/teams/ratlings.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly RATLING operative (excluding OGRYN or BULLGRYN) has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "ratlings:ratling-fixer",
+          "ratlings:ratling-battlemutt",
+          "ratlings:ratling-big-shot",
+          "ratlings:ratling-bomber",
+          "ratlings:ratling-hardbit",
+          "ratlings:ratling-raider",
+          "ratlings:ratling-sneak",
+          "ratlings:ratling-sniper",
+          "ratlings:ratling-spotter",
+          "ratlings:ratling-stashmaster",
+          "ratlings:ratling-vox-thief"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_order",
+          "v": "conceal"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "对方选择有效目标时",
+      "notes": "隐蔽命令＋掩体中＝不能被选为有效目标，优先于索敌与制高点等一切规则，唯 2 寸内例外。欧格林与牛格林不适用（其粗野规则反而不让借轻型地形）。可因组建换算（大只名额换 0CP）整场 0CP。"
+    },
+    {
+      "id": "ratlings:crack-shots",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CRACK SHOTS",
+        "name_zh": "精准射击",
+        "anchor": "kt_data/teams/ratlings.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly RATLING operative is shooting an enemy operative more than 6\" from it, if that friendly operative hasn’t performed the Charge, Fall Back or Reposition action during the activation, or if it’s a counteraction, its rifle (if any) has the Balanced weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 6
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "no_charge_fallback_reposition",
+              "prompt": "射手本次激活是否未执行过冲锋、撤退或重新部署行动？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "本次激活未执行过冲锋、撤退或重新部署"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "is_counteraction",
+              "prompt": "这是否是一次反应（反制）射击？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "这是一次反应射击"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "6 寸外射击时",
+      "notes": "两前提为或（未执行那三种行动，或属反应射击），用互斥变体表达，都不成立则无效果。步枪（若有）＝名称含 rifle 的武器全部档位。射击后不受限制仍可执行那三种行动。可因组建换算（大只名额换 0CP）整场 0CP。"
+    },
+    {
+      "id": "ratlings:frontline-assault",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FRONTLINE ASSAULT",
+        "name_zh": "前线突袭",
+        "anchor": "kt_data/teams/ratlings.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative within your opponent’s territory or within 3\" of an objective marker is shooting, fighting or retaliating, its weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "ratlings:bullgryn",
+          "ratlings:ogryn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "in_enemy_territory_or_near_objective",
+          "prompt": "该特工是否位于对手领地内或距任一目标标识 3 寸内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "满足位置条件时射击",
+      "notes": "均衡＝可重投一颗攻击骰；近战/反击分支不建模。可因组建换算（大只名额换 0CP）整场 0CP。"
+    },
+    {
+      "id": "ratlings:survival-instincts",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SURVIVAL INSTINCTS",
+        "name_zh": "生存本能",
+        "anchor": "kt_data/teams/ratlings.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when an enemy operative is shooting against or fighting against a friendly RATLING operative (excluding OGRYN or BULLGRYN) and you’re allocating a dice to block. If it’s a normal success, it can block one unresolved critical success; if it’s a critical success, it can block two unresolved successes (normal or critical).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "ratlings:ratling-fixer",
+          "ratlings:ratling-battlemutt",
+          "ratlings:ratling-big-shot",
+          "ratlings:ratling-bomber",
+          "ratlings:ratling-hardbit",
+          "ratlings:ratling-raider",
+          "ratlings:ratling-sneak",
+          "ratlings:ratling-sniper",
+          "ratlings:ratling-spotter",
+          "ratlings:ratling-stashmaster",
+          "ratlings:ratling-vox-thief"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击分配格挡骰时",
+      "notes": "格挡分配修改，词表无对应键，只列不算：普成可格挡一个未结算暴成；暴成可格挡两个未结算成功（普或暴）。只登记被射击分支，近战分支不验收。欧格林与牛格林不适用。可因组建换算（大只名额换 0CP）整场 0CP。"
+    },
+    {
+      "id": "ratlings:sharpshot",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SHARPSHOT",
+        "name_zh": "精妙狙击",
+        "anchor": "kt_data/teams/ratlings.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly RATLING operative is performing the Shoot action with a rifle and you’re selecting a valid target. Having other friendly RATLING operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "用步枪执行射击行动选择有效目标时",
+      "notes": "合法性层：敌方特工控制范围内有其他友方莱特林，不妨碍该敌方特工被选中（核心规则本会禁止）。可因组建换算（大只名额换 0CP）整场 0CP。"
+    },
+    {
+      "id": "ratlings:shoot-and-hide",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SHOOT AND HIDE",
+        "name_zh": "射击后隐蔽",
+        "anchor": "kt_data/official/ratlings.txt:414"
+      },
+      "text_en": "Use this firefight ploy after a friendly RATLING operative that has an Engage order performs the Shoot action with a rifle. If it’s more than 3\" from enemy operatives, or not visible to every enemy operative, you can change its order to Conceal. Alternatively, use this firefight ploy when a friendly RATLING operative is on Vantage terrain and is shooting. During that action, you can ignore ramparts less than 2\" tall within its control range when determining visibility.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "交战命令的莱特林用步枪射击后（或制高点射击时）",
+      "notes": "合法性/可见性层，词表无对应键：分支一＝射后满足条件可改回隐蔽命令（影响下回合可否被选与射击）；分支二＝制高点上射击时，判定该行动视野忽略其控制范围内低于 2 寸的壁垒。text_en 第二段按官方 11 月勘误原文逐字（anchor 已改指 official 存档 RAW 414-427）；数据集第二段为转录改写版（while…is shooting / When determining visibility for that action, ignore ramparts…），内容等价、措辞不同，数据集侧修正交数据合并员。可因组建换算（大只名额换 0CP）整场 0CP。"
+    },
+    {
+      "id": "ratlings:purloined-rations",
+      "source": {
+        "type": "equipment",
+        "name_en": "PURLOINED RATIONS",
+        "name_zh": "赃物口粮",
+        "anchor": "kt_data/teams/ratlings.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you’ve rolled your attack dice, you can use this rule. If you do, improve the Hit stat of its rifle by 1 until the end of that sequence. This can allow you to apply the Hit stat change during an action (this takes precedence over the core rules).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "purloined-rations",
+        "prompt": "是否选派了〈赃物口粮〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "命中属性＋1（已掷骰后生效，引擎按命中值改善 1 计）。历史勘误版含 Lucky Round 互斥句，现行正文无，不采。"
+    },
+    {
+      "id": "ratlings:lucky-round",
+      "source": {
+        "type": "equipment",
+        "name_en": "LUCKY ROUND",
+        "name_zh": "好运子弹",
+        "anchor": "kt_data/teams/ratlings.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when a friendly RATLING operative is shooting with a rifle and you’ve rolled your attack dice, you can use this rule. If you do, that weapon has the Severe weapon rule until the end of that sequence.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "lucky-round",
+        "prompt": "是否选派了〈好运子弹〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "严酷＝无暴成时把一颗普成改留成暴（毁灭与穿暴仍生效，惩戒与撕裂不生效）。"
+    },
+    {
+      "id": "ratlings:improvised-armour",
+      "source": {
+        "type": "equipment",
+        "name_en": "IMPROVISED ARMOUR",
+        "name_zh": "粗糙护甲",
+        "anchor": "kt_data/teams/ratlings.json#/equipment/faction/3"
+      },
+      "text_en": "Whenever an operative is shooting a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative, defence dice results of 5+ are critical successes.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "ratlings:bullgryn",
+          "ratlings:ogryn"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_crit_threshold": 5
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "improvised-armour",
+        "prompt": "是否选派了〈粗糙护甲〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰时",
+      "notes": "防御骰 5+ 即暴成。引擎存疑口径：阈值只重划成功骰——牛格林豁免 4+（厚重盾牌 3+）时 5+ 原本即暴，本条实际改善的是欧格林（豁免 5+：5+ 由普成升暴）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Scarper",
+      "why": "敌方激活后的免费冲刺（移动层，限 3 寸内不结束于敌旁除非不可见；每特工每转折点一次）"
+    },
+    {
+      "name_en": "Munitorum Contacts",
+      "why": "只加一项装备选型名额（组建层）"
+    },
+    {
+      "name_en": "Early Warning",
+      "why": "敌人移动/部署后打断给 6 寸内队友免费冲刺/撤退（移动层）；官方问答：交火阶段外的移动/部署也可打断"
+    },
+    {
+      "name_en": "Beast",
+      "why": "行动限制（不能执行射击等动作）；战斗恶犬本无远程武器"
+    },
+    {
+      "name_en": "Shield（简易护盾分支）",
+      "why": "简易护盾只在近战/反击时一格挡挡两个成功（对刀不验收）；厚重盾牌豁免已另建条目"
+    },
+    {
+      "name_en": "Slow-witted",
+      "why": "拾取标识与任务行动加花 1AP（任务行动层）"
+    },
+    {
+      "name_en": "Bayonet Charge",
+      "why": "冲锋移动完成时对控制范围敌人造 D3+1 伤，非射击序列"
+    },
+    {
+      "name_en": "Tripwire",
+      "why": "绊线雷触发 APL−1 并终止行动，非射击序列伤害"
+    },
+    {
+      "name_en": "Mine",
+      "why": "通用地雷改 2D3+3 伤且莱特林不触发（移动层直接伤害）"
+    },
+    {
+      "name_en": "Hunter",
+      "why": "隐匿冲锋＋近战刀攻击+1 与残暴（近战）"
+    },
+    {
+      "name_en": "Lie in Wait",
+      "why": "只在反击时提前结算第一颗攻击骰（对刀不验收）"
+    },
+    {
+      "name_en": "SLINGSHOT",
+      "why": "免费位移（视为重新部署，移动层）；执行后本激活不能射击（合法性层，引擎不建模禁射）"
+    },
+    {
+      "name_en": "Grappling Hook",
+      "why": "攀爬垂直距离视为 2 寸（移动层）"
+    },
+    {
+      "name_en": "Evade",
+      "why": "敌人行动后打断免费冲刺（移动层）"
+    },
+    {
+      "name_en": "Light-fingered",
+      "why": "拾取/放置标识与任务行动省 1AP（任务行动层）"
+    },
+    {
+      "name_en": "Well Stocked",
+      "why": "弹药储备多设一枚（组建层；补给重掷在 kt_buffs/universal.json）"
+    },
+    {
+      "name_en": "INTERCEPT COMMUNICATIONS",
+      "why": "只加队友 APL"
+    },
+    {
+      "name_en": "LARCENOUS",
+      "why": "免控制标识执行拾取/任务行动（任务行动层）"
+    },
+    {
+      "name_en": "STOLEN GOODS",
+      "why": "战前掷 D3 调整双方 CP（费用经济）"
+    },
+    {
+      "name_en": "Team Selection：大只名额换 0CP 计谋",
+      "why": "组建层：不用牛格林/欧格林的名额（至多三个）可各换一条莱特林计谋整场 0CP；涉及射击的计谋条目已在 notes 注明 0CP 换算，官方问答第 2 条给出换算口径（每个名额换一名额外特工与一条计谋）"
+    }
+  ]
+}

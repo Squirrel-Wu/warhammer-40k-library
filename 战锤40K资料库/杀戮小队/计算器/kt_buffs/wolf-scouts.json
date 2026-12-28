@@ -1,0 +1,628 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "wolf-scouts",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly WOLF SCOUT operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions:\n- 1 additional AP must be spent for the second action if both actions are using a plasma gun or plasma pistol.\n- You cannot select two PSYCHIC ranged weapons.",
+    "anchor": "kt_data/teams/wolf-scouts.json#/faction_rules/1",
+    "note": "双射或双近战二选一；两次射击同用等离子枪/等离子手枪时第二次须额外花 1AP；两次不能都选灵能远程武器（簿记禁令，--double 选灵能武器时由用户自查，程序不拦截）；无武器种类门槛（weapon_applies 不设）。"
+  },
+  "entries": [
+    {
+      "id": "wolf-scouts:elemental-storm-gambit",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Elemental Storm",
+        "name_zh": "元素风暴",
+        "anchor": "kt_data/teams/wolf-scouts.json#/faction_rules/0"
+      },
+      "text_en": "STRATEGIC GAMBIT. Remove your Storm marker from the killzone (if any), then place it in the killzone. Whenever an operative is wholly within 6\" horizontally of your Storm marker, it’s wholly within your STORM.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略诡计）"
+      },
+      "timing": "战略阶段启动该战略诡计放置风暴标识时",
+      "notes": "风暴区定义条目：风暴标识水平 6\" 内完全位于者即完全位于你的风暴（STORM）。符文祭司诗人的召唤风暴独特动作也能放置标识（见 wolf-scouts:call-the-storm-setup）。风暴相关射击效果见 cloaked-by-the-storm、runic-charms、tempests-fury、fierce-temperament、call-the-storm-veil。官方问答：近距离杀戮区中风暴不能透过墙体地形测量。"
+    },
+    {
+      "id": "wolf-scouts:spiritual-chirurgy-ignore-injured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Spiritual Chirurgy",
+        "name_zh": "精神医术",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/1/abilities/0"
+      },
+      "text_en": "You can ignore any changes to the stats of friendly WOLF SCOUT operatives (excluding FENRISIAN WOLF) from being injured (including their weapons’ stats). Note that friendly operatives have this rule if you select this operative for the battle (even if it’s incapacitated later).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-pack-leader",
+          "wolf-scouts:scout-fangbearer",
+          "wolf-scouts:scout-frosteye",
+          "wolf-scouts:scout-gunner",
+          "wolf-scouts:scout-hunter",
+          "wolf-scouts:scout-rune-priest-skjald",
+          "wolf-scouts:scout-trapmaster"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "重创特工射击结算命中值时",
+      "notes": "全队免疫重创带来的属性变化（含武器属性）：引擎以 ignore_injured 忽略重创命中恶化 1（核心规则默认恶化由程序直接处理，本条使其不生效）。芬里斯狼不适用。只要獠牙使者为战斗被选中即全队生效（其后续失能不影响）。"
+    },
+    {
+      "id": "wolf-scouts:grizzled-veteran",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grizzled Veteran",
+        "name_zh": "沧桑老兵",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/0/abilities/1"
+      },
+      "text_en": "The first time this operative would be incapacitated during the battle, it’s not incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. All remaining attack dice are discarded (including yours if this operative is fighting or retaliating). You cannot use the Counterattack firefight ploy or inflict damage as a result of the Savage Fighters strategy ploy at the end of that action.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-pack-leader"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被射击将失能时",
+      "notes": "免死层，词表无对应键，只列不算：首次将失能时改为剩 1 血且该行动剩余时间不再失能，并弃置所有剩余攻击骰（被射时＝攻方后续骰全部作废）；该行动结束时不结算反击计谋与狂野斗士伤害。"
+    },
+    {
+      "id": "wolf-scouts:hunters-senses",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "HUNTER’S SENSES",
+        "name_zh": "猎人感官",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/2/abilities/1"
+      },
+      "text_en": "Select one of the following rules for this operative’s instigator bolt carbine to have until the start of its next activation: Severe. Saturate, and whenever this operative is shooting with that weapon, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-frosteye"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "instigator bolt carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "hunters_senses_active",
+          "prompt": "霜眼是否已执行猎人感官（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "hunters_senses_saturate",
+              "prompt": "猎人感官选的是『饱和＋射击时敌方不能被遮挡』这一档吗？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "saturate"
+            ],
+            "ignore_obscured": true
+          },
+          "note": "选项二：饱和，且用该武器射击时敌方特工不能被遮挡"
+        },
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "hunters_senses_severe",
+              "prompt": "猎人感官选的是『严酷』这一档吗？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "severe"
+            ]
+          },
+          "note": "选项一：严酷"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（每档择一，效果持续到下次激活开始）"
+      },
+      "timing": "执行猎人感官独特行动时选择，射击时生效",
+      "notes": "两档互斥（变体表达，都不选则无效果）。选项二原文为 Saturate 与‘射击时敌方特工不能被遮挡’合并给出（ignore_obscured）。执行时不能处于敌方特工控制范围内。"
+    },
+    {
+      "id": "wolf-scouts:tempests-fury",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Tempest’s Fury",
+        "name_zh": "风暴之怒",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Whenever this operative is wholly within your STORM: All profiles of its plasma gun have the Punishing weapon rule. Its plasma gun (supercharge) doesn’t have the Hot weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-gunner"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "plasma gun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "wholly_within_storm",
+          "prompt": "炮手是否完全位于你的风暴内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "风暴内射击时",
+      "notes": "惩戒＝保留暴成时可把一颗失败留成普成。过载档失去过热：remove_rules 词表仅支持 heavy/range，自伤层不建模，只列不算。"
+    },
+    {
+      "id": "wolf-scouts:fierce-temperament",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Fierce Temperament",
+        "name_zh": "凶猛暴躁",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/4/abilities/0"
+      },
+      "text_en": "Whenever this operative is wholly within your STORM, its weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-hunter"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "wholly_within_storm",
+          "prompt": "猎手是否完全位于你的风暴内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "风暴内射击时",
+      "notes": "严酷＝无暴成时把一颗普成改留成暴（毁灭与穿暴仍生效，惩戒与撕裂不生效）。近战同享但近战不验收。"
+    },
+    {
+      "id": "wolf-scouts:call-the-storm-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CALL THE STORM",
+        "name_zh": "召唤风暴",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/5/abilities/1"
+      },
+      "text_en": "PSYCHIC. Remove your Storm marker from the killzone (if any), then place it in the killzone. PSYCHIC. Alternatively, instead of resolving the above effect, select one friendly WOLF SCOUT operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever that friendly operative is wholly within your STORM and more than 3\" from the active operative, it’s obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-rune-priest-skjald"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "符文祭司诗人执行召唤风暴独特行动时",
+      "notes": "二选一：放置/重置风暴标识（与元素风暴同，见 wolf-scouts:elemental-storm-gambit），或改为点名一名友方狼侦察获得遮蔽（效果条目 wolf-scouts:call-the-storm-veil，经 setup 关联）。灵能动作，不能在敌方特工控制范围内执行。"
+    },
+    {
+      "id": "wolf-scouts:call-the-storm-veil",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "CALL THE STORM",
+        "name_zh": "召唤风暴",
+        "anchor": "kt_data/teams/wolf-scouts.json#/operatives/5/abilities/1"
+      },
+      "text_en": "PSYCHIC. Remove your Storm marker from the killzone (if any), then place it in the killzone. PSYCHIC. Alternatively, instead of resolving the above effect, select one friendly WOLF SCOUT operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever that friendly operative is wholly within your STORM and more than 3\" from the active operative, it’s obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "storm_veil_active",
+          "prompt": "符文祭司诗人是否已用召唤风暴的遮蔽选项点名该特工（效果持续到符文祭司诗人的下次激活开始、被点名特工失能或诗人再次执行此动作，以先到者为准）？"
+        },
+        {
+          "k": "custom",
+          "name": "target_wholly_within_storm",
+          "prompt": "被射击特工是否完全位于你的风暴内？"
+        },
+        {
+          "k": "range_gt",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "setup": [
+        "wolf-scouts:elemental-storm-gambit",
+        "wolf-scouts:call-the-storm-setup"
+      ],
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（随遮蔽效果期生效）"
+      },
+      "timing": "被射击时",
+      "notes": "原文 more than 3\" from the active operative：敌方射击序列中活跃特工即射手，range_gt 严格大于 3 寸。被遮挡＝攻方须弃一颗自选成功、暴成全部按普成保留。"
+    },
+    {
+      "id": "wolf-scouts:cloaked-by-the-storm",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CLOAKED BY THE STORM",
+        "name_zh": "隐藏于暴风",
+        "anchor": "kt_data/teams/wolf-scouts.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever an operative is shooting a friendly WOLF SCOUT operative that’s wholly within your STORM, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wholly_within_storm",
+          "prompt": "被射击的狼侦察是否完全位于你的风暴内？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "setup": [
+        "wolf-scouts:elemental-storm-gambit",
+        "wolf-scouts:call-the-storm-setup"
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "引擎口径：只重投失败的防御骰；掩体豁免是直留骰不可重投。"
+    },
+    {
+      "id": "wolf-scouts:acute-senses",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "ACUTE SENSES",
+        "name_zh": "敏锐感官",
+        "anchor": "kt_data/teams/wolf-scouts.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when a friendly WOLF SCOUT operative performs the Shoot action and you’re selecting a valid target. Until the end of that action, that friendly operative’s ranged weapons have the Range 6\" and Seek Light weapon rules and enemy operatives cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_max",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作选择目标时启动，至该行动结束",
+      "notes": "射程 6\" 由 when 的 range_max 表达，目标超过 6 寸本计谋不适用。索敌（轻型）只影响可选目标合法性，不剥掩体豁免；ignore_obscured 对应 enemy operatives cannot be obscured。"
+    },
+    {
+      "id": "wolf-scouts:transhuman-physiology",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "TRANSHUMAN PHYSIOLOGY",
+        "name_zh": "超人体格",
+        "anchor": "kt_data/teams/wolf-scouts.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF), in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-pack-leader",
+          "wolf-scouts:scout-fangbearer",
+          "wolf-scouts:scout-frosteye",
+          "wolf-scouts:scout-gunner",
+          "wolf-scouts:scout-hunter",
+          "wolf-scouts:scout-rune-priest-skjald",
+          "wolf-scouts:scout-trapmaster"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰步骤中",
+      "notes": "掷防御骰后把一颗普成保留为暴成。芬里斯狼不适用。"
+    },
+    {
+      "id": "wolf-scouts:wolfteeth-necklaces",
+      "source": {
+        "type": "equipment",
+        "name_en": "WOLFTEETH NECKLACES",
+        "name_zh": "狼牙项链",
+        "anchor": "kt_data/teams/wolf-scouts.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-pack-leader",
+          "wolf-scouts:scout-fangbearer",
+          "wolf-scouts:scout-frosteye",
+          "wolf-scouts:scout-gunner",
+          "wolf-scouts:scout-hunter",
+          "wolf-scouts:scout-rune-priest-skjald",
+          "wolf-scouts:scout-trapmaster"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "wolfteeth-necklaces",
+        "prompt": "是否选派了〈狼牙项链〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "触发条件与效果键逐字对应：掷出两个或更多失败时弃一颗、另一颗按普成保留。近战与反击分支不建模。芬里斯狼不适用。"
+    },
+    {
+      "id": "wolf-scouts:runic-charms",
+      "source": {
+        "type": "equipment",
+        "name_en": "RUNIC CHARMS",
+        "name_zh": "符文守护",
+        "anchor": "kt_data/teams/wolf-scouts.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly WOLF SCOUT operative (excluding FENRISIAN WOLF) that’s wholly within your STORM, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "wolf-scouts:scout-pack-leader",
+          "wolf-scouts:scout-fangbearer",
+          "wolf-scouts:scout-frosteye",
+          "wolf-scouts:scout-gunner",
+          "wolf-scouts:scout-hunter",
+          "wolf-scouts:scout-rune-priest-skjald",
+          "wolf-scouts:scout-trapmaster"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wholly_within_storm",
+          "prompt": "被射击的狼侦察是否完全位于你的风暴内？"
+        }
+      ],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "runic-charms",
+        "prompt": "是否选派了〈符文守护〉？"
+      },
+      "setup": [
+        "wolf-scouts:elemental-storm-gambit",
+        "wolf-scouts:call-the-storm-setup"
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰步骤开始时",
+      "notes": "穿刺 x 恶化 1：穿刺 1 因此被无视（原文自注）。词表键对穿刺与穿暴一并减 1（原文只提 Piercing，穿暴属 Piercing 系规则，按从宽口径登记）。芬里斯狼不适用。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Elemental Storm（隐匿冲锋条款）",
+      "why": "隐匿命令冲锋须结束于风暴内——冲锋合法性（移动层）"
+    },
+    {
+      "name_en": "Hunting Astartes（反应条款）",
+      "why": "无论命令皆可反应、风暴内反应可先改令或只改令——反应射击不属本表口径；双射条款已入 shoot_count"
+    },
+    {
+      "name_en": "Lupine Guile",
+      "why": "只重掷先手权判定骰"
+    },
+    {
+      "name_en": "HEALING BALMS",
+      "why": "只回血（D3+3）"
+    },
+    {
+      "name_en": "Storm-veiled Execution",
+      "why": "只放宽戒备行动（风暴内隐匿可戒备），不进射击序列数值"
+    },
+    {
+      "name_en": "Cast the Runes",
+      "why": "战前三骰：每个 1-4 结果在对应转折点获一次 0CP 指挥重掷、5-6 结果共获 1CP——费用经济（指挥重掷本体在 kt_buffs/universal.json）"
+    },
+    {
+      "name_en": "Haywire Mine / Proximity Mine",
+      "why": "干扰地雷触发 2D3+3 伤（风暴内 D3+6）并 APL−1、终止行动——移动层直接伤害，非射击序列"
+    },
+    {
+      "name_en": "Instinctive Predator",
+      "why": "行动限制（不能执行射击等动作）；芬里斯狼本无远程武器"
+    },
+    {
+      "name_en": "Pounce",
+      "why": "每场一次免费冲锋/撤退/重新部署＋APL−1（移动层）"
+    },
+    {
+      "name_en": "STORM'S BITE",
+      "why": "只在近战时减风暴内敌人近战武器攻击属性"
+    },
+    {
+      "name_en": "TEMPESTUOUS WRATH",
+      "why": "只在近战/反击时给平衡"
+    },
+    {
+      "name_en": "SAVAGE FIGHTERS",
+      "why": "只在近战还击结束后造 D3+1 伤"
+    },
+    {
+      "name_en": "TOUCHED BY LOKYAR",
+      "why": "只在近战时重掷攻击骰"
+    },
+    {
+      "name_en": "COUNTERATTACK",
+      "why": "只给免费近战行动"
+    },
+    {
+      "name_en": "FROST WEAPONS",
+      "why": "只给格斗刀（近战）致命 5+"
+    },
+    {
+      "name_en": "TALISMANIC TROPHIES",
+      "why": "只在近战/反击时对一颗普成减 1 伤；官方比对'待定'：现行正文含时点短语 in the Resolve Attack Dice step、勘误版无——该短语属近战结算，不涉射击登记"
+    }
+  ]
+}
