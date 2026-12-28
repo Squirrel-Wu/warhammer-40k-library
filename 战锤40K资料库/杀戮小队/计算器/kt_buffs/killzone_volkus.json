@@ -1,0 +1,115 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "killzone",
+  "entries": [
+    {
+      "id": "killzone-volkus:fortified-ignore-pierce",
+      "source": {
+        "type": "killzone",
+        "name_en": "Fortified Position — Shooting",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:334"
+      },
+      "text_en": "Whenever an enemy operative is shooting a friendly operative that’s on the other side of a bunker or stockade terrain feature and in cover from it (e.g. at its window), that friendly operative ignores the Piercing weapon rule.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [
+        {"k": "flag", "name": "cover_from_bunker_stockade", "prompt": "被射击特工是否在碉堡或栅栏地形的另一侧并借其处于掩体中（如在其窗口）？"},
+        {"k": "flag", "name": "not_through_open_breach", "prompt": "本段视线或阻碍是否不经开放的破口（经开放破口则本条不适用）？"}
+      ],
+      "effect": {"ignore_pierce": true},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "结算防御骰前",
+      "ambiguity": false,
+      "notes": "the Piercing weapon rule 含穿暴不含饱和：附录中 Piercing Crits x 是 Piercing 词条内的变体，故守方无视对方的穿刺与穿暴、饱和照常——用契约键 ignore_pierce 表达。经开放破口的视线/阻碍下本条不适用（killzones 337 行，见 when）。"
+    },
+    {
+      "id": "killzone-volkus:fortified-blast-torrent-side",
+      "source": {
+        "type": "killzone",
+        "name_en": "Fortified Position — Shooting",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:335"
+      },
+      "text_en": "For the Blast and Torrent weapon rules, secondary targets must be on the same side of the bunker or stockade terrain feature as the primary target.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": ["Blast", "Torrent"]},
+      "when": [
+        {"k": "flag", "name": "resolving_secondary_targets", "prompt": "是否在结算爆炸或洪流武器的次要目标？"},
+        {"k": "flag", "name": "not_through_open_breach", "prompt": "本段视线或阻碍是否不经开放的破口（经开放破口则本条不适用）？"}
+      ],
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "结算次要目标时",
+      "notes": "次要目标层不建模（SCHEMA/ENGINE：爆炸与洪流的多目标不在本引擎内），此条把『次目标须与主目标同侧』登记为合法性条款，供场景层参考。经开放破口时不适用（killzones 337 行）。"
+    },
+    {
+      "id": "killzone-volkus:fortified-devastating-side",
+      "source": {
+        "type": "killzone",
+        "name_en": "Fortified Position — Shooting",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:336"
+      },
+      "text_en": "x\" Devastating can only affect operatives on the same side of the bunker or stockade terrain feature as the target.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": ["x Devastating"]},
+      "when": [
+        {"k": "flag", "name": "resolving_splash_targets", "prompt": "是否在结算带距离毁灭的溅射目标（主目标以外）？"},
+        {"k": "flag", "name": "not_through_open_breach", "prompt": "本段视线或阻碍是否不经开放的破口（经开放破口则本条不适用）？"}
+      ],
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "结算毁灭溅射时",
+      "notes": "带距离毁灭对主目标照常记 devastating（SCHEMA 口径），溅射层不建模；此条登记『带距离毁灭只影响与目标同侧的特工』供场景层参考。经开放破口时不适用（killzones 337 行）。"
+    },
+    {
+      "id": "killzone-volkus:condensed-stronghold-lethal",
+      "source": {
+        "type": "killzone",
+        "name_en": "Condensed Stronghold",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:375"
+      },
+      "text_en": "Whenever an operative is shooting with a weapon that has the Blast, Torrent and/or x\" Devastating (i.e. Devastating with a distance requirement) weapon rule, it also has the Lethal 5+ weapon rule if the target is wholly within a stronghold terrain feature and on the killzone floor or a fire step.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": ["Blast", "Torrent", "x Devastating"]},
+      "when": [
+        {"k": "flag", "name": "target_wholly_in_stronghold", "prompt": "目标是否完全在一个据点地形模型内？"},
+        {"k": "flag", "name": "target_on_floor_or_fire_step", "prompt": "目标是否在杀戮区地面或射击台上？"}
+      ],
+      "effect": {"add_rules": [{"rule": "lethal", "x": 5}]},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作选定武器时",
+      "notes": "爆炸、洪流、带距离毁灭任一即可（and/or）。本规则始终看目标位置：主目标完全在据点内而次目标不在时，次目标不获得致命 5+（killzones 377 行）——次目标不建模。射击台是据点上的制高点地形（见 rules_notes）。"
+    }
+  ],
+  "rules_notes": [
+    "射击台（fire step）是制高点、不重要且暴露地形（killzones 236、320 行）——制高点的精准、可选性与守方豁免改善直接引用 core.json 的制高点条目。",
+    "据点上层是天花板与制高点地形（killzones 230 行）——同上引用 core.json。",
+    "据点各部件地形声明：破裂通风口与上层各层地板的缝隙是封闭（Blocking）地形；Stronghold A 的三个桶形容器是封闭且重型地形；制高点地形边缘的小段破损胸墙是不重要且暴露地形；Stronghold B 下层制高点上的缝隙是可穿越（Accessible）地形；其余部分均为重型地形（killzones 228-253 行）——地形类型声明，掩体与遮挡由场景层按核心规则结算。",
+    "FAQ：特工在据点射击台上时，判定该特工或其目标是否被遮挡并不因此忽略据点地形的其余部分（killzones 222-223 行）。",
+    "据点与废墟的结构声明（上层同高换算、门视点阻挡、未破窗封锁等，killzones 261-279 行）——几何与地形类型，场景层处理。"
+  ],
+  "not_for_shooting": [
+    {"name_en": "Stockade — closed / open breach point", "why": "栅栏破口开合属地形状态与通行；开破口对射击条款的豁免已并入 fortified 各条的 when"},
+    {"name_en": "Bunker (Compound Siege) — Guard action", "why": "碉堡内侧的守望是打断时机规则（只能对碉堡外的敌人为之、只能射或打外侧敌人，killzones 315 行），不改变已发生射击的结算"},
+    {"name_en": "Fortified Position — Visibility", "why": "视线不可越过碉堡/栅栏重型地形除非任一方高出其底部 2 寸、不可穿窗除非水平 1 寸内（killzones 327-328 行）——几何判定，场景层处理"},
+    {"name_en": "Fortified Position — Fighting", "why": "隔碉堡/栅栏还击时守方先结算（killzones 340 行），属近战顺序"},
+    {"name_en": "Fortified Position — Climbing", "why": "攀爬碉堡/栅栏重型地形垂直距离视为 4 寸（killzones 343 行），只影响移动"},
+    {"name_en": "Opening a Stockade", "why": "射击或近战的对象是栅栏地形本身而非特工（killzones 345-362 行），不在特工射击序列内"},
+    {"name_en": "OPEN STOCKADE DOOR", "why": "开栅栏门的任务行动，只改地形状态"},
+    {"name_en": "Garrisoned Stronghold", "why": "据点内特工还击据点外特工时守方先结算（killzones 380 行），属近战顺序"},
+    {"name_en": "DOOR FIGHT", "why": "隔门近战的独特行动（killzones 385-392 行），只影响近战"},
+    {"name_en": "Stronghold B — highest level placement", "why": "上层同限一名友军特工、须置于两端（killzones 251 行），属部署与移动"},
+    {"name_en": "Stronghold — door / low parts visibility ignore", "why": "判定控制范围视线时忽略门与低于 2 寸的部分（killzones 253 行）——几何判定"},
+    {"name_en": "Compound Siege — gaps as Blocking", "why": "碉堡与栅栏/据点之间的意外缝隙按阻挡地形处理（killzones 317 行）——几何判定"},
+    {"name_en": "Volkus large ruin — barred windows / door viewpoint", "why": "未破窗为封锁加重型地形（视线不可穿除非水平 1 寸内）、门视点为阻挡地形（killzones 274-278 行）——几何判定"}
+  ]
+}

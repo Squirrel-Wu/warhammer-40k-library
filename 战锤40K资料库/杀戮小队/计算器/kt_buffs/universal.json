@@ -1,0 +1,245 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "universal",
+  "entries": [
+    {
+      "id": "universal:command-reroll-attack",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COMMAND RE-ROLL",
+        "name_zh": "指挥重掷",
+        "anchor": "下载PDF_2026-12/_core/core_rules_wahapedia_2026-12-25.txt:665"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack or defence dice. You can re-roll one of those dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [],
+      "effect": {"reroll_one": 1},
+      "tier": "T3",
+      "cost": {"cp": 1, "ap": 0, "limit": "不限"},
+      "timing": "掷攻击骰后",
+      "notes": "攻方版：我方特工射击掷完攻击骰后重投一颗。核心 660 行：除指挥重掷外，每个计谋每转折点不能用超过一次；指挥重掷不受此限，只受 CP 约束。每颗骰整个序列最多重投一次（核心 547 行），引擎按重投容量合并建模（可与均衡并存，单骰容量各算 1）。守方版见 universal:command-reroll-defence。"
+    },
+    {
+      "id": "universal:command-reroll-defence",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COMMAND RE-ROLL",
+        "name_zh": "指挥重掷",
+        "anchor": "下载PDF_2026-12/_core/core_rules_wahapedia_2026-12-25.txt:665"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack or defence dice. You can re-roll one of those dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [],
+      "effect": {"def_reroll": "one"},
+      "tier": "T3",
+      "cost": {"cp": 1, "ap": 0, "limit": "不限"},
+      "timing": "掷防御骰后",
+      "notes": "守方版：我方特工被射击、掷完防御骰后重投一颗。引擎口径：只重投失败的防御骰；掩体豁免是直留骰，不可重投（核心 547、554-555 行）；重投成功骰只会更差，理性守方不做，引擎按必用满失败骰重投容量处理（ENGINE 存疑 5）。限次同攻方版：不受每转折点一次的计谋限制。"
+    },
+    {
+      "id": "universal:ammo-resupply-action",
+      "source": {
+        "type": "universal",
+        "name_en": "AMMO RESUPPLY",
+        "name_zh": "补充弹药",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:56"
+      },
+      "text_en": "One of your Ammo Cache markers the active operative controls is used during this turning point.\nUntil the start of the next turning point, whenever this operative is shooting with a weapon from its datacard, you can re-roll one of your attack dice.\nAn operative cannot perform this action while within control range of an enemy operative, if that marker isn’t yours, or if that marker has been used this turning point.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null, "weapon_source": "datacard"},
+      "choice": {"group": "equipment", "name": "ammo-cache", "prompt": "是否选派了〈弹药储备〉？"},
+      "when": [
+        {"k": "flag", "name": "controlling_ammo_cache", "prompt": "活跃特工是否控制着一枚你的弹药库标识？"},
+        {"k": "flag", "name": "cache_unused_this_tp", "prompt": "该弹药库标识本转折点是否尚未被使用？"},
+        {"k": "flag", "name": "not_in_enemy_control_range", "prompt": "该特工是否不在任何敌方特工的控制范围内？"}
+      ],
+      "tier": "T2",
+      "cost": {"cp": 0, "ap": 0, "limit": "每枚标识每个转折点一次"},
+      "timing": "执行任务行动（补充弹药）时",
+      "notes": "前置动作条目（affects: non_damage）：弹药库标识须战前完全设在己方领地内（原文 53 行）；执行时特工不能处于敌方特工控制范围内、标识须属于你。重掷效果由 universal:ammo-resupply-reroll 承载，经 setup 关联。"
+    },
+    {
+      "id": "universal:ammo-resupply-reroll",
+      "source": {
+        "type": "universal",
+        "name_en": "AMMO RESUPPLY",
+        "name_zh": "补充弹药",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:56"
+      },
+      "text_en": "One of your Ammo Cache markers the active operative controls is used during this turning point.\nUntil the start of the next turning point, whenever this operative is shooting with a weapon from its datacard, you can re-roll one of your attack dice.\nAn operative cannot perform this action while within control range of an enemy operative, if that marker isn’t yours, or if that marker has been used this turning point.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null, "weapon_source": "datacard"},
+      "choice": {"group": "equipment", "name": "ammo-cache", "prompt": "是否选派了〈弹药储备〉？"},
+      "when": [
+        {"k": "flag", "name": "used_ammo_resupply_this_tp", "prompt": "射手本转折点是否用过弹药补给（效果持续到下一转折点开始）？"}
+      ],
+      "setup": "universal:ammo-resupply-action",
+      "effect": {"reroll_one": 1},
+      "tier": "T2",
+      "cost": {"cp": 0, "ap": 0, "limit": "效果期内每次射击可重投一颗（持续到下一转折点开始）"},
+      "duration": "turning_point",
+      "timing": "执行射击动作掷攻击骰时",
+      "notes": "仅限从其数据卡上的武器（from its datacard）：以 applies.weapon_source = datacard 表达，通用装备的爆破手雷等装备武器不适用。控制标识只是执行前置动作的条件，效果一经获得持续到下一转折点开始，原文不要求持续控制标识。重掷互斥由程序合并：每颗骰最多重投一次，与均衡、指挥重掷同颗互斥。"
+    },
+    {
+      "id": "universal:smoke-grenade-place",
+      "source": {
+        "type": "universal",
+        "name_en": "SMOKE GRENADE",
+        "name_zh": "烟雾手雷",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:122"
+      },
+      "text_en": "Place one of your Smoke Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. The marker creates an area of smoke 1\" horizontally and unlimited height vertically from (but not below) it.\nWhile an operative is wholly within an area of smoke, it’s obscured to operatives more than 2\" from it, and vice versa. In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2\" of each other\nIn the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).\nAn operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "choice": {"group": "equipment", "name": "smoke-grenade", "prompt": "是否选派了〈烟雾手雷〉？"},
+      "when": [],
+      "tier": "T2",
+      "cost": {"cp": 0, "ap": 1, "limit": "整场等于该行动的选型次数（选 2 烟雾＝2 次，选 1 烟雾＝1 次）"},
+      "timing": "执行独特行动时",
+      "notes": "放置动作条目：标识须放在特工 6 寸内且对其可见（或在其可见地形模型的制高点地形上）；特工不能处于敌方特工控制范围内时执行。标识持续：下一战略阶段就绪步骤掷 D3，完成等量激活后或转折点结束时（先到者）移除。烟雾对射击序列的三项效果见 universal:smoke-target-obscured、universal:smoke-shooter-obscured、universal:smoke-pierce-downgrade（经 setup 关联）。"
+    },
+    {
+      "id": "universal:smoke-target-obscured",
+      "source": {
+        "type": "universal",
+        "name_en": "SMOKE GRENADE",
+        "name_zh": "烟雾手雷",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:124"
+      },
+      "text_en": "While an operative is wholly within an area of smoke, it’s obscured to operatives more than 2\" from it, and vice versa.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "choice": {"group": "equipment", "name": "smoke-grenade", "prompt": "是否选派了〈烟雾手雷〉？"},
+      "when": [
+        {"k": "flag", "name": "target_in_smoke"},
+        {"k": "custom", "name": "smoke_dist_over_2in", "prompt": "射手与被射击特工的距离是否超过 2 寸？"}
+      ],
+      "setup": "universal:smoke-grenade-place",
+      "effect": {"counts_as_obscured": true},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "被射击时",
+      "notes": "守方条目：被射击特工完全在烟雾区域内、射手距其超过 2 寸时，其被遮挡——攻方须按遮挡弃一颗自选成功、暴成全部按普成保留。用 SCHEMA 2026-12-28 增补键 counts_as_obscured 表达。同句 vice versa（射手自己在烟雾内）是对己方的减益、无攻方侧键，由 universal:smoke-shooter-obscured 以 affects: non_damage 登记。"
+    },
+    {
+      "id": "universal:smoke-shooter-obscured",
+      "source": {
+        "type": "universal",
+        "name_en": "SMOKE GRENADE",
+        "name_zh": "烟雾手雷",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:124"
+      },
+      "text_en": "While an operative is wholly within an area of smoke, it’s obscured to operatives more than 2\" from it, and vice versa.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null},
+      "choice": {"group": "equipment", "name": "smoke-grenade", "prompt": "是否选派了〈烟雾手雷〉？"},
+      "when": [
+        {"k": "flag", "name": "attacker_in_smoke"},
+        {"k": "custom", "name": "smoke_dist_over_2in", "prompt": "射手与目标的距离是否超过 2 寸？"}
+      ],
+      "setup": "universal:smoke-grenade-place",
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作掷攻击骰时",
+      "notes": "攻方条目：射手完全在烟雾区域内、目标距其超过 2 寸时，目标对射手被遮挡（原文 vice versa 一向），攻方须按遮挡弃一颗自选成功、暴成全部按普成保留。这是对己方的减益而非强化，登记供程序正确计入遮挡；引擎由场景按 obscured=True 传参，故 affects: non_damage、只列不算。"
+    },
+    {
+      "id": "universal:smoke-pierce-downgrade",
+      "source": {
+        "type": "universal",
+        "name_en": "SMOKE GRENADE",
+        "name_zh": "烟雾手雷",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:124"
+      },
+      "text_en": "In addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2\" of each other",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": ["Piercing"]},
+      "choice": {"group": "equipment", "name": "smoke-grenade", "prompt": "是否选派了〈烟雾手雷〉？"},
+      "when": [
+        {"k": "flag", "name": "target_in_smoke"},
+        {"k": "custom", "name": "smoke_dist_over_2in", "prompt": "射手与目标的距离是否超过 2 寸（彼此 2 寸以内则不降）？"}
+      ],
+      "setup": "universal:smoke-grenade-place",
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "执行射击动作选定武器时",
+      "notes": "穿刺 2 / 穿暴 2 在射击完全处于烟雾区域内的目标时降为 1；仅恰为 2 时降，穿刺 1 不适用，穿 3+ 遇烟雾无原文、引擎不改值（ENGINE 不支持清单）。降级不是加成，effect 词表无对应键：引擎以 smoke=True 参数实现（ENGINE 接口表），故 affects: non_damage、由场景传参。"
+    },
+    {
+      "id": "universal:portable-barricade-protective",
+      "source": {
+        "type": "universal",
+        "name_en": "PORTABLE BARRICADE — Protective",
+        "name_zh": "可移动掩体（保护）",
+        "anchor": "下载PDF_2026-12/_core/universal_equipment_wahapedia_2026-12-25.txt:106"
+      },
+      "text_en": "Protective: While an operative is in cover from this terrain feature, improve its Save stat by 1 (to a maximum of 2+).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "choice": {"group": "equipment", "name": "portable-barricade", "prompt": "是否选派了〈可移动掩体〉？"},
+      "when": [
+        {"k": "target_in_cover", "v": true},
+        {"k": "flag", "name": "cover_from_portable_barricade", "prompt": "被射击特工是否借可移动掩体（该地形模型）处于掩体中？"}
+      ],
+      "effect": {"save_add": 1},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "结算防御骰时",
+      "notes": "引擎口径 max(2, save − save_add) 即最高 2+，与原文一致。Portable 句（仅特工与盾相连且盾构成阻碍时才提供掩护，忽略脚部）属场景几何，不建模；脚部不重要且暴露。"
+    }
+  ],
+  "weapons": [
+    {
+      "name_en": "Frag grenade",
+      "name_zh": "破片手雷",
+      "attacks": 4,
+      "hit": "4+",
+      "dmg_normal": 2,
+      "dmg_crit": 4,
+      "damage_raw": "2/4",
+      "range_in": 6,
+      "rules": [{"rule": "blast", "x": 2}, "saturate"],
+      "rules_text_en": "Range 6\", Blast 2\", Saturate",
+      "limit": "爆破手雷选型合计 2 枚（2 破片、2 穿甲或各 1），整场使用次数等于选型数",
+      "anchor": "kt_data/site/universal.json#/items/9/weapons/0"
+    },
+    {
+      "name_en": "Krak grenade",
+      "name_zh": "穿甲手雷",
+      "attacks": 4,
+      "hit": "4+",
+      "dmg_normal": 4,
+      "dmg_crit": 5,
+      "damage_raw": "4/5",
+      "range_in": 6,
+      "rules": [{"rule": "piercing", "x": 1}, "saturate"],
+      "rules_text_en": "Range 6\", Piercing 1, Saturate",
+      "limit": "爆破手雷选型合计 2 枚（2 破片、2 穿甲或各 1），整场使用次数等于选型数",
+      "anchor": "kt_data/site/universal.json#/items/9/weapons/1"
+    }
+  ],
+  "not_for_shooting": [
+    {"name_en": "1X AMMO CACHE", "why": "战前设置标识属部署层；射击相关效果已由弹药补给两条条目承载"},
+    {"name_en": "1X RAZOR WIRE", "why": "妨碍地形（Obstructing）只在特工 1 寸内越过时把距离视为额外加 1 寸，只影响移动"},
+    {"name_en": "1X COMMS DEVICE", "why": "只加大 SUPPORT 规则里对友军特工的距离要求，不进射击序列"},
+    {"name_en": "1X MINES", "why": "地雷在特工第一次进入其控制范围时直接造 D3+3 伤，发生在移动层，不在射击序列内"},
+    {"name_en": "2X LIGHT BARRICADES / 1X HEAVY BARRICADE", "why": "地形本体：轻型/重型地形带来的掩体与遮挡由场景按核心规则结算，本表只登记强化"},
+    {"name_en": "2X LADDERS", "why": "攀爬时垂直距离视为 1 寸，只影响移动"},
+    {"name_en": "MOVE WITH BARRICADE", "why": "可移动掩体的移动独特行动（视为重新部署），只影响移动"},
+    {"name_en": "STUN GRENADE", "why": "晕眩测试只减 APL（引擎不建模，见 ENGINE 不支持清单），不进射击序列数值"},
+    {"name_en": "UTILITY GRENADES", "why": "选型与整场限次簿记；烟雾效果见烟雾手雷条目，晕眩见上一行"},
+    {"name_en": "BREACHING CHARGE", "why": "每场一次降低破拆行动 AP，不影响射击序列"}
+  ]
+}

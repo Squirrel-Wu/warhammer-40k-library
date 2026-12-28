@@ -1,0 +1,592 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "nobz-mob",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "默认单射；地精供弹的双射见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "Whenever a friendly NOBZ MOB operative (excluding GROT) is visible to and within 3\" of a friendly NOBZ MOB GROT operative, that first friendly operative can perform two Shoot actions during each of its activations, but a shoota weapon must be selected for at least one of them.",
+      "anchor": "kt_data/site/teams/nobz-mob.json#/faction_rules/1",
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["GROT"],
+          "v": 3,
+          "prompt": "射手 3 寸内是否有可见的地精？"
+        }
+      ],
+      "weapon_applies": {
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["shoota"],
+        "weapon_name_none": null,
+        "weapon_rule_any": null,
+        "weapon_source": null
+      },
+      "note": "operative 列表已排除地精（GROT 恒为单射）。两次射击中至少一发选射枪武器：射枪武器=名称含shoota 的远程武器（自制射枪、自制射枪（集中/齐射/散射）、自制大射枪、复合火箭枪（射枪）均含；复合火箭枪（火箭）与短铳不含，weapon_applies 以子串 shoota 排除之）。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "nobz-mob:ammo-runt-grot-stealth",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Ammo Runt",
+        "name_zh": "弹药矮精",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/faction_rules/1"
+      },
+      "text_en": "Whenever a friendly NOBZ MOB GROT operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["GROT"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "conceal_order"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "attacker_not_within_2",
+          "prompt": "射手距该地精是否超过2寸？（2寸以内本规则不适用）"
+        }
+      ],
+      "duration": "battle",
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方选择可选目标时",
+      "notes": "本条取弹药矮精原文中地精隐蔽的一句登记；优先于索敌、制高点等一切规则，唯2寸内例外；只改可选目标合法性，不改骰数。"
+    },
+    {
+      "id": "nobz-mob:might-makes-right-riled-ignore",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Might Makes Right",
+        "name_zh": "力量即正义",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/faction_rules/0"
+      },
+      "text_en": "Whenever damage is inflicted on a friendly NOBZ MOB operative that has an Engage order (excluding from the Devastating weapon rule and Critical Dmg from an attack dice), you can remove its Riled token to ignore D6 of that damage.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "engage_order"
+        },
+        {
+          "k": "custom",
+          "name": "has_riled_token",
+          "prompt": "该特工身上是否有可移除的激怒指示物？"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次受伤限一次（需移除指示物）"
+      },
+      "timing": "被射击、伤害结算时",
+      "notes": "本条取力量即正义原文中移除激怒指示物忽略伤害的一句登记；移除激怒指示物忽略D6点伤害：D6随机减伤且排除毁灭武器规则与攻击骰暴击伤害，词表 dmg_reduce 无法表达，只列不算；原文此句未限定非地精，地精因无法获得激怒指示物而被 when 条件自然排除；激怒指示物可来自本阵营规则（收集防御骰时可获得）或杀戮头目的别磨磨蹭蹭！；同一行动内不能既获得又移除指示物，故本行动中刚获得的指示物不能当场用于减伤。"
+    },
+    {
+      "id": "nobz-mob:stop-mukkin-about",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Stop Mukkin’ About!",
+        "name_zh": "别磨磨蹭蹭！",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/0/abilities/0"
+      },
+      "text_en": "SUPPORT. STRATEGIC GAMBIT if this operative is in the killzone. Select one friendly NOBZ MOB operative (excluding GROT) visible to and within 6\" of this operative to gain one of your Riled tokens (if it doesn’t already have one).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:0"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每转折点一次（战略诡计）"
+      },
+      "timing": "战略诡计步骤",
+      "notes": "前置条目：授予激怒指示物，供 might-makes-right-riled-ignore（守方减伤）与近战加伤使用；本身不改射击数值；目标尚无指示物时才能获得。"
+    },
+    {
+      "id": "nobz-mob:green-menace-shoota",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Green Menace",
+        "name_zh": "绿色威胁",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/0/abilities/1"
+      },
+      "text_en": "When this operative is shooting with a shoota weapon, after rolling your attack dice but before re-rolls, for each success you retain from your first roll, you can collect and roll one additional attack dice; your attack dice cannot be re-rolled or retained as a success if they aren’t during that sequence (e.g. as a result of the Punishing weapon rule).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:0"],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["shoota"],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（且须选射击分支）"
+      },
+      "timing": "掷攻击骰后、重掷前",
+      "notes": "本条取绿色威胁原文中射击分支的一句登记；每保留一个成功加掷一枚攻击骰（加骰数=成功数，动态）：词表 attack_add 只收定值，只列不算；加掷的骰不能重投或保留为成功（与不懈/惩戒的互动）也无法表达。射枪武器=名称含shoota（复合火箭枪（火箭）不算）。近战分支（额外出击）不建模。"
+    },
+    {
+      "id": "nobz-mob:armoured-up",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Armoured Up",
+        "name_zh": "身披重甲",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:3"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "duration": "battle",
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、攻方保留攻击骰时",
+      "notes": "小于6的攻击骰不能保留为暴击（封致命/撕裂/严酷的暴击转化）：词表无此键，只列不算；也覆盖近战/反击。"
+    },
+    {
+      "id": "nobz-mob:dakka-dakka-dakka",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DAKKA! DAKKA! DAKKA!",
+        "name_zh": "突！突！突！",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/ploys/strategy/0"
+      },
+      "text_en": "Friendly NOBZ MOB operatives’ ranged weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": ["punishing"]
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "同名武器规则不叠加，自带惩戒的武器不受影响（程序取优）。"
+    },
+    {
+      "id": "nobz-mob:orks-is-never-beaten",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ORKS IS NEVER BEATEN",
+        "name_zh": "绿皮永不言败",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever an operative is shooting a friendly NOBZ MOB operative (excluding GROT): For each attack dice that’s retained without rolling it during that sequence, you can retain one of your defence dice without rolling as the same kind of success (i.e. normal or critical). Include retained cover saves in this count, and you cannot retain more dice than you collected. For each attack dice that’s re-rolled during that sequence, you can re-roll one of your defence dice. For each failed attack dice that’s retained as a success during that sequence (e.g. as a result of the Punishing weapon rule), you can retain one of your fails as the same kind of success (i.e. normal or critical).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击、整个防御骰结算期间",
+      "notes": "三款镜像条款（免掷保留、攻骰重投换防骰重投、惩戒保留失败换保留成功）的数额都随攻方行为动态变化，词表 def_reroll/cover_save 系列无法表达，只列不算；掩体豁免计入免掷数量亦无法表达；地精（GROT）被排除。"
+    },
+    {
+      "id": "nobz-mob:lucky-grot",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "LUCKY GROT",
+        "name_zh": "好运地精",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack or defence dice for a friendly NOBZ MOB GROT operative, before you re-roll any of them. You can change one of those dice to match the result of another in that sequence (including your opponent’s), then you must discard all of your fails (they cannot be re-rolled or retained as a success if they aren’t, e.g. as a result of the Punishing weapon rule).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": ["GROT"],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "为地精掷完攻击骰或防御骰后、重掷前",
+      "notes": "把一颗骰改为同序列另一颗的点数并弃光全部失败：词表无改点键，只列不算；攻击与防御两用，此处按攻方登记，守方用法同。"
+    },
+    {
+      "id": "nobz-mob:bosspoles-hit-floor",
+      "source": {
+        "type": "equipment",
+        "name_en": "BOSSPOLES",
+        "name_zh": "头目旗杆",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/equipment/faction/0"
+      },
+      "text_en": "You can ignore any changes to the APL stat of friendly NOBZ MOB operatives and the Hit stat of their weapons cannot be worse than 5+. This excludes GROT operatives.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "duration": "battle",
+      "choice": {
+        "group": "equipment",
+        "name": "bosspoles",
+        "prompt": "是否选派了〈头目旗杆〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作、确定命中阈值时",
+      "notes": "命中下限5+（受创或其它恶化时保底）：词表只有 hit_improve（改善阈值），无下限键，只列不算；忽略行动点数上限变化不建模；地精除外。"
+    },
+    {
+      "id": "nobz-mob:mek-speshul",
+      "source": {
+        "type": "equipment",
+        "name_en": "MEK SPESHUL",
+        "name_zh": "技师特制枪",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when a friendly NOBZ MOB operative performs the Shoot action and you select a shoota weapon (excluding kustom big shoota) or slugga, you can use this rule. If you do: Until the end of that action, add 1 to both Dmg stats of that weapon. For each attack dice you discard as a fail, inflict 1 damage on that operative at the end of that action. You cannot use this rule when repeating a shooting sequence using the GUN GROT operative’s Let Me Try Dat One! rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["kustom shoota", "slugga", "kombi-rokkit (shoota)"],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        }
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "mek-speshul",
+        "prompt": "是否选派了〈技师特制枪〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "每丢弃一颗失败攻击骰，行动结束时对该特工造1伤（自伤），引擎未建模；与枪地精「我来试试那个！」重复的序列不能同用。weapon_name_any 用子串列出以排除自制大射枪（「kustom shoota」是「kustom shootas（集中/齐射/散射）」的公共子串，且不含「kustom big shoota」）。"
+    },
+    {
+      "id": "nobz-mob:eavy-armour",
+      "source": {
+        "type": "equipment",
+        "name_en": "’EAVY ARMOUR",
+        "name_zh": "重型护甲",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/equipment/faction/3"
+      },
+      "text_en": "Subtract 1\" from the Move stat of friendly NOBZ MOB operatives and improve their Save stat by 1. This excludes GROT operatives.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": ["nobz-mob:0", "nobz-mob:1", "nobz-mob:2", "nobz-mob:3", "nobz-mob:4", "nobz-mob:5", "nobz-mob:6"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "save_add": 1
+      },
+      "duration": "battle",
+      "choice": {
+        "group": "equipment",
+        "name": "eavy-armour",
+        "prompt": "是否选派了〈重型护甲〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、掷防御骰时",
+      "notes": "移动-1\"不建模；地精除外。"
+    },
+    {
+      "id": "nobz-mob:explody-sticks",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Explody Sticks",
+        "name_zh": "爆炸棒",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/7/abilities/0"
+      },
+      "text_en": "This operative can use frag and krak grenades (see universal equipment, and note that the Hit stat isn’t improved by this rule, unlike the Grenadier and similar rules on other operatives). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). If this operative performs the Shoot action and its bag of bombs ranged weapon is selected, it loses this rule for the rest of the battle.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": ["nobz-mob:7"],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["frag grenade", "krak grenade"],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作、选择武器时",
+      "notes": "武器准入条目：解锁通用装备的战术手雷与爆破手雷（数值见 universal.json，命中不提高）；不计入有限使用次数；用了炸弹包后本规则整场失效。"
+    },
+    {
+      "id": "nobz-mob:oi-dats-mine",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Oi! Dat’s Mine!",
+        "name_zh": "喂！那是我的！",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/9/abilities/0"
+      },
+      "text_en": "Whenever this operative performs a Shoot action while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), if you select a weapon from this operative’s datacard to use, inflict 2D3 damage on this operative at the end of that action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:9"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "friendly_within",
+          "keywords_any": ["NOBZ MOB"],
+          "keywords_none": ["GROT"],
+          "v": 6,
+          "prompt": "射手 6 寸内是否有可见的非地精友军？"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次射击行动结束）"
+      },
+      "timing": "射击行动结束时",
+      "notes": "对自身2D3造伤：自伤分布在射击序列之外（可仿过热单列），只列不算。"
+    },
+    {
+      "id": "nobz-mob:let-me-try-dat-one",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Let Me Try Dat One!",
+        "name_zh": "我来试试那个！",
+        "anchor": "kt_data/site/teams/nobz-mob.json#/operatives/9/abilities/1"
+      },
+      "text_en": "Once per turning point, after a friendly NOBZ MOB operative (excluding GROT) visible to and within 3\" of this operative performs the Shoot action, but inflicts no damage on enemy operatives during that action, you can use this rule. If you do, repeat that shooting sequence with a kombi-rokkit (shoota) from the NOBZ MOB BOSS NOB operative’s datacard (still apply any relevant rules, e.g. if the operative that’s shooting is injured). Note that repeating the sequence is not an additional Shoot action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["nobz-mob:9"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "ally_shot_no_damage",
+          "prompt": "本转折点是否有一名位于该地精3寸内且对其可见的非地精友军执行了射击行动、但未对敌方造成伤害？"
+        }
+      ],
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "友军射击行动结束且未造伤后",
+      "notes": "用头目强蛮人的复合火箭枪（射枪）重复整个序列（射手仍是原特工，受创等规则照用），不是额外射击行动：重复序列词表无法表达，只列不算；该重复序列不能用技师特制枪。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Might Makes Right（两次近战、隐匿改交战、近战移指示物加D3伤）",
+      "why": "双近战与近战加伤属近战对刀；隐匿改交战与获得激怒指示物不改序列骰数（减伤部分已单列）"
+    },
+    {
+      "name_en": "Kustom（头目强蛮人）",
+      "why": "只给近战砍刀选武器规则，近战对刀不建效果"
+    },
+    {
+      "name_en": "* Salvo（突突头目）",
+      "why": "数据卡武器规则的多目标射击，场景层逐目标成序列处理，非强化"
+    },
+    {
+      "name_en": "* Spray（突突头目）",
+      "why": "同上，多目标射击规则，场景层处理"
+    },
+    {
+      "name_en": "HACK（劈砍头目）",
+      "why": "独特动作范围造伤（视为近战行动），不是射击动作"
+    },
+    {
+      "name_en": "* Squeeze（利爪头目）",
+      "why": "近战结算后的拼骰造伤，近战对刀不建效果"
+    },
+    {
+      "name_en": "Grab ’Em（利爪头目）",
+      "why": "阻止敌方撤退（移动限制），不改射击序列"
+    },
+    {
+      "name_en": "Klaw Hands（利爪头目）",
+      "why": "行动限制条款，不改射击序列"
+    },
+    {
+      "name_en": "’Ard Git（棍棒头目）",
+      "why": "只在近战/反击时减伤，近战对刀不建效果"
+    },
+    {
+      "name_en": "KLOBBER（棍棒头目）",
+      "why": "独特动作：造伤+行动点数上限-1+接触范围限制，不是射击动作"
+    },
+    {
+      "name_en": "* Burn（烧烤头目）",
+      "why": "灼烧标记多目标射击且目标不拥有掩护，场景层逐目标处理，非强化"
+    },
+    {
+      "name_en": "* Kaboom!（烧烤头目）",
+      "why": "失能时的免费射击时机规则，目标合法性场景层处理，非序列数值强化"
+    },
+    {
+      "name_en": "Boom!（炸弹地精）",
+      "why": "同上，失能免费射击，场景层处理"
+    },
+    {
+      "name_en": "Sneaky（刀地精）",
+      "why": "移动与冲锋规则，不改射击序列"
+    },
+    {
+      "name_en": "Devious Fighter（刀地精）",
+      "why": "近战脱身，近战对刀不建效果"
+    },
+    {
+      "name_en": "WAAAGH!",
+      "why": "只给近战武器均衡，近战对刀不建效果"
+    },
+    {
+      "name_en": "GET STUCK IN",
+      "why": "免费近战/劈砍/棒捶行动，不改射击序列"
+    },
+    {
+      "name_en": "DUFF UP",
+      "why": "近战中禁止格挡，近战对刀不建效果"
+    },
+    {
+      "name_en": "’ERE WE GO!",
+      "why": "双冲锋规则，属移动"
+    },
+    {
+      "name_en": "UP FOR A SCRAP",
+      "why": "敌方行动结束后的反击造伤（可由敌方射击行动触发），不在射击序列内"
+    },
+    {
+      "name_en": "SKAV SQUIG",
+      "why": "敌方激活时行动点数上限-1，不改射击序列"
+    }
+  ]
+}

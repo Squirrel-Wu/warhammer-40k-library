@@ -1,0 +1,502 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "legion-of-the-damned",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "默认单射；焚身业火等级≥3的双射见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "During this operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol or boltgun must be selected for at least one of them.",
+      "anchor": "kt_data/site/teams/legion-of-the-damned.json#/faction_rules/1",
+      "when": [
+        {
+          "k": "resource",
+          "name": "pyromortis_level",
+          "min": 3,
+          "prompt": "该特工的死焰等级是否至少 3 级？"
+        }
+      ],
+      "weapon_applies": {
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["bolt pistol", "boltgun"],
+        "weapon_name_none": null,
+        "weapon_rule_any": null,
+        "weapon_source": null
+      },
+      "note": "焚身业火等级=转折点编号（至多4；殁亡旌旗/紧抓现域/复仇烈焰可各+1，且不能超过转折点编号+1）。两次射击中至少一次必须选爆矢手枪或爆矢枪；本条与两次近战二选一。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "legion-of-the-damned:pyromortis-4-dmg",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Pyromortis",
+        "name_zh": "焚身业火",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/faction_rules/1"
+      },
+      "text_en": "Add 1 to both Dmg stats of this operative’s weapons.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "pyromortis_level_4",
+          "prompt": "该特工当前的焚身业火等级是否已达4（等级=转折点编号、至多4，可被能力+1但不能超过转折点编号+1）？"
+        }
+      ],
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        }
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时（等级4期间）",
+      "notes": "取原文第 4 级的加伤一句登记（焚身业火为累积的阵营规则，等级=转折点编号、至多4，能力可+1）；等级4另有消散测试自伤风险（骰出1触发灵能溅伤并失能），不在射击序列内建模。"
+    },
+    {
+      "id": "legion-of-the-damned:grasp-of-reality",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grasp of Reality",
+        "name_zh": "紧抓现域",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/0/abilities/0"
+      },
+      "text_en": "Increase this operative’s PYROMORTIS level by 1. Whenever this operative counteracts, you can change its order first.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["legion-of-the-damned:0"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "duration": "battle",
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（常驻被动）"
+      },
+      "timing": "能力生效时（提升焚身业火等级）",
+      "notes": "前置条目：等级+1可能使该特工达到等级3（每激活两次射击，见 shoot_count_overrides）或等级4（伤害+1，见 pyromortis-4-dmg）；反应时可先改命令一句不建模。"
+    },
+    {
+      "id": "legion-of-the-damned:iron-halo",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Iron Halo",
+        "name_zh": "钢铁光环",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": ["legion-of-the-damned:0"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被射击、攻击骰造成普通伤害时",
+      "notes": "原文为忽略该骰造成的全部伤害；词表 dmg_reduce 只收定值，amount 取 99 以保证吞掉任意单骰普通伤害（语义等价于该骰伤害归零），每场只减一颗。"
+    },
+    {
+      "id": "legion-of-the-damned:vexilla-mortis",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Vexilla Mortis",
+        "name_zh": "殁亡旌旗",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative visible to and within 6\" of this operative either is activated or materialises, you can use this rule. If you do, until the end of the turning point, increase that friendly operative’s PYROMORTIS level by 1.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["legion-of-the-damned:2"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "duration": "turning_point",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "6寸内可见的友军被激活或显形时（由旗手使用）",
+      "notes": "前置条目：给友军焚身业火等级+1直到转折点结束，可能解锁等级3双射或等级4加伤；需旗手在场触发，归 T4。"
+    },
+    {
+      "id": "legion-of-the-damned:burning-vanguard",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Burning Vanguard",
+        "name_zh": "炽火先锋",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/3/abilities/0"
+      },
+      "text_en": "When this operative materialises, ignore the Heavy weapon rule of weapons on its datacard until the end of that activation.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": ["legion-of-the-damned:3"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "materialised"
+        }
+      ],
+      "effect": {
+        "remove_rules": ["heavy"]
+      },
+      "duration": "activation",
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（显形的那次激活内）"
+      },
+      "timing": "显形落位的那次激活内执行射击动作时",
+      "notes": "该队两把重型火焰喷射器带重型武器规则；移除后显形激活内可先移动再射击，不再互斥。"
+    },
+    {
+      "id": "legion-of-the-damned:flaming-vengeance",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Flaming Vengeance",
+        "name_zh": "复仇烈焰",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/operatives/4/abilities/0"
+      },
+      "text_en": "When this operative materialises, you can do one of the following: This operative is treated as performing the Dash action instead of the Reposition action, taking precedence over the normal Arrive in Time of Need rules. Increase this operative’s PYROMORTIS level by 1 until the end of that activation.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["legion-of-the-damned:4"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "materialised"
+        }
+      ],
+      "duration": "activation",
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "显形时二选一"
+      },
+      "timing": "显形落位时",
+      "notes": "前置条目：选第二项则该激活内焚身业火+1（可能解锁双射/加伤）；选第一项只改移动性质，不影响射击数值。"
+    },
+    {
+      "id": "legion-of-the-damned:damnation-bolts",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DAMNATION BOLTS",
+        "name_zh": "咒缚爆矢",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly LEGION OF THE DAMNED operative is shooting with a bolt pistol or boltgun, if its PYROMORTIS level is equal to or higher than the target’s APL stat, that friendly operative’s weapons have the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["bolt pistol", "boltgun"],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "pyromortis_ge_target_apl",
+          "prompt": "该特工的焚身业火等级是否≥目标的行动点数上限属性？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "以爆矢手枪或爆矢枪执行射击动作时",
+      "ambiguity": true,
+      "notes": "两读：A（贴字面）该特工的所有武器获得致命5+；B（按上下文）仅本次以爆矢系武器射击的序列获得。登记取B（applies 限定爆矢系）——原文未写生效时长，A 读法无法落地。"
+    },
+    {
+      "id": "legion-of-the-damned:burning-malice",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "BURNING MALICE",
+        "name_zh": "炽热恨意",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/ploys/strategy/1"
+      },
+      "text_en": "You gain a number of Malice points equal to the turning point number (to a maximum of 4). Whenever a friendly LEGION OF THE DAMNED operative is shooting against or fighting against an enemy operative, after you roll your attack dice, but before re-rolls, if the number of your successes is less than that friendly operative’s PYROMORTIS level, you can spend one of your Malice points to re-roll one of your attack dice. At the end of the turning point, discard your Malice points.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "malice",
+          "min": 1
+        },
+        {
+          "k": "custom",
+          "name": "successes_below_pyromortis",
+          "prompt": "掷完攻击骰后（重掷前），你的成功数是否少于该特工的焚身业火等级？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（计谋）；每次重投消耗1点恶意点数（每转折点至多4点）"
+      },
+      "timing": "掷攻击骰后、重掷前",
+      "notes": "恶意点数=转折点编号（至多4），转折点结束丢弃；词表 reroll_one 只记1，多次消耗由程序按剩余点数扩展；也覆盖近战（本表只算射击）。"
+    },
+    {
+      "id": "legion-of-the-damned:emperors-wrath",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "THE EMPEROR’S WRATH",
+        "name_zh": "帝皇之怒",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly LEGION OF THE DAMNED operative, if it’s shooting against, fighting against or retaliating against an enemy operative that’s within your territory. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if it’s an activation during which that friendly operative also materialised, its weapons have the Relentless weapon rule until the end of that sequence instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_attacker_territory"
+        }
+      ],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "materialised"
+            }
+          ],
+          "effect": {
+            "add_rules": ["relentless"]
+          },
+          "note": "本次激活该特工也显形"
+        }
+      ],
+      "effect": {
+        "add_rules": ["ceaseless"]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰后（目标在攻方领地内）",
+      "notes": "也覆盖近战/反击（本表只算射击）；显形激活内取无情变体，否则取不懈。"
+    },
+    {
+      "id": "legion-of-the-damned:gheist-shells",
+      "source": {
+        "type": "equipment",
+        "name_en": "GHEIST SHELLS",
+        "name_zh": "幽魂子弹",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of the action, that weapon has the Saturate and 1\" Devastating 1 weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["boltgun", "bolt pistol"],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": ["saturate", { "rule": "devastating", "x": 1 }]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "gheist-shells",
+        "prompt": "是否选派了〈幽魂子弹〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "带 1 寸距离前缀的毁灭 1：对目标 1 寸内可见的其他敌人也各造 1 伤，属多目标，单列不算。"
+    },
+    {
+      "id": "legion-of-the-damned:seals-of-execration",
+      "source": {
+        "type": "equipment",
+        "name_en": "SEALS OF EXECRATION",
+        "name_zh": "憎恶封印",
+        "anchor": "kt_data/site/teams/legion-of-the-damned.json#/equipment/faction/3"
+      },
+      "text_en": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "seals-of-execration",
+        "prompt": "是否选派了〈憎恶封印〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作掷攻击骰后",
+      "notes": "弃一颗失败、把另一颗失败保留为普通成功（需至少2颗失败）；原文也覆盖近战/反击，本条只算射击，近战半不建模。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Arrive in Time of Need",
+      "why": "预备队与显形部署规则，属部署，不改射击序列"
+    },
+    {
+      "name_en": "Pyromortis（等级2：行动点数上限变3、无视命令反应）",
+      "why": "只改行动点数上限与反应，不改射击序列；等级3/4的射击部分已单列"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "只影响标识控制权判定（行动点数上限视为+1），不改射击序列"
+    },
+    {
+      "name_en": "UNDYING REVENANTS",
+      "why": "恢复生命值，不改射击序列"
+    },
+    {
+      "name_en": "SUPERNATURAL MIGHT",
+      "why": "只加近战武器攻击骰，近战对刀不建效果"
+    },
+    {
+      "name_en": "STRIKE FEAR",
+      "why": "只减敌方行动点数上限，不改射击序列"
+    },
+    {
+      "name_en": "ETERNAL MARTYRS",
+      "why": "激活结束时对周围造伤，不是射击动作"
+    },
+    {
+      "name_en": "SPECTRAL FORMS",
+      "why": "只改移动（移动-2\"、穿地形），不改射击序列"
+    },
+    {
+      "name_en": "IMPERIAL TAROT SCRYER",
+      "why": "只产CP，不改射击序列"
+    },
+    {
+      "name_en": "GHOSTLY FLAMES",
+      "why": "敌方冲锋结束时的反应造伤，不是射击动作"
+    },
+    {
+      "name_en": "Flaming Vengeance（第一项：显形视为冲刺）",
+      "why": "只改移动性质，不影响射击数值；第二项已随条目登记"
+    }
+  ]
+}

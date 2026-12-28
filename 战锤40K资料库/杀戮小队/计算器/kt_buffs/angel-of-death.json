@@ -1,0 +1,675 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "angel-of-death",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly ANGEL OF DEATH operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt weapon must be selected for at least one of them, and if it’s a bolt sniper rifle or heavy bolter, 1 additional AP must be spent for the second action if both actions are using that weapon.",
+    "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/1",
+    "note": "至少一次必须选爆矢武器；两次都用爆矢狙击步枪或重型爆矢枪时，第二次行动额外花 1AP；反应条款不在此字段（见 not_for_shooting）。"
+  },
+  "entries": [
+    {
+      "id": "angel-of-death:chapter-tactic-sharpshooter",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Chapter Tactics: SHARPSHOOTER",
+        "name_zh": "战团战术：神射手",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+      },
+      "text_en": "7. SHARPSHOOTER Whenever this operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, its bolt weapons have the Accurate 1 and Severe weapon rules",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "bolt"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_charge_fall_back_reposition",
+          "prompt": "本次激活是否未执行过冲锋、后撤或重新部署行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          },
+          "severe"
+        ]
+      },
+      "choice": {
+        "group": "chapter_tactic",
+        "name": "SHARPSHOOTER",
+        "prompt": "是否选派了神射手战团战术？"
+      },
+      "tier": "T1",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "仅当选派了神射手战团战术（主／副）时适用（Chapter Veteran 可给军士第三项，见 not_for_shooting）；原文本句末无句号，照录。『未执行冲锋、后撤或重新部署』比标准开关 did_not_move 宽（允许冲刺），故用自定开关。"
+    },
+    {
+      "id": "angel-of-death:chapter-tactic-siege-specialist",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Chapter Tactics: SIEGE SPECIALIST",
+        "name_zh": "战团战术：攻城专家",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+      },
+      "text_en": "8. SIEGE SPECIALIST This operative’s ranged weapons have the Saturate weapon rule. Whenever this operative is fighting or retaliating, enemy operatives cannot assist.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "choice": {
+        "group": "chapter_tactic",
+        "name": "SIEGE SPECIALIST",
+        "prompt": "是否选派了攻城专家战团战术？"
+      },
+      "tier": "T0",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "常驻，执行射击动作时",
+      "notes": "仅当选派了攻城专家战团战术时适用；近战时敌方不能协助部分不建模。"
+    },
+    {
+      "id": "angel-of-death:combat-doctrine",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "COMBAT DOCTRINE",
+        "name_zh": "战斗条令",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/strategy/0"
+      },
+      "text_en": "Select one COMBAT DOCTRINE from those presented below. Whenever a friendly ANGEL OF DEATH operative is x, its weapons have the Balanced weapon rule. X is the COMBAT DOCTRINE you selected. Devastator Doctrine: Shooting an operative more than 6\" from it. Tactical Doctrine: Shooting an operative within 6\" of it. Assault Doctrine: Fighting or retaliating.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "combat_doctrine_tactical",
+              "prompt": "本转折点战斗条令是否选了战术条令（Tactical Doctrine）？"
+            },
+            {
+              "k": "target_within",
+              "v": 6
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "战术条令：射击 6 寸内的目标"
+        },
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "combat_doctrine_devastator",
+              "prompt": "本转折点战斗条令是否选了毁灭者条令（Devastator Doctrine）？"
+            },
+            {
+              "k": "range_gt",
+              "v": 6
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "毁灭者条令：射击距自身超过 6 寸的目标（原文 more than 6）"
+        }
+      ],
+      "choice": {
+        "group": "combat_doctrine",
+        "name": "combat-doctrine",
+        "prompt": "本转折点启动的战斗条令选的是哪一项？（选突击条令时本条不适用）"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "射击时（条令于战略阶段选定，持续整转折点）",
+      "notes": "突击条令只涉近战，不登记。条令可在激活中经 ADJUST DOCTRINE 更改，程序按变体条件即时取用；Heroic Leader／Doctrine Warfare 可 0CP（见 not_for_shooting）。"
+    },
+    {
+      "id": "angel-of-death:auspex",
+      "source": {
+        "type": "equipment",
+        "name_en": "AUSPEX",
+        "name_zh": "占卜仪",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/equipment/faction/3"
+      },
+      "text_en": "Once per turning point, when a friendly ANGEL OF DEATH operative performs the Shoot action and you’re selecting a valid target, you can use this rule. If you do, until the end of the activation / counteraction, enemy operatives within 8\" of that friendly operative cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 8
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "AUSPEX",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T2",
+      "duration": "activation",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选有效目标时使用，持续到该激活／反制结束",
+      "notes": "效果期间 8 寸内所有敌方特工都不能被遮挡（不止本次射击的目标）。"
+    },
+    {
+      "id": "angel-of-death:grenadier",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Grenadier",
+        "name_zh": "掷弹兵",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/3/abilities/0"
+      },
+      "text_en": "This operative can use frag and krak grenade s (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "angel-of-death:3"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "grenade"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "universal"
+      },
+      "when": [],
+      "effect": {
+        "hit_improve": 1
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "用手雷执行射击动作时",
+      "notes": "手雷本体来自通用装备（universal.json 范围，另册登记）；爆炸／溅射不建模；不占通用装备的限次。"
+    },
+    {
+      "id": "angel-of-death:optics",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation, whenever it’s shooting, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "angel-of-death:8"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "狙击手（Eliminator Sniper）是否已执行 OPTICS（效果持续到其下次激活开始）？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（效果持续到下次激活开始）"
+      },
+      "timing": "执行该独特动作后至本特工下次激活开始",
+      "notes": "不能在敌方控制范围内执行；效果期间该特工的所有射击都不吃遮挡。"
+    },
+    {
+      "id": "angel-of-death:purity-seals",
+      "source": {
+        "type": "equipment",
+        "name_en": "PURITY SEALS",
+        "name_zh": "纯洁印章",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly ANGEL OF DEATH operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "PURITY SEALS",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰后",
+      "notes": "掷出两颗以上失败时弃一颗、另一颗留为普成；近战／反击部分不建模。"
+    },
+    {
+      "id": "angel-of-death:chapter-tactic-stealthy",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Chapter Tactics: STEALTHY",
+        "name_zh": "战团战术：隐秘",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+      },
+      "text_en": "4. STEALTHY Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "effect": {
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "choice": {
+        "group": "chapter_tactic",
+        "name": "STEALTHY",
+        "prompt": "是否选派了隐秘战团战术？"
+      },
+      "tier": "T1",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时可留掩体豁免时",
+      "notes": "不与制高点地形带来的掩体豁免改善叠加（原文载明）；仅当选派了隐秘战团战术时适用；迷彩斗篷自带隐秘见 angel-of-death:camo-cloak。程序护栏：掩体豁免被剥光（如被饱和）或不在掩体时，本改善不生效。"
+    },
+    {
+      "id": "angel-of-death:camo-cloak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Camo Cloak",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/8/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative, ignore the Saturate weapon rule. This operative has the Stealthy CHAPTER TACTIC. If you selected that CHAPTER TACTIC, you can do both of its options (i.e. retain two cover saves – one normal and one critical success).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "angel-of-death:8"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_in_cover",
+              "v": true
+            },
+            {
+              "k": "flag",
+              "name": "stealthy_tactic_selected",
+              "prompt": "该特工是否在迷彩斗篷之外还被选派了隐秘（STEALTHY）战团战术？"
+            }
+          ],
+          "effect": {
+            "ignore_saturate": true,
+            "cover_save_add": 1,
+            "cover_save_crit": true
+          },
+          "note": "另选派了隐秘：两项同用＝一普成一暴成两个掩体豁免"
+        },
+        {
+          "when": [
+            {
+              "k": "target_in_cover",
+              "v": true
+            }
+          ],
+          "effect": {
+            "ignore_saturate": true,
+            "cover_improve_choice": "crit_or_extra"
+          },
+          "note": "迷彩斗篷自带隐秘战团战术（在掩体中）：多留一个掩体豁免或留成暴成（二选一）"
+        }
+      ],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "原文只无视饱和，词表键 ignore_saturate（掩体豁免照留）正好表达。掩体豁免改善同样受程序护栏约束（掩体豁免被剥光或不在掩体时不生效）。"
+    },
+    {
+      "id": "angel-of-death:iron-halo",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Iron Halo",
+        "name_zh": "钢铁光环",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "angel-of-death:0"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "amount 99 表示整颗普伤忽略；scope first＝每条射击序列至多一次，跨双射的每场一次簿记由调用方处理。"
+    },
+    {
+      "id": "angel-of-death:transhuman-physiology",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "TRANSHUMAN PHYSIOLOGY",
+        "name_zh": "超人体格",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly ANGEL OF DEATH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_promote_crit": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰步骤",
+      "notes": "词表 def_promote_crit 正好表达：把一颗防御普成留成暴成。"
+    },
+    {
+      "id": "angel-of-death:chapter-tactic-hardy",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Chapter Tactics: HARDY",
+        "name_zh": "战团战术：坚韧",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/faction_rules/0"
+      },
+      "text_en": "6. HARDY Whenever an operative is shooting this operative, defence dice results of 5+ are critical successes.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_crit_threshold": 5
+      },
+      "choice": {
+        "group": "chapter_tactic",
+        "name": "HARDY",
+        "prompt": "是否选派了坚韧战团战术？"
+      },
+      "tier": "T0",
+      "duration": "battle",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击掷防御骰时",
+      "notes": "防御骰 5+ 即暴成＝防御骰暴击门槛降至 5；仅当选派了坚韧战团战术时适用。"
+    },
+    {
+      "id": "angel-of-death:indomitus",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "INDOMITUS",
+        "name_zh": "不屈不挠",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever an operative is shooting a friendly ANGEL OF DEATH operative, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "def_salvage_fail_on_two_fails": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰后",
+      "notes": "守方版回收失败（掷出两颗以上失败的防御骰时弃一颗、另一颗留为普成）；攻方同款机制见 angel-of-death:purity-seals。"
+    },
+    {
+      "id": "angel-of-death:and-they-shall-know-no-fear",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AND THEY SHALL KNOW NO FEAR",
+        "name_zh": "他们无所畏惧",
+        "anchor": "kt_data/site/teams/angel-of-death.json#/ploys/strategy/1"
+      },
+      "text_en": "You can ignore any changes to the stats of friendly ANGEL OF DEATH operatives from being injured (including their weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动，持续整转折点",
+      "notes": "重创（injured）期间射击按未受伤属性计算（含武器命中值）；引擎键 ignore_injured 直接处理。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Chapter Tactics: AGGRESSIVE",
+      "why": "近战武器获撕裂（对刀不验收）。"
+    },
+    {
+      "name_en": "Chapter Tactics: DUELLER",
+      "why": "近战格挡规则（对刀不验收）。"
+    },
+    {
+      "name_en": "Chapter Tactics: RESOLUTE",
+      "why": "忽略 APL 变化并免疫震荡；震荡在射击序列本就无效。"
+    },
+    {
+      "name_en": "Chapter Tactics: MOBILE",
+      "why": "后撤省 1AP 与控制范围内冲锋，均属移动。"
+    },
+    {
+      "name_en": "Astartes",
+      "why": "只含反应条款；双射条款已入 shoot_count。反应射击不属本表口径。"
+    },
+    {
+      "name_en": "Heroic Leader",
+      "why": "计谋减费（0CP）与免费战斗条令，费用经济不在序列数值。"
+    },
+    {
+      "name_en": "Doctrine Warfare",
+      "why": "特定战斗条令 0CP，费用经济。"
+    },
+    {
+      "name_en": "Chapter Veteran",
+      "why": "选人阶段为该军士额外选一项战团战术，间接影响射击数值但不在序列内。"
+    },
+    {
+      "name_en": "ADAPTIVE TACTICS",
+      "why": "更换副战团战术（选派规则）。"
+    },
+    {
+      "name_en": "ADJUST DOCTRINE",
+      "why": "只更改已选战斗条令；条令效果见 angel-of-death:combat-doctrine。"
+    },
+    {
+      "name_en": "CHAPTER RELIQUARIES",
+      "why": "复仇之怒 0CP，费用经济。"
+    },
+    {
+      "name_en": "TILTING SHIELDS",
+      "why": "只在近战／反击时禁止对方把小于 6 的结果留成暴成（对刀不验收）。"
+    },
+    {
+      "name_en": "SHOCK ASSAULT",
+      "why": "冲锋后近战获震荡且首击加 1 伤（对刀不验收）。"
+    },
+    {
+      "name_en": "WRATH OF VENGEANCE",
+      "why": "反应期间免费追加一项 1AP 行动。"
+    }
+  ]
+}

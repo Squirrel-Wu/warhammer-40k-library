@@ -1,0 +1,776 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "kasrkin",
+  "shoot_count": {
+    "n": 2,
+    "applies": {
+      "operative": null,
+      "keywords_any": null,
+      "weapon_kind": "any",
+      "weapon_name_any": null,
+      "weapon_rule_any": null
+    },
+    "text_en": "Each friendly KASRKIN operative that doesn’t perform an action in which it moves during its activation can perform two Shoot actions (excluding Guard) during that activation, but a bolt pistol, hot-shot lasgun or hot-shot laspistol must be selected for both of those actions.",
+    "anchor": "kt_data/site/teams/kasrkin.json#/faction_rules/1",
+    "note": "两次射击都必须选爆矢手枪、高能激光枪或高能激光手枪（不含戒备）。",
+    "when": [
+      {
+        "k": "flag",
+        "name": "did_not_move",
+        "prompt": "该特工本次激活是否没有执行过移动动作？"
+      }
+    ],
+    "weapon_applies": {
+      "weapon_kind": "any",
+      "weapon_name_any": [
+        "bolt pistol",
+        "hot-shot lasgun",
+        "hot-shot laspistol"
+      ],
+      "weapon_name_none": null,
+      "weapon_rule_any": null,
+      "weapon_source": null
+    }
+  },
+  "entries": [
+    {
+      "id": "kasrkin:auspex-scan-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "占卜仪扫描",
+        "anchor": "kt_data/site/teams/kasrkin.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever an enemy operative is within 8\" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that’s being scanned, that enemy operative cannot be obscured This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "kasrkin:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "侦察兵执行占卜仪扫描独特行动时",
+      "notes": "独特行动默认1AP；扫描使8寸内敌人处于被扫描，直到侦察兵下次激活开始或其失能为止。"
+    },
+    {
+      "id": "kasrkin:auspex-scan-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "占卜仪扫描",
+        "anchor": "kt_data/site/teams/kasrkin.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever an enemy operative is within 8\" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that’s being scanned, that enemy operative cannot be obscured This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "scanned",
+          "prompt": "目标是否正被扫描？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "setup": "kasrkin:auspex-scan-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "己方特工射击被扫描的目标时",
+      "notes": "扫描须目标在侦察兵8寸内。原文在obscured与This operative之间无句号，照数据集逐字保留。"
+    },
+    {
+      "id": "kasrkin:light-em-up",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Skill at Arms — Light ’Em Up",
+        "name_zh": "熟练技巧：开火射击",
+        "anchor": "kt_data/site/teams/kasrkin.json#/faction_rules/0"
+      },
+      "text_en": "Light ’Em Up Establishing overlapping fields of fire as they advance, the Kasrkin react to any enemy movement with a lethal volley of fire. Friendly KASRKIN operatives’ ranged weapons have the Severe weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选择该熟练技巧后的射击时",
+      "notes": "用熟练技巧（战略诡计）选择，持续到下一战略阶段就绪步骤；战术指挥与精锐领袖可另授一项。严酷＝无暴成时1颗普成升暴。"
+    },
+    {
+      "id": "kasrkin:ice-in-your-veins",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Skill at Arms — Ice In Your Veins",
+        "name_zh": "熟练技巧：血脉如冰",
+        "anchor": "kt_data/site/teams/kasrkin.json#/faction_rules/0"
+      },
+      "text_en": "Ice In Your Veins All Cadians are subjected to a lifetime of war. Those chosen to join the ranks of the elite Kasrkin are amongst the hardiest. Whenever a friendly KASRKIN operative is fighting or retaliating, or an operative is shooting it, the first time an attack dice inflicts Normal Dmg of 3 or more on this operative during that sequence, that dice inflicts 1 less damage on it.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "近战与反击分支不建模。引擎按武器面板普伤≥3判定触发、每条射击序列只减一次，与原文该序列首次一致；若伤害被加成到3以上，引擎口径不触发，取面板口径。"
+    },
+    {
+      "id": "kasrkin:elimination-pattern",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ELIMINATION PATTERN",
+        "name_zh": "灭敌弹幕",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly KASRKIN operative is shooting with a hot-shot weapon against an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER), that weapon has the Piercing Crits 1 weapon rule, or Piercing 1 instead if it’s a hot-shot volley gun.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "hot-shot lasgun",
+          "hot-shot laspistol",
+          "hot-shot marksman rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_token",
+              "name": "scanned",
+              "prompt": "目标是否正被扫描？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "piercing_crits",
+                "x": 1
+              }
+            ]
+          },
+          "note": "目标正被扫描"
+        },
+        {
+          "when": [
+            {
+              "k": "target_cannot_retain_cover_save"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "piercing_crits",
+                "x": 1
+              }
+            ]
+          },
+          "note": "目标不能保留任何掩体豁免"
+        }
+      ],
+      "setup": "kasrkin:auspex-scan-setup",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "两条件为或，用互斥变体表达，都不成立则无效果。过热型高能齐射枪改为穿刺1，另立一条（kasrkin:elimination-pattern-volley）。被扫描分支需侦察兵先执行占卜仪扫描。"
+    },
+    {
+      "id": "kasrkin:elimination-pattern-volley",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ELIMINATION PATTERN",
+        "name_zh": "灭敌弹幕",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever a friendly KASRKIN operative is shooting with a hot-shot weapon against an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER), that weapon has the Piercing Crits 1 weapon rule, or Piercing 1 instead if it’s a hot-shot volley gun.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "hot-shot volley gun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_token",
+              "name": "scanned",
+              "prompt": "目标是否正被扫描？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "piercing",
+                "x": 1
+              }
+            ]
+          },
+          "note": "目标正被扫描"
+        },
+        {
+          "when": [
+            {
+              "k": "target_cannot_retain_cover_save"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "piercing",
+                "x": 1
+              }
+            ]
+          },
+          "note": "目标不能保留任何掩体豁免"
+        }
+      ],
+      "setup": "kasrkin:auspex-scan-setup",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "齐射枪分支原文为Piercing 1 instead；两条件为或，都不成立则无效果。"
+    },
+    {
+      "id": "kasrkin:engage-from-cover",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "ENGAGE FROM COVER",
+        "name_zh": "利用掩体",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly KASRKIN operative that’s in cover, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_in_cover",
+          "v": true
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "被射的卡舍津须在掩体中。"
+    },
+    {
+      "id": "kasrkin:clearance-sweep",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "CLEARANCE SWEEP",
+        "name_zh": "肃清扫荡",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/strategy/2"
+      },
+      "text_en": "Place your Clearance Sweep marker in the killzone. Whenever a friendly KASRKIN operative within 5\" horizontally of that marker is shooting an operative also within 5\" horizontally of that marker, that friendly operative’s weapons have the Ceaseless weapon rule. In the Ready step of the next Strategy phase, remove that marker.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "clearance_sweep_zone",
+          "prompt": "射手与目标是否都位于肃清扫荡标记的水平5寸内？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "标记放置后持续到下一战略阶段就绪步骤移除。不懈＝重投失败面中计数最大那一面的全部骰。"
+    },
+    {
+      "id": "kasrkin:seize-the-initiative",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "SEIZE THE INITIATIVE",
+        "name_zh": "把握先机",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy at the start of the Firefight phase. One friendly KASRKIN operative can immediately perform a 1AP action for free, but it cannot move during that action. You cannot use this ploy if you’re the player with initiative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "交战阶段开始时",
+      "notes": "免费1AP行动可选射击（该行动期间不能移动），等于在迅速开火的双射之外追加一次射击；词表无额外射击次数键，射击次数不建模。需无先手权才可用。"
+    },
+    {
+      "id": "kasrkin:neutralise-target",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "NEUTRALISE TARGET",
+        "name_zh": "消灭目标",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly KASRKIN operative, if it’s shooting an operative that either cannot retain any cover saves or is being scanned (see RECON-TROOPER). You can re-roll any of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_token",
+              "name": "scanned",
+              "prompt": "目标是否正被扫描？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "目标正被扫描"
+        },
+        {
+          "when": [
+            {
+              "k": "target_cannot_retain_cover_save"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "目标不能保留任何掩体豁免"
+        }
+      ],
+      "setup": "kasrkin:auspex-scan-setup",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "重掷任意攻击骰＝无情。两条件为或，都不成立则无效果；被扫描分支需侦察兵先执行占卜仪扫描。"
+    },
+    {
+      "id": "kasrkin:cover-retreat",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "COVER RETREAT",
+        "name_zh": "掩护撤退",
+        "anchor": "kt_data/site/teams/kasrkin.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when a friendly KASRKIN operative performs the Fall Back action while visible to and within 6\" of another friendly KASRKIN operative that’s not within control range of enemy operatives. After that friendly operative has finished moving, but before that Fall Back action ends, that other friendly operative can immediately perform a free Shoot action (you can change its order to Engage to do so).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "队友执行撤退行动移动完成后",
+      "notes": "另一名卡舍津立即免费执行一次射击行动（可改其命令为交战）；词表无额外射击次数键，且改命令不建模。"
+    },
+    {
+      "id": "kasrkin:foregrip",
+      "source": {
+        "type": "equipment",
+        "name_en": "FOREGRIP",
+        "name_zh": "前握把",
+        "anchor": "kt_data/site/teams/kasrkin.json#/equipment/faction/0"
+      },
+      "text_en": "Whenever a friendly KASRKIN operative is shooting an operative within 3\" of it, ranged weapons on its datacard (excluding weapons that include ‘pistol’ in their name, e.g. hot-shot laspistol, all profiles of a plasma pistol, etc.) have the Accurate 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "hot-shot lasgun",
+          "flamer",
+          "grenade launcher",
+          "hot-shot volley gun",
+          "meltagun",
+          "plasma gun",
+          "hot-shot marksman rifle"
+        ],
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 3
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "名称含pistol的武器除外，故显式列出数据卡上全部非手枪远程武器名。精准1＝最多1颗攻骰不掷直留普成。",
+      "choice": {
+        "group": "equipment",
+        "name": "foregrip",
+        "prompt": "是否选派了〈前握把〉？"
+      }
+    },
+    {
+      "id": "kasrkin:relics-of-cadia",
+      "source": {
+        "type": "equipment",
+        "name_en": "RELICS OF CADIA",
+        "name_zh": "卡迪亚圣物",
+        "anchor": "kt_data/site/teams/kasrkin.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly KASRKIN operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "触发条件（掷出两个或更多失败）与效果键逐字对应：弃1个失败、另1个失败按普通成功保留。近战与反击分支不建模。",
+      "choice": {
+        "group": "equipment",
+        "name": "relics-of-cadia",
+        "prompt": "是否选派了〈卡迪亚圣物〉？"
+      }
+    },
+    {
+      "id": "kasrkin:long-range-scope",
+      "source": {
+        "type": "equipment",
+        "name_en": "LONG-RANGE SCOPE",
+        "name_zh": "长距离瞄具",
+        "anchor": "kt_data/site/teams/kasrkin.json#/equipment/faction/2"
+      },
+      "text_en": "Whenever a friendly KASRKIN operative is shooting an operative more than 6\" from it, that friendly operative’s hot-shot weapons have the Saturate weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "hot-shot"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "原文为超过6寸（more than 6），range_gt 严格大于，与原文精确对应。数据集中文把Saturate译作集中，术语硬规范为饱和。",
+      "choice": {
+        "group": "equipment",
+        "name": "long-range-scope",
+        "prompt": "是否选派了〈长距离瞄具〉？"
+      }
+    },
+    {
+      "id": "kasrkin:blast-padding",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Blast Padding",
+        "name_zh": "防爆内衬",
+        "anchor": "kt_data/site/teams/kasrkin.json#/operatives/2/abilities/2"
+      },
+      "text_en": "Whenever an operative is shooting this operative with a weapon that has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice. In addition, this operative isn’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "kasrkin:2"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_blast_torrent",
+          "prompt": "攻方武器是否具有爆炸或洪流武器规则（扫射配置除外）？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被爆炸或洪流武器射击掷防御骰后",
+      "notes": "守方条目不能按攻方武器过滤（词表限制），用custom谓词表达。另一句不受带距离的毁灭X影响（除非自己是该序列的主目标）属溅射型毁灭，只列不算。"
+    },
+    {
+      "id": "kasrkin:camo-cloak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Camo Cloak",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/site/teams/kasrkin.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "kasrkin:5"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true,
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "ignore_saturate 对应首句 Ignore the Saturate weapon rule；与制高点的掩体豁免改善不叠加。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Skill at Arms — Strike Fast",
+      "why": "只给重新部署行动的移动距离加1寸（移动层）"
+    },
+    {
+      "name_en": "Skill at Arms — For Cadia!",
+      "why": "只加近战攻击与近战伤害"
+    },
+    {
+      "name_en": "TACTICAL COMMAND",
+      "why": "只授予额外一项熟练技巧（选择层），本身不改射击数值"
+    },
+    {
+      "name_en": "Veteran Leadership",
+      "why": "只授予额外一项熟练技巧（选择层）"
+    },
+    {
+      "name_en": "Reconnoitre Killzone",
+      "why": "只把Relocate战略计谋降为0CP（费用修正）"
+    },
+    {
+      "name_en": "Relocate",
+      "why": "只给免费冲刺行动（移动层）；注意冲刺会失去迅速开火的双射资格"
+    },
+    {
+      "name_en": "GIVE NO GROUND",
+      "why": "只改标识控制判定"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "免死保1血并给免费冲刺，不改射击骰与伤害数值"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "只回血"
+    },
+    {
+      "name_en": "Melta Mine",
+      "why": "只放置与搬运热熔地雷标记"
+    },
+    {
+      "name_en": "Proximity Mine",
+      "why": "地雷触发2D6+3伤，非射击动作序列"
+    },
+    {
+      "name_en": "Combat Daggers",
+      "why": "只加一把近战武器"
+    },
+    {
+      "name_en": "Adaptive Equipment",
+      "why": "烟雾/震荡手雷行动走通用装备层（kt_buffs/universal.json）"
+    },
+    {
+      "name_en": "BATTLE COMMS",
+      "why": "只加APL"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "限定次数（本场第一次射击动作才能用该武器），引擎不建模使用次数"
+    }
+  ]
+}

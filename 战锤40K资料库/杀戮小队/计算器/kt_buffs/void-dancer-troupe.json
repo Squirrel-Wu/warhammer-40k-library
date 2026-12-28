@@ -1,0 +1,444 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "void-dancer-troupe",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": null
+  },
+  "entries": [
+    {
+      "id": "void-dancer-troupe:melodrama-accolade",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Saedath",
+        "name_zh": "剧目",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/faction_rules/0"
+      },
+      "text_en": "Melodrama Performance: The operative incapacitates an enemy operative while shooting. Accolade: The operative’s ranged weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "melodrama_accolade",
+          "prompt": "该特工当前是否拥有情节剧寓言的嘉奖规则（其远程武器因此具有均衡）？"
+        }
+      ],
+      "effect": {
+        "add_rules": ["balanced"]
+      },
+      "duration": "battle",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每转折点各一次（战略诡计授予一次＋核心角色完成表演一次）"
+      },
+      "timing": "执行射击动作时",
+      "notes": "取 Saedath 原文中情节剧（Melodrama）表演/嘉奖两句登记；寓言每场选定一次（第一转折点战略诡计），拥有核心角色者自动拥有嘉奖，嘉奖也可授予未担任核心角色的特工（后续每转折点战略诡计改授一次＋核心角色完成表演后再授一次）。寓言选史诗（Epic）时嘉奖是近战武器均衡，不在本表；改变寓言见条目 lead-the-performance。"
+    },
+    {
+      "id": "void-dancer-troupe:lead-the-performance",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Lead the Performance",
+        "name_zh": "领衔主演",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/operatives/0/abilities/0"
+      },
+
+      "text_en": "Once per battle STRATEGIC GAMBIT. If this operative is in the killzone, change the ALLEGORY you selected for your kill team. Note that the ACCOLADE rule friendly operatives have will also change.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["void-dancer-troupe:0"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "duration": "battle",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（战略诡计）"
+      },
+      "timing": "战略诡计步骤",
+      "notes": "前置条目：本身不改射击数值；把寓言改为情节剧可让 melodrama-accolade 生效（改为史诗则失效）。原文写明 Once per battle，故限次为每场一次而非通用诡计的每转折点一次。"
+    },
+    {
+      "id": "void-dancer-troupe:humbling-cruelty-grant",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Humbling Cruelty",
+        "name_zh": "* 残忍贬低",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/operatives/1/abilities/0"
+      },
+      "text_en": "If the target of this weapon isn’t incapacitated but any of your attack dice inflict damage, the target gains one of your Humbling Cruelty tokens (if it doesn’t already have one).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["void-dancer-troupe:1"],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["shrieker cannon"],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（目标尚无该指示物时）"
+      },
+      "timing": "射击序列中攻击骰造成伤害时",
+      "notes": "本条取原文授予指示物的一句登记；指示物授予条目（供 humbling-cruelty-debuff 前置）；尖啸者加农炮（集中/扫射）两个型号都带此规则；指示物在敌方特工下次激活结束时移除。"
+    },
+    {
+      "id": "void-dancer-troupe:humbling-cruelty-debuff",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Humbling Cruelty",
+        "name_zh": "* 残忍贬低",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative has one of your Humbling Cruelty tokens, subtract 2\" from its Move stat and worsen the Hit stat of its weapons by 1. This isn’t cumulative with being injured.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_has_humbling_cruelty",
+          "prompt": "射击我方特工的这名敌方特工身上是否有残忍贬低指示物？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "setup": "void-dancer-troupe:humbling-cruelty-grant",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（指示物存续期间）"
+      },
+      "timing": "被该敌方特工射击时",
+      "notes": "本条取原文减益的一句登记；命中属性恶化1按 attacker_hit_worsen 计算；移动-2\"不建模；命中恶化不与受创叠加（引擎的受创修正独立处理，程序需取其一、不叠乘）。"
+    },
+    {
+      "id": "void-dancer-troupe:luck-of-the-laughing-god",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Luck of the Laughing God",
+        "name_zh": "笑神好运",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/operatives/2/abilities/0"
+      },
+      "text_en": "Once per turning point, you can use this rule. If you do, you can use a firefight ploy for 0CP if this is the specified VOID-DANCER TROUPE operative (including Command Re-roll if the attack or defence dice was rolled for this operative). You cannot select the same firefight ploy for this rule more than once per battle.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": ["void-dancer-troupe:2"],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次；每场每项交火计谋限用一次"
+      },
+      "timing": "使用交火计谋（含指挥重掷）时",
+      "notes": "只把交火计谋/指挥重掷的费用改为0CP，不改骰数；攻击骰与防御骰均适用，此处按攻方登记，守方用法同。"
+    },
+    {
+      "id": "void-dancer-troupe:prismatic-blur",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PRISMATIC BLUR",
+        "name_zh": "棱镜模糊",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly VOID-DANCER TROUPE operative that performed an action in which it moved during this turning point, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "moved_this_turning_point",
+          "prompt": "被射击的特工是否在本转折点内执行过一项包含移动的行动？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "duration": "turning_point",
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击、结算防御骰时",
+      "notes": "每次被射击都可触发（计谋本身每转折点限用一次）。"
+    },
+    {
+      "id": "void-dancer-troupe:elusive-target",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "ELUSIVE TARGET",
+        "name_zh": "灵活目标",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy during a friendly VOID-DANCER TROUPE operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "conceal_order"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "attacker_not_within_2",
+          "prompt": "射手距该特工是否超过2寸？（2寸以内本规则不适用）"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "敌方选择可选目标时（自使用起至其下次激活开始）",
+      "notes": "优先于索敌、制高点等一切规则，唯2寸内例外；只改可选目标合法性，不改骰数。"
+    },
+    {
+      "id": "void-dancer-troupe:domino-field",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "DOMINO FIELD",
+        "name_zh": "多米诺力场",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly VOID-DANCER TROUPE operative, during the Resolve Defence Dice step. You can allocate one of your rolled successful dice to block all of your opponent’s attack dice with matching results (e.g. one of your successful defence dice results of 5 can be used to block all successful attack dice results of 5).",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击、结算防御骰步骤",
+      "notes": "一颗成功防御骰按点数格挡对方所有同点成功攻击骰：词表无此键，只列不算（引擎按逐骰分配建模）。"
+    },
+    {
+      "id": "void-dancer-troupe:harlequins-panoply-pierce",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Harlequin’s Panoply",
+        "name_zh": "盛装丑角",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/faction_rules/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly VOID-DANCER TROUPE operative, and no attack dice are retained as critical successes, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_no_crits_retained",
+          "prompt": "攻方本次序列是否没有保留任何暴击成功？（例如目标被遮挡时暴击成功会先被视为普通成功）"
+        }
+      ],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "duration": "battle",
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击、攻方保留攻击骰时",
+      "notes": "本条取盛装丑角原文中穿刺恶化的一句登记；对方穿刺与穿暴各减1（最低0）：穿刺1因此归零，穿刺2降为穿刺1；无穿刺的武器不受影响，触发条件为攻方没有保留任何暴击成功（例如目标被遮挡时）。"
+    },
+    {
+      "id": "void-dancer-troupe:wraithbone-talisman",
+      "source": {
+        "type": "equipment",
+        "name_en": "WRAITHBONE TALISMAN",
+        "name_zh": "灵骨护符",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly VOID-DANCER TROUPE operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "wraithbone-talisman",
+        "prompt": "是否选派了〈灵骨护符〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作掷攻击骰后",
+      "notes": "弃一颗失败、把另一颗失败保留为普通成功（需至少2颗失败）；原文也覆盖近战/反击，本条只算射击，近战半不建模。"
+    },
+    {
+      "id": "void-dancer-troupe:shrieker-toxin-rounds",
+      "source": {
+        "type": "equipment",
+        "name_en": "SHRIEKER TOXIN ROUNDS",
+        "name_zh": "尖啸者毒素弹",
+        "anchor": "kt_data/site/teams/void-dancer-troupe.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly VOID-DANCER TROUPE operative is performing the Shoot action and you select a shuriken pistol or shrieker cannon (focused), you can use this rule. If you do, until the end of that action, that weapon has the Devastating 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": ["shuriken pistol", "shrieker cannon (focused)"],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "devastating",
+            "x": 1
+          }
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "shrieker-toxin-rounds",
+        "prompt": "是否选派了〈尖啸者毒素弹〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": null
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Saedath (Epic Accolade)",
+      "why": "史诗嘉奖只给近战武器均衡，近战对刀不建效果"
+    },
+    {
+      "name_en": "Harlequin’s Panoply（攀爬与控制范围移动两条）",
+      "why": "只影响攀爬垂直距离与在敌方接触范围内移动，不改射击序列"
+    },
+    {
+      "name_en": "DARTING SALVO",
+      "why": "只把射击插进重新部署行动的时点（站位与时机），不改变单次序列的骰数与次数"
+    },
+    {
+      "name_en": "RISING CRESCENDO",
+      "why": "只调整冲锋与冲刺的先后关系，属移动规则"
+    },
+    {
+      "name_en": "CEGORACH’S JEST",
+      "why": "只作用于近战/反击的出击与格挡，近战对刀不建效果"
+    },
+    {
+      "name_en": "MURDEROUS ENTRANCE",
+      "why": "近战出击结算，近战对刀不建效果"
+    },
+    {
+      "name_en": "THE CURTAIN FALLS",
+      "why": "近战命中后免费撤退并结束序列，近战对刀不建效果"
+    },
+    {
+      "name_en": "FOG OF DREAMS",
+      "why": "延迟敌方激活，不改射击序列"
+    },
+    {
+      "name_en": "MIRROR OF MINDS",
+      "why": "独特动作按配对骰造伤，不是射击动作，在射击序列之外"
+    },
+    {
+      "name_en": "DEATH MASK",
+      "why": "悲剧计数换CP，不改射击序列"
+    },
+    {
+      "name_en": "UNDERSTUDY’S MASK",
+      "why": "只在核心角色失能后把核心角色换给另一名特工（嘉奖归属），不改序列数值；嘉奖本身已单列"
+    }
+  ]
+}

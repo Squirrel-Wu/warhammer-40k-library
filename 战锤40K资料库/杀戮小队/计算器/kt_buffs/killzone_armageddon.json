@@ -1,0 +1,104 @@
+{
+  "schema_version": "kt-buff/1",
+  "scope": "killzone",
+  "entries": [
+    {
+      "id": "killzone-armageddon:garrison-cover",
+      "source": {
+        "type": "killzone",
+        "name_en": "Garrisoning a Bunker",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:708"
+      },
+      "text_en": "Whenever an operative is shooting a friendly operative that’s garrisoning a bunker, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [{"k": "flag", "name": "garrisoning_bunker", "prompt": "被射击的特工是否正在驻防碉堡？"}],
+      "effect": {"cover_improve_choice": "crit_or_extra"},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "被射击时",
+      "notes": "与制高点的掩体豁免改善不叠加（原文明示；由程序取优）。"
+    },
+    {
+      "id": "killzone-armageddon:searchlight-shooter",
+      "source": {
+        "type": "killzone",
+        "name_en": "Searchlight",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:692"
+      },
+      "text_en": "Whenever an operative has the Searchlight rule, instead of determining visibility to or from that operative, you can do so to or from the searchlight ( G ). Additionally, it cannot be obscured, and other operatives cannot be obscured for it.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "ranged", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [
+        {"k": "flag", "name": "has_searchlight", "prompt": "射手是否拥有探照灯（哈米吉多顿：底座接触碉堡强化壁垒内侧即拥有）？"}
+      ],
+      "effect": {"ignore_obscured": true},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "判定目标是否被遮挡时",
+      "notes": "攻方条目：我方射手有探照灯时，其他特工不会因遮挡影响其射击（other operatives cannot be obscured for it）。探照灯的获得条件（底座接触强化壁垒内侧即拥有；底座大于 32mm 的特工不能这样摆放，但若其底座能同时接触壁垒最低处的两个 D 部位，且该壁垒尚无其他特工拥有探照灯，则该特工拥有探照灯，killzones 686 行）属摆放几何，归场景层。视线可改从探照灯点位（G）判定属几何，不建模。守方版见 killzone-armageddon:searchlight-target。"
+    },
+    {
+      "id": "killzone-armageddon:searchlight-target",
+      "source": {
+        "type": "killzone",
+        "name_en": "Searchlight",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:692"
+      },
+      "text_en": "Whenever an operative has the Searchlight rule, instead of determining visibility to or from that operative, you can do so to or from the searchlight ( G ). Additionally, it cannot be obscured, and other operatives cannot be obscured for it.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [
+        {"k": "flag", "name": "has_searchlight", "prompt": "被射击特工是否拥有探照灯？"}
+      ],
+      "effect": {"cannot_be_obscured": true},
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "被射击时",
+      "notes": "守方条目：我方特工有探照灯时它不能被遮挡（it cannot be obscured），敌方射击它不按遮挡弃骰、暴成照常保留。探照灯获得条件与视线改判几何同攻方版注，场景层处理。"
+    },
+    {
+      "id": "killzone-armageddon:garrison-upper-invisible",
+      "source": {
+        "type": "killzone",
+        "name_en": "Garrisoning a Bunker — Operatives Inside",
+        "name_zh": null,
+        "anchor": "下载PDF_2026-12/_core/killzones_wahapedia_2026-12-25.txt:706"
+      },
+      "text_en": "An operative garrisoning a bunker isn’t visible to or within control range of an operative on that bunker’s upper level (or vice versa).",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {"operative": null, "keywords_any": null, "weapon_kind": "any", "weapon_name_any": null, "weapon_rule_any": null},
+      "when": [
+        {"k": "flag", "name": "target_garrisoning_bunker", "prompt": "目标是否正在驻防碉堡？"},
+        {"k": "flag", "name": "shooter_on_bunker_upper", "prompt": "射手是否在该碉堡的上层？"}
+      ],
+      "tier": "T1",
+      "cost": {"cp": 0, "ap": 0, "limit": "不限"},
+      "timing": "选择有效目标时",
+      "notes": "驻防碉堡的特工与该碉堡上层的特工互相不可见、也互不在控制范围内，即互不为有效目标。本条 when 只表达一个方向（目标驻防、射手在上层）；反方向（我方在上层被驻防特工射击）用镜像开关：target_on_bunker_upper ＋ shooter_garrisoning_bunker，判定结论相同（不可见即不可选）。驻防特工的视线可改由所分配窗口的开放区判定、阻碍仍按底座算，属几何，场景层处理（见 not_for_shooting）。"
+    }
+  ],
+  "not_for_shooting": [
+    {"name_en": "Garrisoning a Bunker — Entering / Exiting", "why": "驻防的进入、退出与换窗都发生在移动类行动中，只影响部署与移动"},
+    {"name_en": "Operatives Inside — no moving while garrisoning", "why": "驻防期间不能移动（或用替代移动规则如 FLY），只约束移动"},
+    {"name_en": "Garrisoning a Bunker — visibility via assigned window", "why": "视线可改由所分配窗口的开放区判定、阻碍仍按底座（killzones 706 行）——几何判定，场景层处理"},
+    {"name_en": "Garrisoning a Bunker — distance via window alcove", "why": "与驻防特工的距离（含控制范围）可按更近的窗凹位量（killzones 706 行）——影响射程判定的测量规则，when/effect 词表无法表达，场景层处理"},
+    {"name_en": "Garrisoning a Bunker — retaliating through window", "why": "驻防特工还击且重型地形完全阻碍时守方先结算（killzones 710 行），属近战顺序"},
+    {"name_en": "Bunker Fight", "why": "跨碉堡口对战的近战独特行动（killzones 715-722 行），只影响近战"},
+    {"name_en": "Bunker — entry restrictions and setup exclusions", "why": "战斗中只能因驻防规则进入碉堡、大底座禁入；入口与窗凹位 2 寸内禁设装备地形与标识（killzones 688-689 行），属部署层"},
+    {"name_en": "Bunker — terrain types (blocking windows, heavy rampart)", "why": "窗口开放区为阻挡地形、强化壁垒为重型地形等地形声明（killzones 683-687 行），掩体与遮挡由场景按核心规则结算"},
+    {"name_en": "Bunker — upper level is Vantage", "why": "碉堡上层为制高点地形（killzones 680 行），制高点相关强化直接引用 core.json 的制高点条目"},
+    {"name_en": "Large ruin A — upper level height parity", "why": "大废墟上层在视线与阻碍上视为与碉堡上层同高（killzones 644 行）——几何判定"},
+    {"name_en": "Large ruin B — door", "why": "门为可穿越重型地形，判定控制范围视线时忽略门（killzones 647 行）——几何判定"},
+    {"name_en": "Large ruin C — Barred window", "why": "封锁地形：视线不可穿过，除非特工或所见对象水平距其 1 寸内（killzones 652 行）——几何判定"},
+    {"name_en": "Large ruin D / Small ruin — Blocking gaps", "why": "风扇与封窗缝隙为阻挡地形（killzones 655、662 行）——视线几何，场景层处理"},
+    {"name_en": "Light debris / Heavy wreck / Light wreck", "why": "地形类型声明（killzones 664-674 行），掩体与遮挡由场景按核心规则结算"}
+  ]
+}

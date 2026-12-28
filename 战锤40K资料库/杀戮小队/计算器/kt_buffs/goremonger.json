@@ -1,0 +1,494 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "goremonger",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "本队阵营规则无射击次数条款，默认每激活一次射击行动；渗入者（Inciter）经 DASH AND SPRAY 可射击两次，见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": [
+          "goremonger:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "dash_and_spray_performed",
+          "prompt": "渗入者（Inciter）本激活是否已执行 DASH AND SPRAY？"
+        }
+      ],
+      "text_en": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select dual autopistols (focused) for that Shoot action. This operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+      "anchor": "kt_data/site/teams/goremonger.json#/operatives/4/abilities/0",
+      "note": "第二次射击为该独特动作附带的免费射击，必须选 dual autopistols (focused)；动作还附带一次免费冲刺；不能有隐蔽命令或在敌方控制范围内执行，需 1AP。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "goremonger:gore-fuel",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "GORE-FUEL",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Decrease this operative’s GORE TANK. Until this operative uses any profile of its fleshskewer, all profiles of it have the Severe weapon rule. This operative cannot perform this action while within control range of an enemy operative, or if its GORE TANK is empty.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "goremonger:3"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "fleshskewer"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "gore_fuel_active",
+          "prompt": "本特工是否已执行 GORE-FUEL（此后尚未使用过血肉穿刺者的任一配置）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "severe"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（需降一级血污储罐；敌方控制范围内不能执行）"
+      },
+      "timing": "执行该独特动作后至首次使用血肉穿刺者",
+      "notes": "刺击（stab）近战档同样获得严酷，对刀部分不建模。"
+    },
+    {
+      "id": "goremonger:augmented-endurance",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AUGMENTED ENDURANCE",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly GOREMONGER operative, if that friendly operative’s GORE TANK is: Half, you can re-roll one of your defence dice. Full, you can re-roll any of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "gore_tank_level",
+          "min": 1,
+          "prompt": "该特工的储罐至少是半满吗？（空罐则本条不适用）"
+        }
+      ],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "gore_tank_level",
+              "min": 3
+            }
+          ],
+          "effect": {
+            "def_reroll": "fails"
+          },
+          "note": "储罐全满：重投任意防御骰（按重投全部失败防御骰处理，主会话已确认）"
+        },
+        {
+          "when": [
+            {
+              "k": "resource",
+              "name": "gore_tank_level",
+              "min": 2
+            }
+          ],
+          "effect": {
+            "def_reroll": "one"
+          },
+          "note": "储罐半满：重投一颗防御骰"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰后",
+      "notes": "资源约定 gore_tank_level：空＝1、半满＝2、全满＝3；条目问句排除空罐（空罐本计谋不适用，程序侧补 min 比较后以 min 数值为准）。"
+    },
+    {
+      "id": "goremonger:impending-apotheosis",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Impending Apotheosis",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "goremonger:0"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被一颗攻击骰打中结算普伤时",
+      "notes": "amount 99 表示整颗普伤忽略（引擎每颗减后下限 0）；scope first＝每条射击序列至多一次，跨两次射击行动的每场一次簿记由调用方处理。"
+    },
+    {
+      "id": "goremonger:brutish",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Brutish",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "goremonger:5"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_damage_as_normal": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "守方可选择，恒取（暴伤按普伤结算对守方不劣）；近战攻击同样适用，对刀部分不建模。"
+    },
+    {
+      "id": "goremonger:gory-totem",
+      "source": {
+        "type": "equipment",
+        "name_en": "GORY TOTEM",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/equipment/faction/0"
+      },
+      "text_en": "Before the battle, you can set up one of your Gory Totem markers wholly within your territory and more than 2\" from other markers (excluding your Bloody Cadaver marker). Whenever an enemy operative within 3\" of your Gory Totem marker is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "gory_totem_on_table",
+          "prompt": "血污图腾标记是否已在场（战前部署）？"
+        },
+        {
+          "k": "custom",
+          "name": "attacker_near_gory_totem",
+          "prompt": "射击的敌方特工是否在血污图腾标记 3 寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "GORY TOTEM",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方射击时（含近战反击，只登记射击）",
+      "notes": "图腾须战前部署在己方领土且距其他标识 2 寸以上。"
+    },
+    {
+      "id": "goremonger:chaos-sigil",
+      "source": {
+        "type": "equipment",
+        "name_en": "CHAOS SIGIL",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly GOREMONGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "CHAOS SIGIL",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击掷防御骰步骤开始时",
+      "ambiguity": true,
+      "notes": "两读：(a) 词表键按穿刺与穿暴各减 1（采用，主会话增补键时明示）；(b) 严格按原文只写『Piercing weapon rule』，则穿暴（Piercing Crits）不减。差异仅在对方武器带穿暴时。穿刺 1 因减 1 而失效（原文载明）。"
+    },
+    {
+      "id": "goremonger:wrist-chains",
+      "source": {
+        "type": "equipment",
+        "name_en": "WRIST CHAINS",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/equipment/faction/3"
+      },
+      "text_en": "Once per turning point, when a friendly GOREMONGER operative performs the Shoot action and you’re selecting a ranged weapon, you can use this rule. If you do, until the end of that action, the following melee weapons are treated as ranged weapons with the Range 2\" weapon rule: chainblade, chainglaive, great chainaxe (ignore its Brutal weapon rule), pickrippers. If that melee weapon has the Balanced or Relentless weapon rules as a result of the Enhanced Violence strategy ploy, it has those weapon rules while it is a ranged weapon.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": [
+          "chainblade",
+          "chainglaive",
+          "great chainaxe",
+          "pickrippers"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "WRIST CHAINS",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作选武器时",
+      "notes": "链锯刃、链锯长刀、链锯巨斧（忽略其残暴）、撕裂镐视作射程 2\" 的远程武器；数据集中这四件近战武器面板齐全，按 2 寸射程作远程射击数值上可算。维持只列不算，理由是本条属武器选择的合法性闸门：序列数值按所选武器面板计算，不需要效果键。若因强化残暴（ENHANCED VIOLENCE）带均衡或无情则随行（联动见 not_for_shooting）。"
+    },
+    {
+      "id": "goremonger:hunt-for-blood",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "HUNT FOR BLOOD",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/ploys/strategy/3"
+      },
+      "text_en": "Select one friendly GOREMONGER operative. If it has a Conceal order, change it to Engage. Then it can immediately perform a free Charge action, but cannot move more than 3\" during that action.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "战略阶段启动时",
+      "notes": "隐蔽改交战后本特工即可执行射击行动；免费冲锋不超过 3 寸属移动，不建模。"
+    },
+    {
+      "id": "goremonger:runes-of-khorne",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Runes of Khorne",
+        "name_zh": null,
+        "anchor": "kt_data/site/teams/goremonger.json#/faction_rules/0"
+      },
+      "text_en": "Khornate runes carved into the flesh of Goremongers give them an infernal resistance to ranged attacks.\nEach friendly GOREMONGER operative cannot lose more than 8 wounds per Shoot action.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_cap": 8
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击结算伤害时",
+      "notes": "每次射击行动至多失去 8 点伤势＝序列总伤上限；每次射击动作各自计 8（双射见 shoot_count_overrides）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Gore Tanks",
+      "why": "血污储罐（Gore Tank）升降经济，无射击数值。"
+    },
+    {
+      "name_en": "Khorne's Favour",
+      "why": "空罐时每激活一次升血污储罐（资源层）。"
+    },
+    {
+      "name_en": "Sanguavitae",
+      "why": "猩红活剂（Sanguavitae）使用框架与限次，无射击数值。"
+    },
+    {
+      "name_en": "Rejuvenate",
+      "why": "回复 D3+1 伤势。"
+    },
+    {
+      "name_en": "Mania",
+      "why": "APL 加 1。"
+    },
+    {
+      "name_en": "Fury",
+      "why": "两次近战行动（对刀不验收）。"
+    },
+    {
+      "name_en": "Rake",
+      "why": "冲锋结束时对控制范围敌人 D3 直接伤害。"
+    },
+    {
+      "name_en": "Surge",
+      "why": "冲锋或重新部署时移动加 1 寸。"
+    },
+    {
+      "name_en": "Rage",
+      "why": "近战武器攻击加 1（对刀不验收）。"
+    },
+    {
+      "name_en": "Obsessive Bloodlust",
+      "why": "近战后免费冲锋（移动）。"
+    },
+    {
+      "name_en": "* Ritual",
+      "why": "命中控制范围内目标后升血污储罐（资源）。"
+    },
+    {
+      "name_en": "TRANSFUSION RITUAL",
+      "why": "为 8 寸内另一名队友升血污储罐（资源）。"
+    },
+    {
+      "name_en": "Incite the Hunt",
+      "why": "血污储罐经济与流血指示物，无射击数值。"
+    },
+    {
+      "name_en": "Claim Skull",
+      "why": "用巨斧使敌人失能得 1CP。"
+    },
+    {
+      "name_en": "Climbing Picks",
+      "why": "攀爬垂直距离按 2 寸计。"
+    },
+    {
+      "name_en": "Rooftop Stalker",
+      "why": "特定高低差近战时近战武器获无情（对刀不验收）。"
+    },
+    {
+      "name_en": "* Drag",
+      "why": "拖动目标并自弃成功骰，属位置战术；弃骰只会减少伤害，不改造伤分布。"
+    },
+    {
+      "name_en": "ENHANCED VIOLENCE",
+      "why": "只给近战武器均衡或无情；经腕缚链条（Wrist Chains）转远程时随行，联动登记在 goremonger:wrist-chains 的 notes。"
+    },
+    {
+      "name_en": "UNBRIDLED AGGRESSION",
+      "why": "冲锋后近战获严酷（对刀不验收）。"
+    },
+    {
+      "name_en": "GORETHIRST",
+      "why": "反应相关（命令改为交战并限行动），不在射击序列。"
+    },
+    {
+      "name_en": "DESTRUCTIVE DEMISE",
+      "why": "失能时对控制范围敌人直接伤害，非射击序列。"
+    },
+    {
+      "name_en": "LACERATE FLESH",
+      "why": "血污储罐管理。"
+    },
+    {
+      "name_en": "BLOODY CADAVER",
+      "why": "就绪步骤升血污储罐（资源）。"
+    }
+  ],
+  "notes": "本文件各条目 source.name_zh 留空系有意为之：Goremonger 全队规则一律只用英文名（项目红线），并非数据缺失。"
+}

@@ -1,0 +1,777 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "phobos-strike-team",
+  "shoot_count": {
+    "n": 2,
+    "applies": {
+      "operative": null,
+      "keywords_any": null,
+      "weapon_kind": "any",
+      "weapon_name_any": null,
+      "weapon_rule_any": null
+    },
+    "text_en": "During each friendly PHOBOS STRIKE TEAM operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt weapon must be selected for at least one of them. A bolt weapon is any ranged weapon that includes ‘bolt’ in its name, e.g. marksman bolt carbine, special issue bolt pistol, etc.",
+    "anchor": "kt_data/site/teams/phobos-strike-team.json#/faction_rules/2",
+    "note": "双射与两次近战互斥；双射时至少一发必须选爆矢武器（名称含bolt的远程武器）。",
+    "weapon_applies": {
+      "weapon_kind": "ranged",
+      "weapon_name_any": [
+        "bolt"
+      ],
+      "weapon_name_none": null,
+      "weapon_rule_any": null,
+      "weapon_source": null
+    }
+  },
+  "entries": [
+    {
+      "id": "phobos-strike-team:multi-spectrum-array",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Multi-Spectrum Array",
+        "name_zh": "多光谱阵列",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/faction_rules/3"
+      },
+      "text_en": "Feeding into the auto-senses of the bearer’s armour, the multi-spectrum array’s powerful augurs help to reveal hidden foes.\nWhenever a friendly INCURSOR operative is shooting, enemy operatives cannot be obscured.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": [
+          "INCURSOR"
+        ],
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "入侵者特工射击时",
+      "notes": "阵营规则常驻，只限入侵者关键词的特工。"
+    },
+    {
+      "id": "phobos-strike-team:and-they-shall-know-no-fear",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "AND THEY SHALL KNOW NO FEAR",
+        "name_zh": "他们无所畏惧",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/strategy/1"
+      },
+      "text_en": "You can ignore any changes to the stats of friendly PHOBOS STRIKE TEAM operatives from being injured (including their weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "该特工射击时",
+      "notes": "忽略因重创产生的一切属性变化（含武器属性）；重创命中恶化由程序直接处理，按 SCHEMA 用攻方 ignore_injured 登记抵消，不双重登记。"
+    },
+    {
+      "id": "phobos-strike-team:deadly-shots",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DEADLY SHOTS",
+        "name_zh": "致命射手",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly PHOBOS STRIKE TEAM operative is shooting during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, or against an operative that isn’t in cover and is more than 6\" from it, that friendly operative’s ranged weapons have the Balanced weapon rule. Note that for the first requirement, that operative isn’t restricted from performing those actions after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "no_charge_fallback_reposition",
+              "prompt": "本次激活是否未执行过冲锋、撤退或重新部署行动？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "本次激活未冲锋/撤退/重新部署"
+        },
+        {
+          "when": [
+            {
+              "k": "target_in_cover",
+              "v": false
+            },
+            {
+              "k": "range_gt",
+              "v": 6
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "目标无掩体且距离超过6寸"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "原文两条件为或，用互斥变体表达，都不成立则无效果。第二支的more than 6寸为严格大于，range_gt 与原文精确对应。第一支是单向的：射击后仍可执行那些行动。"
+    },
+    {
+      "id": "phobos-strike-team:critical-shot",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "CRITICAL SHOT",
+        "name_zh": "射击要害",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy when you resolve a critical success for a friendly PHOBOS STRIKE TEAM operative that’s shooting with a bolt weapon. Inflict D3 additional damage.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "bolt"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "crit_d3": "strike"
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "结算暴成时",
+      "ambiguity": true,
+      "notes": "两读：(a) 每次结算暴成时加D3（暴击砍穿结算时，引擎strike读法）；(b) 每颗掷出暴成即加D3（retention读法）。另计谋每转折点一次，一条序列多颗暴成时原文只应加一次D3，引擎两读都会按颗多加；取最贴字面的strike（结算时）。双射时该计谋只作用于一发（duration默认action）；多颗暴成各加一次属两读之一。"
+    },
+    {
+      "id": "phobos-strike-team:transhuman-physiology",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "TRANSHUMAN PHYSIOLOGY",
+        "name_zh": "超人体格",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/ploys/firefight/2"
+      },
+      "text_en": "Use this firefight ploy when an operative is shooting a friendly PHOBOS STRIKE TEAM operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰步骤",
+      "notes": "把1颗普通防御成功留成暴击成功（暴成可单挡暴击；两颗普成才合挡一颗暴击）。",
+      "effect": {
+        "def_promote_crit": true
+      }
+    },
+    {
+      "id": "phobos-strike-team:purity-seals",
+      "source": {
+        "type": "equipment",
+        "name_en": "PURITY SEALS",
+        "name_zh": "纯洁印章",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/equipment/faction/0"
+      },
+      "text_en": "Once per turning point, when a friendly PHOBOS STRIKE TEAM operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "与卡舍津卡迪亚圣物同文：触发条件（掷出两个或更多失败）与效果键逐字对应——弃1个失败、另1个失败按普通成功保留。近战与反击分支不建模。",
+      "choice": {
+        "group": "equipment",
+        "name": "purity-seals",
+        "prompt": "是否选派了〈纯洁印章〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:special-issue-ammunition",
+      "source": {
+        "type": "equipment",
+        "name_en": "SPECIAL ISSUE AMMUNITION",
+        "name_zh": "特种弹药",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/equipment/faction/3"
+      },
+      "text_en": "Once per turning point, when a friendly PHOBOS STRIKE TEAM operative is performing the Shoot action and you select a bolt carbine, marksman bolt carbine or occulus bolt carbine, you can use this rule. If you do, until the end of the turning point, that weapon has the Piercing 1 weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "bolt carbine",
+          "marksman bolt carbine",
+          "occulus bolt carbine"
+        ],
+        "weapon_rule_any": null,
+        "weapon_name_none": [
+          "stalker",
+          "custom"
+        ]
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "效果持续到转折点结束（duration=turning_point，双射两发都算）；weapon_name_none 排除子串误配（潜袭神射手爆矢卡宾、定制爆矢卡宾）。",
+      "duration": "turning_point",
+      "choice": {
+        "group": "equipment",
+        "name": "special-issue-ammunition",
+        "prompt": "是否选派了〈特种弹药〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:auspex-scan-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "扫描",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "phobos-strike-team:5"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "破讯兵执行扫描独特行动时",
+      "notes": "扫描使8寸内敌人处于被扫描，直到破讯兵下次激活开始或其失能为止。独特行动默认1AP。"
+    },
+    {
+      "id": "phobos-strike-team:auspex-scan-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "AUSPEX SCAN",
+        "name_zh": "扫描",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation or until it’s incapacitated (whichever comes first), whenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "scanned",
+          "prompt": "目标是否正被扫描？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_token",
+              "name": "scanned",
+              "prompt": "目标是否正被扫描？"
+            },
+            {
+              "k": "custom",
+              "name": "shooter_is_incursor",
+              "prompt": "射手是否为入侵者特工？"
+            }
+          ],
+          "effect": {
+            "ignore_obscured": true,
+            "seek_light": true
+          },
+          "note": "入侵者射手额外获得索敌（轻型）"
+        }
+      ],
+      "setup": "phobos-strike-team:auspex-scan-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被扫描的目标时",
+      "notes": "扫描须目标在破讯兵8寸内；索敌（轻型）＝选目标时对方不能用轻型地形作掩体。"
+    },
+    {
+      "id": "phobos-strike-team:custom-balanced",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Custom",
+        "name_zh": "* 特制",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+      },
+      "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "phobos-strike-team:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "custom bolt carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（部署时选择，至多两条）"
+      },
+      "timing": "整场（部署选择后）",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "duration": "battle",
+      "choice": {
+        "group": "operative_option",
+        "name": "custom-balanced",
+        "prompt": "定制爆矢卡宾是否选择了〈均衡〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:custom-lethal-5",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Custom",
+        "name_zh": "* 特制",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+      },
+      "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "phobos-strike-team:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "custom bolt carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（部署时选择，至多两条）"
+      },
+      "timing": "整场（部署选择后）",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "duration": "battle",
+      "choice": {
+        "group": "operative_option",
+        "name": "custom-lethal-5",
+        "prompt": "定制爆矢卡宾是否选择了〈致命5+〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:custom-piercing-crits",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Custom",
+        "name_zh": "* 特制",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+      },
+      "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "phobos-strike-team:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "custom bolt carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "piercing_crits",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（部署时选择，至多两条）"
+      },
+      "timing": "整场（部署选择后）",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "duration": "battle",
+      "choice": {
+        "group": "operative_option",
+        "name": "custom-piercing-crits",
+        "prompt": "定制爆矢卡宾是否选择了〈穿暴1〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:custom-rending",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Custom",
+        "name_zh": "* 特制",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+      },
+      "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "phobos-strike-team:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "custom bolt carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "rending"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（部署时选择，至多两条）"
+      },
+      "timing": "整场（部署选择后）",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "duration": "battle",
+      "choice": {
+        "group": "operative_option",
+        "name": "custom-rending",
+        "prompt": "定制爆矢卡宾是否选择了〈撕裂〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:custom-saturate",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Custom",
+        "name_zh": "* 特制",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/4/abilities/0"
+      },
+      "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle: Balanced, Lethal 5+, Piercing Crits 1, Rending, Saturate.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "phobos-strike-team:4"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "custom bolt carbine"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（部署时选择，至多两条）"
+      },
+      "timing": "整场（部署选择后）",
+      "notes": "五选二至多两条，每条独立登记，程序按所选开关启用；同名武器规则不叠加。",
+      "duration": "battle",
+      "choice": {
+        "group": "operative_option",
+        "name": "custom-saturate",
+        "prompt": "定制爆矢卡宾是否选择了〈饱和〉？"
+      }
+    },
+    {
+      "id": "phobos-strike-team:voxbreak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Voxbreak",
+        "name_zh": "破讯",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_voxbreaker",
+          "prompt": "射手的敌方特工是否距我方破讯兵6寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该敌方特工被激活的射击及被射击时",
+      "notes": "只覆盖原文攻击骰半边（对方不能为该特工重掷攻击骰）；防御骰半边（我方射击它时不能重掷防御骰）见 phobos-strike-team:voxbreak-def-rerolls。"
+    },
+    {
+      "id": "phobos-strike-team:voxbreak-def-rerolls",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Voxbreak",
+        "name_zh": "破讯",
+        "anchor": "kt_data/site/teams/phobos-strike-team.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_near_voxbreaker",
+          "prompt": "被射击的敌方特工是否距我方破讯兵6寸内？"
+        }
+      ],
+      "effect": {
+        "deny_defence_rerolls": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "我方特工射击该敌方特工掷防御骰时",
+      "notes": "原文：敌方特工在破讯兵6寸内，对方不能为它重掷攻击或防御骰——本条登记防御骰半边（我方射击它时它不能重掷防御骰）；攻击骰半边见 phobos-strike-team:voxbreak。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Omni-Scrambler",
+      "why": "延迟敌方激活与行动，不改射击数值"
+    },
+    {
+      "name_en": "Terror",
+      "why": "只加敌方AP费用与标识控制判定"
+    },
+    {
+      "name_en": "Astartes — counteract clause",
+      "why": "无论命令都可反应（反应层不建模）"
+    },
+    {
+      "name_en": "GUERRILLA WARFARE",
+      "why": "只提供改变命令的独特行动（命令变化不建模）"
+    },
+    {
+      "name_en": "LETHAL ASSAULTS",
+      "why": "只给近战均衡/致命"
+    },
+    {
+      "name_en": "PATIENT AMBUSH",
+      "why": "只跳过己方激活"
+    },
+    {
+      "name_en": "STEALTH ASSAULT",
+      "why": "近战冲锋序列的额外攻击骰结算"
+    },
+    {
+      "name_en": "ADDITIONAL UTILITY GRENADES",
+      "why": "手雷选择走通用装备层（kt_buffs/universal.json）"
+    },
+    {
+      "name_en": "COMBAT BLADES",
+      "why": "只加一把近战武器"
+    },
+    {
+      "name_en": "Tactical Advantage",
+      "why": "0CP折扣与先手掷骰重掷（指挥重掷走通用层kt_buffs/universal.json）"
+    },
+    {
+      "name_en": "Strategic Oversight",
+      "why": "只加CP"
+    },
+    {
+      "name_en": "Comms Array",
+      "why": "只改已用战略计谋的选择"
+    },
+    {
+      "name_en": "Medic!",
+      "why": "免死保D3血并给免费冲刺，不改射击骰与伤害数值"
+    },
+    {
+      "name_en": "HELIX GAUNTLET",
+      "why": "只回血"
+    },
+    {
+      "name_en": "Plant Explosives",
+      "why": "只放置与搬运爆炸物标识"
+    },
+    {
+      "name_en": "* Detonate",
+      "why": "远程引爆器为无主目标的多目标爆炸射击（每个目标不能在掩体或被遮挡，近距杀伤区另加致命5+）——多目标爆炸只列不算"
+    },
+    {
+      "name_en": "Vanguard",
+      "why": "只减特定行动1AP"
+    },
+    {
+      "name_en": "Track Target",
+      "why": "扩展戒备行动使用条件并强制改命令"
+    },
+    {
+      "name_en": "Haywire Mine",
+      "why": "只放置干扰地雷标记"
+    },
+    {
+      "name_en": "Proximity Mine",
+      "why": "地雷触发2D3+3伤并减APL，非射击动作序列"
+    },
+    {
+      "name_en": "Grav-chute and Grapnel Launcher",
+      "why": "只改攀爬/坠落的垂直距离（移动层）"
+    }
+  ]
+}

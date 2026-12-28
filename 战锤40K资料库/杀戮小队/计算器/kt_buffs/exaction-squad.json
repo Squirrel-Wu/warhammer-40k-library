@@ -1,0 +1,972 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "exaction-squad",
+  "shoot_count": {
+    "n": 1,
+    "applies": {
+      "operative": null,
+      "keywords_any": null,
+      "weapon_kind": "any",
+      "weapon_name_any": null,
+      "weapon_rule_any": null
+    },
+    "text_en": null,
+    "anchor": null,
+    "note": null
+  },
+  "entries": [
+    {
+      "id": "exaction-squad:ruthless-efficiency",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Ruthless Efficiency",
+        "name_zh": "无情效率",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/faction_rules/0"
+      },
+      "text_en": "A target, whether marked to be apprehended or eliminated, stands little chance of escaping the attention of an Adeptus Arbites Exaction Squad.\nWhenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you’re selecting a valid target, you can use this rule. If you do, having other friendly EXACTION SQUAD operatives within an enemy operative’s control range doesn’t prevent that enemy operative from being selected.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null,
+        "weapon_source": "datacard"
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "选择有效目标时",
+      "notes": "核心规则第2步要求目标控制范围内无任何友军；本规则豁免这一项（用破片/穿甲手雷射击时除外）。合法性层不建效果。"
+    },
+    {
+      "id": "exaction-squad:marked-for-justice",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Marked for Justice",
+        "name_zh": "标记审判",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/faction_rules/1"
+      },
+      "text_en": "Exaction Squads prioritise their targets, focusing their ire on those marked for immediate punishment before moving on to the next transgressor.\nSTRATEGIC GAMBIT. Select one enemy operative to be your mark for the turning point. Whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against your mark, that friendly operative’s weapons have the Punishing weapon rule. Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "is_mark",
+          "prompt": "目标是否为本转折点的标记审判目标？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "标注STRATEGIC GAMBIT的战略诡计，不花CP。标记失能后可选新标记。近战与反击分支不建模。惩戒＝保留到暴成时1颗失败改按普通成功保留。"
+    },
+    {
+      "id": "exaction-squad:guilt-reveals-itself",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "GUILT REVEALS ITSELF",
+        "name_zh": "罪恶自我揭示",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever you’re selecting a valid target for a friendly EXACTION SQUAD operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\"). While this can allow such operatives to be targeted (assuming they’re visible), it doesn’t remove their cover save (if any), unless the friendly EXACTION SQUAD operative is within 2\" as normal.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 4
+        }
+      ],
+      "effect": {
+        "seek": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "选择有效目标时",
+      "notes": "不能借掩体作目标的半径由2寸扩到4寸，但如常不剥掩体豁免（除非射手在2寸内，那时目标本就不能在掩体）——语义等同有限距离的索敌。"
+    },
+    {
+      "id": "exaction-squad:inviolate-jurisdiction",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "INVIOLATE JURISDICTION",
+        "name_zh": "不可侵犯的权威",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly EXACTION SQUAD operative that’s within 2\" of an objective marker or an enemy operative, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "near_objective_or_enemy",
+          "prompt": "被射击的特工是否位于某个目标标识或某名敌方特工2寸内？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "两条件（目标标识2寸内／敌方特工2寸内）为或，用custom谓词表达。"
+    },
+    {
+      "id": "exaction-squad:terminal-decree",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "TERMINAL DECREE",
+        "name_zh": "最终判决",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly EXACTION SQUAD operative is shooting an enemy operative within 6\" of it, or whenever a friendly EXACTION SQUAD GUNNER operative is shooting, that friendly operative’s ranged weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_within",
+              "v": 6
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "射击6寸内目标"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "shooter_is_gunner",
+              "prompt": "射手是否为裁决官炮手特工？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "炮手射击任意目标"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "两条件为或，用互斥变体表达，都不成立则无效果。均衡＝重投1颗攻击骰。"
+    },
+    {
+      "id": "exaction-squad:long-arm",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "LONG ARM OF THE EMPEROR'S LAW",
+        "name_zh": "帝皇律法的长臂",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/0"
+      },
+      "text_en": "Use this firefight ploy when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a weapon with the Range x weapon rule (excluding frag or krak grenade). Until the end of that action, add 3\" to x.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作选武器时",
+      "notes": "把Range x规则的射程加3寸（破片/穿甲手雷除外）；词表无射程键，合法性层不建效果。数据集武器用近/远距配置表达射程，无Range规则名。"
+    },
+    {
+      "id": "exaction-squad:exact-punishment",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "EXACT PUNISHMENT",
+        "name_zh": "实行制裁",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy after an enemy operative shoots against or fights against a friendly EXACTION SQUAD operative within 6\" of it, and that friendly operative isn’t incapacitated as a result. That friendly operative can immediately perform either a free Shoot or a free Fight action, but you cannot select any other enemy operative as a valid target or to fight against during that action (note that secondary targets from the Blast weapon rule can still be targeted).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被射击或被近战且未失能之后",
+      "notes": "免费射击行动被锁定为对刚动手的那名敌方特工（爆炸次要目标仍可选）；词表无额外射击次数键，不建模。"
+    },
+    {
+      "id": "exaction-squad:execution-order",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "EXECUTION ORDER",
+        "name_zh": "处刑命令",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when an enemy operative performs a mission action (excluding Breach and Operate Hatch). Alternatively, use it at the end of the Firefight phase and select one enemy operative that controls an objective marker. In either case, the next time your opponent would activate that enemy operative, you can interrupt that activation and activate a ready friendly EXACTION SQUAD operative. If you do, during that activation, that friendly operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, that friendly operative’s activation is cancelled). After completing that friendly operative’s activation, continue that enemy operative’s activation (if possible). You cannot use this ploy again until that enemy operative is activated or incapacitated.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次；该敌方特工被激活或失能前不能再用"
+      },
+      "timing": "打断敌方激活时",
+      "notes": "打断激活并强制该特工先对指定敌方特工射击/近战——目标合法性约束与激活顺序，均不建模数值。"
+    },
+    {
+      "id": "exaction-squad:special-issue-shells",
+      "source": {
+        "type": "equipment",
+        "name_en": "SPECIAL ISSUE SHELLS",
+        "name_zh": "特殊弹药",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/equipment/faction/3"
+      },
+      "text_en": "Up to twice per turning point, when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a combat shotgun, executioner shotgun, scoped shotpistol or shotpistol, you can use this rule. If you do, select one of the following weapon rules for that weapon to have until the end of that action: Saturate. Piercing 1, but only if the target has a Save stat of 3+ or better. Torrent 1\", but you cannot select more than one secondary target.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "combat shotgun",
+          "executioner shotgun",
+          "scoped shotpistol",
+          "shotpistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {},
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "choose_saturate",
+              "prompt": "是否为该武器选择饱和？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "saturate"
+            ]
+          },
+          "note": "三选一：饱和"
+        },
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "choose_piercing",
+              "prompt": "是否选择穿刺1，且目标豁免属性为3+或更好？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              {
+                "rule": "piercing",
+                "x": 1
+              }
+            ]
+          },
+          "note": "三选一：穿刺1（仅目标豁免3+或更好）"
+        }
+      ],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点至多两次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "三选一，互斥变体表达前两项；第三项洪流1寸属多目标，只列不算。穿刺分支原文限定目标豁免3+或更好，引擎无法按目标豁免属性开关穿刺，变体条件里以问句表达。",
+      "choice": {
+        "group": "equipment",
+        "name": "special-issue-shells",
+        "prompt": "是否选派了〈特殊弹药〉？"
+      }
+    },
+    {
+      "id": "exaction-squad:engendered-focus",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Engendered Focus",
+        "name_zh": "专心致志",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/1/abilities/0"
+      },
+      "text_en": "You can ignore any changes to this operative’s stats (including its weapons’ stats, but excluding its Save stat).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exaction-squad:1"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该特工射击时",
+      "notes": "原文是忽略一切属性变化（豁免除外），不止重创：按 SCHEMA 用攻方 ignore_injured登记（重创命中恶化由程序直接处理，本条负责抵消，不双重登记）；其他非重创来源的属性变化由本条一并豁免。只作用于本特工自身。"
+    },
+    {
+      "id": "exaction-squad:zealous-dedication",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Zealous Dedication",
+        "name_zh": "狂热奉献",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exaction-squad:1"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被攻击骰造3伤或以上时",
+      "notes": "逐颗结算：每颗造伤3或以上的攻击骰（普暴皆算）各掷一次D6，5+才减1伤，chance 字段表达该概率。触发按武器面板原始伤害≥3口径。",
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exaction-squad:apprehend-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "APPREHEND",
+        "name_zh": "扣押",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
+      "side": "defender",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "exaction-squad:5"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "獒犬执行扣押独特行动时",
+      "notes": "扣押使目标敌方特工的武器命中变差1（与重创不累计），且其不能执行撤退行动，直到目标离开其控制范围或獒犬再次执行。"
+    },
+    {
+      "id": "exaction-squad:apprehend-hit-worsen",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "APPREHEND",
+        "name_zh": "扣押",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/5/abilities/1"
+      },
+      "text_en": "Select one enemy operative within this operative’s control range. Until that enemy operative is no longer within this operative’s control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 (this isn’t cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action. This operative cannot perform this action unless an enemy operative is within its control range.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_apprehended",
+          "prompt": "射击的敌方特工是否已被獒犬扣押（命中变差1）？"
+        }
+      ],
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "setup": "exaction-squad:apprehend-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该被扣押的敌方特工射击时",
+      "notes": "需獒犬先对射手执行扣押（本转折点内生效，持续到目标离开控制范围）。原文命中变差1与重创不累计，引擎按独立修正叠加，若射手同时被重创需人工核对。不能撤退一句不建模。"
+    },
+    {
+      "id": "exaction-squad:attack-pattern-defensive",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Attack Pattern",
+        "name_zh": "攻击模式",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/4/abilities/1"
+      },
+      "text_en": "STRATEGIC GAMBIT in the first turning point. Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle: Aggressive: Its melee weapons have the Relentless weapon rule. Swift: Add 2\" to its Move stat. Defensive: Improve its Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exaction-squad:5"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "mastiff_defensive_pattern",
+          "prompt": "獒犬是否选择了防御（Defensive）攻击模式？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次（第一转折点的战略诡计）"
+      },
+      "timing": "整场（选择后）",
+      "notes": "标注STRATEGIC GAMBIT，仅第一转折点可用，不花CP。强攻（近战无情）与迅捷（移动加2寸）两模式不建模；R-VR指令可改变模式。",
+      "duration": "battle"
+    },
+    {
+      "id": "exaction-squad:veriscant-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "VERISCANT",
+        "name_zh": "核实扫描",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/6/abilities/1"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Lethal 5+ and Severe weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "exaction-squad:6"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "定迹者执行核实扫描独特行动时",
+      "notes": "对可见的一名敌方特工标记，持续到定迹者下次激活开始/其失能/再次执行；执行时不能在敌方特工控制范围内。独特行动默认1AP。"
+    },
+    {
+      "id": "exaction-squad:veriscant",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "VERISCANT",
+        "name_zh": "核实扫描",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/6/abilities/1"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Lethal 5+ and Severe weapon rules. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "veriscant",
+          "prompt": "目标是否正被核实扫描？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          },
+          "severe"
+        ]
+      },
+      "setup": "exaction-squad:veriscant-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被核实扫描的目标时",
+      "notes": "致命5+＝命中值及以上的成功按暴成保留。近战与反击分支不建模。"
+    },
+    {
+      "id": "exaction-squad:spot-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "exaction-squad:8"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "启示者执行侦测独特行动时",
+      "notes": "目标须对启示者可见且在其8寸内，持续到本转折点结束；执行时不能在敌方特工控制范围内。独特行动默认1AP。"
+    },
+    {
+      "id": "exaction-squad:spot",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "SPOT",
+        "name_zh": "侦测",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do: That friendly operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "spot",
+          "prompt": "目标是否正被侦测？"
+        }
+      ],
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "setup": "exaction-squad:spot-setup",
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "射击被侦测的目标时",
+      "notes": "索敌（轻型）＝选目标时对方不能用轻型地形作掩体（不剥掩体豁免）。",
+      "duration": "turning_point"
+    },
+    {
+      "id": "exaction-squad:optics-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/7/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "exaction-squad:7"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "神枪手执行瞄准独特行动时",
+      "notes": "效果持续到该特工下次激活开始；执行时不能在敌方特工控制范围内。独特行动默认1AP。"
+    },
+    {
+      "id": "exaction-squad:optics-lethal",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/7/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exaction-squad:7"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "executioner shotgun (concealed",
+          "executioner shotgun (stationary"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "该神枪手是否已执行瞄准（OPTICS）且效果尚未到期？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "setup": "exaction-squad:optics-setup",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该特工自己执行瞄准行动后的射击时",
+      "notes": "致命5+只加给行刑者霰弹枪的隐匿与固定两配置，用武器名子串（含左括号）精确匹配。"
+    },
+    {
+      "id": "exaction-squad:optics-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "OPTICS",
+        "name_zh": "瞄准",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/7/abilities/1"
+      },
+      "text_en": "Until the start of this operative’s next activation: The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule. Whenever it’s shooting with its executioner shotgun, enemy operatives cannot be obscured. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "exaction-squad:7"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "executioner shotgun"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "optics_active",
+          "prompt": "该神枪手是否已执行瞄准（OPTICS）且效果尚未到期？"
+        }
+      ],
+      "effect": {
+        "ignore_obscured": true
+      },
+      "setup": "exaction-squad:optics-setup",
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该特工自己执行瞄准行动后的射击时",
+      "notes": "该特工用行刑者霰弹枪射击时敌人不能被遮挡。"
+    },
+    {
+      "id": "exaction-squad:strobing-phosphor-lumen",
+      "source": {
+        "type": "equipment",
+        "name_en": "STROBING PHOSPHOR-LUMEN",
+        "name_zh": "频闪磷光灯",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/equipment/faction/2"
+      },
+      "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly EXACTION SQUAD operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "defender_near_strobing",
+          "prompt": "被射击的特工是否距频闪磷光灯2寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_reroll_results": [
+          1
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被2寸内有频闪磷光灯的特工射击时",
+      "notes": "原文只禁对方重掷结果为1的攻击骰，deny_attacker_reroll_results:[1] 精确表达；攻方只有不懈类重掷才实际受影响。近战与反击分支不建模。",
+      "choice": {
+        "group": "equipment",
+        "name": "strobing-phosphor-lumen",
+        "prompt": "是否选派了〈频闪磷光灯〉？"
+      }
+    },
+    {
+      "id": "exaction-squad:close-quarters-vigilance",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Close Quarters Vigilance",
+        "name_zh": "近距离警戒",
+        "anchor": "kt_data/site/teams/exaction-squad.json#/operatives/10/abilities/0"
+      },
+      "text_en": "This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn’t performed the Charge action during the activation, or if it’s a counteraction. Note this operative isn’t restricted from performing the Charge action after performing the Shoot action.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "exaction-squad:10"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "该特工激活或反击时",
+      "notes": "核心规则禁止在敌方特工控制范围内执行射击行动；本能力豁免（不含戒备），前提是本次激活未执行冲锋，或属反击行动。合法性层不建效果。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Repress",
+      "why": "近战格挡规则（每个格挡挡2个未结算成功、反击换序）"
+    },
+    {
+      "name_en": "DEPLOY NUNCIO-AQUILA",
+      "why": "只放置或移动天鹰使节标识，属标识层"
+    },
+    {
+      "name_en": "DISPENSE JUSTICE",
+      "why": "只给近战武器不懈"
+    },
+    {
+      "name_en": "MANACLES",
+      "why": "禁止撤退行动（移动层）"
+    },
+    {
+      "name_en": "REINFORCED MIRROR-VISOR",
+      "why": "免疫APL变化与震荡规则；APL增减不建模，震荡在射击序列无效果（ENGINE已核）"
+    },
+    {
+      "name_en": "Assault Shield",
+      "why": "条件性豁免属性3+（由装备选择决定），场景层直接传豁免值，非序列内修改"
+    },
+    {
+      "name_en": "Castigator’s Arrest",
+      "why": "禁止撤退行动（移动层）"
+    },
+    {
+      "name_en": "MEDIKIT",
+      "why": "只回血"
+    },
+    {
+      "name_en": "Handler",
+      "why": "只允许獒犬同时激活"
+    },
+    {
+      "name_en": "Attack Pattern — Aggressive/Swift",
+      "why": "强攻＝近战无情、迅捷＝移动加2寸，均不改射击数值（防御模式已立条）"
+    },
+    {
+      "name_en": "R-VR COMMAND",
+      "why": "只改獒犬攻击模式"
+    },
+    {
+      "name_en": "Beast",
+      "why": "只限制獒犬可用行动"
+    },
+    {
+      "name_en": "Acute Focus",
+      "why": "只减特定行动的AP费用"
+    },
+    {
+      "name_en": "First in the Field",
+      "why": "只给免费重新部署"
+    },
+    {
+      "name_en": "Stubborn Subjugator",
+      "why": "只免疫近战武器命中值变化"
+    },
+    {
+      "name_en": "SIGNAL",
+      "why": "只加APL"
+    },
+    {
+      "name_en": "* Concealed Position",
+      "why": "限定次数（本场第一次射击动作才能用该武器），引擎不建模使用次数"
+    },
+    {
+      "name_en": "BRUTAL BACKUP",
+      "why": "只给免费近战行动"
+    }
+  ]
+}

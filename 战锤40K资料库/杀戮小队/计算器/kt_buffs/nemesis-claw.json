@@ -1,0 +1,450 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "nemesis-claw",
+  "shoot_count": {
+    "n": 2,
+    "applies": null,
+    "text_en": "During each friendly NEMESIS CLAW operative’s activation, it can perform either two Shoot actions or two Fight actions. If it’s two Shoot actions, a bolt pistol, boltgun or scoped bolt pistol must be selected for at least one of them.",
+    "anchor": "kt_data/site/teams/nemesis-claw.json#/faction_rules/0",
+    "note": "至少一次射击必须选爆矢手枪、爆矢枪或带瞄准镜的爆矢手枪；反应条款不在此字段（见 not_for_shooting）。"
+  },
+  "entries": [
+    {
+      "id": "nemesis-claw:cruel-tormenter",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Cruel Tormenter",
+        "name_zh": "残暴折磨者",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/operatives/7/abilities/0"
+      },
+      "text_en": "Whenever this operative is shooting against, fighting against or retaliating against an injured enemy operative, or an enemy operative that has a Wounds stat of 7 or less, this operative’s weapons have the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "nemesis-claw:7"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_injured_or_w_le_7",
+          "prompt": "目标是否已受伤（重创），或其耐伤属性为 7 或更低？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "近战／反击部分不建模（对刀不验收）。"
+    },
+    {
+      "id": "nemesis-claw:the-black-hunt",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "THE BLACK HUNT",
+        "name_zh": "黑暗狩猎",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly NEMESIS CLAW operative is shooting against, fighting against or retaliating against an enemy operative that was wounded at the start of the action, you can re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded_at_action_start",
+          "prompt": "目标在行动开始时是否已受伤（重创）？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰后",
+      "notes": "战略计谋：战略阶段启动，效果持续本转折点；近战／反击部分不建模。"
+    },
+    {
+      "id": "nemesis-claw:preysight",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PREYSIGHT",
+        "name_zh": "猎杀视觉",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly NEMESIS CLAW operative performs the Shoot action, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Range 6” and Seek Light weapon rules.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_max",
+          "v": 6
+        }
+      ],
+      "effect": {
+        "seek_light": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时启动，至该行动结束",
+      "notes": "索敌（轻型）只影响可选目标合法性，不剥掩体豁免；射程 6\" 由 when 的 range_max 表达，超过 6 寸的目标本计谋不适用。"
+    },
+    {
+      "id": "nemesis-claw:death-to-the-false-emperor",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "DEATH TO THE FALSE EMPEROR",
+        "name_zh": "诛杀伪帝",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/ploys/firefight/1"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it’s shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative’s weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also has the IMPERIUM ADEPTUS ASTARTES keyword, that friendly operative’s weapons have the Relentless weapon rule until the end of that sequence instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_keyword_any",
+          "v": [
+            "IMPERIUM"
+          ]
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "target_keyword_any",
+              "v": [
+                "ADEPTUS ASTARTES"
+              ]
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "relentless"
+            ]
+          },
+          "note": "目标同时有阿斯塔特帝国关键词：不懈改为无情"
+        }
+      ],
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷攻击骰后，效果至该序列结束",
+      "notes": "变体条件与条目 when 同时成立（帝国＋阿斯塔特帝国）才取无情；近战／反击部分不建模。"
+    },
+    {
+      "id": "nemesis-claw:in-midnight-clad",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "In Midnight Clad",
+        "name_zh": "身披午夜",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/faction_rules/1"
+      },
+      "text_en": "Night Lords are one with the darkness, employing it as an ally and a weapon.\nWhenever an enemy operative is shooting a friendly NEMESIS CLAW operative, that friendly operative is obscured if both of the following are true:\n- It’s more than 8\" from enemy operatives it’s visible to.\n- It’s within 1\" of Heavy terrain that’s not lower than it, or any part of its base is underneath Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 8
+        },
+        {
+          "k": "custom",
+          "name": "target_over_8_from_all_visible_enemies",
+          "prompt": "目标是否对它可见的每一名敌军都相距超过 8 寸？"
+        },
+        {
+          "k": "custom",
+          "name": "near_heavy_or_under_vantage",
+          "prompt": "被射击的特工是否距不低于它的重型地形 1 寸内，或其底座任意部分位于制高点地形下方？"
+        }
+      ],
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "主会话已裁定按字面『对其可见的所有敌军』计距：range_gt 8 量与射手的距离，custom 问句覆盖对其可见的其余敌军；地形条件按原文（距不低于它的重型地形 1 寸内，或底座任意部分位于制高点地形下方）。"
+    },
+    {
+      "id": "nemesis-claw:screecher",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Screecher",
+        "name_zh": "啸叫者",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/operatives/4/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative within 3\" of this operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_near_screecher",
+          "prompt": "射击的敌方特工是否在啸叫者（Screecher，特工 nemesis-claw:4）3 寸内？"
+        }
+      ],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方射击时",
+      "notes": "原文同时禁止近战／反击重投，本表只登记射击部分。"
+    },
+    {
+      "id": "nemesis-claw:flayed-skin",
+      "source": {
+        "type": "equipment",
+        "name_en": "FLAYED SKIN",
+        "name_zh": "剥制皮肤",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/equipment/faction/0"
+      },
+      "text_en": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly NEMESIS CLAW operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_within",
+          "v": 2
+        }
+      ],
+      "effect": {
+        "deny_attacker_reroll_results": [
+          1
+        ]
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "FLAYED SKIN",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方射击时（含近战反击，只登记射击）",
+      "notes": "原文只禁重掷结果为 1 的攻击骰，词表 deny_attacker_reroll_results 可精确表达。"
+    },
+    {
+      "id": "nemesis-claw:grisly-trophy",
+      "source": {
+        "type": "equipment",
+        "name_en": "GRISLY TROPHY",
+        "name_zh": "惊悚战利品",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/equipment/faction/2"
+      },
+      "text_en": "Once per battle, when a friendly NEMESIS CLAW operative incapacitates an enemy operative within 2\" of it, you can use this rule. If you do, that friendly operative gains one of your Grisly Trophy tokens (if it doesn’t al ready have one). Whenever a friendly NEMESIS CLAW operative that has one of your Grisly Trophy tokens is visible to and within 2\" of an enemy operative, subtract 1 from the Atk stat of that enemy operative’s weapons.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "trophy_token_in_play",
+          "prompt": "己方是否有特工持有惊悚战利品指示物？"
+        },
+        {
+          "k": "custom",
+          "name": "attacker_near_trophy_holder",
+          "prompt": "持指示物的特工是否对该敌军可见且相距 2 寸内？"
+        }
+      ],
+      "effect": {
+        "attacker_attack_worsen": 1
+      },
+      "choice": {
+        "group": "equipment",
+        "name": "GRISLY TROPHY",
+        "prompt": "是否选派了这件装备？"
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "指示物每场一次获得；光环不限"
+      },
+      "timing": "被射击时",
+      "notes": "减 1 的是武器攻击属性（攻击骰数，最低留 1 颗）；获得指示物需先在 2 寸内使敌人失能（每场一次）。"
+    },
+    {
+      "id": "nemesis-claw:disconcerting-mimicry",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "DISCONCERTING MIMICRY",
+        "name_zh": "不安模仿",
+        "anchor": "kt_data/site/teams/nemesis-claw.json#/operatives/6/abilities/1"
+      },
+      "text_en": "PSYCHIC. Select one enemy operative within 6\" of this operative, then select one of the following for that enemy operative (you can only select each option once per battle): Until the end of its next activation, subtract 1 from its APL stat. Change its order. Perform a free Dash action with it (specify the location for your opponent to move it to). This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "nemesis-claw:6"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每个选项每场一次"
+      },
+      "timing": "执行该独特动作时",
+      "notes": "『改变其命令』选项可让隐蔽目标变为合法可选（射击合法性前置）；APL−1 与免费冲刺选项不建模。灵能（PSYKER）独特动作，不能在敌方控制范围内执行。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Astartes",
+      "why": "只含反应条款（无论命令皆可反应），不在射击序列；双射条款已入 shoot_count。反应射击不属本表口径。"
+    },
+    {
+      "name_en": "* Terrorchem",
+      "why": "使目标获得恐惧试剂指示物；数据集内无该指示物的射击数值效应。"
+    },
+    {
+      "name_en": "POISON OBJECTIVE",
+      "why": "任务动作与 2D3 直接伤害，不在射击序列内。"
+    },
+    {
+      "name_en": "Flay Them Alive",
+      "why": "禁止目标控制标识与执行任务动作，不影响射击。"
+    },
+    {
+      "name_en": "Appetite for Cruelty",
+      "why": "只在近战时给闪电爪致命 4+（对刀不验收）。"
+    },
+    {
+      "name_en": "Tyrant of the Skinning Pits",
+      "why": "只在近战／反击时减免 3 点及以上伤害 1 点。"
+    },
+    {
+      "name_en": "Icon Bearer",
+      "why": "只改标识控制判定（按 APL+1 计），不影响射击。"
+    },
+    {
+      "name_en": "WE HAVE COME FOR YOU",
+      "why": "冲锋结束移动时对控制范围敌人造成 D3 直接伤害，非射击序列。"
+    },
+    {
+      "name_en": "RETURN TO DARKNESS",
+      "why": "免费后撤或重新部署行动（移动），不改变射击规则本身；执行后本激活视为已移动，重型武器限制照常适用。"
+    },
+    {
+      "name_en": "VOX SCREAM",
+      "why": "阻止敌方激活，不影响射击序列。"
+    },
+    {
+      "name_en": "PROCLIVITY FOR MURDER",
+      "why": "使敌人失能后免费冲锋或冲刺（移动）。"
+    },
+    {
+      "name_en": "DIRTY FIGHTER",
+      "why": "只在反击时提前结算一个成功（对刀不验收）。"
+    },
+    {
+      "name_en": "CHAIN SNARE",
+      "why": "阻止后撤行动（移动限制）。"
+    },
+    {
+      "name_en": "COMMS JAMMERS",
+      "why": "禁止敌方 APL 增加，不属射击序列。"
+    }
+  ]
+}
