@@ -1,0 +1,847 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "mandrakes",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "默认单射；无全队或特工双射条款。"
+  },
+  "entries": [
+    {
+      "id": "mandrakes:soulstrike",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Soulstrike",
+        "name_zh": "灵魂打击",
+        "anchor": "kt_data/teams/mandrakes.json#/faction_rules/0"
+      },
+      "text_en": "The balefire hurled by the Mandrakes burns cold and fierce, fed by the tinder of their victim’s life force and animus. Conventional armour offers little protection against this insidious force.\nSome weapons in this team’s rules have the Soulstrike weapon rule below.\n*Soulstrike: Successful defence dice are determined differently. Each result that’s equal to or less than the target’s APL stat is a success and is retained. Each result that’s higher than the target’s APL stat is a fail and is discarded. Each result of 1 is always a critical success. Each other success is a normal success. Each result of 6 is always a fail.\nDesigner’s Note: Many of this kill team’s rules refer to an enemy operative’s APL stat. This would be the APL stat at the time the rule takes effect (i.e. including changes). If the operative doesn’t have an APL stat (e.g. NEMESIS operatives), treat its APL stat as 4 for the purposes of these rules).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "soulstrike",
+          "soulstrike *"
+        ]
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "目标掷防御骰判定成功时",
+      "notes": "魂击（灵能攻击，走射击动作序列）完全改写防御骰判定：结果≤目标当前 APL 为成功并保留、>APL 为失败弃掉、1 恒为暴成、6 恒为失败。设计注：无 APL 属性的特工按 APL 4 计（NOVEMBER '26 勘误新增句，数据集已按现行正文覆盖）。官方问答：魂击优先于'5+ 保留为暴成'类规则（如 Hardy）；行动中属性不变——生惧尖叫的晕眩减 APL 不影响同一序列的防御判定。引擎无此判定模式（ENGINE 不支持），本条只列不算：射击计算仍按目标豁免属性判定，结果须人工按上式校正。"
+    },
+    {
+      "id": "mandrakes:umbral-entities-ignore-pierce",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Umbral Entities",
+        "name_zh": "幽影存在",
+        "anchor": "kt_data/teams/mandrakes.json#/faction_rules/2"
+      },
+      "text_en": "The Mandrakes’ physical forms shift and shudder like shadows smothering the last light of a guttering torch. Those rare survivors of their attacks describe the Mandrakes blending with the encroaching darkness, or even vanishing from sight altogether, confounding the increasingly panicked aim of their prey as they flitter ever closer.\nWhenever an operative is shooting a friendly MANDRAKE operative, ignore the Piercing weapon rule. Whenever a friendly MANDRAKE operative is WITHIN SHADOW, improve its Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "ignore_pierce＝无视对方的穿刺与穿暴（饱和照常）。任务口径确认：幽影实体的守方两段分建两条（本条与 mandrakes:umbral-entities-shadow-save）。"
+    },
+    {
+      "id": "mandrakes:umbral-entities-shadow-save",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Umbral Entities",
+        "name_zh": "幽影存在",
+        "anchor": "kt_data/teams/mandrakes.json#/faction_rules/2"
+      },
+      "text_en": "The Mandrakes’ physical forms shift and shudder like shadows smothering the last light of a guttering torch. Those rare survivors of their attacks describe the Mandrakes blending with the encroaching darkness, or even vanishing from sight altogether, confounding the increasingly panicked aim of their prey as they flitter ever closer.\nWhenever an operative is shooting a friendly MANDRAKE operative, ignore the Piercing weapon rule. Whenever a friendly MANDRAKE operative is WITHIN SHADOW, improve its Save stat by 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_shadow",
+          "prompt": "被射击的曼德拉是否处于阴影（WITHIN SHADOW：距不低于它的重型地形 1 寸内、底座任意部分位于制高点地形下方、或暗影传送门标识在其控制范围内）？"
+        }
+      ],
+      "effect": {
+        "save_add": 1
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算防御骰时",
+      "notes": "豁免属性提升 1（引擎 max(2, save−1)），与掩体豁免改善不同层；与其他豁免改善程序取优。阴影定义见阵营规则（not_for_shooting）。"
+    },
+    {
+      "id": "mandrakes:shadow-passage-no-shoot",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Shadow Passage",
+        "name_zh": "暗影通道",
+        "anchor": "kt_data/teams/mandrakes.json#/faction_rules/1"
+      },
+      "text_en": "Mandrakes can slip into the slightest patch of shadow as if vanishing into dark waters, only to crawl forth from another patch of gloom as though the intervening distance doesn’t exist. This sinister ability allows them to bypass sentries and defences unseen, and to pounce upon their victims from unexpected quarters.\nOnce per turning point, one friendly MANDRAKE operative WITHIN SHADOW can use a SHADOW PASSAGE when it performs the Reposition action. If it does, don’t move it. Instead, remove it from the killzone and set it back up WITHIN SHADOW in a location it can be placed. When you set it back up, it cannot:\n- Be within control range of an enemy operative.\n- Be a valid target for an enemy operative.\n- Perform the Shoot or Fight action until the start of the next turning point.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "reentered_via_shadow_passage",
+          "prompt": "该特工是否在本转折点经暗影通道重新入场（在其下次激活开始前不能执行射击或近战行动）？"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "选择行动时（合法性限制）",
+      "notes": "经暗影通道（处于阴影时重新部署：移出再于阴影处落位）入场的特工，下次激活开始前不能执行射击或近战行动。重设时还不能处于敌方控制范围、不能成为敌方可选目标（后者不建模，供程序提示）。每转折点一次、每队一名（织影者的暗影传送门可放宽，见 not_for_shooting）。"
+    },
+    {
+      "id": "mandrakes:gloaming-shroud",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "GLOAMING SHROUD",
+        "name_zh": "阴暗尸布",
+        "anchor": "kt_data/teams/mandrakes.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever an operative is shooting a friendly MANDRAKE operative that’s WITHIN SHADOW, you can retain one of your defence dice as a normal success without rolling it (in addition to a cover save, if any).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_within_shadow",
+          "prompt": "被射击的曼德拉是否处于阴影（WITHIN SHADOW：距不低于它的重型地形 1 寸内、底座任意部分位于制高点地形下方、或暗影传送门标识在其控制范围内）？"
+        }
+      ],
+      "effect": {
+        "cover_save_add": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰时",
+      "ambiguity": true,
+      "notes": "两读：原文'不掷直留一颗普成（若有掩体豁免则额外）'——(A) 直留普成机制上等同掩体豁免、按掩体豁免结算（被饱和剥掉、需已能保留掩体豁免）；(B) 它明写'除掩体豁免外额外'、非掩体豁免，饱和不剥、不在掩体中也照得。回核裁定 B 更贴原文（括号自证'额外于掩体豁免'，且原文无 'if you can retain any cover saves' 闸门）；维持现 effect（cover_save_add=引擎 A 口径），差异分支：目标不在掩体或被饱和时，本表少算这颗直留普成（对射手偏高）。程序层拟增'非掩体类免掷直留普成'键（如 extra_retain_norm），增后把 effect 迁移过去。战略计谋效果持续本转折点。"
+    },
+    {
+      "id": "mandrakes:inescapable-nightmare",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "INESCAPABLE NIGHTMARE",
+        "name_zh": "梦魇，无法逃脱",
+        "anchor": "kt_data/teams/mandrakes.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly MANDRAKE operative is shooting, fighting or retaliating, if it’s WITHIN SHADOW, you can re-roll one of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "shooter_within_shadow",
+          "prompt": "射手是否处于阴影中（WITHIN SHADOW：距不低于它的重型地形 1 寸内、底座任意部分位于制高点地形下方、或暗影传送门标识在其控制范围内）？"
+        }
+      ],
+      "effect": {
+        "reroll_one": 1
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "重掷一颗攻击骰；近战与反击分支不建模。战略计谋效果持续本转折点（双射两发都算）。"
+    },
+    {
+      "id": "mandrakes:oubliex",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Oubliex",
+        "name_zh": "欧伯列斯",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Whenever this operative is readied, or if this operative incapacitates an enemy operative with its huskblade, its oubliex becomes active. Whenever its oubliex is active and an attack dice would inflict damage on this operative, you can roll one D6: on a 5+, ignore the damage inflicted from that attack dice and its oubliex is no longer active.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "mandrakes:mandrake-nightfiend"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "oubliex_active",
+          "prompt": "暗夜恶魔的欧伯列斯是否处于激活状态（进入就绪时或用虚壳利刃使敌残废时激活；成功忽略一次伤害后失效）？"
+        }
+      ],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "each",
+            "chance": "5+"
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（每次激活后至多成功一次）"
+      },
+      "timing": "被一颗将造成伤害的攻击骰命中时掷骰",
+      "notes": "欧伯列斯激活期间，每颗将造成伤害的攻击骰掷 D6，5+ 则整颗忽略（amount 99 约定）。激活在进入就绪时或用虚壳利刃（近战）使敌残废时获得；成功忽略后即失效——该失效未建模（同序列后续骰引擎仍会掷），属对守方偏乐观。官方问答：敌人因残废触发的伤害（如 Unending Bloodshed）时机已过，欧伯列斯不再激活。虚壳利刃分支属近战，不建模。"
+    },
+    {
+      "id": "mandrakes:wreathe-in-balefire",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WREATHE IN BALEFIRE",
+        "name_zh": "荒火萦绕",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/1/abilities/1"
+      },
+      "text_en": "Select one operative visible to this operative that doesn’t have one of your Balefire tokens. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), that selected operative gains one of your Balefire tokens. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行荒火萦绕独特行动时（1AP）",
+      "notes": "前置动作条目：给一名可见且无荒火指示物的特工一枚荒火指示物，持续到潜渊者下次激活开始、其残废或再次执行本行动。射击侧效果见 mandrakes:balefire-attack / mandrakes:balefire-defender，经 setup 关联。不能在敌方控制范围内执行。"
+    },
+    {
+      "id": "mandrakes:balefire-attack",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Balefire",
+        "name_zh": "荒火",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever a friendly MANDRAKE operative is shooting an enemy operative that has one of your Balefire tokens, add 1 to both Dmg stats of that friendly operative’s ranged weapons, and those weapons have the Saturate weapon rule. Whenever an operative is shooting a friendly MANDRAKE operative that has one of your Balefire tokens, subtract 1 from both Dmg stats of that operative’s ranged weapons (to a minimum of 1).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "balefire",
+          "prompt": "目标身上是否有荒火指示物（潜渊者的荒火萦绕行动所给）？"
+        }
+      ],
+      "setup": "mandrakes:wreathe-in-balefire",
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 1
+        },
+        "add_rules": [
+          "saturate"
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "指示物存在期间"
+      },
+      "timing": "执行射击动作时",
+      "notes": "任意己方曼德拉特工射击带荒火指示物的目标：普伤与暴伤各+1，且远程武器获饱和。指示物须先由潜渊者执行荒火萦绕行动。"
+    },
+    {
+      "id": "mandrakes:balefire-defender",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Balefire",
+        "name_zh": "荒火",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever a friendly MANDRAKE operative is shooting an enemy operative that has one of your Balefire tokens, add 1 to both Dmg stats of that friendly operative’s ranged weapons, and those weapons have the Saturate weapon rule. Whenever an operative is shooting a friendly MANDRAKE operative that has one of your Balefire tokens, subtract 1 from both Dmg stats of that operative’s ranged weapons (to a minimum of 1).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "balefire",
+          "prompt": "被射击的曼德拉身上是否有荒火指示物（潜渊者的荒火萦绕行动所给）？"
+        }
+      ],
+      "setup": "mandrakes:wreathe-in-balefire",
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 1,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "指示物存在期间"
+      },
+      "timing": "结算伤害时",
+      "notes": "带荒火指示物的己方曼德拉被射时，攻方远程武器普伤与暴伤各−1（每颗）。原文写明面板最低为 1；引擎逐颗下限为 0——普伤 1 的武器引擎会减到 0，词表无'面板下限'键，按引擎口径登记（对守方偏乐观）。"
+    },
+    {
+      "id": "mandrakes:haunting-focus",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Haunting Focus",
+        "name_zh": "阴魂不散的注视",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/3/abilities/0"
+      },
+      "text_en": "STRATEGIC GAMBIT. Select one enemy operative. Until the Ready step of the next Strategy phase, it gains your Haunting Focus token. The next time your opponent would activate an enemy operative that has your Haunting Focus token, if this operative is ready, you can activate this operative first (you cannot do so if you also rolled to prevent that operative’s activation with the NIGHTFIEND operative’s Harrowing Whispers additional rule during this turning point). If you do, during that activation, this operative must shoot against or fight against that enemy operative, and cannot do so against any other enemy operatives until it does (if this isn’t possible, this operative’s activation is cancelled). After completing this operative’s activation, your opponent activates that enemy operative (if possible), or activates a different enemy operative if they can’t.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "mandrakes:mandrake-dirgemaw"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "strategic_gambit",
+        "name": "haunting-focus",
+        "prompt": "本转折点是否启动了〈阴魂不散的注视〉战略计谋（标记指定敌特工）？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次（战略计谋）"
+      },
+      "timing": "战略阶段启动，指定目标",
+      "notes": "合法性约束：标记一名敌特工；挽歌之喉下次就绪时可先于其激活，且该激活必须先射击或近战该目标、此前不能对其他敌特工这样做（做不到则取消激活）——改变射击的目标合法性与时序，不改骰，供程序提示。官方问答：被对手规则阻止射击/近战时激活照常继续（视为已满足要求）；两个挽歌之喉互标时按官方答复 B 先动。"
+    },
+    {
+      "id": "mandrakes:pareidolic-projection-action",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PAREIDOLIC PROJECTION",
+        "name_zh": "投射空想幻视",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Select one enemy operative that’s a valid target for this operative or is WITHIN SHADOW. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 and subtract 2\" from its Move stat (these aren’t cumulative with being injured). This operative cannot perform this action while within control range of an enemy operative, unless the only enemy operative it’s within control range of is selected for this action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "mandrakes:mandrake-dirgemaw"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行投射空想幻视独特行动时（1AP）",
+      "notes": "前置动作条目：选一名对其是有效目标或处于阴影（WITHIN SHADOW）的敌特工；到挽歌之喉下次激活开始、其残废或再次执行为止，该敌特工武器命中恶化 1、移动−2（移动不建模；两项均不与受创叠加）。射击侧效果见 mandrakes:pareidolic-projection-hit，经 setup 关联。"
+    },
+    {
+      "id": "mandrakes:pareidolic-projection-hit",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PAREIDOLIC PROJECTION",
+        "name_zh": "投射空想幻视",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/3/abilities/1"
+      },
+      "text_en": "Select one enemy operative that’s a valid target for this operative or is WITHIN SHADOW. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), worsen the Hit stat of that enemy operative’s weapons by 1 and subtract 2\" from its Move stat (these aren’t cumulative with being injured). This operative cannot perform this action while within control range of an enemy operative, unless the only enemy operative it’s within control range of is selected for this action.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_is_pareidolic_target",
+          "prompt": "射击的敌方特工是否是投射空想幻视选中的目标？"
+        }
+      ],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "injured"
+            }
+          ],
+          "effect": {},
+          "note": "该敌方射手已重创：合计仍恶化 1（核心重创已由程序处理），不叠加"
+        }
+      ],
+      "setup": "mandrakes:pareidolic-projection-action",
+      "effect": {
+        "attacker_hit_worsen": 1
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "效果期内"
+      },
+      "timing": "该敌方特工射击我方时",
+      "notes": "更具体的变体在前：目标已重创时核心重创已恶化命中 1，原文'不与受创叠加'，故无额外恶化；未重创时才减攻方命中。"
+    },
+    {
+      "id": "mandrakes:weave-darkness-place",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WEAVE DARKNESS",
+        "name_zh": "编织暗影",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Remove your Weave Darkness marker from the killzone (if any). Then place your Weave Darkness marker visible to this operative, or on Vantage terrain of a terrain feature visible to this operative. That marker creates an area of smoke with the same size and effects as a smoke grenade (see universal equipment), except you don’t remove it during the following turning point. If this operative is incapacitated, remove your Weave Darkness marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限（同标识同刻一枚）"
+      },
+      "timing": "执行编织暗影独特行动时（1AP）",
+      "notes": "前置动作条目：在可见处（或可见地形模型的制高点地形上）放编织暗影标识，创造与烟雾手雷同大小同效果的烟雾区域，只是不在下一转折点移除；织影者残废时移除；不能在敌方控制范围内执行。三个烟雾效果条目（target-obscured / shooter-obscured / pierce-downgrade）经 setup 关联，口径与 universal.json 烟雾条目一致。"
+    },
+    {
+      "id": "mandrakes:weave-darkness-target-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WEAVE DARKNESS",
+        "name_zh": "编织暗影",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Remove your Weave Darkness marker from the killzone (if any). Then place your Weave Darkness marker visible to this operative, or on Vantage terrain of a terrain feature visible to this operative. That marker creates an area of smoke with the same size and effects as a smoke grenade (see universal equipment), except you don’t remove it during the following turning point. If this operative is incapacitated, remove your Weave Darkness marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "target_in_smoke"
+        },
+        {
+          "k": "custom",
+          "name": "smoke_dist_over_2in",
+          "prompt": "射手与该特工的距离是否超过 2 寸？"
+        }
+      ],
+      "setup": "mandrakes:weave-darkness-place",
+      "effect": {
+        "counts_as_obscured": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "被射击特工完全在烟雾区域内、射手距其超过 2 寸时，其被遮挡——攻方须弃一颗自选成功、暴成全部按普成保留。用 SCHEMA counts_as_obscured 键表达（同 universal:smoke-target-obscured）。"
+    },
+    {
+      "id": "mandrakes:weave-darkness-shooter-obscured",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WEAVE DARKNESS",
+        "name_zh": "编织暗影",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Remove your Weave Darkness marker from the killzone (if any). Then place your Weave Darkness marker visible to this operative, or on Vantage terrain of a terrain feature visible to this operative. That marker creates an area of smoke with the same size and effects as a smoke grenade (see universal equipment), except you don’t remove it during the following turning point. If this operative is incapacitated, remove your Weave Darkness marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "attacker_in_smoke"
+        },
+        {
+          "k": "custom",
+          "name": "smoke_dist_over_2in",
+          "prompt": "射手与该特工的距离是否超过 2 寸？"
+        }
+      ],
+      "setup": "mandrakes:weave-darkness-place",
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作掷攻击骰时",
+      "notes": "射手完全在烟雾区域内、目标距其超过 2 寸时，目标对射手被遮挡（原文 vice versa 一向），攻方按遮挡弃一颗自选成功、暴成全部按普成保留。对己方的减益：由场景按 obscured=True 传参，故 affects non_damage、只列不算（同 universal:smoke-shooter-obscured）。"
+    },
+    {
+      "id": "mandrakes:weave-darkness-pierce-downgrade",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WEAVE DARKNESS",
+        "name_zh": "编织暗影",
+        "anchor": "kt_data/teams/mandrakes.json#/operatives/4/abilities/1"
+      },
+      "text_en": "Remove your Weave Darkness marker from the killzone (if any). Then place your Weave Darkness marker visible to this operative, or on Vantage terrain of a terrain feature visible to this operative. That marker creates an area of smoke with the same size and effects as a smoke grenade (see universal equipment), except you don’t remove it during the following turning point. If this operative is incapacitated, remove your Weave Darkness marker from the killzone. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": [
+          "piercing"
+        ]
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "target_in_smoke"
+        },
+        {
+          "k": "custom",
+          "name": "smoke_dist_over_2in",
+          "prompt": "射手与该特工的距离是否超过 2 寸？"
+        }
+      ],
+      "setup": "mandrakes:weave-darkness-place",
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作选定武器时",
+      "notes": "射击完全处于烟雾区域内的目标时穿刺 2/穿暴 2 降为 1（仅恰为 2 时降；穿 3+ 遇烟雾无原文不改值）。词表无降级键：引擎经烟雾参数实现（同 universal:smoke-pierce-downgrade），本条只列不算。"
+    },
+    {
+      "id": "mandrakes:shadow-glyph",
+      "source": {
+        "type": "equipment",
+        "name_en": "SHADOW GLYPH",
+        "name_zh": "暗影铭文",
+        "anchor": "kt_data/teams/mandrakes.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when a friendly MANDRAKE operative is activated WITHIN SHADOW, you can use this rule. If you do, until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "activated_within_shadow",
+          "prompt": "该特工本激活开始时是否处于阴影（WITHIN SHADOW，暗影铭文的触发条件）？"
+        },
+        {
+          "k": "flag",
+          "name": "conceal_order"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "attacker_not_within_2",
+          "prompt": "射手距该特工是否超过 2 寸？（2 寸以内本规则不适用）"
+        }
+      ],
+      "choice": {
+        "group": "equipment",
+        "name": "shadow-glyph",
+        "prompt": "是否选派了〈暗影铭文〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "被激活时使用，效果至其下次激活开始",
+      "notes": "触发条件＝激活时处于阴影（WITHIN SHADOW，见首条谓词），此后隐匿命令且在掩体中即不可被选为目标，优先于索敌、制高点等一切规则，唯射手 2 寸内例外；只改可选目标合法性，不改骰数（引擎不建合法目标集，供程序提示）。勘误所载第二句改文已并入现行正文。"
+    },
+    {
+      "id": "mandrakes:soul-gem",
+      "source": {
+        "type": "equipment",
+        "name_en": "SOUL GEM",
+        "name_zh": "魂之宝石",
+        "anchor": "kt_data/teams/mandrakes.json#/equipment/faction/2"
+      },
+      "text_en": "Once per turning point, when a friendly MANDRAKE operative is performing the Shoot action and you select a baleblast, you can use this rule. If you do, until the end of that action, that weapon has the Blast 1\" weapon rule.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "baleblast"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "soul-gem",
+        "prompt": "是否选派了〈魂之宝石〉？"
+      },
+      "tier": "T2",
+      "duration": "action",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "荒火爆焰获爆炸 1\"：爆炸次要目标（多目标序列）引擎不建模，主目标序列数值不变，只列不算。"
+    },
+    {
+      "id": "mandrakes:bone-darts",
+      "source": {
+        "type": "equipment",
+        "name_en": "BONE DARTS",
+        "name_zh": "骨镖",
+        "anchor": "kt_data/teams/mandrakes.json#/equipment/faction/3"
+      },
+      "text_en": "Once per turning point, a friendly MANDRAKE operative can use the following ranged weapon:\nNAME ATK HIT DMG\nBone dart 4 3+ 2/4\nWR\nRange 6\", Rending, Silent",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "bone_darts_selected",
+          "prompt": "本次射击是否使用骨镖（临时远程武器）？"
+        },
+        {
+          "k": "range_max",
+          "v": 6
+        }
+      ],
+      "choice": {
+        "group": "equipment",
+        "name": "bone-darts",
+        "prompt": "是否选派了〈骨镖〉？"
+      },
+      "effect": {
+        "add_rules": [
+          "rending"
+        ],
+        "can_shoot_concealed": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一名特工"
+      },
+      "timing": "执行射击动作时",
+      "notes": "临时武器面板 Bone dart 4/3+/2/4、射程 6\"、撕裂、安静：引擎不能换武器，攻击骰数/命中/伤害按所选数据卡武器面板计——相对骨镖，荒火爆焰（4/3+/3/4）普伤偏高 1、荒火喷涌攻 5、生惧尖叫 5/2+/2/2，请自行校正；射程 6\" 用 range_max 表达。安静＝隐匿命令下也能射击，以 can_shoot_concealed 表达。数据集文本已按官方覆盖（表格连排剔除冗余武器名）。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Within Shadow",
+      "why": "阴影状态的定义条款（重型地形 1 寸内/底座在制高点下方/传送门标识在控制范围内）——被各条目 when 谓词引用，本身无数值"
+    },
+    {
+      "name_en": "Soul Harvest",
+      "why": "灵魂收割点数换 APL+1 或回血（APL 不建模）"
+    },
+    {
+      "name_en": "Part Collector",
+      "why": "敌人后撤时造 2D3 伤（移动层，非射击序列）"
+    },
+    {
+      "name_en": "Harrowing Whispers",
+      "why": "掷骰阻止敌方激活（激活层）"
+    },
+    {
+      "name_en": "Shadow Portal",
+      "why": "暗影传送门标识放置与暗影通道放宽（移动/部署层）"
+    },
+    {
+      "name_en": "CREEPING HORROR",
+      "why": "免费冲刺行动（移动层）"
+    },
+    {
+      "name_en": "BLADE IN THE DARK",
+      "why": "隐匿命令下可冲锋（移动/合法性，非射击骰）"
+    },
+    {
+      "name_en": "SLITHER OUT OF SIGHT",
+      "why": "只改命令（交战改隐匿）；命令对可选目标的合法性由核心条款处理"
+    },
+    {
+      "name_en": "SOUL FEAST",
+      "why": "射击序列结束后按 APL×造伤骰数回血（只回血，不改骰与伤害）"
+    },
+    {
+      "name_en": "NOWHERE TO HIDE",
+      "why": "穿行地形（移动层）"
+    },
+    {
+      "name_en": "SHADOW'S BITE",
+      "why": "近战反击时守方先结算第一颗攻击骰（对刀不验收）"
+    },
+    {
+      "name_en": "CHAIN SNARE",
+      "why": "阻止后撤行动（移动限制）"
+    },
+    {
+      "name_en": "Shadow Warrior",
+      "why": "只加幽钢利刃（近战武器）的暴伤（对刀不验收）"
+    },
+    {
+      "name_en": "Balefire（huskblade 分支）",
+      "why": "欧伯列斯的虚壳利刃激活途径属近战（对刀不验收）"
+    }
+  ]
+}

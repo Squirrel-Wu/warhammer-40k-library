@@ -1,0 +1,776 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "blades-of-khaine",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "默认单射；神官的双射与星陨计谋的双射见 shoot_count_overrides。"
+  },
+  "shoot_count_overrides": [
+    {
+      "n": 2,
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:howling-banshee-exarch",
+          "blades-of-khaine:striking-scorpion-exarch"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "This operative can perform two Shoot or two Fight actions during its activation.",
+      "anchor": "kt_data/teams/blades-of-khaine.json#/operatives/0/abilities/1",
+      "when": null,
+      "weapon_applies": null,
+      "note": "三名神官同文（凶暴复仇者/狂嚎女妖/突击战蝎神官）；两次射击或两次近战二选一，射击武器不限。"
+    },
+    {
+      "n": 2,
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "text_en": "Use this firefight ploy during a friendly BLADES OF KHAINE operative’s activation. During that activation, that operative can perform two Shoot actions.",
+      "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/firefight/1",
+      "when": [
+        {
+          "k": "flag",
+          "name": "starfall_used",
+          "prompt": "该特工本激活是否使用了星陨交战计谋（1CP：本激活可执行两次射击行动）？"
+        }
+      ],
+      "weapon_applies": null,
+      "note": "任意凯恩之刃特工；星陨（STARFALL）为 1CP 交火计谋、每转折点一次（核心规则：每计谋每转折点限一次）；与神官双射同上限（每激活至多两次射击），不叠加为四次。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "blades-of-khaine:defence-tactics",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Defence Tactics",
+        "name_zh": "防御战术",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/operatives/0/abilities/0"
+      },
+      "text_en": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it’s shooting an enemy operative that does, this operative’s weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:dire-avenger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "self_contests_marker",
+              "prompt": "该特工（射手）是否正在争夺一个目标标识或你的任务标识？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "射手自身正在争夺标识"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_contests_marker",
+              "prompt": "被射击的敌方特工是否正在争夺一个目标标识或你的任务标识？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "目标正在争夺标识"
+        }
+      ],
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "两名凶暴复仇者（神官与战士）同文，一张条目登记。两条件为或，用互斥变体表达，都不成立则无效果。平衡＝可重掷一颗攻击骰。"
+    },
+    {
+      "id": "blades-of-khaine:shimmershield",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Shimmershield",
+        "name_zh": "微光护盾",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/operatives/0/abilities/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly BLADES OF KHAINE operative that’s visible to and within 2\" of this operative, ignore the Piercing weapon rule. This operative only has this rule if you select the shimmershield weapon option.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_near_shimmershield",
+          "prompt": "被射击特工是否对微光护盾神官可见且在其 2 寸内？"
+        }
+      ],
+      "choice": {
+        "group": "operative_option",
+        "name": "shimmershield",
+        "prompt": "凶暴复仇者神官是否选择了微光护盾武器选项？"
+      },
+      "effect": {
+        "ignore_pierce": true
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击时",
+      "notes": "保护的是神官 2 寸内可见的己方凯恩之刃特工（含情形按问句确认）。ignore_pierce＝无视对方的穿刺与穿暴。原文只写 Piercing（附录把 Piercing Crits 列于 Piercing 词条下，是否一并归零属两读；本表按引擎键口径穿刺与穿暴都归零）。微光护盾是神官的武器配装选项，须战前选派；官方问答无涉。该能力属神官特工，官方本版卡片在（区别于执政官之手的大副），数据集逐字一致。"
+    },
+    {
+      "id": "blades-of-khaine:slicing-hurricane",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "THE SLICING HURRICANE",
+        "name_zh": "切刀飓风",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/0"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Reposition action. That operative can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Reposition action can be used after it does so). You must select its shuriken catapult, shuriken pistol or twin shuriken catapult for that Shoot action.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:dire-avenger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "slicing-hurricane",
+        "prompt": "本次使用的支派技艺是否为〈切刀飓风〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "凶暴复仇者执行重新部署行动时",
+      "notes": "在重新部署行动中途执行射击（须在可放置位置射，剩余移动距离射后可继续用），限选星镖枪、星镖手枪或双联星镖枪。词表无额外射击次数键，射击次数不建模。官方问答：能双射的特工可在同一次重新部署行动中执行两场射击（A: Yes）。"
+    },
+    {
+      "id": "blades-of-khaine:death-of-a-thousand-blades",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "DEATH OF A THOUSAND BLADES",
+        "name_zh": "千刃之死",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/1"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Shoot action and you select a shuriken catapult or twin shuriken catapult. Until the end of that action, that weapon has the Torrent 2\" weapon rule, but you cannot select more than one secondary target.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:dire-avenger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "shuriken catapult"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "death-of-a-thousand-blades",
+        "prompt": "本次使用的支派技艺是否为〈千刃之死〉？"
+      },
+      "tier": "T2",
+      "duration": "action",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "执行射击动作时",
+      "notes": "只给洪流 2\"（选次要目标）：多目标序列引擎不建模，主目标序列数值不变，只列不算。"
+    },
+    {
+      "id": "blades-of-khaine:vigilance-of-the-avenger",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "VIGILANCE OF THE AVENGER",
+        "name_zh": "复仇者的守望",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/2"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Shoot action and you select a shuriken catapult or twin shuriken catapult. Until the end of that action, that weapon has the Lethal 5+ weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:dire-avenger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "shuriken catapult"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "vigilance-of-the-avenger",
+        "prompt": "本次使用的支派技艺是否为〈复仇者的守望〉？"
+      },
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "lethal",
+            "x": 5
+          }
+        ]
+      },
+      "tier": "T2",
+      "duration": "action",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "执行射击动作时",
+      "notes": "致命 5+：命中骰掷出 5+ 即为暴成。武器名含 shuriken catapult 的子串匹配同时覆盖双联星镖枪。"
+    },
+    {
+      "id": "blades-of-khaine:unstinting-immovable",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "UNSTINTING, IMMOVABLE",
+        "name_zh": "灵活且坚固",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/3"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE when an operative is shooting a friendly DIRE AVENGER operative, and you’ve rolled two or more fails. You can discard one of them to retain the other as a normal success instead.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:dire-avenger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "unstinting-immovable",
+        "prompt": "本次使用的支派技艺是否为〈灵活且坚固〉？"
+      },
+      "effect": {
+        "def_salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "掷完防御骰后",
+      "notes": "守方版捞骰：掷出两个或更多失败时弃一颗、另一颗按普成保留，与 kasrkin:relics-of-cadia 同键。原文限被射者为凶暴复仇者（friendly DIRE AVENGER operative），applies 已收窄到神官与战士两名。"
+    },
+    {
+      "id": "blades-of-khaine:raging-heat",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "RAGING HEAT OF THE DYING FLAME",
+        "name_zh": "炽热亡火",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/4"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE during a friendly DIRE AVENGER operative’s activation. Until the start of that operative’s next activation, you can ignore any changes to its stats from being injured (including its weapons’ stats).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:dire-avenger-exarch",
+          "blades-of-khaine:dire-avenger-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "injured"
+        }
+      ],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "raging-heat-of-the-dying-flame",
+        "prompt": "本次使用的支派技艺是否为〈炽热亡火〉？"
+      },
+      "effect": {
+        "ignore_injured": true
+      },
+      "tier": "T2",
+      "duration": "activation",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "射击时（该特工已重创才有意义）",
+      "notes": "忽略重创带来的全部属性变化（including its weapons' stats）：核心规则中重创＝移动−2\"＋武器命中恶化 1——射击相关的命中恶化由 ignore_injured 表达（移动部分与射击序列无关）。效果窗口到该特工下次激活开始；对该特工的射击而言窗口即本次激活，故 duration=activation——本激活内的双射两发都在窗口内、都算，而非只作用一发。"
+    },
+    {
+      "id": "blades-of-khaine:shriek-that-kills",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "SHRIEK-THAT-KILLS",
+        "name_zh": "杀戮尖叫",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/9"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is performing the Shoot action. Until the end of that action, that operative can use the following ranged weapon: NAME ATK HIT DMG Shriek-that-kills 5 3+ 1/2 WR Range 6\", Saturate, Seek Light, Stun, Torrent 1\"",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:howling-banshee-exarch",
+          "blades-of-khaine:howling-banshee-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "shriek_weapon_selected",
+          "prompt": "本次射击是否使用杀戮尖叫的临时远程武器？"
+        },
+        {
+          "k": "range_max",
+          "v": 6
+        }
+      ],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "shriek-that-kills",
+        "prompt": "本次使用的支派技艺是否为〈杀戮尖叫〉？"
+      },
+      "effect": {
+        "add_rules": [
+          "saturate"
+        ],
+        "seek_light": true
+      },
+      "tier": "T2",
+      "duration": "action",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "执行射击动作时",
+      "notes": "临时武器面板 Shriek-that-kills 5/3+/1/2、射程 6\"：引擎不能换武器，攻击骰数/命中/伤害按所选数据卡武器面板计（相对临时武器普暴伤偏高，请自行校正）；射程 6\" 用 range_max 表达。晕眩（减APL）与洪流 1\" 多目标只列不算。"
+    },
+    {
+      "id": "blades-of-khaine:one-with-the-gloom",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "ONE WITH THE GLOOM",
+        "name_zh": "伴影之裔",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/14"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE during a friendly STRIKING SCORPION operative’s activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+      "side": "defender",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:striking-scorpion-exarch",
+          "blades-of-khaine:striking-scorpion-warrior"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "conceal_order"
+        },
+        {
+          "k": "target_in_cover",
+          "v": true
+        },
+        {
+          "k": "custom",
+          "name": "attacker_not_within_2",
+          "prompt": "射手距该特工是否超过 2 寸？（2 寸以内本规则不适用）"
+        }
+      ],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "one-with-the-gloom",
+        "prompt": "本次使用的支派技艺是否为〈伴影之裔〉？"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "敌方选择可选目标时",
+      "notes": "隐匿命令且在掩体中即不可被选为目标，优先于索敌、制高点等一切规则，唯射手 2 寸内例外；只改可选目标合法性，不改骰数（引擎不建合法目标集，供程序提示）。效果持续到其下次激活开始。"
+    },
+    {
+      "id": "blades-of-khaine:scorpions-eye",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "SCORPION’S EYE",
+        "name_zh": "战蝎之眼",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategic_asset/12"
+      },
+      "text_en": "Use this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative is performing the Shoot action and you select a shuriken pistol. Until the end of that action, that weapon has the Seek Light weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "blades-of-khaine:striking-scorpion-warrior",
+          "blades-of-khaine:striking-scorpion-exarch"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "shuriken pistol"
+        ],
+        "weapon_name_none": [
+          "twin shuriken pistols"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "aspect_technique",
+        "name": "scorpions-eye",
+        "prompt": "本次使用的支派技艺是否为〈战蝎之眼〉？"
+      },
+      "effect": {
+        "seek_light": true
+      },
+      "tier": "T2",
+      "duration": "action",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点每种一次（全队同支派部署时每种两次）；每次激活或反制限用一种技艺"
+      },
+      "timing": "选择有效目标时",
+      "notes": "索敌（轻型）：目标不能借轻型地形作掩体（可选性放开，不剥掩体豁免）。weapon_name_none 排除双联星镖手枪（原文限 a shuriken pistol）。"
+    },
+    {
+      "id": "blades-of-khaine:forewarned",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FOREWARNED",
+        "name_zh": "预警",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategy/0"
+      },
+      "text_en": "Whenever an operative is shooting a ready friendly BLADES OF KHAINE operative, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_ready",
+          "prompt": "被射击的凯恩之刃特工是否就绪（本转折点尚未激活）？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "重掷任意数量同一结果的防御骰（如全部 2）；战略计谋：战略阶段启动，效果持续本转折点。"
+    },
+    {
+      "id": "blades-of-khaine:khaines-vengeance",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "KHAINE’S VENGEANCE",
+        "name_zh": "凯恩的复仇",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly BLADES OF KHAINE operative is shooting an expended enemy operative, that friendly operative’s ranged weapons have the Ceaseless weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_expended",
+          "prompt": "目标是否已耗尽（本转折点已激活完毕，非就绪）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "不懈＝重掷任意一颗结果相同的失败攻击骰面（引擎口径：重投失败面中计数最大一面的全部骰）。战略计谋效果持续本转折点，双射两发都算。"
+    },
+    {
+      "id": "blades-of-khaine:contempt",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "CONTEMPT",
+        "name_zh": "蔑视",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when a friendly BLADES OF KHAINE operative is retaliating or an enemy operative is shooting it, after your opponent rolls their attack dice, but before re-rolls. Until the end of the sequence, your opponent cannot re-roll their attack dice (if your opponent declared the use of any firefight ploys during that sequence that would allow them to re-roll, that ploy is cancelled and the CP spent on it is refunded).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "deny_attacker_rerolls": true
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "对手掷完攻击骰后、重掷前",
+      "notes": "近战反击分支不建模。计谋取消与 CP 退还条款（对手已宣布的可重掷计谋被取消、CP 退还）在程序的对局簿记层，不进数值。限次只作用一发（双射时另一发不算）。"
+    },
+    {
+      "id": "blades-of-khaine:rune-of-shielding",
+      "source": {
+        "type": "equipment",
+        "name_en": "RUNE OF SHIELDING",
+        "name_zh": "守护符文",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/equipment/faction/1"
+      },
+      "text_en": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly BLADES OF KHAINE operative, you can ignore that inflicted damage.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "rune-of-shielding",
+        "prompt": "是否选派了〈守护符文〉？"
+      },
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "被一颗攻击骰打出普伤时",
+      "notes": "amount 99＝整颗普伤忽略（与 nemesis-claw:portent 同约定）；scope first＝每条射击序列至多一次；每场一次的簿记由调用方处理。"
+    },
+    {
+      "id": "blades-of-khaine:wraithbone-talisman",
+      "source": {
+        "type": "equipment",
+        "name_en": "WRAITHBONE TALISMAN",
+        "name_zh": "灵骨护符",
+        "anchor": "kt_data/teams/blades-of-khaine.json#/equipment/faction/3"
+      },
+      "text_en": "Once per turning point, when a friendly BLADES OF KHAINE operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "wraithbone-talisman",
+        "prompt": "是否选派了〈灵骨护符〉？"
+      },
+      "effect": {
+        "salvage_fail_on_two_fails": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "掷出两个或更多失败时弃一颗、另一颗按普成保留；近战与反击分支不建模。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Aspect Techniques",
+      "why": "支派技艺使用框架（每激活或反制限一种、每转折点每种一次、全队同支派时每种两次）——限次已写入各技艺条目 cost.limit，本身不改骰与伤害"
+    },
+    {
+      "name_en": "Banshee Mask",
+      "why": "只在近战时恶化敌方近战武器命中1（不与受创叠加），对刀不验收"
+    },
+    {
+      "name_en": "Mandiblasters",
+      "why": "近战掷攻击骰步骤开始时固定造2伤（近战行动），不在射击序列"
+    },
+    {
+      "name_en": "Exarch（两次近战分支）",
+      "why": "双射已入 shoot_count_overrides，两次近战分支不属射击"
+    },
+    {
+      "name_en": "RUTHLESS POISE",
+      "why": "只给近战武器无休（对刀不验收）"
+    },
+    {
+      "name_en": "DANCE OF DEATH",
+      "why": "交换两名特工位置（移动/部署层）"
+    },
+    {
+      "name_en": "BLADEWIND",
+      "why": "只给两次近战行动（对刀不验收）"
+    },
+    {
+      "name_en": "FADING LIGHT",
+      "why": "只把后撤行动降 1AP（移动层）"
+    },
+    {
+      "name_en": "THE WOE",
+      "why": "近战残废后免费冲锋（移动层）"
+    },
+    {
+      "name_en": "RAIN OF TEARS",
+      "why": "近战序列中免费后撤（对刀不验收）；官方问答：被对手规则阻止时技艺仍算用、序列结束但原地不动"
+    },
+    {
+      "name_en": "ACROBATIC",
+      "why": "移动条款（忽略垂直距离、穿过敌特工等），不在射击序列"
+    },
+    {
+      "name_en": "SCREAM-THAT-STEALS",
+      "why": "近战提前结算一个成功且必须用于格挡（对刀不验收）"
+    },
+    {
+      "name_en": "PATIENT STALK, SUDDEN BLOW",
+      "why": "重新部署途中对控制范围敌人造 D3+2 直接伤害，非射击序列"
+    },
+    {
+      "name_en": "STRIKE AND FADE",
+      "why": "近战残废后改隐匿命令并免费冲刺（移动/命令层）"
+    },
+    {
+      "name_en": "MERCILESS STRIKES",
+      "why": "只给近战武器震荡（对刀不验收）"
+    },
+    {
+      "name_en": "RUNE OF PROPHECY",
+      "why": "只改先手权掷骰结果"
+    },
+    {
+      "name_en": "RUNE OF FORESIGHT",
+      "why": "只在指定转折点+1CP（费用经济）"
+    },
+    {
+      "name_en": "MIRROR SWORDS Lethal 5+",
+      "why": "镜像双剑致命 5+ 已在数据卡武器面板（近战武器，不涉射击）"
+    }
+  ]
+}

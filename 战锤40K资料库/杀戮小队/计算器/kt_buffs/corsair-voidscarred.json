@@ -1,0 +1,627 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "corsair-voidscarred",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "默认单射；双枪齐射是 1AP 独特行动的两次免费射击（一枪熔融手枪一枪星镖手枪，引擎双射同武器模型不适用），见 corsair-voidscarred:pistol-barrage 条目，不建模为 shoot_count。"
+  },
+  "entries": [
+    {
+      "id": "corsair-voidscarred:rifles-accurate",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Rifles",
+        "name_zh": "步枪",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/faction_rules/0"
+      },
+      "text_en": "Whilst not all Aeldari outcasts have walked the Path of the Warrior, all are skilled in the use of rifles.\nWhenever a friendly CORSAIR VOIDSCARRED operative is shooting with a shuriken rifle or ranger long rifle during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, that weapon has the Accurate 1 weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "shuriken rifle",
+          "ranger long rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_charge_fall_back_reposition",
+          "prompt": "射手本次激活是否未执行过冲锋、后撤或重新部署行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "适用星镖步枪与游侠长步枪（两个档位都是数据卡名 Ranger long rifle 的子串）；精准 1＝最多 1 颗攻骰不掷直留普成。按特工区分由武器过滤承担（费拉奇与战士有星镖步枪、掌命师有游侠长步枪）。原文注明射击后执行这些行动不受限。"
+    },
+    {
+      "id": "corsair-voidscarred:veteran-raider",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Veteran Raider",
+        "name_zh": "精英掠袭者",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/0/abilities/0"
+      },
+      "text_en": "This operative can perform a 1AP action for free during their activation as a result of the Aeldari Raiders rule (instead of the Dash action).",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "corsair-voidscarred:voidscarred-felarch"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次激活一次"
+      },
+      "timing": "执行免费 1AP 行动时",
+      "notes": "艾达灵族掠袭者的免费冲刺可改为任意免费 1AP 行动——可选射击行动（等于额外一发）。词表无额外射击次数键，射击次数不建模；阵营规则本体（免费冲刺）见 not_for_shooting。"
+    },
+    {
+      "id": "corsair-voidscarred:one-step-ahead",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "One Step Ahead",
+        "name_zh": "领先一步",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/0/abilities/1"
+      },
+      "text_en": "Once per battle, after an enemy operative performs an action, if this operative is ready, you can use this rule. If you do, roll one D6: if the result is higher than that enemy operative’s APL stat, you can interrupt and immediately perform either a free Shoot or a free Fight action with this operative, but you cannot select any other enemy operative as a valid target or to fight against during that action (note that secondary targets from the Blast weapon rule can still be targeted). After you perform that action, subtract 1 from this operative’s APL stat until the end of its next activation.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "corsair-voidscarred:voidscarred-felarch"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每场一次"
+      },
+      "timing": "打断后执行免费射击或近战行动时",
+      "notes": "就绪的费拉奇可在敌特工执行行动后掷骰（高于其 APL）打断，免费射一枪/近战一次：该行动中不能选任何其他敌特工为目标（爆炸武器规则的次要目标例外）——目标合法性约束。执行后该特工 APL−1 直到其下次激活结束（APL 不建模）。爆炸次要目标句见 notes，不建模。"
+    },
+    {
+      "id": "corsair-voidscarred:camo-cloak",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Camo Cloak",
+        "name_zh": "迷彩斗篷",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/1/abilities/0"
+      },
+      "text_en": "Whenever an operative is shooting this operative: Ignore the Saturate weapon rule. If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn’t cumulative with improved cover saves from Vantage terrain.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "corsair-voidscarred:voidscarred-fate-dealer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "ignore_saturate": true,
+        "cover_improve_choice": "crit_or_extra"
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "被射击可保留掩体豁免时",
+      "notes": "ignore_saturate 对应首句 Ignore the Saturate weapon rule；与制高点的掩体豁免改善不叠加（cover_improve_choice 的改善程序取优）。"
+    },
+    {
+      "id": "corsair-voidscarred:quick-on-the-trigger",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Quick on the Trigger",
+        "name_zh": "快枪手",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/8/abilities/0"
+      },
+      "text_en": "This operative can perform the Shoot action while within control range of an enemy operative. If it does, when selecting a valid target, you can only select an enemy operative within this operative’s control range, and can do so even if other friendly operatives are within that enemy operative’s control range.",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "corsair-voidscarred:voidscarred-starstorm-duellist"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "选择有效目标时",
+      "notes": "可在敌方控制范围内执行射击（核心限制的例外），但目标只能选其控制范围内的敌特工（即使其他友军也在该敌控制范围内）。官方问答：被警戒（on guard）打断后的免费射击仍可正常执行本规则（A: the former）；官方问答：即便门在判定控制范围时被忽略，也不能射门另一侧不可见目标（core_rules 331-333 行）。只改可选目标合法性，不改骰。"
+    },
+    {
+      "id": "corsair-voidscarred:pistol-barrage",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "PISTOL BARRAGE",
+        "name_zh": "双枪齐射",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/8/abilities/1"
+      },
+      "text_en": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select its fusion pistol for one action and its shuriken pistol for the other (in any order). This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+      "side": "attacker",
+      "affects": "legality",
+      "applies": {
+        "operative": [
+          "corsair-voidscarred:voidscarred-starstorm-duellist"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "每次激活一次（1AP 独特行动）"
+      },
+      "timing": "执行双枪齐射独特行动时",
+      "notes": "两次免费射击行动（优先于行动限制）：一次必须熔融手枪、另一次星镖手枪（顺序任选）；隐匿命令不能用；本激活已执行过射击行动则不能用（反之，用过本行动的激活也不能再射击）。互斥与合法性即本条登记内容。引擎双射按同一武器建模，本行动两枪不同武器——请按两次单射分别计算（每发各自套用强化，限次强化各只作用一发）。"
+    },
+    {
+      "id": "corsair-voidscarred:piratical-profiteers",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "PIRATICAL PROFITEERS",
+        "name_zh": "逐利海盗",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly CORSAIR VOIDSCARRED operative is shooting, fighting or retaliating, if it or the enemy operative in that sequence contests an objective marker or one of your mission markers, that friendly operative’s weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "variants": [
+        {
+          "when": [
+            {
+              "k": "flag",
+              "name": "self_contests_marker",
+              "prompt": "该特工（射手）是否正在争夺一个目标标识或你的任务标识？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "射手自身正在争夺标识"
+        },
+        {
+          "when": [
+            {
+              "k": "custom",
+              "name": "target_contests_marker",
+              "prompt": "被射击的敌方特工是否正在争夺一个目标标识或你的任务标识？"
+            }
+          ],
+          "effect": {
+            "add_rules": [
+              "balanced"
+            ]
+          },
+          "note": "目标正在争夺标识"
+        }
+      ],
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "两条件为或，用互斥变体表达；条目不放基效果（与 blades-of-khaine:defence-tactics 同构）——两条件都不成立时无效果，避免变体全\"否\"时回退注入平衡。平衡＝可重掷一颗攻击骰；近战与反击分支不建模。战略计谋效果持续本转折点。"
+    },
+    {
+      "id": "corsair-voidscarred:mobile-engagement",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "MOBILE ENGAGEMENT",
+        "name_zh": "机动交战",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever an operative is shooting a friendly CORSAIR VOIDSCARRED operative that performed an action in which it moved during this turning point, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_moved_this_tp",
+          "prompt": "被射击特工在本转折点是否执行过使其移动的行动？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "重投一颗失败的防御骰；窗口是本转折点（非仅本次激活）。战略计谋效果持续本转折点。"
+    },
+    {
+      "id": "corsair-voidscarred:outcasts",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "OUTCASTS",
+        "name_zh": "放逐者",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever a friendly CORSAIR VOIDSCARRED operative is more than 5\" from other friendly operatives, its weapons have the Punishing weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "more_than_5_from_other_friendlies",
+          "prompt": "射手是否距所有其他友军特工超过 5 寸？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "punishing"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "惩戒＝保留任意暴成时，可将一颗失败骰按普成保留；近战武器同样获得（本表只登记射击分支）。战略计谋效果持续本转折点。"
+    },
+    {
+      "id": "corsair-voidscarred:contemptuous-adventurer",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "CONTEMPTUOUS ADVENTURER",
+        "name_zh": "高傲冒险家",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy when the first friendly CORSAIR VOIDSCARRED operative is activated during the turning point, if it’s more than 5\" from other friendly operatives. The first time that operative performs either the Shoot or Fight action during that activation, its weapons have the Relentless weapon rule. Note this ploy cannot come into effect more than once per activation (you cannot use it during both the Shoot and Fight action in the same activation).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "first_friendly_activated_this_tp",
+          "prompt": "该特工是否为本转折点第一名激活的友方虚空创痕海盗特工？"
+        },
+        {
+          "k": "custom",
+          "name": "more_than_5_from_other_friendlies",
+          "prompt": "射手是否距所有其他友军特工超过 5 寸？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（该特工本激活首次射击/近战时生效）"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "无情＝重掷任意攻击骰；每激活至多生效一次（射击与近战不能都享）。战士的潜行掠袭者可使本计谋 0CP（限该特工为战士时，见 not_for_shooting）。限次只作用一发（双射时另一发不算）。"
+    },
+    {
+      "id": "corsair-voidscarred:diuturnal-mantles",
+      "source": {
+        "type": "equipment",
+        "name_en": "DIUTURNAL MANTLES",
+        "name_zh": "日耀斗篷",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/equipment/faction/0"
+      },
+      "text_en": "Whenever an operative is shooting a friendly CORSAIR VOIDSCARRED operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule, you can re-roll one of your defence dice. In addition, friendly CORSAIR VOIDSCARRED operatives aren’t affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_weapon_blast_torrent",
+          "prompt": "攻方武器是否具有爆炸（Blast）或洪流（Torrent）武器规则？"
+        }
+      ],
+      "choice": {
+        "group": "equipment",
+        "name": "diuturnal-mantles",
+        "prompt": "是否选派了〈日耀斗篷〉？"
+      },
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "掷防御骰后",
+      "notes": "守方条目不能按攻方武器过滤（词表限制），用 custom 谓词表达（同 kasrkin:blast-padding 口径）。第二句（友军不受带距离毁灭X溅射影响，除非其为该序列目标）属溅射型毁灭，只列不算。"
+    },
+    {
+      "id": "corsair-voidscarred:mistfield",
+      "source": {
+        "type": "equipment",
+        "name_en": "MISTFIELD",
+        "name_zh": "迷雾场",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/equipment/faction/1"
+      },
+      "text_en": "Once per turning point, when an operative is shooting a friendly CORSAIR VOIDSCARRED operative more than 3\" from it, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "range_gt",
+          "v": 3
+        }
+      ],
+      "choice": {
+        "group": "equipment",
+        "name": "mistfield",
+        "prompt": "是否选派了〈迷雾场〉？"
+      },
+      "effect": {
+        "attacker_pierce_worsen": 1
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰步骤开始时",
+      "notes": "原文'worsen the x of the Piercing weapon rule by 1'：穿刺 1 即被无视（attacker_pierce_worsen 最低 0 与官方注一致）；词表键同时减穿刺与穿暴，原文只提穿刺规则（穿暴分支一并减，对守方偏乐观，请知悉）。原文 more than 3\" 用 range_gt 严格大于表达。"
+    },
+    {
+      "id": "corsair-voidscarred:warding-shield-action",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WARDING SHIELD",
+        "name_zh": "守护之盾",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/10/abilities/1"
+      },
+      "text_en": "PSYCHIC. Select one friendly CORSAIR VOIDSCARRED operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), the first time an attack dice inflicts Normal Dmg on that friendly operative, ignore that inflicted damage. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "corsair-voidscarred:voidscarred-way-seeker"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行守护之盾独特行动时（1AP）",
+      "notes": "前置动作条目：给 6 寸内可见的一名友方特工护盾，持续到寻路者下次激活开始、其残废或再次执行。射击侧效果见 corsair-voidscarred:warding-shield，经 setup 关联。灵能独特动作，不能在敌方控制范围内执行。"
+    },
+    {
+      "id": "corsair-voidscarred:warding-shield",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "WARDING SHIELD",
+        "name_zh": "守护之盾",
+        "anchor": "kt_data/teams/corsair-voidscarred.json#/operatives/10/abilities/1"
+      },
+      "text_en": "PSYCHIC. Select one friendly CORSAIR VOIDSCARRED operative visible to and within 6\" of this operative. Until the start of this operative’s next activation, until it’s incapacitated or until it performs this action again (whichever comes first), the first time an attack dice inflicts Normal Dmg on that friendly operative, ignore that inflicted damage. This operative cannot perform this action while within control range of an enemy operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "flag",
+          "name": "warding_shield_active",
+          "prompt": "被射击特工是否处于守护之盾保护下（寻路者的守护之盾行动所给，效果持续到寻路者下次激活开始）？"
+        }
+      ],
+      "setup": "corsair-voidscarred:warding-shield-action",
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "normal",
+            "min_dmg": 1,
+            "amount": 99,
+            "scope": "first"
+          }
+        ]
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "效果期内首次普伤"
+      },
+      "timing": "被一颗攻击骰首次打出普伤时",
+      "notes": "首次普伤骰整颗忽略（amount 99 约定，与 nemesis-claw:portent 同口径）；scope first＝每条射击序列至多一次；'首次'跨多次射击的层由调用方处理（ENGINE 存疑 2）。须寻路者先执行守护之盾行动。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Aeldari Raiders",
+      "why": "只给免费冲刺行动（移动层）；改用免费 1AP 行动的精英掠袭者分支已登记（attacker non_damage 条目）"
+    },
+    {
+      "name_en": "Faolchú's Bond",
+      "why": "每转折点首次反击时守方先结算第一颗攻击骰——属近战反击（对刀不验收），任务口径确认不建；PREVIOUS ERRATAS 所载'本转折点未用过法欧丘'短语现行正文已无，以正文为准"
+    },
+    {
+      "name_en": "Erudite Hunter",
+      "why": "战略计谋：免费重新部署或冲锋（移动层）"
+    },
+    {
+      "name_en": "Blademaster",
+      "why": "冲锋后用剩余距离冲刺（移动层）"
+    },
+    {
+      "name_en": "Bladed Stance",
+      "why": "近战提前结算一个成功且必须用于格挡（对刀不验收）"
+    },
+    {
+      "name_en": "Blink Pack",
+      "why": "冲锋/后撤/重新部署改为 7 寸内亚空间跳跃（移动层）"
+    },
+    {
+      "name_en": "Slicing Attack",
+      "why": "跳跃路径上对线穿过的敌特工造 D3+2 直接伤害，非射击序列"
+    },
+    {
+      "name_en": "SOUL CHANNEL",
+      "why": "只加友军 APL（引擎不建模 APL）"
+    },
+    {
+      "name_en": "SOUL HEAL",
+      "why": "只回血"
+    },
+    {
+      "name_en": "WARP FOLD",
+      "why": "交换两名友军位置（移动/部署层）；附带的行动限制不涉射击骰"
+    },
+    {
+      "name_en": "PLUNDERERS",
+      "why": "免费冲刺行动（移动层）"
+    },
+    {
+      "name_en": "OPPORTUNISTIC FIGHTERS",
+      "why": "敌人后撤时按控制范围内友军数各造 2D3 伤（移动层，非射击序列）"
+    },
+    {
+      "name_en": "LIGHT FINGERS",
+      "why": "解除拾取标识/任务行动的限制（任务层）"
+    },
+    {
+      "name_en": "CAPRICIOUS FLIGHT",
+      "why": "只把后撤行动降 1AP（移动层）"
+    },
+    {
+      "name_en": "Prowling Raiders",
+      "why": "只把灵活善变与灵巧手活两项非射击计谋降为 0CP（费用修正，已被这两条的 not_for_shooting 覆盖口径）"
+    },
+    {
+      "name_en": "RUNES OF GUIDANCE",
+      "why": "只放大灵能独特行动距离（原文明写对灵能武器无效）"
+    },
+    {
+      "name_en": "STAR CHARTS",
+      "why": "战略计谋掷骰得 1CP（费用经济）"
+    },
+    {
+      "name_en": "Wraithcannon（幽骨炮）",
+      "why": "数据卡武器面板（毁灭 4、重型(仅限冲刺)、穿刺 2、6/3）由数据层直接计算，无需强化条目"
+    }
+  ]
+}

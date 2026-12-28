@@ -1,0 +1,747 @@
+{
+  "schema_version": "kt-buff/1",
+  "team": "hand-of-the-archon",
+  "shoot_count": {
+    "n": 1,
+    "applies": null,
+    "text_en": null,
+    "anchor": null,
+    "note": "默认单射。无情猎手（Merciless Hunter）：本激活未执行标记独特行动时，天裂刺客可执行两次射击行动，但其中一次（且仅一次）必须选刃翼 Razorwing、另一次必须选另一把远程武器（毒晶卡宾枪）——严格读法两次不得都用刃翼。引擎双射为同武器模型，表达不了\"一发刃翼＋一发另一把\"：任何武器都不因本条款按 n=2 算，请按两次单射分别计算（一次 --wpn razorwing、一次 --wpn shardcarbine，各段单独套用强化、限次强化各只作用该段）；本激活执行过标记独特行动则按单射。同库先例：corsair-voidscarred:pistol-barrage 同口径。"
+  },
+  "entries": [
+    {
+      "id": "hand-of-the-archon:rifles-accurate",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Rifles",
+        "name_zh": "步枪",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/faction_rules/2"
+      },
+      "text_en": "The long-barrelled splinter rifles carried by Kabalite Warriors are incredibly accurate in the hands of a skilled user.\nWhenever a friendly HAND OF THE ARCHON operative is shooting with a splinter rifle during an activation in which it hasn’t performed the Charge, Fall Back or Reposition action, that weapon has the Accurate 1 weapon rule. Note that operative isn’t restricted from performing those actions after shooting.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "splinter rifle"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "no_charge_fall_back_reposition",
+          "prompt": "射手本次激活是否未执行过冲锋、后撤或重新部署行动？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          {
+            "rule": "accurate",
+            "x": 1
+          }
+        ]
+      },
+      "tier": "T1",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "执行射击动作时",
+      "notes": "只适用数据卡名为 splinter rifle 的武器（大副、特使与酏剂师的数据卡有 splinter rifle；毒晶手枪/毒晶炮不适用），按特工区分由武器过滤承担。精准 1＝最多 1 颗攻骰不掷直留普成。原文注明射击后执行这些行动不受限。"
+    },
+    {
+      "id": "hand-of-the-archon:stimulated-senses-attack",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Invigorations — Stimulated Senses",
+        "name_zh": "激励",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/faction_rules/1"
+      },
+      "text_en": "Dark Animus\nWhen: During the operative’s activation, before or after it performs an action.\nEffect: Until the start of the operative’s next activation, add 1 to its APL stat.\nAccelerated Rejuvenation\nWhen: During the operative’s activation or counteraction, before or after it performs an action.\nEffect: The operative regains up to D3+1 lost wounds.\nVitalised Surge\nWhen: After the operative incapacitates an enemy operative and that enemy operative is removed from the killzone.\nEffect: The operative can immediately perform a free Dash action, even if it’s performed an action that prevents it from performing the Dash action.\nStimulated Senses\nWhen: After rolling your attack or defence dice for the operative.\nEffect: You can re-roll any of your dice results of one result (e.g. results of 2).",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "pain_tokens",
+          "min": 1,
+          "prompt": "该特工是否有至少 1 个痛楚标记（Pain token）可消耗？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次激活或反制一次（耗 1 痛楚标记）；同一次激活或反制还可另用一项其他激励"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "效果句与不懈武器规则定义逐字一致（重掷任意数量同一结果的骰）。标记来源：痛苦之力（行动后造伤/残废）、苦痛视界（见 not_for_shooting，选目标时即可获得，同序列即可支付）等，点数由用户 --res 提供。近战反击分支同文本，不建模。"
+    },
+    {
+      "id": "hand-of-the-archon:stimulated-senses-defence",
+      "source": {
+        "type": "faction_rule",
+        "name_en": "Invigorations — Stimulated Senses",
+        "name_zh": "激励",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/faction_rules/1"
+      },
+      "text_en": "Dark Animus\nWhen: During the operative’s activation, before or after it performs an action.\nEffect: Until the start of the operative’s next activation, add 1 to its APL stat.\nAccelerated Rejuvenation\nWhen: During the operative’s activation or counteraction, before or after it performs an action.\nEffect: The operative regains up to D3+1 lost wounds.\nVitalised Surge\nWhen: After the operative incapacitates an enemy operative and that enemy operative is removed from the killzone.\nEffect: The operative can immediately perform a free Dash action, even if it’s performed an action that prevents it from performing the Dash action.\nStimulated Senses\nWhen: After rolling your attack or defence dice for the operative.\nEffect: You can re-roll any of your dice results of one result (e.g. results of 2).",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "resource",
+          "name": "pain_tokens",
+          "min": 1,
+          "prompt": "该特工是否有至少 1 个痛楚标记（Pain token）可消耗？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每次激活或反制一次（耗 1 痛楚标记）；同一次激活或反制还可另用一项其他激励"
+      },
+      "timing": "掷完防御骰后",
+      "notes": "防御骰版：重掷任意数量同一结果的防御骰。被射击分支；守方 entry 不能按攻方资源过滤外的键限制。掩体豁免为直留骰、无点数不可重投（核心规则）。"
+    },
+    {
+      "id": "hand-of-the-archon:mark-setup",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "MARK",
+        "name_zh": "标记",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/8/abilities/2"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever this operative is shooting that enemy operative you can use this effect. If you do: This operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 1,
+        "limit": "不限"
+      },
+      "timing": "执行标记独特行动时（1AP）",
+      "notes": "前置动作条目：选择一名可见敌方特工给标记，效果持续到转折点结束；不能在敌方特工控制范围内执行（数据集末句无句号，逐字保留）。射击侧效果见 hand-of-the-archon:mark-effect，经 setup 关联。"
+    },
+    {
+      "id": "hand-of-the-archon:mark-effect",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "MARK",
+        "name_zh": "标记",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/8/abilities/2"
+      },
+      "text_en": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever this operative is shooting that enemy operative you can use this effect. If you do: This operative’s ranged weapons have the Seek Light weapon rule. That enemy operative cannot be obscured. This operative cannot perform this action while within control range of an enemy operative",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hand-of-the-archon:kabalite-skysplinter-assassin"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "target_token",
+          "name": "marked",
+          "prompt": "目标是否被天裂刺客的标记（本转折点内）？"
+        }
+      ],
+      "setup": "hand-of-the-archon:mark-setup",
+      "effect": {
+        "seek_light": true,
+        "ignore_obscured": true
+      },
+      "tier": "T4",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "标记后本转折点内该特工对其射击时"
+      },
+      "timing": "执行对被标记目标的射击动作时",
+      "notes": "索敌（轻型）只放开可选目标合法性，不剥掩体豁免；忽略遮挡（攻方不吃遮挡弃成功/暴成降级）。标记须先由天裂刺客执行标记独特行动。"
+    },
+    {
+      "id": "hand-of-the-archon:omen-enemy",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Omen",
+        "name_zh": "预示",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/8/abilities/1"
+      },
+      "text_en": "In the Select Operatives step, when you’re selecting equipment, you can select one enemy operative or one other friendly HAND OF THE ARCHON operative (reveal your selection when you reveal equipment). Whenever attack or defence dice are rolled for that operative: If it’s an enemy operative, your opponent must re-roll their dice results of 6. If it’s a friendly operative, you can re-roll any of your dice results of 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "attacker_is_omen_target",
+          "prompt": "射击的敌方特工是否是战前预示指定的那名特工？"
+        }
+      ],
+      "choice": {
+        "group": "omen",
+        "name": "omen-enemy",
+        "prompt": "战前预示是否指定了一名敌方特工？"
+      },
+      "effect": {
+        "attacker_sixes_forced_reroll": true
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（战前指定一名特工）"
+      },
+      "timing": "该敌方特工射击我方、掷出 6 时",
+      "notes": "对方必须重掷该特工的骰中掷出 6 的骰；本条只登记其攻击骰分支（它射击我方时）。我方射它时其防御骰 6 须重掷的分支，词表无攻方侧键，未建模。官方问答：不能借此类规则使对手重投一颗已重投过的骰（core_rules 551-553 行）。战前在选择特工步骤指定，公开装备时公开。与 omen-friendly 互斥：同一次战前预示只能指定一名特工、非敌即友（--selected 点名时二选一）。"
+    },
+    {
+      "id": "hand-of-the-archon:omen-friendly-attack",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Omen",
+        "name_zh": "预示",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/8/abilities/1"
+      },
+      "text_en": "In the Select Operatives step, when you’re selecting equipment, you can select one enemy operative or one other friendly HAND OF THE ARCHON operative (reveal your selection when you reveal equipment). Whenever attack or defence dice are rolled for that operative: If it’s an enemy operative, your opponent must re-roll their dice results of 6. If it’s a friendly operative, you can re-roll any of your dice results of 1.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "shooter_is_omen_target",
+          "prompt": "射手是否是战前预示指定的那名己方特工？"
+        }
+      ],
+      "choice": {
+        "group": "omen",
+        "name": "omen-friendly",
+        "prompt": "战前预示是否指定了一名己方特工？"
+      },
+      "effect": {
+        "add_rules": [
+          "ceaseless"
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（战前指定一名特工）"
+      },
+      "timing": "掷攻击骰后",
+      "notes": "原文限重掷结果为 1 的骰；引擎按不懈口径（任选一面重投失败面），无 1 可投时会投其他失败面，属上限偏估。该能力同时覆盖防御骰（见 hand-of-the-archon:omen-friendly-defence）。"
+    },
+    {
+      "id": "hand-of-the-archon:omen-friendly-defence",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Omen",
+        "name_zh": "预示",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/8/abilities/1"
+      },
+      "text_en": "In the Select Operatives step, when you’re selecting equipment, you can select one enemy operative or one other friendly HAND OF THE ARCHON operative (reveal your selection when you reveal equipment). Whenever attack or defence dice are rolled for that operative: If it’s an enemy operative, your opponent must re-roll their dice results of 6. If it’s a friendly operative, you can re-roll any of your dice results of 1.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "shooter_is_omen_target",
+          "prompt": "被射击特工是否是战前预示指定的那名己方特工？"
+        }
+      ],
+      "choice": {
+        "group": "omen",
+        "name": "omen-friendly",
+        "prompt": "战前预示是否指定了一名己方特工？"
+      },
+      "effect": {
+        "def_reroll": "one_result"
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（战前指定一名特工）"
+      },
+      "timing": "掷防御骰后",
+      "notes": "原文限重掷结果为 1 的防御骰；def_reroll one_result 允许任选同一结果的面，属上限偏估。"
+    },
+    {
+      "id": "hand-of-the-archon:from-darkness-death",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "FROM DARKNESS, DEATH",
+        "name_zh": "死亡从暗中袭来",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/ploys/strategy/1"
+      },
+      "text_en": "Whenever a friendly HAND OF THE ARCHON operative is activated, before you determine its order, you can select one enemy operative that friendly operative isn’t a valid target for. Until the end of that activation, the first time that friendly operative is shooting against or fighting against that enemy operative, you can retain one of your normal successes as a critical success instead.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "from_darkness_target",
+          "prompt": "目标是否为本次激活死亡从暗中袭来选定的敌方特工（该特工原不是射手的有效目标）？"
+        }
+      ],
+      "effect": {
+        "promote_crit": true
+      },
+      "tier": "T3",
+      "duration": "action",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次（每次激活选一名目标）"
+      },
+      "timing": "本激活首次对该目标射击时",
+      "notes": "激活时（定命令前）选一名该己方特工不是其有效目标的敌方特工；本激活内首次射击/近战该目标的那一段序列才升暴（\"the first time that friendly operative is shooting against …\"）——duration=action（只作用一发）正对应\"首次\"：天裂刺客双射打同一目标时只有第一段享受 promote_crit，第二段不算；近战分支不建模。窗口（直到该激活结束）与选派目标由 when 谓词与 cost.limit 承载。"
+    },
+    {
+      "id": "hand-of-the-archon:merciless-sadists",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "MERCILESS SADISTS",
+        "name_zh": "无情施虐者",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/ploys/strategy/2"
+      },
+      "text_en": "Whenever a friendly HAND OF THE ARCHON operative is shooting against or fighting against an enemy operative that was wounded at the start of the action, that friendly operative’s weapons have the Balanced weapon rule.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded_at_action_start",
+          "prompt": "目标在行动开始时是否已受伤（重创）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "balanced"
+        ]
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "平衡＝可重掷一颗攻击骰；近战分支不建模。勘误 October '26（was wounded at the start of the action）已并入现行正文、数据集一致。战略计谋效果持续本转折点。"
+    },
+    {
+      "id": "hand-of-the-archon:denizens-of-night",
+      "source": {
+        "type": "strategy_ploy",
+        "name_en": "DENIZENS OF NIGHT",
+        "name_zh": "夜之住民",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/ploys/strategy/3"
+      },
+      "text_en": "Whenever an enemy operative is shooting a friendly HAND OF THE ARCHON operative that’s more than 2\" from enemy operatives, if Heavy or Light terrain is intervening, or any part of that friendly operative’s base is underneath Vantage terrain, you can re-roll one of your defence dice.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_over_2_from_enemies",
+          "prompt": "被射击特工是否距所有敌方特工超过 2 寸？"
+        },
+        {
+          "k": "custom",
+          "name": "cover_terrain_or_vantage",
+          "prompt": "是否存在 intervening 的重型或轻型地形，或该特工底座任意部分位于制高点地形下方？"
+        }
+      ],
+      "effect": {
+        "def_reroll": "one"
+      },
+      "tier": "T3",
+      "duration": "turning_point",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷防御骰后",
+      "notes": "重投一颗失败的防御骰。勘误所载改文（more than 2\"、intervening Heavy or Light terrain）已并入现行正文。战略计谋效果持续本转折点。"
+    },
+    {
+      "id": "hand-of-the-archon:prey-on-the-wounded",
+      "source": {
+        "type": "firefight_ploy",
+        "name_en": "PREY ON THE WOUNDED",
+        "name_zh": "掠食伤者",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/ploys/firefight/3"
+      },
+      "text_en": "Use this firefight ploy after rolling your attack dice for a friendly HAND OF THE ARCHON operative, if it’s shooting against or fighting against an enemy operative that was wounded at the start of the action. You can re-roll any of your attack dice.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [
+        {
+          "k": "custom",
+          "name": "target_wounded_at_action_start",
+          "prompt": "目标在行动开始时是否已受伤（重创）？"
+        }
+      ],
+      "effect": {
+        "add_rules": [
+          "relentless"
+        ]
+      },
+      "tier": "T3",
+      "cost": {
+        "cp": 1,
+        "ap": 0,
+        "limit": "每个转折点一次"
+      },
+      "timing": "掷完攻击骰后",
+      "notes": "重掷任意攻击骰＝无情（kasrkin:neutralise-target 同口径）。近战分支不建模。勘误 October '26 已并入现行正文。限次只作用一发（双射时另一发不算）。"
+    },
+    {
+      "id": "hand-of-the-archon:painbringer",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Combat Drugs — Painbringer",
+        "name_zh": "战斗药剂",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/4/abilities/0"
+      },
+      "text_en": "At the end of the Select Operatives step, if this operative is selected for deployment, select one of the following COMBAT DRUG rules for friendly HAND OF THE ARCHON operatives to have for the battle:\n• Painbringer: Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 6, subtract 1 from that inflicted damage.\n• Adrenalight: STRATEGIC GAMBIT. Select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens.\n• Hypex: You can ignore any changes to this operative’s Move stat from being injured.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "combat_drugs",
+        "name": "painbringer",
+        "prompt": "酏剂师战前是否为全队选定战斗药剂 Painbringer？"
+      },
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each",
+            "chance": "6+"
+          }
+        ]
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限（战前选定，全队拥有）"
+      },
+      "timing": "结算伤害时逐颗掷骰",
+      "notes": "每颗造成 3 或更多伤害的攻击骰（普伤或暴伤，when any）掷一枚 D6，6 则减 1。注射药剂可在战中替换战斗药剂——替换后本条对该特工失效，程序按已选派处理，需用户自行核实。比对记录：COMBAT DRUGS 的 PREVIOUS ERRATAS 改文与现行正文矛盾（Adrenalight 触发时机），按红线以现行正文为准，数据集已覆盖替换（本条取的 Painbringer 句两版一致）。"
+    },
+    {
+      "id": "hand-of-the-archon:refined-poison",
+      "source": {
+        "type": "equipment",
+        "name_en": "REFINED POISON",
+        "name_zh": "精炼毒药",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/equipment/faction/3"
+      },
+      "text_en": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is performing the Shoot action and you select a shardcarbine, splinter cannon, splinter pistol, splinter rifle or stinger pistol, you can use this rule. If you do, until the end of that action, add 1 to the Normal Dmg stat of that weapon.",
+      "side": "attacker",
+      "affects": "shooting",
+      "applies": {
+        "operative": null,
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "shardcarbine",
+          "splinter cannon",
+          "splinter pistol",
+          "splinter rifle",
+          "stinger pistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "choice": {
+        "group": "equipment",
+        "name": "refined-poison",
+        "prompt": "是否选派了〈精炼毒药〉？"
+      },
+      "effect": {
+        "dmg_add": {
+          "normal": 1,
+          "crit": 0
+        }
+      },
+      "tier": "T2",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "每个转折点至多两次"
+      },
+      "timing": "执行射击动作时",
+      "notes": "普伤+1、暴伤不变。限次（至多两次/转折点）只作用于两发，双射时另一发不算。"
+    },
+    {
+      "id": "hand-of-the-archon:stinger-splash",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "* Stinger",
+        "name_zh": "毒刺",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/3/abilities/0"
+      },
+      "text_en": "Whenever an enemy operative is incapacitated by this weapon, before it’s removed from the killzone, inflict D3 damage on each other operative visible to and within 2\" of it (roll separately for each). Each operative subsequently incapacitated as a result of this weapon rule will cause this to happen again.",
+      "side": "attacker",
+      "affects": "non_damage",
+      "applies": {
+        "operative": [
+          "hand-of-the-archon:kabalite-disciple-of-yaelindra"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "ranged",
+        "weapon_name_any": [
+          "stinger pistol"
+        ],
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "敌方特工被毒刺手枪打残废时",
+      "notes": "被此武器残废的特工移出前，对其 2 寸内可见的其他特工各造 D3（链式再触发）：多目标溅射引擎不建模，只列不算。主目标射击序列本身不变。"
+    },
+    {
+      "id": "hand-of-the-archon:insensible-to-pain",
+      "source": {
+        "type": "operative_ability",
+        "name_en": "Insensible to Pain",
+        "name_zh": "不觉疼痛",
+        "anchor": "kt_data/teams/hand-of-the-archon.json#/operatives/5/abilities/0"
+      },
+      "text_en": "Normal and Critical Dmg of 3 or more inflicts 1 less damage on this operative.",
+      "side": "defender",
+      "affects": "shooting",
+      "applies": {
+        "operative": [
+          "hand-of-the-archon:kabalite-flayer"
+        ],
+        "keywords_any": null,
+        "weapon_kind": "any",
+        "weapon_name_any": null,
+        "weapon_rule_any": null
+      },
+      "when": [],
+      "effect": {
+        "dmg_reduce": [
+          {
+            "when": "any",
+            "min_dmg": 3,
+            "amount": 1,
+            "scope": "each"
+          }
+        ]
+      },
+      "tier": "T0",
+      "cost": {
+        "cp": 0,
+        "ap": 0,
+        "limit": "不限"
+      },
+      "timing": "结算伤害时",
+      "notes": "普伤与暴伤 3 或更高各减 1（每颗）。原文无掷骰条件，确定性减伤。"
+    }
+  ],
+  "not_for_shooting": [
+    {
+      "name_en": "Power From Pain",
+      "why": "痛楚标记获取框架（行动后造伤/残废得标记）——资源层，由激励条目的 resource 谓词覆盖，本身不改骰"
+    },
+    {
+      "name_en": "Invigorations — Dark Animus",
+      "why": "只加 APL（引擎不建模 APL）"
+    },
+    {
+      "name_en": "Invigorations — Accelerated Rejuvenation",
+      "why": "只回血"
+    },
+    {
+      "name_en": "Invigorations — Vitalised Surge",
+      "why": "免费冲刺行动（移动层）"
+    },
+    {
+      "name_en": "Invigorations — Adrenalight",
+      "why": "战略计谋发一枚痛楚标记——资源层，不改骰；现行正文作 STRATEGIC GAMBIT（勘误滞后已按正文覆盖，比对记录滞后条）"
+    },
+    {
+      "name_en": "Combat Drugs — Hypex",
+      "why": "只忽略移动属性的重创变化（移动层）"
+    },
+    {
+      "name_en": "ADMINISTER DRUG",
+      "why": "回血或替换战斗药剂（选择层，不改骰；替换后 Painbringer 条目需用户自行核实）"
+    },
+    {
+      "name_en": "BLADE ARTISTS",
+      "why": "只给近战武器撕裂（对刀不验收）"
+    },
+    {
+      "name_en": "CRUEL DECEPTION",
+      "why": "只把后撤行动降 1AP（移动层）"
+    },
+    {
+      "name_en": "HEINOUS ARROGANCE",
+      "why": "跳过一次己方激活（行动层）"
+    },
+    {
+      "name_en": "DEVIOUS SCHEME",
+      "why": "只抬高对手下一次用同一计谋的 CP 花费（费用经济）"
+    },
+    {
+      "name_en": "CHAIN SNARE",
+      "why": "阻止后撤行动（移动限制）"
+    },
+    {
+      "name_en": "TOXIN COATING",
+      "why": "只给近战武器致命 5+（对刀不验收）"
+    },
+    {
+      "name_en": "WICKED BLADES",
+      "why": "只改成套刀具近战攻击属性"
+    },
+    {
+      "name_en": "Cunning",
+      "why": "只在计划步骤第一次放弃时得 1CP（费用经济）；官方本版 PDF 无大副数据卡，Cunning 无现行正文可校，待定（比对记录 R1）"
+    },
+    {
+      "name_en": "Torturous Vision",
+      "why": "只在选有效目标时给痛楚标记（资源层，由激励条目 resource 谓词覆盖）；官方本版 PDF 无大副数据卡，无现行正文可校，待定（比对记录 R1）"
+    },
+    {
+      "name_en": "Sadistic Competition",
+      "why": "痛楚标记复制给特使（资源层）"
+    },
+    {
+      "name_en": "Brutal Display",
+      "why": "禁止目标控制标识与执行任务动作，不影响射击"
+    },
+    {
+      "name_en": "Crimson Duellist",
+      "why": "只给两次近战行动（对刀不验收）"
+    },
+    {
+      "name_en": "* Tangle",
+      "why": "近战格挡一挡二（对刀不验收）"
+    },
+    {
+      "name_en": "TORMENT GRENADE",
+      "why": "毒素测试独特行动（非射击动作序列；毒标记在激活时造 D3 伤亦非射击）"
+    },
+    {
+      "name_en": "* Flay",
+      "why": "近战暴击出击时发痛楚标记（资源层，对刀不验收）"
+    },
+    {
+      "name_en": "Kabalite Archsybarite（特工本体）",
+      "why": "大副数据卡官方本版已撤下（比对记录 R1 已核验），属性与武器面板保留两源转录、标待定；其射击数值未经官方现行依据，不建议用于正式计算"
+    }
+  ]
+}
