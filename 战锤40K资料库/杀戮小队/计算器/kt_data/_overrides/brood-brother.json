@@ -37,6 +37,43 @@
       },
       "source": "kt_data/official/brood-brother.txt: RAW 797-802（PREVIOUS RULES COMMENTARIES）",
       "note": "官方 RULES COMMENTARY 问答 3/3。"
-    }
+    },
+  {
+    "path": "operatives[6].abilities[1].text.en",
+    "official_text": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+    "source": "kt_data/official/brood-brother.txt: RAW 110-114（Grenadier）",
+    "note": "核对面：operatives 对应特工 name.en=Brood Brother Sapper；目标条目 name.en=Grenadier。数据集（两转录源同）缺“(see universal equipment)”；官方正文有。"
+  },
+  {
+    "path": "operatives[11].abilities[2].text.en",
+    "official_text": "This operative can perform mission actions while within control range of an enemy operative (this takes precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).",
+    "source": "kt_data/official/brood-brother.txt: RAW 402-403（Elusive）",
+    "note": "核对面：operatives 对应特工 name.en=Psychic Familiar；目标条目 name.en=Elusive。数据集括注作“（taking precedence over those actions’ normal conditions）”，官方为“（this takes precedence over those actions’ normal conditions）”（缺“this”）。"
+  },
+  {
+    "path": "operatives[10].abilities[0].text.en",
+    "official_text": "SUPPORT. Select one other friendly BROOD BROTHER BROODGUARD operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+    "source": "kt_data/official/brood-brother.txt: RAW 264-268（SIGNAL 1AP）",
+    "note": "核对面：operatives 对应特工 name.en=Brood Brother Vox-Operator；目标条目 name.en=SIGNAL。数据集（两转录源同）把“friendly BROOD BROTHER BROODGUARD operative”简写成“friendly BROODGUARD operative”；官方有“BROOD BROTHER”前缀。"
+  },
+  {
+    "path": "ploys.firefight[1].text.en",
+    "official_text": "Use this firefight ploy when a friendly BROOD BROTHER LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BROOD BROTHER BROODGUARD operative (excluding LEADER) visible to and within 3\" of that LEADER operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+    "source": "kt_data/official/brood-brother.txt: RAW 576-592（UNQUESTIONING LOYALTY）",
+    "note": "核对面：目标条目 name.en=UNQUESTIONING LOYALTY。同上：数据集缺“BROOD BROTHER”前缀（RAW 580-581）。其余句子（含勘误补句 RAW 589-590）两源与官方一致。"
+  },
+  {
+    "path": "equipment.faction[1].text.en",
+    "official_text": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BROOD BROTHER BROODGUARD operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.",
+    "source": "kt_data/official/brood-brother.txt: RAW 637-646（COVERT GUISES）",
+    "note": "核对面：目标条目 name.en=COVERT GUISES。同上：数据集缺“BROOD BROTHER”前缀（RAW 641-643）。"
+  },
+  {
+    "path": "equipment.faction[2].text.en",
+    "official_text": "Friendly BROOD BROTHER BROODGUARD operatives have the following melee weapon: Cult knife NAME ATK HIT DMG Cult knife 3 4+ 3/4",
+    "source": "kt_data/official/brood-brother.txt: RAW 648-655（CULT KNIVES）",
+    "note": "核对面：目标条目 name.en=CULT KNIVES。同上：数据集缺“BROOD BROTHER”前缀（RAW 657-658）。表内武器行（Cult knife 3 4+ 3/4）保持两源一致的行内拼接形态不动，只改前缀。"
+  }
+
   ]
 }

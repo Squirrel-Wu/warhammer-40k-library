@@ -725,7 +725,7 @@
     "zh": "唤活"
    },
    "text": {
-    "en": "WHEN: During a friendly GOREMONGER operative’s activation or counteraction, before or after it performs an action.\nEFFECT: That operative regains D3+1 lost wounds.",
+    "en": "WHEN: During a friendly GOREMONGER operative’s activation or counteraction, before or after it performs an action.\nEFFECT: That operative regains up to D3+1 lost wounds.",
     "zh": "时机：在己方洒血狂特工的激活或反制期间，在其执行行动之前或之后。\n效果：该特工恢复 D3+1 点已失去的伤势。"
    }
   },
@@ -1050,6 +1050,7 @@
  ],
  "notes": [
   "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 0／文本 6／条目 0 处分歧。",
-  "官方覆盖：faq 追加条目 None，取自 kt_data/official/goremonger.txt:548-552；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/goremonger.txt:548-552；官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。",
+  "官方覆盖：faction_rules[3].text.en 取自 kt_data/official/goremonger.txt: RAW 263-270（SANGUAVITAE Rejuvenate 卡面正文）；勘误记录 RAW 502-505；原两源文本为 site＝\"WHEN: During a friendly GOREMONGER operative’s activation or counteraction, before or after it performs an action.\\nEFFECT: That operative regains D3+1 lost wounds.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：目标条目 name.en=见正文。数据集（两转录源同）作勘误版“EFFECT: That operative regains D3+1 lost wounds.”（勘误 RAW 505 去掉了“up to”）；现行卡片正文（RAW 269-270）为“EFFECT: That operative regains up to D3+1 lost wounds.”。按全库口径以现行卡片正文为准，勘误版载于本备注。整库 50 队卡片正文 vs PREVIOUS ERRATAS 机械扫描（_scratch/merge_fix/scan_errata.py）发现的同类不一致之一。"
  ]
 }

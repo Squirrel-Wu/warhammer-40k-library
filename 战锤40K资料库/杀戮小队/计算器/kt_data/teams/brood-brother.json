@@ -767,7 +767,7 @@
      "kind": "ability",
      "ap_cost": null,
      "text": {
-      "en": "This operative can use frag and krak grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
+      "en": "This operative can use frag and krak grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.",
       "zh": "本特工可以使用破片手雷和穿甲手雷。如此使用不会计入你拥有的任何限用次数（例如，如果你还为其他特工从装备中选择了这些手雷）。每当它如此使用时，该武器的命中属性提高 1。"
      }
     },
@@ -1155,7 +1155,7 @@
      "kind": "unique_action",
      "ap_cost": 1,
      "text": {
-      "en": "SUPPORT. Select one other friendly BROODGUARD operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
+      "en": "SUPPORT. Select one other friendly BROOD BROTHER BROODGUARD operative visible to and within 6\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.",
       "zh": "支援。选择另一名友方族群护卫特工，该特工须对本特工可见且位于本特工 6\" 以内。直到该特工的下一次激活结束为止，其行动点数上限属性加 1。本特工位于敌方特工的控制范围内时，不能执行此行动。"
      },
      "notes": [
@@ -1250,7 +1250,7 @@
      "kind": "ability",
      "ap_cost": null,
      "text": {
-      "en": "This operative can perform mission actions while within control range of an enemy operative (taking precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).",
+      "en": "This operative can perform mission actions while within control range of an enemy operative (this takes precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).",
       "zh": "本特工位于敌方特工的控制范围内时，可以执行任务行动（此规则优先级高于这些行动的常规条件）。它可以穿过敌方特工、在其控制范围内移动，并且在冲锋行动期间可以离开其控制范围（它仍须遵守该次移动的所有要求来结束移动）。",
       "en_wahapedia": "This operative can perform mission actions while within control range of an enemy operative (this takes precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move)."
      },
@@ -1720,7 +1720,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Use this firefight ploy when a friendly BROOD BROTHER LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BROODGUARD operative (excluding LEADER) visible to and within 3\" of that LEADER operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+     "en": "Use this firefight ploy when a friendly BROOD BROTHER LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BROOD BROTHER BROODGUARD operative (excluding LEADER) visible to and within 3\" of that LEADER operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
      "zh": "当一名友方族群裔兵队长特工被选为射击行动的有效目标，或在近战行动中被选为交战对象时，使用此交战计谋。选择另一名友方族群护卫特工（不包括队长），该特工须对该队长特工可见且位于其 3\" 内，改为由其成为有效目标或交战对象（视情况而定）（即使它在通常情况下不满足这一条件）。若为近战行动，在该行动持续期间，将那另一名特工视为处于进行近战的特工的控制范围内。若为射击行动，则只有当原目标拥有掩护或被遮挡时，那另一名特工才拥有掩护或被遮挡。若这是射击行动，且该远程武器具有爆炸或洪流武器规则，则此计谋无效。"
     },
     "fluff": {
@@ -1783,7 +1783,7 @@
      "zh": "秘密伪装"
     },
     "text": {
-     "en": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BROODGUARD operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.",
+     "en": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BROOD BROTHER BROODGUARD operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.",
      "zh": "揭示此装备选项后，掷一枚 D3。在第一转折点作为战略计划，数量等于该结果的友方族群护卫特工可以立即免费执行一次转移行动，但这些特工必须完全位于你的降落区内，且该次移动结束时必须完全位于距你的降落区 3\" 以内。"
     },
     "fluff": {
@@ -1797,7 +1797,7 @@
      "zh": "教派利刃"
     },
     "text": {
-     "en": "Friendly BROODGUARD operatives have the following melee weapon: Cult knife NAME ATK HIT DMG Cult knife 3 4+ 3/4",
+     "en": "Friendly BROOD BROTHER BROODGUARD operatives have the following melee weapon: Cult knife NAME ATK HIT DMG Cult knife 3 4+ 3/4",
      "zh": "友方族群护卫特工拥有以下近战武器：教派短刀 名称 攻击 命中 伤害 教派短刀 3 4+ 3/4"
     },
     "fluff": {
@@ -1930,6 +1930,12 @@
   "官方覆盖：operatives[12].abilities[1].text.en 取自 kt_data/official/brood-brother.txt: RAW 237-242、LAYOUT 1315-1321（TELEPATHIC OVERLOAD 1AP）；原两源文本为 site＝\"PSYCHIC. Select one enemy operative that’s a valid target for this operative. Until the end of that operative’s activation, subtract 1 from its APL stat. This operative cannot perform this action while within control range of an enemy operative.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives[12] name.en=Magus；目标条目 name.en=TELEPATHIC OVERLOAD。数据集（两转录源同）作“Until the end of that operative’s activation”，缺“next”；现行正文为“Until the end of that operative’s next activation”。PREVIOUS ERRATAS（RAW 739-743）记录的恰是无“next”的旧版——正文与自身勘误记录矛盾，按红线以现行正文为准，补“next”。",
   "官方覆盖：faq 追加条目 None，取自 kt_data/official/brood-brother.txt: RAW 784-791（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 1/3，数据集 faq 为空。",
   "官方覆盖：faq 追加条目 None，取自 kt_data/official/brood-brother.txt: RAW 792-796（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 2/3。",
-  "官方覆盖：faq 追加条目 None，取自 kt_data/official/brood-brother.txt: RAW 797-802（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/3。"
+  "官方覆盖：faq 追加条目 None，取自 kt_data/official/brood-brother.txt: RAW 797-802（PREVIOUS RULES COMMENTARIES）；官方 RULES COMMENTARY 问答 3/3。",
+  "官方覆盖：operatives[6].abilities[1].text.en 取自 kt_data/official/brood-brother.txt: RAW 110-114（Grenadier）；原两源文本为 site＝\"This operative can use frag and krak grenades. Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever it’s doing so, improve the Hit stat of that weapon by 1.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives 对应特工 name.en=Brood Brother Sapper；目标条目 name.en=Grenadier。数据集（两转录源同）缺“(see universal equipment)”；官方正文有。",
+  "官方覆盖：operatives[11].abilities[2].text.en 取自 kt_data/official/brood-brother.txt: RAW 402-403（Elusive）；原两源文本为 site＝\"This operative can perform mission actions while within control range of an enemy operative (taking precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).\"／wahapedia＝\"This operative can perform mission actions while within control range of an enemy operative (this takes precedence over those actions’ normal conditions). It can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).\"；核对面：operatives 对应特工 name.en=Psychic Familiar；目标条目 name.en=Elusive。数据集括注作“（taking precedence over those actions’ normal conditions）”，官方为“（this takes precedence over those actions’ normal conditions）”（缺“this”）。",
+  "官方覆盖：operatives[10].abilities[0].text.en 取自 kt_data/official/brood-brother.txt: RAW 264-268（SIGNAL 1AP）；原两源文本为 site＝\"SUPPORT. Select one other friendly BROODGUARD operative visible to and within 6\\\" of this operative. Until the end of that operative’s next activation, add 1 to its APL stat. This operative cannot perform this action while within control range of an enemy operative.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives 对应特工 name.en=Brood Brother Vox-Operator；目标条目 name.en=SIGNAL。数据集（两转录源同）把“friendly BROOD BROTHER BROODGUARD operative”简写成“friendly BROODGUARD operative”；官方有“BROOD BROTHER”前缀。",
+  "官方覆盖：ploys.firefight[1].text.en 取自 kt_data/official/brood-brother.txt: RAW 576-592（UNQUESTIONING LOYALTY）；原两源文本为 site＝\"Use this firefight ploy when a friendly BROOD BROTHER LEADER operative is selected as the valid target of a Shoot action or to fight against during the Fight action. Select one other friendly BROODGUARD operative (excluding LEADER) visible to and within 3\\\" of that LEADER operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn’t normally be valid for this). If it’s the Fight action, treat that other operative as being within the fighting operative’s control range for the duration of that action. If it’s the Shoot action, that other operative is only in cover or obscured if the original target was. This ploy has no effect if it’s the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：目标条目 name.en=UNQUESTIONING LOYALTY。同上：数据集缺“BROOD BROTHER”前缀（RAW 580-581）。其余句子（含勘误补句 RAW 589-590）两源与官方一致。",
+  "官方覆盖：equipment.faction[1].text.en 取自 kt_data/official/brood-brother.txt: RAW 637-646（COVERT GUISES）；原两源文本为 site＝\"After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BROODGUARD operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\\\" of your drop zone.\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：目标条目 name.en=COVERT GUISES。同上：数据集缺“BROOD BROTHER”前缀（RAW 641-643）。",
+  "官方覆盖：equipment.faction[2].text.en 取自 kt_data/official/brood-brother.txt: RAW 648-655（CULT KNIVES）；原两源文本为 site＝\"Friendly BROODGUARD operatives have the following melee weapon: Cult knife NAME ATK HIT DMG Cult knife 3 4+ 3/4\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：目标条目 name.en=CULT KNIVES。同上：数据集缺“BROOD BROTHER”前缀（RAW 657-658）。表内武器行（Cult knife 3 4+ 3/4）保持两源一致的行内拼接形态不动，只改前缀。"
  ]
 }

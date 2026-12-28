@@ -27,6 +27,18 @@
       },
       "source": "kt_data/official/ratlings.txt: RAW 606-615（PREVIOUS RULES COMMENTARIES 问答 2）",
       "note": "官方 RULES COMMENTARY 问答 2/2。"
-    }
+    },
+  {
+    "path": "ploys.firefight[3].text.en",
+    "official_text": "Use this firefight ploy after a friendly RATLING operative that has an Engage order performs the Shoot action with a rifle. If it’s more than 3\" from enemy operatives, or not visible to every enemy operative, you can change its order to Conceal. Alternatively, use this firefight ploy when a friendly RATLING operative is on Vantage terrain and is shooting. During that action, you can ignore ramparts less than 2\" tall within its control range when determining visibility.",
+    "source": "kt_data/official/ratlings.txt: RAW 419-427（SHOOT AND HIDE，第一段 RAW 419-423 两源一致）",
+    "note": "核对面：目标条目 name.en=见正文。数据集第二段（site 版）为转录改写：“…while a friendly RATLING operative on Vantage terrain is shooting. When determining visibility for that action, ignore ramparts…”；官方现行正文为“…when a friendly RATLING operative is on Vantage terrain and is shooting. During that action, you can ignore ramparts…（…when determining visibility.”。en_wahapedia 已是官方版措辞；text.en 换成官方版，en_wahapedia/zh 不动。与登记表 ratlings:shoot-and-hide-hide 所引官方原文一致。"
+  },
+  {
+    "path": "ploys.firefight[1].text.en",
+    "official_text": "Use this firefight ploy during a friendly RATLING operative’s activation (excluding OGRYN or BULLGRYN). Until the end of that activation, that operative doesn’t have to control a marker to perform the Pick Up Marker or mission actions that usually require this (this takes precedence over that action’s conditions – it only needs to contest the marker), and having an enemy operative within its control range doesn’t prevent it from doing so.",
+    "source": "kt_data/official/ratlings.txt: RAW 401-410（LARCENOUS）",
+    "note": "核对面：目标条目 name.en=见正文。数据集（site 版）括注作“（taking precedence over that action’s conditions”，官方正文为“（this takes precedence over that action’s conditions”（缺“this”）。非任务清单内、构建时对照 RAW 发现的同类异常（与炉心打捞者 EXCAVATION TOOLS 同构），一并修复。"
+  }
   ]
 }

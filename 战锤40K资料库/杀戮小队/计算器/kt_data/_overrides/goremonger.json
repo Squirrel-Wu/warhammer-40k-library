@@ -17,6 +17,12 @@
    },
    "source": "kt_data/official/goremonger.txt:548-552",
    "note": "官方 PREVIOUS RULES COMMENTARIES 问答（现行有效），数据集 faq 为空。"
+  },
+  {
+    "path": "faction_rules[3].text.en",
+    "official_text": "WHEN: During a friendly GOREMONGER operative’s activation or counteraction, before or after it performs an action.\nEFFECT: That operative regains up to D3+1 lost wounds.",
+    "source": "kt_data/official/goremonger.txt: RAW 263-270（SANGUAVITAE Rejuvenate 卡面正文）；勘误记录 RAW 502-505",
+    "note": "核对面：目标条目 name.en=见正文。数据集（两转录源同）作勘误版“EFFECT: That operative regains D3+1 lost wounds.”（勘误 RAW 505 去掉了“up to”）；现行卡片正文（RAW 269-270）为“EFFECT: That operative regains up to D3+1 lost wounds.”。按全库口径以现行卡片正文为准，勘误版载于本备注。整库 50 队卡片正文 vs PREVIOUS ERRATAS 机械扫描（_scratch/merge_fix/scan_errata.py）发现的同类不一致之一。"
   }
  ]
 }

@@ -11,6 +11,54 @@
       },
       "source": "kt_data/official/hearthkyn-salvager.txt: RAW 655-661（PREVIOUS RULES COMMENTARIES）",
       "note": "官方 RULES COMMENTARY 问答 1/1，数据集 faq 为空。"
-    }
+    },
+  {
+    "path": "operatives[0].abilities[0].text.en",
+    "official_text": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative, or up to two enemy operatives if three or more friendly HEARTHKYN SALVAGER operatives are incapacitated. Each of those enemy operatives gains one of your Grudge tokens.",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 7-11（Eye of the Ancestors）",
+    "note": "核对面：operatives 对应特工 name.en=Hearthkyn Theyn；目标条目 name.en=Eye of the Ancestors。数据集“killzone..”双句点；官方为“killzone.”。"
+  },
+  {
+    "path": "operatives[3].abilities[0].text.en",
+    "official_text": "This operative can use frag, krak, smoke and stun grenades (see universal equipment). Doing so doesn’t count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). Whenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 92-94（Grenadier）",
+    "note": "核对面：operatives 对应特工 name.en=Hearthkyn Grenadier；目标条目 name.en=Grenadier。数据集（两转录源同）缺“(see universal equipment)”；官方正文有。"
+  },
+  {
+    "path": "operatives[3].abilities[1].text.en",
+    "official_text": "Place one of your Utility Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that’s visible to this operative. Whenever an operative is within 3\" of that Utility Grenade marker, its controlling player must spend 1 additional AP for that operative to perform the Pick Up Marker and mission actions. In the Ready step of the next Strategy phase, roll one D3. Remove that Utility Grenade marker after a number of activations equal to the result have been completed or at the end of the turning point (whichever comes first). This operative cannot perform this action while within control range of an enemy operative.",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 140-143（VÂYR-3 UTILITY GRENADE 1AP）",
+    "note": "核对面：operatives 对应特工 name.en=Hearthkyn Grenadier；目标条目 name.en=VÂYR-3 UTILITY GRENADE。数据集“completed, or at the end”多一逗号；官方 RAW 140-141 无逗号。"
+  },
+  {
+    "path": "operatives[5].abilities[0].text.en",
+    "official_text": "Whenever this operative performs an action in which it moves, it can FLY. If it does, don’t move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Tomb World, this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point – in other words it cannot FLY through an open hatchway). Note that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it’s the Charge action, it cannot be set up within control range of an enemy operative.",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 152-158（Jump Pack，Charge 在 RAW 157）",
+    "note": "核对面：operatives 对应特工 name.en=Hearthkyn Jump Pack Warrior；目标条目 name.en=Jump Pack。数据集“the CHARGE action”误用全大写；官方为“the Charge action”。"
+  },
+  {
+    "path": "equipment.faction[0].text.en",
+    "official_text": "Friendly HEARTHKYN SALVAGER operatives have the following melee weapon. Note that the FIELD MEDIC operative already has this weapon but with better stats; in that instance, use the better version. NAME ATK HIT DMG Plasma knife 3 4+ 3/5 WR Lethal 5+",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 526-538（PLASMA KNIVES）",
+    "note": "核对面：目标条目 name.en=PLASMA KNIVES。数据集（site 版）表前多插“Plasma Knives”一词且表内武器名作复数“Plasma Knives”；官方正文表前无插词、表内为“Plasma knife”（单数，RAW 535）。只改措辞，武器面板数值（3 4+ 3/5 WR Lethal 5+）不动。"
+  },
+  {
+    "path": "equipment.faction[1].text.en",
+    "official_text": "Friendly HEARTHKYN SALVAGER operatives can perform the Pick Up Marker action for 1 less AP, and don’t have to control the marker to do so (this takes precedence over that action’s conditions – they only need to contest the marker).",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 508-514（EXCAVATION TOOLS）",
+    "note": "核对面：目标条目 name.en=EXCAVATION TOOLS。数据集括注作“（taking precedence over that action’s conditions”，官方为“（this takes precedence over that action’s conditions”（缺“this”）。"
+  },
+  {
+    "path": "operatives[4].weapons[0].rules_text.en",
+    "official_text": "Piercing 1, Beam*",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 105（EtaCarn plasma beamer WR 行）",
+    "note": "核对面：operatives 对应特工 name.en=Hearthkyn Gunner；目标条目 name.en=EtaCarn plasma beamer。数据集规则串“Beam *”星号前多空格；官方为“Beam*”（脚注星号，RAW 184）。"
+  },
+  {
+    "path": "operatives[5].weapons[1].rules_text.en",
+    "official_text": "Lethal 5+, Force Impact*",
+    "source": "kt_data/official/hearthkyn-salvager.txt: RAW 151（Plasma weapon WR 行）",
+    "note": "核对面：operatives 对应特工 name.en=Hearthkyn Jump Pack Warrior；目标条目 name.en=Plasma weapon。数据集规则串“Force Impact *”星号前多空格；官方为“Force Impact*”（脚注星号，RAW 158）。"
+  }
   ]
 }

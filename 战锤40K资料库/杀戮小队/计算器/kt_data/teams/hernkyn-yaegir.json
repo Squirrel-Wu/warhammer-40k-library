@@ -17,7 +17,10 @@
    "sha256_html": "8175d5e87875df1f1c70f7e9261c7454689453154c8371856181352d8e1b037e",
    "html_bytes": 186401,
    "parser": "fetch_wahapedia.py/1"
-  }
+  },
+  "overrides": [
+   "hernkyn-yaegir.json"
+  ]
  },
  "name": {
   "en": "Hernkyn Yaegir",
@@ -379,7 +382,7 @@
       "Bipod *"
      ],
      "rules_text": {
-      "en": "Heavy (Reposition only), Piercing 1, Bipod *",
+      "en": "Heavy (Reposition only), Piercing 1, Bipod*",
       "zh": "重型（仅限转移），穿刺 1，脚架 *"
      }
     },
@@ -401,7 +404,7 @@
       "Bipod *"
      ],
      "rules_text": {
-      "en": "Blast 2\", Heavy (Reposition only), Bipod *",
+      "en": "Blast 2\", Heavy (Reposition only), Bipod*",
       "zh": "爆破 2\"，重型（仅限转移），脚架 *"
      }
     },
@@ -423,7 +426,7 @@
       "Bipod *"
      ],
      "rules_text": {
-      "en": "Blast 3\", Heavy (Reposition only), Bipod *",
+      "en": "Blast 3\", Heavy (Reposition only), Bipod*",
       "zh": "爆破 3\"，重型（仅限转移），脚架 *"
      }
     },
@@ -526,7 +529,7 @@
      "kind": "ability",
      "ap_cost": null,
      "text": {
-      "en": "You have five Minefield markers for the battle. On the reverse side, three of them are HY-Pex mines (see right) and two are blank. Set up all your Minefield markers as if they were one item of equipment. Each must be set up reverse-side down (their specifics aren’t revealed), more than 2\" from other markers, access points and Accessible terrain, and more than 6\" from your opponent’s drop zone and your other Minefield markers. Whenever this operative is readied, if it’s not within control range of enemy operatives, you can reset one of your flipped Minefield markers that’s within its control range (flip the marker back over again).",
+      "en": "You have five Minefield markers for the battle. On the reverse side, three of them are HY-Pex mines (see below) and two are blank. Set up all your Minefield markers as if they were one item of equipment. Each must be set up reverse-side down (their specifics aren’t revealed), more than 2\" from other markers, access points and Accessible terrain, and more than 6\" from your opponent’s drop zone and your other Minefield markers. Whenever this operative is readied, if it’s not within control range of enemy operatives, you can reset one of your flipped Minefield markers that’s within its control range (flip the marker back over again).",
       "zh": "本场战斗中，你有五个地雷区标识。在背面，其中三个是海佩克斯地雷（见右侧），两个是空白。像布置一件装备那样布置你的所有地雷区标识。每个都必须背面朝下布置（其具体内容不会被揭示），与其他标识、出入口以及可穿越地形相距超过 2\"，且与对手的降落区及你的其他地雷区标识相距超过 6\"。每当该特工进入就绪状态时，若其不在敌方特工的控制范围内，你可以重置一个位于其控制范围内的已翻面的地雷区标识（将该标识重新翻回正面）。"
      }
     },
@@ -955,7 +958,7 @@
     },
     "cp_cost": null,
     "text": {
-     "en": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule. If one of its weapons already has Ceaseless, it has both Ceaseless and Balanced. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
+     "en": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).",
      "zh": "每当一名己方远行者猎手特工进行射击时，若从目标的视角来看其拥有掩护，该己方特工的武器便具有无休武器规则。若其武器之一已经具有无休，则该武器同时具有无休与平衡。请注意，你的对手仍然决定此事的瞄准线（即，由其决定从其特工的底座上的哪一点引出瞄准线）。",
      "en_wahapedia": "Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from)."
     },
@@ -1085,7 +1088,7 @@
      "zh": "等离子匕首"
     },
     "text": {
-     "en": "Friendly HERNKYN YAEGIR operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version, and that weapon has the Balanced weapon rule for the battle. Plasma Knife NAME ATK HIT DMG Plasma Knife 3 4+ 3/5 WR Lethal 5+",
+     "en": "Friendly HERNKYN YAEGIR operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version, and that weapon has the Balanced weapon rule for the battle. Plasma knife NAME ATK HIT DMG Plasma knife 3 4+ 3/5 WR Lethal 5+",
      "zh": "己方远行者猎手特工拥有以下近战武器。注意，有些特工已经拥有此武器，但属性更好；在这种情况下，使用更好的版本，且该武器在本场战斗中具有平衡武器规则。等离子匕首 名称 攻击 命中 伤害 等离子匕首 3 4+ 3/5 武器规则 致命 5+"
     },
     "fluff": {
@@ -1204,6 +1207,12 @@
  ],
  "faq": [],
  "notes": [
-  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 0 处分歧。"
+  "两源核对（kt_data/_crosscheck_report.md）：数值 0／规则 1／文本 3／条目 0 处分歧。",
+  "官方覆盖：ploys.strategy[0].text.en 取自 kt_data/official/hernkyn-yaegir.txt: RAW 276-284（HIDDEN ENGAGEMENT 现行正文）；勘误记录 RAW 432-437；原两源文本为 site＝\"Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule. If one of its weapons already has Ceaseless, it has both Ceaseless and Balanced. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).\"／wahapedia＝\"Whenever a friendly HERNKYN YAEGIR operative is shooting, if it’s in cover from the target’s perspective, that friendly operative’s weapons have the Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules. Note that your opponent still determines the targeting lines for this (i.e. they decide which point of their operative’s base targeting lines are drawn from).\"；核对面：目标条目 name.en=见正文。数据集为 2026-11 勘误前旧句（“…Ceaseless weapon rule. If one of its weapons already has Ceaseless, it has both Ceaseless and Balanced.”）；官方现行正文为分号连接版（“…Ceaseless weapon rule; if a weapon already has that weapon rule, it has the Ceaseless and Balanced weapon rules.”）。登记表 hernkyn-yaegir:hidden-engagement 已按现行正文登记；数据集 text.en 换成现行正文。",
+  "官方覆盖：operatives[4].abilities[0].text.en 取自 kt_data/official/hernkyn-yaegir.txt: RAW 125-131（Minefield）；原两源文本为 site＝\"You have five Minefield markers for the battle. On the reverse side, three of them are HY-Pex mines (see right) and two are blank. Set up all your Minefield markers as if they were one item of equipment. Each must be set up reverse-side down (their specifics aren’t revealed), more than 2\\\" from other markers, access points and Accessible terrain, and more than 6\\\" from your opponent’s drop zone and your other Minefield markers. Whenever this operative is readied, if it’s not within control range of enemy operatives, you can reset one of your flipped Minefield markers that’s within its control range (flip the marker back over again).\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives 对应特工 name.en=Yaegir Ironbraek；目标条目 name.en=Minefield。数据集指代作“(see right)”；官方为“(see below)”（RAW 127）。",
+  "官方覆盖：equipment.faction[0].text.en 取自 kt_data/official/hernkyn-yaegir.txt: RAW 398-408（PLASMA KNIVES，Plasma knife 在 RAW 405）；原两源文本为 site＝\"Friendly HERNKYN YAEGIR operatives have the following melee weapon. Note that some operatives already have this weapon but with better stats; in that instance, use the better version, and that weapon has the Balanced weapon rule for the battle. Plasma Knife NAME ATK HIT DMG Plasma Knife 3 4+ 3/5 WR Lethal 5+\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：目标条目 name.en=PLASMA KNIVES。数据集表内武器名作“Plasma Knife”（大写 K，两处）；官方为“Plasma knife”（RAW 405）。表前插入武器名的行内拼接形态为两转录源一致、P10 未列异常，保持不动；只改大小写，面板数值不动。",
+  "官方覆盖：operatives[3].weapons[0].rules_text.en 取自 kt_data/official/hernkyn-yaegir.txt: RAW 25-27（APM launcher 三档案 WR 行）；原两源文本为 site＝\"Heavy (Reposition only), Piercing 1, Bipod *\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives 对应特工 name.en=Yaegir Gunner；目标条目 name.en=见正文。数据集规则串“Bipod *”星号前多空格；官方为“Bipod*”（脚注星号）。",
+  "官方覆盖：operatives[3].weapons[1].rules_text.en 取自 kt_data/official/hernkyn-yaegir.txt: RAW 25-27（APM launcher 三档案 WR 行）；原两源文本为 site＝\"Blast 2\\\", Heavy (Reposition only), Bipod *\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives 对应特工 name.en=Yaegir Gunner；目标条目 name.en=见正文。数据集规则串“Bipod *”星号前多空格；官方为“Bipod*”（脚注星号）。",
+  "官方覆盖：operatives[3].weapons[2].rules_text.en 取自 kt_data/official/hernkyn-yaegir.txt: RAW 25-27（APM launcher 三档案 WR 行）；原两源文本为 site＝\"Blast 3\\\", Heavy (Reposition only), Bipod *\"／wahapedia＝（无 en_wahapedia，两源一致或 waha 缺文）；核对面：operatives 对应特工 name.en=Yaegir Gunner；目标条目 name.en=见正文。数据集规则串“Bipod *”星号前多空格；官方为“Bipod*”（脚注星号）。"
  ]
 }

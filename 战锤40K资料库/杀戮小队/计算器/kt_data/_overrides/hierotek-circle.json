@@ -41,6 +41,18 @@
       },
       "source": "kt_data/official/hierotek-circle.txt: RAW 791-795（PREVIOUS RULES COMMENTARIES）",
       "note": "官方 RULES COMMENTARY 问答 4/4。"
-    }
+    },
+  {
+    "path": "operatives[6].abilities[0].text.en",
+    "official_text": "Whenever this operative ends the Shoot action, the target gains one of your Deathmarked tokens if it wasn’t incapacitated (the primary target, if relevant). Whenever a friendly HIEROTEK CIRCLE DEATHMARK operative is shooting an enemy operative that has one of your Deathmarked tokens, that friendly operative’s ranged weapons have the Seek weapon rule.",
+    "source": "kt_data/official/hierotek-circle.txt: RAW 257-263（Deathmark 数据卡 Deathmarked 规则）",
+    "note": "核对面：operatives 对应特工 name.en=Deathmark；目标条目 name.en=Deathmarked。数据集（site 版）断字“DEATHMARK ed tokens”；官方正文为“Deathmarked tokens”（第二处“Deathmarked tokens”两源已正确）。"
+  },
+  {
+    "path": "faction_rules[1].text.en",
+    "official_text": "Necron Crypteks may impose their will over their thralls and underlings, projecting their consciousness into these lesser beings in order to enhance their combat ability and ensure the obliteration of the enemy.\nSome HIEROTEK CIRCLE APPRENTEK and HIEROTEK CIRCLE CRYPTEK weapons in this team’s rules have the Magnify weapon rule below.\n*Magnify: Whenever this operative is performing the Shoot action with this weapon, if the target is visible to this operative, and another friendly HIEROTEK CIRCLE APPRENTEK or HIEROTEK CIRCLE CRYPTEK operative that has an Engage order and isn’t within control range of enemy operatives is visible to this operative, you can use this rule. If you do, treat that operative as the active operative for the purposes of determining a valid target, cover and obscured. If you do, this weapon has the Ceaseless weapon rule until the end of that action.",
+    "source": "kt_data/official/hierotek-circle.txt: RAW 458-477（MAGNIFY 卡面正文，*Magnify: 在 RAW 466）；勘误记录 RAW 740-752",
+    "note": "核对面：目标条目 name.en=见正文。数据集（site 版）规则名作“* Magnify:”（星号后多空格）；官方正文为“*Magnify:”。卡片正文与勘误的口径：勘误版把“determining a valid target, cover and obscured”改为“determining a valid target, that Shoot action’s conditions, cover and obscured”（RAW 746-749），现行卡片未改、数据集正文按卡片正文（全库口径），勘误版载于本备注。"
+  }
   ]
 }

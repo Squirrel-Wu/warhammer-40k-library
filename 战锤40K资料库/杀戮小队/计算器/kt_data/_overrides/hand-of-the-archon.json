@@ -7,6 +7,18 @@
       "official_text": "At the end of the Select Operatives step, if this operative is selected for deployment, select one of the following COMBAT DRUG rules for friendly HAND OF THE ARCHON operatives to have for the battle:\n• Painbringer: Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 6, subtract 1 from that inflicted damage.\n• Adrenalight: STRATEGIC GAMBIT. Select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens.\n• Hypex: You can ignore any changes to this operative’s Move stat from being injured.",
       "source": "kt_data/official/hand-of-the-archon.txt: RAW 116-122、LAYOUT 758-765（现行正文）；PREVIOUS ERRATAS RAW 469-473",
       "note": "目标特工 name.en=Kabalite Elixicant。数据集 Adrenalight 条为 PREVIOUS ERRATAS 所载改文（“Adrenalight: In the Ready step of each Strategy phase, you can select…”）；现行正文为“Adrenalight: STRATEGIC GAMBIT. Select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens.”——正文与勘误记录矛盾，按红线以现行正文为准（触发时机实质不同：旧为每战略阶段就绪步，现行随战略计谋使用）。整段按现行正文逐字替换（bullet 逐字保留）。"
-    }
+    },
+  {
+    "path": "operatives[0].withdrawn",
+    "official_text": "true",
+    "source": "kt_data/_audit/_官方比对/hand-of-the-archon.md R1（ARCHSYBARITE 卡面核验：现行 PDF RAW/LAYOUT 均无此特工数据卡，卡数 11=9 特工×双面）",
+    "note": "核对面：operatives 对应特工 name.en=Kabalite Archsybarite。官方本版（2026-11 更新后的现行 PDF）无此特工数据卡，登记表零条目（P5）。加已撤卡标记：程序侧（kt_calc）应拒绝对该特工计算并提示官方本版无卡。形态说明：merge_data.py 现行覆盖层机制（apply_overrides）只支持字符串替换，无法写 JSON 布尔，故 withdrawn 落盘为字符串 \"true\"——程序侧按真值判断（if op.get(\"withdrawn\")）即与布尔 true 同效；若要严格布尔，需 merge_data.py 覆盖层扩展布尔赋值后把本条改为 value:true。"
+  },
+  {
+    "path": "operatives[0].withdrawn_note",
+    "official_text": "官方本版无此数据卡，待定",
+    "source": "kt_data/_audit/_官方比对/hand-of-the-archon.md R1（ARCHSYBARITE 卡面核验）",
+    "note": "核对面：operatives 对应特工 name.en=Kabalite Archsybarite。与 withdrawn 配套的中文备注。数据集其属性/武器/Cunning/Torturous Vision 保留两源转录（官方无现行卡可逐字核对，官方比对 R1 已标待定）；Cunning 数据集文本＝PREVIOUS ERRATAS 版（RAW 457-464），因无现行卡、勘误版即唯一官方文本，不按卡片正文口径改动。"
+  }
   ]
 }
